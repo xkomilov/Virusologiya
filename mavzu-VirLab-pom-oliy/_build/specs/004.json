@@ -1,0 +1,181 @@
+{
+ "number": 4,
+ "title": "4. Viruslarni undirish usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar sun'iy oziq muhitida o'smaydi, ularni faqat tirik hujayrada, to'qimada yoki organizmda undirish mumkin. Undirish usullari virusni ajratish, tashxislash, vaksina ishlab chiqarish va biologik xossalarini o'rganishda qo'llanadi. Usul tanlovi virus turiga bog'liq. [1, 2]",
+    "Ushbu mavzuda viruslarni undirishning asosiy usullari: hujayra kulturasi, tovuq embrioni, laboratoriya hayvonlari, organ kulturasi, qo'llash sohalari, afzallik va kamchiliklari, nazorat va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Undirishning zaruriyati",
+   "content": [
+    "Virusni aniqlash, miqdorini o'lchash, antigen va vaksina tayyorlash, antiviral dori sinash uchun uni ko'paytirish kerak. Viruslar hujayrasiz bo'lgani sababli ularni faqat tirik tizimda o'stirish mumkin. Bu virusologiyadagi asosiy talab. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Undirish tizimlari",
+   "content": [
+    "Uch asosiy tizim ishlatiladi: hujayra va to'qima kulturasi, tovuq embrioni va laboratoriya hayvonlari. Hozirgi amaliyotda hujayra kulturasi eng keng qo'llanadi, chunki qulay, kuzatiladigan va xavfsizroq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayra kulturasi turlari",
+   "content": [
+    "Birlamchi kulturalar to'qimadan tayyorlanadi (maymun buyragi), diploid kulturalar chekli bo'linadi (MRC-5, WI-38), uzluksiz liniyalar cheksiz ko'payadi (HeLa, Vero, HEp-2, MDCK). Har bir virus uchun sezgir kultura tanlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayra kulturasini tayyorlash",
+   "content": [
+    "To'qima fermentlar (tripsin) bilan ajratiladi, hujayralar oziq muhitida (DMEM, RPMI), 5-10 foiz zardob va antibiotiklar bilan flakon yoki plastinkada 37 °C da o'stiriladi. Monoqatlam hosil bo'lgach, virus yuboriladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Zararlash va inkubatsiya",
+   "content": [
+    "Hujayralarga virus saqlovchi namuna qo'shiladi, adsorbsiyadan keyin oziq muhiti almashtiriladi va inkubatsiya qilinadi. Sezgir kulturada virus ko'payadi va 1-14 kun ichida sitopatik ta'sir paydo bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'payishni aniqlash",
+   "content": [
+    "Virus ko'payishi sitopatik ta'sir, gemadsorbsiya, immunofluoressensiya, plyaklar hosil bo'lishi, interferensiya va PZR bilan aniqlanadi. Sitopatik ta'sir bermaydigan viruslar (qizilcha) boshqa belgilar bilan tasdiqlanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Plyak usuli",
+   "content": [
+    "Hujayralar agarli qoplama bilan yopilgach, har bir virus zarrachasi hujayralar o'chog'i (plyak) hosil qiladi. Plyaklar soni virus titrini beradi. Bu usul toza virus klonini ajratishda ham ishlatiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Tovuq embrioni",
+   "content": [
+    "9-12 kunlik urug'langan tovuq tuxumiga virus xorion-allantois pardaga, allantois yoki amnion bo'shlig'iga, sariqlik xaltasiga yuboriladi. Embrionda gripp, parotit va ba'zi poks viruslar yaxshi ko'payadi. Usul vaksina ishlab chiqarishda ishlatiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Embrionda virus belgilari",
+   "content": [
+    "Virus ko'payishi embrion o'limi, xorion-allantois pardada oq o'choqlar (poks), allantois suyuqligida gemagglyutinatsiya bilan aniqlanadi. Suyuqlik yig'ilib, virus titri baholanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya hayvonlari",
+   "content": [
+    "Sutemizuvchi hayvonlar (emizikli sichqon, kalamush, dengiz cho'chqasi, quyon, maymun) kulturada ko'paymaydigan viruslar (kokssaki A, arboviruslar, quturish) uchun ishlatiladi. Zararlash miya ichiga, teri ostiga, burun orqali amalga oshiriladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Organ kulturasi",
+   "content": [
+    "Organ bo'laklari (traxeya, ichak) sun'iy muhitda saqlanadi. Bu usul nafas yo'li viruslari (koronavirus, rinovirus) uchun hujayra kulturasiga o'xshamaydigan sharoitni beradi. Hozir organoidlar ham ishlatilmoqda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kulturani nazorat qilish",
+   "content": [
+    "Kultura bakteriya, qo'ziqorin va mikoplazma bilan ifloslanmasligi uchun steril ishlanadi, nazorat hujayralari saqlanadi, antibiotiklar qo'shiladi. Passajlar soni cheklanadi, liniyalar muntazam tekshiriladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Usullarning afzalligi",
+   "content": [
+    "Hujayra kulturasi tez, arzon, kuzatish oson va hayvon ishlatilmaydi. Embrion katta hajmda virus beradi. Hayvon patogenezni to'liq aks ettiradi. Har bir usul o'z o'rniga ega. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "Hamma virus kulturada o'smaydi (gepatit B, C va papilloma viruslari qiyin). Ayrim virus uzoq o'sadi, ifloslanish xavfi bor. Hayvon ishlatish axloqiy va iqtisodiy jihatdan murakkab. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Vaksina ishlab chiqarish",
+   "content": [
+    "Vaksina viruslari tovuq embrioni (gripp), hujayra kulturasi (poliomielit, qizamiq, quturish) yoki rekombinant tizimda ko'paytiriladi. Kultura sifati, tozaligi va nazorati qat'iy. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Har kultura va passaj yozib boriladi: hujayra turi, sana, virus shtammi, titr. Bu izlanuvchanlik va natija ishonchliligini ta'minlaydi. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Tirik virus kulturasi biologik xavfsizlik shkafida, xavf guruhiga mos laboratoriyada ishlanadi. Plastinkalar yopiq inkubatorda saqlanadi, chiqindi avtoklavlanadi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Kulturadagi hujayralarning o'sishi",
+   "content": [
+    "Hujayralar flakon tubiga yopishib, monoqatlam hosil qiladi. Optimal harorat 37 °C, CO2 5 foiz, pH 7,2-7,4. Oziq muhiti 2-3 kunda almashtiriladi. Kultura sog'lom bo'lishi virus ko'payishi va tahlil sifatiga bevosita ta'sir qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virusni yig'ish",
+   "content": [
+    "Virus kulturaning suyuq qismidan yoki hujayralarni muzlatib-eritib ajratib olinadi. Markazdan qochirish bilan hujayra qoldig'i olib tashlanadi, virus kichik porsiyalarda -70 °C da saqlanadi. Titr aniqlanib, jurnalga yoziladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virus passaji",
+   "content": [
+    "Virusni kulturada ketma-ket ko'paytirish passaj deyiladi. Passajlar virusni laboratoriya sharoitiga moslashtiradi va susaytirilgan vaksina shtammi olishda ishlatiladi. Ko'p passajdan keyin virus xossalari o'zgarishi mumkin. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Virusni tozalash",
+   "content": [
+    "Virus ultrasentrifuga, gradient sentrifugalash, filtratsiya va xromatografiya bilan tozalanadi. Tozalash vaksina, antigen va tadqiqot uchun toza zarrachalar olishga imkon beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Undirish usulini tanlash",
+   "content": [
+    "Usul virus xossalariga, maqsadga va imkoniyatga qarab tanlanadi. Gripp uchun MDCK yoki embrion, enteroviruslar uchun RD va Vero, quturish uchun neyroblastoma hujayralari yoki sichqon ishlatiladi. Klinik namunalardan ajratishda ko'pincha bir nechta kultura bir vaqtda qo'llanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Natijani tasdiqlash",
+   "content": [
+    "Hujayra kulturasida o'zgarish ko'rinsa, virus neytralizatsiya reaksiyasi, immunofluoressensiya yoki PZR bilan tasdiqlanadi. Faqat sitopatik ta'sirga tayanilmaydi, chunki boshqa omillar ham hujayralarni o'zgartiradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Undirish va tashxis vaqti",
+   "content": [
+    "Kultura usuli sezgir, lekin sekin: natija kunlar-haftalarda chiqadi. Shu sababli klinik tashxisda tezkor usullar (PZR, antigen testlar) afzal, kultura esa shtammlarni ajratish, virulentlikni o'rganish va vaksina uchun saqlanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Kulturada viruslarni saqlash",
+   "content": [
+    "Ajratilgan virus shtammlari -70 °C da yoki suyuq azotda saqlanadi. Muzlatishdan oldin stabilizator (zardob, saxaroza) qo'shiladi. Har bir shtamm pasporti va titri yozib boriladi. Bu virus xossalarining o'zgarmasligini ta'minlaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslar hujayra kulturasi, tovuq embrioni va laboratoriya hayvonlarida undiriladi. Virus ko'payishi sitopatik ta'sir, plyak, gemagglyutinatsiya va PZR bilan aniqlanadi. Sterillik, nazorat va biologik xavfsizlik bu usullarning ishonchli ishlashi uchun zarur. [1, 2, 9]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}
