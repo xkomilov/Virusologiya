@@ -1,0 +1,290 @@
+@89 Elektron mikroskopiyaning turlari va xususiyatlari.
+## Kirish
+Elektron mikroskopiya yorug'lik o'rniga elektronlar dastasidan foydalanib, obyektlarni nanometr darajasida ko'rishga imkon beruvchi usullar majmuasi. Viruslar o'lchami optik mikroskopning ajrata olish chegarasidan kichik bo'lgani uchun, bu usullar virusologiya va hujayra biologiyasida asosiy hisoblanadi. {M, Z}
+Ushbu mavzuda elektron mikroskopiyaning tamoyili, transmission, skanerlovchi, krio-elektron, tomografiya va skanerlovchi-transmission turlari, ajrata olish, namuna tayyorlash, kontrast, afzallik va cheklovlar, virusologik qo'llanilishi, uskuna, sifat va xavfsizlik ketma-ket ko'rib chiqiladi. {M, Z}
+## Fizik tamoyil
+Elektronlarning de-Broyl to'lqin uzunligi tezlatuvchi kuchlanishga teskari proporsional, shu sababli 100 kV da u yorug'likdan yuz ming marta qisqa. Bu 0,1 nm gacha ajrata olishga imkon beradi (optik mikroskopda taxminan 200 nm). Elektronlar vakuumda harakat qiladi. {M, SIM}
+Elektron dastani elektromagnit linzalar fokuslaydi. Namuna bilan o'zaro ta'sir natijasida elektronlar sochiladi, yutiladi yoki ikkilamchi elektronlar chiqariladi. Shu signallar tasvir hosil qiladi. {Z, SIM}
+## Transmission elektron mikroskop
+Transmission elektron mikroskop (TEM) ingichka namuna orqali o'tgan elektronlardan tasvir hosil qiladi. Zichligi katta joylar elektronni ko'proq sochadi va qorong'i ko'rinadi. Ajrata olishi 0,1–0,2 nm, viruslarning ichki tuzilishini ko'rsatadi. Namuna 100 nm dan ingichka bo'lishi kerak. {M, Z}
+TEM virusologiyada eng ko'p ishlatiladi: salbiy kontrast bilan virion morfologiyasi, ultratonkli kesmalarda hujayra ichidagi viruslar, immunoelektron mikroskopiyada virus antigenlari aniqlanadi. {M, Z}
+## Skanerlovchi elektron mikroskop
+Skanerlovchi elektron mikroskop (SEM) elektron dastasi bilan namuna sirtini nuqta-nuqta skanerlaydi va ikkilamchi hamda qaytgan elektronlardan sirt relyefini hosil qiladi. Tasvir uch o'lchamli ko'rinishga ega. Namuna qalinligi cheklanmaydi, lekin sirt elektr o'tkazuvchan (oltin yoki uglerod qoplama) bo'lishi kerak. {M, SIM}
+Ajrata olish TEM dan past (1–10 nm). Virusologiyada SEM hujayra yuzasidagi virus zarrachalari, kurtaklanish va hujayra bilan o'zaro ta'sirni o'rganishda ishlatiladi. {Z, SIM}
+## Krio-elektron mikroskopiya
+Krio-elektron mikroskopiya namunani suyuq etanga tez botirib shishasimon muzda (vitrifikatsiya) qotiradi, kristall hosil bo'lmaydi. Namuna tabiiy holatda, fiksatsiya va bo'yoqsiz tekshiriladi. Tasvirlar ko'p zarrachalardan yig'ilib, atom darajasidagi tuzilma hosil qilinadi. {SIM, Z}
+Bu usul virus kapsidi, spayk oqsili va antitelo bilan kompleks tuzilmalarini aniqlashda inqilob qildi (SARS-CoV-2, gripp, Zika). Uning natijalari vaksina va dori dizaynida ishlatiladi. Usul qimmat va murakkab. {WCOV, SIM}
+## Krio-elektron tomografiya
+Tomografiyada namuna turli burchaklarda suratga olinib, uch o'lchamli rekonstruksiya hosil qilinadi. Hujayra ichidagi virus yig'ilishi va hujayra bilan o'zaro ta'sirni sharoitiga yaqin holda ko'rsatadi. Usul ingichka namunalar (hujayra qirrasi) yoki kesish (FIB) talab qiladi. {SIM, Z}
+Subtomogramma o'rtachalash tuzilmaning yuqori ajrata olishini beradi. Usul virus morfogenezini va qobiqli viruslarning membrana qo'shilishini o'rganishda qimmatli. {SIM, M}
+## Skanerlovchi-transmission rejim
+Skanerlovchi transmission elektron mikroskop (STEM) fokuslangan dastani namuna bo'ylab skanerlaydi va o'tgan elektronlarni qayd qiladi. U element tarkibini (energiya dispersion spektroskopiya) aniqlash va yuqori kontrastli tasvirlar olishga imkon beradi. {SIM, Z}
+Virusologiyada STEM nanozarrachali markerlar (oltin) va elementar tahlilda ishlatiladi. Bu usullar asosan tadqiqot laboratoriyalarida. {SIM, M}
+## Ajrata olish va kuchaytirish
+Ajrata olish ikki yaqin nuqtani alohida ko'rish qobiliyati: TEM da 0,1–0,2 nm, SEM da 1–10 nm, krio-elektron mikroskopiya 0,2–0,3 nm gacha. Kuchaytirish 50 minglarcha, millionlarcha marta. Virus o'lchami 20–300 nm bo'lgani uchun elektron mikroskopiya zarur. {M, SIM}
+Amaliy ajrata olish namuna sifati, kontrast, linza aberratsiyasi va tebranishlarga bog'liq. Elektron dastasining namunaga zarari (radiatsion shikast) ham cheklaydi. {SIM, LQ}
+## Namuna tayyorlash
+Namuna tayyorlash turi usulga bog'liq: salbiy kontrast (tez, to'rda), fiksatsiya va ultratonkli kesma (glutar aldegid, osmiy, qatronga ko'mish, ultramikrotom), muzlatilgan (vitrifikatsiya), SEM uchun quritish va metall qoplama. Har bir bosqichda artefakt xavfi. {M, Z}
+Namuna sifati natija ishonchliligiga hal qiluvchi ta'sir qiladi. Fiksatsiya virus tuzilmasini saqlashi, lekin yuqumliligini yo'qotishi kerak. Muzlatilgan namuna tabiiy tuzilmani saqlaydi. {Z, LQ}
+## Kontrast usullari
+Biologik namunalar yengil atomlardan iborat, elektronni kuchsiz sochadi, shu sababli og'ir metall tuzlari (uranil atsetat, qo'rg'oshin sitrat, fosfovolfram kislota) kontrast uchun ishlatiladi. Salbiy kontrast zarrachani bo'yamasdan atrofini bo'yaydi. {M, Z}
+Krio-elektron mikroskopiyada kontrast namunaning o'zidan va fazaviy plastinkalar yordamida olinadi. Immunooltin belgilar (10–15 nm oltin zarrachalar) antigenlarni aniqlash uchun. {SIM, Z}
+## Virusologik qo'llanilishi
+Elektron mikroskopiya viruslarni morfologiyasi bo'yicha guruhlash, yangi viruslarni aniqlash, hujayra ichidagi yig'ilishni o'rganish, virus tozaligini baholash, tashxis (rotavirus, gerpes, poks), vaksina sifat nazorati va tuzilmaviy biologiya uchun ishlatiladi. {M, Z}
+Epidemik vaziyatlarda noma'lum viruslarni tezkor ko'rish imkonini beradi. Krio-EM virus oqsillari tuzilmasini ochib, dori va vaksina yaratishga yordam beradi. {WCOV, SIM}
+## Afzalliklari
+Afzalliklari: yuqori ajrata olish, viruslarni to'g'ridan-to'g'ri ko'rish, taxmin talab qilmaslik, morfologik va tuzilmaviy ma'lumot, hujayra ichi jarayonlarini ko'rsatish, boshqa usullarni tasdiqlash. Krio-EM tabiiy holatdagi tuzilmani beradi. {M, SIM}
+Salbiy kontrast juda tez (daqiqalar). SEM sirtning uch o'lchamli ko'rinishini beradi. Elektron mikroskopiya noyob ma'lumot manbai. {Z, M}
+## Cheklovlari
+Cheklovlari: qimmat uskuna, maxsus xona (tebranishsiz, barqaror), vakuum, ixtisoslashgan xodim, namuna tayyorlash murakkabligi, artefaktlar, namuna kichik qismini ko'rish, sezgirlik past (kamida 10^5–10^6 zarracha/ml), tirikligini bilib bo'lmasligi. {M, LQ}
+Natija sub'ektiv talqinga bog'liq. Shu sababli tashxisda PZR bilan to'ldiriladi. Krio-EM ma'lumotlarni qayta ishlash katta hisoblash resurslarini talab qiladi. {SIM, HOU}
+## Uskuna
+Elektron mikroskop elektron manbai (volfram, LaB6 yoki maydon emissiyasi), tezlatuvchi kuchlanish (80–300 kV), elektromagnit linzalar, vakuum tizimi, namuna ushlagich va detektor (kamera) dan iborat. Zamonaviy to'g'ridan-to'g'ri elektron detektorlar krio-EM ni yaxshiladi. {SIM, Z}
+Uskunaga tebranishdan himoya, haroratni va namlikni nazorat, sovutish suvi va maxsus bino kerak. Muntazam texnik xizmat va kalibrovka o'tkaziladi. {LQ, SIM}
+## Sifat nazorati
+Kalibrovka ma'lum o'lchamdagi standartlar (lateks sharlar, kristallar) yordamida o'tkaziladi. Namuna sifati, kontrast, fokus va astigmatizm nazorat qilinadi. Natijalar rasmlar bilan hujjatlashtiriladi va mutaxassislar tomonidan tasdiqlanadi. {LQ, ISO15}
+Artefaktlar (tuz kristallari, oqsil agregatlari) tajribali xodim tomonidan farqlanadi. Ichki nazorat musbat namunalar. Elektron mikroskopiya xizmati sifat tizimi doirasida ishlaydi. {LQ, ISO15}
+## Biologik xavfsizlik
+Yuqumli namunalar tayyorlashdan oldin inaktivlanadi (glutar aldegid, formalin, ultrabinafsha) yoki mos xavfsizlik darajasida ishlanadi. Xavfli viruslar (Ebola, chechak) bilan ishlash yuqori darajada yoki inaktivatsiya tasdiqlangandan keyin. Inaktivatsiya samaradorligi tekshiriladi. {WBM, SP1}
+Kimyoviy xavf: osmiy tetroksid, uranil atsetat (zaharli va radioaktiv), qatronlar (allergen), suyuq etan va azot (sovuq). Ular tutatuvchi shkafda va himoya vositalarida, chiqindi alohida yig'ilib ishlanadi. {WBM, SP2}
+## Xulosa
+Elektron mikroskopiya turlari (TEM, SEM, krio-EM, tomografiya, STEM) viruslarni nanometr darajasida ko'rsatadi; TEM ichki tuzilma va morfologiyani, SEM sirt relyefini, krio-EM atom darajasidagi tuzilmani beradi. Usullar qimmat va murakkab bo'lsa-da, ular virus morfologiyasi, tuzilmaviy biologiya va tashxisda noyob ma'lumot beradi, namuna inaktivlanishi va xavfsizlik talablari bilan. {M, Z, SIM}
+
+@91 Virus genomlarini sekvenslash.
+## Kirish
+Virus genomlarini sekvenslash viruslar nuklein kislotasidagi nukleotidlarning aniq ketma-ketligini aniqlash jarayoni. U virus identifikatsiyasi, genotiplash, mutatsiyalar va dori chidamliligini aniqlash, epidemik kuzatuv va yangi viruslarni kashf qilishda asosiy usul. Zamonaviy texnologiyalar butun genomni tezda o'qishga imkon beradi. {WSEQ, HOU}
+Ushbu mavzuda sekvenslash maqsadlari, namuna tayyorlash, Sanger usuli, keyingi avlod sekvenirlash (NGS), uzun o'qishli texnologiyalar, kutubxona tayyorlash, bioinformatik tahlil, metagenomika, sifat nazorati, qo'llanishi, cheklovlar va xavfsizlik ketma-ket ko'rib chiqiladi. {WSEQ, HOU}
+## Maqsad va qo'llanilishi
+Sekvenslash virus turi va genotipini aniqlash (gepatit B, C, OIV, HPV), mutatsiyalar va dori chidamliligini topish, epidemik chiqishlarni kuzatish, yangi variantlarni aniqlash (SARS-CoV-2), vaksina shtammlarini tanlash (gripp), noma'lum qo'zg'atuvchini topish va evolyutsiyani o'rganish uchun ishlatiladi. {WSEQ, HOU}
+Genomik kuzatuv jamoat salomatligi xizmatlariga tarqalish zanjirlari, kirib kelgan variantlar va mahalliy aylanishni aniqlashga yordam beradi. Natijalar xalqaro ma'lumotlar bazalariga yuboriladi. {WSEQ, SAN}
+## Namuna tayyorlash
+Namuna sifati natija sifatini belgilaydi. Virus nuklein kislotasi ajratiladi: RNK viruslari uchun RNK, DNK viruslari uchun DNK. RNK teskari transkripsiya bilan komplementar DNK ga aylantiriladi. Namuna virus miqdori yetarli (past tsikl chegarasi, Ct) bo'lishi kerak. {WSEQ, MU}
+Host nuklein kislotasini kamaytirish yoki virus nuklein kislotasini boyitish (nishonli PZR, gibridizatsion tutish) sezgirlikni oshiradi. Ifloslanishning oldini olish uchun toza sharoit va manfiy nazorat zarur. {WSEQ, LQ}
+## Sanger sekvenirlash
+Sanger usuli (zanjirni tugatish) DNK polimeraza va floresent belgilangan dideoksinukleotidlar yordamida kapillyar elektroforezda ketma-ketlikni o'qiydi. Uzunligi 500–1000 nukleotid, yuqori aniqlik. Virusning ma'lum genlarini (masalan, OIV pol, gepatit B P) sekvenslashda keng ishlatiladi. {WSEQ, HOU}
+Usul arzon va aniq, lekin kichik hajmli va butun genom uchun mehnat talab qiladi. Aralash populyatsiyalarni (kvazituri) aniqlashda sezgirligi past (taxminan 20 foiz). U tasdiqlash uchun hozir ham qo'llanadi. {HIVB, WSEQ}
+## Keyingi avlod sekvenslash
+Keyingi avlod sekvenslash (NGS) millionlab qisqa fragmentni parallel o'qiydi. Asosiy platformalar: sintez orqali sekvenslash (Illumina, qisqa o'qishlar 50–300), ion yarim o'tkazgich. Bu butun genomni yuqori qamrov va chuqurlikda tez va arzon o'qiydi. {WSEQ, SIM}
+NGS aralash variantlarni (minor variantlar) aniqlaydi, shu sababli dori chidamliligi va ichki xo'jayin evolyutsiyasi tahlilida muhim. Ko'p namunalar bir vaqtda (barkodlash, multipleksirlash) o'qiladi. {WSEQ, HIVB}
+## Uzun o'qishli texnologiyalar
+Uchinchi avlod texnologiyalari (Oxford Nanopore, PacBio) o'nlab va yuzlab ming nukleotidli uzun o'qishlarni beradi. Nanopore kichik ko'chma qurilmalar bilan dala sharoitida real vaqtda sekvenslashga imkon beradi (Ebola, Zika, SARS-CoV-2 kuzatuvida ishlatilgan). {WSEQ, WEBO}
+Uzun o'qishlar genomni yig'ishni osonlashtiradi, qaytarilishlar va strukturaviy o'zgarishlarni aniqlaydi, RNK ni to'g'ridan-to'g'ri o'qiy oladi. Xatolik tezligi yuqoriroq bo'lishi mumkin, lekin yaxshilanmoqda. {WSEQ, SIM}
+## Kutubxona tayyorlash
+Kutubxona tayyorlashda nuklein kislota bo'laklanadi, uchlariga adapterlar ulanadi, indekslar (barkodlar) qo'shiladi, PZR bilan kuchaytiriladi va tozalanadi. Virus uchun amplikon yondashuv (nishonli PZR, ARTIC) yoki gibridizatsion tutish ishlatiladi. {WSEQ, MU}
+Amplikon sekvenslashda primerlar virus variantlariga mos kelmasa, hududlar tushib qolishi mumkin. Shu sababli primer sxemalari yangilanadi. Kutubxona miqdori va sifati o'lchanadi. {WSEQ, LQ}
+## Bioinformatik tahlil
+O'qishlar sifat nazoratidan o'tadi (adapterlarni olib tashlash), referens genomga moslanadi yoki de novo yig'iladi. Variantlar (SNP, indel) aniqlanadi, konsensus ketma-ketlik tuziladi. Qamrov chuqurligi (masalan, kamida 10–30x) ishonchli chaqiruvni ta'minlaydi. {WSEQ, SIM}
+Filogenetik daraxtlar kelib chiqish va tarqalishni ko'rsatadi. Liniyalar tasnifi (Pango, Nextclade) variantlarni nomlaydi. Dasturlar standartlashgan va validatsiyalangan bo'lishi kerak. {WSEQ, WCOV}
+## Metagenomik sekvenslash
+Metagenomik sekvenslash namunadagi barcha nuklein kislotalarni taxminsiz o'qiydi va noma'lum yoki kutilmagan viruslarni aniqlaydi. U kelib chiqishi noma'lum ensefalit, isitma va epidemiyalarda ishlatiladi. Natijalarni talqin qilish murakkab, fon va ifloslanish muammosi bor. {WSEQ, HOU}
+Metagenomika yangi viruslarni kashf qilishda (masalan, ko'plab yangi viruslar) muhim rol o'ynagan. Sezgirlik virus miqdoriga bog'liq. Natijalar PZR yoki boshqa usul bilan tasdiqlanadi. {WSEQ, ICTV}
+## Dori chidamliligini aniqlash
+OIV, gepatit B va C, sitomegalovirus, gripp uchun sekvenslash chidamlilik mutatsiyalarini aniqlaydi. Natija dori tanlashga yordam beradi (genotipik chidamlilik testi). Mutatsiyalar maxsus ma'lumotlar bazalari bilan talqin qilinadi. {HIVB, DCL}
+Past chastotali (minor) variantlar uchun NGS afzal. Natija klinik vaziyat va davolash tarixi bilan birga baholanadi. Muntazam monitoring chidamlilik tarqalishini kuzatadi. {HIVB, WSEQ}
+## Epidemiologik kuzatuv
+Genomik epidemiologiya virus genomlarini bemorlar o'rtasida solishtirib, bog'liq holatlarni aniqlaydi, kirib kelish manbalari va tarqalish zanjirlarini ko'rsatadi, epidemik chiqish tugagani yoki davom etayotganini baholaydi. {WSEQ, SAN}
+SARS-CoV-2, Ebola, gripp va poliovirus kuzatuvida sekvenslash ommaviy qo'llangan. Ma'lumotlar tezkor almashinuvi (GISAID) javob choralarini yaxshiladi. {WCOV, WFLU}
+## Sifat nazorati
+Sekvenslash sifat nazorati: manfiy va musbat nazorat (ma'lum virus), ichki standartlar, qamrov va chuqurlik mezonlari, kontaminatsiyaning oldini olish. Platforma validatsiyasi, xodim malakasi va tashqi baholash (laboratoriyalararo sinov) o'tkaziladi. {LQ, ISO15}
+Ma'lumotlar yaxlitligi, saqlanishi va izlanuvchanligi ta'minlanadi. Natijalar hisobotida usul, qamrov va cheklovlar ko'rsatiladi. {LQ, ISO15}
+## Cheklovlar
+Cheklovlar: past virus miqdorida muvaffaqiyatsizlik, primer mos kelmasligi, xatolar (ayniqsa uzun o'qishlarda), bioinformatik murakkablik, qimmat uskuna va reagentlar, kechikish (kunlar), ma'lumotlar hajmi, tahlilda xodim malakasi zarurligi. {WSEQ, SIM}
+Sekvenslash rutin tashxis o'rniga emas, balki kuzatuv, chuqur tahlil va tasdiqlash uchun. Tezkor tashxisda PZR ustun. {HOU, WSEQ}
+## Etik va ma'lumotlar masalalari
+Genomik ma'lumotlarda bemor identifikatsiyasi yashirilishi (anonimlashtirish) kerak. Xalqaro almashinuv, intellektual mulk va ma'lumotlardan adolatli foydalanish masalalari bor. Ma'lumotlar tezkor va ochiq almashinsa, jamoat salomatligi yutadi. {SAN, WSEQ}
+Xavfli viruslar ketma-ketligining ochiq nashr etilishi biologik xavfsizlik jihatidan ehtiyotkorlikni talab qiladi. Tegishli qoidalarga rioya qilinadi. {WBM, SIM}
+## Biologik xavfsizlik
+Sekvenslash uchun nuklein kislota ajratishdan oldin namuna odatda lizis bufer bilan inaktivlanadi, bu keyingi ishlarni xavfsizroq qiladi, lekin bu inaktivatsiya tasdiqlangan bo'lishi kerak. Yuqumli material bilan ishlash xavf guruhiga mos darajada. {WBM, SP1}
+Amplikon kontaminatsiyasi oldini olish uchun ish zonalari ajratiladi (tayyorlash, amplifikatsiya, kutubxona). Chiqindi dezinfeksiya qilinadi. {WBM, LQ}
+## Xulosa
+Virus genomlarini sekvenslash Sanger, keyingi avlod va uzun o'qishli texnologiyalar bilan nuklein kislota ketma-ketligini aniqlaydi va genotiplash, chidamlilik mutatsiyalari, genomik epidemiologiya va noma'lum viruslarni topishda qo'llanadi. U sifatli namuna, bioinformatik tahlil va sifat nazoratini talab qiladi, rutin tashxisdan ko'ra kuzatuv va chuqur tahlil uchun mos. {WSEQ, HOU, SIM}
+
+@93 Gepatit A ga qarshi emlash.
+## Kirish
+Gepatit A virusi (HAV, Picornaviridae, Hepatovirus) fekal-oral yo'l bilan yuqadigan o'tkir jigar infeksiyasini chaqiradi. Surunkali shaklga o'tmaydi, lekin og'ir kechishi va kamdan-kam jigar yetishmovchiligiga olib kelishi mumkin. Emlash eng samarali profilaktika bo'lib, kasallanishni va tarqalishni keskin kamaytiradi. {POL, ICTV}
+Ushbu mavzuda gepatit A epidemiologiyasi, vaksina turlari, tarkibi, sxemalari, immunitet, samaradorlik, ko'rsatmalar, qarshi ko'rsatmalar, nojo'ya ta'sirlar, postekspozitsion profilaktika, saqlash, boshqa vaksinalar bilan qo'llash va nazorat ketma-ket ko'rib chiqiladi. {POL, SAN}
+## Kasallik va epidemiologiya
+Gepatit A virusi qobiqsiz, chidamli RNK virusi, ifloslangan suv, oziq-ovqat va qo'l orqali yuqadi. Gigiena yetarli bo'lmagan hududlarda bolalikda yuqadi va ko'pincha yengil kechadi; katta yoshda og'irroq. Inkubatsiya 15–50 kun. {SAN, ICTV}
+Tarqalish darajasi mamlakatga bog'liq: yuqori, o'rta, past endemik hududlar. Sanitariya yaxshilangach, aholi sezgir bo'lib qoladi va epidemiya xavfi oshishi mumkin. Sayohatchilar, erkaklar bilan jinsiy aloqada bo'lgan erkaklar va giyohvand moddalar iste'molchilari xavf guruhi. {SAN, POL}
+## Vaksina turlari
+Gepatit A ga qarshi asosiy vaksinalar inaktivlangan (formalin bilan o'ldirilgan, alyuminiy gidroksidga adsorbsiyalangan) hujayra kulturasida o'stirilgan HAV dan tayyorlanadi. Ular kattalar va bolalar dozalarida mavjud. Ayrim mamlakatlarda tirik susaytirilgan vaksinalar (Xitoy) ishlatiladi. {POL, HOU}
+Kombinatsiyalangan vaksinalar gepatit A va B ni birlashtiradi. Vaksina xavfsiz va yuqori immunogen. Rekombinant yoki subbirlik vaksinalar hozirgi vaqtda keng qo'llanmaydi. {POL, WHBV}
+## Emlash sxemasi
+Inaktivlangan vaksina odatda ikki dozada: birinchi doza va 6–18 oydan keyin ikkinchi doza (sxema ishlab chiqaruvchi va milliy kalendarga mos). Bolalarda emlash 12 oylikdan boshlanadi. Birinchi dozadan keyin himoya 2–4 haftada paydo bo'ladi. {POL, SAN}
+Kattalar xavf guruhlari (sayohatchilar, jigar kasalligi bor, oziq-ovqat xodimlari) ham emlanadi. Kombinatsiyalangan vaksinalar uch dozada. Sxema buzilsa, dozalar qaytadan boshlanmaydi, davom ettiriladi. {POL, SAN}
+## Immunitet
+Vaksina neytrallovchi antitelolar hosil qiladi (anti-HAV). Ikki dozadan keyin himoya yuqori (95 foizdan ortiq) va uzoq (kamida 20–25 yil, ehtimol umr bo'yi). Antitelo titrini tekshirish odatda talab qilinmaydi. {POL, HOU}
+Immun xotira bo'lgani uchun, titr pasaysa ham himoya saqlanadi. Passiv antitelolar (onadan) chaqaloqlarda emlash samarasini kamaytirishi mumkin. Immuniteti susaygan odamlarda javob past bo'lishi mumkin. {POL, SCH}
+## Samaradorlik
+Emlash dasturlari kasallanishni keskin kamaytirgan: universal bolalar emlashi kiritilgan mamlakatlarda gepatit A holatlari 90 foizdan ortiq kamaygan. Emlash jamoaviy immunitet hosil qiladi va kattalar orasida ham kasallanishni kamaytiradi. {POL, SAN}
+Samaradorlik kuzatuv, serologik so'rovlar va epidemik chiqishlar tahlili bilan baholanadi. Epidemik chiqishda ommaviy emlash tarqalishni to'xtatadi. {SAN, POL}
+## Ko'rsatmalar
+Emlash quyidagilarga tavsiya etiladi: endemik hududlarga sayohat qiluvchilar, surunkali jigar kasalligi (gepatit B, C) bor odamlar, giyohvand moddalar iste'molchilari, erkaklar bilan jinsiy aloqada bo'lgan erkaklar, oziq-ovqat bilan ishlovchilar, laboratoriya xodimlari (HAV bilan), bolalar (milliy kalendarga muvofiq). {POL, SAN}
+Epidemik chiqishlarda kontaktlar va xavf ostidagi aholi emlanadi. Gepatit A virusi bilan ishlovchi laboratoriya xodimlari emlanishi shart. {WBM, POL}
+## Qarshi ko'rsatmalar va ehtiyot choralari
+Qarshi ko'rsatmalar: vaksina tarkibiga yoki oldingi dozaga og'ir allergik reaksiya. O'tkir og'ir kasallik paytida emlash keyinga qoldiriladi. Homiladorlikda inaktivlangan vaksina xavfli deb hisoblanmaydi, lekin xavf va foyda baholanadi. {POL, DCL}
+Immuniteti susaygan odamlarga emlash mumkin, lekin javob past bo'lishi sababli titr tekshiriladi. Gepatit A infeksiyasini bo'lgan odamlarda emlash kerak emas, ular immun. {POL, HOU}
+## Nojo'ya ta'sirlar
+Nojo'ya ta'sirlar odatda yengil: yuborish joyida og'riq, qizarish (taxminan 20–50 foiz), bosh og'rig'i, holsizlik, past isitma. Og'ir allergik reaksiyalar juda kam. Emlashdan keyin 15–30 daqiqa kuzatuv tavsiya etiladi. {POL, DCL}
+Vaksina xavfsizligi keng kuzatilgan va yuqori. Nojo'ya hodisalar kuzatuv tizimlariga xabar qilinadi. Vaksina jigar kasalligi bor odamlarda ham xavfsiz. {POL, SAN}
+## Postekspozitsion profilaktika
+Infeksiya bilan kontaktdan keyin (ikki hafta ichida) sog'lom, yoshi 1 yosh dan 40 yoshgacha bo'lgan odamlarga vaksina tavsiya etiladi. Keksa, immuniteti susaygan, surunkali jigar kasalligi bor odamlarga vaksina bilan birga immunoglobulin beriladi. {POL, DCL}
+Bu choralar oilaviy kontaktlar, maktabgacha muassasalar va oziq-ovqat xodimlari orasida epidemik chiqishni to'xtatadi. Immunoglobulin 2 hafta ichida samarali. Chaqaloqlar uchun ham immunoglobulin. {POL, SAN}
+## Saqlash va yuborish
+Vaksina 2–8 °C da saqlanadi, muzlatilmaydi (muzlatilsa, yaroqsiz). Mushak ichiga yuboriladi: bolalar va kattalarda deltoid mushak, kichik bolalarda son. Ishlatishdan oldin chayqatiladi. Sovuq zanjir saqlanadi. {POL, LQ}
+Har bir doza partiya raqami, sanasi va xodim imzosi bilan qayd qilinadi. Emlash sertifikati beriladi. Ishlatilgan igna va shprislar o'tkir chiqindi sifatida utilizatsiya qilinadi. {POL, WBM}
+## Boshqa vaksinalar bilan qo'llash
+Gepatit A vaksinasi boshqa inaktivlangan va tirik vaksinalar (qizamiq, parotit, qizilcha, sariq isitma, tif) bilan bir vaqtda, boshqa joyga yuborilishi mumkin va immun javobga ta'sir qilmaydi. Immunoglobulin bilan birga berilsa, javob biroz pasayishi mumkin, lekin davom ettiriladi. {POL, MEAS}
+Gepatit A va B kombinatsiyalangan vaksinasi qulay. Bolalar emlash kalendariga kiritilishi mumkin. Ichki kalendar milliy qoidalarga mos. {POL, SAN}
+## Laborator nazorat
+Emlashdan keyin antitelo titrini tekshirish odatda rutin emas, lekin immuniteti susaygan odamlar, jigar kasalligi yoki epidemik vaziyatda IFT bilan anti-HAV IgG aniqlanadi. Epidemik tashxisda IgM anti-HAV ishlatiladi: emlashdan keyin ham vaqtincha ijobiy bo'lishi mumkin. {HOU, POL}
+Aholi immunitetini baholash serologik so'rovlar bilan (seroprevalentlik) amalga oshiriladi va emlash dasturini rejalashtirishga yordam beradi. {SAN, HOU}
+## Biologik xavfsizlik
+Vaksina ishlab chiqarishda HAV katta miqdorda ko'paytiriladi, shu sababli xodimlar emlangan, xavfsizlik darajasi mos. Inaktivatsiya to'liqligi tekshiriladi. {WBM, POL}
+Emlash joyida o'tkir buyumlar xavfsizligi saqlanadi. HAV tashqi muhitda chidamli, dezinfeksiya uchun gipoxlorit ishlatiladi. Laboratoriya xodimlari qo'l gigienasiga amal qiladi. {WBM, SAN}
+## Xulosa
+Gepatit A ga qarshi emlash inaktivlangan vaksina bilan odatda ikki dozada mushak ichiga o'tkaziladi va yuqori samarali, uzoq muddatli immunitet hosil qiladi. Ko'rsatmalar xavf guruhlari va endemik hududlar uchun, nojo'ya ta'sirlar yengil; kontaktdan keyin profilaktika epidemik chiqishni to'xtatadi, sovuq zanjir va hujjatlashtirish bilan. {POL, SAN, HOU}
+
+@95 Arbovirus infeksiyalarining asosiy tashuvchilari.
+## Kirish
+Arbovirus infeksiyalarining tashuvchilari qon so'ruvchi artropodlar bo'lib, ular virusni zararlangan hayvondan sezgir xo'jayinga o'tkazadi. Asosiy tashuvchilar chivinlar, kanalar, qum chivinlari va mayda pashshalar. Ularning biologiyasi, tarqalishi va mavsumiyligi kasalliklar epidemiologiyasini belgilaydi. {WWN, WCHF}
+Ushbu mavzuda tashuvchi tushunchasi, chivinlar (Aedes, Culex, Anopheles), kanalar (Ixodes, Hyalomma), qum chivinlari, mayda pashshalar, virus yuqish mexanizmlari, vektor kompetentligi, hayot sikli, ekologiya, iqlim, kuzatuv, nazorat va xavfsizlik ketma-ket ko'rib chiqiladi. {WWN, WCHF}
+## Tashuvchi tushunchasi
+Biologik tashuvchi virus ichida ko'payadigan va keyin yuqtiradigan artropod. U virusni qon bilan yutadi, virus ichak epiteliysida, so'ng so'lak bezlarida ko'payadi (ekstrinsik inkubatsiya), keyingi chaqishda yuqtiradi. Mexanik tashuvchi virusni faqat tanasida tashiydi. {WWN, M}
+Tashuvchi bo'lish uchun artropod xo'jayin bilan kontaktda bo'lishi, virusga sezgir bo'lishi (vektor kompetentligi) va yetarli yashashi kerak. Barcha chivin va kanalar tashuvchi emas. {WWN, SAN}
+## Aedes chivinlari
+Aedes aegypti va Aedes albopictus (yo'lbars chivini) denge, Zika, chikungunya, sariq isitma viruslarining asosiy tashuvchilari. Ular kunduzi chaqadi, shahar sharoitida idishlardagi toza suvda ko'payadi, odam yaqinida yashaydi. Urchish joylari: shina, vaza, idishlar. {WWN, WCHF}
+Aedes albopictus sovuq iqlimga chidamli va Yevropa, Amerikaga tarqalgan. Aedes chivinlari uchun tuxumlar quruqlikka chidamli, yomg'irdan keyin chiqadi. Ularga qarshi kurash urchish joylarini yo'qotishga asoslangan. {WWN, SAN}
+## Culex chivinlari
+Culex chivinlari (Culex pipiens, C. tarsalis, C. quinquefasciatus) G'arbiy Nil, yapon ensefaliti, Sent-Luis ensefaliti viruslarini tashiydi. Ular kechqurun va tunda chaqadi, ifloslangan, turg'un suvda (kanalizatsiya, shudring) ko'payadi. Qushlar va odamni chaqadi. {WWN, WRAB}
+Culex bahorgi va yozgi qushlar virusni kuchaytirishda, yoz oxirida odamga o'tkazishda asosiy. Ular uchun maxsus tutish va PZR kuzatuvi o'tkaziladi. {WWN, SAN}
+## Anopheles va boshqa chivinlar
+Anopheles chivinlari asosan bezgak tashuvchisi, lekin ba'zi viruslarni (o'nyong-nyong, Mayaro) yuqtiradi. Haemagogus va Sabethes sariq isitmaning o'rmon siklida maymunlardan odamga o'tkazadi. Boshqa chivinlar (Mansonia, Aedes vexans) mintaqaviy ahamiyatga ega. {WWN, WCHF}
+Chivin turlari ekologiyasi har xil: tungi yoki kunduzgi chaqish, suv turi, uchish masofasi. Shu sababli nazorat choralari tashuvchi turiga mos tanlanadi. {SAN, WWN}
+## Kanalar
+Ixodes kanalari (I. ricinus, I. persulcatus) kana ensefaliti va Lyme borrelioz tashuvchisi. Hyalomma kanalari Qrim-Kongo gemorragik isitmasi tashuvchisi. Dermacentor va boshqa kanalar ham arbovirus yuqtiradi. Kanalar umri uzoq va virusni yillar davomida saqlaydi. {WCHF, SAN}
+Kanalar trans-stadial (lichinka-nimfa-voyaga yetgan) va transovarial (tuxum orqali) yuqish bilan virusni saqlaydi. Ular o't va o'rmonda kutadi, hayvon yoki odam o'tsa, yopishadi. Chaqish ko'pincha sezilmaydi. {WCHF, WWN}
+## Qum chivinlari va mayda pashshalar
+Qum chivinlari (Phlebotomus) flebotomus isitmasi (pappataci), Toskana va Sitsiliya viruslari va leyshmaniozni tashiydi, issiq iqlimda kechasi chaqadi. Mayda pashshalar (Culicoides) Oropouche, ko'k til virusi va boshqalarni yuqtiradi. {WWN, SAN}
+Bu tashuvchilar kichik, to'rdan o'tadi, uchish masofasi qisqa. Ular tuproq, organik moddalar, hayvon uylarida ko'payadi. {SAN, WWN}
+## Virusning artropodda hayot sikli
+Artropod virusni qon so'rishda yutadi, virus o'rta ichak epiteliysini zararlaydi, tanaga tarqaladi va so'lak bezlariga yetadi. Bu davr harorat va virusga bog'liq (7–14 kun). So'lak bezlari zararlangach, har chaqishda virus yuqtiriladi. {WWN, M}
+Zararlangan artropod odatda umr bo'yi yuqumli. Virus artropodga zararli ta'sir ko'rsatmasligi mumkin. Ba'zi chivinlar virusni tuxum orqali ham beradi (vertikal). {WWN, Z}
+## Vektor kompetentligi
+Vektor kompetentligi artropodning virusni qabul qilish, ko'paytirish va yuqtirish qobiliyati. U genetik omillar, ichak to'sig'i, immun javob, mikrobiota (Wolbachia) va harorat bilan belgilanadi. Bir tur turli viruslar uchun turlicha. {WWN, Z}
+Vektor ko'rsatkichi (vectorial capacity) chaqish chastotasi, zichlik, umr va ekstrinsik inkubatsiya bilan hisoblanadi. U kasallik tarqalishi xavfini baholashga imkon beradi. {SAN, WWN}
+## Ekologiya va iqlim
+Tashuvchilar ko'payishi harorat, namlik, yog'ingarchilik, suv ob'ektlari va landshaftga bog'liq. Iliq iqlim ekstrinsik inkubatsiyani qisqartiradi, shu sababli yozda xavf yuqori. Iqlim isishi tashuvchilar tarqalish chegarasini siljitmoqda. {WWN, WRAB}
+Urbanizatsiya, sug'orish, sayohat va savdo tashuvchilarni yangi hududlarga olib o'tadi (Aedes albopictus ning Yevropaga kirishi). Ekologik o'zgarishlar kasallik tarqalishiga ta'sir qiladi. {WWN, SAN}
+## Kuzatuv
+Tashuvchilar kuzatuvi: tuzoqlar (CO2 bilan chivin, kana bayroqchasi), lichinka tekshiruvi, zichlik hisoblash, turlarni aniqlash (morfologiya va molekulyar), virusni aniqlash (RT-PZR). Natijalar epidemik xavfni oldindan baholaydi. {SAN, HOU}
+Insektitsidlarga chidamlilik ham kuzatiladi. Tashuvchilar va kasallik holatlari ma'lumotlari birlashtirilib, xarita va bashorat tuziladi. {SAN, WWN}
+## Nazorat choralari
+Tashuvchilarga qarshi: urchish joylarini yo'qotish (suv idishlarini bo'shatish), lichinkalarga qarshi preparatlar, insektitsid purkash, chivin to'rlari, repellentlar, kana tekshiruvi, biologik usullar (Wolbachia, baliq), genetik usullar. Usullar birgalikda ishlatiladi. {SAN, WWN}
+Aholini ma'lumot bilan ta'minlash va hamkorlik muhim. Emlash tashuvchilarga qarshi kurash bilan birga olib boriladi. Insektitsidlar xavfsiz va nazorat ostida qo'llanadi. {SAN, POL}
+## Shaxsiy himoya
+Shaxsiy himoya: uzun yengli kiyim, repellent (DEET, ikaridin), chivin to'rlari, derazaga to'r, kana chaqishdan keyin tekshirish va olib tashlash. Kunduzgi (Aedes) va kechki (Culex) faol davrlarga mos choralar. {SAN, WWN}
+Kana chaqsa, kanani qisqich bilan terisiga yaqin ushlab, tortib olinadi, joy dezinfeksiya qilinadi. Chaqishdan keyin belgilar kuzatiladi. {SAN, WCHF}
+## Laboratoriyada tashuvchilar bilan ishlash
+Artropodlarni laboratoriyada ko'paytirish va zararlash maxsus insektariyda, qochishning oldini oluvchi to'siqlar bilan (ACL darajalari) o'tkaziladi. Ish xavfsizlik darajasi virusga mos bo'ladi. Jarohat va chaqish xavfi nazorat qilinadi. {WBM, SP1}
+Artropodlar chiqindisi va jasadlari avtoklavlanadi. Xodimlar maxsus o'qitilgan, kerak bo'lsa emlangan (sariq isitma, yapon ensefaliti). {WBM, SP2}
+## Xulosa
+Arbovirus infeksiyalarining asosiy tashuvchilari Aedes va Culex chivinlari, Ixodes va Hyalomma kanalari, qum chivinlari va mayda pashshalar; ular virusni ichida ko'paytirib, so'lak orqali yuqtiradi. Tashuvchilarning ekologiyasi, kompetentligi va iqlimga bog'liqligini bilish kuzatuv, nazorat va shaxsiy himoya choralarini to'g'ri tanlashga imkon beradi. {WWN, WCHF, SAN}
+
+@99 Test to'plamlari sifatining asosiy tamoyillari.
+## Kirish
+Diagnostik test to'plamlari laboratoriyada kasalliklarni aniqlash uchun ishlatiladigan reagentlar, nazorat materiallari va ko'rsatmalar majmuasi. Ularning sifati natijaning ishonchliligini, bemor xavfsizligini va epidemik nazorat samaradorligini belgilaydi. Sifat ishlab chiqarish, validatsiya, saqlash va qo'llash bosqichlarida ta'minlanadi. {HOU, LQ}
+Ushbu mavzuda sifatning asosiy tamoyillari: o'ziga xoslik, sezgirlik, takrorlanuvchanlik, barqarorlik, ishlab chiqarish, validatsiya, ro'yxatdan o'tkazish, partiyalar nazorati, saqlash, laboratoriyada tekshirish, farmakonazorat va hujjatlashtirish ketma-ket ko'rib chiqiladi. {HOU, LQ}
+## Test to'plami tarkibi
+Test to'plami odatda reagentlar (antitelolar, antigenlar, primerlar, probalar, fermentlar, buferlar), nazorat va kalibrovka materiallari, qattiq faza (planshet, tasma), ko'rsatma va qadoqdan iborat. Har bir komponent tegishli sifat talabiga javob beradi. {HOU, ISO15}
+To'plam ishlatish maqsadi (skrining, tashxis, tasdiqlash, monitoring), namuna turi va usulga mos bo'ladi. Ko'rsatmada usul, kutilayotgan natija, cheklovlar va xavfsizlik aytib o'tiladi. {HOU, LQ}
+## Analitik sezgirlik va o'ziga xoslik
+Analitik sezgirlik aniqlash chegarasi (masalan, PZR da nusxa/ml) bilan, analitik o'ziga xoslik o'zaro reaksiya bermaslik va xalaqit beruvchi moddalardan ta'sirlanmaslik bilan baholanadi. Past aniqlash chegarasi erta tashxisga imkon beradi. {HOU, MU}
+Xalaqit beruvchi omillar: gemoliz, lipemiya, bilirubin, geterofil antitelolar, dorilar, boshqa viruslar bilan o'zaro reaksiya. Test to'plamlari ularga chidamli bo'lishi kerak. {HOU, LQ}
+## Diagnostik sezgirlik va o'ziga xoslik
+Diagnostik sezgirlik kasal odamlarni to'g'ri aniqlash ulushi, diagnostik o'ziga xoslik sog'lom odamlarni to'g'ri aniqlash ulushi. Ular klinik namunalarda tasdiqlangan usulga solishtirib baholanadi. Skrining testlari uchun sezgirlik, tasdiqlash uchun o'ziga xoslik muhim. {HOU, MU}
+Musbat va manfiy bashoratli qiymatlar kasallik tarqalishiga bog'liq. Kam tarqalgan kasallikda yuqori o'ziga xoslik ham noto'g'ri musbat natijalar beradi. Natijalar tasdiqlash algoritmi bilan to'ldiriladi. {HOU, LQ}
+## Takrorlanuvchanlik va aniqlik
+Takrorlanuvchanlik (bir seriya ichida) va qayta ishlab chiqarilish (turli seriya, kun, xodim, asbob) variatsiya koeffitsienti bilan baholanadi. Past variatsiya ishonchli natija belgisi. Partiyalararo farq ham kichik bo'lishi kerak. {MU, LQ}
+Miqdoriy testlarda to'g'rilik (haqiqiy qiymatga yaqinlik), chiziqlilik va o'lchash diapazoni baholanadi. Noaniqlik hisoblanadi. Natijalar standart (xalqaro birliklar, masalan IU/ml) bilan bog'lanadi. {MU, HOU}
+## Barqarorlik va yaroqlilik muddati
+Reagent barqarorligi saqlash sharoitida (harorat, yorug'lik) va ishlatish vaqtida (ochilgandan keyin) tekshiriladi. Yaroqlilik muddati tezlashtirilgan va real vaqt sinovlari bilan belgilanadi. Muddat o'tgan to'plam ishlatilmaydi. {LQ, ISO15}
+Yetkazib berish va saqlashda sovuq zanjirga rioya qilinadi. Muzlatib qotirish yoki qizdirish sifatni buzishi mumkin. Datchik yozuvlari harorat nazoratini tasdiqlaydi. {LQ, HOU}
+## Ishlab chiqarish sifati
+Ishlab chiqarish sifat tizimi (ISO 13485 kabi) talablariga mos: toza xonalar, xomashyo nazorati, jarayon nazorati, partiyalar izlanuvchanligi, hujjatlar, xodimlar malakasi. Har bir partiya chiqishdan oldin sifat nazoratidan o'tadi. {ISO15, LQ}
+Standart ishlash tartiblari bajarilishi, o'zgarishlar nazorati, nomuvofiqliklarni boshqarish ta'minlanadi. Ishlab chiqaruvchi texnik hujjatlar va xavfsizlik ma'lumotlarini taqdim etadi. {ISO15, LQ}
+## Validatsiya va klinik baholash
+Yangi test to'plami analitik va klinik validatsiyadan o'tadi: yetarli sonli musbat va manfiy namunalar, turli genotiplar va populyatsiyalar, tasdiqlangan referens usul bilan solishtirish. Natijalar sezgirlik, o'ziga xoslik va ishonch oralig'i bilan beriladi. {HOU, LQ}
+Yangi tarqalayotgan viruslar uchun tezkor validatsiya zarur, lekin sifat talablari pasaytirilmaydi. Referens panellar (xalqaro standartlar, JSST) baholash uchun qo'llanadi. {HOU, WSEQ}
+## Ro'yxatdan o'tkazish
+Tibbiy diagnostik to'plamlar milliy organ tomonidan ro'yxatdan o'tadi (sertifikatlanadi) va xavfsizlik hamda samaradorlik talablariga mos bo'lishi kerak. Ro'yxatga olingan to'plamlar belgi (masalan, CE yoki milliy) bilan belgilanadi. Xalqaro tashkilotlar oldindan malakalash dasturlari ham bor. {FDA, ISO15}
+Ro'yxatdan o'tmagan to'plamlar faqat tadqiqot uchun ishlatiladi. Laboratoriya to'plam hujjatlarini tekshiradi va saqlaydi. {FDA, LQ}
+## Partiyalar nazorati
+Laboratoriya yangi partiya kelganda uni ishlatishdan oldin tekshiradi: ko'rinish, butunlik, muddat, sertifikat, nazorat namunalari bilan (musbat, manfiy, chegara) sinov va oldingi partiya bilan taqqoslash. Muvofiq bo'lsa, ishga qo'yiladi. {LQ, HOU}
+Partiya raqamlari yozib boriladi, nazorat diagrammalari yangilanadi. Partiya o'zgarganda siljish aniqlanishi mumkin. Nomuvofiq partiya ishlatilmaydi va ishlab chiqaruvchiga xabar qilinadi. {LQ, ISO15}
+## Saqlash va ishlatish
+Test to'plamlari ko'rsatma bo'yicha saqlanadi, saqlash joyi harorati nazorat qilinadi (sovutgich, muzlatgich), reagentlar ishlatishdan oldin xona haroratiga keltiriladi. Aralashtirish, pipetkalash, inkubatsiya vaqti va harorati qat'iy saqlanadi. {LQ, HOU}
+Boshqa partiyalar komponentlarini aralashtirish yoki ko'rsatmadan chetga chiqish natijani buzadi. Reagentlar kontaminatsiyasidan saqlanadi. Xodimlar test bilan ishlashga o'qitiladi. {LQ, ISO15}
+## Ichki nazorat va kalibrovka
+Har bir seriyada nazorat (musbat, manfiy, chegara) ishlatiladi, kalibratorlar kerak bo'lsa yangilanadi. Nazorat natijalari diagrammada kuzatiladi. Chetga chiqish natijalarni berishni to'xtatadi. Test to'plami ichki nazoratlari ham baholanadi. {LQ, ISO15}
+Tashqi sifat baholash dasturlarida qatnashish to'plam ishlashini boshqa laboratoriyalar bilan solishtiradi. Qoniqarsiz natija sababi tahlil qilinadi, ehtimol partiya yoki to'plam nuqsoni. {LQ, ISO15}
+## Farmakonazorat va shikoyatlar
+Test to'plamlari ishlatilganda kutilmagan natijalar, noto'g'ri musbat yoki manfiy ko'payishi ishlab chiqaruvchi va nazorat organiga xabar qilinadi. Shikoyatlar tekshiriladi, partiya chaqirib olinishi mumkin. Laboratoriya voqea yozuvlarini saqlaydi. {FDA, LQ}
+Xavfsizlik ogohlantirishlariga munosabat bildiriladi. Axborot ishlab chiqaruvchilar bilan almashiladi. Bu bemor xavfsizligini oshiradi. {LQ, ISO15}
+## Hujjatlashtirish
+Sifat bo'yicha hujjatlar: sertifikatlar, ko'rsatmalar, xavfsizlik varaqalari, partiya yozuvlari, nazorat natijalari, validatsiya hisobotlari, shikoyatlar. Hujjatlar tekshiruv va akkreditatsiya uchun saqlanadi. Elektron tizimda ham yuritilishi mumkin. {LQ, ISO15}
+Test to'plami ro'yxati va qo'llanilgan versiyalar nazorat qilinadi. O'zgarishlar (yangi versiya) baholanadi. Natija hisobotida usul va to'plam ma'lumoti saqlanadi. {LQ, ISO15}
+## Biologik xavfsizlik
+Test to'plami nazorat materiallari (inson zardobi, inaktivlangan virus) yuqumli bo'lishi mumkin, shu sababli ehtiyot choralari qo'llanadi. Reagentlar xavfsizlik varaqasida ko'rsatilgan tartibda ishlanadi (natriy azid, kislotalar). {WBM, SP2}
+Ishlatilgan to'plamlar va chiqindi dezinfeksiya qilinadi yoki avtoklavlanadi. Xodimlar himoya vositalarini kiyadi. {WBM, SP1}
+## Xulosa
+Test to'plamlari sifatining asosiy tamoyillari: yuqori analitik va diagnostik sezgirlik va o'ziga xoslik, takrorlanuvchanlik, barqarorlik, sifatli ishlab chiqarish, validatsiya, ro'yxatdan o'tish, partiyalarni kirish nazorati, to'g'ri saqlash va ichki nazorat bilan ta'minlanadi. Farmakonazorat va hujjatlashtirish tizimni to'ldiradi va tashxis natijalariga ishonchni kafolatlaydi. {HOU, LQ, ISO15}
+
+@100 Virusli infeksiyalarni tashxislashning asosiy usullari.
+## Kirish
+Virusli infeksiyalarni tashxislash klinik, epidemiologik va laborator ma'lumotlarning kombinatsiyasiga asoslanadi. Laborator tashxis virusni, uning komponentlarini yoki xo'jayin javobini aniqlaydi. To'g'ri usul tanlash davolash, profilaktika va epidemik nazorat uchun zarur. {HOU, M}
+Ushbu mavzuda tashxis bosqichlari, namuna olish, bevosita ko'rish, antigen aniqlash, nuklein kislota usullari, virus ajratish, serologiya, tezkor testlar, sekvenslash, usul tanlash, natijani talqin qilish, sifat va xavfsizlik ketma-ket ko'rib chiqiladi. {HOU, M}
+## Klinik va epidemiologik tashxis
+Tashxis bemorni so'roq qilish va ko'rik bilan boshlanadi: simptomlar, kasallik davri, kontaktlar, sayohat, emlash tarixi, mavsum. Ko'p viruslar xarakterli klinik belgilar beradi (qizamiqda toshma, parotitda quloq oldi bezlari shishi), lekin ko'pchilik infeksiyalar o'xshash belgilar beradi. {M, SAN}
+Epidemik vaziyat (chiqish, hududiy aylanish) tashxisga ishonchni oshiradi. Laborator tasdiq shubhali, og'ir, epidemik va maxsus (homilador, immuniteti susaygan) holatlarda zarur. {SAN, HOU}
+## Namuna olish va yuborish
+Namuna turi infeksiyaga mos: nafas yo'llari surtmasi, najas, qon va zardob, orqa miya suyuqligi, siydik, pufakcha suyuqligi, to'qima. Kasallikning erta davrida olinadi (virus ajralishi ko'p). Juft zardob antitelo dinamikasini ko'rsatadi. {HOU, LQ}
+Namuna etiketlanadi, transport muhitida sovuq zanjirda tez yuboriladi, RNK viruslari uchun ayniqsa. Notog'ri olish va saqlash noto'g'ri manfiy natija sababi. Klinik ma'lumotlar yuboriladi. {HOU, WBM}
+## Bevosita ko'rish usullari
+Elektron mikroskopiya virus zarrachalarini ko'radi (rotavirus, gerpes, poks). Yorug'lik mikroskopiyasi hujayra o'zgarishlarini (inklyuziyalar, ko'p yadroli hujayralar, Negri tanachalari) ko'rsatadi. Sitologik va gistologik usullar tez, lekin sezgirligi cheklangan. {M, Z}
+Hozir bu usullar kamroq, asosan maxsus holatlar va tadqiqot uchun. Immunogistokimyo va in situ gibridizatsiya o'ziga xoslikni oshiradi. {HOU, Z}
+## Antigenni aniqlash
+Antigen aniqlash usullari: immunofluoressensiya (hujayralarda), immunoferment tahlil (IFT) va tezkor immunoxromatografik testlar (zardob, najas, surtma). Ular gripp, RSV, rotavirus, adenovirus, OIV p24, gepatit B HBsAg, denge NS1 va boshqalar uchun. Natija soatlarda yoki daqiqalarda. {HOU, WHBV}
+Sezgirlik PZR dan past, lekin tezkorlik va qulaylik afzalligi. Musbat natija odatda tasdiqlovchi, manfiy natija infeksiyani istisno qilmaydi. {HOU, LQ}
+## Nuklein kislota usullari
+PZR (RT-PZR, real vaqtli PZR) virus DNK yoki RNK ni juda sezgir va o'ziga xos aniqlaydi, miqdorini (virus yuklamasi) o'lchaydi. Bu zamonaviy tashxisning asosiy usuli: gripp, SARS-CoV-2, OIV, gepatit B va C, gerpes, sitomegalovirus, enteroviruslar va boshqalar. {HOU, WSEQ}
+Multipleks panellar bir namunada ko'p virusni aniqlaydi. Izotermik usullar (LAMP) oddiy sharoitda qo'llanadi. Ingibitorlar, kontaminatsiya va primer o'zgarishi nazorat qilinadi. {HOU, MU}
+## Virus ajratish
+Virus hujayra kulturasi, tovuq embrioni yoki hayvonlarda ajratiladi va sitopatik ta'sir, gemadsorbsiya, immunofluoressensiya yoki PZR bilan aniqlanadi. Virus tirik ekanligini ko'rsatadi, antiviral sezgirlikni o'rganishga imkon beradi. {Z, M}
+Usul sekin, qimmat va yuqori xavfsizlik darajasini talab qiladi, shu sababli rutin tashxisda kam, lekin yangi viruslar, referens ishlar va vaksina uchun zarur. {Z, WBM}
+## Serologik usullar
+Serologiya virusga qarshi antitelolarni aniqlaydi: IgM yangi infeksiyani, IgG o'tgan infeksiyani yoki immunitetni bildiradi. Usullar: IFT, xemilyuminessensiya, neytralizatsiya, gemagglyutinatsiyani to'sish, komplementni bog'lash, immunobloting. {HOU, SCH}
+Juft zardoblarda titr to'rt barobar oshishi tashxisni tasdiqlaydi. IgG avidligi infeksiya muddatini baholaydi. Immuniteti susaygan odamlarda va chaqaloqlarda (onadan antitelolar) talqin qiyin. {HOU, SCH}
+## Tezkor va nuqtaviy testlar
+Tezkor testlar bemor yonida (point-of-care) natijani 10–30 daqiqada beradi: gripp, RSV, SARS-CoV-2, OIV, gepatit B va C, denge. Oddiy, qulay, lekin sezgirligi laboratoriya usullaridan past. Natija tasdiqlash va klinik baholash bilan birga. {HOU, LQ}
+Molekulyar nuqtaviy tizimlar (kartridj PZR) tezkor va sezgir variant. Ular sifat nazorati va xodim o'qitilishini talab qiladi. Natija elektron tizimga uzatiladi. {HOU, MU}
+## Sekvenslash va genotiplash
+Sekvenslash virus genotipi, mutatsiyalari va dori chidamliligini aniqlaydi, epidemik kuzatuvda ishlatiladi. Sanger va keyingi avlod sekvenslash usullari bor. Metagenomik yondashuv noma'lum viruslarni topadi. {WSEQ, HIVB}
+Genotiplash davolash tanlovi (gepatit C, OIV) va epidemiologiya (gripp, poliovirus) uchun. Usul rutin tashxis emas, balki chuqur tahlil. {WSEQ, HOU}
+## Usul tanlash
+Usul kasallik bosqichiga bog'liq: erta bosqichda virus, antigen yoki nuklein kislota, kech bosqichda antitelolar. Shoshilinch holatlarda tezkor testlar va PZR. Murakkab holatlarda usullar kombinatsiyasi. Laboratoriya imkoniyatlari ham hisobga olinadi. {HOU, M}
+Algoritmlar mavjud: skrining (IFT), tasdiq (PZR, immunobloting), monitoring (virus yuklamasi). OIV, gepatit B va C da standart algoritmlar qo'llanadi. {HIVB, WHBV}
+## Natijalarni talqin qilish
+Musbat natija virus yoki javob mavjudligini bildiradi, lekin faol kasallikni emas (masalan, o'tgan infeksiya yoki tashuvchilik). Manfiy natija infeksiyani istisno qilmaydi (erta bosqich, noto'g'ri namuna). Natija klinik va epidemiologik ma'lumotlar bilan talqin qilinadi. {HOU, LQ}
+Noto'g'ri musbat va manfiy natijalar sabablari: o'zaro reaksiya, kontaminatsiya, ingibitorlar, oyna davri, test nuqsoni. Shubhali natijalar takrorlanadi yoki tasdiqlanadi. {HOU, MU}
+## Sifat nazorati
+Laboratoriya ichki nazorat (musbat, manfiy, ichki), reagent nazorati, kalibrovka, xodim malakasi, tashqi sifat baholash va hujjatlashtirishni qo'llaydi. Sifat tizimi ISO 15189 ga mos. Natija vaqtida, to'g'ri va maxfiy beriladi. {LQ, ISO15}
+Namunalar kuzatish zanjirida, yo'qolgan yoki shikastlangan namuna qayd etiladi. Natijalar to'g'ri talqin uchun ma'lumot bilan (aniqlash chegarasi, cheklovlar) beriladi. {LQ, HOU}
+## Epidemiologik ahamiyat
+Tashxis natijalari kuzatuv tizimiga xabar qilinadi (qizamiq, poliomielit, gripp, OIV va boshqalar). Laborator tasdiq holatlarni ro'yxatga olish, chiqishlarni aniqlash va aralashuv choralari uchun muhim. Kasallik tarqalishi monitoringi laborator ma'lumotlarga asoslanadi. {SAN, WFLU}
+Xalqaro hamkorlik (referens laboratoriyalar, JSST tarmoqlari) yangi va xavfli patogenlarni tez aniqlashga yordam beradi. {WSEQ, SAN}
+## Biologik xavfsizlik
+Barcha namunalar potensial yuqumli: universal ehtiyot choralari, biologik xavfsizlik shkafi, himoya vositalari, dezinfeksiya va chiqindi nazorati. Virus ajratish va xavfli viruslar bilan ishlash yuqori xavfsizlik darajasini talab qiladi. {WBM, SP1}
+Xodimlar emlanadi va o'qitiladi, avariya choralari mavjud. Namunalar yuborishda tashish qoidalari saqlanadi. {WBM, SP2}
+## Xulosa
+Virusli infeksiyalarni tashxislashning asosiy usullari: klinik-epidemiologik baholash, bevosita ko'rish, antigenni aniqlash, nuklein kislota usullari (PZR), virus ajratish, serologiya, tezkor testlar va sekvenslash. Usul kasallik bosqichi va imkoniyatga qarab tanlanadi, natija sifat nazorati bilan tasdiqlanadi va klinika bilan talqin qilinadi. {HOU, WSEQ, LQ}
