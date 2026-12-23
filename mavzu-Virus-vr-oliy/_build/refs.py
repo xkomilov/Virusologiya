@@ -51,3 +51,7 @@ REFS.update({
 REFS.update({
  'WEBO': "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
 })
+REFS.update({
+ 'WHBV': "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+ 'HTLV': "World Health Organization. Human T-lymphotropic virus type 1: technical report. Geneva: WHO, 2021. https://www.who.int/publications/i/item/9789240020221",
+})

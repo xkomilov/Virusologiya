@@ -16,3 +16,11 @@
 - 026: OIV PEP 24/72 soat va 28 kun WHO 2024 yangiligidan tasdiqlangan; aniq sxema va dozalar kiritilmagan. 4-sonli 2008-yil buyruq faqat ijro rejasi sifatida ko'rilgan, buyruq matni o'zi kutubxonada topilmadi.
 - 031: Qrim-Kongo isitmasida o'lim ko'rsatkichi va ribavirin haqidagi fikr umumiy ma'lumot, milliy protokol bilan solishtirilmagan.
 - 034: chechak bo'yicha ma'lumotlar 2774 darslik 154–155 betlari va umumiy bilimga tayanadi.
+
+## 036–060
+- WHO ma'lumot varaqalari (WEBO — Ebola; WHBV — gepatit B) sahifalari ochib o'qilmagan, umumiy ma'lumotga tayanilgan, sana ko'rsatilmagan. HTLV ma'lumotnomasi (WHO, 2021, ISBN 978-92-4-002022-1) mavjudligi veb-qidiruv bilan tasdiqlangan, ichki matni to'liq o'qilmagan.
+- 046 (xantaviruslar): maxsus havola o'rniga darslik (M, 165–167-betlar) ishlatilgan; Koreya/Xitoy vaksinalari haqidagi gap umumiy ma'lumot.
+- 047, 058: vaksina sxemalari (0-1-6 oy, 24 soat ichida birinchi doza va immunoglobulin) umumiy qabul qilingan sxema; milliy emlash taqvimi bilan solishtirilmagan.
+- 039 (parranda grippi): davolash va tezkor test sezgirligi bo'yicha gaplar WHO gripp qo'llanmasi (WFLU) bilan aniq solishtirilmagan.
+- 040 (immunoblot): OIV immunoblot band mezonlari ishlab chiqaruvchiga bog'liq, aniq mezon kiritilmagan.
+- 056, 057: enterovirus tasnifi, HBV genomi tafsilotlari (genotiplar soni A–J, o'qish ramkalari) darslik va umumiy bilimga tayanadi.

@@ -1,0 +1,128 @@
+{
+ "number": 56,
+ "title": "56. Enteroviruslarning turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Enteroviruslar Picornaviridae oilasining Enterovirus avlodiga kiradigan, kichik, qobiqsiz, musbat bir zanjirli RNK saqlovchi viruslardir. Ular ichakda ko'payadi va ko'p hollarda belgisiz yoki yengil kechadi, lekin ayrim turlari asab tizimi, yurak va teri kasalliklarini keltirib chiqaradi. [1, 2]",
+    "Ushbu mavzuda enteroviruslarning umumiy xususiyatlari, tasnifi, poliovirus, Koksaki A va B, ECHO viruslari, yangi enteroviruslar, rinoviruslar, epidemiologiya, laborator tashxis, davolash va profilaktika bo'yicha ma'lumotlar ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Umumiy xususiyatlar",
+   "content": [
+    "Virion diametri 22–30 nm, kubsimon simmetriyali, lipid qobiqsiz. Genom bir zanjirli musbat RNK, VPg oqsiliga bog'langan va nukleokapsiddan ajratilgan holda ham yuqumlilikni saqlaydi. Ko'payish sitoplazmada kechadi va hujayra lizisi bilan tugaydi. [1, 2]",
+    "Barcha enteroviruslar kislotaga, ya'ni pH 3,0 gacha, efirga va safro tuzlariga chidamli, shuning uchun oshqozondan o'tib, ichakda ko'payadi. Ular tashqi muhitda, suv va oziq-ovqatda uzoq saqlanadi. Qaynatish, ultrabinafsha va xlor ularni faolsizlantiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tasnifi",
+   "content": [
+    "Hozirgi taksonomiyada odam enteroviruslari to'rt tur: Enterovirus A, B, C, D, shuningdek Rhinovirus A, B, C. Ilgari serologik asosda poliovirus, Koksaki A, Koksaki B va ECHO viruslariga bo'lingan. Bu klinik tasnif hali ham amaliyotda ishlatiladi. [1, 2]",
+    "Raqamli nomlash yangi viruslar, masalan enterovirus 68 va 71, uchun ishlatiladi. Genomning VP1 qismi bo'yicha genotip aniqlanadi. Sekvenirlash an'anaviy serotiplashni almashtirmoqda, chunki neytrallash reaksiyasi qiyin va sekin. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Poliovirus",
+   "content": [
+    "Poliovirus uch serotipi bor, retseptori CD155. U ichakda ko'payib, kamdan-kam hollarda qonga va asab tizimiga o'tadi, orqa miya old shoxi neyronlarini zararlab sust falaj chaqiradi. Zararlanganlarning ko'pi belgisiz yoki yengil kasal bo'ladi. [1, 2]",
+    "Emlash tufayli poliomielit deyarli yo'q qilingan, lekin ayrim mamlakatlarda yovvoyi virus saqlanadi. Tirik vaksina virusi kamdan-kam hollarda qaytib virulent bo'lib, aylanuvchi vaksinadan kelib chiqqan virusga aylanishi mumkin. Shuning uchun faol kuzatuv zarur. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Koksaki A viruslari",
+   "content": [
+    "Koksaki A guruhi 24 serotipdan iborat, yangi tug'ilgan sichqonlarda yoyilgan miozit va falaj chaqiradi. Odamda gerpangina, qo'l-oyoq-og'iz kasalligi, o'tkir gemorragik konyunktivit va aseptik meningit keltirib chiqaradi. Bolalarda ko'p uchraydi. [1, 3]",
+    "Gerpangina isitma, tomoqda pufakchalar bilan, qo'l-oyoq-og'iz kasalligi esa kaft, tovon va og'iz shilliq qavatida toshma bilan kechadi. Odatda 7–10 kunda tuzaladi. Koksaki A16 va enterovirus 71 bu kasallikning asosiy sabablari. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Koksaki B viruslari",
+   "content": [
+    "Koksaki B guruhi oltita serotipdan iborat, yangi tug'ilgan sichqonlarda spastik falaj va yog'li to'qima, miokard va miya zararlanishini chaqiradi. Odamda aseptik meningit, miokardit, perikardit, plevrodiniya (Bornxolm kasalligi) va yangi tug'ilganlarda og'ir tarqalgan infeksiya keltiradi. [1, 3]",
+    "Miokardit yosh odamlarda to'satdan yurak yetishmovchiligi sababi bo'lishi mumkin. Koksaki B viruslari qandli diabet va dilatatsion kardiomiopatiya bilan ham bog'liqligi o'rganilmoqda. Tashxis uchun qon, halqum surtmasi va axlat polimeraza zanjir reaksiyasi bilan tekshiriladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "ECHO viruslari",
+   "content": [
+    "ECHO viruslari, ya'ni enteric cytopathogenic human orphan, 34 serotipdan iborat, boshlanishida «yetim» deb nomlangan, chunki hech qaysi kasallik bilan bog'lanmagan. Hozir ular aseptik meningit, toshmali isitma, diareya va nafas yo'llari infeksiyasi bilan bog'liq. [1, 3]",
+    "Eng ko'p uchraydigan sabab ECHO 30 va ECHO 6, 9, 11 serotiplari. Ular yoz-kuz oylarida epidemik chiqishlar beradi. Yangi tug'ilgan chaqaloqlarda sepsisga o'xshash og'ir kasallik, jigar zararlanishi va ensefalit chaqirishi mumkin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Enterovirus 71 va 68",
+   "content": [
+    "Enterovirus 71 bolalarda qo'l-oyoq-og'iz kasalligi, ensefalit va o'pka shishi chaqiradi, Osiyo-Tinch okeani mintaqasida katta epidemiyalar bergan. Neyrotrop ta'siri bilan boshqa enteroviruslardan farq qiladi. Emlash vositalari ayrim mamlakatlarda mavjud. [1, 2]",
+    "Enterovirus D68 nafas yo'llari infeksiyasi va sust miyelitga o'xshash falaj bilan bog'liq. Bu virus kislotaga sezgir, rinovirusga o'xshash. Uni aniqlash uchun polimeraza zanjir reaksiyasi va sekvenirlash ishlatiladi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Rinoviruslar",
+   "content": [
+    "Rinoviruslar enteroviruslar bilan genetik bog'liq, lekin kislotaga sezgir va 33°C da yaxshi ko'payadi. Ular shamollash va yuqori nafas yo'llari infeksiyasini chaqiradi. Yuzdan ortiq serotipi bor, shu sababli immunitet qisqa. [1, 2]",
+    "Rinoviruslar astma va surunkali o'pka kasalligi xurujini chaqirishi mumkin. Ular kontakt va aerozol orqali tarqaladi. Tashxis polimeraza zanjir reaksiyasi yoki antigen testi bilan, lekin ko'pincha klinik. Davolash simptomatik. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Epidemiologiya",
+   "content": [
+    "Enteroviruslar yer yuzida keng tarqalgan, mo''tadil iqlimda yoz-kuz, issiq iqlimda yil bo'yi uchraydi. Manba odam, asosan bolalar, yuqish fekal-oral va havo-tomchi. Ko'pchilik infeksiya belgisiz bo'lib, virus haftalar davomida axlat bilan ajraladi. [1, 3]",
+    "Bolalar muassasalari, suv havzalari va gigiena past joylarda epidemik chiqishlar kuzatiladi. Sanitar nazorat axlat va chiqindi suvda virus aylanishini ko'rsatadi. Kasalxonada ichki tarqalish yangi tug'ilganlar bo'limida xavfli. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Patogenez",
+   "content": [
+    "Virus og'iz orqali kirib, halqum va ichak limfa to'qimasida ko'payadi, so'ng qonga o'tadi va nishon a'zolarga, ya'ni asab tizimi, yurak, teri va shilliq qavatga yetadi. To'qima tropizmi virus retseptoriga bog'liq. Antitelo javobi himoya beradi. [1, 3]",
+    "Yangi tug'ilgan va immuniteti past bolalarda virus ko'p a'zolarga tarqalib, og'ir kasallik keltiradi. Agammaglobulinemiyada surunkali enterovirus ensefaliti uchraydi. Shikastlanish virusning to'g'ridan-to'g'ri ta'siri va immun reaksiya bilan bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Klinik sindromlar",
+   "content": [
+    "Enterovirus infeksiyalari belgisiz, yengil isitma, nafas yo'llari kasalligi, gerpangina, qo'l-oyoq-og'iz kasalligi, aseptik meningit, ensefalit, miokardit, plevrodiniya, konyunktivit va sust falaj ko'rinishida kechadi. Bir virus turli sindromni, bir sindrom turli virusni chaqirishi mumkin. [1, 3]",
+    "Aseptik meningitda orqa miya suyuqligida limfotsitar pleotsitoz va normal glyukoza bo'ladi. Odatda ijobiy kechadi. Enterovirus aniqlash bemorni noo'rin antibiotik bilan davolashdan saqlaydi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Namuna kasallik shakliga bog'liq: axlat, rektal yoki halqum surtmasi, orqa miya suyuqligi, qon, konyunktiva yuvindisi, to'qima. Virusni hujayra kulturasida ajratish mumkin, lekin sekin va ayrim turlarga sezgir emas. [1, 7]",
+    "Eng sezgir va tezkor usul teskari transkripsiya polimeraza zanjir reaksiyasi: enteroviruslarning umumiy qismini aniqlaydi. Sekvenirlash genotipni belgilaydi. Serologiya juft zardobda neytrallash bilan, ko'p turlari uchun qiyin va kam ishlatiladi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "Enteroviruslarning ko'pchiligida etiotrop davo yo'q. Davolash qo'llab-quvvatlovchi: suyuqlik, og'riq qoldiruvchilar, og'ir hollarda intensiv terapiya. Yangi tug'ilganlarda va immun tanqisligida immunoglobulin ishlatiladi. Pleconaril va boshqa kapsid ingibitorlari sinovda. [1, 9]",
+    "Miokardit va ensefalit bemorlari kardiolog va nevrolog nazoratida. Aseptik meningit kasalxona sharoitida kuzatiladi. Antibiotiklar virusga ta'sir qilmaydi. Davolash muddati va ko'rsatmalar klinik holatga bog'liq. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Poliomielit uchun emlash mavjud, boshqa enteroviruslarga qarshi vaksina yo'q (enterovirus 71 uchun ayrim mamlakatlarda bor). Asosiy chora gigiyena, xavfsiz suv va oziq, qo'l yuvish, kasal bolalarni ajratish. [1, 5]",
+    "Efirga chidamli viruslar uchun xlorli dezinfektantlar ishlatiladi. Tarqalish bolalar muassasalarida kuzatiladi. Chiqindi suvni tekshirish poliovirus va boshqa enteroviruslarning aylanishini nazorat qiladi. [5, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Enteroviruslar poliovirus, Koksaki A va B, ECHO viruslari va yangi raqamli enteroviruslardan iborat. Ular kislotaga chidamli, ichakda ko'payadi va ko'p hollarda yengil kechsa-da, meningit, miokardit va falaj kabi og'ir shakllar beradi. Tashxis molekulyar usulga, profilaktika gigiyena va poliomielit emlashiga asoslanadi. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016."
+ ]
+}
