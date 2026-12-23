@@ -1,0 +1,181 @@
+{
+ "number": 143,
+ "title": "143. Ovqatdan zaharlanish va kasalxona ichidagi infeksiya qo'zg'atuvchilarining xossalari, infeksiya manbai, tarqalish yo'llari, kasalliklari, diagnostikasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ovqatdan zaharlanish va kasalxona ichidagi infeksiyalar (KII) turli bakteriyalar chaqiradigan keng guruh kasalliklar. Ovqat orqali zaharlanish toksin yoki bakteriyaning o'zi bilan, kasalxona infeksiyalari esa tibbiy muolajalar bilan bog'liq. Asosiy qo'zg'atuvchilar stafilokokklar, klostridiyalar, bacillus, salmonella, psevdomonad, klebsiella, enterobakter, asinetobakter va boshqalar. [1, 2]",
+    "Ushbu mavzuda ovqatdan zaharlanish va kasalxona infeksiyasi qo'zg'atuvchilarining xossalari, infeksiya manbai, tarqalish yo'llari, kasalliklari va diagnostikasi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ovqatdan zaharlanish tasnifi",
+   "content": [
+    "Ovqatdan zaharlanish (ovqat toksikoinfeksiyalari) uch guruhga bo'linadi: toksinli (stafilokokk enterotoksini, botulotoksin), infeksion-toksik (S. aureus, B. cereus, C. perfringens, salmonella, Vibrio parahaemolyticus), infeksion (salmonellyoz, kampilobakterioz, listerioz). Ularda qo'zg'atuvchi yoki toksin ovqat bilan kiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Stafilokokk enterotoksini",
+   "content": [
+    "S. aureus ovqatda (sut, go'sht, qaymoqli shirinlik, salat) ko'payib, issiqlikka chidamli enterotoksin (A-E, ...) hosil qiladi. Qaynatish toksinni yo'qotmaydi. Inkubatsiya 1-6 soat: qusish, qorin og'rig'i, diareya, isitmasiz. 1-2 kunda o'tadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bacillus cereus",
+   "content": [
+    "B. cereus sporali, grammusbat tayoqcha, ikki sindrom chaqiradi: qusuvchi (emetik, issiqlikka chidamli sereulid toksin, guruch va makaron, 1-5 soat) va diareyali (enterotoksin, go'sht va sabzavot, 8-16 soat). Spora pishirishdan keyin ham tirik qoladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Clostridium perfringens",
+   "content": [
+    "C. perfringens (A tur) enterotoksini bilan pishirilgan go'sht va sho'rvadan zaharlanish: qorin og'rig'i va suvsimon diareya, 8-24 soat inkubatsiya. Spora qizdirishdan qoladi, sovitilganda ko'payadi. Yara infeksiyasida gaz gangrenasi sababchisi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Boshqa ovqat qo'zg'atuvchilari",
+   "content": [
+    "Vibrio parahaemolyticus (dengiz mahsulotlari), Campylobacter jejuni (parranda go'shti), Listeria monocytogenes (sut, pishloq, homilador ayollarda xavfli), Yersinia enterocolitica, Proteus, Klebsiella, E. coli variantlari, norovirus, Salmonella. Ovqatdan zaharlanishda aralash etiologiya ham uchraydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ovqatdan zaharlanish epidemiologiyasi",
+   "content": [
+    "Manba - tashuvchi xodim, hayvon mahsuloti, ifloslangan xom ashyo. Yuqish yo'li ovqat va suv. Omillar: noto'g'ri saqlash (isitish va sovitish xatolari), xomlar bilan pishirilganlarning aralashuvi, past gigiyena. Ommaviy chiqishlar jamoa tadbirlaridan keyin ko'p. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ovqatdan zaharlanish tashxisi",
+   "content": [
+    "Klinik va epidemiologik ma'lumot: simptomlar tezligi, ovqat anamnezi, bir ovqat yegan odamlarda bir vaqtda kasallik. Laboratoriya: qusuq, najas, ovqat qoldiqlari, yuvindi suv ekiladi, toksin aniqlanadi (ELISA, PZR), chiqishda ovqat va bemor shtammlari solishtiriladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Kasalxona infeksiyalari (KII) tushunchasi",
+   "content": [
+    "Kasalxona ichidagi (nozokomial) infeksiya - bemor kasalxonaga yotqizilgandan keyin 48 soatdan so'ng yoki chiqarilgandan keyin rivojlangan infeksiya yoki tibbiyot xodimining kasbiy faoliyati davomidagi infeksiya. Bu bemor xavfsizligining asosiy muammosi: o'lim, davo muddati va xarajatni oshiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "KII qo'zg'atuvchilari",
+   "content": [
+    "Asosiy KII qo'zg'atuvchilari: Staphylococcus aureus (MRSA), koagulaza-manfiy stafilokokklar, Enterococcus (VRE), Pseudomonas aeruginosa, Klebsiella pneumoniae, E. coli, Acinetobacter baumannii, Enterobacter, Serratia, Proteus, Candida va boshqalar. Ular ko'p dorili chidamli bo'lishi mumkin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "KII shakllari",
+   "content": [
+    "Eng ko'p uchraydigan KII shakllari: jarrohlik yara infeksiyasi, siydik yo'llari kateter-bog'liq infeksiya (CAUTI), qon oqimi (markaziy venoz kateter) infeksiyasi (CLABSI), ventilyator bilan bog'liq pnevmoniya (VAP), Clostridioides difficile kolit. Ularning ko'pchiligi oldini olish mumkin. [3, 4]"
+   ]
+  },
+  {
+   "heading": "KII manbai",
+   "content": [
+    "Manba - bemor, tibbiyot xodimi (tashuvchi), kasalxona muhiti (suv, havo, sirt, uskuna, dezinfektant), davolash asboblari. Bemorning o'z mikroflorasi (endogen) ham infeksiya beradi. Ayniqsa reanimatsiya va jarrohlik bo'limlarida xavf yuqori. [1, 4]"
+   ]
+  },
+  {
+   "heading": "KII tarqalish yo'llari",
+   "content": [
+    "Asosiy yo'l - kontakt (tibbiyot xodimining qo'li!), shuningdek havo-tomchi, parenteral (in'ektsiya, qon quyish), instrumentlar va yetarli sterilizatsiya qilinmagan asboblar, suv va oziq-ovqat. Qo'l gigienasi eng muhim to'siq. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Xavf omillari",
+   "content": [
+    "Bemorlar yoshi (chaqaloq, keksa), immun tanqislik, jarrohlik, kateter, ventilyator, antibiotiklarni uzoq qo'llash, kasalxonada uzoq yotish, kasalxona gavjumligi, yetarli bo'lmagan dezinfeksiya. Antibiotik chidamliligi KII ni davolashni qiyinlashtiradi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Chidamli mikroblar",
+   "content": [
+    "MRSA (metitsillinga chidamli S. aureus), VRE (vankomitsinga chidamli enterokokk), ESBL ishlab chiqaruvchi enterobakteriyalar, karbapenemazali Klebsiella va Acinetobacter, Pseudomonas aeruginosa MDR. Ular KII ning asosiy muammosi, davo variantlari juda cheklangan. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Kasalxona shtammlari belgilari",
+   "content": [
+    "Kasalxona shtammlari ko'p antibiotikka chidamli, dezinfektantlarga chidamli, biologik plyonka (biofilm) hosil qiladi, atrof-muhitda uzoq yashaydi. Ularni jamoadan ajratilgan shtammlardan farqlash chidamlilik profili va molekulyar tipizatsiya bilan. [1, 6]"
+   ]
+  },
+  {
+   "heading": "KII laboratoriya diagnostikasi",
+   "content": [
+    "Material: qon, siydik, yara ajralmasi, balg'am (traxeya aspirati), kateter uchi, bronx lavaji, atrof-muhit chayqovlari. Ekish, identifikatsiya, antibiogramma, chidamlilik mexanizmlarini aniqlash (ESBL, karbapenemaza, mecA) va chiqishlarda molekulyar tipizatsiya (PFGE, MLST, WGS). [5, 8]"
+   ]
+  },
+  {
+   "heading": "Atrof-muhit nazorati",
+   "content": [
+    "Kasalxona havosi, sirtlar, qo'llar, suv, dezinfektant, instrumentlar mikrobiologik nazorat qilinadi. Natijalar sanitar me'yor bilan solishtiriladi. Chiqishlarda manba aniqlash uchun maxsus nazorat. Rutin chayqovlar tavsiya etilmaydi, faqat ko'rsatma bo'yicha. [4, 9]"
+   ]
+  },
+  {
+   "heading": "KII profilaktikasi",
+   "content": [
+    "Profilaktika: qo'l gigienasi (spirtli antiseptik, 5 lahza), aseptika va antiseptika, asboblar sterilizatsiyasi, izolyatsiya choralari (kontakt, tomchi, havo), kateter va ventilyator parvarishi to'plami (bundle), antibiotiklarni oqilona qo'llash, emlash, xodim salomatligi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Izolyatsiya choralari",
+   "content": [
+    "Standart choralar hamma bemorlarga qo'llanadi. Kontakt izolyatsiyasi (MRSA, VRE, C. difficile, MDR gramm-manfiy): xona, xalat, qo'lqop. Tomchi (meningokokk, gripp) va havo (sil, qizamiq) choralari. Bemorlar alohida xonada yoki kogortada. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va sterilizatsiya",
+   "content": [
+    "Asboblar yuvish, dezinfeksiya, sterilizatsiya (avtoklav) zanjiridan o'tadi. Sirtlar mos dezinfektant bilan (xlor, kvarter ammoniy, spirt). C. difficile sporalari uchun xlorli dezinfektant. Jarayon sifati biologik va kimyoviy indikatorlar bilan nazorat qilinadi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik kuzatuv",
+   "content": [
+    "Kasalxona infeksiyalari faol kuzatiladi: holatlar aniqlanadi, ko'rsatkichlar (1000 bemor-kun) hisoblanadi, chiqishlar tekshiriladi, chidamlilik kuzatiladi. Infeksiya nazorati xizmati (epidemiolog, hamshira, mikrobiolog) tuzilgan. Natijalar bo'limlarga qaytariladi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Chiqishlarni tekshirish",
+   "content": [
+    "Chiqishda holatlar aniqlanib, bemorlar, vaqt, joy tahlil qilinadi, manba qidiriladi, shtammlar molekulyar tipizatsiya (WGS) bilan solishtiriladi, nazorat choralari (izolyatsiya, tozalash, skrining) o'tkaziladi va samaradorlik baholanadi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Davo asoslari",
+   "content": [
+    "KII davosi antibiogramma asosida, kasallik joyiga mos antibiotik, manbani yo'qotish (kateterni olish), ko'p dorili chidamlilikda kombinatsiya yoki yangi dorilar (seftazidim-avibaktam, kolistin, tigetsiklin). Antibiotik boshlang'ich empirik, keyin aniqlashtiriladi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Antibiotik boshqaruvi",
+   "content": [
+    "Antibiotik boshqaruvi (stewardship) dasturi: kerakli dori, doza, yo'l, davomiylik, tor spektrga o'tish, profilaktikani cheklash. Bu chidamlilik va C. difficile xavfini kamaytiradi. Mikrobiolog va infeksionist hamkorligi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Chidamli mikroblar bilan ishlashda BSL-2, shaxsiy himoya vositalari, qo'l gigienasi, chiqindini avtoklavlash. Ovqatdan zaharlanish namunalari (toksin) bilan ehtiyotkorlik. Xodimlar emlanadi va kasbiy ta'sirdan keyin kuzatiladi. [7, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ovqatdan zaharlanish (stafilokokk enterotoksini, B. cereus, C. perfringens, salmonella va boshqalar) ovqat bilan yuqadi. Kasalxona infeksiyalari (MRSA, VRE, ESBL, Pseudomonas, Acinetobacter) tibbiy muolajalar bilan bog'liq, ko'pincha chidamli. Profilaktika: qo'l gigienasi, aseptika, izolyatsiya, dezinfeksiya va antibiotik boshqaruvi. [1, 4, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
