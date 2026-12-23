@@ -1,0 +1,113 @@
+{
+ "number": 73,
+ "title": "73. Birinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Birinchi tip interferonlar, ya'ni interferon-alfa va interferon-beta, virus infeksiyasiga hujayralar tomonidan ishlab chiqariladigan signal oqsillari bo'lib, qo'shni hujayralarni antiviral holatga o'tkazadi. Ular tug'ma immunitetning asosiy vositasi va virusga qarshi birinchi himoya qatlami. [1, 2]",
+    "Ushbu mavzuda interferon hosil bo'lishi, virus nuklein kislotasini tanish, retseptor va JAK-STAT yo'li, interferon bilan rag'batlangan genlar, antiviral fermentlar, immunmodulyator ta'sir, virusning qochishi va tibbiy qo'llanishi ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Interferon turlari",
+   "content": [
+    "Interferonlar uch turga bo'linadi: birinchi tip (alfa, beta va boshqalar), ikkinchi tip (gamma) va uchinchi tip (lambda). Birinchi tip interferonlar deyarli barcha hujayralarda virus ta'sirida sintezlanadi, alfa asosan leykotsitlarda, beta fibroblastlarda. [1, 2]",
+    "Ular bir xil retseptor, IFNAR bilan bog'lanadi. Uchinchi tip lambda interferonlar epiteliy hujayralarida ishlaydi va shilliq qavat himoyasida muhim. Gamma interferon esa immun hujayralar tomonidan ishlab chiqarilib, immunomodulyator xossaga ega. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Hosil bo'lishi",
+   "content": [
+    "Hujayra virus nuklein kislotasini maxsus retseptorlar orqali taniydi: endosomadagi Toll-o'xshash retseptorlar (TLR3, TLR7, TLR9) va sitoplazmadagi RIG-I va MDA5. Ikki zanjirli RNK va 5'-trifosfatli RNK virus infeksiyasi belgisi. DNK ni cGAS-STING tizimi aniqlaydi. [1, 3]",
+    "Retseptorlar signalni IRF3 va IRF7 transkripsiya omillariga uzatadi. Ular yadroga kirib, interferon genlarini faollashtiradi. NF-kB ham yallig'lanish sitokinlari uchun faollashadi. Natijada interferon sintezlanib, hujayradan chiqariladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Retseptor va signal yo'li",
+   "content": [
+    "Chiqarilgan interferon-alfa/beta hujayra yuzasidagi IFNAR1 va IFNAR2 retseptoriga bog'lanadi. Bu JAK1 va TYK2 kinazalarni faollashtiradi. Ular STAT1 va STAT2 oqsillarini fosforlaydi. [1, 3]",
+    "STAT1, STAT2 va IRF9 kompleksi, ya'ni ISGF3, yadroga o'tib, interferon bilan rag'batlangan genlarning promotori, ISRE ga bog'lanadi. Yuzlab gen faollashadi. Bu signal qo'shni hujayralarda ham qayd etiladi va ular antiviral holatga o'tadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Interferon bilan rag'batlangan genlar",
+   "content": [
+    "Interferon yuzlab gen ifodasini oshiradi. Ularning mahsulotlari virus ko'payishining turli bosqichlarini to'sadi. Bu tizim keng spektrli, ya'ni bir nechta viruslarga qarshi ta'sir qiladi. Gen mahsuloti virusga emas, hujayra holatiga ta'sir qiladi. [1, 3]",
+    "Antiviral holat interferon ta'siridan bir necha soat o'tgach shakllanadi va kunlar davom etadi. Hujayra interferon sezgirligi virus ko'payishini cheklaydi, immun javob rivojlanishi uchun vaqt beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antiviral fermentlar",
+   "content": [
+    "Protein kinaza R, ya'ni PKR, ikki zanjirli RNK bilan faollashib, eIF2-alfa ni fosforlaydi va oqsil sintezini to'xtatadi. 2'-5'-oligoadenilat sintetaza oligoadenilatlar hosil qiladi, ular RNaza L ni faollashtirib, virus va hujayra RNKsini parchalaydi. [1, 3]",
+    "Mx oqsillari virus nukleokapsidini bog'lab, uning yadroga yoki qismlarga o'tishini to'sadi, ayniqsa gripp virusiga qarshi. ISG15, IFIT oqsillari, viperin va tetherin ham virus yig'ilishi yoki chiqishini to'sadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Qo'shimcha antiviral ta'sirlar",
+   "content": [
+    "Interferon gistomoslik kompleksi molekulalarining ifodasini oshiradi, bu virus antigenining taqdim etilishini kuchaytiradi. Tabiiy killerlarni faollashtiradi va dendritik hujayralarni yetiltiradi. Shu tariqa adaptiv immun javobni boshlab beradi. [1, 3]",
+    "Interferon apoptozga ham ta'sir qilib, zararlangan hujayralarning yo'q bo'lishini tezlashtirishi mumkin. Bu virus tarqalishini cheklaydi. Ammo uzoq davom etgan yuqori interferon javobi yallig'lanishni kuchaytiradi va to'qima shikastlanishiga olib kelishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virus tomonidan qochish",
+   "content": [
+    "Ko'p viruslar interferon tizimiga qarshi oqsillar sintezlaydi: gripp NS1, koronavirus nsp1 va ORF6, gerpesvirus ICP0, hepatit C NS3/4A, qizamiq V oqsili. Ular signal yo'lini bloklaydi, retseptorlarni parchalaydi yoki STAT oqsillarini faolsizlantiradi. [1, 4]",
+    "Qochish darajasi kasallik og'irligini belgilaydi. Interferon sezgirligi viruslar orasida farq qiladi. Interferon javobi kuchsiz bo'lgan, masalan genetik nuqsonli yoki avtoantitelolar bilan, bemorlar viruslar bilan og'ir kasallanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Interferon tibbiyotda",
+   "content": [
+    "Rekombinant interferon-alfa surunkali gepatit B va C davolashda, peginterferon shaklida, qo'llangan. Hozir gepatit C da to'g'ridan-to'g'ri antiviral dorilar uni deyarli almashtirgan. Interferon beta ko'p skleroz davosida ishlatiladi. [2, 6]",
+    "Interferon nojo'ya ta'sirlari: isitma, holsizlik, depressiya, qon hujayralari kamayishi. Shu sababli davolash nazorat ostida. Interferon induktorlari va yangi interferon lambda ham o'rganilmoqda. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator aniqlash",
+   "content": [
+    "Interferon miqdori hujayra kulturasida virus ko'payishini bostirish orqali yoki immunoferment tahlili bilan aniqlanadi. Interferon bilan rag'batlangan gen ifodasini polimeraza zanjir reaksiyasi bilan o'lchash infeksiyaga javobni ko'rsatadi. [3, 7]",
+    "Interferon faolligi birliklar bilan o'lchanadi: virus ta'siriga 50 foiz himoya beruvchi eng yuqori suyultirish. Preparatlar sifati standart namunalar bilan solishtiriladi. Natija reagent va hujayra turiga bog'liq. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Interferonning tadqiqotdagi ahamiyati",
+   "content": [
+    "Interferonning kashf qilinishi viruslar interferensiyasini o'rganishdan boshlangan: bir virus bilan zararlangan hujayra boshqa virusga chidamli bo'lib qoladi. Bu hodisa virusga qarshi himoyaning molekulyar asosini ochdi. [1, 3]",
+    "Zamonaviy tadqiqotlar interferon javobining tug'ma immunitet va autoimmun kasalliklardagi rolini o'rganadi. Interferopatiyalar, ya'ni interferon tizimining haddan tashqari faolligi bilan bog'liq kasalliklar, alohida guruh. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Interferon va koronavirus infeksiyasi",
+   "content": [
+    "SARS-CoV-2 infeksiyasida interferon javobining kechikishi yoki kuchsizligi og'ir kasallik bilan bog'liq. Ayrim bemorlarda birinchi tip interferonga qarshi avtoantitelolar yoki interferon yo'li genlaridagi nuqsonlar aniqlangan. Bunday bemorlar virusni nazorat qila olmaydi va og'ir zotiljam rivojlanadi. [1, 5]",
+    "Interferon bilan davolash COVID-19 da keng tavsiya etilmagan, chunki samara isbotlanmagan. Shunga qaramay, interferon yo'li o'rganilishi virus-xo'jayin o'zaro ta'sirini tushunish va yangi davolash usullarini topishda muhim. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Interferon va tashxis",
+   "content": [
+    "Interferon tizimi tashxisda ham foydalaniladi: interferon bilan rag'batlangan genlar ifodasi virusli infeksiyani bakterial infeksiyadan ajratishga yordam beradi. Bu usul biomarker sifatida o'rganilmoqda, lekin hali keng qo'llanmaydi. [1, 7]",
+    "Virus infeksiyasida ajralgan interferon miqdori kasallik bosqichi va virus yuklamasi bilan bog'liq. Immun tanqisligi bor bemorlarda interferon javobini o'lchash davolash qarorlariga ko'maklashadi. Laboratoriya sifati va usul standartlashtirilishi kerak. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Birinchi tip interferonlar virus nuklein kislotasini tanigan hujayrada sintezlanib, IFNAR orqali JAK-STAT yo'lini faollashtiradi va antiviral fermentlarni ifodalovchi genlarni yoqadi. Natijada virus oqsil sintezi, RNK va chiqishi to'xtatiladi, immun javob kuchayadi. Viruslar bu tizimdan qochish usullarini rivojlantirgan. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}
