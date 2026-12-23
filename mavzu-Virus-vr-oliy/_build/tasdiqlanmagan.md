@@ -63,3 +63,6 @@
 - 126–130: Zika, elektron mikroskopiya, EBV, virus izolyatsiyasi va immunoglobulinlar bo'yicha raqamlar (belgisiz holatlar ulushi, sezgirlik chegaralari, himoya titrlari, yarim yemirilish davri) darslik va umumiy bilimga tayanadi; sahifalar ochilmagan.
 - 126: Zika jinsiy yo'l bilan yuqishdan keyingi ehtiyot muddatlari va davolash tavsiyalari yangilanib turadi — milliy ko'rsatma bilan solishtirilsin.
 - 128: EBV serologiya talqini va onkologik bog'liqliklar umumiy ma'lumotga asoslanadi.
+- 131–135: RNK viruslari tasnifi, transkripsiya/translyatsiya, oqsil tasnifi, mutatsiya tezliklari, parotit (emlash samaradorligi 88%, asoratlar ulushi) umumiy darslik ma'lumotiga tayanadi; sahifalar ochilmagan, raqamlar taxminiy.
+- 133–134: OIV oqsil funksiyalari va dori chidamliligi mutatsiyalari ro'yxati xotiraga tayanadi — qo'lda tekshirilsin.
+- 135: parotit emlash jadvali va kontaktlarga qo'shimcha doza milliy kalendar bilan solishtirilmagan.

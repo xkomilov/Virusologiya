@@ -1,0 +1,140 @@
+{
+ "number": 132,
+ "title": "132. Transkripsiya va translyatsiya.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Transkripsiya va translyatsiya gen ifodasining ikki asosiy bosqichi: genetik axborot DNK dan RNK ga ko'chiriladi (transkripsiya), so'ng RNK dagi axborot asosida oqsil sintezlanadi (translyatsiya). Bu molekulyar biologiyaning markaziy dogmasi. Viruslar bu jarayonlarni xo'jayin hujayrasi mexanizmi yoki o'z fermentlari bilan amalga oshiradi. [1, 2]",
+    "Ushbu mavzuda markaziy dogma, transkripsiya bosqichlari, eukariot va prokariot farqlari, RNK ishlov berilishi, genetik kod, translyatsiya bosqichlari, tartibga solish, virus transkripsiyasi va translyatsiyasi, ularning dori nishoni sifatidagi ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Markaziy dogma",
+   "content": [
+    "Markaziy dogmaga ko'ra axborot DNK dan RNK ga, RNK dan oqsilga yo'naladi: replikatsiya, transkripsiya, translyatsiya. Viruslar bu qoidaga istisnolar kiritadi: RNK replikatsiyasi (RNK viruslari) va teskari transkripsiya (retroviruslar, gepatit B). [1, 2]",
+    "Gen ifodasi hujayra funksiyasini belgilaydi va uni boshqarish asosiy tartibga solish usuli. Virus infeksiyasi hujayra transkripsiyasi va translyatsiyasini o'z foydasiga o'zgartiradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Transkripsiya: umumiy",
+   "content": [
+    "Transkripsiya DNK matritsasidan komplementar RNK sintezi. Ferment RNK polimeraza DNK zanjirlaridan birini matritsa sifatida ishlatib, ribonukleotidlarni 5'→3' yo'nalishda qo'shadi. Natijada mRNK, tRNK yoki rRNK hosil bo'ladi. [1, 2]",
+    "Jarayon uch bosqichdan iborat: initsiatsiya (promotorga bog'lanish), elongatsiya (zanjir uzayishi), terminatsiya (tugash). Transkripsiya faqat gen sohalarida, ba'zi hollarda tanlab amalga oshadi va transkripsiya omillari bilan boshqariladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Initsiatsiya",
+   "content": [
+    "Prokariotlarda RNK polimeraza sigma omili yordamida promotorni (-10 va -35 bloklar) taniydi. Eukariotlarda RNK polimeraza II umumiy transkripsiya omillari (TFIID, TBP) bilan promotorga (TATA bloki) yig'ilib, initsiatsiya kompleksini hosil qiladi. [1, 2]",
+    "Kuchaytirgichlar (enhancer) va bostiruvchilar transkripsiya tezligini uzoqdan boshqaradi. Initsiatsiya hujayra turi, rivojlanish va signal ta'sirida o'zgaradi. Ko'p viruslar bu omillarni o'z promotorlarida ishlatadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Elongatsiya va terminatsiya",
+   "content": [
+    "Elongatsiya davomida RNK polimeraza DNK bo'ylab harakatlanib, RNK ni uzaytiradi, DNK ikki zanjiri vaqtincha ajraladi. Polimeraza tezligi taxminan 20–80 nukleotid/soniya. Xatolar kam, lekin korreksiya mavjud. [1, 2]",
+    "Terminatsiyada polimeraza tugash signaliga yetib, RNK ni bo'shatadi. Prokariotlarda rho-bog'liq va rho-mustaqil terminatsiya, eukariotlarda poliadenillanish signali bilan bog'liq kesish. Hosil bo'lgan RNK ishlov berish talab qilishi mumkin. [2, 5]"
+   ]
+  },
+  {
+   "heading": "RNK ishlov berilishi",
+   "content": [
+    "Eukariot mRNK oldingi (pre-mRNK) shaklda hosil bo'lib, ishlov beriladi: 5' uchiga qalpoqcha (m7G), 3' uchiga poli-A dum qo'shiladi, introlar splaysing yo'li bilan olib tashlanadi (splaysosoma). Alternativ splaysing bir genden ko'p oqsil olishga imkon beradi. [1, 2]",
+    "Ishlov berilgan mRNK yadrodan sitoplazmaga chiqadi. Prokariotlarda mRNK ishlov berilmaydi, transkripsiya va translyatsiya birgalikda kechadi. Ko'p virus mRNK lari hujayra mRNK si kabi ishlov oladi, ba'zilari o'z mexanizmlariga ega. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Genetik kod",
+   "content": [
+    "Genetik kod mRNK dagi uchtalik, ya'ni kodon, aminokislotani belgilaydi. 64 kodon 20 aminokislotani va to'xtash signalini kodlaydi. Kod universal, ikkilamchi (aminokislota bir necha kodon bilan) va uzluksiz. AUG boshlanish kodoni va metioninni kodlaydi. [1, 2]",
+    "Kod degeneratsiyasi sinonim mutatsiyalarning ba'zan oqsilni o'zgartirmasligini tushuntiradi. Viruslar kodon tanlashi bilan xo'jayinga moslashishi mumkin. Kodlash ketma-ketligidagi o'qish ramkasining siljishi oqsilni buzadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Translyatsiya: ishtirokchilar",
+   "content": [
+    "Translyatsiyada ishtirok etuvchilar: mRNK (matritsa), ribosomalar (rRNK va oqsildan iborat, mashina), tRNK (aminokislota tashuvchi, antikodon bilan), aminoatsil-tRNK sintetazalar, initsiatsiya, elongatsiya va terminatsiya omillari, energiya (GTP). [1, 2]",
+    "Eukariotlarda ribosoma 80S (60S va 40S subbirlik), prokariotlarda 70S (50S va 30S). Ribosoma peptid bog'ini hosil qiladi. Ribosoma sitoplazmada yoki endoplazmatik to'rda joylashgan. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Translyatsiya bosqichlari",
+   "content": [
+    "Initsiatsiya: ribosoma subbirligi mRNK ning 5' uchidagi qalpoqchaga (eukariotlarda) bog'lanib, AUG ni topadi va initsiator tRNK (Met) bilan birlashadi. Elongatsiya: ribosoma mRNK bo'ylab har uchtalikni o'qib, aminokislotalarni bir-biriga bog'laydi. [1, 2]",
+    "Terminatsiya: to'xtash kodonida (UAA, UAG, UGA) ozod qiluvchi omil polipeptidni ajratadi, ribosoma bo'linadi. Bir mRNK da bir vaqtda ko'p ribosoma (polisoma) ishlaydi. Yangi oqsil buklanadi, modifikatsiya qilinadi va maqsadli joyga yetkaziladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tartibga solish",
+   "content": [
+    "Gen ifodasi transkripsiya darajasida (promotor, transkripsiya omillari, xromatin), posttranskripsion darajada (splaysing, mRNK barqarorligi, mikroRNK) va translyatsiya darajasida (initsiatsiya omillari, fosforillanish) boshqariladi. Prokariotlarda operon modeli. [2, 3]",
+    "Hujayra stressida, virus infeksiyasida translyatsiya umumiy ravishda to'xtatiladi (eIF2α fosforillanishi, interferon javobi). Viruslar bu javobni bostiradi yoki o'z mRNK sini tanlab translyatsiya qilish uchun mexanizmlarga ega. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virus transkripsiyasi",
+   "content": [
+    "DNK viruslari (gerpes, adeno, papilloma, poliomavirus) xo'jayin RNK polimerazasidan foydalanadi, shuningdek o'z regulyator oqsillari bilan transkripsiyani bosqichma-bosqich (erta, kech) boshqaradi. Poksviruslar sitoplazmada o'z RNK polimerazasiga ega. [1, 6]",
+    "RNK viruslari uchun transkripsiya RNK-bog'liq RNK polimeraza bilan: manfiy qutbli viruslar mRNK ni genomdan sintezlaydi, musbat qutbli viruslar genomning o'zi mRNK. Retroviruslar RNK ni DNK ga, keyin DNK ni RNK ga ko'chiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virus translyatsiyasi",
+   "content": [
+    "Viruslar hujayra ribosomalarini ishlatadi. Musbat qutbli viruslar poliprotein sintezlaydi (pikornaviruslarda IRES orqali qalpoqchasiz), keyin proteaza bilan kesadi. Koronaviruslar ribosomali siljish yordamida bitta mRNK dan ko'p oqsil oladi. Viruslar hujayra translyatsiyasini bostiradi (virus xost-o'chirishi). [1, 7]",
+    "Retroviruslarda gag-pol ribosomal siljish orqali sintez qilinadi. Gripp viruslari hujayra mRNK qalpoqchalarini «o'g'irlaydi». Bu usullar virus oqsillarini sintezlashning noyob mexanizmlari. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Dori nishonlari",
+   "content": [
+    "Antiviral dorilar virus transkripsiya va translyatsiya bosqichlariga qaratilgan: RNK polimeraza ingibitorlari (remdesivir, favipiravir, baloksavir), proteaza ingibitorlari (poliprotein kesilishi: nirmatrelvir, lopinavir), teskari transkriptaza ingibitorlari. [7, 10]",
+    "Antibiotiklar bakteriya ribosomasiga ta'sir qiladi (aminoglikozidlar, makrolidlar), lekin virusga ta'sir qilmaydi, chunki virus hujayra ribosomasidan foydalanadi. mRNK vaksinalar hujayra translyatsiyasidan foydalanib virus oqsilini ishlab chiqaradi. [5, 11]"
+   ]
+  },
+  {
+   "heading": "mRNK vaksinalar",
+   "content": [
+    "mRNK vaksinalar virus oqsili (spayk) mRNK sini lipid nanozarrachalar ichida yetkazadi. Hujayra ribosomalari mRNK ni translyatsiya qilib, antigenni sintezlaydi va immun javob hosil bo'ladi. mRNK modifikatsiyalangan nukleozidlar (N1-metilpsevdouridin) bilan barqarorlashtiriladi. [7, 11]",
+    "Bu texnologiya transkripsiya va translyatsiya bilimiga asoslanadi. mRNK DNK genomiga qo'shilmaydi va qisqa vaqt faol. Vaksina tez ishlab chiqiladi. Texnologiya boshqa kasalliklar uchun ham tadqiq qilinadi. [3, 11]"
+   ]
+  },
+  {
+   "heading": "Laborator usullar",
+   "content": [
+    "Transkripsiyani o'rganish: RT-PZR, qPZR (mRNK miqdori), Northern blot, RNK sekvenirlash. Translyatsiyani o'rganish: Western blot, immunoferment tahlili, ribosoma profili, radioaktiv aminokislotalar bilan belgilash. Bu usullar virus ifodasini baholaydi. [12, 13]",
+    "Hujayradan tashqari tizimlar (in vitro transkripsiya, translyatsiya) oqsil va RNK ishlab chiqarishda foydalanadi. Reportyor genlar promotor faolligini o'lchaydi. [2, 12]"
+   ]
+  },
+  {
+   "heading": "Xatolar va kasalliklar",
+   "content": [
+    "Transkripsiya va translyatsiya xatolari mutatsiyalar (nuqtaviy, o'qish ramkasi siljishi) tufayli noto'g'ri oqsil hosil qiladi. Splaysing nuqsonlari kasalliklarga olib keladi. Onkogenlar ifodasi buzilishi o'smalarni chaqiradi. [2, 3]",
+    "Viruslar (papilloma, EBV, gepatit B) hujayra gen ifodasini o'zgartirib, onkogenezga hissa qo'shadi. Bu jarayonlarni bilish kasallik mexanizmlarini tushunish va yangi dorilar yaratishga yordam beradi. [3, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Transkripsiya DNK dan RNK sintezi, translyatsiya mRNK asosida oqsil sintezi bo'lib, ular gen ifodasining asosi. Viruslar bu jarayonlarda xo'jayin ribosomasi va polimerazasidan yoki o'z fermentlaridan foydalanadi, ularning bosqichlari esa antiviral dorilar va mRNK vaksinalar uchun nishon bo'ladi. [1, 2, 10]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012."
+ ]
+}
