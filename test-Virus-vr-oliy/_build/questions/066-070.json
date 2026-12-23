@@ -1,0 +1,562 @@
+{
+  "066": [
+    {
+      "q": "Gripp virusi genomi qanday tuzilgan?",
+      "c": "Sakkiz segmentli manfiy qutbli RNK",
+      "w": [
+        "Sakkiz segmentli musbat qutbli RNK",
+        "Yaxlit manfiy qutbli bir zanjirli RNK",
+        "O'n bir segmentli manfiy qutbli RNK"
+      ],
+      "x": "«Genom manfiy qutbli bir zanjirli RNK, sakkiz segmentdan iborat va o'n bir oqsilgacha kodlaydi.»"
+    },
+    {
+      "q": "Odam gripp viruslari ko'proq qaysi retseptorni taniydi?",
+      "c": "alfa-2,6 bog'lanishli sialik kislota",
+      "w": [
+        "alfa-2,3 bog'lanishli sialik kislota",
+        "yuzadagi sialik kislotasiz oqsil",
+        "hujayra mRNKsining qalpoqchasi"
+      ],
+      "x": "«Odam gripp viruslari ko'proq alfa-2,6 bog'lanishli sialik kislotani taniydi»"
+    },
+    {
+      "q": "Endosomada pH pasayganda gemagglyutininda qanday o'zgarish yuz beradi?",
+      "c": "Fuziya peptidi ochiladi",
+      "w": [
+        "Sialik kislota qirqiladi",
+        "Polimeraza kompleksi yadroga o'tadi",
+        "Matriks oqsili glikozillanadi"
+      ],
+      "x": "«Endosomada pH pasayganda gemagglyutinin konformatsiyasi o'zgaradi, uning fuziya peptidi ochiladi»"
+    },
+    {
+      "q": "Qobiqni yo'qotish bosqichida virion ichiga protonlar nima orqali kiradi?",
+      "c": "M2 ion kanali",
+      "w": [
+        "Neyraminidaza oqsili",
+        "Yadro g'ovakchalari",
+        "Gemagglyutinin peptidi"
+      ],
+      "x": "«Endosoma ichidagi kislotalilik M2 ion kanali orqali virion ichiga protonlar kirishiga imkon beradi.»"
+    },
+    {
+      "q": "Gripp virusi mRNK sintezida praymer sifatida nimadan foydalanadi?",
+      "c": "Hujayra mRNKsining qalpoqchasidan",
+      "w": [
+        "Virus genomining poli-A qismidan",
+        "Nukleoprotein o'rab olgan RNKdan",
+        "Komplementar musbat zanjirli RNKdan"
+      ],
+      "x": "«Praymer sifatida hujayra mRNKsining 5' uchidagi qalpoqcha ishlatiladi»"
+    },
+    {
+      "q": "Endonukleaza faolligini bostirib qalpoqcha ajratilishini to'suvchi dori qaysi?",
+      "c": "Baloksavir",
+      "w": [
+        "Oseltamivir",
+        "Amantadin",
+        "Favipiravir"
+      ],
+      "x": "«Endonukleaza faolligini bostiruvchi baloksavir»"
+    },
+    {
+      "q": "Gripp virusi genomi replikatsiyasida avval nima sintezlanadi?",
+      "c": "To'liq uzunlikdagi musbat zanjirli RNK",
+      "w": [
+        "Qalpoqchali virus mRNK molekulasi",
+        "Yangi manfiy zanjirli virus genomi",
+        "Qisqa nukleotidli praymer bo'lagi"
+      ],
+      "x": "«polimeraza avval to'liq uzunlikdagi musbat zanjirli komplementar RNKni, so'ng undan yangi manfiy genomni sintezlaydi»"
+    },
+    {
+      "q": "Hujayraning interferon javobini bostiruvchi virus oqsili qaysi?",
+      "c": "Strukturaviy bo'lmagan NS1",
+      "w": [
+        "Matriks oqsili M1",
+        "Polimeraza oqsili PB2",
+        "Ion kanali oqsili M2"
+      ],
+      "x": "«Strukturaviy bo'lmagan oqsil NS1 hujayra interferon javobini bostiradi.»"
+    },
+    {
+      "q": "Neyraminidaza bo'lmasa, yangi hosil bo'lgan zarrachalar bilan nima sodir bo'ladi?",
+      "c": "Hujayra yuzasida yopishib qoladi",
+      "w": [
+        "Endosoma ichida sitoplazmaga chiqadi",
+        "Yadrodan sitoplazmaga chiqa olmaydi",
+        "Sakkiz segmentini yo'qotib qo'yadi"
+      ],
+      "x": "«Neyraminidaza bo'lmasa, zarrachalar hujayra yuzasida yopishib qoladi.»"
+    },
+    {
+      "q": "Gripp virusida antigen shifti nima bilan bog'liq?",
+      "c": "Segmentlar almashinuvi",
+      "w": [
+        "Nuqtali mutatsiyalar",
+        "Qirqilish joyi o'zgarishi",
+        "Hujayra splitsing mexanizmi"
+      ],
+      "x": "«va antigen shifti, ya'ni segmentlar almashinuvi»"
+    },
+    {
+      "q": "Gripp virusining yuqumli birliklarini qaysi usul o'lchaydi?",
+      "c": "Blyashka usuli",
+      "w": [
+        "Gemagglyutinatsiya reaksiyasi",
+        "Polimeraza zanjir reaksiyasi",
+        "Genomni sekvenirlash"
+      ],
+      "x": "«blyashka usuli esa yuqumli birliklarni o'lchaydi»"
+    }
+  ],
+  "067": [
+    {
+      "q": "Zoonoz infeksiya deb qanday infeksiyaga aytiladi?",
+      "c": "Hayvon va odam orasida tabiiy o'tadigan",
+      "w": [
+        "Odamdan odamga havo-tomchi yo'li bilan o'tadigan",
+        "Kasalxonada bemorlardan xodimlarga yuqadigan",
+        "Hayvondan hayvonga artropod orqali o'tadigan"
+      ],
+      "x": "«Zoonoz deb tabiiy ravishda hayvondan odamga va odamdan hayvonga o'tadigan infeksiyaga aytiladi.»"
+    },
+    {
+      "q": "Xantavirus va Lassa virusining asosiy rezervuari qaysi hayvonlar?",
+      "c": "Kemiruvchilar",
+      "w": [
+        "Ko'rshapalaklar",
+        "Primatlar",
+        "Chorva hayvonlari"
+      ],
+      "x": "«kemiruvchilar (xantavirus, Lassa)»"
+    },
+    {
+      "q": "Cho'chqa odam va hayvon viruslari uchun qanday vazifani bajaradi?",
+      "c": "Oraliq xo'jayin",
+      "w": [
+        "Boshi berk zanjir",
+        "Artropod tashuvchi",
+        "Belgisiz rezervuar"
+      ],
+      "x": "«Uy hayvonlari, masalan cho'chqa, odam va hayvon viruslari uchun oraliq xo'jayin bo'ladi.»"
+    },
+    {
+      "q": "Xantavirus odamga asosan qanday yo'l bilan yuqadi?",
+      "c": "Kemiruvchi chiqindisi aerozoli",
+      "w": [
+        "Kana yoki chivin chaqishi",
+        "Kasal hayvon so'lagi",
+        "Zararlangan oziq-ovqat"
+      ],
+      "x": "«kemiruvchi chiqindisi aerozoli (xantavirus)»"
+    },
+    {
+      "q": "Quturishga qarshi eng samarali nazorat chorasi qaysi?",
+      "c": "Hayvonlarni emlash",
+      "w": [
+        "Chivinlarni kamaytirish",
+        "Repellentlardan foydalanish",
+        "Dafn marosimlarini nazorat qilish"
+      ],
+      "x": "«Hayvonlarni emlash eng samarali nazorat chorasi.»"
+    },
+    {
+      "q": "Quturishda tashxis qanday qo'yiladi?",
+      "c": "Hayvon miyasida virus antigenini aniqlash",
+      "w": [
+        "Tishlash holatlarini kuzatuvdan o'tkazish",
+        "Limfa tugunlari kattalashishini kuzatish",
+        "Odam namunasida toshma belgilarini baholash"
+      ],
+      "x": "«Tashxis hayvon miyasida virus antigenini aniqlash bilan qo'yiladi.»"
+    },
+    {
+      "q": "Arboviruslarning tarqalish hududini qaysi omil kengaytiradi?",
+      "c": "Iqlim o'zgarishi",
+      "w": [
+        "Kontaktlarni kuzatish",
+        "Bemorni ajratish",
+        "Aholini emlash"
+      ],
+      "x": "«Iqlim o'zgarishi tashuvchilar tarqalishini kengaytiradi.»"
+    },
+    {
+      "q": "Maymun chechagi virusi odamga qaysi hayvonlardan o'tadi?",
+      "c": "Kemiruvchilar va primatlardan",
+      "w": [
+        "Qushlar va cho'chqalardan",
+        "Itlar va yirtqichlardan",
+        "Chivinlar va kanalardan"
+      ],
+      "x": "«Maymun chechagi virusi kemiruvchilar va primatlardan odamga o'tadi»"
+    },
+    {
+      "q": "Zoonoz virusning turlararo o'tish qobiliyatini qaysi moslashish belgilaydi?",
+      "c": "Retseptorga bog'lanishni yaxshilovchi mutatsiyalar",
+      "w": [
+        "Rezervuarda belgisiz yashashni ta'minlovchi immun tizim",
+        "Aholida immunitet yo'qligini oshiruvchi yovvoyi hayvon savdosi",
+        "Odamda og'ir kasallik chaqiruvchi virus antigenlari"
+      ],
+      "x": "«masalan retseptorga bog'lanishni yaxshilovchi mutatsiyalar, turlararo o'tish qobiliyatini belgilaydi»"
+    },
+    {
+      "q": "Zoonozlar laborator tashxisida odam materialidan tashqari qaysi namunalar ham tekshiriladi?",
+      "c": "Hayvon namunalari",
+      "w": [
+        "Tashuvchi namunalari",
+        "Oziq-ovqat namunalari",
+        "Suv namunalari"
+      ],
+      "x": "«Hayvon namunalari ham tekshiriladi.»"
+    },
+    {
+      "q": "Bitta salomatlik yondashuvi qaysi salomatlik yo'nalishlarini birga ko'radi?",
+      "c": "Odam, hayvon va atrof-muhit",
+      "w": [
+        "Odam, oziq-ovqat va suv",
+        "Hayvon, tashuvchi va kemiruvchi",
+        "Tibbiyot, sayohat va savdo"
+      ],
+      "x": "«Bitta salomatlik yondashuvi odam, hayvon va atrof-muhit salomatligini birga ko'radi.»"
+    }
+  ],
+  "068": [
+    {
+      "q": "SARS-CoV-2 genomi qanday turdagi nuklein kislota?",
+      "c": "Musbat qutbli bir zanjirli RNK",
+      "w": [
+        "Manfiy qutbli bir zanjirli RNK",
+        "Musbat qutbli ikki zanjirli RNK",
+        "Spiral halqasimon ikki zanjirli RNK"
+      ],
+      "x": "«Virus musbat qutbli bir zanjirli RNK saqlaydi»"
+    },
+    {
+      "q": "SARS-CoV-2 ning lipid qobig'i qayerdan olinadi?",
+      "c": "Hujayra membranasidan",
+      "w": [
+        "Endosoma membranasidan",
+        "Spayk oqsili glikanlaridan",
+        "Nukleokapsid oqsilidan"
+      ],
+      "x": "«Lipid qobiq hujayra membranasidan olinadi.»"
+    },
+    {
+      "q": "SARS-CoV-2 genomidagi ORF1a va ORF1b nimani kodlaydi?",
+      "c": "Replikaza oqsillarini",
+      "w": [
+        "Strukturaviy oqsillarni",
+        "Yordamchi oqsillarni",
+        "Spayk oqsili glikanlarini"
+      ],
+      "x": "«Uning ikki uchdan bir qismi, ORF1a va ORF1b, replikaza oqsillarini kodlaydi»"
+    },
+    {
+      "q": "Koronaviruslarda replikatsiya xatolarini kamaytiruvchi faollik qaysi oqsilga tegishli?",
+      "c": "nsp14 oqsiliga",
+      "w": [
+        "nsp12 oqsiliga",
+        "ORF8 oqsiliga",
+        "3CLpro fermentiga"
+      ],
+      "x": "«ammo koronaviruslar nsp14 oqsilidagi tuzatish faolligi tufayli xatolarni kamaytiradi»"
+    },
+    {
+      "q": "Spayk oqsilining S2 subbirligi qanday vazifani bajaradi?",
+      "c": "Membranalarni birlashtirish",
+      "w": [
+        "Retseptorga birikish",
+        "RNK genomini o'rash",
+        "Qobiq shaklini belgilash"
+      ],
+      "x": "«S2 membranalarni birlashtirish vazifasini bajaradi.»"
+    },
+    {
+      "q": "SARS-CoV-2 spayk oqsili hujayra yuzasidagi qaysi retseptorga bog'lanadi?",
+      "c": "ACE2",
+      "w": [
+        "TMPRSS2",
+        "Furin",
+        "RdRp"
+      ],
+      "x": "«angiotenzinga aylantiruvchi ferment 2, ya'ni ACE2, retseptoriga bog'lanadi»"
+    },
+    {
+      "q": "ORF1a/ORF1b poliproteinlari qaysi fermentlar yordamida bo'linadi?",
+      "c": "PLpro va 3CLpro proteazalari",
+      "w": [
+        "Furin va TMPRSS2 proteazalari",
+        "Helikaza va ekzonukleaza fermentlari",
+        "Polimeraza va replikaza kompleksi"
+      ],
+      "x": "«proteazalar, ya'ni PLpro va 3CLpro (Mpro) bilan 16 ta strukturaviy bo'lmagan oqsilga bo'linadi»"
+    },
+    {
+      "q": "Nirmatrelvir SARS-CoV-2 ning qaysi fermentini to'sadi?",
+      "c": "3CLpro proteazasini",
+      "w": [
+        "RNK polimerazasini",
+        "Helikaza fermentini",
+        "Ekzonukleaza fermentini"
+      ],
+      "x": "«nirmatrelvir 3CLpro ni to'sadi»"
+    },
+    {
+      "q": "Emlangan va kasallanganlarni serologik ajratishga qaysi antitelo yordam beradi?",
+      "c": "Nukleokapsid oqsiliga qarshi antitelo",
+      "w": [
+        "Spayk oqsiliga qarshi antitelo",
+        "Membrana oqsiliga qarshi antitelo",
+        "Qobiq oqsiliga qarshi antitelo"
+      ],
+      "x": "«Vaksinalar, asosan spayk oqsiliga qaratilgani uchun, nukleokapsidga antitelo hosil qilmaydi»"
+    },
+    {
+      "q": "Polimeraza zanjir reaksiyasida bir nechta gen nishoni ishlatish nima beradi?",
+      "c": "Noto'g'ri manfiy natija xavfini kamaytiradi",
+      "w": [
+        "Virus variantlari yuqumlilik darajasini kamaytiradi",
+        "Emlanganlarda antitelo borligini aniqlaydi",
+        "Lipid qobiqning spirtga sezgirligini tekshiradi"
+      ],
+      "x": "«Bir nechta nishon ishlatish mutatsiya tufayli noto'g'ri manfiy natija xavfini kamaytiradi.»"
+    },
+    {
+      "q": "SARS-CoV-2 variantlari asosan qaysi oqsildagi mutatsiyalar bilan farqlanadi?",
+      "c": "Spayk oqsilidagi",
+      "w": [
+        "Membrana oqsilidagi",
+        "Nukleokapsid oqsilidagi",
+        "Qobiq oqsilidagi"
+      ],
+      "x": "«Ular spayk oqsilidagi, ayniqsa RBD dagi mutatsiyalar bilan farqlanadi.»"
+    }
+  ],
+  "069": [
+    {
+      "q": "Viroidlarning genomi qanday tuzilgan?",
+      "c": "Bir zanjirli halqasimon RNK",
+      "w": [
+        "Ikki zanjirli halqasimon nuklein kislota",
+        "Halqasimon oqsil molekulasi va kapsid",
+        "Kapsidli bir zanjirli DNK genomi"
+      ],
+      "x": "«Viroidlar kichik, 246–401 nukleotid uzunlikdagi bir zanjirli halqasimon RNK molekulalari.»"
+    },
+    {
+      "q": "Avsunviroidae oilasi viroidlari hujayraning qayerida ko'payadi?",
+      "c": "Xloroplastda",
+      "w": [
+        "Yadroda",
+        "Kapsid ichida",
+        "Nerv tizimida"
+      ],
+      "x": "«Avsunviroidae (xloroplastda ko'payadi, o'zini kesuvchi ribozim xossasiga ega)»"
+    },
+    {
+      "q": "Viroidlar ko'payishda birinchi navbatda qaysi fermentdan foydalanadi?",
+      "c": "Hujayra RNK polimeraza II",
+      "w": [
+        "Virus qaytar transkripsiya fermenti",
+        "Yordamchi virus replikazasi",
+        "Hujayra nukleaza fermenti"
+      ],
+      "x": "«Viroidlar o'simlik hujayrasi fermentlari, birinchi navbatda RNK polimeraza II dan foydalanib»"
+    },
+    {
+      "q": "Virusoidlar viroidlardan qaysi jihati bilan farqlanadi?",
+      "c": "Ko'payishi uchun yordamchi virus kerak",
+      "w": [
+        "Halqasimon RNK molekulasidan iborat",
+        "O'z kapsid oqsilini o'zi kodlaydi",
+        "Faqat sut emizuvchilarni zararlaydi"
+      ],
+      "x": "«Viroidlardan farqi: ular mustaqil ko'paya olmaydi, yordamchi virus kerak»"
+    },
+    {
+      "q": "Satellit virus satellit RNKdan farqli ravishda nimaga ega?",
+      "c": "Oqsil kapsidiga",
+      "w": [
+        "Mustaqil replikazaga",
+        "Halqasimon shaklga",
+        "Delta antigeniga"
+      ],
+      "x": "«Satellit virus oqsil kapsidiga ega, lekin boshqa viruslar yordamisiz ko'paya olmaydi.»"
+    },
+    {
+      "q": "Adenoassotsiatsiyalangan virus qaysi yordamchi virus ishtirokida ko'payadi?",
+      "c": "Adenovirus",
+      "w": [
+        "Sobemovirus",
+        "Gepatit B virusi",
+        "Parvovirus"
+      ],
+      "x": "«adenoassotsiatsiyalangan virus, odam parvoviruslari, adenovirus yordamida ko'payadi»"
+    },
+    {
+      "q": "Gepatit D virusi qobiq sifatida nimadan foydalanadi?",
+      "c": "Gepatit B virusining yuza antigenidan",
+      "w": [
+        "O'zi kodlagan delta antigenidan",
+        "Adenovirusning kapsid oqsilidan",
+        "Sobemovirus avlodining kapsididan"
+      ],
+      "x": "«U gepatit B virusi yuza antigenini qobiq sifatida ishlatadi»"
+    },
+    {
+      "q": "Gepatit D davolashida qo'llanadigan kirish ingibitori qaysi?",
+      "c": "Bulevirtid",
+      "w": [
+        "Peginterferon",
+        "Nukleozid analogi",
+        "Delta antigeni"
+      ],
+      "x": "«yangi dori bulevirtid, ya'ni kirish ingibitori, qo'llanadi»"
+    },
+    {
+      "q": "Viroidlardan farqli ravishda prionlar nimadan iborat?",
+      "c": "Nuklein kislotasiz yuqumli oqsildan",
+      "w": [
+        "Halqasimon bir zanjirli RNKdan",
+        "Kapsidga o'ralgan kichik DNKdan",
+        "Oqsil qobiqli satellit RNKdan"
+      ],
+      "x": "«prionlar esa nuklein kislotasiz yuqumli oqsildir»"
+    },
+    {
+      "q": "Viroidlar qaysi evolyutsion gipoteza uchun muhim?",
+      "c": "RNK dunyosi gipotezasi",
+      "w": [
+        "Oqsil konformatsiyasi gipotezasi",
+        "Gen terapiyasi gipotezasi",
+        "Interferensiya hodisasi gipotezasi"
+      ],
+      "x": "«Viroidlar RNK dunyosi gipotezasi uchun muhim»"
+    },
+    {
+      "q": "Viroidlar nima sababdan elektron mikroskopiyada ko'rinmaydi?",
+      "c": "Kapsidsiz bo'lgani sababli",
+      "w": [
+        "Yadroda ko'paygani sababli",
+        "Qizdirishga barqarorligi sababli",
+        "Halqasimon shakli sababli"
+      ],
+      "x": "«Viroidlar kapsidsiz bo'lgani sababli elektron mikroskopiyada ko'rinmaydi.»"
+    }
+  ],
+  "070": [
+    {
+      "q": "Lizogen konversiya nima?",
+      "c": "Bakteriyaning profag tufayli yangi xususiyatlarga ega bo'lishi",
+      "w": [
+        "Virulent fag ta'sirida bakteriyaning lizisga uchrashi",
+        "Mutatsiya natijasida bakteriya xususiyatining yo'qolishi",
+        "Antibiotik ta'sirida profagning litik tsiklga o'tishi"
+      ],
+      "x": "«mo'tadil bakteriofag bakteriya hujayrasiga profag holida qo'shilganda, bakteriyaning yangi xususiyatlarga ega bo'lishiga»"
+    },
+    {
+      "q": "Lambda fag profagi bakteriya xromosomasiga qanday qo'shiladi?",
+      "c": "Maxsus joyga integraza yordamida",
+      "w": [
+        "Tasodifiy joyga transduksiya yordamida",
+        "Yuza antigeniga repressor yordamida",
+        "Tasodifiy joyga mitomitsin yordamida"
+      ],
+      "x": "«profag bakteriya xromosomasiga maxsus joyga integraza yordamida qo'shiladi»"
+    },
+    {
+      "q": "Profag holatida litik genlar ifodasini nima bostiradi?",
+      "c": "Fagning repressor oqsili",
+      "w": [
+        "Bakteriyaning SOS javobi",
+        "Toksin hosil qiluvchi gen",
+        "Ultrabinafsha nuri ta'siri"
+      ],
+      "x": "«Fagning repressor oqsili litik genlarning ifodasini bostiradi»"
+    },
+    {
+      "q": "Difteriya toksinini kodlovchi tox geni qayerda joylashgan?",
+      "c": "Beta-fag tarkibida",
+      "w": [
+        "CTX fagi tarkibida",
+        "Lambda fag tarkibida",
+        "Bakteriyaning yuza antigenida"
+      ],
+      "x": "«Bu gen beta-fag tarkibida joylashgan.»"
+    },
+    {
+      "q": "Difteriya toksini hujayrada qanday jarayonni to'xtatadi?",
+      "c": "Oqsil sintezini",
+      "w": [
+        "Bakteriya xromosomasi bo'linishini",
+        "Fag genlarining ifodasini",
+        "Antibiotik chidamliligini"
+      ],
+      "x": "«Difteriya toksini oqsil sintezini to'xtatib, hujayralarni yo'q qiladi.»"
+    },
+    {
+      "q": "Vibrio cholerae toksini bakteriyaga qaysi fag orqali qo'shiladi?",
+      "c": "CTX fagi",
+      "w": [
+        "Beta-fag",
+        "Lambda fag",
+        "Litik fag"
+      ],
+      "x": "«Vibrio cholerae toksini CTX fagi orqali qo'shiladi.»"
+    },
+    {
+      "q": "Salmonella da fag ta'sirida qaysi tarkib o'zgaradi?",
+      "c": "O-antigen tarkibi",
+      "w": [
+        "Eritrogen toksin tarkibi",
+        "Repressor oqsili tarkibi",
+        "Shiga-toksin tarkibi"
+      ],
+      "x": "«Salmonella da O-antigen tarkibi fag orqali o'zgaradi»"
+    },
+    {
+      "q": "Maxsus transduksiyada fag qaysi bakteriya genlarini ko'chiradi?",
+      "c": "Faqat profag yaqinidagi genlarni",
+      "w": [
+        "Tasodifiy bakteriya DNKsidagi genlarni",
+        "Fag hayoti uchun zarur genlarni",
+        "Faqat antibiotik chidamlilik genlarini"
+      ],
+      "x": "«maxsus transduksiyada esa faqat profag yaqinidagi genlarni»"
+    },
+    {
+      "q": "Lizogeniyani aniqlashda profagni induksiya qilish uchun nima ta'sir ettiriladi?",
+      "c": "Mitomitsin C yoki ultrabinafsha nuri",
+      "w": [
+        "Toksoid bilan emlash va antibiotik",
+        "Integraza fermenti yoki repressor oqsili",
+        "Elek reaksiyasi yoki sekvenirlash"
+      ],
+      "x": "«bakteriya kulturasiga mitomitsin C yoki ultrabinafsha nuri ta'sir ettiriladi»"
+    },
+    {
+      "q": "Fag terapiyasida qanday faglardan foydalaniladi?",
+      "c": "Litik, ya'ni virulent faglardan",
+      "w": [
+        "Mo'tadil, lizogen faglardan",
+        "Toksin genini tashuvchi profaglardan",
+        "Induksiyaga uchramaydigan profaglardan"
+      ],
+      "x": "«Fag terapiyasida faqat litik, ya'ni virulent, fag ishlatiladi»"
+    },
+    {
+      "q": "Lizogeniya virusologiyada qaysi tushunchalarga model bo'lgan?",
+      "c": "Latentlik va provirus",
+      "w": [
+        "Transduksiya va rekombinatsiya",
+        "Virulentlik va toksigenlik",
+        "Antigen va serologik tasnif"
+      ],
+      "x": "«Lizogeniya hodisasi virusologiyada latentlik va provirus tushunchalarining modeli bo'ldi.»"
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+ "061": [
+  {
+   "q": "Toza havo shkafi nimani ifloslanishdan himoya qiladi?",
+   "c": "Mahsulotning o'zini",
+   "w": [
+    "Xodimning o'zini",
+    "Atrof-muhitni",
+    "Xodim va atrof-muhitni"
+   ],
+   "x": "«Bu shkaf faqat mahsulotni, masalan hujayra kulturasi, reagent yoki steril eritma, ifloslanishdan himoya qiladi.»"
+  },
+  {
+   "q": "Laminar oqim havoning qanday harakati hisoblanadi?",
+   "c": "Parallel qatlamlarda tartibli harakat",
+   "w": [
+    "Aylanma qatlamlarda turbulent harakat",
+    "Orqadan oldinga turbulent harakat",
+    "Ventilyator atrofida aylanma harakat"
+   ],
+   "x": "«Laminar oqim deb havoning parallel qatlamlarda, tartibli, turbulentliksiz harakatiga aytiladi.»"
+  },
+  {
+   "q": "HEPA filtr 0,3 mikrometrli zarrachalarning kamida qancha qismini ushlaydi?",
+   "c": "Kamida 99,97 foizini",
+   "w": [
+    "Kamida 70 foizini",
+    "Kamida 30 foizini",
+    "Kamida 90 foizini"
+   ],
+   "x": "«HEPA, ya'ni yuqori samarali zarrachalarni ushlab qoluvchi filtr, 0,3 mikrometr o'lchamli zarrachalarni kamida 99,97 foiz ushlaydi.»"
+  },
+  {
+   "q": "Birinchi sinf biologik xavfsizlik shkafi nimani himoya qilmaydi?",
+   "c": "Ishlanayotgan mahsulotni",
+   "w": [
+    "Ishlayotgan xodimni",
+    "Atrofdagi muhitni",
+    "Laboratoriyadagi xodimni"
+   ],
+   "x": "«Birinchi sinf xodim va atrof-muhitni himoya qiladi, mahsulotni emas, havo filtrdan chiqadi.»"
+  },
+  {
+   "q": "Gemorragik isitma kabi eng xavfli viruslar uchun qaysi sinf shkaf mo'ljallangan?",
+   "c": "Uchinchi sinf yopiq shkaf",
+   "w": [
+    "Birinchi sinf ochiq shkaf",
+    "Ikkinchi sinf A2 shkafi",
+    "Toza havo shkafi"
+   ],
+   "x": "«Uchinchi sinf eng xavfli viruslar, masalan gemorragik isitmalar uchun mo'ljallangan.»"
+  },
+  {
+   "q": "Ikkinchi sinf A2 turi shkaf havoning taxminan qancha qismini qayta aylantiradi?",
+   "c": "70 foizini",
+   "w": [
+    "30 foizini",
+    "99 foizini",
+    "50 foizini"
+   ],
+   "x": "«Ikkinchi sinf A2 turi havoning taxminan 70 foizini qayta aylantiradi va 30 foizini chiqaradi»"
+  },
+  {
+   "q": "Uchuvchi kimyoviy moddalar bilan ishlashda qaysi shkaf turi ishlatiladi?",
+   "c": "Havoni to'liq chiqaradigan B2",
+   "w": [
+    "Havoni qayta aylantiradigan A2",
+    "Mahsulotni himoyalamaydigan birinchi sinf",
+    "Gorizontal oqimli toza stol"
+   ],
+   "x": "«B2 turi esa to'liq chiqaradi va uchuvchi kimyoviy moddalar bilan ishlaganda ishlatiladi.»"
+  },
+  {
+   "q": "Shkaf sertifikatsiyasi kamida qanchalik davriylikda takrorlanadi?",
+   "c": "Yiliga bir marta",
+   "w": [
+    "Har kuni bir marta",
+    "Filtr muddati o'tganda",
+    "Faqat o'rnatishda"
+   ],
+   "x": "«Yiliga kamida bir marta, shuningdek ko'chirilgandan yoki filtr almashtirilgandan keyin takrorlanadi.»"
+  },
+  {
+   "q": "Ultrabinafsha nuri nima uchun asosiy dezinfeksiya sifatida mos emas?",
+   "c": "Soya va chang ta'sirini pasaytiradi",
+   "w": [
+    "Havo oqimi muvozanatini butunlay buzadi",
+    "HEPA filtrning shisha tolasini zararlaydi",
+    "Signalizatsiya va indikator ishini buzadi"
+   ],
+   "x": "«chunki soya va chang ta'sirini pasaytiradi.»"
+  },
+  {
+   "q": "Polimeraza zanjir reaksiyasi laboratoriyasida xavfsizlik shkafi qaysi zonada ishlatiladi?",
+   "c": "Namuna ochish zonasida",
+   "w": [
+    "Reagent tayyorlash zonasida",
+    "Muhit tayyorlash zonasida",
+    "Chiqindi yig'ish zonasida"
+   ],
+   "x": "«toza shkaflar reagent tayyorlash zonasida, xavfsizlik shkaflari esa namuna ochish zonasida ishlatiladi.»"
+  },
+  {
+   "q": "Shkafda ochiq alanga ishlatilsa, qanday oqibat yuzaga keladi?",
+   "c": "Havo oqimi buzilib, filtr zararlanadi",
+   "w": [
+    "Ishchi sirt to'liq dezinfeksiya qilinadi",
+    "Xodim va mahsulot himoyasi oshadi",
+    "Indikator va signalizatsiya ishlamay qoladi"
+   ],
+   "x": "«Shkafda ochiq alanga havo oqimini buzadi va filtrga zarar yetkazadi.»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Onkogen viruslar odamdagi o'smalarning taxminan qancha qismida ishtirok etadi?",
+   "c": "Taxminan 10-20 foizida",
+   "w": [
+    "Taxminan 70 foizida",
+    "Taxminan 90 foizida",
+    "Taxminan 1-2 foizida"
+   ],
+   "x": "«Ular odamda barcha o'smalarning bir qismini, taxminan o'n-yigirma foizini, chaqiradi yoki unga yordam beradi.»"
+  },
+  {
+   "q": "Onkogen viruslar asosan qaysi belgiga qarab ikki guruhga bo'linadi?",
+   "c": "Nuklein kislota turiga",
+   "w": [
+    "Virus oqsili turiga",
+    "Hujayra genlari turiga",
+    "O'sma hujayrasi turiga"
+   ],
+   "x": "«Onkogen viruslar nuklein kislota turiga qarab ikki guruhga bo'linadi»"
+  },
+  {
+   "q": "Transformatsiyalangan hujayralar qaysi xususiyatini yo'qotadi?",
+   "c": "Kontakt ingibitsiyasini",
+   "w": [
+    "Cheksiz bo'linishni",
+    "Virus genomi ifodasini",
+    "Genom o'zgarishini"
+   ],
+   "x": "«Transformatsiyalangan hujayralar kontakt ingibitsiyasini yo'qotadi, cheksiz bo'linadi va o'sma hosil qiladi.»"
+  },
+  {
+   "q": "Papilloma virusining E6 va E7 oqsillari nimani faolsizlantiradi?",
+   "c": "p53 va Rb supressor oqsillarini",
+   "w": [
+    "src va tax virus oqsillarini",
+    "Katta T-antigen va E1A oqsillarini",
+    "Virus kapsidi va latent genlarini"
+   ],
+   "x": "«Papilloma virusining E6 va E7 oqsillari p53 va Rb supressor oqsillarini faolsizlantiradi.»"
+  },
+  {
+   "q": "Rous sarkomasi virusi hujayrani qanday yo'l bilan tez transformatsiyalaydi?",
+   "c": "Virusli src onkogeni yordamida",
+   "w": [
+    "Tax oqsili orqali gen ifodasini o'zgartirib",
+    "Surunkali yallig'lanish va fibroz orqali",
+    "Protoonkogen yonidagi provirus integratsiyasi orqali"
+   ],
+   "x": "«Tez transformatsiyalovchi viruslar tarkibida virusli onkogen bor, masalan src genli Rous sarkomasi virusi.»"
+  },
+  {
+   "q": "Sekin transformatsiyalovchi retroviruslar hujayrani qanday o'zgartiradi?",
+   "c": "Provirus protoonkogenni faollashtiradi",
+   "w": [
+    "Virusli onkogen darhol ifodalanadi",
+    "E1B oqsili p53 ni bog'laydi",
+    "Yallig'lanish va fibroz rivojlanadi"
+   ],
+   "x": "«lekin provirus hujayra protoonkogeni yonida integratsiyalanib, uni faollashtiradi.»"
+  },
+  {
+   "q": "Gepatit C virusi jigar saratoniga qaysi yo'l bilan olib keladi?",
+   "c": "Surunkali yallig'lanish va fibroz",
+   "w": [
+    "Xromosomaga DNK integratsiyasi",
+    "Tax oqsilining gen ifodasi",
+    "Virusli onkogenning faollashuvi"
+   ],
+   "x": "«Gepatit C virusi RNK saqlaydi va xromosomaga qo'shilmaydi, jigar saratoni surunkali yallig'lanish va fibroz orqali rivojlanadi.»"
+  },
+  {
+   "q": "OIV qanday mexanizm orqali Kaposi sarkomasi xavfini oshiradi?",
+   "c": "Immun tanqisligini yuzaga keltirish",
+   "w": [
+    "Hujayrani to'g'ridan-to'g'ri transformatsiyalash",
+    "Virusli onkogenni genomga kiritish",
+    "Rb supressor oqsilini faolsizlantirish"
+   ],
+   "x": "«OIV to'g'ridan-to'g'ri onkogen emas, lekin immun tanqisligi orqali Kaposi sarkomasi, limfoma va bachadon bo'yni saratoni xavfini oshiradi.»"
+  },
+  {
+   "q": "Burkitt limfomasi va nazofaringeal karsinoma qaysi virus bilan bog'liq?",
+   "c": "Epshteyn-Barr virusi",
+   "w": [
+    "Merkel hujayrali poliomavirus",
+    "Gepatit B virusi",
+    "HTLV-1 virusi"
+   ],
+   "x": "«Epshteyn-Barr virusi (Burkitt limfomasi, nazofaringeal karsinoma)»"
+  },
+  {
+   "q": "HTLV-1 virusi odamda qaysi o'sma kasalligi bilan bog'liq?",
+   "c": "T-hujayrali leykoz",
+   "w": [
+    "Kaposi sarkomasi",
+    "Jigar saratoni",
+    "Burkitt limfomasi"
+   ],
+   "x": "«HTLV-1 (T-hujayrali leykoz)»"
+  },
+  {
+   "q": "Gerpesvirus 8 asosan qaysi hujayralarni zararlab, sarkoma chaqiradi?",
+   "c": "Endoteliy hujayralarini",
+   "w": [
+    "Jigar hujayralarini",
+    "B-limfotsit hujayralarini",
+    "T-hujayralarini"
+   ],
+   "x": "«endoteliy hujayralarini zararlab, Kaposi sarkomasi va ba'zi limfomalarni chaqiradi.»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Parvovirus B19 asosan qaysi odam hujayralarini zararlaydi?",
+   "c": "Eritroid avlod hujayralarini",
+   "w": [
+    "Qon zardobi antitelo hujayralarini",
+    "Homilaning miokard hujayralarini",
+    "Nafas yo'llari hujayralarini"
+   ],
+   "x": "«Parvovirus B19 Parvoviridae oilasiga, Erythroparvovirus avlodiga kiradigan, odam eritroid hujayralarini zararlaydigan kichik bir zanjirli DNKli virus.»"
+  },
+  {
+   "q": "Parvovirus B19 hujayra retseptori sifatida nimadan foydalanadi?",
+   "c": "Eritrotsitlarning P antigenidan",
+   "w": [
+    "Kapsidning VP1 oqsilidan",
+    "Virusning NS1 oqsilidan",
+    "Qondagi immun komplekslardan"
+   ],
+   "x": "«Retseptori eritrotsitlarning P antigeni, shuning uchun virus eritroid avlod hujayralariga tropik.»"
+  },
+  {
+   "q": "Parvovirus B19 genomi qanday tuzilgan?",
+   "c": "Chiziqli bir zanjirli DNK",
+   "w": [
+    "Qobiqli bir zanjirli DNK",
+    "Chiziqli kapsid oqsilli DNK",
+    "Kichik qobiqsiz kapsidli DNK"
+   ],
+   "x": "«Genomi taxminan 5600 nukleotidli chiziqli bir zanjirli DNK.»"
+  },
+  {
+   "q": "Toshmali bolani ajratish nima uchun samarasiz hisoblanadi?",
+   "c": "Toshma boshlanganda yuqumlilik tugaydi",
+   "w": [
+    "Virus qon mahsulotlari orqali yuqadi",
+    "Kattalarda antitelo mutlaqo bo'lmaydi",
+    "Toshma davrida virusemiya eng yuqori"
+   ],
+   "x": "«Bemor toshma paydo bo'lishidan oldin yuqumli, toshma boshlanganda esa yuqumlilik tugaydi.»"
+  },
+  {
+   "q": "Gemolitik kasalligi bor bemorda parvovirus infeksiyasi qaysi holatga olib keladi?",
+   "c": "O'tkir aplastik inqirozga",
+   "w": [
+    "Surunkali jigar zararlanishiga",
+    "Homila umumiy shishiga",
+    "Simmetrik bo'g'im shishiga"
+   ],
+   "x": "«Sog'lom odamda bu e'tiborga olinmaydi, gemolitik kasallikda esa o'tkir aplastik inqirozga olib keladi.»"
+  },
+  {
+   "q": "Yuqumli eritemada yuz qizilligidan keyin tanada qanday toshma paydo bo'ladi?",
+   "c": "To'rsimon toshma",
+   "w": [
+    "Qizamiq toshmasi",
+    "Enterovirus toshmasi",
+    "Dori toshmasi"
+   ],
+   "x": "«so'ng tana va oyoq-qo'llarda to'rsimon toshma bilan kechadi.»"
+  },
+  {
+   "q": "Homiladorlikda hydrops fetalis xavfi qaysi davrda yuqori?",
+   "c": "Homiladorlikning birinchi yarmida",
+   "w": [
+    "Homiladorlikda toshma boshlanganda",
+    "Homila tug'ilgandan keyin",
+    "Homiladorlik boshlanishidan oldin"
+   ],
+   "x": "«Xavf homiladorlikning birinchi yarmida yuqori, taxminan 5–10 foiz.»"
+  },
+  {
+   "q": "Parvovirus B19 IgM antitelosi toshma boshlangandan keyin qachon paydo bo'ladi?",
+   "c": "Yetti-o'n kundan keyin",
+   "w": [
+    "Bir-uch kundan keyin",
+    "Bir necha oydan keyin",
+    "Bir necha kundan oldin"
+   ],
+   "x": "«IgM toshma boshlangandan keyin yetti-o'n kunda paydo bo'ladi va bir necha oy saqlanadi.»"
+  },
+  {
+   "q": "Immun tanqisligidagi bemorda parvovirus infeksiyasini aniqlashning asosiy usuli qaysi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "IgG avidligini aniqlash",
+    "IgM antitelolarini aniqlash",
+    "Klinik toshmani baholash"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi virus DNKsini aniqlaydi va immun tanqisligi, aplastik inqiroz, homila infeksiyasida asosiy usul.»"
+  },
+  {
+   "q": "IgM manfiy va IgG musbat natija nimani anglatadi?",
+   "c": "Oldingi infeksiyani",
+   "w": [
+    "Yaqin infeksiyani",
+    "Surunkali anemiyani",
+    "Homila infeksiyasini"
+   ],
+   "x": "«IgM manfiy va IgG musbat bo'lsa, oldingi infeksiya.»"
+  },
+  {
+   "q": "Surunkali parvovirus infeksiyasida qaysi davolash vositasi ishlatiladi?",
+   "c": "Intravenoz immunoglobulin",
+   "w": [
+    "Maxsus antiviral dori",
+    "Yallig'lanishga qarshi vositalar",
+    "Maxsus faol vaksina"
+   ],
+   "x": "«Aplastik inqiroz va surunkali infeksiyada intravenoz immunoglobulin va qon quyish ishlatiladi.»"
+  }
+ ],
+ "064": [
+  {
+   "q": "HPV virionining diametri va kapsomerlar soni qanday?",
+   "c": "50–55 nm va 72 kapsomer",
+   "w": [
+    "18–26 nm va 72 kapsomer",
+    "50–55 nm va 8 kapsomer",
+    "80–100 nm va 42 kapsomer"
+   ],
+   "x": "«HPV virioni qobiqsiz, ikosaedral, diametri 50–55 nm, 72 kapsomerdan iborat.»"
+  },
+  {
+   "q": "HPV ning yangi turi L1 geni qancha farq qilganda aniqlanadi?",
+   "c": "10 foizdan ortiq",
+   "w": [
+    "2 foizdan kam",
+    "Taxminan 2–10 foiz",
+    "70 foizdan ortiq"
+   ],
+   "x": "«ketma-ketlik boshqa ma'lum turdan 10 foizdan ortiq farq qilsa, yangi tur hisoblanadi.»"
+  },
+  {
+   "q": "Tovon so'galini HPV ning qaysi turi keltirib chiqaradi?",
+   "c": "HPV 1",
+   "w": [
+    "HPV 16",
+    "HPV 11",
+    "HPV 5"
+   ],
+   "x": "«HPV 1 tovon so'gali, 2 va 4 oddiy so'gal, 3 va 10 yassi so'gal.»"
+  },
+  {
+   "q": "Epidermodisplaziya verruciformisda teri saratoni qaysi HPV turlari bilan bog'liq?",
+   "c": "HPV 5 va 8",
+   "w": [
+    "HPV 6 va 11",
+    "HPV 16 va 18",
+    "HPV 2 va 4"
+   ],
+   "x": "«HPV 5 va 8 epidermodisplaziya verruciformis, ya'ni nasliy kasallikda, teri saratoniga olib kelishi mumkin.»"
+  },
+  {
+   "q": "Jinsiy a'zolar kondilomasining taxminan 90 foizini qaysi turlar chaqiradi?",
+   "c": "HPV 6 va 11",
+   "w": [
+    "HPV 16 va 18",
+    "HPV 31 va 33",
+    "HPV 3 va 10"
+   ],
+   "x": "«HPV 6 va 11 jinsiy a'zolar kondilomasining taxminan 90 foizini chaqiradi.»"
+  },
+  {
+   "q": "Bachadon bo'yni saratonining qancha qismi HPV 16 va 18 ga to'g'ri keladi?",
+   "c": "Taxminan 70 foizi",
+   "w": [
+    "Taxminan 90 foizi",
+    "Taxminan 10 foizi",
+    "Taxminan 30 foizi"
+   ],
+   "x": "«HPV 16 va 18 bachadon bo'yni saratoni holatlarining taxminan 70 foizini beradi.»"
+  },
+  {
+   "q": "Yuqori xavfli HPV ning E6 oqsili qaysi hujayra oqsilini parchalaydi?",
+   "c": "p53 oqsilini",
+   "w": [
+    "Rb oqsilini",
+    "L1 oqsilini",
+    "L2 oqsilini"
+   ],
+   "x": "«E6 oqsili p53 ni parchalab, apoptoz va DNK tuzatishni to'xtatadi.»"
+  },
+  {
+   "q": "E7 oqsili hujayra bo'linish siklini qanday faollashtiradi?",
+   "c": "Rb oqsilini bog'lash orqali",
+   "w": [
+    "p53 oqsilini parchalash orqali",
+    "L1 kapsid oqsilini bog'lash orqali",
+    "L2 oqsilini parchalash orqali"
+   ],
+   "x": "«E7 oqsili Rb ni bog'lab, hujayra bo'linish siklini faollashtiradi.»"
+  },
+  {
+   "q": "HPV vaksinalaridagi virus o'xshash zarrachalar qaysi oqsildan tayyorlanadi?",
+   "c": "L1 kapsid oqsilidan",
+   "w": [
+    "E6 onkogen oqsilidan",
+    "E7 onkogen oqsilidan",
+    "L2 kapsid oqsilidan"
+   ],
+   "x": "«HPV vaksinalari L1 oqsilidan tayyorlangan virus o'xshash zarrachalardan iborat.»"
+  },
+  {
+   "q": "HPV emlashi qaysi davrda eng samarali hisoblanadi?",
+   "c": "Jinsiy hayot boshlanishidan oldin",
+   "w": [
+    "Displaziya aniqlanganidan keyin",
+    "Kondilomalar davolanganidan keyin",
+    "Saraton tashxisi qo'yilgandan keyin"
+   ],
+   "x": "«Emlash jinsiy hayot boshlanishidan oldin, o'smir qizlar va yigitlarda, eng samarali.»"
+  },
+  {
+   "q": "HPV ga qarshi emlangan ayollarda skrining nima uchun davom ettiriladi?",
+   "c": "Vaksina barcha xavfli turlarni qamramaydi",
+   "w": [
+    "Vaksina kuchli mahalliy reaksiya beradi",
+    "Vaksina sitologiya natijasini o'zgartiradi",
+    "Vaksina faqat teri turlaridan himoyalaydi"
+   ],
+   "x": "«Emlashdan keyin ham skrining zarur, chunki vaksina barcha xavfli turlarni qamramaydi.»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Virus kapsidi qanday oqsil birliklaridan tashkil topadi?",
+   "c": "Kapsomerlardan",
+   "w": [
+    "Nukleotidlardan",
+    "Retseptorlardan",
+    "Antitelolardan"
+   ],
+   "x": "«U kapsomerlar deb ataladigan oqsil birliklaridan tashkil topadi.»"
+  },
+  {
+   "q": "Kapsid subbirliklari o'zaro qanday bog'lanishlar bilan birikadi?",
+   "c": "Nokovalent bog'lanishlar orqali",
+   "w": [
+    "Retseptor bog'lanishlari orqali",
+    "Qobiq bilan bog'lanishlar orqali",
+    "Nuklein kislota orqali"
+   ],
+   "x": "«Bu subbirliklar o'zaro nokovalent bog'lanishlar bilan bog'lanib, takrorlanuvchi tuzilma hosil qiladi.»"
+  },
+  {
+   "q": "Ikosaedral kapsid nechta yoq va uchdan iborat?",
+   "c": "20 yoqdan va 12 uchdan",
+   "w": [
+    "12 yoqdan va 20 uchdan",
+    "20 yoqdan va 20 uchdan",
+    "72 yoqdan va 12 uchdan"
+   ],
+   "x": "«Ikosaedral kapsid sharsimon, 20 uchburchak yoqdan va 12 uchdan iborat.»"
+  },
+  {
+   "q": "Poliovirus kapsidining VP1 oqsili qaysi retseptorga bog'lanadi?",
+   "c": "CD155 retseptoriga",
+   "w": [
+    "Koksaki-adenovirus retseptoriga",
+    "Hujayra retseptorining VP4 qismiga",
+    "Antitelolarning kapsid epitopiga"
+   ],
+   "x": "«Poliovirus kapsid oqsili VP1 CD155 ga, adenovirus tolasi koksaki-adenovirus retseptoriga bog'lanadi.»"
+  },
+  {
+   "q": "Gepatit B virusida teskari transkripsiya qayerda boradi?",
+   "c": "Kapsid ichida",
+   "w": [
+    "Hujayra genomi ichida",
+    "Hujayra membranasida",
+    "Qobiqli virus yuzasida"
+   ],
+   "x": "«Gepatit B virusida pregenom RNK kapsidga o'raladi va teskari transkripsiya kapsid ichida boradi.»"
+  },
+  {
+   "q": "Rinoviruslar retseptor bog'lanish joylarini antitelolardan qanday yashiradi?",
+   "c": "Kapsiddagi chuqur chuqurchalar orqali",
+   "w": [
+    "Qobiq ichidagi nukleokapsid orqali",
+    "Kapsid oqsilini proteolitik yo'qotib",
+    "Skafold oqsillari bilan o'ralib"
+   ],
+   "x": "«Kapsiddagi chuqur chuqurchalar, masalan rinoviruslarda, antitelo yetib bormaydigan retseptor bog'lanish joylarini yashiradi.»"
+  },
+  {
+   "q": "Lenakapavir qaysi virusning kapsid ingibitori hisoblanadi?",
+   "c": "OIV",
+   "w": [
+    "Gepatit B",
+    "Enterovirus",
+    "Adenovirus"
+   ],
+   "x": "«OIV kapsid ingibitori lenakapavir kapsid funksiyasini buzadi.»"
+  },
+  {
+   "q": "Pleconaril enterovirus kapsidiga qanday ta'sir qiladi?",
+   "c": "Chuqurchaga kirib, kapsidni barqarorlashtiradi",
+   "w": [
+    "Kapsidni parchalab, genomni tashqariga chiqaradi",
+    "Pentamerlarni bog'lab, yig'ilishni tezlatadi",
+    "Kapsid oqsilini qirqib, virionni yetiltiradi"
+   ],
+   "x": "«Pleconaril kabi enterovirus kapsid ingibitorlari retseptor bog'lanish chuqurchasiga kirib, kapsidni barqarorlashtiradi.»"
+  },
+  {
+   "q": "Virion muzlatilgan holda qaysi usulda bevosita ko'rsatiladi?",
+   "c": "Krio-elektron mikroskopiyada",
+   "w": [
+    "Rentgen kristallografiyada",
+    "Yadro magnit-rezonansda",
+    "Immunoferment tahlilida"
+   ],
+   "x": "«Krio-elektron mikroskopiya virionni muzlatilgan holda bevosita ko'rsatadi va yuqori aniqlikdagi tuzilmani beradi.»"
+  },
+  {
+   "q": "OIV infeksiyasini aniqlashda qaysi kapsid antigeni ishlatiladi?",
+   "c": "p24 antigeni",
+   "w": [
+    "Yadro antigeni",
+    "Gekson antigeni",
+    "VP1 antigeni"
+   ],
+   "x": "«Kapsid oqsillari tashxis testlarida antigen sifatida ishlatiladi: OIV p24 antigeni»"
+  },
+  {
+   "q": "Kichik genomli virus katta kapsidni qanday tejamkor usulda quradi?",
+   "c": "Bir oqsilning ko'p nusxasini ishlatib",
+   "w": [
+    "Genomda ko'p gen bilan kodlab",
+    "Hujayra membranasidan oqsil olib",
+    "Nuklein kislotadan qobiq hosil qilib"
+   ],
+   "x": "«bir xil oqsilning ko'p nusxasi genomda faqat bir gen bilan kodlanadi.»"
+  }
+ ]
+}
