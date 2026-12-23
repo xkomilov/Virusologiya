@@ -1,0 +1,175 @@
+{
+ "number": 69,
+ "title": "69. Infeksion jarayonlarning o'ziga xos xususiyatlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Infeksion jarayon - mikroorganizm va makroorganizm o'zaro ta'siri natijasida yuzaga keladigan, tashqi muhit sharoitlari bilan belgilanadigan biologik hodisa. Infeksion kasallik shu jarayonning klinik ko'rinishi. Infeksion jarayon boshqa kasalliklardan o'ziga xos xususiyatlari bilan farq qiladi. [1, 2]",
+    "Ushbu mavzuda infeksion jarayonning ta'rifi, shartlari, o'ziga xos belgilari (qo'zg'atuvchi, yuqumlilik, davriylik, immunitet), patogenlik va virulentlik tushunchalari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Infeksiya va infeksion jarayon",
+   "content": [
+    "Infeksiya - mikroorganizmning makroorganizmga kirishi va unda ko'payishi. Infeksion jarayon - bu o'zaro ta'sirning barcha ko'rinishlari (kolonizatsiyadan kasallikkacha). Infeksion kasallik - jarayonning klinik belgilar bilan namoyon bo'lgan shakli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Infeksion jarayon uchun zarur shartlar",
+   "content": [
+    "Jarayon yuzaga kelishi uchun: patogen mikroorganizm, yetarli miqdor (infeksion doza), kirish darvozasi, sezgir makroorganizm, tashqi muhit sharoitlari (ijtimoiy va tabiiy). Bu omillardan birining yo'qligi kasallikning oldini oladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Infeksion jarayonning o'ziga xos belgilari",
+   "content": [
+    "Infeksion kasalliklarga xos: aniq qo'zg'atuvchi bor, yuqumlilik (kontagiozlik), kechishida davriylik (inkubatsiya, prodrom, avj, tuzalish), immunitet hosil bo'lishi, epidemik tarqalish imkoniyati va laborator tasdiqlash imkoni. Bu belgilar boshqa kasalliklarda yo'q. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchining o'ziga xosligi",
+   "content": [
+    "Har infeksion kasallik o'ziga xos mikroorganizm chaqiradi (etiologik o'ziga xoslik). Kox postulatlari qo'zg'atuvchi-kasallik bog'liqligini isbotlaydi. Bir qo'zg'atuvchi turli klinika, turli qo'zg'atuvchi o'xshash klinika berishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yuqumlilik (kontagiozlik)",
+   "content": [
+    "Infeksion kasallik bemordan sog'lom odamga o'tishi mumkin. Yuqumlilik darajasi qo'zg'atuvchi va yuqish yo'liga bog'liq: qizamiq juda yuqumli, qoqshol yuqumli emas (odamdan odamga o'tmaydi). Yuqumlilik tarqalish va epidemiyaga sabab. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Kontagiozlik indeksi",
+   "content": [
+    "Kontagiozlik indeksi - moyil odamlar ichida infeksiya yuqish ulushi: qizamiq 95-100 foiz, suvchechak 90, ko'k yo'tal 70-80, difteriya 10-20, poliomielit 1 foiz. Bu qo'zg'atuvchi xususiyatlari va aholi immunitetiga bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Davriylik",
+   "content": [
+    "Kasallik ketma-ket davrlardan o'tadi: inkubatsiya (belgisiz), prodromal (umumiy belgilar), avj (aniq klinika), tuzalish (rekonvalessensiya). Davrlarning davomiyligi turli infeksiyalarda farq qiladi va tashxis hamda epidemiologik nazorat uchun muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immunitet hosil bo'lishi",
+   "content": [
+    "Infeksion kasallikdan keyin ko'pincha immunitet shakllanadi (qizamiq, qizilcha - umrbod, gripp - qisqa, difteriya - o'rtacha). Ayrim infeksiyalarda (OIV, bezgak) immunitet yetarli emas. Immunitet vaksinalar yaratish uchun asos. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Patogenlik va virulentlik",
+   "content": [
+    "Patogenlik - mikroorganizmning kasallik chaqirish qobiliyati (tur belgisi), virulentlik - shtamm patogenligining darajasi (miqdoriy). Virulentlik LD50 yoki ID50 bilan o'lchanadi: kichik doza kasallik chaqirsa, shtamm yuqori virulent. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virulentlik omillari",
+   "content": [
+    "Virulentlik omillari: adgeziya (pili, adgezinlar), invaziya (gialuronidaza, kollagenaza), kapsula (fagotsitozdan himoya), toksinlar, immun javobdan qochish (IgA proteaza, antigen o'zgarishi), temir olish (sideroforlar). Ular genetik jihatdan boshqariladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Patogenlik orollari",
+   "content": [
+    "Virulentlik genlari xromosoma yoki plazmidada «patogenlik orollari»da guruhlanadi. Bu orollar gorizontal ko'chib o'tadi va yangi patogen shakllanishiga olib keladi (masalan, enterotoksigen ichak tayoqchasi). [1, 5]"
+   ]
+  },
+  {
+   "heading": "Infeksion doza",
+   "content": [
+    "Kasallik chaqirish uchun minimal mikrob miqdori infeksion doza (ID50): shigella 10-100 hujayra, salmonella 10 ning 5 darajasi, vabo vibrioni 10 ning 8 darajasi, qizamiq virusi 1-10 zarra. Doza va virulentlik birga kasallik og'irligini belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Makroorganizmning ahamiyati",
+   "content": [
+    "Kasallik rivojlanishi odamning yoshi, jinsi, immunitet holati, oziqlanishi, qo'shma kasalliklari, genetik moyilligi va tibbiy aralashuvlariga bog'liq. Bir qo'zg'atuvchi turli odamlarda turlicha namoyon bo'ladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tashqi muhit ahamiyati",
+   "content": [
+    "Iqlim, mavsum, sanitariya, aholi zichligi, ovqatlanish, ijtimoiy-iqtisodiy sharoit, tibbiy xizmat va emlash infeksion jarayonga ta'sir qiladi. Bu omillar epidemik jarayonni belgilaydi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Infeksion jarayon shakllari: belgisiz",
+   "content": [
+    "Belgisiz (inapparant) infeksiyada klinik belgilar yo'q, lekin laboratoriyada qo'zg'atuvchi yoki antitelolar topiladi. Poliomielit, gepatit A, meningokokkda ko'p. Belgisiz tashuvchilar epidemiologik xavfli. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Infeksion jarayon: manifest shakl",
+   "content": [
+    "Manifest infeksiyada klinik belgilar aniq. U o'tkir, surunkali, yengil, og'ir, tipik va atipik bo'lishi mumkin. Og'irlik qo'zg'atuvchi virulentligi va organizm himoyasiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sporadik va epidemik holatlar",
+   "content": [
+    "Infeksion kasalliklar sporadik (yakka holatlar), epidemiya (ma'lum hududda tez ko'tarilish), pandemiya (butun dunyoda) shaklida bo'ladi. Qo'zg'atuvchi yuqumliligi va aholi immuniteti shunga ta'sir qiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Mikrob tashuvchilik",
+   "content": [
+    "Tashuvchilik - kasallik belgisiz mikrob tashish. U o'tkir (3 oygacha), surunkali (3 oydan ortiq, tifo, gepatit B), tranzitor shakllarida. Tashuvchilar manba sifatida xavfli, chunki ular o'zlarini kasal deb bilmaydi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Infeksion jarayonda immun tizimi",
+   "content": [
+    "Organizm himoyasi nospesifik (teri, shilliq qavat, fagotsitoz, komplement) va spesifik (antitelolar, T-hujayralar) omillardan iborat. Kasallik himoya va patogen kuchi o'rtasidagi kurash natijasi. Immun javob ba'zan kasallikni kuchaytiradi (immunopatologiya). [1, 4]"
+   ]
+  },
+  {
+   "heading": "Gospital infeksiyalar",
+   "content": [
+    "Gospital (kasalxona) infeksiyalari bemorlarga davolash paytida tushadi, bir necha kundan keyin paydo bo'ladi. Qo'zg'atuvchilar chidamli (MRSA, psevdomonad), immun tanqislik, kateter, operatsiyalar xavf omillari. Nazorat gigiyena va sterilizatsiyaga tayanadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Opportunistik infeksiyalar",
+   "content": [
+    "Opportunistik infeksiyalar shartli patogenlar chaqiradi va immuniteti susaygan bemorlarda (OIV, leykoz, transplantatsiya) uchraydi. Sog'lom odamlarda kam kasallik beradi. Pnevmotsist, kandida, aspergill, sitomegalovirus misol. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Reinfeksiya va superinfeksiya",
+   "content": [
+    "Reinfeksiya - tuzalgandan keyin o'sha qo'zg'atuvchi bilan qayta kasallanish, superinfeksiya - kasallik davomida yana shu qo'zg'atuvchi bilan zararlanish, residiv - kasallik qaytalanishi (ichki manbadan). Bu atamalar kechishni tushuntiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Aralash va ikkilamchi infeksiya",
+   "content": [
+    "Aralash infeksiya - bir vaqtda bir necha qo'zg'atuvchi, ikkilamchi - asosiy kasallikka boshqa mikrob qo'shilishi (gripp ustiga bakterial pnevmoniya). Bunday holatlar kechish og'irligini oshiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Laborator tasdiqlash",
+   "content": [
+    "Infeksion jarayon qo'zg'atuvchini ajratish, antigen yoki nuklein kislota aniqlash, antitelo aniqlash orqali tasdiqlanadi. Natija klinika va epidemiologiya bilan birga baholanadi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Infeksion jarayon qo'zg'atuvchi, makroorganizm va tashqi muhit o'zaro ta'siri natijasi. Uning o'ziga xos belgilari: etiologik o'ziga xoslik, yuqumlilik, davriylik, immunitet hosil bo'lishi. Patogenlik va virulentlik qo'zg'atuvchi xossalarini, infeksion doza va organizm holati kasallik kechishini belgilaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

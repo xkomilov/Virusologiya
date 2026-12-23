@@ -1,0 +1,161 @@
+{
+ "number": 63,
+ "title": "63. Fagning mikrob hujayrasiga ta'siri.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Fag bakteriya hujayrasiga ta'siri uning ko'payish siklini belgilaydi. Virulent fag bakteriyani o'ldirib, ichida ko'payadi (litik sikl), mo'tadil fag esa hujayra genomiga qo'shilib, lizogeniya hosil qiladi. Bu jarayonlarni bilish fagoterapiya va genetikaning asosi. [1, 2]",
+    "Ushbu mavzuda fag ko'payishining bosqichlari, litik va lizogen sikl, lizogen konversiya, transduksiya va bakteriya himoya tizimlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fag va bakteriya o'zaro ta'sir turlari",
+   "content": [
+    "Faglar bakteriya bilan ikki xil munosabatda bo'ladi: litik (virulent faglar) va lizogen (mo'tadil faglar). Bundan tashqari, surunkali infeksiyalar (M13) va psevdolizogeniya ham mavjud. Ta'sir fag turi va sharoitga bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Litik sikl: adsorbsiya",
+   "content": [
+    "Fag dum tolalari bilan bakteriya yuzasidagi o'ziga xos retseptorga (LPS, oqsil, teyxoy kislota, pili) bog'lanadi. Bu qaytar, so'ng qaytmas birikish. Retseptor bo'lmasa, fag zararlay olmaydi. Adsorbsiya fag o'ziga xosligini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Litik sikl: kirish",
+   "content": [
+    "Bazal plastinka birikgach, dum qobig'i qisqaradi, nay devorni teshadi, lizotsimga o'xshash ferment peptidoglikanni parchalaydi va nuklein kislota bakteriya sitoplazmasiga o'tadi. Oqsil qobig'i tashqarida qoladi («bo'sh» kapsid). [1, 3]"
+   ]
+  },
+  {
+   "heading": "Litik sikl: eklips davri",
+   "content": [
+    "Fag genomi bakteriya fermentlarini egallaydi: bakteriya DNK si parchalanadi, fag genlari transkripsiyalanadi, fag nuklein kislotasi replikatsiya qilinadi va fag oqsillari sintezlanadi. Bu davrda hujayra ichida tayyor fag topilmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Litik sikl: yig'ilish",
+   "content": [
+    "Yangi fag zarrachalari bosh, dum va tolalardan yig'iladi, DNK boshga joylanadi. Yig'ilish bir necha daqiqada tugaydi. Ichak tayoqchasida T4 fagi 25-30 daqiqada 100-200 yangi zarracha hosil qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Litik sikl: lizis",
+   "content": [
+    "Fag holin oqsili membranada teshik hosil qiladi, endolizin peptidoglikanni parchalaydi, hujayra yorilib (lizis) yangi fag zarralari chiqadi. Yangi faglar boshqa bakteriyalarni zararlaydi. Bu bakteriya kulturasi tiniqlashishiga sabab. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bir bosqichli o'sish egri chizig'i",
+   "content": [
+    "Fagning ko'payishi bir bosqichli o'sish egri chizig'i bilan tavsiflanadi: yashirin (latent) davr, ko'tarilish davri va yuqori plato. Latent davr 10-40 daqiqa, «portlash o'lchami» (bir hujayradan chiqadigan fag soni) 50-200. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Lizogen sikl",
+   "content": [
+    "Mo'tadil fag genomi hujayra xromosomasiga qo'shiladi (profag, lizogen holat) va bakteriya bilan birga bo'linadi. Repressor oqsil litik genlar ifodasini to'sadi. Bunday bakteriya lizogen deyiladi va shu fagga chidamli bo'ladi (immunitet). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Profagning faollashishi",
+   "content": [
+    "UB nur, kimyoviy moddalar yoki boshqa stress SOS javobini ishga tushiradi, repressor parchalanadi, profag xromosomadan ajraladi va litik sikl boshlanadi (induksiya). Bu lizogenlik beqarorligini va fag tarqalish yo'lini ko'rsatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Lambda fagi",
+   "content": [
+    "Lambda fagi lizogeniya va litik sikl o'rtasidagi tanlov (genetik kalit) modeli. CI repressor lizogeniyani, Cro litik siklni boshqaradi. Bu model gen faoliyatini boshqarish tamoyillarini ochgan. Lambda vektor sifatida ham ishlatiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Lizogen konversiya",
+   "content": [
+    "Profag bakteriyaga yangi xossa beradi: toksin hosil qilish, virulentlik. Masalan, difteriya tayoqchasi toksini, vabo toksini, botulizm toksini, A guruh streptokokklari eritrogen toksini profag genlari bilan kodlanadi. Fagdan xoli bakteriya zararsiz bo'ladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Transduksiya",
+   "content": [
+    "Transduksiya - fag yordamida bakteriya genlarining boshqa bakteriyaga ko'chishi. Umumiy transduksiyada fag tasodifan bakteriya DNK bo'lagini oladi. Maxsus transduksiyada profag qo'shni genlar bilan ajraladi. Bu gen tarqalishining muhim yo'li. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Transduksiya va chidamlilik",
+   "content": [
+    "Transduksiya orqali antibiotiklarga chidamlilik genlari bakteriyalar o'rtasida tarqaladi, stafilokokk, streptokokk, salmonellada. Shu sababli faglar gorizontal gen almashinuvining vositachisi. Bu klinikada chidamlilik tarqalishiga hissa qo'shadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Bakteriyaning fagga qarshi himoyasi",
+   "content": [
+    "Bakteriyalar fagga qarshi retseptor o'zgartirish, restriksiya-modifikatsiya tizimi, CRISPR-Cas tizimi, abortiv infeksiya va kapsula bilan himoyalanadi. CRISPR bakteriya immuniteti sifatida topildi va keyin genetik muhandislikning asosiy vositasiga aylandi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "CRISPR-Cas tizimi",
+   "content": [
+    "CRISPR-Cas fag DNK parchalarini xotirada saqlaydi va qayta kirgan fagni taniydi, uni Cas fermentlari kesadi. Bu bakteriyada adaptiv immunitet analogi. Tizim genom tahrirlashda keng qo'llanadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Fagning ta'sirini ko'rsatuvchi hodisalar",
+   "content": [
+    "Suyuq muhitda fag bakteriya kulturasi tiniqlashishi, qattiq muhitda blyashka (shaffof dog'), fagga chidamli koloniyalar paydo bo'lishi fag ta'sirining belgilari. Bu fagni aniqlash va titrlash uchun ishlatiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Fag va bakteriya birgalikdagi evolyutsiyasi",
+   "content": [
+    "Fag va bakteriya o'zaro raqobatda evolyutsiyalanadi: bakteriya chidamlilik hosil qiladi, fag yangi retseptorga moslashadi. Bu «qizil malika» dinamikasi tabiatda populyatsiyalarni tartibda ushlab turadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fag ta'siriga omillar",
+   "content": [
+    "Fag ta'siri harorat, pH, ion tarkibi (Ca, Mg), bakteriya fiziologik holati, fag va bakteriya nisbati (infeksiya ko'pligi, MOI) ga bog'liq. Optimal sharoitda ta'sir tez va to'liq bo'ladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Fagoterapiyaga tatbiqi",
+   "content": [
+    "Litik fag patogen bakteriya sonini kamaytiradi. Fag o'zi ko'payadi, bakteriya bor joyda ko'p bo'ladi (o'z-o'zidan dozalash). Bakteriya yo'qolgach, fag ham yo'qoladi. Bu fagoterapiyaning farmakologik o'ziga xosligi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Fag ta'sirida bakteriya o'zgarishi",
+   "content": [
+    "Bakteriya fagga chidamli shtamm hosil qilganda ba'zan antibiotikka sezgirlik tiklanadi, virulentlik pasayadi (evolyutsion savdo). Bu fag va antibiotik birgalikdagi davolash strategiyasiga asos bo'ladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Fag laboratoriya amaliyotida",
+   "content": [
+    "Fag ta'siri fagotiplash (shtammni fagga sezgirlik bilan aniqlash), fag amplifikatsiyasi va fag asosidagi tashxis testlarida ishlatiladi. Bu usul sil, kuydirgi, stafilokokk tashxisida tadqiq qilingan. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Fag bilan ishlashda faglar sut sanoati kabi sohalarni ifloslantirishi mumkinligini hisobga olib, alohida asboblar, filtrlash va dezinfeksiya qo'llanadi. Faglarni inaktivlash uchun gipoxlorit, UB, avtoklav ishlatiladi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fag adsorbsiya, nuklein kislota kirishi, eklips, yig'ilish va lizis bosqichlaridan iborat litik sikl yoki lizogen sikl orqali bakteriyaga ta'sir qiladi. Lizogen konversiya va transduksiya genlar tarqalishiga olib keladi. Bakteriya CRISPR va boshqa tizimlar bilan himoyalanadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

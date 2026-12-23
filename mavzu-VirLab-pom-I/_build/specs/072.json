@@ -1,0 +1,168 @@
+{
+ "number": 72,
+ "title": "72. Infeksiyaning yuqish yo'llari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Infeksiyaning yuqish yo'llari qo'zg'atuvchining manbadan sog'lom odamga o'tish usullari. Yuqish mexanizmi uch bosqichdan iborat: qo'zg'atuvchining manbadan chiqishi, tashqi muhitda bo'lishi va yangi organizmga kirishi. Yo'lni bilish profilaktikaning aniq choralarini belgilaydi. [1, 2]",
+    "Ushbu mavzuda yuqish mexanizmlari, yo'llari (aerogen, fekal-oral, transmissiv, kontakt, vertikal, parenteral), yuqish omillari va profilaktika ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yuqish mexanizmi",
+   "content": [
+    "Yuqish mexanizmi (Gromashevskiy ta'limoti) uch fazadan: manbadan chiqish, tashqi muhitda saqlanish va yangi organizmga kirish. Har mexanizm qo'zg'atuvchi organizmda joylashgan joyiga bog'liq: nafas yo'li - aerogen, ichak - fekal-oral, qon - transmissiv. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'llari va omillari",
+   "content": [
+    "Yuqish yo'li - mexanizm amalga oshadigan aniq sharoit (havo, suv, oziq-ovqat, kontakt, vektor). Yuqish omillari - qo'zg'atuvchini manbadan oluvchiga olib o'tadigan ob'ektlar (suv, sut, qo'l, buyum, chivin). Yo'l va omil tushunchalari bir-biridan farq qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Aerogen mexanizm",
+   "content": [
+    "Qo'zg'atuvchi nafas yo'lidan chiqib, havo orqali nafas yo'liga kiradi. Yo'llari: havo-tomchi (yo'tal, aksirish, yaqin kontaktda) va havo-chang (qurigan balg'am, chang). Gripp, qizamiq, sil, difteriya, ko'k yo'tal, meningokokk, COVID-19 shu yo'l bilan yuqadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Havo-tomchi yo'li",
+   "content": [
+    "Yirik tomchilar (5 mkm dan katta) 1-2 metrgacha tarqaladi, mayda aerozollar (5 mkm dan kichik) havoda uzoq turadi va chuqur nafas yo'liga kiradi. Qizamiq, sil, suvchechak aerozol orqali tarqaladi. Shamollatish va niqob chora. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Havo-chang yo'li",
+   "content": [
+    "Qo'zg'atuvchi quritilgan balg'am yoki changda chang bilan havoga ko'tarilib nafas olinadi. Sil, kuydirgi (o'pka shakli), Q-isitma bu yo'l bilan yuqadi. Chang bilan bog'liq ish joylarida himoya talab etiladi. Nam tozalash foydali. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fekal-oral mexanizm",
+   "content": [
+    "Qo'zg'atuvchi najas bilan chiqib, og'iz orqali kiradi. Yo'llari: suv, oziq-ovqat, kontakt-maishiy (ifloslangan qo'l, buyum). Tifo, dizenteriya, vabo, salmonellyoz, gepatit A, poliomielit, rotavirus infeksiyalari. Past sanitariya sharoitida keng tarqaladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Suv yo'li",
+   "content": [
+    "Ifloslangan suv (daryo, quduq, vodoprovod) ichganda yoki yuvinganda yuqadi. Suv epidemiyalari to'satdan, ko'p odamga, suv iste'mol qiluvchi hududda paydo bo'ladi. Vabo, tifo, gepatit A, leptospiroz shunday tarqaladi. Xlorlash va filtrlash chora. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Oziq-ovqat yo'li",
+   "content": [
+    "Oziq-ovqat orqali ichak infeksiyalari, zaharlanishlar, brutsellyoz, listerioz yuqadi. Mahsulot ifloslanishi xomashyo, qayta ishlash yoki xodimdan bo'ladi. Oziq-ovqat epidemiyalari bir xil mahsulotni iste'mol qilgan odamlar o'rtasida paydo bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kontakt-maishiy yo'l",
+   "content": [
+    "Qo'zg'atuvchi qo'l va ifloslangan buyumlar (idish, sochiq, o'yinchoq) orqali yuqadi. Bolalar muassasalari, kasalxonalarda ahamiyatli. Shigella, gepatit A, stafilokokk, qo'tir shunday tarqaladi. Qo'l gigienasi eng samarali chora. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Transmissiv mexanizm",
+   "content": [
+    "Qo'zg'atuvchi qon so'ruvchi hasharotlar (chivin, bit, burga, kana) orqali yuqadi. Hasharot mexanik yoki biologik vektor bo'lishi mumkin. Bezgak, tif (bit), vabo bubon (burga), kana ensefaliti, Dengue shunday. Vektor nazorati va himoya choralari qo'llanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Vektor turlari",
+   "content": [
+    "Obligat-transmissiv infeksiyalar faqat vektor orqali (bezgak, kana ensefaliti), fakultativ-transmissivlar vektor va boshqa yo'l bilan (tulyaremiya, vabo bubon). Biologik vektorda qo'zg'atuvchi ko'payadi yoki rivojlanadi, mexanik vektorda faqat o'tkaziladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kontakt mexanizm",
+   "content": [
+    "To'g'ridan-to'g'ri aloqa (teri, shilliq qavat) yoki bilvosita buyumlar orqali. Jinsiy yo'l (zaxm, gonoreya, OIV, gepatit B), teri kontakti (qo'tir, mikozlar), hayvon tishlashi (quturish). Himoya vositalari va gigiyena bilan oldini olinadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Parenteral yo'l",
+   "content": [
+    "Qon va uning mahsulotlari, in'ektsiya, tibbiy muolajalar, tatuirovka va steril bo'lmagan asboblar orqali yuqadi. Gepatit B, C, D, OIV, bezgak shu yo'l bilan. Bir martalik asboblar, donor tekshiruvi va sterilizatsiya asosiy chora. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Vertikal yo'l",
+   "content": [
+    "Qo'zg'atuvchi onadan bolaga homiladorlik (transplatsentar), tug'ruq va emizish davrida o'tadi. Qizilcha, sitomegalovirus, toksoplazmoz, OIV, gepatit B, zaxm, listerioz shunday. Skrining, davo, emlash va kerak bo'lsa kesar kesish xavfni kamaytiradi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Gorizontal yo'l",
+   "content": [
+    "Boshqa barcha yuqish yo'llari (havo, oziq, kontakt, vektor) gorizontal deyiladi: bir avlod ichida odamdan odamga. Vertikal yo'lga qarama-qarshi. Ko'pchilik infeksiyalar gorizontal tarqaladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Iatrogen yo'l",
+   "content": [
+    "Tibbiy muolajalar (operatsiya, in'ektsiya, endoskopiya, dializ, qon quyish) paytida yuqadigan infeksiyalar iatrogen deyiladi. Gospital infeksiyalarning muhim qismi. Sterilizatsiya, asepsis va xodim tayyorgarligi bilan oldini olinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yuqish omillari",
+   "content": [
+    "Eng muhim omillar: suv, oziq-ovqat, havo, qo'l, maishiy buyumlar, tuproq, qon, hasharot, tibbiy asbob. Epidemiologik tekshiruvda omillar tahlil qilinib, aniq yo'l aniqlanadi. Yuqish omili ham sanitariya choralari ob'ekti. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'lini aniqlash",
+   "content": [
+    "Epidemiologik tahlil kasallanish xususiyati (vaqt, joy, guruh), anamnez va laboratoriya bilan yuqish yo'lini aniqlaydi. Masalan, suv epidemiyasi bir vaqtning o'zida ko'p odam, oziq-ovqat epidemiyasi bir ovqatni yegan guruh orasida. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'lini uzish",
+   "content": [
+    "Aerogen infeksiyalarda niqob, shamollatish, izolyatsiya; fekal-oral - suv va oziq-ovqat sanitariyasi, qo'l yuvish, dezinfeksiya; transmissiv - vektor nazorati; parenteral - sterilizatsiya, bir martalik asbob; jinsiy - himoya vositalari. Yo'lga mos chora tanlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ko'p yo'lli infeksiyalar",
+   "content": [
+    "Ba'zi infeksiyalar bir necha yo'l bilan yuqadi: tulyaremiya (vektor, havo, oziq), vabo (suv, oziq, kontakt), gepatit B (parenteral, jinsiy, vertikal). Bunday holatda profilaktika kompleks bo'lishi kerak. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qo'l gigienasi",
+   "content": [
+    "Qo'l gigienasi ko'p yuqish yo'llarini uzadi: sovun va suv bilan 20-40 soniya yoki spirtli antiseptik. Tibbiyotda «besh lahza» qoidasi (bemorga tegishdan oldin, aseptik ish oldidan, suyuqlik bilan kontaktdan keyin, bemordan keyin, bemor atrofidan keyin). [1, 3]"
+   ]
+  },
+  {
+   "heading": "Epidemik ahamiyati",
+   "content": [
+    "Yuqish yo'li kasallik tarqalish tezligi va shaklini belgilaydi: aerogen yo'l tez va keng, fekal-oral mavsumiy va sanitariyaga bog'liq, transmissiv hududiy (vektor yashaydigan joy), parenteral esa sekin, xavf guruhlarida. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Laboratoriya va klinikada xodimlar qo'zg'atuvchining yuqish yo'liga mos himoyalanadi: aerogenda respirator, parenteralda qo'lqop va ko'zoynak, fekal-oralda qo'l gigienasi. Standart ehtiyot choralari barcha bemorlarga qo'llanadi. [3, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Infeksiyaning yuqish mexanizmlari aerogen, fekal-oral, transmissiv, kontakt va parenteral turlarga bo'linadi, yo'llari va omillari ularni amalga oshiradi. Vertikal va gorizontal, iatrogen yo'llar ham bor. Yuqish yo'lini aniqlash va uzish epidemik jarayonni to'xtatishning asosi. [1, 2]"
+   ]
+  }
+ ],
+ "references": [
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

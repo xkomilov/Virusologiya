@@ -1,0 +1,172 @@
+{
+ "number": 104,
+ "title": "104. Asta-sekin yuzaga chiqadigan allergik reaksiyalar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Asta-sekin (kechikkan) yuzaga chiqadigan allergik reaksiyalar IV tur o'ta sezgirlik bo'lib, allergen bilan kontaktdan 24-72 soat o'tgach rivojlanadi. Ular antitelolarga emas, sensibilizatsiyalangan T-limfotsitlarga bog'liq. Infeksion allergiya, kontakt dermatit va transplantatni rad etish shu turga kiradi. [1, 2]",
+    "Ushbu mavzuda kechikkan reaksiyalarning mexanizmi, hujayralari, mediatorlari, klinik shakllari, tashxisi va davo asoslari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ta'rif",
+   "content": [
+    "Kechikkan turdagi o'ta sezgirlik (DTH) - antigen bilan sensibilizatsiyalangan T-hujayralarning takroriy kontaktda faollashib, yallig'lanish chaqirishi. Reaksiya 24-72 soatda yuqori nuqtaga chiqadi va kunlab davom etadi. Zardob bilan boshqa organizmga o'tkazilmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tarixi",
+   "content": [
+    "Koch 1890 yilda silga chalingan hayvonga tuberkulin kiritilganda joyida yallig'lanish paydo bo'lishini ko'rdi (Koch hodisasi). Keyin Pirke va Mantu bu hodisani sil tashxisi uchun ishlatdi. Hujayra immuniteti keyinroq T-hujayralar bilan bog'landi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Reaksiyaning ikki bosqichi",
+   "content": [
+    "Birinchi bosqich - sensibilizatsiya: antigen dendritik hujayralar tomonidan T-limfotsitlarga taqdim etilib, antigenga xos xotira T-hujayralar hosil bo'ladi (1-2 hafta). Ikkinchi bosqich - efferent: takroriy kontaktda xotira T-hujayralar faollashib, sitokin ajratadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ishtirok etuvchi hujayralar",
+   "content": [
+    "Asosiy hujayralar: CD4+ Th1 (IFN-gamma, TNF, IL-2), CD8+ sitotoksik T-hujayralar, makrofaglar, Langergans hujayralari (teri). Th1 makrofaglarni faollashtiradi, CD8 zararlangan hujayrani yo'qotadi. Antitelolar ishtirok etmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mediatorlar",
+   "content": [
+    "Sitokinlar (IFN-gamma, TNF-alfa, IL-2, makrofag migratsiyasini to'sivchi omil, xemokinlar) monotsitlarni to'qimaga chaqiradi va faollashtiradi. Natijada mononuklear infiltratsiya, shish va to'qima shikastlanishi rivojlanadi. Gistamin asosiy rol o'ynamaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tuberkulin turi",
+   "content": [
+    "Tuberkulin reaksiyasi (Mantu) kechikkan reaksiyaning namunasi: PPD teri ichiga yuboriladi, 48-72 soatda qizarish va infiltrat (papula) hosil bo'ladi. Gistologik: limfotsit va monotsit infiltrati. Sil infeksiyasi yoki BCG ni ko'rsatadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Granulematoz turi",
+   "content": [
+    "Antigen yo'qotilmasa (sil, lepra, sarkoidoz, brutsellyoz), makrofaglar epiteloid va gigant hujayralarga aylanib, granuloma hosil qiladi. Bu 3-4 haftada rivojlanadi va surunkali yallig'lanish bilan kechadi. Markazda nekroz (kazeoz) bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kontakt dermatit",
+   "content": [
+    "Kontakt dermatit - teri bilan tegib turgan gapten (nikel, xrom, kauchuk, dori, kosmetika, o'simlik smolasi) ga kechikkan reaksiya. Teri oqsillari bilan birikkan gapten T-hujayralarni sensibilizatsiya qiladi. Takroriy kontaktda 24-72 soatda qizarish, vezikula, qichishish paydo bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Infeksion allergiya",
+   "content": [
+    "Infeksion allergiya (sil, brutsellyoz, tulyaremiya, zamburug'lar, toksoplazmoz) kechikkan turga misol. U infeksiyani tashxislashda (teri sinamalari) ishlatiladi. Hujayra ichida yashovchi mikroblarga qarshi immunitet shu mexanizm bilan bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Transplantatni rad etish",
+   "content": [
+    "Transplantatdagi begona HLA antigenlari qabul qiluvchining T-hujayralarini faollashtiradi, sitotoksik T-hujayralar va makrofaglar transplantatni yo'qotadi (o'tkir rad etish 1-3 oyda). Immunosupressorlar (siklosporin, takrolimus, steroidlar) rad etishni oldini oladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Autoimmun kasalliklar",
+   "content": [
+    "Ayrim autoimmun kasalliklar (ko'p skleroz, 1-tur diabet, revmatoid artrit, ba'zi tireoiditlar) T-hujayralar vositasidagi kechikkan reaksiya mexanizmi bilan rivojlanadi. Autoantigenga javob to'qima shikastlanishiga olib keladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Klinik belgilar",
+   "content": [
+    "Mahalliy shakl: qizarish, qalinlashish (infiltrat), vezikula, qichishish, teri qatlamlanishi, 1-3 kunda kuchayadi. Tizimli shakl: isitma, umumiy holsizlik, a'zolar zararlanishi. Reaksiya antigen yo'qolgach, 1-2 haftada pasayadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Gistologik ko'rinish",
+   "content": [
+    "Teri biopsiyasida perivaskulyar mononuklear infiltrat (limfotsit, makrofag), epiteliy shishi (spongioz), keyinchalik nekroz va granulema topiladi. Neytrofillar ham, eozinofillar ham ustun emas. Gistologiya tashxisga yordam beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tashxis",
+   "content": [
+    "Tashxis anamnez, klinik ko'rinish va teri sinamalari (patch-test - kontakt dermatit, intradermal - tuberkulin) bilan qo'yiladi. Patch-testda gaptenlar yopishtirib qo'yilib, 48 va 72 soatdan keyin natija baholanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tuberkulin sinamasi texnikasi",
+   "content": [
+    "Mantu sinamasida 2 TB (tuberkulin birlik) PPD 0,1 ml hajmda bilak ichki yuzasiga teri ichiga kiritiladi. 72 soatda papula ko'ndalang diametri lineyka bilan o'lchanadi (qizarish emas). Qoidalarga rioya qilinmasa, natija noto'g'ri. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Patch-test",
+   "content": [
+    "Patch-test shubhali allergen standart konsentratsiyada alyuminiy kameralarda teriga yopishtirilib, 48 soatdan keyin olinib, 72-96 soatda baholanadi. Eritema, infiltrat, vezikula - musbat. Allergenni aniqlash va undan qochishga imkon beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "IGRA testlari",
+   "content": [
+    "IFN-gamma ajralish testlari (QuantiFERON, T-SPOT) silga xos antigenlarga T-hujayralarning javobini in vitro o'lchaydi. Ular BCG ta'siriga bog'liq emas, tuberkulin sinamasiga nisbatan spesifikroq. Yashirin sil tashxisida ishlatiladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Davo asoslari",
+   "content": [
+    "Allergen bilan kontaktni to'xtatish, mahalliy glyukokortikoid mazlar, namlovchi vositalar, antigistaminlar (qichishishda), og'ir holatlarda sistemali steroidlar va immunosupressantlar. Infeksion allergiyada asosiy infeksiya davolanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Desensibilizatsiya",
+   "content": [
+    "Kontakt allergenlar uchun desensibilizatsiya samarasiz yoki cheklangan, shu sababli allergenni chetlash asosiy usul. Ayrim holatlarda (o'simlik smolasi, nikel) kichik doza ichish orqali tolerantlik berish tavsiya qilinishi mumkin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Kasbiy dermatit",
+   "content": [
+    "Kasbiy kontakt dermatit sanoatda (metall, smola, bo'yoq, tozalash vositalari), tibbiyotda (lateks, antiseptik), kosmetologiyada rivojlanadi. Himoya qo'lqop, krem, kasbiy ko'rik, ish joyini almashtirish zarur bo'lishi mumkin. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Dorilar sabab bo'lganda",
+   "content": [
+    "Dori allergiyasining kechikkan shakllari (toshma, DRESS sindromi, Stivens-Jonson sindromi) T-hujayralar bilan bog'liq va xavfli bo'lishi mumkin. Shubhali dori darhol to'xtatiladi, shifokorga murojaat qilinadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Bilvosita va aralash omillar",
+   "content": [
+    "Ba'zi reaksiyalar (astma, atopik dermatit) I va IV tur mexanizmlarini birga o'z ichiga oladi. Allergen tashxisi va davo ham ikki yo'nalishda olib boriladi. Surunkali yallig'lanishda T-hujayra roli ustun. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Allergenni aniqlash va undan qochish, himoya vositalari, terini parvarish qilish, tuberkulin sinamasi uchun standart qoidalar, dorilar uchun anamnez va xodimlar ma'lumoti. Kasbiy allergiyani erta aniqlash uchun profilaktik ko'riklar. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Tuberkulin va allergenlar bilan ishlashda steril shpris, qo'lqop, chiqindini zararsizlantirish va xodimlarni o'qitish zarur. Silga gumon bemor namunalari bilan ishlash BSL-3 darajasida o'tkaziladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Asta-sekin yuzaga chiqadigan allergik reaksiyalar IV tur bo'lib, T-limfotsitlar va makrofaglar vositasida 24-72 soatda rivojlanadi. Misollar: tuberkulin sinamasi, kontakt dermatit, infeksion allergiya, transplantatni rad etish. Tashxis teri sinamalariga, davo allergenni bartaraf qilishga asoslanadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "number": 3,
+ "title": "3. Viruslarni xo'jayin to'qimalariga kirish bosqichlari va ta'siri.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar xo'jayin organizmiga kirib, hujayralarda ko'payishi uchun bir necha bosqichdan o'tadi: yopishish, kirish, genomni ozod qilish, replikatsiya, yig'ilish va chiqish. Virus ta'siri hujayra funksiyasi buzilishi, o'lishi yoki o'zgarishi bilan ifodalanadi. Bu jarayonlar kasallik klinikasini belgilaydi. [1, 2]",
+    "Ushbu mavzuda virusning hujayraga adsorbsiyasi, penetratsiyasi, deproteinizatsiyasi, biosintezi, yig'ilishi va chiqishi hamda hujayradagi o'zgarishlar ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tamoyil",
+   "content": [
+    "Virus hujayraga kirishi uchun hujayra yuzasida retseptor mavjud bo'lishi zarur. Virus-retseptor mosligi virusning xo'jayin doirasi (tropizm) va a'zo selektivligini belgilaydi. Bosqichlar ketma-ket kechadi va bir siklning davomiyligi bir necha soatdan bir necha kungacha. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Adsorbsiya",
+   "content": [
+    "Adsorbsiya - virusning hujayra yuzasiga yopishishi: virus yuza oqsili (gripp - gemagglyutinin, OIV - gp120, koronavirus - spayk) hujayra retseptoriga bog'lanadi. Bosqich haroratga bog'liq emas, tuzlar va pH ta'sirida kechadi. Birinchi elektrostatik, so'ng spesifik bog'lanish yuz beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Hujayra retseptorlari",
+   "content": [
+    "Retseptorlar - oqsil, uglevod yoki lipid tabiatli molekulalar. Gripp uchun sialik kislota, OIV uchun CD4 va CCR5 (CXCR4), koronavirus uchun ACE2, poliovirus uchun CD155, qizamiq uchun SLAM. Retseptor bo'lmagan hujayra virusga chidamli bo'ladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Penetratsiya",
+   "content": [
+    "Penetratsiya (kirish) - virus yoki uning genomi hujayra ichiga o'tishi. Usullari: retseptor vositasidagi endotsitoz (pikornavirus, adenovirus, gripp), membrana bilan qo'shilish (OIV, gerpes, qizamiq), to'g'ridan-to'g'ri o'tish. Usul virus turiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Endotsitoz yo'li",
+   "content": [
+    "Endotsitozda virus klatrin bilan qoplangan chuqurcha orqali endosomaga tushadi. Endosomadagi kislotali pH virus oqsilining konformatsiyasini o'zgartirib, o'ram bilan endosoma membranasini qo'shadi (gripp). Kislotali pH ni oshiruvchi moddalar bu jarayonni to'xtatadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Membranalar qo'shilishi",
+   "content": [
+    "Ba'zi o'ramli viruslar neytral pH da bevosita plazmatik membrana bilan qo'shiladi. Qo'shilish oqsili (F oqsili, gp41) virusga va hujayra membranasiga yaqinlashib, ikki qavatni birlashtiradi va nukleokapsidni sitoplazmaga chiqaradi. Qo'shilish ingibitorlari dori sifatida ishlatiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Deproteinizatsiya",
+   "content": [
+    "Deproteinizatsiya (genomni ozod qilish) - nukleokapsid parchalanib, nuklein kislota hujayra ichida erkin qolishi. Jarayon hujayra proteazalari va virus oqsillari ta'sirida yuz beradi. Genom DNK yoki RNK ko'rinishida replikatsiya joyiga (yadro yoki sitoplazma) o'tadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Eklips fazasi",
+   "content": [
+    "Ozod bo'lgan genomdan so'ng virusni hujayra ichida topib bo'lmaydigan davr (eklips) boshlanadi: virion yo'q, yangi zarrachalar hali shakllanmagan. Bu davr 2-12 soatgacha davom etadi va keyin yangi virionlar paydo bo'ladi. Faza virus o'sish egri chizig'ida ko'rinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biosintez: DNK viruslari",
+   "content": [
+    "DNK viruslarining genomi odatda yadroda transkripsiya qilinadi (poksvirusdan tashqari), erta va kech oqsillar sintezlanadi. Erta oqsillar replikatsiya fermentlari, kech oqsillar strukturaviy. DNK replikatsiyasidan keyin kech genlar faollashadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biosintez: RNK viruslari",
+   "content": [
+    "Musbat zanjirli RNK viruslarda genom bevosita mRNK sifatida translatsiya qilinadi. Manfiy zanjirli RNK viruslarda virion polimerazasi mRNK hosil qiladi. Retroviruslarda teskari transkripsiya va DNK provirus integratsiyasi yuz beradi. Replikatsiya sitoplazmada o'tadi (gripp virusidan tashqari). [1, 6]"
+   ]
+  },
+  {
+   "heading": "Hujayra apparatining ishlatilishi",
+   "content": [
+    "Virus oqsil sintezi uchun hujayra ribosomalari, tRNK, aminokislotalar va energiyadan foydalanadi. Hujayra mRNK translatsiyasi to'xtatilib, virus mRNK si ustuvor bo'ladi (host shutoff). Shu sababli hujayra funksiyasi buziladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yig'ilish (morfogenez)",
+   "content": [
+    "Yig'ilishda yangi sintezlangan genom va oqsillar yig'ilib virionlar hosil bo'ladi. Yalang'och viruslar sitoplazma yoki yadroda, o'ramli viruslar membrana yaqinida yig'iladi. Ayrim viruslarda proteolitik pishish (OIV, pikornavirus) zarur. Proteaza ingibitorlari bu bosqichni to'sadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Chiqish",
+   "content": [
+    "Yalang'och viruslar hujayrani parchalab (lizis) chiqadi. O'ramli viruslar kurtaklanish (budding) bilan chiqadi, hujayra o'ramni oladi va kamdan-kam o'ladi. Ayrim viruslar hujayradan hujayraga bevosita o'tadi (sinsitiy, tunnel nanotubalar). Gripp neyraminidazasi chiqishda zarur. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya sikli davomiyligi",
+   "content": [
+    "Bir ko'payish sikli virus turiga qarab 4-6 soat (poliovirus) dan 24-48 soatgacha (gerpes, sitomegalovirus) davom etadi. Bitta hujayradan 100 dan 10 000 gacha virion chiqadi. Chiqqan zarrachalarning bir qismi yuqumli bo'lmasligi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayradagi o'zgarishlar",
+   "content": [
+    "Virus hujayraga turlicha ta'sir qiladi: sitopatik ta'sir (hujayra o'lishi), hujayra o'zgarishi (transformatsiya), hujayra sinsitiyasi, hujayra ichi kiritmalarining paydo bo'lishi, xromosoma shikastlanishi. Ba'zan hujayra funksiyasi saqlanib, virus faqat ko'payadi (persistent infeksiya). [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sitopatik ta'sir",
+   "content": [
+    "Sitopatik ta'sir (STT) - hujayra shaklining o'zgarishi, yumaloqlanishi, monoqatlamdan ajralishi, vakuollanishi, sinsitiy hosil qilishi va lizisi. Bu hujayra kulturasida virusni aniqlash belgisi. Turli viruslar o'ziga xos STT beradi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Kiritmalar",
+   "content": [
+    "Hujayra ichida virus ishlab chiqaradigan zonalarda eozinofil yoki bazofil kiritmalar paydo bo'ladi: quturishda Negri tanachalari, gerpesda yadro kiritmalari, sitomegalovirusda «boyqush ko'zi». Ular patomorfologik tashxis belgisi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Hujayra apoptozi",
+   "content": [
+    "Virus hujayrada apoptozni qo'zg'atishi yoki, aksincha, to'sishi mumkin. Apoptoz infeksiyani cheklash uchun himoya mexanizmi, ba'zi viruslar uni to'sib, ko'proq ko'payadi. Kaspazalar faollashuvi va DNK fragmentatsiyasi kuzatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Transformatsiya va onkogenez",
+   "content": [
+    "Onkogen viruslar hujayrani o'smaga aylantirishi mumkin: DNK genomi integratsiyasi, onkogenlar ifodasi, o'sish nazoratining buzilishi. Papillomavirus E6/E7, gepatit B va C, Epshteyn-Barr virusi va retroviruslar bunga misol. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Lizogenlik va yashirin infeksiya",
+   "content": [
+    "Ba'zi viruslar genomi hujayrada yashirin saqlanadi (gerpes - nerv gangliyasida, OIV - provirus holida, bakteriofag - profag). Faollashishi (stress, immunitet pasayishi) qayta kasallik chaqiradi. Yashirin infeksiya davolashni qiyinlashtiradi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Immun javobdan qochish",
+   "content": [
+    "Virus hujayradan chiqishda yoki hujayra ichida immun tizimdan qochadi: antigen o'zgaruvchanligi, MHC ifodasini kamaytirish, interferon yo'lini to'sish, apoptozni to'xtatish. Bu virusning persistensiyasini ta'minlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Interferon javobi",
+   "content": [
+    "Virus infeksiyasida hujayra interferon (alfa, beta) ishlab chiqaradi, u qo'shni hujayralarda antivirus holatni hosil qiladi. Interferon bilan faollashgan genlar virus replikatsiyasini to'sadi. Ko'p viruslar interferon yo'lini to'sish oqsillariga ega. [3, 11]"
+   ]
+  },
+  {
+   "heading": "Hujayra tropizmi",
+   "content": [
+    "Virus faqat retseptor va kerakli hujayra omillari bo'lgan hujayralarni zararlaydi. Shu sababli kasallik ma'lum a'zoga (nafas yo'li, jigar, nerv sistemasi) yo'nalgan. Tropizm virus oqsillari mutatsiyasi bilan o'zgarib, xo'jayin turini almashtirishi mumkin. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Virusga qarshi dori maqsadlari",
+   "content": [
+    "Dorilar virus siklining aniq bosqichini to'sadi: adsorbsiya va qo'shilish ingibitorlari (enfuvirtid), deproteinizatsiya (amantadin), polimeraza (asiklovir, remdesivir), proteaza (lopinavir), neyraminidaza (oseltamivir). Siklni bilish dori tanlashga yordam beradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya ahamiyati",
+   "content": [
+    "Virusning hujayraga kirishini bilish hujayra kulturasini, sitopatik ta'sirni, tashxis testlarini (antigen, PZR) va neytralizatsiya reaksiyasini tushunishga imkon beradi. Laboratoriya xodimlari bu bosqichlarni bilib, inaktivatsiya usulini tanlaydi. [7, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus xo'jayinga kirishida adsorbsiya, penetratsiya, deproteinizatsiya, biosintez, yig'ilish va chiqish bosqichlaridan o'tadi. Retseptor virus tropizmini belgilaydi. Virusning hujayraga ta'siri sitopatik o'zgarish, transformatsiya yoki yashirin infeksiya ko'rinishida namoyon bo'ladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Piret J., Boivin G. Viral interference between respiratory viruses. Emerging Infectious Diseases, 28(2): 273-281. DOI: 10.3201/eid2802.211727, 2022.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

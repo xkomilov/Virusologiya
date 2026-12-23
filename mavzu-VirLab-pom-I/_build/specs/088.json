@@ -1,0 +1,181 @@
+{
+ "number": 88,
+ "title": "88. Immunitet reaksiyalari va ularning ahamiyati. Amaliyotda qo'llanilishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunitet reaksiyalari - antigen va antitelo (yoki hujayralar) o'rtasidagi ta'sirlashuvga asoslangan laboratoriya usullari. Ular antigen yoki antitelolarni aniqlash, infeksiyalarni tashxislash, immunitet holatini baholash va mikroblarni identifikatsiya qilishda keng qo'llanadi. Bu usullar serologik reaksiyalar deb ham ataladi. [1, 2]",
+    "Ushbu mavzuda immunitet reaksiyalarining tamoyili, turlari, bosqichlari, ishlatiladigan komponentlar, tashxisdagi ahamiyati va sifat nazorati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tamoyil",
+   "content": [
+    "Antigen va antitelo bir-biriga yuqori spesifiklik bilan bog'lanadi (qulf va kalit). Bu bog'lanish vizual belgilar (agglyutinat, presipitat, lizis) yoki belgi (flyuorofor, ferment, radioizotop) orqali ko'rinadi. Reaksiya ikkala tomonning miqdori nisbatiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Serologik reaksiyalar tasnifi",
+   "content": [
+    "Asosiy guruhlar: agglyutinatsiya (korpuskulyar antigen), presipitatsiya (eruvchi antigen), neytralizatsiya (toksin, virus), komplement bog'lanish, belgili reaksiyalar (ELISA, IFA, RIA), lateks-agglyutinatsiya, immunoblot, oqim sitometriyasi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Reaksiya bosqichlari",
+   "content": [
+    "Reaksiya ikki bosqichli: birinchi - spesifik (antigen-antitelo bog'lanishi, ko'rinmaydi), ikkinchisi - nospesifik (ko'rinadigan o'zgarish: cho'kma, g'ovak). Elektrolit (0,85 foiz NaCl) borligi ikkinchi bosqichga zarur. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Reaksiyaga ta'sir qiluvchi omillar",
+   "content": [
+    "Harorat (37 °C), pH (7,0-7,4), elektrolit, antigen va antitelo nisbati, vaqt va reagent sifati natijaga ta'sir qiladi. Prozon hodisasi (juda ko'p antitelo) yolg'on manfiy natija berishi mumkin. Ushbu omillar nazorat qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Reaksiyaning ikki maqsadi",
+   "content": [
+    "Reaksiyalar ikki maqsadda ishlatiladi: noma'lum antigenni ma'lum antitelo (diagnostik zardob) bilan aniqlash (mikrobni identifikatsiya) va noma'lum antitelolarni ma'lum antigen (diagnostikum) bilan aniqlash (bemor zardobini tekshirish, serodiagnostika). [1, 3]"
+   ]
+  },
+  {
+   "heading": "Serodiagnostika",
+   "content": [
+    "Serodiagnostika bemor zardobida antitelo aniqlash orqali infeksiyani tasdiqlaydi. Juft zardob (kasallikning boshida va 10-14 kundan keyin) titr oshishini ko'rsatadi. Bir martalik yuqori titr kasallik fonida ahamiyatli. Antitelo sinfi (IgM yoki IgG) ham aniqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Serotiplash",
+   "content": [
+    "Mikrob izolyatini ma'lum zardoblar bilan reaksiyaga qo'yib, uning serovari (serotipi) aniqlanadi. Salmonella, shigella, pnevmokokk, meningokokk va vabo vibrioni shunday tiplanadi. Bu epidemiologik tahlil uchun muhim. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Titr",
+   "content": [
+    "Titr - reaksiya beradigan zardobning eng yuqori suyultirilish darajasi (masalan, 1:160). Zardob ikki barobar ketma-ket suyultiriladi. Titr oshishi infeksiya yoki emlash natijasi. Standart sharoitda aniqlangan titr taqqoslanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Agglyutinatsiya reaksiyasi",
+   "content": [
+    "Korpuskulyar antigen (bakteriya, eritrotsit) antitelo bilan ko'rinadigan cho'kma hosil qilib yopishadi. Taxminiy (shisha ustida) va kengaytirilgan (probirkada) turlari bor. Vidal, Rayt, Xeddlson, Kumbs reaksiyalari shu tamoyilda. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Presipitatsiya reaksiyasi",
+   "content": [
+    "Eruvchi antigen (toksin, oqsil) zardob antitelosi bilan cho'kma (presipitat) hosil qiladi. Xalqa presipitatsiya, agarda presipitatsiya (Ouxterlon, Elek), immunoelektroforez. Sud tibbiyoti, difteriya toksigenligi va antigen aniqlashda qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Neytralizatsiya reaksiyasi",
+   "content": [
+    "Antitelolar toksin yoki virusni neytrallaydi. Antitoksinni aniqlash, virus infeksiyasini tashxislash (hujayra kulturasida sitopatik ta'sirning to'sib qo'yilishi), vaksina samarasini baholashda ishlatiladi. Bu reaksiya yuqori spesifik. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Komplement bog'lanish reaksiyasi",
+   "content": [
+    "Antigen-antitelo majmuasi komplementni bog'laydi. Indikator tizim (qo'y eritrotsitlari va gemolitik zardob) komplement qolgan yoki qolmaganini ko'rsatadi. Gemoliz yo'q - musbat. Bu klassik serologik reaksiya (Vassermann reaksiyasi). [1, 3]"
+   ]
+  },
+  {
+   "heading": "Belgili reaksiyalar",
+   "content": [
+    "Immunoferment tahlil (ELISA), immunoflyuoressensiya (IFA), radioimmun tahlil, immunoxemilyuminessensiya antitelo yoki antigenni belgi bilan aniqlaydi. Ular yuqori sezgirlik va spesifiklikka ega, hozirgi tashxisning asosiy usullari. [1, 5]"
+   ]
+  },
+  {
+   "heading": "ELISA",
+   "content": [
+    "ELISA'da antigen yoki antitelo qattiq fazaga (plastinka) bog'lanadi, fermentli konyugat qo'shiladi, substrat rang beradi, optik zichlik o'lchanadi. Ko'p namunani bir vaqtda tekshiradi. OIV, gepatit, toksoplazma va boshqa infeksiyalarni skrining qilishda keng ishlatiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Immunoflyuoressensiya",
+   "content": [
+    "IFA'da flyuoressent bo'yoq bilan belgilangan antitelo mikroskop ostida antigenni ko'rsatadi. Bevosita va bilvosita usullari bor. Virus, rikketsiya, spiroxetalarni tez aniqlashda, autoantitelolarni topishda ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunoblot va immunoxromatografiya",
+   "content": [
+    "Immunoblot (Western blot) antigen oqsillarini ajratib, ularga qarshi antitelolarni aniqlaydi (OIV tasdiqlash). Immunoxromatografiya (tez testlar) - tezkor, yaroqli joyda (ekspress-test), natija 10-20 daqiqada. Skrining uchun qulay. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Lateks-agglyutinatsiya",
+   "content": [
+    "Lateks zarrachalariga antigen yoki antitelo yopishtirilib, agglyutinatsiya ko'rinishi kuchaytiriladi. Tez, oddiy usul. Streptokokk guruhini aniqlash, revmatoid omil, meningit antigenlarini topishda ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Reaksiya komponentlari",
+   "content": [
+    "Reaksiya uchun antigen yoki diagnostikum, immun zardob (diagnostik), fiziologik eritma, indikator tizim, namuna va nazorat kerak. Reagentlar standartlashgan, muddati nazorat qilinadi. Ularni saqlash qoidalarga rioya qilinadi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Nazoratlar",
+   "content": [
+    "Har reaksiyada musbat, manfiy va reagent nazorati qo'yiladi. Ular reaksiya to'g'ri ishlaganini ko'rsatadi. Nazorat natijasi kutilgandan farq qilsa, reaksiya natijasi hisobga olinmaydi va qayta o'tkaziladi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Sezgirlik va spesifiklik",
+   "content": [
+    "Sezgirlik - kasallarni to'g'ri aniqlash ulushi, spesifiklik - sog'larni to'g'ri aniqlash ulushi. Skrining testlari yuqori sezgirlik, tasdiqlovchi testlar yuqori spesifiklikka ega. Natija kasallik tarqalganligiga ham bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yolg'on natijalar",
+   "content": [
+    "Kross-reaksiyalar, prozon hodisasi, noto'g'ri namuna, reagent sifatsizligi, autoantitelolar yolg'on musbat yoki manfiy natija beradi. Shu sababli natijalar klinika va ikkinchi test bilan tasdiqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Amaliyotdagi ahamiyati",
+   "content": [
+    "Serologik reaksiyalar infeksiyalar tashxisi, immunitet holati (vaksinadan keyin), qon guruhi va rezus aniqlash, transplantatsiya (HLA moslik), saraton markerlari, autoimmun kasalliklar tashxisida qo'llanadi. Ular zamonaviy klinikaning ajralmas qismi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik ahamiyat",
+   "content": [
+    "Seroepidemiologik tekshiruv aholining immunitet darajasini ko'rsatadi, epidemiya bashorat va emlash dasturlarini rejalashtirishga xizmat qiladi. Donorlar va homiladorlar skrining qilinadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Namuna olish va saqlash",
+   "content": [
+    "Qon steril olinadi, zardob ajratiladi, 2-8 °C da saqlanadi (uzoq - muzlatiladi). Gemoliz va ifloslanish natijani buzadi. Namuna belgilanadi, yo'naltirish varaqasi to'liq to'ldiriladi. Namuna yuqumli deb qaraladi. [3, 9]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Zardob va qon bilan ishlashda qo'lqop, xalat, himoya vositalari, dezinfeksiya va chiqindini zararsizlantirish talab etiladi. Pipetkani og'iz bilan ishlatish taqiqlanadi. Xodimlar gepatit B ga emlangan bo'ladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunitet reaksiyalari antigen va antitelo spesifik ta'siriga asoslangan: agglyutinatsiya, presipitatsiya, neytralizatsiya, komplement bog'lanish va belgili usullar (ELISA, IFA). Ular infeksiyalarni tashxislash, mikrobni identifikatsiya qilish va immunitetni baholashda zarur. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
