@@ -1,0 +1,197 @@
+{
+ "number": 65,
+ "title": "65. Antibiotiklar tasnifi va ularning ta'sir etish mexanizmi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Antibiotiklar - mikroorganizmlar (zamburug'lar, aktinomisetlar, bakteriyalar) yoki o'simlik va hayvon to'qimalari hosil qiladigan, shuningdek yarim sintetik va sintetik yo'l bilan olinadigan, boshqa mikroblar o'sishini to'xtatadigan yoki ularni o'ldiradigan moddalar. Ular infeksiyalarni davolashning asosi. [1, 2]",
+    "Ushbu mavzuda antibiotiklar tarixi, manbalari, tasnifi va ta'sir mexanizmlari (hujayra devori, ribosoma, nuklein kislota, membrana, metabolizm) ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotiklar tarixi",
+   "content": [
+    "Pasterning antagonizm kuzatuvlari (1877) antibiotiklarga yo'l ochdi. Fleming 1928 yilda penitsillinni topdi, Flori va Chen 1940 yilda uni tozaladi va klinikaga olib kirdi (1941). Vaksman streptomitsinni (1943) ajratdi. «Antibiotik» atamasini Vaksman kiritgan. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antibiotiklar olinish manbalari",
+   "content": [
+    "Tabiiy antibiotiklar zamburug'lardan (penitsillin, sefalosporin), aktinomisetlardan (streptomitsin, tetratsiklin, eritromitsin), bakteriyalardan (polimiksin, gramitsidin) olinadi. Yarim sintetik (ampitsillin, amoksitsillin) va to'liq sintetik (xinolonlar, sulfanilamidlar) preparatlar ham bor. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotik ta'rifi va xususiyati",
+   "content": [
+    "Antibiotik mikroblarga tanlab ta'sir qiladi, odam hujayrasiga kam zararli, past konsentratsiyada ta'sirli. Uning ta'sir spektri, sezgir mikroblar doirasi, bakteriostatik yoki bakteritsid ta'siri, farmakokinetikasi muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ta'sir turlari",
+   "content": [
+    "Bakteriostatik antibiotiklar mikroblar o'sishini to'xtatadi (tetratsiklinlar, makrolidlar, xloramfenikol), bakteritsid antibiotiklar o'ldiradi (beta-laktamlar, aminoglikozidlar, xinolonlar, vankomitsin). Immuniteti susaygan va og'ir infeksiyalarda bakteritsid dorilar afzal. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ta'sir spektri",
+   "content": [
+    "Tor spektrli antibiotiklar bir guruh mikrobga (benzilpenitsillin - grammusbat, polimiksin - grammanfiy), keng spektrli (tetratsiklin, ampitsillin, sefalosporin, karbapenem, floroxinolon) ko'p turga ta'sir qiladi. Keng spektrli dorilar normal mikroflorani ham buzadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotiklar tasnifi: kimyoviy tuzilishi",
+   "content": [
+    "Kimyoviy tuzilishiga qarab: beta-laktamlar (penitsillinlar, sefalosporinlar, karbapenemlar, monobaktamlar), aminoglikozidlar, makrolidlar, tetratsiklinlar, xloramfenikol, linkozamidlar, glikopeptidlar (vankomitsin), polimiksinlar, ansamitsinlar (rifampitsin), xinolonlar, sulfanilamidlar, nitroimidazollar. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnif: ta'sir mexanizmi bo'yicha",
+   "content": [
+    "Mexanizmga qarab: hujayra devori sintezini to'suvchi, oqsil sintezini to'suvchi (ribosomalarga ta'sir), nuklein kislota sintezini to'suvchi, sitoplazmatik membrana funksiyasini buzuvchi va metabolizmga (folat) ta'sir qiluvchi antibiotiklar. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayra devori sintezini to'suvchilar",
+   "content": [
+    "Beta-laktamlar (penitsillinlar, sefalosporinlar, karbapenemlar) peptidoglikan sintezida transpeptidaza (penitsillin bog'lovchi oqsillar) ni to'sadi, hujayra devori zaiflashib, hujayra lizisga uchraydi. Ular faqat ko'payayotgan bakteriyaga ta'sir qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Glikopeptidlar",
+   "content": [
+    "Vankomitsin peptidoglikan prekursori D-ala-D-ala ga bog'lanib, devor sintezini to'sadi. Faqat grammusbat bakteriyalarga (MRSA, enterokokk) ta'sir qiladi. Tashqi membrana unga to'siq. Vankomitsinga chidamli enterokokk (VRE) muammo. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oqsil sintezini to'suvchilar: 30S",
+   "content": [
+    "Aminoglikozidlar (gentamitsin, streptomitsin) va tetratsiklinlar 30S ribosoma bo'lakchasiga bog'lanadi. Aminoglikozidlar noto'g'ri o'qishni chaqirib bakteritsid, tetratsiklinlar aminoatsil-tRNK bog'lanishini to'sib bakteriostatik. Aminoglikozidlar kislorodsiz muhitda ishlamaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oqsil sintezini to'suvchilar: 50S",
+   "content": [
+    "Makrolidlar (eritromitsin, azitromitsin), linkozamidlar (klindamitsin) va xloramfenikol 50S bo'lakchasiga bog'lanadi, peptidil transferaza yoki translokatsiyani to'sadi. Odatda bakteriostatik. Xloramfenikol suyak iligiga toksik. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislota sintezini to'suvchilar",
+   "content": [
+    "Xinolonlar (siprofloksatsin) DNK-giraza va topoizomeraza IV ni to'sadi. Rifampitsin DNK ga bog'liq RNK-polimerazani to'sadi (sil, lepra). Nitroimidazollar (metronidazol) DNK ni buzadi (anaeroblar). Bu dorilar bakteritsid. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Membrana funksiyasini buzuvchilar",
+   "content": [
+    "Polimiksinlar (kolistin) va daptomitsin sitoplazmatik membrana yaxlitligini buzadi, hujayra tarkibi chiqib ketadi. Kolistin grammanfiy bakteriyalarga, ko'p chidamli shtammlarga qarshi so'nggi vosita. Toksikligi (buyrak) ko'proq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Metabolizmga ta'sir etuvchilar",
+   "content": [
+    "Sulfanilamidlar PABK ning raqibi sifatida dihidropteroat sintetazani, trimetoprim dihidrofolat reduktazani to'sadi. Birgalikda (kotrimoksazol) folat sintezini ketma-ket to'sib, sinergiya beradi. Odam folatni sintez qilmaydi, shu sababli tanlab ta'sir. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Penitsillinlar",
+   "content": [
+    "Penitsillinlar: tabiiy (benzilpenitsillin, fenoksimetilpenitsillin), penitsillinaza-barqaror (oksasillin), aminopenitsillinlar (ampitsillin, amoksitsillin), antipsevdomonad (piperatsillin). Streptokokk, pnevmokokk, meningokokk, zaxm uchun benzilpenitsillin birinchi tanlov. Allergiya ehtimoli bor. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sefalosporinlar va karbapenemlar",
+   "content": [
+    "Sefalosporinlar to'rt avlodga bo'linadi: yuqori avlod grammanfiy bakteriyalarga kuchliroq. Karbapenemlar (imipenem, meropenem) eng keng spektrli, ko'p chidamli bakteriyalarga qarshi zaxira vosita. Ularga ham chidamlilik (karbapenemaza) o'sib bormoqda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotiklar farmakokinetikasi",
+   "content": [
+    "Antibiotik so'riladi, qon orqali to'qimalarga tarqaladi, jigarda metabolizmga uchraydi va buyrak orqali chiqadi. Davo uchun yetarli konsentratsiya infeksiya joyida bo'lishi, davolash uzluksiz va yetarli muddatda bo'lishi shart. Dozani buyrak yetishmovchiligida kamaytiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotiklar kombinatsiyasi",
+   "content": [
+    "Ikki va undan ortiq antibiotik: sinergiya (ta'sir kuchayishi, masalan, beta-laktam va aminoglikozid), antagonizm (bakteriostatik va bakteritsid birga), indifferent ta'sir. Kombinatsiya og'ir infeksiyada, chidamlilikni oldini olishda (sil) qo'llanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Beta-laktamazalar",
+   "content": [
+    "Bakteriyalar beta-laktam halqani parchalovchi fermentlar (beta-laktamaza) hosil qiladi. Ularni ingibitorlar (klavulan kislotasi, tazobaktam) to'sadi, shu sababli amoksitsillin/klavulanat kombinatsiyasi ishlatiladi. Kengaytirilgan spektrli beta-laktamazalar (BLRS) muammo. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotikka chidamlilik mexanizmlari",
+   "content": [
+    "Chidamlilik dori inaktivatsiyasi (beta-laktamaza), nishon o'zgarishi (PBP2a - MRSA), membrana o'tkazuvchanligining pasayishi, chiqaruvchi nasoslar va metabolik aylanma yo'llar orqali yuzaga keladi. Genlar plazmidalar, transpozonlar bilan tarqaladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Chidamlilik turlari",
+   "content": [
+    "Tabiiy (turga xos, masalan, mikoplazmada devor yo'q) va orttirilgan (mutatsiya yoki gen o'tishi) chidamlilik farqlanadi. Ko'p dori chidamli (MDR), keng chidamli (XDR) va to'liq chidamli shtammlar xavfli. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Antibiotiklarning nojo'ya ta'sirlari",
+   "content": [
+    "Allergiya (penitsillin), buyrak (aminoglikozid, polimiksin), eshitish (aminoglikozid), jigar (makrolid, tetratsiklin), suyak iligi (xloramfenikol), tish va suyak (tetratsiklin), disbakterioz, C. difficile kolit. Bu mavzu alohida ko'riladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotik tanlash qoidalari",
+   "content": [
+    "Antibiotik qo'zg'atuvchi, uning sezgirligi, infeksiya joyi, bemor holati (yosh, homiladorlik, buyrak, allergiya), dori farmakokinetikasi bo'yicha tanlanadi. Iloji bo'lsa, ekish va antibiogrammaga tayaniladi. Empirik davo keyin aniqlashtiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotik davosi qoidalari",
+   "content": [
+    "Antibiotik to'g'ri doza, interval, yo'l va muddatda qabul qilinadi, erta to'xtatilmaydi. Viruslarga antibiotik ta'sir qilmaydi, ularni virusli infeksiyada qo'llash chidamlilikni oshiradi. O'z-o'zidan davolanish xavfli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antibiotik siyosati",
+   "content": [
+    "Antibiotiklardan oqilona foydalanish, chidamlilik kuzatuvi, tez tashxis, infeksiya nazorati va yangi dorilarni ishlab chiqish chidamlilikka qarshi kurashning asosiy yo'nalishlari. Kasalxona antibiotik ro'yxati va nazorat jamoasi tuziladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Yangi antibiotiklar va muqobil usullar",
+   "content": [
+    "Yangi antibiotiklar, beta-laktamaza ingibitorlari, fagoterapiya, endolizinlar, antimikrob peptidlar, vaksinalar va monoklonal antitelolar chidamlilikka qarshi tadqiq qilinadi. Antibiotik yaratish qiyin va qimmat. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Antibiotiklarning noto'g'ri qo'llanishi",
+   "content": [
+    "Keraksiz, noto'g'ri doza yoki kam muddatli davo, chorvachilikda o'sish uchun qo'llash chidamli bakteriyalar tarqalishiga olib keladi. Retseptsiz sotish ham xavfli. Bu global muammo. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya nazorati",
+   "content": [
+    "Antibiotikka sezgirlik antibiogramma bilan, MIK (minimal ingibitor konsentratsiya) bilan aniqlanadi. Bu usullar davo tanlash va chidamlilik monitoringi uchun zarur. Laboratoriya sifat nazoratiga rioya qiladi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Antibiotiklar mikroblar tomonidan ishlab chiqarilgan yoki sintetik moddalar, tasnifi kimyoviy tuzilishi va ta'sir mexanizmiga asoslanadi: hujayra devori, oqsil sintezi, nuklein kislotalar, membrana va metabolizm nishonlari. Chidamlilik muammosi oqilona qo'llashni talab qiladi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015."
+ ]
+}

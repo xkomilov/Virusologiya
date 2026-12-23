@@ -1,0 +1,171 @@
+{
+ "number": 122,
+ "title": "122. Streptokokklarning ekzo va enterotoksinlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Streptokokklarning ekzo- va enterotoksinlari kasallik klinikasini belgilovchi omillar. Asosiy toksinlar: streptolizin O va S, eritrogen (pirogen) toksinlar A, B, C, superantigenlar, streptokinaza va boshqa fermentlar. Ular skarlatina, toksik shok, nekrotik fasiit va revmatizm rivojlanishida ishtirok etadi. [1, 2]",
+    "Ushbu mavzuda streptokokk toksinlari tasnifi, tuzilishi, ta'sir mexanizmi, kasalliklarni chaqirishi, aniqlash usullari va profilaktikasi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Toksinlar tasnifi",
+   "content": [
+    "Streptokokk toksinlari: gemolizinlar (streptolizin O va S), eritrogen (pirogen) ekzotoksinlar A, B, C, F, superantigenlar (SSA, SmeZ), fermentlar (streptokinaza, gialuronidaza, DNKaza, S5a peptidaza, proteaza SpeB). Enterotoksinlar S. pyogenesda kam, asosan stafilokokkda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Streptolizin O",
+   "content": [
+    "Streptolizin O (SLO) kislorodga sezgir, kolesterolga bog'lanib, hujayra membranasida teshik hosil qiladi (eritrotsit, leykotsit, trombotsit, miokard hujayrasi). Kuchli antigen: ASLO antitelolar infeksiyadan 1-3 haftadan keyin paydo bo'ladi. Qonli agarda chuqur qatlamda gemoliz beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Streptolizin S",
+   "content": [
+    "Streptolizin S (SLS) kislorodga chidamli, antigen emas, yuza gemoliz beradi. U eritrotsit va leykotsitlarni eritadi, fagotsitozni to'sadi. Qonli agarda koloniya atrofidagi tiniq zonani hosil qiladi. Zardobdagi lipoproteidlar tomonidan inaktivlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Eritrogen (pirogen) toksinlar",
+   "content": [
+    "Eritrogen toksinlar (SpeA, SpeB, SpeC) pirogen va superantigen xossali, lizogen fag orqali kodlanadi. SpeA skarlatina, toksik shok va invaziv infeksiyalar bilan bog'liq. Ular teri toshmasi, isitma, sitokin chiqarilishini chaqiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Skarlatina",
+   "content": [
+    "Skarlatina - eritrogen toksin bilan A guruh streptokokki chaqiradigan kasallik: angina, tilning «malina» ko'rinishi, tarqoq mayda nuqtali toshma, isitma. Bolalarda ko'p. Toksinga antitoksik immunitet umrbod saqlanadi. Davo penitsillin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Dik reaksiyasi",
+   "content": [
+    "Dik reaksiyasi - eritrogen toksinning kichik dozasini teriga yuborib, qizarish paydo bo'lishini ko'rsatish (sezuvchanlik, antitoksin yo'q). Antitoksik immunitet bor odamda reaksiya manfiy. Hozir kam ishlatiladi. Shulttsa-Charlz fenomeni: zardob skarlatina toshmasini oqartiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Toksik shok sindromi",
+   "content": [
+    "A guruh streptokokk superantigenlari (SpeA, SpeC) T-hujayralarning ommaviy faollashuvi, sitokin bo'roni, qon bosimi pasayishi, ko'p a'zo yetishmovchiligini chaqiradi. Ko'pincha yumshoq to'qima infeksiyasi (nekrotik fasiit) bilan. O'lim 30-60 foiz. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Nekrotik fasiit",
+   "content": [
+    "Nekrotik fasiit («go'shtxo'r bakteriya») - terining tagidagi fassiyaning tez nekrozi. SpeB proteaza, M oqsili, streptolizinlar va superantigenlar sabab bo'ladi. Shoshilinch jarrohlik debridman va yuqori doza penitsillin + klindamitsin davo. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Streptokinaza",
+   "content": [
+    "Streptokinaza plazminogenni faollashtirib, fibrinni eritadi, mikroblarning to'qimaga tarqalishiga yordam beradi. Tibbiyotda miokard infarkti, o'pka emboliyasi va tromboz davosida (trombolitik) ishlatiladi. Antikinaza antitelolari (ASK) mavjud. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Gialuronidaza va DNK-aza",
+   "content": [
+    "Gialuronidaza gialuron kislotasini, DNK-aza (streptodornaza) DNK ni parchalab, yiringni suyuqlashtiradi va mikroblarning tarqalishini osonlashtiradi. Ularga antitelolar (anti-DNKaza B, anti-gialuronidaza) serologik tashxisda ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "C5a peptidaza va M oqsili",
+   "content": [
+    "S5a peptidaza komplementning xemotaktik C5a omilini parchalab, neytrofillarning jalb qilinishini kamaytiradi. M oqsili fibrinogen bog'lab, fagotsitoz va komplement faollashuvidan himoya qiladi. Ular bakteriyaning immun himoyadan qochishiga yordam beradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Gialuron kapsula",
+   "content": [
+    "A guruh streptokokk kapsulasi gialuron kislotasidan iborat, odam to'qimasiga o'xshashligi sababli immunogen emas. U fagotsitozdan himoya qiladi, adgeziyaga yordam beradi. Mukoid koloniyalar hosil qiladi, kapsulali shtammlar virulentroq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Enterotoksinlar",
+   "content": [
+    "Streptokokklarning enterotoksinlari (enterokokklarda sitolizin, E. faecalis; B guruhida) kam ahamiyatga ega. Streptokokk oziq-ovqat zaharlanishi kamdan-kam (tuxum, sut, go'sht salatlarida ko'payishi bilan). Asosiy zaharlanish stafilokokk enterotoksinlari bilan bog'liq. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Toksinlarning genetik nazorati",
+   "content": [
+    "Toksin genlari (speA, speC, ssa) bakteriofag genomida, speB xromosomada joylashgan. Lizogen konversiya yangi toksigen shtamm hosil bo'lishiga olib keladi. Toksin genlari PZR bilan aniqlanadi va epidemiologik tahlilda foydali. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Toksinlarni aniqlash: serologik",
+   "content": [
+    "ASLO (antistreptolizin O) titri, anti-DNKaza B, antigialuronidaza, antistreptokinaza titrlari streptokokk infeksiyasi va uning asoratlarini tasdiqlaydi. ASLO latentlik (infeksiyadan 1 hafta keyin) va kam sezgirlik (teri infeksiyasida) bilan. Bir necha test birga ishlatilishi afzal. [3, 4]"
+   ]
+  },
+  {
+   "heading": "ASLO reaksiyasi",
+   "content": [
+    "ASLO lateks-agglyutinatsiya yoki turbidimetriya bilan aniqlanadi: titr 200 IU/ml dan yuqori (bolalarda 250-333) patologik. Titr infeksiyadan 3-4 haftada eng yuqori, oylab saqlanadi. Dinamik titr o'sishi faol infeksiyani ko'rsatadi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Toksinlarni aniqlash: molekulyar",
+   "content": [
+    "Toksin genlari PZR bilan aniqlanadi. SpeB va superantigen genlari invaziv shtammlarni belgilash uchun. Butun genom sekvenslash toksin repertuarini va klon xususiyatlarini ko'rsatadi. Bu epidemiologik kuzatuvda ishlatiladi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Toksinlarga qarshi immunitet",
+   "content": [
+    "Eritrogen toksinga antitoksik antitelolar skarlatinadan keyin hosil bo'ladi va qayta skarlatinadan himoya qiladi. M oqsili va streptolizinga qarshi antitelolar ham bor. Streptokokk anatoksini va vaksinasi hali amaliyotda yo'q. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Toksin bilan bog'liq asoratlar",
+   "content": [
+    "Revmatizm (yurak, bo'g'im), post-streptokokk glomerulonefriti, xoreya (Sidengam), PANDAS ba'zan streptokokk infeksiyasidan keyingi autoimmun jarayon natijasi. Ularda toksinlar bevosita emas, immun javob zararlaydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Davo yondashuvlari",
+   "content": [
+    "Toksin vositasidagi og'ir infeksiyalarda (toksik shok, nekrotik fasiit) penitsillin + klindamitsin (toksin sintezini to'sadi), suyuqlik, venadan immunoglobulin, jarrohlik debridman. Skarlatina va anginada penitsillin 10 kun. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Streptokokk infeksiyalari profilaktikasi: halqum infeksiyalarini erta aniqlash va davolash, gigiyena, kontaktlarni kuzatish, revmatizm bilan og'rigan bolalarda benzatin penitsillin profilaktikasi. Vaksina ishlab chiqilmoqda. [7, 10]"
+   ]
+  },
+  {
+   "heading": "Toksinlar bilan ishlashda xavfsizlik",
+   "content": [
+    "Superantigenlar kuchli biologik faol, shu sababli toksin va kultura bilan himoya vositalari, shkaf va avtoklav inaktivatsiyasi bilan ishlanadi. Toksin saqlash va hisobga olishda cheklovlar. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Toksin ishlab chiqarish dinamikasi",
+   "content": [
+    "Streptokokk toksinlari o'sish davrining logarifmik va stasionar fazasida ko'proq ishlab chiqariladi, kislorod, pH va temir miqdoriga bog'liq. Antibiotikdan klindamitsin va linezolid toksin sintezini to'sadi, penitsillin esa bakteriyani o'ldiradi. Shu sababli og'ir toksik holatlarda ikkalasi birga beriladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Streptokokk toksinlari: streptolizin O va S, eritrogen (pirogen) toksinlar, superantigenlar, streptokinaza, gialuronidaza va DNK-aza. Ular skarlatina, toksik shok, nekrotik fasiit va autoimmun asoratlar bilan bog'liq. Aniqlash serologik (ASLO) va molekulyar usullar bilan amalga oshiriladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

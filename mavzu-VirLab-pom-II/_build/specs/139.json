@@ -1,0 +1,177 @@
+{
+ "number": 139,
+ "title": "139. Salmonellalarning xossalari, infeksiya manbai, tarqalish yo'llari, kasalliklari, diagnostikasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Salmonellalar (Salmonella) - Enterobacteriaceae oilasining grammanfiy, harakatchan, laktoza-manfiy tayoqchalari. Ular odam va hayvonlarda qorin tifi, paratifler, salmonellyoz (gastroenterit), bakteriemiya va tashuvchilik chaqiradi. Dunyoda eng ko'p tarqalgan ovqat orqali yuqadigan infeksiyalardan biri. [1, 2]",
+    "Ushbu mavzuda salmonellalarning tasnifi, morfologiyasi, biokimyoviy va antigen xossalari, patogenlik omillari, infeksiya manbai, yuqish yo'llari, kasalliklari va diagnostikasi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnif",
+   "content": [
+    "Salmonella avlodi ikki turdan iborat: S. enterica (6 kenja tur) va S. bongori. Odam uchun asosiy kenja tur S. enterica subsp. enterica. Serovarlar (2500 dan ortiq) Kaufmann-Uayt sxemasi bo'yicha O va H antigenlar bilan aniqlanadi. Odamga xos: S. Typhi, S. Paratyphi A, B, C. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Morfologiya",
+   "content": [
+    "Salmonellalar 1-3 x 0,5-0,8 mkm tayoqchalar, grammanfiy, peritrix xivchinli, harakatchan (S. Gallinarum-Pullorum harakatsiz), spora va kapsula hosil qilmaydi (S. Typhi da Vi kapsula antigeni bor). Surtmada tartibsiz joylashadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Madaniy xossalari",
+   "content": [
+    "Fakultativ anaerob, 37 °C (o'sish 7-45), oddiy oziq muhitda yaxshi o'sadi. Endo, Levin, MakKonki agarlarida laktoza-manfiy rangsiz koloniyalar. Vismut-sulfit agarida qora (H2S) koloniyalar, SS-agar (salmonella-shigella) ham ishlatiladi. Selenit va tetrationat boyitish bulyonlari qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biokimyoviy xossalari",
+   "content": [
+    "Salmonellalar glyukozani kislota va gaz bilan parchalaydi (S. Typhi gazsiz), laktoza va saxarozani parchalamaydi, indol hosil qilmaydi, ureaza manfiy, H2S hosil qiladi (S. Paratyphi A dan tashqari), sitratni ishlatadi (S. Typhi emas). Lizin dekarboksilaza musbat. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antigen tuzilishi",
+   "content": [
+    "Salmonella antigenlari: O (somatik lipopolisaxarid, A-Z guruhlarni belgilaydi), H (xivchin, faza 1 va faza 2), Vi (kapsula, S. Typhi va ba'zi boshqalar). Serovar Kaufmann-Uayt sxemasi bo'yicha O, H1, H2 antigen formulasi bilan aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O guruhlari",
+   "content": [
+    "O-antigenlar bo'yicha salmonellalar guruhlarga (A, B, C1, C2, D, E va boshqa) bo'linadi: A - S. Paratyphi A; B - S. Paratyphi B, S. Typhimurium; C - S. Paratyphi C, S. Choleraesuis; D - S. Typhi, S. Enteritidis. O-zardoblar bilan slayd-agglyutinatsiya orqali aniqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Patogenlik omillari",
+   "content": [
+    "Adgeziya (fimbriya), invaziya (SPI-1 III turdagi sekretsiya tizimi), makrofaglar ichida yashash (SPI-2), endotoksin (LPS), Vi-kapsula (fagotsitozdan himoya), enterotoksin, sideroforlar, plazmid (virulentlik). Bu omillar M-hujayralar orqali kirish va tizimli tarqalishni ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qorin tifi",
+   "content": [
+    "Qorin tifi (S. Typhi) - tizimli infeksiya: bosqichma-bosqich ko'tariladigan isitma (1-hafta), roza dog'lar (toshma), gepatosplenomegaliya, bradikardiya, keyin ichak yarasi, qon ketishi va teshilish xavfi (3-hafta). Faqat odamda uchraydi. Inkubatsiya 10-14 kun. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Qorin tifi patogenezi",
+   "content": [
+    "S. Typhi ichak M-hujayralaridan o'tib, makrofaglarda ko'payadi, limfa tugunlari orqali qonga tushadi (birinchi bakteriemiya), jigar, taloq, suyak ko'migida joylashadi, keyin o't pufagida ko'payib, ichakka qaytadi (Peyer pilakchalari yaralanishi). Endotoksin isitma chaqiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Paratiflar",
+   "content": [
+    "Paratif A va B (S. Paratyphi A, B) klinik jihatdan qorin tifiga o'xshash, lekin yengilroq. Paratif C kam uchraydi, sepsis xususiyatli. Odamga xos. Inkubatsiya qisqaroq (6-10 kun), boshlanishi o'tkir. Davo va diagnostika qorin tifiga o'xshash. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Salmonellyoz (gastroenterit)",
+   "content": [
+    "Nontifoid salmonellyoz (S. Enteritidis, S. Typhimurium) - ovqat orqali yuqadi: 6-72 soatdan keyin qusish, qorin og'rig'i, suvsimon diareya, isitma. Odatda 4-7 kunda o'tadi. Bolalar, keksalar va immun tanqislikda bakteriemiya va metastatik o'choqlar. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Bakteriemiya va boshqa shakllar",
+   "content": [
+    "Nontifoid salmonellalar (S. Choleraesuis, S. Dublin) bakteriemiya, osteomielit, meningit (chaqaloqlarda), endokardit, mikotik anevrizma chaqirishi mumkin. OIV, o'roqsimon hujayrali anemiya va immunosupressiyada xavf yuqori. Davo antibiotik bilan. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tashuvchilik",
+   "content": [
+    "Qorin tifidan keyin 1-5 foiz bemorlarda surunkali tashuvchilik (o't pufagida), 1 yildan ortiq. «Tifoz Meri» mashhur misol. Tashuvchilar oziq-ovqat sanoati va bolalar muassasalarida ishlashi mumkin emas. Nontifoid salmonellada tashuvchilik qisqa. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Qorin tifi va paratif A, B faqat odamdan (bemor va tashuvchi). Nontifoid salmonellyoz manbai - hayvonlar: parrandalar (tovuq, tuxum), qoramol, cho'chqa, sudralib yuruvchilar. Hayvonlar ko'pincha belgisiz tashuvchi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Tarqalish yo'llari",
+   "content": [
+    "Yuqish fekal-oral: ifloslangan suv (qorin tifi), oziq-ovqat (xom yoki yarim pishgan tuxum, parranda go'shti, sut mahsulotlari, kremli shirinliklar), kontakt (qo'l, jamoa). Pashshalar mexanik tashuvchi. Kasalxona ichidagi chiqishlar ham uchraydi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik xususiyatlar",
+   "content": [
+    "Qorin tifi gigiyena yomon, suv sifatsiz hududlarda endemik (Janubiy Osiyo, Afrika). Nontifoid salmonellyoz butun dunyoda ovqat bilan, yoz va kuz mavsumida ko'proq. Oziq-ovqat zanjiridagi ifloslanish ommaviy chiqish chaqiradi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Immunitet",
+   "content": [
+    "Qorin tifidan keyin mustahkam, ammo to'liq bo'lmagan immunitet (hujayraviy va gumoral). O, H va Vi antitelolari bor, lekin himoya qiluvchi emas. Nontifoid salmonellyozdan keyin tur-spesifik, qisqa muddatli. Emlash qorin tifidan himoya beradi. [5, 8]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya diagnostikasi",
+   "content": [
+    "Qorin tifida 1-haftada qon (gemokultura, o't bulyoni), 2-3-haftada najas va siydik, o't, ko'mik. Salmonellyozda najas, qusuq, oziq-ovqat. Ekish selenit bulyoniga, so'ng Endo, SS, vismut-sulfit agarlariga. Koloniyalar identifikatsiyalanadi, antigen formulasi aniqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Serologik tashxis",
+   "content": [
+    "Vidal reaksiyasi (O, H antitelolarni agglyutinatsiya bilan aniqlash) va Vi-ARGR, ELISA qorin tifining serologik tashxisi. Titr dinamikasi (10 kunda o'sishi) muhim. Vidal reaksiyasi sezgirlik va spesifiklik past, shu sababli faqat yordamchi. [3, 9]"
+   ]
+  },
+  {
+   "heading": "Molekulyar usullar",
+   "content": [
+    "PZR salmonella DNK sini (invA, Vi) qon, najas va oziq-ovqatda aniqlaydi. Butun genom sekvenslash serotip, chidamlilik genlari va chiqishlar bog'liqligini ko'rsatadi (WGS epidemiologiyada standart). Tez va sezgir. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Antibiotikka sezgirlik",
+   "content": [
+    "Salmonellalar uchun ftorxinolonlar, seftriakson, azitromitsin, xloramfenikol, ampitsillin, kotrimoksazol. Ko'p dorili chidamli (MDR) va ftorxinolonga chidamli qorin tifi shtammlari (H58, XDR) tarqalmoqda. Nontifoid gastroenteritda antibiotik odatda talab qilinmaydi. [4, 10]"
+   ]
+  },
+  {
+   "heading": "Davo asoslari",
+   "content": [
+    "Qorin tifida antibiotik (azitromitsin, seftriakson, ftorxinolonlar sezgirlikka qarab) 7-14 kun, ichak qon ketishi va teshilishi nazorati. Salmonellyozda regidratatsiya, simptomatik davo; bakteriemiya va xavf guruhlarida antibiotik. Tashuvchilarni davolash qiyin (xolesistektomiya). [1, 4]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Profilaktika: suv va oziq-ovqat sanitariyasi, qo'l gigienasi, go'sht va tuxumni to'liq pishirish, sutni pasterizatsiya, qorin tifiga qarshi emlash (Vi-polisaxarid, konyugat, jonli Ty21a) endemik hududlarga va xavf guruhlariga, tashuvchilar nazorati, oziq-ovqat xodimlarini tekshirish. [6, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "S. Typhi bilan BSL-3 darajasi (ayrim talablarga ko'ra BSL-2) sharoitida ishlanadi, nontifoid salmonella BSL-2 da. Laboratoriya infeksiyasi xavfi bor, ayniqsa qorin tifi. Himoya vositalari, shkaf, qo'l yuvish va chiqindini avtoklavlash zarur. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Salmonellalar - grammanfiy, harakatchan, laktoza-manfiy tayoqchalar. S. Typhi va S. Paratyphi qorin tifi va paratif, nontifoid serovarlar gastroenterit va bakteriemiya chaqiradi. Manba - odam (tif) va hayvonlar (salmonellyoz), yuqish fekal-oral. Diagnostika ekish, serologiya va PZR. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

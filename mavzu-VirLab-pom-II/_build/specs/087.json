@@ -1,0 +1,179 @@
+{
+ "number": 87,
+ "title": "87. Autoantitelolar, organizmning immun sistemasi. Antitelolar hosil bo'lish mexanizmi, mikrofaglarning ahamiyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Antitelolar (immunoglobulinlar) - antigen ta'sirida plazmatik hujayralar ishlab chiqaradigan, antigenga tanlab bog'lanuvchi oqsillar. Ular gumoral immunitetning asosiy omili. Autoantitelolar esa organizmning o'z to'qimalariga qarshi hosil bo'ladigan antitelolardir. [1, 2]",
+    "Ushbu mavzuda immun tizimining tuzilishi, antitelolar tuzilishi va sinflari, ularning hosil bo'lish mexanizmi, autoantitelolar va mikrofaglarning ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Organizmning immun tizimi",
+   "content": [
+    "Immun tizimi markaziy (suyak ilik, timus) va periferik (limfa tugunlari, taloq, shilliq qavat limfoid to'qimasi) a'zolar, T va B limfotsitlar, makrofaglar, dendritik hujayralar va gumoral omillardan iborat. U begona antigenlarni taniydi va yo'qotadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antitelolarning tuzilishi",
+   "content": [
+    "Immunoglobulin molekulasi to'rt polipeptid zanjirdan: ikki og'ir (H) va ikki yengil (L), disulfid ko'prigi bilan bog'langan. Y-simon shaklda. Variabel (V) qismi antigen bilan bog'lanadi (faol markaz), konstant (C) qism sinfni va effektor funksiyani belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fab va Fc bo'laklari",
+   "content": [
+    "Papain fermenti molekulani ikkita Fab (antigen bog'lovchi) va bitta Fc (kristallanuvchi, effektor) bo'lakka bo'ladi. Fab antigenni ushlaydi, Fc komplement va fagotsit retseptorlari bilan bog'lanadi. Pepsin F(ab')2 hosil qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immunoglobulin sinflari",
+   "content": [
+    "Odamda besh sinf: IgG, IgM, IgA, IgE, IgD. IgG eng ko'p (75-80 foiz), platsentadan o'tadi. IgM birinchi hosil bo'ladi, pentamer. IgA shilliq qavatda sekretor. IgE allergiya va gelmintlarda. IgD B-hujayra retseptori. [1, 2]"
+   ]
+  },
+  {
+   "heading": "IgG",
+   "content": [
+    "IgG qonda eng ko'p, uzoq yashaydi (21 kun), platsenta orqali homilaga o'tadi, toksinlarni neytrallaydi, opsonizatsiya qiladi, komplementni faollashtiradi. Ikkilamchi javobning asosiy antitelosi. To'rt kichik sinfi bor. Kech infeksiya va emlashdan keyingi himoyani ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "IgM",
+   "content": [
+    "IgM pentamer, eng katta molekula, birlamchi javobda birinchi paydo bo'ladi, agglyutinatsiya va komplementni faollashtirishda juda samarali. Platsentadan o'tmaydi. Yangi tug'ilgan chaqaloqda IgM bo'lishi ona infeksiyasini ko'rsatadi. IgM o'tkir infeksiya belgisi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "IgA",
+   "content": [
+    "IgA sekretor shaklda (dimer + sekretor bo'lak) shilliq qavatlar yuzasida, ona sutida, tupukda, ko'z yoshida bo'ladi. Mikrobning adgeziyasini to'sadi, mahalliy himoya beradi. Ona suti orqali chaqaloqni ichak infeksiyalaridan himoya qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "IgE va IgD",
+   "content": [
+    "IgE mast hujayralar va bazofillarga bog'lanib, allergiya (I tur) va gelmint infeksiyalarida ishtirok etadi. Qondagi miqdori juda kam. IgD asosan B-limfotsit yuzasida retseptor vazifasini bajaradi, uning boshqa roli kam o'rganilgan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antitelo hosil bo'lishi: umumiy sxema",
+   "content": [
+    "Antigen kirganda makrofag va dendritik hujayralar uni qayta ishlab T-yordamchilarga taqdim etadi, T-yordamchilar sitokinlar bilan B-limfotsitlarni faollashtiradi, B-hujayralar ko'payib plazmatik hujayralarga aylanadi va antitelo ishlab chiqaradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antigen taqdimi",
+   "content": [
+    "Antigen taqdim etuvchi hujayralar mikrobni fagotsitoz qilib, peptidlarga parchalaydi va MHC-II molekulasi bilan yuzaga chiqaradi. CD4 T-hujayra retseptori shu majmuani taniydi. Taqdimot immun javobning boshlanishi va uning spesifikligini belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "T-yordam va kostimulyatsiya",
+   "content": [
+    "T-yordamchi hujayra B-hujayra bilan CD40-CD40L va sitokinlar (IL-4, IL-21) orqali aloqa qilib, uni faollashtiradi. Kostimulyatsiyasiz javob bo'lmaydi (anergiya). Bu mexanizm o'z antigenlariga javobni cheklaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "B-hujayralarning klonal ko'payishi",
+   "content": [
+    "Antigen bilan bog'langan B-limfotsit ko'payib, klon hosil qiladi. Ularning bir qismi plazmatik hujayra (antitelo fabrikasi), bir qismi xotira hujayrasi bo'ladi. Germinal markazlarda somatik giper-mutatsiya antitelo afinligini oshiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sinf almashinuvi",
+   "content": [
+    "Takroriy javobda IgM dan IgG, IgA yoki IgE ga sinf almashinuvi sodir bo'ladi (T-hujayra sitokinlari boshqaradi). V-qism o'zgarmaydi, ya'ni spesifiklik saqlanadi, effektor funksiya o'zgaradi. Bu javobni samarali qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Birlamchi va ikkilamchi javob",
+   "content": [
+    "Birlamchi javobda yashirin davr 5-10 kun, antitelo kam, asosan IgM. Ikkilamchi javobda 1-3 kunda yuqori titr IgG. Vaksinatsiya shu tamoyilga asoslangan: bir necha doza va ustama (buster) uzoq himoya beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antitelolarning vazifalari",
+   "content": [
+    "Neytrallash (toksin, virus), agglyutinatsiya, presipitatsiya, opsonizatsiya (fagotsitozni kuchaytirish), komplementni faollashtirish (lizis), antitelo-bog'liq hujayra sitotoksikligi (NK), platsenta orqali pasiv himoya va mahalliy himoya. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Monoklonal antitelolar",
+   "content": [
+    "Monoklonal antitelolar bitta B-hujayra klonidan olingan, bir epitopga xos. Gibridoma usuli (Kyoler va Milshteyn, 1975) bilan olinadi. Ular tashxis (ELISA, lateks), davo (o'sma, autoimmun, COVID-19, Ebola) va tadqiqotda keng qo'llanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Autoantitelolar",
+   "content": [
+    "Autoantitelolar organizmning o'z antigenlariga qarshi hosil bo'ladi. Ular autoimmun kasalliklarda (qizil yugurik, revmatoid artrit, Xashimoto tireoiditi, 1-tur diabet, gemolitik anemiya) to'qimani zararlaydi. Kam miqdorda sog'lom odamlarda ham bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Autoimmun kasalliklar sabablari",
+   "content": [
+    "Tolerantlik buzilishi, genetik moyillik (HLA), infeksiya bilan antigen mimikriyasi (streptokokk va yurak), yashirin antigenlar chiqishi, gormonlar, dori va atrof-muhit omillari autoantitelo hosil bo'lishiga olib keladi. Davo immunosupressiv. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Autoantitelolarni aniqlash",
+   "content": [
+    "ANA (antinuklear), anti-dsDNK, revmatoid omil, anti-TPO, anti-CCP va boshqalar indirekt immunofluoressensiya yoki ELISA bilan aniqlanadi. Natijalar klinika bilan birga baholanadi. Titr dinamikasi davo samarasini ko'rsatadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Mikrofaglar",
+   "content": [
+    "Mikrofaglar - neytrofillar, eozinofillar va bazofillar (polimorfyadroli granulotsitlar). Neytrofillar bakteriyalarni yutadi, tez yetib keladi, antimikrob granulalar, NETlar (neytrofil tuzoqlar) chiqaradi. Ular o'tkir bakterial infeksiyalarda birinchi himoya. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mikrofaglarning ahamiyati",
+   "content": [
+    "Neytrofillar kamayganda (neytropeniya) og'ir bakterial va zamburug' infeksiyalari rivojlanadi. Eozinofillar gelmintlar va allergiyada, bazofillar allergik reaksiyalarda ishtirok etadi. Mikrofaglar yiring hosil bo'lishining asosi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Makrofaglar va ularning vazifalari",
+   "content": [
+    "Makrofaglar mikrofaglardan farqli uzoq yashaydi, antigenni taqdim etadi va sitokin ishlab chiqaradi. Birgalikda ular tug'ma va orttirilgan immunitet orasidagi bog'lanishni ta'minlaydi. Makrofag faolligi IFN-gamma bilan kuchayadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antitelolarni aniqlashning tashxisdagi ahamiyati",
+   "content": [
+    "Zardobda antitelo aniqlash infeksiya tashxisi (IgM - o'tkir, IgG - o'tgan yoki emlangan), immunitet holati va autoimmun kasallik uchun muhim. Juft zardobda titr 4 barobar oshishi infeksiyani tasdiqlaydi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Antitelolar va emlash",
+   "content": [
+    "Vaksina antitelo hosil qilishga mo'ljallangan. Himoya titri (masalan, gepatit B uchun anti-HBs 10 mIU/ml dan yuqori, qoqshol uchun 0,01 IU/ml) emlash samarasini ko'rsatadi. Titr pasaysa, ustama doza beriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Qon zardobi bilan ishlashda standart ehtiyot choralari (qo'lqop, xalat, himoya ko'zoynagi) qo'llanadi. Zardob yuqumli deb qaraladi. Idish va chiqindi dezinfeksiya qilinadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Antitelolar B-limfotsitlar va plazmatik hujayralar ishlab chiqaradigan immunoglobulinlar bo'lib, besh sinfga bo'linadi va antigen taqdimi, T-yordam, klonal ko'payish orqali hosil bo'ladi. Autoantitelolar autoimmun kasalliklar sababchisi. Mikrofaglar tug'ma himoyaning muhim qismi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
