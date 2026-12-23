@@ -1,0 +1,232 @@
+@91 Viruslar oqsilining sintezi.
+## Kirish
+Virus oqsillari sintezi virus ko'payishining markaziy bosqichi bo'lib, virus genomidan olingan mRNK hujayra ribosomalarida translyatsiya qilinadi. Virus o'z ribosomasiga ega emas, shu sababli hujayra apparatidan foydalanadi. Sintez usuli genom turiga bog'liq va Baltimor tasnifining asosi. {M, Z}
+Ushbu mavzuda virus mRNK hosil qilishning guruhlar bo'yicha yo'llari, translyatsiya boshlanishi, hujayra sintezini bostirish, poliproteinlar va proteolitik ishlov, glikoproteinlar sintezi, ribosomal siljish, regulyator oqsillar, ishlov hamda dori nishonlari ketma-ket ko'rib chiqiladi. {M, Z}
+## Hujayra apparatidan foydalanish
+Viruslar oqsil sintezi uchun hujayra ribosomalari, tRNK, aminokislotalar va translyatsiya omillaridan foydalanadi. Faqat virus mRNK si o'z genetik axborotini beradi. Hujayra ichida virus mRNK si hujayra mRNK si bilan raqobatlashadi. {M, Z}
+Virus ko'pincha hujayra sintezini o'z foydasiga o'zgartiradi: hujayra mRNK si degradatsiyasi, translyatsiya omillarining modifikatsiyasi, virus mRNK siga ustunlik beruvchi elementlar. Bu hujayra oqsil sintezining o'chirilishi, ya'ni host shutoff, deyiladi. {Z, SCH}
+## mRNK hosil bo'lishi
+Musbat qutbli RNK viruslarida genom o'zi mRNK vazifasini bajaradi: poliovirus, koronavirus, gepatit C. Manfiy qutbli viruslarda virus polimerazasi genomdan mRNK sintezlaydi: gripp, qizamiq, quturish. Ikki zanjirli RNK viruslarda polimeraza virion ichida mRNK hosil qiladi. {M, ICTV}
+DNK viruslarida mRNK hujayra yoki virus polimerazasi bilan transkripsiya qilinadi. Retroviruslarda genom DNK ga aylanib, xromosomaga qo'shiladi va hujayra polimerazasi bilan mRNK ga o'tadi. Bu Baltimor guruhlariga bo'linishni belgilaydi. {M, ICTV}
+## Translyatsiyaning boshlanishi
+Eukariot mRNK 5' qalpoqcha orqali ribosomani jalb qiladi. Hujayra eIF4E qalpoqchani taniydi va ribosomani boshlang'ich kodonga olib boradi. Bu qalpoqqa bog'liq translyatsiya ko'p virus mRNK lari uchun ham xos. {Z, SCH}
+Pikornaviruslar, gepatit C va boshqalar qalpoqchasiz, ichki ribosoma kirish joyi, ya'ni IRES, orqali boshlaydi. IRES murakkab RNK tuzilmasi bo'lib, ribosomani mRNK ichidan bevosita jalb qiladi. Bu hujayra qalpoqqa bog'liq sintezi to'xtaganda ham virus oqsili sintezini ta'minlaydi. {Z, M}
+## Hujayra sintezini bostirish
+Pikornaviruslar eIF4G ni virus proteazasi bilan parchalab, hujayra mRNK translyatsiyasini to'xtatadi, IRES esa ishlashda davom etadi. Gripp virusi hujayra mRNK siga bog'liq qalpoqni o'g'irlaydi va hujayra mRNK sini parchalaydi. {Z, SCH}
+Koronavirus nsp1 oqsili ribosomaga bog'lanib, hujayra mRNK translyatsiyasini bostiradi. Gerpes viruslari ham hujayra mRNK sini parchalaydi. Bu mexanizm virus oqsil sintezi uchun resurs bo'shatadi va interferon ishlab chiqishni ham kamaytiradi. {Z, WCOV}
+## Poliproteinlar
+Ko'p viruslar bir mRNK dan uzun poliprotein sintezlaydi, u keyin proteazalar bilan funksional oqsillarga bo'linadi. Pikornaviruslar, flaviviruslar, koronaviruslar, retroviruslar va gepatit C shunday. Bu genom tejamkorligini ta'minlaydi. {M, Z}
+Poliovirus poliproteini P1, P2 va P3 bo'limlarga, so'ng strukturaviy va strukturaviy bo'lmagan oqsillarga ajraladi. Flaviviruslarda virus va hujayra proteazalari birgalikda ishlaydi. Poliprotein sintezi tez va tartibli hosil bo'lishni ta'minlaydi. {M, ICTV}
+## Proteolitik ishlov
+Virus proteazalari poliproteinni aniq joylarda qirqadi. Ular, ya'ni 3C pro, 3CLpro, PLpro, NS3, retrovirus proteazasi, dori nishonlari. Proteaza ingibitorlari OIV, gepatit C va COVID-19 davolashda qo'llanadi. {M, DCL}
+Ishlov hujayra proteazalari bilan ham bajariladi: gemagglyutinin furin bilan, glikoproteinlar signal peptidaza bilan. Noto'g'ri ishlov yuqumsiz zarrachalarga olib keladi. Proteolitik pishish ko'p virusning yuqumliligi uchun zarur. {SAN, M}
+## Glikoproteinlar sintezi
+Qobiq glikoproteinlari endoplazmatik to'r ribosomalarida sintezlanadi, signal peptid orqali to'r ichiga kiradi, glikozillanadi, to'g'ri buklanadi, Golji apparatiga o'tadi va hujayra membranasiga yo'naltiriladi. Hujayra chaperonlari yordam beradi. {M, Z}
+Qand zanjirlari virus oqsilining buklanishi, barqarorligi va antigenligini belgilaydi. Glikozillanish ingibitorlari, ya'ni tunikamitsin, virus yig'ilishini buzadi. Bu jarayon qobiqli viruslar uchun xos, qobiqsizlarda yo'q. {Z, SIM}
+## Ribosomal siljish va o'qish ramkasi
+Ayrim viruslar bitta mRNK dan ikki xil oqsil olish uchun ribosomal ramkani siljitadi. Retroviruslarda gag-pol oqsili shunday hosil bo'ladi: ribosoma ba'zan stop-kodonni o'tkazib yuboradi yoki bir nukleotid siljiydi. Koronavirusda ORF1a va ORF1b shunday sintezlanadi. {Z, WCOV}
+Bu mexanizm ikki oqsilning ma'lum nisbatini saqlaydi. Boshqa viruslarda bir mRNK dan bir necha o'qish ramkasi, ichki boshlanish kodonlari, yoki mRNK splaysingi orqali ko'p oqsil hosil bo'ladi. Gripp virusi va OIV da bunday usullar mavjud. {Z, M}
+## Splaysing va editing
+DNK viruslari va retroviruslar hujayra splaysing apparatidan foydalanadi: bir birlamchi transkriptdan turli mRNK hosil bo'ladi. OIV da to'liq, bir marta qirqilgan va ko'p qirqilgan mRNKlar mavjud. Rev oqsili to'liq uzunlikdagi RNK chiqishini ta'minlaydi. {Z, M}
+RNK editing, ya'ni polimeraza mRNK ga qo'shimcha nukleotid kiritishi, paramiksoviruslar va Ebola virusida qo'shimcha oqsil, masalan V oqsili, hosil qiladi. Bu usullar virus genomining ixchamligini oshiradi. {Z, ICTV}
+## Regulyator va strukturaviy oqsillar
+Virus sintezi odatda ketma-ket: erta oqsillar regulyator va ferment, ya'ni polimeraza, kech oqsillar strukturaviy, ya'ni kapsid va glikoprotein. Bu tartib mRNK transkripsiyasi va regulyator oqsillar tomonidan boshqariladi. {M, Z}
+Gerpesviruslarda erta, oraliq va kech genlar kaskadi, OIV da tat va rev, adenovirusda E1A. Strukturaviy oqsillar ko'p miqdorda sintezlanadi, regulyator esa kam. Nisbat virus yig'ilishining samaradorligini belgilaydi. {M, Z}
+## Oqsillarning transporti va yig'ilishi
+Yangi sintezlangan oqsillar kerakli joyga, ya'ni yadroga (nukleoprotein, polimeraza), membranaga (glikoprotein) yoki sitoplazmaga (kapsid), yo'naltiriladi. Signal ketma-ketliklar, ya'ni yadro lokalizatsiya signali, transportni belgilaydi. {M, Z}
+Oqsillar yig'ilish joylariga yetib, nuklein kislota bilan birlashadi. Chaperonlar to'g'ri buklanishga yordam beradi. Noto'g'ri buklangan oqsil proteasoma yoki autofagiya bilan yo'q qilinadi. Virus ba'zan bu yo'llarni o'z foydasiga ishlatadi. {Z, SCH}
+## Sintez tezligi va miqdori
+Virus oqsillari hujayrada juda tez sintezlanadi: poliovirus hujayrada bir necha soatda minglab virion hosil qiladi. Tezlik mRNK miqdori, translyatsiya samaradorligi va hujayra resurslariga bog'liq. {M, Z}
+Sintez miqdori virus ko'payishining samaradorligi, ya'ni hosildorlik, bilan bog'liq. Kodon tarkibi virus va xo'jayin kodon afzalligiga mos kelishi kerak. Bu virus xo'jayin doirasiga ham ta'sir qiladi. {Z, SAN}
+## Oqsil sintezi va dori nishonlari
+Viruslar translyatsiya bosqichlarini nishon qiluvchi dorilar bor: proteaza ingibitorlari (OIV, gepatit C, COVID-19), IRES ni nishon qilgan tadqiq dorilar, antisens oligonukleotidlar. Qalpoq o'g'irlashni to'suvchi baloksavir transkripsiyani to'xtatadi. {DCL, WFLU}
+Interferon virus oqsil sintezini PKR va RNaza L orqali to'xtatadi. Virus bu javobga qarshi oqsillar ishlab chiqaradi. Shu sababli sintez bosqichi antiviral dori va hujayra himoyasi uchun nishon. {SCH, DCL}
+## Laborator o'rganish
+Virus oqsillari sintezi radioaktiv aminokislota qo'shilishi, immunoprecipitatsiya, elektroforez, immunoblot va mass-spektrometriya bilan o'rganiladi. Ribosoma profillash mRNK translyatsiyasini real vaqtda ko'rsatadi. {Z, SIM}
+Hujayra kulturasida oqsil ifodasi immunofluoressensiya yoki oqim sitometriya bilan aniqlanadi. Bu ma'lumotlar virus ko'payish zanjirini, dori ta'sirini va antigen ifodasini baholashga imkon beradi. {HOU, Z}
+## Amaliy ahamiyati
+Virus oqsillari sintezini bilish vaksina antigenini ifodalash, rekombinant oqsil ishlab chiqarish, dori yaratish va virus patogenezini tushunish uchun muhim. Rekombinant vaksinalar virus oqsilini achitqi, bakteriya yoki hasharot hujayralarida sintezlashga asoslangan. {BUL, POL}
+mRNK vaksinalar hujayrani virus oqsilini sintezlashga yo'naltiradi. Bu texnologiya oqsil sintezini tushunishning amaliy natijasi. Virus oqsillarining sifati va miqdori vaksina samaradorligini belgilaydi. {POL, WCOV}
+## Xulosa
+Virus oqsillari sintezi hujayra ribosomalarida virus mRNK si translyatsiyasi orqali amalga oshadi. U genom turiga bog'liq, qalpoqqa bog'liq yoki IRES bilan boshlanadi, poliproteinlar proteazalar bilan ishlanadi, hujayra sintezi esa bostiriladi. Bu bosqichlar dori va vaksina yaratishning asosiy nishonlari. {M, Z, DCL}
+
+@92 Interferonning ta'sir qilish mexanizmi.
+## Kirish
+Interferonlar virus infeksiyasi ta'sirida hujayralar ishlab chiqaradigan, qo'shni hujayralarni antiviral holatga o'tkazuvchi sitokinlar oilasi. Ularning ta'siri to'g'ridan-to'g'ri virusga emas, hujayra genlari faollashuviga asoslangan. Bu virusga qarshi tug'ma immunitetning asosiy vositasi. {SCH, M}
+Ushbu mavzuda interferonlar turlari, hosil bo'lishi, retseptor va JAK-STAT yo'li, antiviral fermentlar, immunmodulyator ta'sir, hujayra o'sishiga ta'sir, virusning qochishi, tibbiy qo'llanishi va laborator aniqlash ketma-ket ko'rib chiqiladi. {SCH, Z}
+## Kashf etilishi va turlari
+Interferonni 1957-yilda Isaacs va Lindenmann viruslar interferensiyasini o'rganib kashf etgan. Hozir uch tur bor: birinchi tip (alfa, beta), ikkinchi tip (gamma) va uchinchi tip (lambda). Ular bir-biridan retseptori va manbai bilan farqlanadi. {M, SCH}
+Alfa interferon leykotsitlar, beta fibroblastlar, gamma T-hujayralar va tabiiy killerlar tomonidan ishlab chiqariladi. Lambda epiteliy himoyasida ishtirok etadi. Interferonlar turga xos: odam interferoni odam hujayralariga samarali. {SCH, Z}
+## Hosil bo'lishi
+Virus infeksiyasi paytida hosil bo'ladigan ikki zanjirli RNK, virus nuklein kislotasi tuzilmalari retseptorlar, ya'ni TLR, RIG-I, MDA5 va cGAS, tomonidan taniladi. Signal IRF3, IRF7 va NF-kB ni faollashtiradi, ular interferon genlarini yoqadi. {SCH, Z}
+Interferon virus kirgandan bir necha soat o'tgach ishlab chiqariladi va hujayradan chiqadi. Plazmasitoid dendritik hujayralar eng ko'p interferon-alfa ishlab chiqaradi. Uning miqdori virus yuklamasi va hujayra turiga bog'liq. {SCH, M}
+## Retseptor va signal uzatish
+Interferon hujayra yuzasidagi retseptorga bog'lanadi: birinchi tip IFNAR, ikkinchi tip IFNGR. Bu JAK kinazalarni, ya'ni JAK1 va TYK2, faollashtiradi. Ular STAT oqsillarini fosforlaydi. {SCH, Z}
+STAT dimerlari yadroga o'tib, interferon bilan rag'batlangan genlarning promotoriga bog'lanadi. Birinchi tip signalida ISGF3 kompleksi, ikkinchi tipda GAF dimeri ishlaydi. Natijada yuzlab gen ifodasi oshadi. {SCH, Z}
+## Antiviral holat
+Interferon ta'sirida hujayra antiviral holatga o'tadi: virus ko'payishining deyarli har bir bosqichi cheklanadi. Bu holat bir necha soatdan keyin shakllanadi va kunlar davomida saqlanadi. Hali zararlanmagan hujayralar himoyalanadi. {SCH, Z}
+Interferon virus bilan zararlangan hujayra orqali emas, qo'shni hujayralarni himoyalaydi. Shu sababli u «signal» sifatida ishlaydi. Zararlangan hujayra ko'pincha nobud bo'ladi, himoyalangan atrofdagi hujayralar infeksiyani cheklaydi. {SCH, M}
+## Antiviral fermentlar
+Protein kinaza R, ya'ni PKR, ikki zanjirli RNK bilan faollashib, eIF2-alfa ni fosforlaydi va oqsil sintezini to'xtatadi. 2'-5'-oligoadenilat sintetaza va RNaza L virus va hujayra RNKsini parchalaydi. Bu fermentlar virus translyatsiyasini bostiradi. {SCH, Z}
+Mx oqsillari virus nukleokapsidini tutib qoladi, ayniqsa gripp va rabdoviruslarda. ISG15, IFIT, tetherin, viperin va OAS oqsillari virus yig'ilishi, chiqishi va translyatsiyasini to'sadi. Interferon bilan rag'batlangan genlar soni yuzlab. {SCH, Z}
+## Apoptoz va hujayra bo'linishi
+Interferon zararlangan hujayralarda apoptozni kuchaytirib, virus tarqalishini cheklaydi. Interferon hujayra bo'linishini sekinlashtiradi va o'smaga qarshi ta'sirga ega. Shu sababli u o'sma davolashda ham ishlatilgan. {SCH, Z}
+Hujayra o'sishining sekinlashishi virus uchun muhim resurslarni kamaytiradi. Bu ta'sir dozaga bog'liq va davolash paytida nojo'ya reaksiyalarga, ya'ni qon hujayralari kamayishiga, sabab bo'lishi mumkin. {DCL, SCH}
+## Immunmodulyator ta'sir
+Interferon gistomoslik molekulalari ifodasini oshiradi, antigen taqdim etilishini yaxshilaydi. Tabiiy killerlarni va makrofaglarni faollashtiradi, dendritik hujayralarni yetiltiradi. Adaptiv javobning boshlanishiga yordam beradi. {SCH, Z}
+B va T limfotsitlar javobini boshqaradi: antitelo sinfi o'zgarishi, Th1 javobi. Interferon yallig'lanishni ham kuchaytiradi. Ortiqcha interferon javobi autoimmun va yallig'lanish kasalliklariga hissa qo'shishi mumkin. {SCH, M}
+## Turlar bo'yicha farq
+Birinchi tip interferon asosan antiviral, ikkinchi tip immunomodulyator ta'sirga ega. Uchinchi tip epiteliy va shilliq qavatda ta'sir qiladi va yallig'lanishsiz himoya beradi. Har bir tur o'z retseptoriga ega. {SCH, Z}
+Ularning ta'sir mexanizmlari qisman bir-biriga o'xshaydi, lekin to'qima va hujayra turi bo'yicha farq qiladi. Birgalikda ular virusga qarshi sinergik himoya hosil qiladi. {SCH, M}
+## Virus tomonidan qochish
+Ko'p viruslar interferon tizimini bostiradi: gripp NS1 oqsili interferon hosil bo'lishini, koronavirus nsp1 va ORF6 signal yo'lini to'sadi, poksviruslar interferonni bog'lovchi eruvchan retseptor ishlab chiqaradi, gepatit C NS3/4A signal oqsillarini parchalaydi. {SCH, SAN}
+Qochish darajasi kasallik og'irligiga ta'sir qiladi. Interferonga sezgirlik viruslar orasida farq qiladi. Virus tomonidan qochish interferon bilan davolash samarasiga ham ta'sir qiladi. {SCH, DCL}
+## Tibbiy qo'llanishi
+Rekombinant interferon-alfa va peginterferon gepatit B, C va D ning davosida, o'smalarda, interferon-beta ko'p skleroz davosida, interferon-gamma surunkali granulematoz kasallikda ishlatiladi. Hozir gepatit C da to'g'ridan-to'g'ri antiviral dorilar ustun. {DCL, M}
+Interferon preparatlari parenteral qo'llanadi. Nojo'ya ta'sirlar: grippga o'xshash belgilar, charchoq, depressiya, qon hujayralarining kamayishi. Davolash shifokor nazoratida. Tarqalgan tabiiy interferon induktorlari ham bor. {DCL, LQ}
+## Interferon va koronavirus
+SARS-CoV-2 infeksiyasida interferon javobi kuchsiz yoki kechikkan bo'lsa, kasallik og'ir kechadi. Ayrim bemorlarda interferonga qarshi avtoantitelolar topilgan. Interferon preparatlari COVID-19 da keng ishlatilmaydi, samarasi sinovlarda cheklangan. {WCOV, SCH}
+Bu misol interferon tizimining virus kasalligi og'irligidagi muhimligini ko'rsatadi. Genetik nuqsonlar va avtoantitelolar tekshiruvi og'ir kechgan holatlar sababini aniqlashga yordam beradi. {SCH, WCOV}
+## Interferon hosil qiluvchi vositalar
+Interferon induktorlari, ya'ni ikki zanjirli RNK analoglari, past molekulyar vositalar, endogen interferon sintezini rag'batlantiradi. Ular amaliyotda ishlatiladi, lekin samaradorligi preparatga va infeksiyaga bog'liq. {DCL, SCH}
+Vaksina adyuvantlari, masalan TLR agonistlari, interferon javobini rag'batlantirib, immunitetni kuchaytiradi. Bu yondashuv yangi vaksinalarda qo'llanadi. {POL, SCH}
+## Laborator aniqlash
+Interferon faolligi hujayra kulturasida virusning sitopatik ta'sirini bostirish bilan o'lchanadi. Miqdorni immunoferment tahlili aniqlaydi. Interferon bilan rag'batlangan genlar ifodasi polimeraza zanjir reaksiyasi bilan baholanadi. {Z, HOU}
+Faollik xalqaro birliklarda, ya'ni standart preparat bilan taqqoslab, ifodalanadi. Preparat sifati faollik, tozalik va sterillik bilan nazorat qilinadi. {LQ, POL}
+## Xulosa
+Interferon virus infeksiyasiga javoban hosil bo'ladi, retseptorga bog'lanib JAK-STAT yo'li orqali yuzlab antiviral genni faollashtiradi. Natijada virus translyatsiyasi, RNK va yig'ilishi to'xtaydi, immun javob kuchayadi. Viruslar bu tizimdan qochadi, interferon preparatlari esa gepatit va boshqa kasalliklarda ishlatiladi. {SCH, Z, DCL}
+
+@93 Retroviruslarda genetik axborotning uzatilish yo'lini ko'rsating.
+## Kirish
+Retroviruslarda genetik axborot RNK dan DNK ga, so'ng yana RNK va oqsilga uzatiladi. Bu an'anaviy yo'nalishdan, ya'ni DNK dan RNK ga, farq qiladi va markaziy dogmaning teskari yo'nalishini ko'rsatadi. Kashf etilishi Temin va Baltimor ishi bilan bog'liq. {M, Z}
+Ushbu mavzuda retrovirus genomi, teskari transkripsiya, provirus hosil bo'lishi, integratsiya, transkripsiya, translyatsiya, yig'ilish, genetik axborot oqimining yo'li, xatolar, rekombinatsiya va dori nishonlari ketma-ket ko'rib chiqiladi. {M, Z}
+## Retrovirus genomi
+Retroviruslar genomi ikki bir xil nusxali musbat qutbli bir zanjirli RNK, uzunligi taxminan 7–10 ming nukleotid. Genom gag (kapsid), pol (ferment) va env (qobiq) genlarini saqlaydi. Ikki uchida uzun terminal takrorlar bor. {M, ICTV}
+Virion tarkibida teskari transkriptaza, integraza va proteaza fermentlari bo'ladi. RNK genomi hujayra tRNK si bilan bog'langan, ya'ni praymer sifatida ishlatiladi. Bu tuzilma teskari transkripsiya uchun zarur. {M, Z}
+## Axborot oqimining yo'li
+Retroviruslarda axborot yo'li: genom RNK → teskari transkripsiya → ikki zanjirli DNK → integratsiya, ya'ni provirus → hujayra polimerazasi bilan transkripsiya → mRNK va genom RNK → translyatsiya va yig'ilish → yangi virion. Bu yo'l Baltimor tasnifida VI guruh. {M, ICTV}
+Bu yo'l markaziy dogmaga qarshi emas, uni to'ldiradi: dogma RNK dan DNK ga uzatilishni taqiqlamagan, faqat oqsildan nuklein kislotaga o'tishni inkor qiladi. Kashfiyot 1970-yilda e'lon qilindi va 1975-yilda Nobel mukofotiga loyiq topildi. {Z, M}
+## Teskari transkripsiya
+Virus teskari transkriptazasi, ya'ni RNK-bog'liq DNK polimeraza, genom RNK dan DNK ning manfiy zanjirini sintezlaydi. Praymer hujayra tRNK si. Ferment RNaza H faolligiga ega bo'lib, RNK-DNK gibridida RNK ni parchalaydi. {M, Z}
+Keyin DNK ning musbat zanjiri sintezlanadi va ikki zanjirli DNK hosil bo'ladi. Jarayon sitoplazmada, hujayra ichida, reverse transkripsiya kompleksida o'tadi. Bu bir necha soat davom etadi va ikki sakrash, ya'ni zanjir almashinuvini o'z ichiga oladi. {Z, M}
+## Teskari transkriptaza xatolari
+Teskari transkriptaza xatolarni tuzatmaydi: har bir sikl da taxminan har 10 ming nukleotidga bitta xato. Shu sababli retroviruslar, ayniqsa OIV, juda o'zgaruvchan. Bu antigen o'zgarishi va dori chidamliligining sababi. {SAN, M}
+Ferment shuningdek ikki RNK nusxa orasida o'tib, rekombinatsiya hosil qiladi. Rekombinatsiya OIV genetik xilma-xilligini oshiradi va dori chidamliligini tez tarqatadi. Mutatsiya va rekombinatsiya virus evolyutsiyasini harakatlantiradi. {SAN, DCL}
+## Yadroga o'tish va integratsiya
+Hosil bo'lgan DNK integraza bilan birga yadroga o'tadi. OIV bo'linmaydigan hujayralar yadrosiga ham kira oladi, boshqa retroviruslar uchun hujayra bo'linishi talab qilinadi. Integraza virus DNKsini hujayra xromosomasiga qo'shadi. {M, Z}
+Integratsiya qaytmas va virus genomi hujayra bilan birga umrbod saqlanadi. Qo'shilgan DNK provirus deyiladi. Integratsiya joyi tasodifiy, ba'zi hollarda hujayra genlari ifodasini o'zgartirib, o'smaga olib kelishi mumkin. {M, WCAN}
+## Provirus va latentlik
+Provirus hujayra genomining bir qismi bo'lib, hujayra bo'linganda avlodga o'tadi. Faol bo'lmasa, immun tizim uni sezmaydi: latent rezervuar. OIV davolashda shu rezervuar tuzalishga to'sqinlik qiladi. {M, DCL}
+Latent provirus faollashganda virus qayta ko'payadi. Antiretrovirus davolash to'xtatilsa, virus bir necha hafta ichida qaytadi. Rezervuarni yo'qotish bo'yicha tadqiqotlar davom etmoqda. {DCL, SCH}
+## Transkripsiya
+Provirus uzun terminal takrorlardagi promotordan hujayra RNK polimeraza II bilan transkripsiya qilinadi. Hosil bo'lgan RNK ham mRNK, ham yangi genom RNK vazifasini bajaradi. OIV da tat oqsili transkripsiyani kuchaytiradi. {M, Z}
+RNK splaysingga uchrab, turli mRNK ni beradi: gag-pol uchun to'liq uzunlikdagi, env va regulyator oqsillar uchun qirqilgan. Rev oqsili to'liq RNK ni yadrodan chiqaradi. Bu mexanizm virus axborot oqimini boshqaradi. {Z, M}
+## Translyatsiya va ishlov
+Gag va gag-pol poliproteinlari sitoplazmada, env oqsili endoplazmatik to'rda sintezlanadi. Gag-pol sintezi ribosomal siljish bilan bo'ladi. Env glikozillanadi va furin proteazasi bilan gp120 va gp41 ga bo'linadi. {Z, M}
+Virus proteazasi gag va gag-pol poliproteinlarini kapsid, matriks, nukleokapsid va fermentlarga qirqadi. Bu virionning yetilishi va yuqumliligini ta'minlaydi. Proteaza ingibitorlari shu bosqichni to'xtatadi. {M, DCL}
+## Yig'ilish va chiqish
+Gag oqsili hujayra membranasi ostida genom RNK ning ikki nusxasini, fermentlarni va tRNK ni yig'adi. Env oqsili membranaga o'tadi. Virion hujayradan kurtaklanib chiqadi. Chiqish hujayra ESCRT mexanizmidan foydalanadi. {M, Z}
+Yangi virion dastlab yetilmagan, proteaza ta'sirida yetiladi va yuqumli bo'ladi. Virion ikki RNK nusxasi bilan, ya'ni diploid genom, chiqadi, bu rekombinatsiyaga imkon beradi. Ko'payish hujayrani darhol o'ldirmasligi mumkin. {Z, M}
+## Retrovirus turlari
+Retroviruslar oilasi alfa-, beta-, gamma-, delta-, epsilonretrovirus, lentivirus va spumavirus avlodlariga bo'linadi. Odam uchun muhim: OIV (lentivirus), HTLV-1 (deltaretrovirus). Hayvonlarda o'smalar va immun tanqisligi chaqiruvchi viruslar ma'lum. {ICTV, M}
+Ba'zi retroviruslar o'sma chaqiradi: onkogen yoki integratsiya orqali. OIV CD4 T-limfotsitlarni o'ldiradi. Axborot oqimining yo'li barcha retroviruslarda bir xil, lekin ta'siri farq qiladi. {M, WCAN}
+## Endogen retroviruslar
+Odam genomining taxminan 8 foizi endogen retrovirus ketma-ketliklaridan iborat. Ular qadimgi infeksiyalar natijasida avloddan avlodga o'tgan. Ko'pi nofaol, ba'zilari hujayra vazifasida, masalan platsentada sintitin oqsili. {Z, SIM}
+Bu axborot oqimining evolyutsion ahamiyatini ko'rsatadi: retroviruslar xo'jayin genomini o'zgartirib, evolyutsiyaga ta'sir qilgan. Endogen retroviruslar faollashishi ayrim kasalliklar bilan bog'liq deb taxmin qilinadi, lekin isbotlari cheklangan. {Z, SAN}
+## Dori nishonlari
+Retrovirus axborot oqimining har bir bosqichi dori nishoni: kirish (maravirok, enfuvirtid), teskari transkripsiya (zidovudin, tenofovir, efavirenz), integratsiya (dolutegravir), proteaza (darunavir, lopinavir). Kombinatsiyalangan davolash virus yuklamasini bostiradi. {DCL, HIVB}
+Teskari transkriptaza inson hujayrasida yo'q, shu sababli ingibitorlar tanlab ta'sir qiladi. Kombinatsiya mutatsiya natijasida chidamlilik rivojlanishini kamaytiradi. Davolash umrbod davom etadi va monitoring talab qiladi. {DCL, SAN}
+## Laborator ahamiyati
+Teskari transkriptaza polimeraza zanjir reaksiyasida RNK ni DNK ga aylantirish uchun ishlatiladi: RT-PZR. Bu usul RNK viruslarini aniqlashning asosi. Retrovirus vektorlari gen terapiyasida qo'llanadi. {HOU, BUL}
+Provirus DNKni aniqlash latent infeksiyani topishga imkon beradi. Virus yuklamasi RNK ni aniqlash bilan, davolash samarasi baholanadi. Chidamlilik genotip tekshiruvi bilan topiladi. {HOU, HIVB}
+## Xulosa
+Retroviruslarda genetik axborot RNK dan teskari transkriptaza yordamida DNK ga ko'chiriladi, integraza bilan hujayra xromosomasiga qo'shilib provirus hosil qiladi, so'ngra hujayra polimerazasi bilan RNK ga transkripsiya qilinib, oqsilga translyatsiya qilinadi. Bu yo'l mutatsiya va rekombinatsiya manbai hamda dori nishonlari. {M, Z, DCL}
+
+@94 Laboratoriyaning "iflos" maydonining ventilyasiya turi.
+## Kirish
+Virusologik laboratoriyada yuqumli material bilan ishlanadigan «iflos» zona, ya'ni ifloslangan maydon, havo oqimi bo'yicha toza zonadan ajratiladi. Uning ventilyatsiyasi mexanik, ya'ni majburiy, kirish-chiqish turida bo'lib, havo toza zonadan iflos zonaga yo'naltiriladi va xonada manfiy bosim saqlanadi. {WBM, SP2}
+Ushbu mavzuda laboratoriya zonalari, ventilyatsiya turi, havo oqimi yo'nalishi, manfiy bosim, filtrlash, almashinuv tezligi, biologik xavfsizlik shkaflari, tizim nazorati, ishlatish qoidalari va nosozlikda harakat ketma-ket ko'rib chiqiladi. {WBM, SP1}
+## Laboratoriya zonalari
+Yuqumli materiallar bilan ishlaydigan laboratoriya «toza» va «iflos» zonalarga bo'linadi. Iflos zonada yuqumli material ochiladi, tekshiriladi va saqlanadi. Toza zona kiyim almashtirish, hujjat bilan ishlash va dam olish uchun. Ularni sanitar o'tkazgich ajratadi. {SP2, WBM}
+Zonalarning bunday bo'linishi xodim va atrof-muhitni himoya qiladi. Iflos zonadan toza zonaga o'tish dezinfeksiya, kiyim almashtirish va qo'l yuvishdan keyin. Odam va material oqimlari kesishmasligi kerak. {SP1, WBM}
+## Ventilyatsiya turi
+Iflos zonada kirish-chiqish ventilyatsiyasi, ya'ni mexanik motivli, qo'llanadi. Chiqarish havosi kirish havosidan ko'proq bo'lib, xonada siyraklanish, ya'ni manfiy bosim, saqlanadi. Havo to'g'ridan-to'g'ri xonaga qayta aylantirilmaydi. {WBM, SP2}
+Havo qayta ishlatilmaydi: iflos zonadan olingan havo chiqariladi, boshqa xonalarga o'tmaydi. Tabiiy shamollatish, ya'ni deraza, bu zonada ishonchli yo'nalishni ta'minlamaydi va qo'llanmaydi, ayniqsa yuqori xavf darajasida. {SP1, WBM}
+## Havo oqimi yo'nalishi
+Havo toza zonadan iflos zonaga, past xavfdan yuqori xavfli joyga qarab harakatlanadi. Shu tufayli aerozol iflos zonadan tashqariga chiqmaydi. Bu yo'nalish xonalar orasidagi bosim farqi bilan hosil bo'ladi. {WBM, SP2}
+Eng yuqori xavfli xona, ya'ni biologik xavfsizlik shkafi xonasi, eng past bosimga ega. Eshiklar yopiq turishi kerak: ochiq eshik oqim yo'nalishini buzadi. Bosim farqi ko'rsatkichlar yoki indikatorlar bilan nazorat qilinadi. {WBM, LQ}
+## Manfiy bosim
+Manfiy bosim xonadagi bosim atrof muhitdan past bo'lishini bildiradi. Bu tashqaridan xonaga havo oqishini ta'minlaydi. Zarur bosim farqi laboratoriya darajasiga qarab tanlanadi: yuqori xavfli laboratoriyada kattaroq. {WBM, SP1}
+Bosim doimiy nazorat qilinadi: monometr, bosim sensorlari, signalizatsiya. Nosozlik, ya'ni manfiy bosimning yo'qolishi, signal beradi. Bu holatda ish to'xtatiladi, materiallar yopiladi va javobgar shaxsga xabar beriladi. {WBM, LQ}
+## Filtrlash
+Chiqarish havosi yuqori samarali zarracha filtri, ya'ni HEPA, orqali tozalanishi mumkin. HEPA filtri 0,3 mikrometrli zarrachalarning 99,97 foizini ushlaydi. Yuqori xavfli laboratoriyalarda chiqarish havosi doimo HEPA orqali o'tadi. {WBM, LQ}
+Filtrlarning holati va butunligi tekshiriladi, almashtirish xavfsiz usulda, dezinfeksiyadan keyin, bajariladi. Filtr almashtirish xodimlar xavfsizligini hisobga olgan holda rejalashtiriladi. Kirish havosi ham filtrdan o'tishi mumkin. {WBM, SP2}
+## Havo almashinuvi
+Xonada soatiga havo almashinuvi karraligi belgilangan darajada saqlanadi. Almashinuv aerozol konsentratsiyasini kamaytiradi. Karralik xona vazifasi va xavf darajasiga bog'liq. Yuqori xavfda ko'proq almashinuv talab qilinadi. {WBM, SP1}
+Havo almashinuvi shovqin, harorat va namlikni ham belgilaydi: xodim uchun qulay sharoit yaratiladi. Tizim qurilganda hisoblanadi va sinovdan o'tkaziladi. Muntazam o'lchash kerakli ko'rsatkichlarni tasdiqlaydi. {LQ, WBM}
+## Biologik xavfsizlik shkaflari va ventilyatsiya
+Biologik xavfsizlik shkafi, ya'ni II sinf, o'z havo oqimiga ega: ishchi zonaga HEPA filtrdan o'tgan havo tushadi, shkaf oldida havo kirish oqimi xodimni himoya qiladi, chiqarish ham filtrdan o'tadi. Shkaf xona ventilyatsiyasi bilan kelishilgan ishlashi kerak. {WBM, SP2}
+Shkafning chiqish havosi xonaga qaytishi yoki tashqariga chiqarilishi mumkin. Tashqariga chiqarishda tizim shkaf havosini buzmaydigan tarzda ulanadi. Shkaf har yili sertifikatlanadi: oqim tezligi va filtr butunligi tekshiriladi. {WBM, LQ}
+## Xavfsizlik darajasi bo'yicha farqlar
+Birinchi va ikkinchi xavfsizlik darajasida asosiy talablar mexanik ventilyatsiya tavsiya etiladi, ammo tabiiy shamollatish ham ruxsat etilgan bo'lishi mumkin, agar eshik va deraza yopiq bo'lsa. Uchinchi darajada majburiy mexanik, manfiy bosimli va filtrli tizim. {WBM, SP1}
+To'rtinchi darajada ikkala kirish va chiqarish havosi filtrlanadi, xonalar bosim ketma-ketligi bilan ajratilgan, to'liq izolyatsiya va dush talab qilinadi. Bu eng yuqori himoya darajasi. Darajani tanlash patogen xavf guruhiga bog'liq. {WBM, SP2}
+## Tizimni sinash va nazorat
+Ventilyatsiya tizimi ishga tushirishdan oldin va davriy ravishda sinovdan o'tkaziladi: havo oqimi, bosim farqi, filtr butunligi, signalizatsiya. Sinov natijalari hujjatlashtiriladi. Nosozliklar bartaraf etilguncha ish cheklanadi. {WBM, LQ}
+Tizimga texnik xizmat ko'rsatish rejalashtiriladi va xodimlarga o'rgatiladi. Zaxira energiya manbai ishlashni saqlab turadi. Elektr o'chganda manfiy bosim saqlanishi kerak. Bu tizim ishonchliligining muhim sharti. {LQ, WBM}
+## Ishlash qoidalari
+Iflos zonada ishlaganda eshiklar yopiq saqlanadi, ish shkafda bajariladi, havo oqimini buzadigan harakatlar, ya'ni tez yurish, cheklanadi. Iflos zonaga faqat ruxsat etilgan xodimlar, himoya kiyimida, kiradi. {WBM, SP2}
+Yuqumli materiallarni ochish va aralashtirish aerozol hosil qilishi mumkin, shu sababli ular shkafda amalga oshiriladi. Ish tugagach, sirtlar dezinfeksiya qilinadi. Chiqish toza zona orqali, kiyim yechilib, qo'l yuvilib, bajariladi. {WBM, LQ}
+## Nosozlik va hodisalarda harakat
+Ventilyatsiya to'xtasa yoki bosim yo'qolsa, ish to'xtatiladi, materiallar yopiq idishga solinadi, xonaga kirish cheklanadi. Texnik xodim chaqiriladi. Tizim tiklanguncha ish qayta boshlanmaydi. {WBM, LQ}
+Aerozol chiqishi yoki idish sinishi sodir bo'lsa, xonada yetarlicha vaqt turib, aerozol cho'kishini kutish, so'ng dezinfeksiya qilish zarur. Hodisa qayd etiladi va tahlil qilinadi. Xodimlar tibbiy kuzatuvga olinadi. {WBM, SP2}
+## Atrof-muhit va energiya
+Chiqarish havosi atmosferaga xavfsiz balandlikda, kirish havosi olinadigan joydan uzoqda chiqariladi. Bu qayta tushish xavfini kamaytiradi. Yuqori xavfli joylarda chiqarish filtrdan o'tgandan keyin amalga oshiriladi. {WBM, SAN}
+Ventilyatsiya energiya sarflaydi, shu sababli tizim samaradorlik va xavfsizlik nuqtai nazaridan loyihalanadi. Soatiga havo almashinuvini minimal kerakli darajada saqlash, lekin xavfsizlikni kamaytirmaslik muhim. {WBM, LQ}
+## Xulosa
+Laboratoriyaning iflos maydoni mexanik kirish-chiqish ventilyatsiyasiga ega bo'lib, manfiy bosim saqlanadi va havo toza zonadan iflos zonaga oqadi. Chiqarish havosi, ayniqsa yuqori xavf darajasida, HEPA filtrdan o'tadi, tizim doimiy nazorat qilinadi va xodimlar qoidalarga rioya qiladi. {WBM, SP1, SP2}
+
+@95 Virusologik va serologik tadqiqotlar uchun material yig'ish muddatlarini ko'rsating.
+## Kirish
+Virusologik va serologik tadqiqot natijasi materialni to'g'ri vaqtda yig'ishga bog'liq. Virusni ajratish va genomini aniqlash uchun namuna kasallikning erta davrida, virus ko'p ajralayotganda, serologiya uchun esa juft zardob, ya'ni kasallik boshida va 2–3 haftadan keyin, olinadi. {M, Z}
+Ushbu mavzuda umumiy tamoyillar, nafas yo'llari, ichak infeksiyalari, neyroinfeksiyalar, toshmali infeksiyalar, gepatitlar va qon orqali yuqadigan infeksiyalar uchun namuna turlari va muddatlari, tashish, saqlash, hujjatlar va xavfsizlik ketma-ket ko'rib chiqiladi. {M, HOU}
+## Umumiy tamoyillar
+Virusni topish uchun namuna kasallikning birinchi kunlarida, simptomlar boshlangandan keyin imkon qadar erta, olinadi: virus ajralishi shu davrda eng yuqori. Vaqt o'tgan sari virus miqdori kamayadi va namuna salbiy bo'lishi mumkin. {M, HOU}
+Serologiyada antitelolar o'zgarishini ko'rish uchun ikki zardob olinadi: birinchisi kasallikning dastlabki kunlarida, ikkinchisi 10–21 kundan keyin. Titrning kamida to'rt barobar oshishi yaqinda infeksiyani tasdiqlaydi. Zardoblar bir laboratoriyada tekshiriladi. {Z, HOU}
+## Nafas yo'llari infeksiyalari
+Gripp va boshqa nafas viruslari uchun burun-halqum surtmasi yoki yuvindisi kasallikning birinchi 3–5 kunida olinadi. Virus shu davrda eng ko'p. Polimeraza zanjir reaksiyasi uchun kengroq muddat, ya'ni bir hafta, mumkin, lekin erta namuna ishonchliroq. {WFLU, HOU}
+SARS-CoV-2 uchun halqum va burun surtmasi simptomlar boshlanishidan keyin birinchi kunlarda olinadi. Og'ir kasallarda pastki nafas yo'li namunasi, ya'ni balg'am yoki bronxial yuvindi, ishonchliroq bo'lishi mumkin. Antitelolar kasallik boshlanishidan 1–2 haftadan keyin paydo bo'ladi. {WCOV, HOU}
+## Ichak infeksiyalari
+Rotavirus, norovirus va enterovirus uchun najas namunasi kasallikning dastlabki kunlarida, ayniqsa diareya paytida, olinadi. Najas virus ajralishi uchun eng ko'p ishlatiladi. Qusuq ham norovirus uchun mos. {M, HOU}
+Poliomielitga gumon qilinganda falaj boshlanishidan keyin 14 kun ichida 24–48 soat oraliqda ikki najas namunasi olinadi. Bu virus ajralishi eng ko'p vaqtga to'g'ri keladi. Namunalar sovuq zanjirda laboratoriyaga yuboriladi. {M, POL}
+## Neyroinfeksiyalar
+Meningit va ensefalit uchun orqa miya suyuqligi kasallikning birinchi kunlarida olinadi. Polimeraza zanjir reaksiyasi uchun qo'shimcha qon, halqum surtmasi va najas namunalari olinadi. Enteroviruslar uchun najas va halqum surtmasi muhim. {M, HOU}
+Quturishda tiriklik davrida so'lak, ensa terisi biopsiyasi va orqa miya suyuqligi, o'limdan keyin miya to'qimasi tekshiriladi. Namunalar maxsus xavfsizlik bilan olinadi. Zardob va orqa miya suyuqligida antitelolar kasallikning keyingi bosqichida paydo bo'ladi. {WRAB, WBM}
+## Toshmali infeksiyalar
+Qizamiq va qizilchada zardobda IgM antitelolar toshma paydo bo'lgandan keyin 4-kundan 28-kungacha aniqlanadi, optimal vaqt 4–10 kunlar. Namuna shu davrda olinadi. Virus aniqlash uchun halqum surtmasi va siydik toshmadan keyin 5 kun ichida olinadi. {MEAS, HOU}
+Suvchechak va gerpes infeksiyalarida pufakcha suyuqligi yoki ko'chirilgan toshma qirindisi, pufakchalar ochiq bo'lgan davrda, olinadi. Maymun chechagida toshma elementlari va pufakcha tarkibi olinadi. Namuna steril, quruq yoki transport muhitida bo'ladi. {MPOX, HOU}
+## Gepatitlar
+Gepatit A tashxisi uchun anti-HAV IgM kasallikning o'tkir davrida, birinchi belgilar paydo bo'lganda, aniqlanadi. Gepatit B da HBsAg inkubatsiya oxiridan, anti-HBc IgM o'tkir davrda topiladi. Gepatit C da antitelolar infeksiyadan haftalar keyin paydo bo'ladi. {WHBV, HOU}
+Virus RNK/DNK qon plazmasi yoki zardobda erta aniqlanadi. Zardob kasallikning istalgan davrida olinishi mumkin, lekin natija talqini bosqichga bog'liq. Surunkali infeksiyada namuna davolash monitoringi uchun muntazam olinadi. {HOU, WHBV}
+## Qon orqali yuqadigan infeksiyalar
+OIV infeksiyasida skrining antitelolar va antigen, virus yuklamasi yoki RNK bilan aniqlanadi. Yangi zararlanish oynasi davrida antitelolar bo'lmaydi: RNK tekshiruvi erta aniqlaydi. Natija kerak bo'lsa, 2–4 haftadan keyin takroran tekshiriladi. {HIVB, WPEP}
+Kontaktdan keyin profilaktika uchun asos namuna 72 soat ichida olinadi va keyingi nazorat belgilangan muddatlarda o'tkaziladi. Natijalar maxfiy saqlanadi. Qon yig'ish aseptika va xavfsizlik qoidalariga amal qiladi. {WPEP, HIVB}
+## Arbovirus va isitmali infeksiyalar
+Denge, Zika va Qrim-Kongo isitmasi uchun zardob yoki qon virus RNK ni aniqlash uchun kasallikning birinchi 5–7 kunida olinadi. Antitelolar IgM taxminan 5-kundan keyin paydo bo'ladi. Juft zardoblarni 2–3 hafta oralig'ida tekshirish tasdiq beradi. {M, WWN}
+Yuqori xavfli isitmali infeksiyalarda, ya'ni Ebola va Qrim-Kongo, namuna olish maxsus himoya vositalarida va xavfsizlik tartibida bajariladi. Namuna uchlamchi qadoqlanib, maxsus laboratoriyaga yuboriladi. {WEBO, WBM}
+## Siydik, so'lak va boshqa namunalar
+Sitomegalovirus va parotit uchun siydik, so'lak, halqum surtmasi kasallik boshlangandan keyin ilk kunlarda olinadi. Tug'ma sitomegalovirusda siydik va so'lak hayotning dastlabki 2–3 haftasida tekshiriladi, keyinchalik zardob aniq natija bermasligi mumkin. {M, HOU}
+Papilloma uchun bachadon bo'yni surtmasi, parotit uchun yonoq surtmasi va so'lak kasallikning 3 kunida. Namuna olish usuli virus joylashuviga mos tanlanadi. Namuna turi tashxis maqsadiga qarab belgilanadi. {HOU, WCAN}
+## Namuna olish texnikasi
+Namuna steril asbob bilan, virus transport muhiti yoki mos idishga olinadi. Surtma uchun sintetik uchli cho'p ishlatiladi: paxta virus faolligini kamaytirishi mumkin. Qon vena orqali, antikoagulyant bilan yoki bo'lmasdan, olinadi. {HOU, LQ}
+Namuna etiketlanadi: bemor identifikatori, namuna turi, olingan sana va vaqt, kasallik boshlanishi sanasi. Hujjatga klinik ma'lumotlar yoziladi. Noto'g'ri yozilgan namuna rad etilishi mumkin. {LQ, ISO15}
+## Tashish va saqlash
+Virus namunalari 2–8 °C da, muzli sovutgich bilan, 24–72 soat ichida laboratoriyaga yetkaziladi. Uzoqroq saqlash uchun minus 70 °C. Qayta muzlatish va eritishdan saqlanadi. Serologik zardob 2–8 °C da bir necha kun, uzoq muddatga minus 20 °C. {LQ, WBM}
+Tashish uch qavatli qadoqlash tizimida, ya'ni birlamchi idish, ikkilamchi idish va tashqi qadoq, o'tkaziladi. Yuqumli moddalarni tashish xalqaro va milliy qoidalarga muvofiq. Haroratni nazorat qilish va hujjat bilan kuzatish zarur. {WBM, LQ}
+## Yig'ish muddatini buzish oqibatlari
+Namuna kech yig'ilsa, virus topilmasligi, noto'g'ri manfiy natija olinishi mumkin. Birinchi zardob kech olinsa, titr o'zgarishini ko'rib bo'lmaydi. Natijada tashxis qo'yish qiyin bo'ladi. {Z, HOU}
+Shuning uchun klinisistlar namuna olish vaqtini kasallik kunlari bilan bog'laydi va laboratoriya natija talqinida buni hisobga oladi. Natija talqini bemor klinik ahvoli bilan birga baholanadi. {HOU, LQ}
+## Biologik xavfsizlik
+Namuna olish va tashish paytida xodim himoya vositalarini, ya'ni qo'lqop, niqob, xalat, kiyadi. O'tkir asboblar xavfsiz yig'iladi. Sachragan namuna darhol dezinfeksiya qilinadi. Xodim ishdan keyin qo'llarini yuvadi. {WBM, SP2}
+Yuqori xavfli patogen gumon qilinganda tegishli xavfsizlik darajasidagi laboratoriyaga xabar beriladi va yuborish tartibi oldindan kelishiladi. Ma'lumot maxfiy saqlanadi. {WBM, SP1}
+## Xulosa
+Virusologik tadqiqot uchun material kasallikning dastlabki kunlarida, ya'ni virus ko'p ajralganda, olinadi: nafas viruslari 3–5 kun, polioda najas 14 kun ichida ikki marta, toshmali infeksiyada zardob 4–28 kun. Serologiya uchun juft zardob 2–3 hafta oralig'ida olinadi. To'g'ri tashish va xavfsizlik natija ishonchliligini ta'minlaydi. {M, HOU, LQ}
