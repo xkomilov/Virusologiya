@@ -1,0 +1,173 @@
+{
+ "number": 51,
+ "title": "51. Mikroblarning oziqlanishi va oziqlanish turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mikroblarning oziqlanishi - hujayra o'sishi va ko'payishi uchun zarur moddalarni o'zlashtirish. Oziqlanish turi mikroorganizmlarning yashash joyi, o'stirish muhitlari va kasallik chaqirish xususiyatini belgilaydi. Tibbiy bakteriyalar asosan geterotrof. [1, 2]",
+    "Ushbu mavzuda oziqlanish manbalari, turlari (avtotrof, geterotrof), auksotrof va prototrof bakteriyalar, o'sish omillari, moddalarning kirishi, oziq muhitlari va tibbiy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oziqlanish ta'rifi",
+   "content": [
+    "Oziqlanish - mikroorganizm tashqi muhitdan zarur moddalarni (uglerod, azot, mineral, vitaminlar, suv) hujayra ichiga kiritib, energiya olish va tuzilmalar sintez qilishi. Bakteriyada ovqat hazm qilish organi yo'q, moddalar butun yuza orqali kiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oziq elementlar",
+   "content": [
+    "Bakteriya uchun zarur: uglerod (hujayra quruq massasining 50 foizi), azot (14 foiz), vodorod, kislorod, fosfor, oltingugurt, kaliy, magniy, kalsiy, temir va mikroelementlar. Har biri aniq vazifa bajaradi: oqsil, nuklein kislota, ferment kofaktorlari. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Uglerod manbalariga ko'ra turlari",
+   "content": [
+    "Avtotroflar uglerodni CO2 dan o'zlashtiradi, geterotroflar organik moddalardan oladi. Tibbiy ahamiyatga ega bakteriyalar geterotrof. Geterotroflar saprofitlar (o'lgan organik modda) va parazitlarga (tirik organizm hisobiga) bo'linadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Energiya manbasiga ko'ra turlari",
+   "content": [
+    "Fototroflar yorug'lik energiyasini, xemotroflar kimyoviy moddalar oksidlanishini ishlatadi. Birgalikda: fotoavtotroflar, fotogeterotroflar, xemoavtotroflar, xemogeterotroflar. Odam patogenlari xemogeterotrof. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Avtotroflar",
+   "content": [
+    "Avtotroflar noorganik moddalardan organik sintez qiladi (nitrifikatsiya, temir va oltingugurt bakteriyalari, sianobakteriyalar). Ular tuproq va suvda biogeokimyoviy aylanishda ishtirok etadi, odamga kasallik chaqirmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Geterotroflar: saprofitlar",
+   "content": [
+    "Saprofitlar o'lgan organik moddalarni parchalab oziqlanadi: tuproq, suv, chiriyotgan o'simlik. Ular kasallik chaqirmaydi, lekin ayrimlari shartli patogen. Oziq-ovqat buzilishi saprofit bakteriyalar faolligi bilan bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Geterotroflar: parazitlar",
+   "content": [
+    "Parazitlar tirik organizm hisobiga yashaydi. Majburiy hujayra ichi parazitlari (rikketsiya, xlamidiya, viruslar) faqat tirik hujayrada ko'payadi, ularni sun'iy muhitda o'stirib bo'lmaydi. Fakultativ parazitlar sun'iy muhitda ham o'sadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Prototroflar",
+   "content": [
+    "Prototroflar (yovvoyi turlar) oddiy minimal muhitda o'sib, barcha zarur birikmalarni o'zi sintez qiladi. Ichak tayoqchasi prototrof. Ular tadqiqotlarda asosiy shtammlar. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Auksotroflar",
+   "content": [
+    "Auksotroflar mutatsiya tufayli biror modda (aminokislota, vitamin) sintez qilish qobiliyatini yo'qotgan, uni tashqaridan olishi kerak. Ularda minimal muhitda o'smaydi. Auksotrof mutantlar genetik tadqiqot va Ames testida qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "O'sish omillari",
+   "content": [
+    "Ayrim bakteriyalar o'sishi uchun maxsus omillar kerak: gemofil bakteriya X-omil (gemin) va V-omil (NAD), streptokokklar qon, mikobakteriyalar yog'li muhit. Bunday talabchan (fastidious) bakteriyalar murakkab muhit talab qiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Moddalarning hujayraga kirishi",
+   "content": [
+    "Moddalar passiv diffuziya, yengillashtirilgan diffuziya, faol tashish va guruh translokatsiyasi orqali kiradi. Mayda molekulalar o'tadi, yirik polimerlar avval ekzofermentlar (proteaza, amilaza) bilan parchalanadi, so'ng kiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ekzofermentlar",
+   "content": [
+    "Ekzofermentlar bakteriya tomonidan muhitga chiqariladi va polimerlarni mayda molekulalarga parchalaydi. Bu tashqi hazm. Oqsilni proteaza, kraxmalni amilaza, yog'ni lipaza parchalaydi. To'qimada ular zararlovchi omillar ham. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Temir va siderofor",
+   "content": [
+    "Temir virulentlikda muhim. Bakteriyalar siderofor (temir bog'lovchi moddalar) ishlab chiqaradi, xo'jayin laktoferrin va transferrin bilan temirni yashiradi. Temir tanqisligi organizmning himoya mexanizmi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Oziq muhitlari ta'rifi",
+   "content": [
+    "Oziq muhit - bakteriyalar o'stirish uchun maxsus tayyorlangan tarkib. U oqsil, uglevod, mineral, vitamin, suv, pH va izotonik sharoitni ta'minlashi, steril bo'lishi kerak. Muhit turlari ekish maqsadiga qarab tanlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Oziq muhit turlari",
+   "content": [
+    "Konsistensiyasiga ko'ra suyuq (bulyon), yarim suyuq, qattiq (agar). Tarkibiga ko'ra tabiiy, sintetik, yarim sintetik. Vazifasiga ko'ra oddiy (go'sht-peptonli agar), qo'shimchali (qonli agar), tanlab (selektiv), differensial-diagnostik, boyituvchi, transport. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Oddiy muhitlar",
+   "content": [
+    "Go'sht-peptonli bulyon (GPB) va agar (GPA) ko'p bakteriyalar uchun asos. Ularga qon, zardob, glyukoza qo'shib talabchan bakteriyalar uchun muhit olinadi. Qonli agar gemoliz turini ko'rsatadi, shokoladli agar gemofil va neysseriya uchun. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Selektiv va differensial muhitlar",
+   "content": [
+    "Selektiv muhit (Pliskov, selenit) ma'lum guruhni o'stirib, boshqalarni to'xtatadi. Differensial muhit (Endo, EMS, Levin) laktoza fermentlash bo'yicha bakteriyalarni farqlaydi. Shigella va salmonella laktozani fermentlamaydi, ichak tayoqchasi fermentlaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Muhit sifat nazorati",
+   "content": [
+    "Har bir tayyor muhit steril, to'g'ri pH, o'sishni qo'llab-quvvatlovchi tayanch shtammlar bilan tekshiriladi. Muddati, saqlash sharti, partiya raqami qayd etiladi. Sifatsiz muhit tashxisda noto'g'ri natija beradi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Oziqlanish va kasallik",
+   "content": [
+    "Bakteriyalarning oziq talabi ularning organizmdagi joylashuvini aniqlaydi: hujayra ichi parazitlari hujayra ichida, talabchan bakteriyalar qon va to'qimada. Oziq tanqisligi o'sishni sekinlashtiradi, shu sababli to'qima mikroblarga chidamli bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oziqlanish va antibiotik",
+   "content": [
+    "Sulfanilamidlar PABK ning raqibi sifatida folat sintezini to'sadi, trimetoprim keyingi bosqichni to'xtatadi. Bu antimetabolit mexanizm. Bakteriya oziqlanishidagi farq tanlab ta'sir imkonini beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Oziq muhitlar tayyorlashda ehtiyot: qizdirish, avtoklav. Ekilgan kulturalar yuqumli, ular bilan ishlash xavfsizlik qoidalariga muvofiq. Eskirgan va ifloslangan muhitlar avtoklavlanib tashlanadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Oziqlanish va kolonizatsiya",
+   "content": [
+    "Normal mikroflora oziq moddalar uchun patogenlar bilan raqobatlashib, ularning kolonizatsiyasiga to'sqinlik qiladi. Antibiotik bilan bu raqobat buzilsa, patogenlar (C. difficile, kandida) ko'payadi. Shu sababli oziq raqobati himoya mexanizmi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Majburiy hujayra ichi parazitlari",
+   "content": [
+    "Rikketsiya, xlamidiya va viruslar energiya (ATF) uchun xo'jayin hujayrasiga bog'liq. Ularni oziq muhitida o'stirib bo'lmaydi, hujayra kulturasi, tovuq embrioni yoki laboratoriya hayvonlari ishlatiladi. Bu tashxisni qiyinlashtiradi va maxsus usullarni talab qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oziqlanishning tibbiy ahamiyati",
+   "content": [
+    "Talabchan bakteriyalarni o'stirish uchun to'g'ri oziq muhit tanlanmasa, kultura o'smaydi va infeksiya aniqlanmay qoladi. Namuna olish va muhit tanlash bir-biriga mos bo'lishi kerak. Bu to'g'ri tashxis va davo uchun shart. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Bakteriyalar uglerod va energiya manbaiga ko'ra avtotrof va geterotrof, xemotrof va fototrof. Tibbiy bakteriyalar xemogeterotrof, saprofit yoki parazit. Oziqlanish xossalari oziq muhitlarni tanlash va laborator identifikatsiyada qo'llanadi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
