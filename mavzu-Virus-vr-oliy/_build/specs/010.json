@@ -1,0 +1,101 @@
+{
+ "number": 10,
+ "title": "10. Sekvenirlash. Virusologiya sohasida qo'llanilishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sekvenirlash nuklein kislota molekulasidagi nukleotidlar ketma-ketligini aniqlash usulidir. Virusologiyada u virusni identifikatsiyalash, turlarini tasniflash, o'zgaruvchanligini kuzatish va epidemiologik bog'lanishlarni aniqlash imkonini beradi. Molekulyar tashxisning eng to'liq ma'lumot beruvchi usullaridan biri hisoblanadi. [1, 2]",
+    "Ushbu mavzuda sekvenirlash avlodlari, namunani tayyorlash bosqichlari, bioinformatik tahlil, virusologiyadagi qo'llanilishi, sifat nazorati va natijalarni talqin qilishdagi cheklovlar ketma-ket bayon etiladi. Amaliyotda usul tanlovi maqsad va material sifatiga bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Senger usuli",
+   "content": [
+    "Senger usuli dideoksinukleotidlar yordamida DNK sintezini tasodifiy nuqtalarda to'xtatishga asoslanadi. Hosil bo'lgan turli uzunlikdagi bo'laklar kapillyar elektroforezda ajratiladi va flyuoressent belgi orqali ketma-ketlik o'qiladi. Bir o'qishda bir necha yuzdan ming nukleotidgacha aniqlanadi. [1, 2]",
+    "Usul aniqligi yuqori, shuning uchun muayyan genni, polimeraza zanjir reaksiyasi mahsulotini yoki ma'lum mutatsiyani tasdiqlashda qulay. Kamchiligi parallel o'qish imkoniyatining cheklanganligi va aralash populyatsiyadagi kam ulushli variantlarni yaxshi ko'rmasligidir. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yangi avlod sekvenirlash",
+   "content": [
+    "Yangi avlod texnologiyalari millionlab bo'laklarni bir vaqtda o'qiydi. Sintez orqali o'qish usuli flyuoressent nukleotidlarga, yarimo'tkazgichli usul esa DNK sintezida ajralgan vodorod ionlarini qayd etishga asoslanadi. Bitta ishga tushirishda ko'plab namunalar tekshiriladi. [1, 3]",
+    "Katta o'qish chuqurligi virus populyatsiyasidagi kam uchraydigan variantlarni ham aniqlaydi. Qisqa o'qishlar aniqlik beradi, lekin takrorlanuvchi qismlar va yirik qayta tuzilishlarni yig'ishni qiyinlashtiradi. Jihoz va reagentlar narxi hamda ma'lumot hajmi ham e'tiborga olinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Uzun o'qishli texnologiyalar",
+   "content": [
+    "Nanopora usulida molekula oqsil teshigidan o'tayotganda elektr tokining o'zgarishi qayd etiladi. Boshqa usulda polimeraza yakka molekulani ko'chirayotgani real vaqtda kuzatiladi. Ikkalasi minglab nukleotidli o'qishlar beradi va butun genomni yig'ishni osonlashtiradi. [1, 3]",
+    "Nanopora qurilmalari ixcham bo'lib, epidemiya o'chog'ida dala sharoitida ishlatilishi mumkin va natija tez olinadi. Xom o'qishlardagi xato darajasi yuqoriroq bo'lgani sababli yetarli chuqurlik va maxsus algoritmlar bilan yakuniy ketma-ketlik tuzatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Ish klinik materialdan nuklein kislotani ajratish bilan boshlanadi. RNKli viruslarda RNK teskari transkripsiya qilinib, komplementar DNKga aylantiriladi. Keyin kutubxona tayyorlanadi: bo'laklash, adapterlar va namunani belgilovchi indekslar ulanadi, sifat va miqdor o'lchanadi. [1, 3]",
+    "Sohib hujayraning nuklein kislotalari virus ulushini kamaytirishi mumkin. Shu sababli maxsus praymerlar bilan amplikon ko'paytirish, gibridizatsiya orqali boyitish yoki ribosoma RNKsini yo'qotish qo'llaniladi. Past virus yuklamali namunalarda to'liq genom olish qiyin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yondashuvlar",
+   "content": [
+    "Maqsadli sekvenirlashda virus genomining ma'lum qismi, masalan chidamlilik bilan bog'liq gen o'qiladi. To'liq genom sekvenirlash esa variantlar va tarqalish yo'llarini chuqur o'rganadi. Metagenom yondashuvda oldindan taxminsiz namunadagi barcha genetik material tahlil qilinadi. [1]",
+    "Metagenomika noma'lum yoki kutilmagan qo'zg'atuvchini topishga imkon beradi, lekin sezgirligi maqsadli usullardan past bo'lishi va ifloslanishga moyilligi bor. Topilgan ketma-ketlik kasallik sababi ekanligi klinik va qo'shimcha laboratoriya dalillari bilan asoslanadi. [1]"
+   ]
+  },
+  {
+   "heading": "Bioinformatik tahlil",
+   "content": [
+    "Xom ma'lumot sifati baholanadi, adapter va past sifatli qismlar kesiladi. O'qishlar etalon genomga moslashtiriladi yoki etalonsiz yig'iladi. Konsensus ketma-ketlik tuzilib, mutatsiyalar aniqlanadi. Har bir pozitsiyada yetarli o'qish chuqurligi bo'lishi talab qilinadi. [1, 3]",
+    "Filogenetik tahlil ketma-ketliklar o'rtasidagi qarindoshlikni daraxt ko'rinishida tasvirlaydi. Natijalar xalqaro ma'lumotlar bazalari bilan solishtiriladi va variant yoki genotip belgilanadi. Ma'lumot ulashishda bemor shaxsini himoya qilish qoidalariga rioya etiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virusologiyadagi qo'llanilishi",
+   "content": [
+    "Sekvenirlash yangi viruslarni ochish, SARS-CoV-2 variantlarini kuzatish va gripp shtammlarini monitoring qilishda muhim. OIV, gepatit B va C hamda sitomegalovirus infeksiyalarida dori chidamliligi mutatsiyalari aniqlanib, davolash sxemasi tanlanadi. [1, 3]",
+    "Epidemik o'choqlarda bemorlardan olingan genomlar solishtirilib, yuqish zanjiri aniqlanadi. Vaksina va vektor preparatlarining genetik barqarorligi tekshiriladi, begona viruslar qidiriladi. Poliomielit nazoratida vaksina va yovvoyi shtamm ketma-ketlik orqali farqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir ishga tushirishda manfiy va musbat nazorat namunalari qo'yiladi. Kontaminatsiya, indekslarning aralashishi va amplikon ko'chishi soxta natija berishi mumkin. Laboratoriyada toza va mahsulot bilan ishlash zonalari ajratiladi, jarayon bir yo'nalishda tashkil qilinadi. [1, 3]",
+    "Qamrov kengligi, o'qish chuqurligi, asos sifati va manfiy nazoratdagi o'qishlar soni qabul mezonlari sifatida belgilanadi. Usul validatsiyadan o'tkaziladi va tashqi sifat baholashda qatnashiladi. Dasturiy ta'minot versiyalari qayd etilib, natijaning takrorlanuvchanligi ta'minlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar va talqin",
+   "content": [
+    "Genomda mutatsiya topilishi uning klinik ahamiyatini avtomatik isbotlamaydi. Nuklein kislotaning aniqlanishi ham yuqumli virus borligini anglatmasligi mumkin. Shu sababli natija bemor holati, virus yuklamasi va serologik ko'rsatkichlar bilan birga baholanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Natijani rasmiylashtirish",
+   "content": [
+    "Sekvenirlash xulosasida namuna turi, olingan sana, qo'llangan platforma, qamrov va o'qish chuqurligi, etalon genom hamda tahlil dasturi ko'rsatiladi. Aniqlangan genotip yoki variant va klinik ahamiyatga ega mutatsiyalar alohida yoziladi. [1, 3]",
+    "Qamrov yetarli bo'lmagan hududlar ochiq qayd etiladi, chunki o'qilmagan joyda mutatsiya yo'qligini tasdiqlab bo'lmaydi. Chidamlilik talqini yangilanib boruvchi ma'lumotlar bazasiga asoslanadi, shuning uchun baza versiyasi va tahlil sanasi ham xulosada keltiriladi. [1]"
+   ]
+  },
+  {
+   "heading": "Amaliyotga joriy etish",
+   "content": [
+    "Laboratoriyada sekvenirlashni yo'lga qo'yishda jihoz tanlash bilan birga toza zonalar, barqaror elektr ta'minoti, reagentlar uchun sovuq saqlash, hisoblash quvvati va ma'lumot arxivi rejalashtiriladi. Har bir bosqich uchun standart ish tartibi ishlab chiqiladi. [1, 3]",
+    "Xodimlar molekulyar usullar va bioinformatika asoslari bo'yicha o'qitiladi. Kichik laboratoriya maqsadli sekvenirlashdan boshlab, murakkab namunalarni tayanch markazga yuborishi mumkin. Bunday bosqichma-bosqich yondashuv xarajatni kamaytiradi va natija sifatini nazorat qilishni osonlashtiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Sekvenirlash viruslarni identifikatsiyalash, o'zgaruvchanlik va chidamlilikni kuzatish hamda epidemiyalarni tekshirishda asosiy vositaga aylandi. Aniq natija uchun to'g'ri namuna, mos yondashuv, qat'iy sifat nazorati va malakali bioinformatik tahlil zarur. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Sanger F., Nicklen S., Coulson A.R. DNA sequencing with chain-terminating inhibitors. Proceedings of the National Academy of Sciences, 74(12): 5463-5467. DOI: 10.1073/pnas.74.12.5463, 1977.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021."
+ ]
+}
