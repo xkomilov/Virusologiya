@@ -40,3 +40,6 @@
 - 094: «iflos» zona ventilyatsiyasi (mexanik kirish-chiqish, manfiy bosim, HEPA, toza→iflos oqim) umumiy biologik xavfsizlik tamoyillari va СП 1.3.2322-08 / 1.3.1285-03 mantig'iga tayanadi; bosim farqi va havo almashinuvi karraligining aniq raqamlari berilmadi — milliy sanitariya hujjatidan qo'lda tekshirilsin.
 - 095: namuna olish muddatlari (nafas viruslari 3–5 kun, polio najas 14 kun ichida 2 marta 24–48 soat oraliqda, qizamiq IgM 4–28 kun) WHO amaliyotiga mos umumiy ma'lumot; milliy ko'rsatmalar bilan solishtirilmagan.
 - 093: Baltimor guruhi VI, teskari transkriptaza xato chastotasi taxminiy.
+- 096–100: umumiy laboratoriya amaliyoti va xalqaro asoslarga (WHO Laboratory biosafety manual, ISO 15189) tayanadi; milliy akkreditatsiya tartibi (O'zAkkreditatsiya talablari, muddatlari) o'rganilmadi — akkreditatsiya bosqichlari va muddatlari (taxminan 4 yil) qo'lda tekshirilsin.
+- 097: arbovirus xavfsizlik darajalari umumiy; aniq guruhlanish СП 1.3.1285-03 jadvali bilan solishtirilmagan.
+- 100: rikketsiozlar uchun xavfsizlik darajasi va doksitsiklin tavsiyasi umumiy klinik bilimga tayanadi; milliy protokol bilan solishtirilmagan.
