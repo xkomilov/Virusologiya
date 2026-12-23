@@ -2,3 +2,4 @@
 - 79 ta mavzu oliy yoki I-toifa to'plamidan qayta ishlatilgan; ularning tekshirilmagan jihatlari o'sha papkalardagi fayllarda.
 - Yangi mavzular: 2, 4, 6, 7, 8, 11 (tabiiy o'choq, tashxis usullari, yuqish yo'llari, vaksinalar, T/B javob, tarix); sanalar va nomlar (Jenner, Paster, Ivanovskiy) umumiy tarix manbalariga tayanadi, aniq yillar tekshirilishi kerak.
 - 19–34: IFT, PZR, preanalitika, materiallar tashish, gepatit A va tasnifi: namuna hajmlari, haroratlar, emlash sxemalari umumiy amaliyotga tayanadi, milliy yo'riqnomalar bilan solishtirilmagan.
+- 35–47: sentrifuga avariyasi, I–IV patogenlik guruhlari ro'yxati (milliy sanitariya qoidalaridagi aniq ro'yxat bilan solishtirilmagan), dezinfeksiya konsentratsiyalari, gepatit D, gripp/O'RVI, kana infeksiyalari.
