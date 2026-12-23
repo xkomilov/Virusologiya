@@ -60,3 +60,6 @@
 - 121–125: hMPV, denge, SARS/SARS-CoV-2 solishtirish (o'xshashlik foizlari, R0, letallik, ACE2 yaqinligi), RNK turlari va virus kelib chiqishi gipotezalari darslik va umumiy ilmiy bilimga tayanadi; WHO/ICTV sahifalari ochilmagan, raqamlar taxminiy.
 - 122: denge NS1 sezgirligi, IgM/IgG dinamikasi, vaksina ko'rsatmalari mamlakatga bog'liq — milliy hujjat bilan solishtirilmagan.
 - 125: gipotezalar ilmiy munozaralidir; bitta aniq javob sifatida berilmagan.
+- 126–130: Zika, elektron mikroskopiya, EBV, virus izolyatsiyasi va immunoglobulinlar bo'yicha raqamlar (belgisiz holatlar ulushi, sezgirlik chegaralari, himoya titrlari, yarim yemirilish davri) darslik va umumiy bilimga tayanadi; sahifalar ochilmagan.
+- 126: Zika jinsiy yo'l bilan yuqishdan keyingi ehtiyot muddatlari va davolash tavsiyalari yangilanib turadi — milliy ko'rsatma bilan solishtirilsin.
+- 128: EBV serologiya talqini va onkologik bog'liqliklar umumiy ma'lumotga asoslanadi.
