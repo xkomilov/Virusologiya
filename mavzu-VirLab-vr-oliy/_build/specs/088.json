@@ -1,0 +1,119 @@
+{
+ "number": 88,
+ "title": "88. Neytralizatsiya reaksiyasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Neytralizatsiya reaksiyasi virus yuqumliligini maxsus antitelolar yordamida yo'qotishga asoslangan serologik usul. Reaksiya virus va antitelo aralashmasini sezgir sistemaga, ya'ni hujayra kulturasi, embrion yoki hayvonga, kiritilganda virus ta'siri yo'qligini ko'rsatadi. Bu eng ishonchli serologik usullardan biri. [1, 2]",
+    "Ushbu mavzuda reaksiya mohiyati, variantlari, ishlatiladigan sistemalar, bajarilish tartibi, zardobni tayyorlash, natijani hisoblash, qo'llanish sohalari, afzallik va kamchiliklari, shuningdek sifat nazorati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mohiyati",
+   "content": [
+    "Neytrallovchi antitelolar virus yuza oqsillariga bog'lanib, uning retseptorga birikishini yoki hujayraga kirishini to'sadi. Natijada virus yuqumliligini yo'qotadi. Bu reaksiya virus tipiga o'ziga xos va himoya antitelolarini baholaydi. [1, 2]",
+    "Virus va zardob aralashmasi ma'lum vaqt, odatda 1–2 soat, inkubatsiya qilinadi, so'ngra sezgir sistemaga kiritiladi. Agar antitelo bo'lsa, SPT, blyashka yoki o'lim kuzatilmaydi. Natija virus miqdoriga va antitelo miqdoriga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ishlatiladigan sistemalar",
+   "content": [
+    "Neytralizatsiya hujayra kulturasida (SPT yoki blyashka bo'yicha), tovuq embrionida, laboratoriya hayvonlarida o'tkaziladi. Hozir ko'proq hujayra kulturasi ishlatiladi: u qulay, ko'p namuna bilan ishlash mumkin va hayvon qo'llanmaydi. [1, 2]",
+    "Hujayra kulturasi ko'p lunkali plansetda o'stiriladi. Virus aniq doza, odatda 100 TCID50, ishlatiladi. Zardob ketma-ket suyultirilib, har bir suyultirish bilan virus aralashtiriladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Zardobni tayyorlash",
+   "content": [
+    "Bemor zardobi qondan olinadi, markazdan qochirma bilan ajratiladi. Komplement va nospesifik ingibitorlarni yo'qotish uchun zardob 56 °C da 30 daqiqa inaktivatsiya qilinadi. Bu zardob komplementini yo'q qiladi, antitelolarni saqlaydi. [1, 3]",
+    "Zardob steril saqlanadi: 2–8 °C da bir necha kun, uzoq saqlash uchun minus 20 °C. Gemolizlangan yoki ifloslangan zardob yaroqsiz. Juft zardoblar, ya'ni kasallik boshida va 2–3 haftadan keyin, bir vaqtda tekshiriladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Bajarilish tartibi",
+   "content": [
+    "Ketma-ket ikki karra suyultirilgan zardobga bir xil miqdorda virus qo'shiladi, aralashma 37 °C da 1–2 soat saqlanadi, so'ng hujayralarga ekiladi. Nazoratlar: virus nazorati (zardobsiz), hujayra nazorati va zardob nazorati (toksiklik). [2, 3]",
+    "Inkubatsiyadan keyin SPT yoki blyashka baholanadi. Eng yuqori suyultirishda virus ta'sirini to'sgan zardob titri neytrallanish titri deb ataladi. Bir necha nazorat qatnashadi, shu tufayli natija ishonchli. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Titr va natijani hisoblash",
+   "content": [
+    "Neytrallanish titri virus ta'sirining 50 foizini yoki 100 foizini to'sadigan eng yuqori suyultirish bilan ifodalanadi. Hisoblash Reed-Mench yoki Karber usullari bilan o'tkaziladi. Titrning kamida to'rt barobar ko'tarilishi ostida yaqinda infeksiya bo'lganini ko'rsatadi. [1, 2]",
+    "Blyashka kamaytirish neytrallanish testi, ya'ni PRNT, blyashkalar sonining 50 yoki 90 foizga kamayishini hisoblaydi va juda aniq hisoblanadi. U vaksinadan keyingi himoya darajasini baholash uchun standart usul. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Neytralizatsiya variantlari",
+   "content": [
+    "Sobit zardob-o'zgaruvchan virus va sobit virus-o'zgaruvchan zardob variantlari bor. Birinchisi virusni titrlash uchun, ikkinchisi antitelo titrini aniqlash uchun. Bu variantlar maqsad bo'yicha tanlanadi. [1, 2]",
+    "Mikroneytralizatsiya kichik hajmli plansetlarda o'tkaziladi va avtomatik o'qish bilan tezlashtiriladi. Psevdovirus neytralizatsiya testi xavfli viruslar, masalan SARS-CoV-2, uchun xavfsiz usul, chunki yuqumli virus ishlatilmaydi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Psevdovirus va reportyor sistemalar",
+   "content": [
+    "Psevdovirus virusning yuza oqsilini boshqa virus yadrosida ifodalaydi va reportyor gen, masalan lyusiferaza, saqlaydi. Neytrallovchi antitelo kirishni to'sganda signal kamayadi. Bunday test yuqori biologik xavfsizlik shartlarini talab qilmaydi. [6, 7]",
+    "Reportyor sistemalari natijani soatlar ichida beradi va miqdoriy baholaydi. Ular vaksinalarning immunogenligini va monoklonal antitelolar faolligini o'rganishda ishlatiladi. Natijalarni solishtirish uchun xalqaro standartlar qo'llanadi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Qo'llanish sohalari",
+   "content": [
+    "Neytralizatsiya reaksiyasi vaksinadan keyingi immunitetni baholash, tashxis (juft zardoblarda titr o'sishi), virusni identifikatsiya qilish (ma'lum zardob bilan), serotip aniqlash va antitelo himoyasini o'rganishda qo'llanadi. [1, 5]",
+    "Poliomielit, qizamiq, qizilcha, quturish, sariq isitma va boshqa infeksiyalarda ishlatiladi. Quturishga qarshi vaksina samaradorligi neytrallovchi antitelolar bilan o'lchanadi, mezon 0,5 IU/ml hisoblanadi. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Identifikatsiya",
+   "content": [
+    "Noma'lum virus ajratilganda, neytrallanish reaksiyasi ma'lum zardoblar bilan o'tkaziladi: qaysi zardob virusni to'ssa, virus shu serotipga tegishli. Poliovirusning uch serotipi shu usul bilan aniqlanadi. [1, 2]",
+    "Zamonaviy identifikatsiya molekulyar usullar, ya'ni sekvenirlash, bilan almashtirilmoqda, lekin neytralizatsiya serotip va antigen xossalarini aniqlashda hali muhim. Yangi variantlar antigenligi shu bilan baholanadi. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari va kamchiliklari",
+   "content": [
+    "Afzalliklari: yuqori o'ziga xoslik, himoya antitelolarini baholash, turga xos natija, virusning tipini aniqlash. Reaksiya immunitet darajasini ko'rsatadi, bu boshqa serologik usullarda har doim ham aniq emas. [1, 2]",
+    "Kamchiliklari: ko'p vaqt (bir necha kun), tirik virus va hujayra kulturasi talab qiladi, mehnat talab, xavfsizlik shartlari, o'zgaruvchan natija. Shu sababli rutin skriningda immunoferment tahlili ko'proq qo'llanadi. [3, 11]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir ishda ma'lum titrli musbat zardob, manfiy zardob, virus titrlash nazorati va hujayra nazorati bo'lishi kerak. Virus dozasi sinab ko'rilishi lozim. Ishchi virus aniq titrda va ishchi hujayra sog'lom bo'lishi shart. [4, 12]",
+    "Laboratoriyalararo taqqoslash va standart zardoblar natijalar to'g'riligini tasdiqlaydi. Titr birlik xalqaro standartga bog'lanishi mumkin. Xodim malakasi va hujjatlashtirish natijaning ishonchliligini oshiradi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Tirik virus bilan ishlash xavf tug'diradi, shu sababli ish virus xavf guruhiga mos xavfsizlik darajasida bajariladi. Poliovirus kabi eradikatsiya qilinayotgan viruslar uchun maxsus saqlash talablari bor. [11, 13]",
+    "Psevdovirus va inaktivlangan antigenlar xavfsizroq alternativ. Xodim emlangan bo'lishi, himoya vositasidan foydalanishi va ish tartibiga amal qilishi shart. Chiqindi inaktivatsiya qilinadi. [11, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Neytralizatsiya reaksiyasi antitelolar virus yuqumliligini yo'qotishiga asoslangan, hujayra kulturasi, embrion yoki hayvonda o'tkaziladigan, juda o'ziga xos serologik usul. U himoya immunitetini baholash, tashxis va virus serotipini aniqlashda ishlatiladi, ammo uzoq va murakkab, shu sababli sifat va xavfsizlik nazorati talab qilinadi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

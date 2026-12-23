@@ -1,0 +1,138 @@
+{
+ "number": 125,
+ "title": "125. Viruslarning kelib chiqishi haqidagi gipotezalar. Virusli infeksiyalarga qarshi kurashish strategiyasi va taktikasini ishlab chiqishda ularning ahamiyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslarning kelib chiqishi biologiyaning ochiq savollaridan biri. Viruslar fosil qoldig'i qoldirmaydi, shu sababli kelib chiqishi haqida bir necha gipoteza mavjud: regressiv (qisqarish), hujayradan qochish (progressiv), virus-birinchi va qo'shma evolyutsiya gipotezalari. Ular virus evolyutsiyasini tushunish va nazorat strategiyasini ishlab chiqishga yordam beradi. [1, 2]",
+    "Ushbu mavzuda har bir gipoteza, dalillari va cheklovlari, zamonaviy genomik ma'lumotlar, gigant viruslar, RNK dunyosi, viruslar evolyutsiyasi mexanizmlari, yangi viruslarning paydo bo'lishi va kurashish strategiyasi hamda taktikasidagi ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Regressiv gipoteza",
+   "content": [
+    "Regressiv, ya'ni qisqarish, gipotezaga ko'ra viruslar avval mustaqil hujayra organizmlar bo'lgan, parazit hayot tarziga o'tib, o'z genlarining ko'p qismini yo'qotgan. Hozirgi hujayra ichi parazitlar (rikketsiya, xlamidiya) shunga o'xshash qisqarishni ko'rsatadi. [1, 2]",
+    "Dalil: gigant viruslar (Mimivirus, Pandoravirus) juda katta genom va ba'zi translyatsiya genlariga ega. Qarshi dalil: ko'p viruslar juda kichik va sodda, qisqarish bilan ularning tuzilishini tushuntirish qiyin. Viruslarda hujayra tizimlari yo'qligi ham savol tug'diradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Hujayradan qochish gipotezasi",
+   "content": [
+    "Progressiv, ya'ni qochish, gipotezaga ko'ra viruslar hujayra genetik elementlaridan (plazmidlar, transpozonlar, RNK) kelib chiqib, hujayradan mustaqil bo'lib qolgan. Bu gipoteza viruslar genlari xo'jayin genlariga o'xshashligini tushuntiradi. [1, 2]",
+    "Dalil: retroviruslar va retrotranspozonlar o'xshashligi, bakteriofaglar va plazmidlar aloqasi, endogen retroviruslar. Cheklov: viruslar kapsid oqsillari hujayralarda yo'q va barcha viruslar uchun bunday kelib chiqishni tushuntirish qiyin. Bu gipoteza ko'p viruslar uchun qabul qilinadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virus-birinchi gipotezasi",
+   "content": [
+    "Bu gipotezaga ko'ra viruslar hujayralardan oldin yoki ularga parallel paydo bo'lgan, RNK dunyosida o'z-o'zini ko'paytiruvchi molekulalardan. Hujayralar ularning ichida yoki ularning o'zaro ta'sirida paydo bo'lgan. Viroidlar bu g'oyani qo'llab-quvvatlaydi. [2, 3]",
+    "Qarshi dalil: viruslar hujayrasiz ko'paya olmaydi, shu sababli ular hujayradan keyin paydo bo'lishi mantiqiy. Bu gipoteza kamroq qabul qilingan, lekin RNK viruslari va viroidlarning RNK dunyosiga yaqinligi tilga olinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qo'shma evolyutsiya",
+   "content": [
+    "Qo'shma evolyutsiya gipotezasi viruslar va hujayralar birga evolyutsiyalangan, viruslar kapsid oqsili va genomning turli kelib chiqishidan hosil bo'lgan, deb hisoblaydi. Mozaika gipotezasi ham shunga yaqin: virus genlari turli manbalardan olingan. [2, 3]",
+    "Genomik tahlil virus oilalari bir necha mustaqil kelib chiqishga ega ekanligini ko'rsatadi: viruslar monofiletik emas, ya'ni bitta umumiy ajdod yo'q. Bu bir gipotezaning barcha viruslarga mos kelmasligini bildiradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Zamonaviy genomik dalillar",
+   "content": [
+    "Ba'zi kapsid oqsillarining tuzilishi (jelly-roll buklanishi) turli viruslarda, hatto bakteriya, arxey va eukariot viruslarida, saqlangan. Bu viruslar umumiy qadimiy kelib chiqishga ega ekanligini ko'rsatadi. Ular, ya'ni Duplodnaviria, Riboviria va boshqa «sohalar», ICTV tomonidan kiritilgan. [2, 4]",
+    "Metagenomika okean, tuproq va ichakda ko'p yangi viruslarni topdi. Bu viruslar xilma-xilligi va evolyutsiyasi haqidagi tasavvurni kengaytirmoqda. Virus genomlari xo'jayin genomlariga qo'shilib, evolyutsiyaga ta'sir qilgan. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Gigant viruslar",
+   "content": [
+    "Gigant viruslar (Mimivirus, Pandoravirus, Megavirus) genomi bir necha yuz mingdan million nukleotidgacha, ba'zi viruslar uchun odatiy bo'lmagan genlarga (translyatsiya, DNK tuzatish) ega. Ular bakteriyalar kattaligiga yetadi. [2, 4]",
+    "Bu kashfiyot viruslar va hujayralar o'rtasidagi chegarani qayta ko'rib chiqishga olib keldi. Ular regressiv gipotezani qo'llab-quvvatlovchi dalil sifatida keltiriladi, lekin balki gen qo'shilishi bilan kengaygan bo'lishi mumkin. Munozara davom etmoqda. [2, 3]"
+   ]
+  },
+  {
+   "heading": "RNK dunyosi va viroidlar",
+   "content": [
+    "RNK dunyosi gipotezasiga ko'ra hayot RNK dan boshlangan: RNK genetik axborot va katalitik vazifalarni bajargan. Viroidlar va RNK viruslari bu davrning «jonli qoldiqlari» bo'lishi mumkin. Ribozimlar RNK ning katalitik qobiliyatini ko'rsatadi. [1, 2]",
+    "Bu gipoteza viruslar kelib chiqishini hayot kelib chiqishi bilan bog'laydi. Isbotlash qiyin. Lekin RNK viruslarining yuqori mutatsiya tezligi, ixchamligi va ribozimlar RNK dunyosi g'oyasi bilan mos keladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virus evolyutsiyasi mexanizmlari",
+   "content": [
+    "Viruslar mutatsiya, rekombinatsiya, reassortatsiya va gen almashinuvi bilan tez evolyutsiyalanadi. RNK viruslarida mutatsiya tezligi 10^-3–10^-5 ga yaqin. Tabiiy tanlanish va genetik dreyf virus xossalarini o'zgartiradi. Qo'shma evolyutsiya xo'jayin-virus muvozanatini belgilaydi. [2, 6]",
+    "Viruslar xo'jayin genomiga qo'shilgan (endogen retroviruslar) va hujayra evolyutsiyasiga hissa qo'shgan: platsenta oqsili sinsitin retrovirus kelib chiqishiga ega. Gorizontal gen o'tkazish ham keng. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Yangi viruslarning paydo bo'lishi",
+   "content": [
+    "Yangi viruslar hayvon rezervuaridan turlararo o'tish, ya'ni zoonoz, va mavjud virus moslashishi orqali paydo bo'ladi. Misol: OIV (primatlardan), SARS-CoV-2 (ko'rshapalaklardan), gripp pandemiyalari (qushlar va cho'chqalardan), Ebola. [7, 8]",
+    "Omillar: o'rmonlar kesilishi, yovvoyi hayvon savdosi, urbanizatsiya, sayohat, chorvachilik, iqlim o'zgarishi. Virus moslashishi retseptor bog'lanishini yaxshilovchi mutatsiyalar bilan. Bu jarayonni oldindan baholash yangi pandemiyalarni oldini oladi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Kurashish strategiyasi uchun ahamiyati",
+   "content": [
+    "Kelib chiqish va evolyutsiya haqidagi bilim kurashish strategiyasini asoslaydi: viruslar zoonoz rezervuarlardan paydo bo'lishini tushunish kuzatuv va oldini olish choralarini (bitta salomatlik) ishlab chiqishga yo'naltiradi. Hayvonlar virusini kuzatish yangi xavflarni erta aniqlaydi. [8, 9]",
+    "Virus evolyutsiyasi tezligini bilish vaksina va dori strategiyasini belgilaydi: o'zgaruvchan viruslar (gripp, OIV) uchun yangilanuvchi yoki keng spektrli vaksinalar, saqlangan nishonlarga ega dorilar, kombinatsiyalangan davolash. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Taktika uchun ahamiyati",
+   "content": [
+    "Taktika darajasida kelib chiqish ma'lumotlari tashxis, kuzatuv va tezkor javobni yaxshilaydi: genom sekvenirlash yangi variantlarni aniqlaydi, filogenetika tarqalish yo'llarini ko'rsatadi, epidemik chiqishlarda manba aniqlanadi. [5, 6]",
+    "Chidamlilik evolyutsiyasini bilish dorilarni to'g'ri qo'llash, kombinatsiyalar tanlash va chidamlilik monitoringini yo'lga qo'yishni belgilaydi. Epidemik tayyorgarlik rejalarida yangi viruslarni modellashtirish qo'llanadi. [6, 11]"
+   ]
+  },
+  {
+   "heading": "Kurash yo'nalishlari",
+   "content": [
+    "Strategik yo'nalishlar: kuzatuv va erta ogohlantirish, zoonoz nazorati, emlash dasturlari, antiviral dorilar va chidamlilik nazorati, laboratoriya tarmog'i va xavfsizlik, xalqaro hamkorlik, ilmiy tadqiqot. Har biri virus biologiyasi va evolyutsiyasi bilimiga tayanadi. [5, 8]",
+    "Taktik yo'nalishlar: tezkor tashxis, izolyatsiya, kontaktlarni kuzatish, vaksinatsiya kampaniyalari, dezinfeksiya, aholi bilan aloqa. Ular epidemik chiqish bosqichiga moslashtiriladi va samarasi indikatorlar bilan baholanadi. [6, 10]"
+   ]
+  },
+  {
+   "heading": "Evolyutsion bilimning amaldagi natijalari",
+   "content": [
+    "Chechak virusining evolyutsiyasi va barqarorligi, shuningdek vaksina bilan yo'q qilinishi, strategiya samaradorligini ko'rsatdi: kam o'zgaruvchan, hayvon rezervuarsiz virus. Poliomielit ham yo'q qilish yo'lida. [1, 10]",
+    "Gripp va OIV kabi o'zgaruvchan viruslar uchun strategiya boshqacha: doimiy kuzatuv, yangilanuvchi vaksina, kombinatsiyalangan dori. Koronavirus pandemiyasi tezkor vaksina yaratish va genom kuzatuvi imkoniyatlarini ko'rsatdi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar va ochiq savollar",
+   "content": [
+    "Viruslar kelib chiqishi haqidagi gipotezalar hozircha isbotlanmagan. Zamonaviy ma'lumotlar bir nechta gipotezani birlashtiruvchi yondashuvni qo'llab-quvvatlaydi. Yangi viruslar kashfiyoti tasavvurlarni o'zgartirishi mumkin. [2, 4]",
+    "Gipotezalar ilmiy tadqiqotni yo'naltiradi, lekin amaliy qarorlar isbotlangan ma'lumotlarga asoslanadi. Ular kurash strategiyasi uchun umumiy kontekst beradi, aniq choralar epidemiologiya va klinik ma'lumotga tayanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator metodlarning roli",
+   "content": [
+    "Kelib chiqish tadqiqotlari sekvenirlash, filogenetik tahlil, strukturaviy biologiya (kapsid buklanishi), metagenomika va hisoblash usullariga tayanadi. Bu usullar kuzatuvda ham ishlatiladi: bir xil texnologiya virusning tarixi va hozirgi tarqalishini ko'rsatadi. [3, 5]",
+    "Laboratoriyalar yangi viruslarni aniqlash va tavsiflash qobiliyatiga ega bo'lishi kerak. Referens laboratoriyalar, ma'lumot bazalari va xalqaro hamkorlik ma'lumotni almashishni ta'minlaydi. [5, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslar kelib chiqishi bo'yicha regressiv, hujayradan qochish, virus-birinchi va qo'shma evolyutsiya gipotezalari mavjud, zamonaviy genomika viruslar bir necha mustaqil kelib chiqishga ega ekanligini ko'rsatadi. Bu bilim zoonoz kuzatuvi, o'zgaruvchan viruslarga qarshi vaksina va dori strategiyasi, genom kuzatuvi va epidemik javob taktikasini ishlab chiqishda asos bo'ladi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}

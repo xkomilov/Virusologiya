@@ -1,0 +1,115 @@
+{
+ "number": 70,
+ "title": "70. Lizogen konversiya.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Lizogen konversiya deb mo'tadil bakteriofag bakteriya hujayrasiga profag holida qo'shilganda, bakteriyaning yangi xususiyatlarga ega bo'lishiga aytiladi. Bunda fag genomidagi gen bakteriyada ifodalanib, uning fenotipini o'zgartiradi, masalan toksin hosil qilish. Bu tibbiyotda muhim hodisa. [1, 2]",
+    "Ushbu mavzuda mo'tadil fag va lizogeniya tushunchasi, profag, konversiya mexanizmi, tibbiy ahamiyatga ega misollar, ya'ni difteriya, botulizm va skarlatina toksinlari, gorizontal gen o'tkazish, laborator aniqlash va profilaktika masalalari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mo'tadil bakteriofaglar",
+   "content": [
+    "Bakteriofaglar ikki xil tsiklga ega: litik va lizogen. Virulent fag bakteriyani yo'q qiladi. Mo'tadil fag esa bakteriya xromosomasiga qo'shilib, profagga aylanishi mumkin va bakteriya bilan birga avloddan avlodga o'tadi. Bu holat lizogeniya deyiladi. [1, 2]",
+    "Lizogen bakteriya profagni saqlaydi va unga tegishli mo'tadil fag infeksiyasiga immun bo'ladi. Ultrabinafsha nuri, kimyoviy moddalar yoki DNK shikastlanishi profagni induksiya qilib, litik tsiklga o'tkazadi. Shu tariqa bakteriya lizisga uchraydi va fag chiqadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Profag va lizogeniya",
+   "content": [
+    "Lambda fag misolida profag bakteriya xromosomasiga maxsus joyga integraza yordamida qo'shiladi. Fagning repressor oqsili litik genlarning ifodasini bostiradi, shu bilan fag nofaol bo'lib qoladi. Bu holat bakteriya bo'linishi bilan barqaror saqlanadi. [2, 3]",
+    "Profag ba'zan faqat o'z genlarini emas, balki bakteriya genlarini ham tarqatishi mumkin. Lizogeniya bakteriya populyatsiyasida keng tarqalgan, ko'p patogen bakteriyalar bir nechta profag saqlaydi. Bu ularning evolyutsiyasiga ta'sir qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Lizogen konversiya mexanizmi",
+   "content": [
+    "Konversiyada profag tarkibidagi, fag hayoti uchun zarur bo'lmagan genlar bakteriyada ifodalanadi. Bu genlar toksin, ferment yoki yuza antigen oqsillarini kodlaydi. Bakteriya fag bilan zararlangandan keyin yangi xususiyat oladi, fag yo'qolsa xususiyat ham yo'qoladi. [1, 2]",
+    "Konversiya mutatsiya emas, balki yangi gen qo'shilishi. Xususiyat fag bilan birga yuqadi, shuning uchun nontoksigen bakteriya toksigen bo'lishi mumkin. Bu hodisa bakterial patogenlikning gorizontal tarqalishiga misol. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Difteriya toksini",
+   "content": [
+    "Difteriya batsillasi, Corynebacterium diphtheriae, toksin hosil qilishi tox genining mavjudligi bilan bog'liq. Bu gen beta-fag tarkibida joylashgan. Faqat shu profagga ega bakteriyalar toksigen va difteriya chaqiradi. Fagsiz bakteriyalar toksin hosil qilmaydi. [1, 2]",
+    "Difteriya toksini oqsil sintezini to'xtatib, hujayralarni yo'q qiladi. Toksigen bo'lmagan shtamm fag bilan zararlanganda toksigen bo'lib qolishi mumkin, bu laboratoriyada toksigenlikni aniqlash zarurligini ko'rsatadi. Emlash toksoid bilan amalga oshiriladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Boshqa toksinlar",
+   "content": [
+    "Botulizm toksini Clostridium botulinum ning ayrim turlarida fag bilan bog'liq gen tomonidan kodlanadi. Streptococcus pyogenes ning eritrogen toksini skarlatina uchun, ya'ni toshma chaqiruvchi toksin, fag orqali beriladi. Vibrio cholerae toksini CTX fagi orqali qo'shiladi. [1, 2]",
+    "Shiga-toksin hosil qiluvchi Escherichia coli shtammlari ham fag orqali toksinni oladi. Staphylococcus aureus ning ayrim virulentlik omillari profaglar tarkibida. Bu misollar fag-vositali patogenlikning keng tarqalganligini ko'rsatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antigen konversiyasi",
+   "content": [
+    "Fag bakteriya yuza antigenlarini ham o'zgartirishi mumkin. Salmonella da O-antigen tarkibi fag orqali o'zgaradi, bu serologik tasnifga ta'sir qiladi. Bunday konversiya bakteriya virulentligi, immun javobdan qochishi va epidemiologik tahlil uchun ahamiyatli. [1, 2]",
+    "Antigen konversiyasi fag bilan zararlanish natijasida bakteriyaning fagga qarshi immuniteti kuchayishini ham o'z ichiga oladi. Shu sababli bakteriya populyatsiyasi tarkibi fag ta'sirida o'zgaradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Gorizontal gen o'tkazish",
+   "content": [
+    "Bakteriofaglar bakteriya genlarini bir hujayradan boshqasiga o'tkazishi mumkin, bu transduksiya deb ataladi. Umumiy transduksiyada fag tasodifiy bakteriya DNKsini ko'chiradi, maxsus transduksiyada esa faqat profag yaqinidagi genlarni. Antibiotik chidamlilik genlari ham shu orqali tarqalishi mumkin. [2, 3]",
+    "Lizogen konversiya va transduksiya bakteriyalar evolyutsiyasida muhim. Ular yangi patogen shtammlar paydo bo'lishiga olib keladi. Ekologik va tibbiy muhitda fag ta'siri kuzatuvga olinadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Laboratoriyada aniqlash",
+   "content": [
+    "Lizogeniyani aniqlash uchun bakteriya kulturasiga mitomitsin C yoki ultrabinafsha nuri ta'sir ettiriladi: profag induksiyalansa, bakteriya lizisi va fag chiqishi kuzatiladi. Fag bakteriyaning sezgir shtammlarida pocklar hosil qiladi. [2, 3]",
+    "Fag genlarini, jumladan toksin genini, polimeraza zanjir reaksiyasi bilan aniqlash mumkin. Toksigenlik difteriya batsillasida Elek reaksiyasi yoki polimeraza zanjir reaksiyasi bilan tekshiriladi. Sekvenirlash profaglarni aniqlaydi va epidemiologik tahlilga yordam beradi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Tibbiy ahamiyati",
+   "content": [
+    "Lizogen konversiya sababli ko'p kasalliklar epidemik shaklga ega bo'ladi. Faqat toksigen shtamm kasallik keltiradi, toksigen emas shtamm esa bakteriya tashuvchi bo'ladi. Bu tashxis va epidemiologik nazoratda toksigenlikni aniqlash zarurligini ko'rsatadi. [1, 2]",
+    "Emlash toksoid bilan toksin ta'siridan himoya qiladi, lekin tashuvchilikni to'liq yo'q qilmaydi. Antibiotiklar bakteriyani yo'q qiladi, ammo profag induksiyasi toksin chiqarishni oshirishi mumkin. Bu davolashni tanlashda hisobga olinadi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Fag terapiyasi va xavfsizlik",
+   "content": [
+    "Fag terapiyasida faqat litik, ya'ni virulent, fag ishlatiladi, chunki mo'tadil fag toksin yoki chidamlilik genlarini tarqatishi mumkin. Fag preparatlari toksin va chidamlilik genlari yo'qligi uchun sekvenirlash bilan tekshiriladi. [2, 8]",
+    "Gen injeneriyasida lambda fag vektor sifatida ishlatiladi. Uning lizogen xususiyati klonlash tajribalarida hisobga olinadi. Laboratoriyada fag bilan ishlash kontaminatsiyadan ehtiyot choralarini talab qiladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Fag induksiyasi va xavf omillari",
+   "content": [
+    "Profag induksiyasini ultrabinafsha nuri, mitomitsin C, ayrim antibiotiklar, oksidlovchi stress va bakteriya DNKsi shikastlanishi chaqiradi. Induksiya bakteriyaning SOS javobi bilan bog'liq: repressor parchalanib, litik genlar faollashadi. Shu sababli ba'zi antibiotiklar toksin hosil qiluvchi bakteriyalarda toksin ajralishini oshirishi mumkin. [2, 3]",
+    "Bu hodisa klinik amaliyotda toksigen shtammlar bilan infeksiyani, masalan Shiga-toksin hosil qiluvchi Escherichia coli, davolashda ehtiyotkorlikni talab qiladi. Laboratoriyada induksiya sharoitlari standartlashtirilib o'rganiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Fag va virusologiya o'rtasidagi bog'liqlik",
+   "content": [
+    "Lizogeniya hodisasi virusologiyada latentlik va provirus tushunchalarining modeli bo'ldi. Mo'tadil fag va retroviruslar genomi hujayra xromosomasiga qo'shilishi, repressor orqali boshqarilishi va induksiya bilan faollashishi jihatidan o'xshash. Bu o'xshashlik virus-xo'jayin o'zaro ta'sirini tushunishga yordam beradi. [1, 3]",
+    "Faglarning genetik tuzilishi va ko'payishini o'rganish molekulyar biologiyaning ko'p qonuniyatlarini ochib bergan. Bakteriofaglar gen ifodasini boshqarish, rekombinatsiya va transduksiya tadqiqotlarida asosiy model obyekt bo'lgan. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Lizogen konversiya mo'tadil fag profagi bakteriyaga yangi xususiyat, masalan difteriya, botulizm va skarlatina toksini yoki antigen o'zgarishini berishidir. Bu hodisa bakterial patogenlikning gorizontal tarqalishini va toksigen shtammlarni laboratoriya aniqlash zarurligini tushuntiradi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}

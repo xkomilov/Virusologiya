@@ -1,0 +1,140 @@
+{
+ "number": 133,
+ "title": "133. Strukturaviy va regulyator oqsillar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslarning oqsillari vazifasiga qarab strukturaviy va strukturaviy bo'lmagan (jumladan, regulyator va yordamchi) guruhlarga bo'linadi. Strukturaviy oqsillar virionni hosil qiladi, regulyator oqsillar esa virus genomi ifodasi va xo'jayin hujayrasi javobini boshqaradi. OIV misolida bu bo'linma ayniqsa yaqqol ko'rinadi. [1, 2]",
+    "Ushbu mavzuda oqsillarning umumiy tasnifi, kapsid, nukleokapsid, matriks va qobiq oqsillari, virus fermentlari, regulyator va yordamchi oqsillar, OIV, gerpesvirus, gripp va koronavirus misollari, tashxis va dori nishoni sifatidagi ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oqsillar tasnifi",
+   "content": [
+    "Strukturaviy oqsillar virion tarkibiga kiradi: kapsid (nukleokapsid), matriks, qobiq glikoproteinlari. Strukturaviy bo'lmagan oqsillar virion tarkibiga kirmaydi yoki kam kiradi, hujayrada ko'payish jarayonida ishlaydi: fermentlar, regulyatorlar, yordamchi oqsillar. [1, 3]",
+    "Bu bo'linma shartli: ba'zi fermentlar (teskari transkriptaza) virion tarkibida. Regulyator oqsillar hujayra ichida transkripsiya, translyatsiya, yig'ilish va immun javobni boshqaradi. Funksiyasi bo'yicha tasniflash dori nishonlarini aniqlashda foydali. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Kapsid oqsillari",
+   "content": [
+    "Kapsid oqsillari genomni o'rab, himoya qiladi. Ular kapsomerlarga yig'iladi va ikosaedral yoki spiral simmetriya hosil qiladi. Bir xil kichik oqsil ko'p nusxada takrorlanib, genom hajmini tejaydi. Kapsid antigen va immunogen. [1, 3]",
+    "Pikornaviruslarda kapsid VP1–VP4 oqsillaridan, adenoviruslarda geksonlar va pentonlardan, OIV da CA (p24) oqsilidan iborat. Kapsid oqsili retseptor bog'lanishida (qobiqsiz viruslarda) ishtirok etadi va tashxis (p24 antigeni) nishoni. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nukleokapsid oqsillari",
+   "content": [
+    "Nukleokapsid oqsillari nuklein kislotani bog'lab, ribonukleoprotein (RNP) hosil qiladi. Bu genomni himoya qiladi va replikatsiya uchun qulay shaklda saqlaydi. Manfiy qutbli viruslarda nukleoprotein (N) genomni o'rab, polimeraza bilan kompleks hosil qiladi. [1, 3]",
+    "SARS-CoV-2 N oqsili genomni qadoqlaydi va antigen testlarida asosiy nishon. OIV nukleokapsid oqsili (NC, p7) RNK bilan bog'lanib, yig'ilish va teskari transkripsiyani qo'llab-quvvatlaydi. Nukleoprotein antigen va tashxis nishoni. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Matriks oqsillari",
+   "content": [
+    "Matriks oqsili qobiq va kapsid orasida joylashib, virus yig'ilishi va kurtaklanishini boshqaradi. U qobiq ichki yuzasiga bog'lanadi, glikoproteinlar bilan o'zaro ta'sir qiladi. Gripp M1 oqsili va OIV MA (p17) oqsili shunday vazifa bajaradi. [1, 3]",
+    "Matriks oqsillari virion shaklini belgilaydi va hujayra membranasidan chiqishida (kurtaklanish) ishtirok etadi. Ular vaksina antigeni sifatida kam, lekin virus yig'ilishini to'xtatuvchi dorilar uchun nishon bo'lishi mumkin. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Qobiq glikoproteinlari",
+   "content": [
+    "Qobiqli viruslarda lipid qavatda glikoproteinlar joylashadi, ular retseptorga bog'lanish va membrana qo'shilishini ta'minlaydi. Gripp virusida gemagglyutinin (HA) va neyraminidaza (NA), koronavirusda spayk (S), OIV da gp120 va gp41. [2, 6]",
+    "Glikoproteinlar eng muhim antigenlar: neytrallovchi antitelolar asosan ularga qarshi. Vaksinalar ko'pincha ular asosida (HA, spayk). Ular mutatsiyaga uchrab, antigen o'zgaruvchanligini ta'minlaydi. Antiviral dorilar ular nishoniga (fuziya ingibitorlari). [5, 7]"
+   ]
+  },
+  {
+   "heading": "Virus fermentlari",
+   "content": [
+    "Virus fermentlari virion tarkibida yoki infeksiya paytida hosil bo'ladi: RNK-bog'liq RNK polimeraza, teskari transkriptaza, integraza, proteaza, neyraminidaza, helikaza. Ular replikatsiya, qirqish va chiqish uchun zarur. Hujayradan farq qilgani uchun dori nishoni. [1, 8]",
+    "OIV teskari transkriptaza, integraza va proteaza ingibitorlari, gripp neyraminidaza ingibitorlari (oseltamivir), gepatit C NS3/4A proteaza va NS5B polimeraza ingibitorlari, SARS-CoV-2 asosiy proteaza ingibitori (nirmatrelvir) shu nishonlarga qaratilgan. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Regulyator oqsillar: umumiy",
+   "content": [
+    "Regulyator oqsillar virus gen ifodasini vaqt bo'yicha va miqdor bo'yicha boshqaradi: transkripsiya faollashtiruvchilari, translyatsiya boshqaruvchilari, RNK eksport omillari. Ular virus infeksiyasining bosqichlari o'rtasida o'tishni ta'minlaydi (erta - kech). [3, 9]",
+    "Ular xo'jayin hujayrasi oqsillari bilan o'zaro ta'sirlashib, hujayra siklini, apoptoz va immun javobni o'zgartiradi. Ko'p viruslarda regulyator oqsillar virus omon qolishi va patogenligi uchun muhim. [1, 9]"
+   ]
+  },
+  {
+   "heading": "OIV regulyator oqsillari",
+   "content": [
+    "OIV da ikki asosiy regulyator oqsil: Tat (transkripsiya faollashtiruvchi, TAR RNK elementiga bog'lanib, transkripsiya uzayishini keskin oshiradi) va Rev (RRE elementiga bog'lanib, to'liq va qisman splaysingli RNK larni yadrodan eksport qiladi). Ular virus ko'payishi uchun zarur. [2, 3]",
+    "Yordamchi oqsillar (Nef, Vif, Vpr, Vpu) hujayra omillarini (APOBEC3G, tetherin) neytrallab, immunitetdan qochishga yordam beradi. Nef CD4 va MHC-I ni kamaytiradi, Vif APOBEC3G ni parchalaydi, Vpu tetherin ta'sirini bostiradi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Gerpesvirus va adenovirus regulyatorlari",
+   "content": [
+    "Gerpes simpleks virusida bevosita erta oqsil (ICP4, ICP0) transkripsiyani boshlaydi, keyin erta va kech genlar ketma-ket ifodalanadi. VP16 tegument oqsili erta genlarni faollashtiradi. Latentlikda ifoda cheklangan (LAT). [1, 3]",
+    "Adenovirusda E1A oqsili transkripsiyani faollashtiradi va hujayra siklini o'zgartiradi, E1B va E4 hujayra nazorat oqsillarini (p53) bostiradi. Papilloma virusida E6 va E7 onkooqsillari p53 va Rb ni faolsizlantirib, o'sma hosil bo'lishiga olib keladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Immunitetni boshqaruvchi oqsillar",
+   "content": [
+    "Viruslar immun javobni bostiruvchi regulyator oqsillar ishlab chiqaradi: interferon yo'lini to'suvchi (gripp NS1, koronavirus nsp1, ORF6), MHC-I ni kamaytiruvchi (gerpes, sitomegalovirus, OIV Nef), apoptozni bostiruvchi (Bcl-2 gomologlari) oqsillar. [5, 9]",
+    "Gripp NS1 interferon javobini va hujayra mRNK ishlov berilishini bostiradi. Bu oqsillar virus patogenligini belgilaydi va kuchsizlantirilgan vaksinalar yaratishda ularning genlari o'chiriladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Koronavirus oqsillari",
+   "content": [
+    "Koronavirusda strukturaviy oqsillar: spayk (S), qobiq (E), membrana (M), nukleokapsid (N). Strukturaviy bo'lmagan oqsillar (nsp1–nsp16) replikatsiya va transkripsiya kompleksini hosil qiladi. Yordamchi oqsillar (ORF3a, ORF6, ORF7a, ORF8) immun javobni boshqaradi. [5, 11]",
+    "Nsp12 RNK polimeraza (remdesivir nishoni), nsp5 asosiy proteaza (nirmatrelvir nishoni), nsp14 korreksiyalovchi ekzonukleaza. Spayk oqsili vaksina va monoklonal antitelolar nishoni. [5, 8]"
+   ]
+  },
+  {
+   "heading": "Gripp oqsillari",
+   "content": [
+    "Gripp A virusi 8 segmentdan 10–11 oqsil kodlaydi: HA, NA, M1, M2 (ion kanali; amantadin nishoni), NP, PB1, PB2, PA (polimeraza kompleksi; baloksavir nishoni), NS1, NEP. HA va NA yuzasidagi antigenlar, subtiplarni belgilaydi (H1N1, H3N2). [6, 8]",
+    "NS1 regulyator oqsil bo'lib, interferon javobini bostiradi. PB2 va PA polimeraza subbirliklari xo'jayin moslashuvida muhim. Bu oqsillar kuzatuv va tashxis (genom sekvenirlash) nishoni. [6, 12]"
+   ]
+  },
+  {
+   "heading": "Tashxisdagi ahamiyati",
+   "content": [
+    "Strukturaviy oqsillar (kapsid, nukleoprotein, glikoprotein) antigen testlarida (p24, N oqsili, HA) aniqlanadi va antitelolar (IgM, IgG) hosil bo'lishini keltirib chiqaradi. Serologik testlar ularga qarshi antitelolarni aniqlaydi. [2, 13]",
+    "Regulyator oqsillarga qarshi antitelolar tashxisda kam, lekin ularni kodlovchi genlar PZR nishoni. Genotip va dori chidamliligi uchun fermentlar (teskari transkriptaza, proteaza, integraza) genlari sekvenirlanadi. [13, 14]"
+   ]
+  },
+  {
+   "heading": "Vaksina va dori nishonlari",
+   "content": [
+    "Vaksina antigenlari asosan strukturaviy oqsillar: glikoproteinlar (spayk, HA, gp120), kapsid (papilloma L1, gepatit B HBsAg). Neytrallovchi epitoplarga yo'naltirilgan dizayn samaradorlikni oshiradi. Regulyator oqsillar tirik vaksinalarni susaytirishda ishlatiladi. [7, 8]",
+    "Dorilar fermentlar (polimeraza, proteaza), kirish va yig'ilish bosqichlari (fuziya, kapsid ingibitorlari, lenakapavir) va regulyator oqsillarni nishon oladi. Yangi nishon sifatida regulyator oqsillar tadqiq qilinmoqda. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Oqsillarning tuzilishi o'rganilishi",
+   "content": [
+    "Strukturaviy biologiya (rentgen kristallografiya, krio-EM, NMR) virus oqsillarining uch o'lchamli tuzilmasini aniqlaydi. Bu dori va vaksina dizaynining asosi (strukturaga asoslangan). Spayk prefuziya shakli barqarorlashtirilib, vaksina samaradorligi oshirilgan. [4, 5]",
+    "Bioinformatika oqsil vazifalarini bashorat qiladi. Mutatsiyalar tahlili oqsil funksiyasi va immun javobdan qochishga ta'sirini baholaydi. Ma'lumot bazalari tuzilmalarni saqlaydi. [4, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Strukturaviy oqsillar (kapsid, nukleokapsid, matriks, glikoproteinlar) virionni hosil qiladi va asosiy antigenlar hisoblanadi, regulyator va yordamchi oqsillar esa (Tat, Rev, NS1, E1A) gen ifodasi va hujayra javobini boshqaradi. Ularning har ikki guruhi tashxis, vaksina va antiviral dori nishonlari sifatida muhim. [1, 2, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004."
+ ]
+}

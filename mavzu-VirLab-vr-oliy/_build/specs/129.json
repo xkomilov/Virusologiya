@@ -1,0 +1,141 @@
+{
+ "number": 129,
+ "title": "129. Viruslarni izolyatsiya qilish. Afzalliklari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslarni izolyatsiya qilish, ya'ni ajratish, klinik yoki tabiiy namunadan tirik virusni sezgir sistemada, ya'ni hujayra kulturasi, tovuq embrioni, laboratoriya hayvoni, o'stirib olishdir. U virusologiyaning klassik usuli bo'lib, viruslarni kashf qilish, tavsiflash va o'rganishda hal qiluvchi. [1, 2]",
+    "Ushbu mavzuda izolyatsiyaning maqsadi, sezgir sistemalar, namuna tayyorlash, ekish, indikatsiya, identifikatsiya, passajlar, titrlash, afzalliklari (asosiy), cheklovlari, molekulyar usullar bilan taqqoslash, qo'llanishi, xavfsizlik va sifat nazorati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Maqsadi",
+   "content": [
+    "Izolyatsiyaning maqsadlari: infeksiya qo'zg'atuvchisini aniqlash, tirik virus olish, antigen va genetik xususiyatlarini o'rganish, dori sezgirligini tekshirish, vaksina shtammini tayyorlash, yangi viruslarni topish va epidemiologik kuzatuv. [1, 2]",
+    "Tirik virus kerak bo'lgan hollarda izolyatsiya almashtirib bo'lmaydi: masalan, poliomielit kuzatuvi (vaksina shtammlarini ajratish), gripp shtammlarini tanlash. U shuningdek namunadagi virusning yuqumli ekanligini tasdiqlaydi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Sezgir sistemalar",
+   "content": [
+    "Virus izolyatsiyasi uchun hujayra kulturalari (birlamchi, diploid, doimiy liniyalar), tovuq embrioni (allantois, amnion, sarig' xalta), laboratoriya hayvonlari (emizikli sichqon, kalamush, maymun) ishlatiladi. Tanlov virusga bog'liq. [1, 2]",
+    "Hozir asosan hujayra kulturalari ishlatiladi: Vero, HEp-2, MDCK, RD, fibroblastlar. Har bir virus uchun mos hujayra liniyasi bor: gripp uchun MDCK, enteroviruslar uchun RD va HEp-2, gerpes uchun Vero. Bir nechta liniyani birgalikda qo'llash sezgirlikni oshiradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "Namuna kasallikning erta davrida, virus ajralish eng yuqori bo'lganda, steril olinadi. Virus transport muhitida sovuq (2–8 °C) saqlanadi va tez yuboriladi. Muzlatish virus faolligini kamaytirishi mumkin (qobiqli viruslar uchun minus 70 °C). [5, 6]",
+    "Namuna bakteriya va zamburug'dan tozalanadi: markazdan qochirish, filtrlash, antibiotiklar qo'shish. Najas va to'qima suspenziya qilinadi, xloroform bilan ishlov (qobiqsiz viruslar uchun). Namuna sifati izolyatsiya muvaffaqiyatini belgilaydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Ekish va inkubatsiya",
+   "content": [
+    "Tayyor namuna hujayra monoqatlamiga ekiladi, adsorbsiya (1 soat), muhit almashtiriladi, optimal haroratda (33–37 °C) inkubatsiya qilinadi. Kulturani har kuni mikroskopda kuzatish bilan sitopatik ta'sir izlanadi. [1, 2]",
+    "Sekin o'sadigan viruslar (sitomegalovirus, adenovirus) uchun kuzatish 2–4 hafta, tez o'sadigan (enteroviruslar, HSV) uchun 2–7 kun. Kerak bo'lsa, ko'r passajlar o'tkaziladi. Nazorat kulturalar zararlanmagan holda saqlanadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Indikatsiya va identifikatsiya",
+   "content": [
+    "Virus borligi sitopatik ta'sir, gemadsorbsiya, gemagglyutinatsiya, blyashka hosil bo'lishi yoki immunofluoressensiya bilan aniqlanadi. Keyin virus turi neytralizatsiya reaksiyasi, immunofluoressensiya, PZR yoki sekvenirlash bilan identifikatsiya qilinadi. [1, 2]",
+    "Identifikatsiya serotip va genotipni aniqlaydi. Natijalar epidemiologik kuzatuvga uzatiladi, ajratilgan viruslar referens laboratoriyaga yuboriladi. Viruslar kolleksiyada saqlanadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Passajlar va titrlash",
+   "content": [
+    "Virus miqdori kam bo'lsa, ketma-ket passajlar uni oshiradi. Virus titri TCID50, PFU yoki EID50 bilan aniqlanadi. Titr vaksina ishlab chiqarish, neytralizatsiya va dori sezgirligi tajribalari uchun muhim. [1, 2]",
+    "Passajlar sonini cheklash kerak: ko'p passaj virus xossalarini o'zgartiradi (moslashish mutatsiyalari). Asosiy zahira past passajda minus 70 °C da saqlanadi. Passaj tarixi yoziladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Asosiy afzalliklari",
+   "content": [
+    "Izolyatsiyaning birinchi afzalligi: tirik, yuqumli virus olinadi. Bu virus xossalarini, ya'ni patogenligi, antigenligi, dori sezgirligini, to'liq o'rganishga imkon beradi. Sekvenirlash va PZR bu ma'lumotni to'liq bermaydi. [1, 2]",
+    "Ikkinchi afzallik: yangi, kutilmagan viruslarni topish. Izolyatsiya oldindan taxmin qilishni talab qilmaydi, noma'lum viruslar ham ko'payishi va sitopatik ta'sir berishi mumkin. Ko'p yangi viruslar shu yo'l bilan kashf qilingan. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Boshqa afzalliklari",
+   "content": [
+    "Uchinchi afzallik: virusni vaksina yaratish (vaksina shtammi), antigen xossalarini aniqlash (neytralizatsiya), antiviral dorilar sezgirligini baholash, viruslar kolleksiyasini yaratish uchun asos bo'ladi. Gripp vaksina shtammlari izolyatsiyadan boshlanadi. [3, 4]",
+    "To'rtinchi afzallik: yuqumli virusni nuklein kislota qoldig'idan farqlaydi. PZR o'lik virus RNK sini ham aniqlaydi, izolyatsiya esa yuqumli virus mavjudligini tasdiqlaydi. Bu yuqumlilik muddatini baholashda muhim. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik afzalliklari",
+   "content": [
+    "Ajratilgan viruslar epidemik kuzatuvda, ya'ni poliovirus, gripp, qizamiq, genotiplash va filogenetik tahlilda ishlatiladi. Tarqalish yo'llari va yangi variantlar aniqlanadi. Izolyatsiya natijalari xalqaro bazalarga yuboriladi. [4, 10]",
+    "Antigen dreyfini kuzatish uchun gripp viruslari ajratilib, antigenlik xususiyatlari tavsiflanadi. Bu vaksina tarkibini tanlashning asosi. Poliomielit eradikatsiyasida izolyatsiya muhim: vaksina kelib chiqishli poliovirus aniqlanadi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Cheklovlari",
+   "content": [
+    "Cheklovlari: ko'p vaqt (kunlar-haftalar), murakkab va qimmat, tajribali xodim va hujayra kulturasi laboratoriyasi talab qilinadi, sezgirlik namuna sifatiga bog'liq, ba'zi viruslar (gepatit B, C, papilloma, norovirus) oddiy kulturada o'smaydi. [5, 6]",
+    "Tirik virus bilan ishlash xavfli va yuqori xavfsizlik darajasini talab qiladi. Kulturaning kontaminatsiyasi mumkin. Shu sababli tezkor tashxisda molekulyar usullar ko'proq ishlatiladi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Molekulyar usullar bilan taqqoslash",
+   "content": [
+    "Polimeraza zanjir reaksiyasi tezroq (soatlar), sezgirroq va xavfsizroq, lekin tirik virus bermaydi. Izolyatsiya esa sekin, lekin tirik virus va keng ma'lumot. Ikkala usul bir-birini to'ldiradi: PZR tashxis uchun, izolyatsiya tavsiflash va kuzatuv uchun. [5, 12]",
+    "Amaliyotda tashxis PZR bilan qo'yiladi, izolyatsiya esa referens laboratoriyalarda tanlangan holatlarda (poliovirus, gripp, yangi viruslar) qo'llanadi. Bu optimal ish taqsimoti. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Xavfli viruslarni izolyatsiya qilish",
+   "content": [
+    "Xavfli viruslarni (Ebola, Qrim-Kongo, Lassa, SARS-CoV-2 ko'paytirish) izolyatsiya qilish yuqori xavfsizlik (3–4 daraja) laboratoriyalarida, maxsus ruxsat bilan o'tkaziladi. Bu tadqiqot va referens maqsadida amalga oshiriladi. [11, 13]",
+    "Oddiy tashxis laboratoriyalarida bunday viruslarni ajratishga urinish mumkin emas: namunalar inaktivatsiya qilinadi yoki tegishli laboratoriyaga yuboriladi. Bu xodimlar va jamoatni himoya qiladi. [11, 14]"
+   ]
+  },
+  {
+   "heading": "Hayvonlardan va embriondan izolyatsiya",
+   "content": [
+    "Tovuq embrioni gripp va parotit uchun, emizikli sichqonchalar Koksaki va arbovirus uchun ishlatilgan. Hayvonlar hozir kam qo'llanadi: etik cheklovlar, hujayra kulturasi qulayligi. Ular zarur bo'lganda (quturish) tegishli ruxsat bilan. [1, 2]",
+    "Tovuq embrionida gripp viruslari ko'payadi, vaksina ishlab chiqarishda ishlatiladi. Embrion moslashish mutatsiyalari antigenlikni o'zgartirishi mumkin, shu sababli hujayra kulturasi afzal bo'lishi mumkin. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Hujayra kulturasi sifati (mikoplazma, kontaminatsiya, o'sish), nazorat hujayralar, musbat nazorat virus, reagent sifati va muhit nazorat qilinadi. Natijalar hujjatlashtiriladi. Sifat nazorati noto'g'ri natijani oldini oladi. [6, 15]",
+    "Kesishuvchi kontaminatsiyani oldini olish: bir vaqtda bitta virus, alohida pipetka, shkaf. Viruslar zahirasi ro'yxatga olinadi va tekshiriladi. Xodimlar o'qitiladi. [6, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Izolyatsiya tirik viruslar bilan ishlashni o'z ichiga oladi, shu sababli ish virus xavf guruhiga mos xavfsizlik darajasida, biologik xavfsizlik shkafida, himoya vositalari bilan bajariladi. Aerozol hosil bo'lishini kamaytirish muhim. [11, 13]",
+    "Chiqindi (kultura, plastik) avtoklavlanadi yoki dezinfeksiya qilinadi. Tasodifiy yuqish va ajralib chiqishga qarshi chora ko'rilgan. Virus zahiralari kirish nazorati ostida saqlanadi. [11, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslarni izolyatsiya qilish klinik namunadan tirik virusni sezgir sistemada o'stirib olishdir. Uning afzalliklari: tirik, yuqumli virus olish, yangi viruslarni topish, xossalarini to'liq o'rganish, vaksina shtammi va dori sezgirligi, epidemiologik kuzatuv. Cheklovlari uzoq va murakkabligi bo'lib, shu sababli PZR bilan to'ldiriladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015."
+ ]
+}

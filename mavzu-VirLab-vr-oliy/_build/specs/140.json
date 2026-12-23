@@ -1,0 +1,135 @@
+{
+ "number": 140,
+ "title": "140. MikroRNK.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "MikroRNK (miRNK) taxminan 18–25 nukleotid uzunlikdagi, oqsilni kodlamaydigan, gen ifodasini posttranskripsion darajada boshqaradigan kichik RNK molekulalari. Ular mRNK ga komplementar bog'lanib, uning translyatsiyasini to'xtatadi yoki parchalanishiga olib keladi. MikroRNK hujayra rivojlanishi, differensiatsiyasi, immunitet va kasalliklarda muhim. [1, 2]",
+    "Ushbu mavzuda mikroRNK kashf etilishi, biogenezi, ta'sir mexanizmi, vazifalari, virus infeksiyalaridagi roli, virus mikroRNK lari, biomarker sifatida qo'llanishi, aniqlash usullari, terapevtik imkoniyatlar va cheklovlar ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kashf etilishi",
+   "content": [
+    "Birinchi mikroRNK (lin-4) 1993-yilda Caenorhabditis elegans nematodasida topilgan. 2000-yilda let-7 mikroRNK si aniqlandi va u evolyutsion saqlangan ekanligi ko'rsatildi. Keyin yuzlab va minglab mikroRNK lar topildi. Kashfiyot gen tartibga solish haqidagi tasavvurni o'zgartirdi. [1, 3]",
+    "2024-yilda mikroRNK va uning posttranskripsion gen tartibga solishdagi roli kashf etilgani uchun Nobel mukofoti berilgan. Odamda 2000 dan ortiq mikroRNK ma'lum, ular genlarning katta qismini boshqaradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biogenez",
+   "content": [
+    "MikroRNK genlari yadroda RNK polimeraza II tomonidan birlamchi transkript (pri-miRNK, shpilka tuzilmali) sifatida o'qiladi. Drosha-DGCR8 kompleksi uni qirqib, ~70 nukleotidli pre-miRNK hosil qiladi. Eksportin-5 uni sitoplazmaga o'tkazadi. [1, 2]",
+    "Sitoplazmada Dicer fermenti pre-miRNK ni qirqib, ~22 nukleotidli ikki zanjirli miRNK dupleksini hosil qiladi. Bir zanjir (yetuk, guide) Argonaute oqsiliga o'tib, RISC kompleksini hosil qiladi, ikkinchi zanjir (passenger) odatda parchalanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ta'sir mexanizmi",
+   "content": [
+    "RISC kompleksi mikroRNK yordamida nishon mRNK ning 3' tarjima qilinmaydigan hududidagi komplementar ketma-ketlikni topadi. «Urug'» hududi (2–8 nukleotid) bog'lanishni belgilaydi. To'liq komplementarlikda mRNK parchalanadi, qisman komplementarlikda translyatsiya to'xtatiladi yoki mRNK barqarorligi kamayadi. [1, 2]",
+    "Bitta mikroRNK yuzlab mRNK ni boshqaradi, bitta mRNK ko'p mikroRNK bilan boshqariladi. Bu murakkab tartibga solish tarmog'ini hosil qiladi. Ta'sir odatda ifodani biroz kamaytiradi («nozik sozlash»). [2, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik vazifalari",
+   "content": [
+    "MikroRNK lar rivojlanish, hujayra differensiatsiyasi, proliferatsiya, apoptoz, metabolizm va immun tizimi faoliyatini boshqaradi. Masalan, miR-155 immun javobda, miR-122 jigarda, miR-21 yallig'lanish va o'smalarda ishtirok etadi. [1, 2]",
+    "Ular hujayra tipiga xos ifodalanadi, shu sababli to'qima aniqligini belgilaydi. Tartibga solish buzilishi kasalliklarga (saraton, yurak-qon tomir, nevrologik, infeksion) olib kelishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virus infeksiyalaridagi roli",
+   "content": [
+    "Hujayra mikroRNK lari virus infeksiyasini ham kuchaytirishi, ham to'sishi mumkin. Misol: gepatit C virusi jigar miR-122 siga bog'lanib, RNK barqarorligi va replikatsiyani oshiradi (miR-122 ni bostiruvchi miravirsen dori sifatida o'rganilgan). Boshqa mikroRNK lar virus RNK ni nishonlab ko'payishini kamaytiradi. [1, 4]",
+    "OIV hujayra mikroRNK lari tomonidan nazorat qilinadi: latent infeksiyada ayrim mikroRNK lar virus mRNK sini bostiradi. Infeksiya hujayra mikroRNK ifodasini ham o'zgartiradi. Bu virusning latent yoki faol holatiga ta'sir qiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Virus mikroRNK lari",
+   "content": [
+    "Ba'zi viruslar o'z mikroRNK larini kodlaydi, ayniqsa DNK viruslari: gerpesviruslar (EBV, KSHV, HSV, sitomegalovirus), poliomaviruslar, adenoviruslar. Ular xo'jayin va virus genlarini tartibga soladi, immun javobni va apoptozni boshqaradi, latentlikni qo'llab-quvvatlaydi. [1, 6]",
+    "EBV birinchi virus mikroRNK lari topilgan virus bo'lib, o'nlab mikroRNK kodlaydi. RNK viruslarida mikroRNK kam (RNK genomi parchalanishi xavfi tufayli), lekin ayrim retroviruslar va boshqalarda aniqlangan. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Antiviral himoya",
+   "content": [
+    "O'simlik va hasharotlarda kichik RNK lar (siRNK) virusga qarshi asosiy himoya, sut emizuvchilarda interferon tizimi birinchi, lekin mikroRNK lar ham virusga qarshi himoyaga ta'sir qiladi. Viruslar mikroRNK tizimiga qarshi oqsillar ishlab chiqaradi. [1, 2]",
+    "Hujayra mikroRNK lari tug'ma immun javobni, interferon yo'lini va yallig'lanishni boshqaradi (miR-146a, miR-155). Virus infeksiyasi paytida ularning darajasi o'zgaradi, bu kasallik og'irligi bilan bog'liq bo'lishi mumkin. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Onkogenez va mikroRNK",
+   "content": [
+    "MikroRNK lar o'sma bostiruvchi yoki onkogen vazifasini bajarishi mumkin (onkomirlar: miR-21, miR-155; o'sma bostiruvchilari: let-7, miR-34). Virus tomonidan chaqiriladigan o'smalarda (EBV, KSHV, papilloma, gepatit B) mikroRNK ifodasi o'zgargan. [1, 7]",
+    "Nazofaringeal karsinomada EBV mikroRNK lari yuqori. Bu mikroRNK lar o'sma diagnostikasi va prognozida biomarker bo'lishi mumkin. Tadqiqotlar ularni davolash nishoni sifatida baholamoqda. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Biomarker sifatida",
+   "content": [
+    "MikroRNK lar qon, siydik, so'lak va boshqa suyuqliklarda barqaror (ekzosomalar ichida yoki oqsillar bilan bog'langan) topiladi. Ularning profili kasalliklarni (saraton, yurak infarkti, infeksiyalar) aniqlashda va kasallik og'irligini baholashda biomarker bo'lishi mumkin. [1, 2]",
+    "COVID-19 va boshqa virusli infeksiyalarda plazmadagi mikroRNK profili o'zgaradi. Biroq standartlashtirish, xususiyat va validatsiya muammolari klinik qo'llanishni cheklaydi. Hozircha asosan tadqiqot bosqichida. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "MikroRNK RT-qPZR (stem-loop praymerlar yoki poli-A usuli), mikromassivlar, keyingi avlod sekvenirlash (kichik RNK sekvenirlash), Northern blot va in situ gibridizatsiya bilan aniqlanadi. Qisqa uzunligi tufayli maxsus usullar kerak. [10, 11]",
+    "Ekstraksiya kichik RNK larni saqlovchi kolonkalar yoki fenol-xloroform usuli bilan. Normallashtirish uchun ichki nazorat (masalan, kichik RNK lar yoki spayk-in) ishlatiladi. Natija talqini ehtiyotkorlik talab qiladi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Terapevtik imkoniyatlar",
+   "content": [
+    "Ikki yondashuv: mikroRNK ni kuchaytirish (mimiklar, o'sma bostiruvchi mikroRNK ni qaytarish) va uni bostirish (antagomirlar, antisens oligonukleotidlar). Miravirsen (miR-122 ingibitori) gepatit C da o'rganilgan. Boshqa mikroRNK terapevtikalari klinik sinovda. [1, 13]",
+    "Cheklovlar: yetkazish (lipid nanozarrachalar, viruslar vektorlar), nishondan tashqari ta'sirlar, immun reaksiyalar, toksiklik. Terapiya hali keng qo'llanilmaydi, lekin istiqbolli. [13, 14]"
+   ]
+  },
+  {
+   "heading": "Boshqa kichik RNK lar bilan farqi",
+   "content": [
+    "Kichik interferensiyalovchi RNK (siRNK) to'liq komplementar bo'lib, bitta mRNK ni parchalaydi, mikroRNK esa qisman komplementar va ko'p mRNK ni boshqaradi. PIWI-o'zaro ta'sirlashuvchi RNK (piRNK) transpozonlarni bostiradi, asosan jinsiy hujayralarda. [1, 3]",
+    "Bu RNK lar bir-biriga o'xshash yo'llar bilan ishlaydi (Argonaute oqsillari), lekin kelib chiqishi va vazifasi bilan farq qiladi. RNK-interferensiya laboratoriyada gen ifodasini bostirish uchun keng qo'llanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar va muammolar",
+   "content": [
+    "MikroRNK tadqiqotlari muammolari: mikroRNK nishonlarini bashorat qilish qiyin, funksional tasdiqlash murakkab, ifoda darajasi o'zgarishining sababi va natijasini ajratish qiyin, namuna olish va aniqlash usullari standartlashmagan. [2, 3]",
+    "Biomarker sifatida qo'llash uchun katta guruhlarda validatsiya kerak. Natijalar laboratoriyaga qarab farq qilishi mumkin. Shu sababli mikroRNK testlari tashxisda hali rutin emas. [10, 12]"
+   ]
+  },
+  {
+   "heading": "Laborator xavfsizlik va sifat",
+   "content": [
+    "MikroRNK bilan ishlashda RNKaza ifloslanishidan himoya, sovuq zanjir, RNKaza-erkin reagentlar kerak. Namuna tayyorlash, saqlash (minus 70 °C) va ekstraksiya natijaga ta'sir qiladi. Ichki nazorat va takrorlash o'tkaziladi. [11, 12]",
+    "Klinik namunalar (qon, to'qima) yuqumli bo'lishi mumkin, shu sababli biologik xavfsizlik qoidalari saqlanadi. Virusli mikroRNK tadqiqotlari tegishli xavfsizlik darajasida. [15, 16]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "MikroRNK 18–25 nukleotidli, mRNK ga komplementar bog'lanib gen ifodasini bostiradigan kichik RNK bo'lib, Drosha va Dicer yordamida hosil bo'lib, RISC kompleksi orqali ta'sir qiladi. U rivojlanish, immunitet, onkogenez va virus infeksiyalarida muhim, ayrim viruslar o'z mikroRNK sini kodlaydi, mikroRNK biomarker va davolash nishoni sifatida o'rganilmoqda. [1, 2, 13]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

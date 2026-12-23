@@ -1,0 +1,130 @@
+{
+ "number": 87,
+ "title": "87. Viruslar indikatsiyasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar indikatsiyasi, ya'ni virusni namunada aniqlash, uning mavjudligini ko'rsatish, virus ko'payishi belgilari bo'yicha kuzatish va hali turini aniqlamasdan virus borligini tasdiqlash jarayoni. Indikatsiya identifikatsiyadan, ya'ni virus turini aniqlashdan, avval keladi. [1, 2]",
+    "Ushbu mavzuda indikatsiya tushunchasi, uning usullari: sitopatik ta'sir, gemadsorbsiya, gemagglyutinatsiya, rangli sinama, blyashka hosil bo'lishi, hayvon va embrionda belgilar, so'ngra identifikatsiya va titrlash ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Indikatsiya va identifikatsiya",
+   "content": [
+    "Indikatsiya virus namunada borligini aniqlaydi, identifikatsiya esa uning turini va tipini belgilaydi. Birinchi bosqichda virus faolligi belgilari izlanadi, ikkinchi bosqichda neytrallanish, immunofluoressensiya yoki molekulyar usullar qo'llanadi. [1, 2]",
+    "Indikatsiya natijasi musbat bo'lsa, qo'shimcha tekshirish talab qilinadi. Manfiy natija esa kulturani kuzatishni tugatadi, lekin sezgirlik chegarasi hisobga olinadi. Ketma-ket passajlar sezgirlikni oshiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sitopatik ta'sir",
+   "content": [
+    "Hujayra kulturasida virus ko'payishi hujayralarning o'ziga xos o'zgarishlariga olib keladi: yumaloqlanish, bo'rtish, sinsitiy hosil bo'lishi, vakuolizatsiya, hujayralar ajralishi va nobud bo'lishi. Bu sitopatik ta'sir, ya'ni SPT, virus indikatsiyasining asosiy belgisi. [1, 2]",
+    "Har bir virusning SPT o'ziga xos: enteroviruslar hujayralarni yumaloqlab tez nobud qiladi, qizamiq va RSV sinsitiy hosil qiladi, adenovirus uzum shingili ko'rinishdagi hujayralar. Mutaxassis mikroskopda kulturani kunlar davomida kuzatadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Gemadsorbsiya",
+   "content": [
+    "Gemadsorbsiya reaksiyasi virus bilan zararlangan hujayralarga eritrotsitlar yopishishiga asoslanadi. Gripp va parainfluenza viruslarida gemagglyutinin hujayra yuzasida bo'ladi va eritrotsitlarni bog'laydi. Bu SPT bo'lmaganda ham virus borligini ko'rsatadi. [1, 2]",
+    "Kulturaga eritrotsit suspenziyasi qo'shiladi va mikroskopda eritrotsitlar yopishgan hujayralar kuzatiladi. Ingibitsiya gemadsorbsiya ingibitsiyasi reaksiyasi bilan tasdiqlanadi. Usul tez va sodda, shu sababli gripp tashxisida muhim. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Gemagglyutinatsiya reaksiyasi",
+   "content": [
+    "Ko'p viruslar eritrotsitlarni agglyutinatsiya qiladi. Reaksiya kultura suyuqligi yoki allantois suyuqligida o'tkaziladi: virus suyultirilib, eritrotsitlar qo'shiladi. Agglyutinatsiya «soyabon» ko'rinishida, agglyutinatsiyasiz esa «tugma» ko'rinishida cho'kadi. [1, 2]",
+    "Eng yuqori suyultirishda ko'rinadigan agglyutinatsiya titrni, ya'ni gemagglyutinatsiya birligini, beradi. Reaksiya gripp, parainfluenza, qizamiq, adenovirus va boshqalar uchun qo'llanadi. U virus miqdorini taxminiy baholaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Rangli sinama",
+   "content": [
+    "Rangli sinama (rangli reaksiya) kultura muhitidagi indikator rangining o'zgarishiga asoslanadi. Normal hujayralar metabolizmi muhitni kislotali qiladi, sariq rang beradi. Virus hujayra metabolizmini to'xtatsa, muhit rangi qizil bo'lib qoladi. [1, 2]",
+    "Usul virus bilan neytrallanish reaksiyasida natijani o'qish uchun ham ishlatiladi. U mikroskopsiz ham natijani ko'rishga imkon beradi. Hozir bu usul avtomatlashtirilgan hujayra tirik holatini o'lchash bilan almashtirilmoqda. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Blyashka hosil bo'lishi",
+   "content": [
+    "Blyashka usulida hujayralar monoqatlami agar yoki metilsellyuloza qoplamasi ostida zararlanadi. Virus ko'payib, qo'shni hujayralarni yo'q qiladi va bir hujayradan bir blyashka, ya'ni lizis zonasi, hosil bo'ladi. Blyashkalar neytral qizil bilan bo'yaladi va sanaladi. [1, 2]",
+    "Usul virusning yuqumli miqdorini blyashka hosil qiluvchi birliklarda aniqlaydi va klonlar ajratish imkonini beradi. U indikatsiya, titrlash va neytrallanish reaksiyasida ishlatiladi. Blyashka o'lchami va ko'rinishi virus xossasini ko'rsatadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Hayvonlarda indikatsiya",
+   "content": [
+    "Laboratoriya hayvonlari, ya'ni emizikli sichqonchalar (Koksaki viruslari, quturish), kalamushlar, quyonlar, ba'zan maymunlar, virus indikatsiyasida ishlatiladi. Virus kiritilgandan keyin hayvon kasallik belgilari, falaj yoki o'lim kuzatiladi. Organlarda patomorfologik o'zgarishlar tekshiriladi. [1, 2]",
+    "Bu usul hozir kamroq ishlatiladi, chunki hujayra kulturasi va molekulyar usullar qulayroq va etik talablarga mos. Hayvon qo'llanishi ilmiy asoslangan va etika komissiyasi tomonidan tasdiqlangan bo'lishi kerak. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Tovuq embrionida indikatsiya",
+   "content": [
+    "Tovuq embrioni gripp, qoramol chechagi, parotit va boshqa viruslarni o'stirish uchun ishlatiladi. Virus allantois, amnion, xorioallantois membrana yoki sarig' xaltachaga kiritiladi. Indikatsiya embrion halokati, membrana o'zgarishlari (pok) va gemagglyutinatsiya orqali baholanadi. [1, 4]",
+    "Embrion 9–11 kunlik bo'ladi, 33–37 °C da inkubatsiya qilinadi. Virus allantois suyuqligida to'planadi va gemagglyutinatsiya reaksiyasi bilan tekshiriladi. Usul gripp vaksinasi ishlab chiqarishda ham qo'llanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Elektron mikroskopiya va antigenni aniqlash",
+   "content": [
+    "Elektron mikroskopiya namunada virus zarrachalarini bevosita ko'rsatadi, ayniqsa najas namunalarida rotavirus, adenovirus va norovirus indikatsiyasida. Immunoelektron mikroskopiya antitelo bilan virusni birlashtirib ko'rsatishni yaxshilaydi. [1, 2]",
+    "Antigenni aniqlash usullari, ya'ni immunoferment tahlili, immunofluoressensiya va tezkor testlar, viruslarning borligini ko'rsatadi. Ular kultura natijasini kutmasdan javob beradi. Sezgirlik molekulyar usullardan past bo'lishi mumkin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Molekulyar indikatsiya",
+   "content": [
+    "Polimeraza zanjir reaksiyasi namunada virus genomini aniqlaydi, juda sezgir va tez. U kultura talab qilmaydi va hatto ajratib bo'lmaydigan viruslarni aniqlaydi. Real vaqtli variant miqdoriy natija beradi. [3, 8]",
+    "Molekulyar indikatsiya ko'pincha birinchi bosqich, kultura va sekvenirlash ikkinchi. Natija virus yuqumliligi haqida to'liq ma'lumot bermaydi, chunki ajratilgan nuklein kislota nofaol virusdan ham bo'lishi mumkin. Shu sababli klinik va epidemiologik ma'lumot bilan bog'lanadi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Titrlash",
+   "content": [
+    "Virus miqdori yuqumli doza bilan baholanadi: TCID50, ya'ni to'qima kulturasi yuqumli dozasi, EID50 embrion uchun, LD50 hayvon uchun, PFU blyashka usulida. Titrlash virusning o'nli suyultirishlari bilan o'tkaziladi. [1, 2]",
+    "Reed-Mench yoki Karber usuli bilan 50 foiz yuqumli doza hisoblanadi. Titr vaksina ishlab chiqarish, antiviral dori faolligi va neytrallanish reaksiyalarida kerak. Titrlash standart sharoitlar va nazorat bilan o'tkaziladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Passajlar",
+   "content": [
+    "Virus kam bo'lsa, kulturani ketma-ket passajlash, ya'ni yangi hujayralarga o'tkazish, virus miqdorini oshiradi. Bir necha passajdan keyin SPT paydo bo'ladi. Passajlar soni cheklangan, chunki virus xossalari o'zgarishi mumkin. [1, 2]",
+    "Namuna sezgir hujayralarga ekiladi va 7–14 kun kuzatiladi. Manfiy natija deb bir necha passajdan keyin SPT bo'lmasa e'lon qilinadi. Bu usul ko'p vaqt oladi va molekulyar usullar bilan to'ldiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Nazorat va sifat",
+   "content": [
+    "Indikatsiyada musbat va manfiy nazorat hujayralar bo'lishi shart. Kulturani mikoplazma, bakteriya va boshqa viruslar bilan ifloslanishdan nazorat qilish kerak. Ifloslanish noto'g'ri natijaga olib keladi. [7, 9]",
+    "Hujayra kulturasi bilan ishlashda kesishuvchi kontaminatsiyani oldini olish choralari qo'llanadi: bir vaqtda bitta virus, alohida pipetka, qatlamli oqim shkafi. Natijalar jurnalda qayd etiladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Indikatsiya paytida noma'lum yuqumli virus bo'lishi mumkin, shu sababli ish biologik xavfsizlik shkafida, himoya vositalari bilan, tegishli xavfsizlik darajasida bajariladi. Ayniqsa epidemik gumon qilingan namunalar maxsus tartib bilan ishlanadi. [6, 10]",
+    "Chiqindilar autoklavlanadi yoki dezinfeksiya qilinadi. Ish tugagach, sirtlar dezinfeksiya qilinadi. Hodisa yuz berganda xodim tartib bo'yicha harakat qiladi va rahbarga xabar beradi. [6, 11]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslar indikatsiyasi namunada virus borligini sitopatik ta'sir, gemadsorbsiya, gemagglyutinatsiya, rangli sinama, blyashka hosil bo'lishi, embrion va hayvon belgilari, elektron mikroskopiya, antigen va genom aniqlash bilan ko'rsatadi. Identifikatsiya keyingi bosqich, titrlash esa virus miqdorini beradi; sifat va xavfsizlik nazorati zarur. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

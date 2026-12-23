@@ -1,0 +1,91 @@
+{
+ "number": 2,
+ "title": "2. Virus vektorlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus vektori deb begona genetik materialni hujayraga yetkazish uchun gen muhandisligi usullari bilan o'zgartirilgan virusga aytiladi. Vektor yaratishda virusning hujayraga kirish va genomini yetkazish qobiliyati saqlanadi, kasallik chaqirish hamda nazoratsiz ko'payish xususiyatlari esa olib tashlanadi. [1, 2]",
+    "Ushbu mavzuda vektorlarni yaratish tamoyillari, asosiy vektor turlari, ularning afzallik va kamchiliklari, qo'llanish sohalari hamda bioxavfsizlik masalalari bayon etiladi. Vektor tanlovi maqsadli hujayra turi, genning hajmi, ifoda davomiyligi va organizmning immun javobiga bog'liqligi alohida ko'rsatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yaratilish tamoyili",
+   "content": [
+    "Vektor yaratishda virus genomidan replikatsiya yoki virulentlik uchun zarur genlar chiqarib tashlanadi va ularning o'rniga kerakli gen joylashtiriladi. Genni boshqarish uchun promotor va tugallovchi ketma-ketliklar qo'shiladi. Genomni kapsidga joylash uchun zarur signal qismlari esa albatta saqlanadi. [1, 2]",
+    "Olib tashlangan genlar mahsuloti ishlab chiqaruvchi hujayrada alohida plazmidalar yoki maxsus hujayra liniyasi orqali ta'minlanadi. Natijada yig'ilgan zarracha hujayraga bir marta kira oladi, lekin yangi virionlar hosil qilmaydi. Genlarni bir necha qismga ajratish rekombinatsiya orqali to'liq virus paydo bo'lish ehtimolini keskin kamaytiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Adenovirus vektorlari",
+   "content": [
+    "Adenovirus vektorlari ikki zanjirli DNKga asoslanadi, bo'linayotgan va bo'linmayotgan hujayralarga yaxshi kiradi. Ular yirik genlarni tashiy oladi va yuqori titrda ishlab chiqariladi. Genom hujayra xromosomasiga qo'shilmaydi, yadroda alohida molekula holida qoladi, shuning uchun gen ifodasi vaqtinchalik bo'ladi. [1, 2]",
+    "Kuchli immun javob adenovirus vektorlarining gen o'rnini bosishdagi asosiy kamchiligi, vaksina yaratishda esa afzalligidir. Koronavirus infeksiyasiga qarshi ayrim vaksinalarda adenovirus vektori S oqsili genini yetkazadi. Aholida oldindan mavjud antitelolar samaradorlikni pasaytirishi mumkinligi sababli kam uchraydigan serotiplar tanlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Adenoassotsiatsiyalangan virus vektorlari",
+   "content": [
+    "Adenoassotsiatsiyalangan virus parvoviruslar oilasiga mansub kichik bir zanjirli DNKli virus bo'lib, mustaqil ko'payish uchun yordamchi virusga muhtoj. U odamda kasallik keltirib chiqarishi aniqlanmagan. Turli serotiplari jigar, mushak, ko'z yoki nerv to'qimasiga tanlab kirishi bilan farqlanadi. [1, 5]",
+    "Bu vektor bo'linmayotgan hujayralarda genning uzoq muddatli ifodasini ta'minlaydi va genom asosan episoma holida saqlanadi. Asosiy cheklovi sig'imning kichikligi, ya'ni taxminan 4,7 ming nukleotiddan katta genlar bir vektorga joylashmaydi. Yuqori dozalarda jigarga toksik ta'sir ham nazorat qilinishi zarur. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Retrovirus va lentivirus vektorlari",
+   "content": [
+    "Retrovirus vektorlari RNK genomini teskari transkripsiya qilib, hosil bo'lgan DNKni hujayra xromosomasiga qo'shadi. Shu tufayli kiritilgan gen hujayra bo'linganda avlodlarga o'tadi. Gammaretrovirus vektorlari faqat bo'linayotgan hujayralarga, lentivirus vektorlari esa bo'linmayotgan hujayralarga ham gen kirita oladi. [1, 6]",
+    "Integratsiya uzoq muddatli davolash imkonini beradi, ammo gen noqulay joyga qo'shilsa, onkogen faollashishi mumkin. Dastlabki klinik sinovlarda bunday asorat sababli leykoz holatlari qayd etilgan. O'z-o'zini faolsizlantiruvchi tuzilishdagi lentivirus vektorlari ushbu xavfni kamaytiradi va gematopoetik hujayralar hamda CAR-T terapiyasida ishlatiladi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Boshqa vektorlar",
+   "content": [
+    "Vaksina virusi va boshqa poksvirus vektorlari yirik begona genlarni qabul qiladi hamda sitoplazmada ko'payadi. Oddiy gerpes virusi vektorlari nerv hujayralariga tropizmga ega va juda katta genetik qismlarni tashiy oladi. Vezikulyar stomatit virusi asosida Ebola virusiga qarshi vaksina yaratilgan. [1, 4]",
+    "Onkolitik viruslar alohida guruhni tashkil etadi. Ular o'sma hujayralarida tanlab ko'payib, ularni parchalaydi va o'smaga qarshi immun javobni kuchaytiradi. Gerpes virusi asosidagi talimogen laherparepvek melanomani davolashda qo'llaniladi. Bunday viruslarda sog'lom hujayrada ko'payishni cheklovchi genetik o'zgartirishlar kiritiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Tayyor vektor seriyasi genom nusxalari soni, yuqtirish titri, to'liq va bo'sh kapsidlar nisbati hamda begona aralashmalar bo'yicha tekshiriladi. Replikatsiyaga qodir virusning yo'qligi alohida sinov bilan tasdiqlanadi. Bakterial endotoksin, mikoplazma va sterillik sinovlari ham majburiy nazorat tarkibiga kiradi. [1, 3]",
+    "Laboratoriyada bu tekshiruvlar uchun miqdoriy va raqamli polimeraza zanjir reaksiyasi, immunoferment tahlili, hujayra kulturasi va elektron mikroskopiya qo'llaniladi. Genom ketma-ketligini sekvenirlash kiritilgan konstruksiyaning to'g'riligini tasdiqlaydi. Har bir natija seriya hujjatlariga kiritilib, kuzatuvchanlik ta'minlanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Bioxavfsizlik va cheklovlar",
+   "content": [
+    "Vektorlar bilan ishlash genetik o'zgartirilgan mikroorganizmlarga oid bioxavfsizlik talablariga rioya qilishni talab etadi. Ish darajasi virus turi, replikatsiya qobiliyati va kiritilgan genning xususiyatiga qarab xavfni baholash asosida tanlanadi. Aerozol hosil qiluvchi muolajalar biologik xavfsizlik shkafida bajariladi. [1, 2]",
+    "Klinik qo'llanishda immun reaksiyalar, to'qima toksikligi, integratsiya bilan bog'liq mutagenez va vektorning atrof-muhitga ajralishi kuzatiladi. Shu sababli bemorlar uzoq muddat nazoratda bo'ladi. Vektor dozasi va yuborish yo'lini to'g'ri tanlash samaradorlik bilan xavfsizlik o'rtasidagi muvozanatni ta'minlaydi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Vektor ishlab chiqarish",
+   "content": [
+    "Vektorlar maxsus hujayra liniyalarida, ko'pincha inson embrional buyragi hujayralarida ishlab chiqariladi. Ko'chiriluvchi gen plazmidasi, strukturaviy oqsillarni kodlovchi plazmida va yordamchi funksiyalar plazmidasi hujayraga birgalikda kiritiladi. Bir necha kundan so'ng zarrachalar hujayradan yoki oziq muhitidan yig'ib olinadi. [1, 3]",
+    "Yig'ilgan material hujayra qoldiqlari, oqsil va begona nuklein kislotalardan ultrasentrifugalash yoki xromatografiya yordamida tozalanadi. Klinik maqsad uchun ishlab chiqarish toza xonalarda, bir xil natija beradigan tasdiqlangan jarayon asosida olib boriladi. Ishlab chiqarish hajmini kengaytirish bu sohaning asosiy texnologik qiyinchiliklaridan biridir. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Vektor tanlash mezonlari",
+   "content": [
+    "Vektor tanlashda birinchi navbatda maqsad aniqlanadi. Nasliy kasallikni davolashda uzoq va barqaror ifoda, vaksinada kuchli immun javob, o'sma terapiyasida esa hujayrani parchalash qobiliyati ustun hisoblanadi. Bir xossa bir vazifada afzallik, boshqasida esa jiddiy kamchilik bo'lib chiqishi mumkin. [1, 3]",
+    "Ikkinchi mezon genning o'lchami va maqsadli hujayraning bo'linish faolligidir. Katta genlar uchun adenovirus yoki gerpes vektorlari, bo'linmayotgan hujayralarga uzoq ta'sir uchun adenoassotsiatsiyalangan virus, bo'linuvchi ildiz hujayralar uchun lentivirus vektorlari maqsadga muvofiq. Tanlov klinikaoldi sinovlarida tekshiriladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus vektorlari virusning tabiiy yetkazish qobiliyatini tibbiy maqsadga yo'naltiruvchi vositalardir. Adenovirus, adenoassotsiatsiyalangan virus va lentivirus vektorlari eng keng qo'llanadi. Universal vektor mavjud emas: har bir vazifa uchun sig'im, tropizm, ifoda davomiyligi va xavfsizlik ko'rsatkichlari birgalikda baholanadi. [1, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Naldini L. Gene therapy returns to centre stage. Nature, 526(7573): 351-360. DOI: 10.1038/nature15818, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

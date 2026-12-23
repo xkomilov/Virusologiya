@@ -1,0 +1,139 @@
+{
+ "number": 81,
+ "title": "81. Virusli infeksiyalar patogenezining xususiyatlari va virusli infeksiyalarning rivojlanish bosqichlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusli infeksiya patogenezi virusning organizmga kirishidan boshlab kasallik rivojlanishi, tuzalishi yoki surunkali shaklga o'tishigacha bo'lgan jarayonlar yig'indisidir. U virusning hujayra ichidagi parazitligi, to'qima tropizmi va xo'jayin immun javobi bilan belgilanadi. [1, 2]",
+    "Ushbu mavzuda kirish eshiklari, mahalliy ko'payish, viremiya, nishon a'zolar, hujayra shikastlanishi, immun javob, infeksiya bosqichlari, klinik davrlar, asoratlar va laborator tashxis xususiyatlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Patogenezning umumiy xususiyatlari",
+   "content": [
+    "Virus majburiy hujayra ichi parazit bo'lgani uchun kasallik hujayra darajasidan boshlanadi. Virus hujayra mexanizmlaridan foydalanib ko'payadi, shu sababli antiviral dorilar tanlab ta'sir etishi qiyin. Kasallik tezligi va og'irligi virus miqdori hamda xususiyatiga bog'liq. [1, 2]",
+    "Patogenez ko'p omilli: virusning virulentligi, infeksion doza, kirish yo'li, xo'jayin yoshi, immun holati va genetik moyillik. Bir virus turli odamlarda belgisiz yoki o'ta og'ir kechishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kirish eshiklari",
+   "content": [
+    "Virus organizmga nafas yo'llari (gripp, qizamiq), ovqat hazm qilish yo'li (poliomielit, rotavirus, gepatit A), teri va shilliq qavat jarohatlari (gerpes, papilloma), qon (gepatit B, C, OIV), konyunktiva va jinsiy yo'l orqali kiradi. Platsenta orqali ham o'tishi mumkin. [1, 2]",
+    "Kirish eshigi infeksiyaning klinik ko'rinishini belgilaydi. Bir virus turli yo'ldan kirsa, turli kasallik chaqirishi mumkin: gerpes simpleks virusi teri, ko'z yoki jinsiy a'zolarni zararlaydi. Himoya to'siqlari buzilsa, xavf oshadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Mahalliy ko'payish",
+   "content": [
+    "Virus kirish joyida epiteliy hujayralarida ko'payadi. Ba'zi infeksiyalar shu darajada cheklanadi: gripp, rinovirus infeksiyasi, papilloma. Mahalliy ko'payish yallig'lanish, hujayra nobud bo'lishi va kasallik belgilarini keltirib chiqaradi. [1, 2]",
+    "Shilliq qavat himoyasi, ya'ni shilliq, sekretor IgA, kiprikli epiteliy va interferon, bu bosqichda virusni to'xtatishi mumkin. Himoya yetarli bo'lmasa, virus chuqur to'qimalarga yoki limfa tizimiga tarqaladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Limfa va qonga o'tish",
+   "content": [
+    "Virus regionar limfa tugunlariga, so'ng qonga o'tadi. Qonda virus bo'lishi viremiya deyiladi. Birlamchi viremiya kam virus miqdori bilan bo'lib, ichki a'zolarda ko'payishga imkon beradi. Ikkilamchi viremiya yuqori miqdorda bo'lib, kasallikning asosiy belgilarini keltiradi. [1, 2]",
+    "Virus plazmada erkin yoki hujayralar, ya'ni leykotsitlar va trombotsitlar, ichida tashiladi. Qon oqimi orqali nishon a'zolarga yetib boradi. Retikuloendotelial tizim virus tozalanishida muhim rol o'ynaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nishon a'zolar va tropizm",
+   "content": [
+    "Virus faqat o'z retseptoriga ega hujayralarga bog'lanadi, shuning uchun u ma'lum to'qimalarni tanlaydi: poliovirus orqa miya motoneyronlarini, gepatit viruslari jigarni, qizamiq va gripp nafas yo'llarini, OIV CD4 hujayralarni. Bu xususiyat tropizm deyiladi. [1, 2]",
+    "Tropizm retseptorlar, hujayra transkripsiya omillari va proteazalar mavjudligiga bog'liq. Virus bir nechta a'zoni zararlasa, ko'p a'zoli infeksiya kuzatiladi, masalan qizamiq va sitomegalovirus. Nishon a'zo zararlanishi klinik ko'rinishni belgilaydi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Hujayra shikastlanishi",
+   "content": [
+    "Virus hujayrani turli yo'l bilan shikastlaydi: hujayra sintezini to'xtatish, sitoplazmatik o'zgarishlar, membranani buzish, apoptoz va nekroz, sinsitiy hosil bo'lishi. Sitopatik ta'sir kultura hujayralarida ham ko'rinadi. [1, 2]",
+    "Ba'zi viruslar hujayrani o'ldirmaydi, balki uning vazifasini buzadi yoki uni transformatsiyalaydi. Qo'shilma tanachalar hujayra yadrosi yoki sitoplazmasida paydo bo'ladi: quturishda Negri tanachalari, gerpesda Kauderi tanachalari. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun javob",
+   "content": [
+    "Tug'ma immunitet, ya'ni interferon, tabiiy killerlar va makrofaglar, birinchi bo'lib ishga tushadi. Adaptiv javob bir necha kundan keyin rivojlanadi: neytrallovchi antitelolar virusni qondan olib tashlaydi, sitotoksik T-limfotsitlar zararlangan hujayralarni yo'q qiladi. [2, 4]",
+    "Immun javob tuzalishga olib keladi, lekin ba'zan kasallikka ham hissa qo'shadi: immunopatologiya. Gepatit B da jigar shikastlanishi asosan immun hujayralar tomonidan bo'ladi. Sitokin to'foni og'ir gripp va COVID-19 da kuzatiladi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Immundan qochish",
+   "content": [
+    "Viruslar immun tizimdan qochish usullarini rivojlantirgan: antigen o'zgaruvchanligi, MHC molekulalari ifodasini kamaytirish, interferon yo'lini to'sish, immun hujayralarni zararlash, latentlik. Bu persistensiya va qayta infeksiyaga olib keladi. [4, 5]",
+    "Hujayradan hujayraga to'g'ridan-to'g'ri o'tish, ya'ni sinsitiy orqali yoki sinaps orqali, virusni antitelodan yashiradi. Bunday mexanizm qizamiq, gerpes va OIV uchun xos. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Infeksiya bosqichlari: inkubatsiya",
+   "content": [
+    "Birinchi bosqich inkubatsiya, ya'ni yashirin davr, virus kirishidan birinchi belgilar paydo bo'lishigacha. Bu davrda virus ko'payadi, lekin klinik belgilar yo'q. Davomiyligi virusga bog'liq: gripp 1–3 kun, qizamiq 8–14 kun, gepatit B bir necha oy, quturish haftalar va oylar. [1, 2]",
+    "Inkubatsiya davrining oxirida virus ajralishi boshlanishi mumkin, shu sababli bemor hali kasallik belgisi bo'lmasa ham yuqumli bo'lishi mumkin. Bu qizamiq, suvchechak va gepatit A da muhim epidemiologik xususiyat. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Prodromal va avj davri",
+   "content": [
+    "Prodromal davrda noaniq belgilar paydo bo'ladi: holsizlik, bosh og'rig'i, isitma. Keyin kasallikning asosiy belgilari, ya'ni avj davri, rivojlanadi: xarakterli toshma, sariqlik, falaj, zotiljam. Virus miqdori shu vaqtda eng yuqori. [1, 2]",
+    "Avj davri kunlardan haftalargacha davom etadi. Shu davrda laborator tashxis eng samarali: virus yoki uning antigeni namunada ko'p, antitelolar ko'tarila boshlaydi. Davolash shu davrda boshlanishi samarali. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Tuzalish davri",
+   "content": [
+    "Immun javob virusni yo'qotgach, tuzalish boshlanadi: harorat tushadi, belgilar kamayadi, hujayralar tiklanadi. Neytrallovchi antitelolar yuqori darajaga yetadi va ko'p infeksiyada uzoq saqlanadi. Ayrim kasalliklarda (qizamiq, gripp) tuzalgandan keyin immun tanqisligi davom etishi mumkin. [1, 2]",
+    "Tuzalish davrida virus ajralishi to'xtaydi yoki davom etishi mumkin: poliomielit va gepatit A da najas bilan haftalar davomida ajraladi. Reabilitatsiya va asoratlar nazorati zarur. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Tugash variantlari",
+   "content": [
+    "Infeksiya turlicha tugashi mumkin: to'liq tuzalish va immunitet, o'lim, surunkali shaklga o'tish, tashuvchilik, latent holat, yoki qoldiq o'zgarishlar. Natija virus turi, kasallik og'irligi, xo'jayin holati va davolash bilan belgilanadi. [1, 2]",
+    "Surunkali shaklga o'tish ayniqsa gepatit B, C va OIV da ahamiyatli. Qayta faollashish latent infeksiyalarda, ya'ni gerpesviruslar, immunitet pasayganda kuzatiladi. Ayrim virusli infeksiyalar o'smalarga olib keladi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Asoratlar",
+   "content": [
+    "Virusli infeksiya asoratlari ikkilamchi bakterial infeksiya (gripp, qizamiqdan keyin zotiljam), ensefalit va meningit, miokardit, o'tkir buyrak va jigar yetishmovchiligi, autoimmun jarayonlar (Gilen-Barre sindromi) hamda homilaning rivojlanish nuqsonlari (qizilcha, sitomegalovirus, Zika). [1, 11]",
+    "Asoratlar xavfi bolalar, keksalar, homilador ayollar va immuniteti susaygan odamlarda yuqori. Erta tashxis, to'g'ri davolash va emlash asoratlar xavfini kamaytiradi. [9, 12]"
+   ]
+  },
+  {
+   "heading": "Tashxis bosqichlarga bog'liqligi",
+   "content": [
+    "Tashxis usuli bosqichga qarab tanlanadi: yashirin va prodromal davrda virus RNK/DNK yoki antigen aniqlanadi, avj davrida virus, antigen va IgM, tuzalish davrida IgG ko'tarilishi juftlangan zardoblarda. Namunani erta olish muhim. [1, 8]",
+    "Namuna turi patogenezga mos: nafas yo'llari infeksiyasida burun-halqum surtmasi, ichak infeksiyasida najas, qon orqali yuqadigan infeksiyada zardob yoki plazma, neyroinfeksiyada orqa miya suyuqligi. Bu patogenez bilimlari laborator ishda amaliy ahamiyatga ega. [8, 13]"
+   ]
+  },
+  {
+   "heading": "Davolash va nazorat yondashuvi",
+   "content": [
+    "Davolash patogenezdagi bosqichga yo'naltiriladi: erta bosqichda antiviral dori virus ko'payishini to'xtatadi, keyingi bosqichda simptomatik davolash va asoratlarni oldini olish. Interferon va immunomodulyatorlar ba'zi hollarda qo'llanadi. [1, 12]",
+    "Profilaktika emlash, kontaktni cheklash, gigiyena va epidemiologik nazorat bilan bajariladi. Patogenezni bilish vaksina nishonlarini tanlashga yordam beradi: neytrallovchi antitelolar yoki T-hujayra javobini rag'batlantirish. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusli infeksiya patogenezi kirish, mahalliy ko'payish, viremiya, nishon a'zo zararlanishi, immun javob va tugash bosqichlaridan iborat. Klinik davrlar inkubatsiya, prodrom, avj va tuzalish bo'lib, ularni bilish tashxis namunasi va davolash vaqtini to'g'ri tanlashga imkon beradi. [1, 2, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}

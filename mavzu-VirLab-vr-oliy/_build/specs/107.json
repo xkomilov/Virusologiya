@@ -1,0 +1,135 @@
+{
+ "number": 107,
+ "title": "107. Koronavirus infeksiyalarining turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Koronaviruslar Coronaviridae oilasiga mansub, qobiqli, musbat qutbli bir zanjirli RNK viruslari bo'lib, odam va hayvonlarda nafas, ichak va asab tizimi kasalliklarini chaqiradi. Odamni zararlaydigan yetti tur ma'lum: to'rtta mavsumiy, yengil kechadigan va uchta og'ir kasallik chaqiradigan. [1, 2]",
+    "Ushbu mavzuda koronavirus tasnifi, mavsumiy turlar, SARS-CoV, MERS-CoV, SARS-CoV-2, hayvon koronaviruslari, kelib chiqishi, klinik ko'rinish, tashxis, davolash, profilaktika va epidemiologik ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnif",
+   "content": [
+    "Koronaviruslar Orthocoronavirinae kenja oilasida to'rt avlodga bo'linadi: alfa-, beta-, gamma- va delta koronavirus. Odam koronaviruslari alfa va beta avlodlarga tegishli. Betakoronaviruslar bir necha kenja avlodga bo'linadi: Sarbecovirus, Merbecovirus, Embecovirus. [1, 3]",
+    "Tasnif genom ketma-ketligidagi o'xshashlik va filogenetik munosabatga asoslanadi. Koronaviruslar genomi virus RNK lari ichida eng kattalaridan, taxminan 26–32 ming nukleotid. Ularning ko'pchiligi hayvonlarda aylanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mavsumiy odam koronaviruslari",
+   "content": [
+    "Mavsumiy turlar: HCoV-229E va HCoV-NL63 (alfakoronaviruslar), HCoV-OC43 va HCoV-HKU1 (betakoronaviruslar). Ular yuqori nafas yo'llarining yengil infeksiyasini, ya'ni shamollash, chaqiradi va qishda tarqaladi. Katta yoshdagilarda ko'pincha yengil, bolalarda ham keng tarqalgan. [2, 3]",
+    "Ba'zida ular pastki nafas yo'llari infeksiyasini va ichak belgilarini chaqiradi, ayniqsa immuniteti susaygan va keksalarda. Odam koronaviruslari shamollash kasalliklarining 10–30 foizini tashkil qilishi mumkin. Immunitet qisqa muddatli, qayta kasallanish ko'p. [3, 4]"
+   ]
+  },
+  {
+   "heading": "SARS-CoV",
+   "content": [
+    "SARS-CoV 2002–2003 yillarda Xitoyda paydo bo'lgan og'ir o'tkir respirator sindrom virusi. Ko'rshapalaklar rezervuar, oraliq xo'jayin palma mushugi bo'lishi mumkin. Kasallik zotiljam, nafas yetishmovchiligi bilan o'tgan, letalligi taxminan 10 foiz. [2, 5]",
+    "Epidemiya bir necha mamlakatga tarqaldi va izolyatsiya, kontaktlarni kuzatish bilan to'xtatildi. 2004-yildan keyin yangi holatlar qayd etilmagan. Virus ACE2 retseptoriga bog'lanadi. Bu birinchi XXI asr koronavirus epidemiyasi edi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "MERS-CoV",
+   "content": [
+    "MERS-CoV, ya'ni Yaqin Sharq respirator sindromi virusi, 2012-yilda Saudiya Arabistonida aniqlangan, merbekovirus kenja avlodiga mansub. Tuyalar rezervuar, ko'rshapalaklar kelib chiqish manbasi bo'lishi mumkin. Retseptor DPP4. Letalligi taxminan 35 foiz. [2, 5]",
+    "Odamga tuya bilan aloqa orqali o'tadi, odamdan odamga asosan sog'liqni saqlash muassasalarida va oilada tarqaladi. Kasallik zotiljam, buyrak yetishmovchiligi bilan kechadi. Ayniqsa katta yoshdagilar va surunkali kasalliklari borlar xavf ostida. [2, 5]"
+   ]
+  },
+  {
+   "heading": "SARS-CoV-2",
+   "content": [
+    "SARS-CoV-2 2019-yil oxirida Xitoyning Uxan shahrida aniqlangan, sarbekovirus kenja avlodiga mansub, COVID-19 chaqiradi. Virus tez tarqalib, 2020-yilda pandemiyaga aylandi. Kelib chiqishi ko'rshapalaklar bilan bog'liq deb taxmin qilinadi, oraliq xo'jayin va yo'l aniq emas. [1, 2]",
+    "Kasallik belgisizdan og'ir zotiljam va o'limgacha o'zgaradi. Yuqumlilik yuqori, havo-tomchi yo'li asosiy. Virus ACE2 retseptoriga bog'lanadi. Ko'p variantlar paydo bo'lgan va vaksinalar, dorilar yaratilgan. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Hayvon koronaviruslari",
+   "content": [
+    "Hayvon koronaviruslari ham kasallik chaqiradi: cho'chqalarning yuqumli gastroenteriti, cho'chqa epidemik diareyasi, qoramolning koronavirus enteriti, itlarning va mushuklarning koronavirusi, parrandalarning yuqumli bronxiti, sichqonlar gepatit virusi. Ular chorvachilikka zarar keltiradi. [3, 7]",
+    "Bu viruslar o'zgaruvchan, rekombinatsiyaga moyil va turlararo o'tishi mumkin. Shu sababli hayvonlar koronaviruslarini kuzatish yangi odam patogenlarini oldindan aniqlashga yordam beradi. Bitta salomatlik yondashuvi qo'llanadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Kelib chiqishi va evolyutsiyasi",
+   "content": [
+    "Koronaviruslarning ko'pchiligi ko'rshapalaklarda paydo bo'lgan va ularda yuzlab turi aniqlangan. Ularning odamga o'tishi oraliq hayvonlar orqali sodir bo'lgan: SARS-CoV uchun palma mushuki, MERS-CoV uchun tuya. Mavsumiy turlar ham hayvon kelib chiqishiga ega. [2, 4]",
+    "Rekombinatsiya va mutatsiya koronaviruslar evolyutsiyasining asosiy mexanizmlari. Genomning katta o'lchami va nsp14 tuzatish fermenti mutatsiya tezligini cheklaydi, lekin rekombinatsiya yangi variantlar hosil qiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Klinik ko'rinish",
+   "content": [
+    "Mavsumiy turlar burun oqishi, tomoq og'rig'i, yo'tal, yengil isitma bilan. SARS, MERS va COVID-19 isitma, quruq yo'tal, nafas qisilishi, mushak og'rig'i, ayrim hollarda ich ketishi, hid va ta'm yo'qolishi (COVID-19) bilan boshlanadi. Og'ir shaklda nafas yetishmovchiligi rivojlanadi. [2, 3]",
+    "COVID-19 ko'p a'zoli zararlanishga, ya'ni tomir, yurak, buyrak, nerv tizimi, olib kelishi mumkin. Bolalarda ko'p tizimli yallig'lanish sindromi uchrashi mumkin. Uzoq vaqt davom etadigan belgilar, ya'ni uzoq COVID, ham tavsif etilgan. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Tashxis nafas yo'llari namunalarida virus RNK ni teskari transkripsiya polimeraza zanjir reaksiyasi bilan aniqlashga asoslanadi. Antigen testlari tezkor va qulay. Serologiya o'tgan infeksiya va emlash natijasida immunitetni ko'rsatadi. [2, 9]",
+    "Mavsumiy koronaviruslar ko'p nafas viruslarini aniqlovchi panellar bilan tekshiriladi. MERS va SARS-CoV-2 uchun maxsus RNK testlari. Sekvenirlash variantlarni va filogenetik munosabatni aniqlaydi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "Mavsumiy infeksiyalar simptomatik davolanadi. COVID-19 da antiviral dorilar (nirmatrelvir/ritonavir, remdesivir, molnupiravir), kortikosteroidlar og'ir holatda, monoklonal antitelolar ayrim variantlarga qarshi qo'llanadi. Kislorod terapiyasi va intensiv parvarish zarur bo'lishi mumkin. [2, 11]",
+    "MERS uchun maxsus tasdiqlangan davo yo'q, qo'llab-quvvatlovchi parvarish asosiy. SARS uchun ham maxsus dori isbotlanmagan. Dorilar va klinik protokollar yangilanib turadi, shifokor amaldagi ko'rsatmalar bo'yicha tanlaydi. [5, 11]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Profilaktika COVID-19 da emlash (mRNK, vektorli, oqsil vaksinalar), niqob, qo'l gigienasi, masofa saqlash, shamollatish, izolyatsiya va kontaktlarni kuzatishdan iborat. MERS uchun tuya bilan aloqa cheklanadi, kasalxonada infeksiya nazorati kuchaytiriladi. [2, 6]",
+    "Mavsumiy koronaviruslarga qarshi vaksina yo'q. Umumiy gigiena choralari tarqalishni kamaytiradi. Epidemik koronaviruslar bo'yicha kuzatuv va tayyorgarlik xalqaro hamkorlik bilan olib boriladi. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Immunitet",
+   "content": [
+    "Koronavirus infeksiyasidan keyin neytrallovchi antitelolar va T-hujayra javobi paydo bo'ladi. Mavsumiy koronaviruslarga immunitet qisqa, shu sababli qayta infeksiya uchraydi. SARS-CoV-2 ga immunitet vaqt o'tishi bilan kamayadi va variantlarga qarshi qisman. [2, 12]",
+    "Aloqador koronaviruslarga o'zaro immunitet qisman bo'lishi mumkin. Emlash va kasallik birgalikda gibrid immunitet hosil qilib, himoyani kuchaytiradi. Yangi vaksinalar variantlarga moslashtiriladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik ahamiyati",
+   "content": [
+    "Koronaviruslar uch marta XXI asrda keng epidemiya yoki pandemiya chaqirgan: SARS, MERS va COVID-19. Ular hayvondan odamga o'tish xavfini ko'rsatdi. Pandemiyaga tayyorgarlik laboratoriya kuzatuvi, tez tashxis va emlash platformalariga tayanadi. [2, 10]",
+    "Mavsumiy koronaviruslar ham iqtisodiy va tibbiy yuk. Kasallik tashxisi va kuzatuvi nafas viruslari sentinel tizimi orqali olib boriladi. Bu tizim yangi turlarni ham erta aniqlashga yordam beradi. [2, 13]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Mavsumiy koronaviruslar bilan ishlash ikkinchi xavfsizlik darajasida. SARS-CoV-2 klinik namunalari ham ikkinchi darajada, virusni ko'paytirish uchinchi darajada. SARS-CoV va MERS-CoV ko'paytirish uchinchi daraja talab qiladi. [14, 15]",
+    "Biologik xavfsizlik shkafi, himoya vositalari va xodimlar tayyorgarligi zarur. Aerozol hosil qilish protseduralari ehtiyotkorlik talab qiladi. Chiqindi inaktivatsiya qilinadi. [14, 16]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Odam koronaviruslari yettita: to'rtta mavsumiy (229E, NL63, OC43, HKU1), yengil shamollash chaqiradigan, hamda SARS-CoV, MERS-CoV va SARS-CoV-2, og'ir kasalliklar chaqiradigan. Ular hayvon rezervuaridan paydo bo'lgan, tashxis RNK va antigen aniqlash, profilaktika esa emlash va infeksiya nazoratiga tayanadi. [1, 2, 11]"
+   ]
+  }
+ ],
+ "references": [
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
