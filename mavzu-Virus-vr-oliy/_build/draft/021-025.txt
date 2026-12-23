@@ -1,0 +1,196 @@
+@21 Gen injeneriyasi.
+## Kirish
+Gen injeneriyasi organizmning irsiy materialini maqsadli o'zgartirish, ya'ni genlarni ajratish, kesish, tutashtirish va boshqa hujayraga kiritish usullari majmuasidir. Bu yo'nalish molekulyar biologiya yutuqlariga tayanadi va virusologiyada viruslarning tuzilishi, ko'payishi hamda kasallik chaqirish mexanizmlarini o'rganish, vaksina va davolash vositalarini yaratishda keng qo'llanadi. {Z, NAL}
+Ushbu mavzuda gen injeneriyasining asosiy fermentlari, vektorlar, rekombinant molekula hosil qilish bosqichlari, klonlash va ifodalash tizimlari, virusologiyadagi qo'llanilishi, genomni tahrirlash texnologiyalari hamda xavfsizlik va axloqiy jihatlari ketma-ket ko'rib chiqiladi. Har bir bosqichning laboratoriya tekshiruvi bilan aloqasi alohida ko'rsatiladi. {Z, DUN}
+## Asosiy fermentlar
+Restriktazalar DNKni aniq nukleotid ketma-ketligida kesadigan fermentlardir. Ko'pchiligi qisqa palindrom joyni taniydi va uchlari yopishqoq yoki to'g'ri bo'ladigan bo'laklar hosil qiladi. Bunday uchlar boshqa DNK bo'lagi bilan oson birikadi, shuning uchun restriktazalar gen muhandisligining asosiy vositasi hisoblanadi. {Z, SAN}
+DNK ligaza kesilgan bo'laklarni fosfodiefir bog'i orqali tutashtiradi, polimerazalar esa DNKni sintezlaydi yoki tugallaydi. Teskari transkriptaza RNK asosida komplementar DNK hosil qiladi. Bu fermentlar birgalikda genni ajratib olish, o'zgartirish va yangi molekula ichiga joylashtirish imkonini beradi. {Z, M}
+## Vektorlar
+Vektor deb begona genni hujayraga yetkazib, unda saqlash va ko'paytirishni ta'minlaydigan molekulaga aytiladi. Eng oddiy vektor plazmida bo'lib, bakteriyada mustaqil replikatsiyalanadigan halqasimon DNKdir. Unda replikatsiya boshlanish joyi, tanlov belgisi, ko'pincha antibiotikka chidamlilik geni va klonlash uchun mos qirqish joylari bo'ladi. {Z, BUL}
+Katta DNK bo'laklari uchun bakteriofag, kosmida yoki sun'iy xromosomalar, eukariot hujayralar uchun esa virus vektorlari qo'llanadi. Ular o'zgartirilgan adenovirus, adenoassotsiatsiyalangan virus yoki lentivirus asosida qurilgan bo'ladi. Tanlov genning hajmi va maqsadli hujayraga bog'liq. {BUL, NAL}
+## Rekombinant molekula hosil qilish
+Jarayon kerakli gen manbasini tanlashdan boshlanadi. Gen genomdan ajratiladi, RNKdan teskari transkripsiya bilan olinadi yoki sun'iy sintezlanadi. Keyin gen va vektor bir xil restriktaza bilan kesiladi, ligaza ularni birlashtirib rekombinant molekula hosil qiladi. {Z, DUN}
+Molekula hujayraga transformatsiya, transfeksiya, elektroporatsiya yoki virus yordamida kiritiladi. Hujayralarning faqat bir qismi rekombinant DNKni qabul qiladi, shuning uchun tanlov muhitida kerakli hujayralar ajratiladi va klonlanadi. Natijada bir xil molekulalar saqlovchi hujayra koloniyasi paydo bo'ladi. {Z}
+## Klonlash va tanlov
+Gen klonlash deb bitta rekombinant hujayradan nasl olish va shu orqali genni ko'paytirishga aytiladi. Klonlarni tanlash uchun antibiotik, rang belgisi yoki polimeraza zanjir reaksiyasi qo'llanadi. Aniqlangan klonlarning ketma-ketligi sekvenirlash yordamida tekshirilib, xato mutatsiyalari yo'qligi tasdiqlanadi. {Z, HOU}
+Bu bosqich virusologiyada ham zarur: virusning genomi yoki bir qismi klonlanib, uni o'rganish yoki diagnostik zond sifatida ishlatish mumkin. Klonlangan gen asosida virus oqsili yoki butun virus zarrachasi sintezlanadi va xavfli virus bilan ishlamasdan tadqiqot o'tkazishga imkon beradi. {Z, BUL}
+## Ifodalash tizimlari
+Klonlangan genning oqsil mahsulotini olish uchun u ifodalash vektoriga joylanadi. Bunday vektorda gen faol promotor ostida turadi. Bakteriyalar oqsilni tez va arzon ishlab chiqaradi, lekin murakkab oqsillarni to'g'ri o'zgartira olmaydi. {Z, POL}
+Achitqi, hasharot va sut emizuvchi hujayralari glikozillanishni amalga oshirib, virus oqsillarini tabiiyga yaqin holda hosil qiladi. Gepatit B vaksinasi uchun yuza antigen achitqida, papilloma virusiga qarshi vaksinada virussimon zarrachalar hasharot yoki achitqi hujayrasida olinadi. {POL, Z}
+## Virusologiyada qo'llanishi
+Gen injeneriyasi teskari genetika usulini yaratdi: virus genomining DNK nusxasi hujayraga kiritilib, undan yuqumli virus hosil qilinadi. Kerakli mutatsiya kiritilib, uning virulentlik va antigenlikka ta'siri o'rganiladi. Gripp va koronavirus tadqiqotlarida bu usul keng ishlatiladi. {Z, SAN}
+Rekombinant oqsillar diagnostik test-tizimlarida antigen sifatida ishlatiladi. Bu antitelolarni aniqlashning sezgirligi va o'ziga xosligini oshiradi, hamda xavfli virusni ko'paytirishga ehtiyojni yo'qotadi. Polimeraza zanjir reaksiyasi uchun praymerlar va zondlar ham gen ketma-ketligi asosida yaratiladi. {Z, HOU}
+## Vaksina va davolash vositalari
+Rekombinant subbirlik vaksinalar, virussimon zarrachalar, DNK va RNK vaksinalari hamda vektorli vaksinalar gen injeneriyasi mahsulotidir. Ular kasallik chaqirmaydi, antigen tarkibi aniq bo'ladi va yangi variantga tez moslashtiriladi. {POL, BUL}
+Monoklonal antitelolar, rekombinant interferonlar va sitokinlar ham gen muhandisligi bilan olinadi. Gen terapiyasi preparatlari, jumladan adenoassotsiatsiyalangan virus va lentivirus vektorlari, nasliy kasalliklarni davolashda klinik qo'llanishga kirib kelgan. {DUN, NAL}
+## Genomni tahrirlash
+CRISPR-Cas tizimi genomning kerakli joyida aniq uzilish hosil qilib, genni o'chirish yoki o'zgartirishga imkon beradi. Boshqa tahrirlash vositalari, masalan sink-barmoq nukleazalar va TALEN fermentlari ham mavjud, lekin CRISPR soddaligi va arzonligi bilan ajralib turadi. {DUN, FDA}
+Virusologiyada CRISPR hujayra genlarini o'chirib, virus ko'payishi uchun zarur omillarni aniqlashda ishlatiladi. Tashxisda esa nuklein kislotani aniqlovchi sezgir sinovlar yaratishga qo'llanadi. Terapevtik maqsadda uning xavfsizligi va maqsaddan tashqari ta'siri sinchiklab tekshiriladi. {DUN, SAL}
+## Xavfsizlik va axloq
+Rekombinant organizmlar bilan ishlash biologik xavfsizlik darajasiga mos sharoitni talab qiladi. Ish xavfi gen manbasi, vektor, uzatiladigan gen va xo'jayin xususiyatiga qarab baholanadi. Atrof-muhitga chiqib ketishning oldini olish uchun yopiq tizim va chiqindilarni zararsizlantirish qo'llanadi. {Z, BUL}
+Axloqiy jihatdan eng katta masala jinsiy hujayralar va embrion genomini o'zgartirishdir. Ko'pchilik mamlakatlarda bu cheklangan yoki taqiqlangan. Somatik gen terapiyasida esa bemorning ongli roziligi, xavf va foydani baholash hamda uzoq muddatli kuzatuv talab qilinadi. {DUN, NAL}
+## Sifat nazorati
+Rekombinant mahsulotlarda genning to'g'ri ketma-ketligi sekvenirlash bilan, plazmida barqarorligi restriksion tahlil bilan, oqsil miqdori va faolligi immunoferment tahlili yoki hujayra sinovlari bilan tekshiriladi. Replikatsiyaga qodir virus yo'qligi vektor seriyasi uchun alohida sinovda tasdiqlanadi. {BUL, HOU}
+Laboratoriya jarayoni yozma tartiblar, nazorat namunalari va kuzatuvchanlik bilan boshqariladi. Kontaminatsiya xavfi yuqori bo'lgani sababli ish zonalari ajratiladi, reagentlar nazorat qilinadi. Natijalar tashqi sifat baholash bilan solishtiriladi. {LQ, ISO15}
+## Xulosa
+Gen injeneriyasi fermentlar, vektorlar va ifodalash tizimlari yordamida irsiy materialni boshqarish imkonini beradi. Virusologiyada u teskari genetika, diagnostika, vaksina va gen terapiyasi uchun asos bo'ladi. Uning xavfsiz qo'llanishi biologik xavfsizlik, sifat nazorati va axloqiy me'yorlarga rioya qilishga bog'liq. {Z, DUN, BUL}
+
+@22 Quturish. Tashxisot usuli va oldini olish.
+## Kirish
+Quturish Rhabdoviridae oilasining Lyssavirus avlodi qo'zg'atadigan, markaziy asab tizimining og'ir yuqumli kasalligidir. Klinik belgilar paydo bo'lgandan keyin o'lim deyarli doimiy bo'lgani uchun asosiy e'tibor profilaktika va erta aniqlashga qaratiladi. Quturish yer yuzining ko'p qismida uchraydi va asosiy xavf manbai it hisoblanadi. {M, Z}
+Ushbu mavzuda qo'zg'atuvchi, epidemiologiya, patogenez, klinika, laborator tashxis usullari, jarohatga birinchi yordam, quturishga qarshi emlash va immunoglobulin hamda epidemiologik nazorat choralari ko'rib chiqiladi. Tashxis bemorda va hayvonda alohida usullar bilan amalga oshiriladi. {M, Z}
+## Qo'zg'atuvchi
+Quturish virusi o'qsimon shaklda, bir uchi to'mtoq, ikkinchisi yassi bo'lib, o'lchami taxminan 75×180 nm. Genomi segmentlanmagan bir zanjirli manfiy RNKdan iborat, nukleokapsid tarkibida nukleoprotein va transkriptaza fermenti bor. Qobiq yuzasidagi glikoprotein tikansimon o'simtalar hosil qiladi. {M, Z}
+Virus sitoplazmada ko'payadi, tashqi muhitda beqaror: quyosh nuri, yuqori harorat va dezinfektantlar uni tez faolsizlantiradi. O'lgan hayvon jasadida esa bir necha oy saqlanishi mumkin. Virus bitta antigen variantga ega, shuning uchun emlash barcha ko'cha shtammlariga qarshi himoya beradi. {M, Z}
+## Epidemiologiya
+Quturish qo'zg'atuvchisi zararlangan hayvon so'lagida bo'ladi va tishlash yoki so'lak tekkanda yuqadi. Shahar turida asosiy manba kasal it va mushuk, yovvoyi turida tulki, bo'ri, shakal, ko'rshapalaklar va boshqa yirtqichlar. Odamdan odamga yuqish juda kam. {M, Z}
+Hayvondagi kasallikning belgilari paydo bo'lishidan bir necha kun oldin so'lakda virus ajraladi. Shu sababli tishlagan hayvonni 10 kun kuzatish va uning holati haqida ma'lumot olish amaliy ahamiyatga ega. Xavf tishlash joyi bosh va qo'llarga yaqin bo'lsa, ortadi. {M}
+## Patogenez
+Virus tishlash joyidagi mushak va biriktiruvchi to'qimada bir muddat ko'payadi, so'ng periferik nerv aksonlari bo'ylab markaziy asab tizimiga o'tadi. Kulrang moddada neyronlarni zararlab, degeneratsiyaga olib keladi. Keyin markazdan periferiyaga qarab nervlar orqali turli to'qimalarga, shu jumladan so'lak bezlariga tarqaladi. {M, Z}
+Neyronlarda qo'zg'atuvchining ko'payishi natijasida eozinofil kiritmalar, ya'ni Babesh-Negri tanachalari hosil bo'ladi. Ular tashxisda morfologik belgi sifatida ahamiyatga ega, ammo ularning yo'qligi quturishni inkor etmaydi. Immunitetning javobi odatda kasallikning kech bosqichida paydo bo'ladi. {M, Z}
+## Klinik kechishi
+Yashirin davr bir oydan uch oygacha, ayrim hollarda bir yilgacha cho'ziladi, jarohat boshga yaqin bo'lsa qisqaradi. Prodromal davrda tishlash joyida og'riq, qichishish, bezovtalik va isitma bo'ladi. Qo'zg'alish bosqichida gidrofobiya, aerofobiya va tutqanoq xurujlari rivojlanadi. {M, Z}
+Keyingi falaj bosqichida nafas va yurak faoliyati to'xtab, bemor vafot etadi. Falajli shakl kamroq uchraydi va sekinroq kechadi. Kasallik belgilari rivojlangandan keyin davolash imkoni juda cheklangan, shuning uchun asosiy e'tibor ekspozitsiyadan keyingi profilaktikaga qaratiladi. {M, Z}
+## Material olish
+Odamda tiriklik davrida bo'yin terisidan soch ildizi bilan biopsiya, so'lak, konyunktiva yoki shox parda surtmasi va orqa miya suyuqligi olinadi. O'lgan odam yoki hayvonda miyaning qo'y shoxi (Ammon shoxi), miyacha va bosh miya yarim sharlari ishlatiladi. Namunalar sovuq zanjirda yuqori biologik xavfsizlik qoidalariga rioya qilib yetkaziladi. {M, Z}
+Hayvon miyasi bilan ishlash faqat xavfsizlik shkafida, shaxsiy himoya vositalari bilan bajariladi. Xodimlar quturishga qarshi emlangan bo'lishi kerak. Material tashishda uch qavatli qadoq ishlatiladi, yo'llanmada hayvon turi, kuzatuv natijasi va tishlash holati ko'rsatiladi. {Z, LQ}
+## Mikroskopik va immunologik usullar
+Miya surtma-izlarida Babesh-Negri tanachalarini topish klassik morfologik usuldir. Hozirgi amaliyotda sezgirligi va tezligi yuqori bo'lgan to'g'ridan-to'g'ri immunofluoressensiya usuli asosiy hisoblanadi. U virus nukleoprotein antigenini maxsus belgilangan antitelolar bilan aniqlaydi. {M, Z}
+Immunofluoressensiya miya to'qimasi uchun yuqori ishonchli natija beradi. Tiriklik davrida soch ildizi va shox parda surtmasida ham ishlatiladi, ammo bu holatda manfiy natija kasallikni inkor etmaydi. Antigenni aniqlash immunoferment tahlili bilan ham mumkin. {M, Z}
+## Virusologik va molekulyar tashxis
+Virusni ajratish uchun miya suspenziyasi sichqon miyasiga yuqtiriladi yoki nerv hujayralari kulturasiga ekiladi. Kulturada ajratish kunlar ichida natija beradi va sichqon sinoviga muqobil bo'lib qolmoqda. Ajratilgan virus identifikatsiyasi immunofluoressensiya yoki neytrallash orqali amalga oshiriladi. {M, Z}
+Teskari transkripsiya polimeraza zanjir reaksiyasi sezgir va tez, tiriklik davrida so'lak, sochning ildizi va orqa miya suyuqligida virus RNKsini aniqlaydi. Sekvenirlash virus variantini aniqlab, hayvon manbasini belgilashga yordam beradi. Natija klinik ko'rinish bilan birga baholanadi. {HOU, M}
+## Serologik tashxis
+Zardob va orqa miya suyuqligida neytrallovchi antitelolarni aniqlash tiriklik davrida tashxisni qo'llab-quvvatlashi mumkin, lekin antitelolar klinik belgilardan keyin, kech paydo bo'ladi. Emlangan shaxsda antitelolar emlash natijasi bo'lishi mumkin. Shuning uchun serologiya ko'pincha tasdiqlovchi, hal qiluvchi emas. {M, Z}
+Emlashdan keyin immunitet darajasi neytrallash reaksiyasi yoki immunoferment tahlili bilan nazorat qilinadi. Bu tekshiruv xavfli kasbdagi shaxslar, masalan veterinar va laboratoriya xodimlari uchun muhim. Titr pasaygan bo'lsa, qo'shimcha emlash o'tkaziladi. {M, POL}
+## Jarohatga yordam
+Tishlangan yoki so'lak tekkan joy darhol sovunli suv bilan yuviladi va antiseptik bilan ishlanadi. Jarohat chuqur tikilmaydi. So'ngra maxsus immunoprofilaktika boshlanadi: quturishga qarshi vaksina va zarur hollarda quturishga qarshi immunoglobulin. {M, Z}
+Emlash sxemasi tishlash xarakteri, hayvon turi va kuzatuv natijasiga qarab belgilanadi. Hayvon 10 kunda sog'lom qolsa, kurs to'xtatilishi mumkin. Oldin emlangan shaxsda qisqartirilgan sxema qo'llanishi mumkin; aniq dozalar va muddatlar amaldagi milliy tartib bilan solishtirilishi lozim. {M, POL}
+## Vaksina va immunoglobulin
+Hozirgi vaksinalar hujayra kulturasida o'stirilgan inaktivatsiyalangan viruslardan tayyorlanadi. Ular nerv to'qimasidan olingan eski vaksinalarga nisbatan xavfsizroq, ensefalit kabi asoratlar bermaydi. Birinchi emlash 1885-yilda Paster tomonidan qutirgan it tishlagan bolaga qo'llangan. {M, Z}
+Immunoglobulin jarohat atrofiga va qisman mushak ichiga yuboriladi, vaksina antitelolarni hosil qilguncha himoya beradi. Xavfli kasb egalari, jumladan veterinar va laborantlar, oldindan emlanadi. Emlashdan keyin nojo'ya reaksiyalar qayd etilib, tekshiriladi. {M, EML}
+## Epidemiologik nazorat
+Quturishning oldini olish uchun uy hayvonlari majburiy emlanadi, daydi itlar sonini boshqarish va yovvoyi hayvonlarni og'iz orqali emlash qo'llanadi. Kasal yoki shubhali hayvon karantinga olinadi. Har bir tishlash holati qayd etilib, epidemiologik tekshiruv o'tkaziladi. {M, Z}
+Aholi o'rtasida tushuntirish ishlari tishlangandan keyin zudlik bilan tibbiyot muassasasiga murojaat qilish zarurligini ta'kidlaydi. Laboratoriya hayvon miyasini tekshirib, o'choqdagi vaziyatni baholaydi. Bu ma'lumotlar emlash qarorini tez va asosli qabul qilishga imkon beradi. {M, Z}
+## Xulosa
+Quturish tashxisi hayvon va odamdagi namunalarni immunofluoressensiya, molekulyar usul va virusni ajratish bilan tekshirishga asoslanadi, lekin asosiy himoya vaqtida boshlangan profilaktikadir. Jarohatni yuvish, emlash va zarur bo'lsa immunoglobulin kasallikni deyarli to'liq oldini oladi. {M, Z}
+
+@23 Gepadnoviruslar.
+## Kirish
+Gepadnaviruslar jigar hujayralarini tanlab zararlaydigan, qisman ikki zanjirli halqasimon DNK saqlovchi qobiqli viruslar oilasidir. Odam uchun patogen vakili gepatit B virusi bo'lib, o'tkir va surunkali gepatit, sirroz va birlamchi jigar saratoni keltirib chiqaradi. Jahon bo'yicha surunkali tashuvchilar soni juda katta. {M, ICTV}
+Ushbu mavzuda gepadnaviruslar tuzilishi, genomi, ko'payish xususiyatlari, antigenlari, epidemiologiya, patogenez, laborator tashxis markerlari, davolash va vaksinaprofilaktika ketma-ket bayon etiladi. Gepatit B tashxisi serologik markerlar va molekulyar usullar kombinatsiyasi bilan qo'yiladi. {M, Z}
+## Oila tavsifi
+Hepadnaviridae oilasi odam virusidan tashqari, o'rmon sichqoni, yer olmasi, o'rdak va boshqa hayvonlarning o'z viruslarini ham o'z ichiga oladi. Ularning barchasi tor xo'jayin doirasiga va jigarga tropizmga ega. Hayvon modellari virusning ko'payishi va davolash vositalarini o'rganishda foydali. {ICTV, M}
+Oila a'zolari genomi kichik, taxminan 3200 juft nukleotid. Genom qisman ikki zanjirli, bir zanjir to'liq, ikkinchisi qisqa. Kichik genomga qaramay, ular genlarning bir-birini qoplovchi o'qish ramkalari tufayli bir necha oqsilni kodlaydi. {M, ICTV}
+## Virion tuzilishi
+Gepatit B virusi to'liq virioni, ya'ni Deyn zarrachasi, diametri taxminan 42 nm. Tashqi qobiq yuza antigenidan iborat, ichida yadro oqsilli ikosaedral nukleokapsid, genom DNK va DNK polimeraza bor. Qonda bundan tashqari yuza antigenidan tashkil topgan shar va ipsimon qobiq zarrachalari ko'p miqdorda aylanadi. {M, ICTV}
+Bu bo'sh zarrachalar yuqumli emas, lekin immunogen bo'lib, vaksina tayyorlash va tashxis uchun ishlatiladi. Virusning qobiqli bo'lishiga qaramay, tashqi muhitda ancha barqaror va ko'p dezinfeksiya vositalari faqat yetarli konsentratsiya hamda ta'sir vaqtida samara beradi. {M, Z}
+## Antigenlar
+HBsAg yuza antigeni infeksiya borligining asosiy markeri. HBcAg yadro antigeni qonda erkin aniqlanmaydi, uning o'rniga unga antitelolar topiladi. HBeAg esa yadro oqsilining eriydigan shakli bo'lib, virus faol ko'payayotganini va yuqumlilik darajasi yuqori ekanini ko'rsatadi. {M, Z}
+HBxAg kam o'rganilgan bo'lib, jigar hujayralarining xavfli transformatsiyasida ishtirok etishi mumkin. Yuza antigenining turli determinantlari virus subtiplarini belgilaydi. Genotiplar mintaqaga qarab tarqalgan va kasallik kechishi hamda davolashga javobga ta'sir qiladi. {M, SAN}
+## Ko'payish
+Virus hepatotsit retseptoriga birikib, hujayraga kiradi. Nukleokapsid yadroga o'tib, qisman ikki zanjirli DNK kovalent yopiq halqasimon DNKga aylanadi. Bu molekula virus RNKlari uchun qolip bo'lib xizmat qiladi va yadroda uzoq muddat saqlanadi. {Z, ICTV}
+Pregenom RNK sitoplazmada kapsidga o'raladi va teskari transkriptaza yordamida DNKga ko'chiriladi. Hosil bo'lgan nukleokapsid yuza oqsili bilan qoplanadi va hujayradan chiqadi yoki yadroga qaytib, kovalent yopiq DNK zaxirasini to'ldiradi. Shu sababli gepadnaviruslar retrovirusga o'xshash teskari transkripsiya yo'lini ishlatadi. {Z, M}
+## Epidemiologiya
+Manba o'tkir yoki surunkali kasal va virus tashuvchi odam. Virus qon va tana suyuqliklari orqali yuqadi: parenteral muolajalar, jinsiy aloqa va onadan bolaga tug'ruq vaqtida. Tibbiy muassasalarda xavfsiz injeksiya va asboblarni sterilizatsiya qilish qoidalari buzilsa, infeksiya tarqaladi. {M, Z}
+Virus tashqi muhitda barqaror, shuning uchun jarohatlangan teri yoki shilliq qavat orqali kontakt xavfi mavjud. Bolalikda zararlanganlarda surunkali shaklga o'tish ehtimoli kattalarga nisbatan ancha yuqori. Xavfli guruhlarga tibbiyot xodimlari, giyohvandlar va gemodializdagi bemorlar kiradi. {M, Z}
+## Patogenez va klinika
+Virus qon orqali jigarga o'tib, gepatotsitlarda ko'payadi. Hujayra shikastlanishi virusning to'g'ridan-to'g'ri ta'siridan ko'ra immun javob tufayli rivojlanadi: T-limfotsitlar hujayra yuzasidagi virus antigenini taniydi. Bu klinik belgilar va antitelolarning paydo bo'lishi bog'liqligini tushuntiradi. {M}
+Yashirin davr 40 dan 180 kungacha. O'tkir gepatit sariqlik, holsizlik, tana haroratining ko'tarilishi va jigar fermentlari oshishi bilan kechadi. Surunkali yallig'lanish jigar sirrozi va gepatotsellyulyar karsinomaga olib kelishi mumkin. {M, Z}
+## Serologik markerlar
+O'tkir infeksiyada avval HBsAg, HBeAg va yadro antigeniga IgM antitelolar paydo bo'ladi. Tuzalishda HBsAg yo'qoladi, unga antitelolar va yadro antigeniga IgG paydo bo'ladi. Vaksinadan keyin faqat yuza antigeniga antitelolar aniqlanadi. {M, Z}
+HBsAg ning olti oydan ortiq saqlanishi surunkali infeksiyani bildiradi. HBeAg musbat bo'lishi ko'payishning faolligini, HBeAg dan anti-HBe ga o'tish esa odatda virus faolligining pasayishini ko'rsatadi. Natijalar jigar fermentlari va virus yuklamasi bilan birga talqin qilinadi. {M, DCL}
+## Molekulyar tashxis
+Qonda virus DNKsini polimeraza zanjir reaksiyasi bilan miqdoriy aniqlash faol ko'payish, davolash zarurati va samaradorligini baholash uchun asosiy ko'rsatkich. O'tkir kasallikning dastlabki haftalarida DNK aniqlanadi va ikkinchi haftada kamayadi. {M, HOU}
+Yashirin infeksiyada HBsAg manfiy bo'lib, DNK past miqdorda topiladi. Sekvenirlash genotipni va dori chidamliligi mutatsiyalarini aniqlaydi. Donor qonini tekshirishda yuqori sezgir usullar qo'llanishi deraza davrini qisqartiradi. {HOU, DCL}
+## Davolash
+Surunkali gepatit B da nukleozid va nukleotid analoglari, masalan entekavir va tenofovir, virus polimerazasini to'xtatadi. Peginterferon immun javobni kuchaytirish uchun ishlatiladi. Davolashga ko'rsatma jigar fermentlari, virus yuklamasi va jigar fibrozi bilan belgilanadi. {DCL, M}
+Preparatlar kovalent yopiq halqasimon DNKni yo'qotmaydi, shuning uchun davolash ko'pincha uzoq muddatli. Davolashni to'xtatish qayta faollashishga olib kelishi mumkin, shu bois bemor muntazam laborator nazoratda bo'ladi. Chidamlilik kam, lekin kuzatiladi. {DCL}
+## Vaksinaprofilaktika
+Rekombinant vaksina yuza antigeni asosida tayyorlanadi va bolalar emlash taqvimiga kiritilgan. Uch dozali sxema yuqori himoya beradi. Yangi tug'ilgan chaqaloqlarni emlash onadan bolaga yuqishni sezilarli kamaytiradi. {POL, EML}
+HBsAg musbat onadan tug'ilgan chaqaloqqa vaksinadan tashqari maxsus immunoglobulin yuboriladi. Tibbiyot xodimlari va xavfli guruhlar emlanadi, emlashdan keyin antitelo darajasi tekshiriladi. Qon tayyorlash va tibbiy asboblar nazorati ham muhim. {POL, M}
+## Xulosa
+Gepadnaviruslar teskari transkripsiya orqali ko'payadigan jigarga tropik DNKli viruslardir. Gepatit B tashxisi HBsAg, antitelolar va DNK ni birga baholashga asoslanadi. Davolash virus ko'payishini bostiradi, emlash esa kasallik va uning asoratlaridan eng samarali himoya beradi. {M, DCL, POL}
+
+@24 Viruslarni organizmning himoya omillari ta'siridan uzoqlashtiradigan mexanizmlar.
+## Kirish
+Viruslar organizmning tug'ma va orttirilgan himoyasidan qochish yoki uni bostirish uchun ko'plab mexanizmlarni ishlab chiqqan. Bu moslashuvlar infeksiyaning surunkali kechishi, latentlik va qayta faollashish, vaksina samaradorligining pasayishi bilan bog'liq. Ularni bilish davolash va profilaktikani rejalashtirishda zarur. {Z, SCH}
+Ushbu mavzuda virusning interferon tizimidan, komplement va antitelolardan, T-limfotsitlar va tabiiy killerlardan qochishi, antigen o'zgaruvchanligi, latentlik, immun hujayralarni zararlash va apoptozni boshqarish mexanizmlari ko'rib chiqiladi. {Z, SAN}
+## Interferon javobini bostirish
+Hujayra virus nuklein kislotasini taniganda interferon sintezi boshlanadi. Ko'p viruslar bu signal yo'lini turli darajada to'xtatadi: tanuvchi oqsillarni parchalaydi, transkripsiya omillarini faolsizlantiradi yoki interferon retseptori orqali signal uzatishni bloklaydi. {SCH, Z}
+Boshqa viruslar interferon bilan rag'batlangan genlar mahsulotini inaktivlaydi yoki virus RNKsini yashiradi. Natijada hujayra antiviral holatga o'ta olmaydi. Interferon sezgirligi viruslar orasida katta farq qiladi va u kasallik og'irligi bilan bog'liq. {SCH, PIR}
+## Antigen o'zgaruvchanligi
+Antitelo va T-limfotsit tanuvchi epitoplarni o'zgartirish eng keng tarqalgan qochish usuli. Gripp virusida antigen dreyfi va shifti, OIV da teskari transkriptaza xatolari tufayli ko'p variantlar paydo bo'ladi. Natijada oldingi immunitet yangi variantga samarasiz bo'ladi. {SAN, Z}
+Bu hodisa vaksinalarni muntazam yangilash yoki konservativ epitoplarga yo'naltirishni talab qiladi. Virus oqsilining muhim funksional joylari o'zgarishga chidamli bo'lgani uchun ular universal vaksina uchun istiqbolli nishon hisoblanadi. {POL, SAN}
+## Latentlik va persistensiya
+Gerpesviruslar nerv tugunlari va limfotsitlarda genomi ifodalanmaydigan latent holatda saqlanadi, immun tizim uni ko'rmaydi. Immunitet susayganda, stress yoki jarohat bo'lganda virus qayta faollashadi. Gepatit B virusi yadroda kovalent yopiq DNK holida saqlanadi. {M, Z}
+Retroviruslar genomi hujayra xromosomasiga qo'shiladi. Provirus ifodalanmasa, antiviral dori va immun tizimga ko'rinmaydi. Shu sababli OIV infeksiyasi to'liq tuzalmaydi, davolash esa umrbod davom etadi. {M, DCL}
+## Antitelolardan qochish
+Virus yuza oqsilini glikanlar bilan qoplab, antitelo uchun epitoplarni yashiradi. Ayrim viruslar hujayradan hujayraga to'g'ridan-to'g'ri o'tib, antitelo ta'siri ostida bo'lgan qon plazmasiga chiqmaydi. Antitelo ta'sirida virus kompleksi hujayralarga kirishi mumkin, bu denge isitmasida kasallik og'irlashuviga olib keladi. {Z, M}
+Ba'zi viruslar Fc retseptorlariga o'xshash oqsillar sintezlab, antitelolarni bog'laydi. Ko'p viruslar neytrallovchi epitoplarni juda o'zgaruvchan, funksional joylardan tashqarida joylashtiradi. Bu antitelo javobining samarasini kamaytiradi. {Z, M}
+## Komplement tizimidan himoya
+Viruslar komplement faollashishini boshqaruvchi hujayra oqsillarini o'z qobig'iga kiritadi yoki o'zlari shunga o'xshash oqsillar sintezlaydi. Poksviruslar va gerpesviruslar komplement kaskadini to'xtatuvchi oqsillar hosil qiladi. Natijada virus komplement vositasidagi lizisdan himoyalanadi. {Z, M}
+Bu mexanizm virusning qonda ko'proq saqlanishini va antitelo bilan birga ta'sir ko'rsatishini kamaytiradi. Zararlangan hujayra yuzasida ham shunday oqsillar bo'lsa, hujayra immun lizisdan qutuladi. {Z}
+## T-limfotsitlardan qochish
+Sitotoksik T-limfotsitlar virus peptidlarini bosh gistomoslik kompleksining birinchi sinfi bilan taniydi. Ko'p viruslar, masalan sitomegalovirus, gerpes va OIV, bu molekulalarning ifodalanishini kamaytiradi yoki ularni hujayra ichida ushlab turadi. Shu tufayli zararlangan hujayra T-limfotsitga ko'rinmaydi. {Z, M}
+Bunga javoban tabiiy killerlar faollashadi, chunki ular bu molekulasi kam hujayralarni taniydi. Ayrim viruslar tabiiy killerlarni ham aldaydi: ularni inhibitor retseptorlari uchun ligand sintezlaydi. Natijada immun javob samarasiz bo'lib qoladi. {Z, SCH}
+## Immun hujayralarni zararlash
+OIV T-xelper hujayralarni zararlab, immun javobning markaziy bo'g'inini yo'q qiladi. Epshteyn-Barr virusi B-limfotsitlarni, sitomegalovirus esa monotsit va makrofaglarni zararlab, ularning funksiyasini buzadi. Qizamiq virusi vaqtinchalik immunosupressiyaga olib keladi. {M, Z}
+Immunosupressiya ikkilamchi infeksiyalar xavfini oshiradi. Masalan, qizamiq tufayli kasallangan bolalarda bakterial zotiljam ko'proq uchraydi. Immun hujayralarda ko'payadigan viruslar o'z navbatida organizmda uzoq saqlanadi. {M, Z}
+## Apoptozni boshqarish
+Hujayra virus ko'payishini to'xtatish uchun apoptoz yo'li bilan o'z-o'zini yo'q qilishi mumkin. Ko'p viruslar bu jarayonni bostiruvchi oqsillar sintezlaydi: adenoviruslar, gerpesviruslar va poksviruslar apoptozga qarshi oqsillar hosil qiladi. Shunda hujayra virus nasli yetilguncha yashaydi. {M, Z}
+Boshqa viruslar jarayonning oxirida hujayra o'limini faollashtirib, tarqalishni osonlashtiradi. Apoptozni boshqarish onkogen viruslarda hujayra o'smasiga aylanishida ham muhim. {M, Z}
+## Anatomik va boshqa to'siqlardan foydalanish
+Viruslar immun tizimga kam tushadigan joylarda, masalan nerv to'qimasi, ko'z va moyaklarda saqlanishi mumkin. Quturish virusi nerv aksonlari bo'ylab harakatlanib, immun hujayralardan yashirinadi. Bu hodisa immun imtiyozli joylar deb nomlanadi. {M, Z}
+Hujayralararo ko'prik orqali tarqalish antitelo ta'sirini chetlab o'tadi. Shuningdek, virus zarrachalarining ekzosomalar ichida tarqalishi ham mumkin. Laboratoriyada qochish mexanizmlari hujayra kulturasi va hayvon modelida o'rganiladi. {Z, SAN}
+## Amaliy ahamiyati
+Qochish mexanizmlarini bilish vaksina tarkibi, davolash va tashxis taktikasini belgilaydi. Variantlarga qarshi vaksinalar, immunitet tekshiruv nuqtalarini boshqaruvchi preparatlar va virusga qarshi dorilar bilan kombinatsiyalangan davolash shu bilimga asoslanadi. {POL, DCL}
+Persistent infeksiyalarda laboratoriya nazorati antigen, antitelo va virus yuklamasini muntazam kuzatadi. Natijada immun javob va virus faolligi o'rtasidagi nisbat baholanadi, davolash qarori shunga tayanadi. {HOU, DCL}
+## Qo'shimcha: virus-xo'jayin muvozanati
+Qochish mexanizmlari mutlaq emas: immun tizim va virus doimiy raqobatda bo'ladi. Ko'p infeksiyalarda virus bostirilmaydi, lekin nazorat ostida saqlanadi, bu ayniqsa gerpesviruslar va gepatit B da ko'rinadi. Muvozanat immunitet pasayganda, qarilik, o'sma yoki immunosupressiv davolash fonida buziladi va kasallik qaytadi. {M, Z}
+Shu sababli transplantatsiya, onkologik davolash va OIV infeksiyasida qo'zg'atuvchilarni profilaktik monitoring qilish ishlatiladi. Davolash tanlovi bemorning immun holatini, virus yuklamasini va dori o'zaro ta'sirini baholashga tayanadi. {DCL, HOU}
+## Qochish mexanizmlarini tadqiq etish
+Virus oqsillarining immun tizimga ta'sirini o'rganish uchun mutant viruslar, hujayra kulturalari va gen o'chirilgan hayvon modellari qo'llanadi. Gen injeneriyasi bilan virus genidan qochish funksiyasi o'chirilsa, bunday virus ko'pincha susaygan bo'ladi. Bu usul attenuatsiyalangan vaksinalar yaratishga yo'l ochgan. {BUL, Z}
+Antitelo va T-limfotsit javobini baholash neytrallash reaksiyasi, immunoferment tahlili va hujayra tekshiruvlari yordamida amalga oshiriladi. Natijada qaysi epitoplar o'zgaruvchan va qaysilari barqaror ekani aniqlanadi. {POL, SAN}
+## Xulosa
+Viruslar interferon, antitelo, komplement va T-limfotsitlardan qochishning ko'p yo'llarini ishlab chiqqan: antigen o'zgaruvchanligi, latentlik, hujayralarni zararlash va apoptoz nazorati shular jumlasidandir. Bu mexanizmlar surunkali infeksiyalar va vaksina samaradorligining cheklanishini tushuntiradi. {Z, SCH, SAN}
+
+@25 Rotaviruslar. Tashxisot usuli.
+## Kirish
+Rotaviruslar yosh bolalarda og'ir o'tkir gastroenteritning asosiy sabablaridan biri. Ular Reoviridae oilasiga kiradi va ikki qavatli kapsid hamda segmentlangan ikki zanjirli RNKga ega. Kasallik qusish, suvli diareya va suvsizlanish bilan kechadi. Tashxis aniq qo'yilsa, to'g'ri davolash va nazorat chorasi tanlanadi. {M, Z}
+Ushbu mavzuda qo'zg'atuvchi, epidemiologiya, patogenez, klinika, laborator tashxis usullari, material olish va talqin qilish, differensial tashxis, davolash va emlash masalalari ketma-ket ko'rib chiqiladi. {M, Z}
+## Qo'zg'atuvchi
+Rotavirus virioni sharsimon, diametri 65–75 nm, g'ildirakni eslatadi, shu sababli nomlangan. Genomi 11 bo'lakka bo'lingan ikki zanjirli RNK, kapsid uch qavatli. Faqat to'liq, uch qavatli zarrachalar yuqumlilikka ega. Birinchi bo'lib 1973-yilda Bishop ajratgan. {M, Z}
+Rotavirusning A guruhi odamda eng ko'p kasallik chaqiradi. Tashqi kapsid oqsillari VP7 va VP4 genotiplash va neytrallovchi antitelolar uchun asosiy nishon. Genom segmentlari boshqa rotaviruslar bilan almashib, yangi shtammlar hosil qilishi mumkin. {M, SIM}
+## Epidemiologiya
+Rotavirus infeksiyasi hamma yerda uchraydi. Bir yoshgacha bolalardagi gastroenteritning katta qismini, ayniqsa bir-uch yoshli bolalarda ancha ko'p ulushini tashkil qiladi. Kattalarda kam uchraydi va yengil kechadi. Manba kasal odam, yuqish yo'li fekal-oral. {M, Z}
+Kasallanish sovuq oylarda ko'payadi. Virus tashqi muhitda barqaror, qo'l, o'yinchoq va sirtlar orqali oson tarqaladi. Bolalar bog'chalari va shifoxonalarda guruhli kasallanish va nozokomial tarqalish xos. Yuqish uchun juda kam virus yetarli. {M, Z}
+## Patogenez
+Virus ingichka ichak epiteliysida ko'payib, hujayralarni nobud qiladi va ichak vorsinkalarini qisqartiradi. Natijada oziq moddalarni so'rish buziladi, disaxaridazalar yetishmaydi va osmotik diareya rivojlanadi. Virus oqsili NSP4 enterotoksin kabi ham ta'sir qiladi. {M, Z}
+Yashirin davr bir-to'rt kun. Suv va elektrolitlar yo'qotilishi, ayniqsa kichik bolalarda, tez degidratatsiyaga olib keladi. Bu eng og'ir asoratdir va o'limga olib kelishi mumkin. {M, Z}
+## Klinik kechishi
+Kasallik qusish, isitma va suvli diareya bilan o'tkir boshlanadi. Qusish bir-ikki kundan so'ng to'xtaydi, diareya taxminan bir hafta davom etadi. Yengil shaklda belgilar qisqa, og'ir shaklda esa yosh bolalarda suvsizlanish va shok rivojlanadi. {M, Z}
+Tuzalgandan keyin qisman immunitet qoladi va qayta kasallanish yengilroq kechadi. Kasallik ikkilamchi bakterial infeksiya bilan murakkablashmaydi, ammo immun tanqisligi bor bolalarda uzoq davom etishi va virus uzoq muddat ajralishi mumkin. {M, Z}
+## Material olish
+Asosiy material axlat bo'lib, kasallikning dastlabki kunlarida olinadi, chunki virus ajralishi shu davrda maksimal. Axlat toza, dezinfektant qoldiqlarisiz idishga olinadi, sovutgichda saqlanadi va 24–48 soat ichida laboratoriyaga yetkaziladi. Uzoq saqlash uchun muzlatiladi. {M, Z}
+Rektal surtma kam ma'lumotli. Zardob juft holda serologik tekshiruv uchun olinishi mumkin, ammo amaliyotda ko'proq epidemiologik tadqiqotda ishlatiladi. Yo'llanmada bemor yoshi, kasallik kuni, emlash tarixi va epidemiologik ma'lumot ko'rsatiladi. {M, LQ}
+## Elektron mikroskopiya
+Elektron mikroskopiyada axlat suspenziyasida g'ildirak shaklidagi virionlar bevosita ko'rinadi. Bu usul bir vaqtda boshqa enterik viruslarni ham aniqlaydi. Immuno-elektron mikroskopiya antitelo bilan virionlarni yig'ib, sezgirlikni oshiradi. {M, Z}
+Usul qimmat jihoz va tajribali xodimni talab qiladi, shu sababli rutin tashxisda kam ishlatiladi. Uning ahamiyati yangi yoki kutilmagan virusni aniqlash va epidemik o'choqlarda ko'p qo'zg'atuvchini farqlashda saqlanib qolgan. {M, Z}
+## Antigenni aniqlash
+Immunoferment tahlili yoki immunoxromatografik tezkor test axlatda virus antigenini aniqlaydi. Bu eng keng qo'llanadigan skrining usuli: sodda, tez va arzon. Sezgirlik va o'ziga xoslik ishlab chiqaruvchi ko'rsatkichlariga mos kelishi uchun test sifati nazorat qilinadi. {M, LQ}
+Antigen testi kasallikning dastlabki kunlarida aniqroq. Davr o'tib, virus miqdori kamayganda manfiy natija mumkin. Emlangan bolalarda vaksina virusi qisqa muddat ajralib, soxta musbat natijani chalkashtirishi mumkin, shuning uchun emlash sanasi hisobga olinadi. {POL, LQ}
+## Molekulyar usullar
+Teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir usul bo'lib, virus RNKsini aniqlaydi va genotipni belgilaydi. Real vaqtli variant virus yuklamasini miqdoriy baholaydi. Ko'p qo'zg'atuvchili panel bir namunada rotavirus, norovirus, adenovirus va boshqa enterik viruslarni tekshiradi. {HOU, M}
+Sekvenirlash VP7 va VP4 genlari bo'yicha genotiplash va vaksina samaradorligini kuzatish uchun ishlatiladi. Polyakrilamid gel elektroforezi RNK segmentlarining xarakterli naqshini ko'rsatadi, bu epidemik o'choqda shtammlarni solishtirish uchun qadimdan qo'llanadi. {HOU, WSEQ}
+## Virusni ajratish va serologiya
+Rotavirusni hujayra kulturasida ajratish qiyin, fermentlar bilan ishlov berilgan virus va maxsus hujayralar kerak. Shu sababli bu usul tadqiqot maqsadida qo'llanadi. Tashxisda asosiy rolni antigen va molekulyar tekshiruv bajaradi. {M, Z}
+Serologiyada immunoferment tahlili, neytrallash, kompleksni bog'lash yoki immunofluoressensiya orqali antitelo aniqlanadi. Juft zardoblarda titrning oshishi yaqin zararlanishni ko'rsatadi, ammo aholida antitelolar keng tarqalgani uchun u amaliy tashxisda kam ishlatiladi. {M}
+## Differensial tashxis
+Rotavirus gastroenteritini norovirus, adenovirus, astrovirus, bakterial va protozoy ichak infeksiyalaridan farqlash kerak. Suvli diareya, qusish va qon aralashmasiz axlat virusli sababni ko'rsatadi, qonli axlat bakterial sababni. Aniq tashxis laborator tasdiqlanadi. {M, Z}
+Epidemik o'choqda bir necha qo'zg'atuvchi bir vaqtda bo'lishi mumkin, shuning uchun kengaytirilgan panel foydali. Ichak infeksiyalarining guruhli kasallanishida kimyoviy yoki toksin sababini ham inkor etish zarur. {M, HOU}
+## Davolash va emlash
+Etiotrop davo yo'q, davolash simptomatik. Asosiy chora og'iz orqali yoki vena ichiga suyuqlik va elektrolitlarni qaytarish, ya'ni degidratatsiyaning oldini olish. Antibiotiklar virusli kasallikda samarasiz. Bemor bola muntazam kuzatiladi. {M, Z}
+Tirik og'iz vaksinalari og'ir rotavirus gastroenteritidan himoya qiladi va ko'p mamlakatlarda emlash taqvimiga kiritilgan. Nozokomial tarqalishning oldini olish uchun qo'l gigiyenasi, kontakt ehtiyot choralari va sirtlarni dezinfeksiya qilish muhim. {POL, M}
+## Xulosa
+Rotavirus tashxisi axlatda antigen yoki RNK ni aniqlashga, elektron mikroskopiya va genotiplash bilan to'ldirishga asoslanadi. Natija klinik ko'rinish, yosh, emlash tarixi va epidemiologik ma'lumot bilan birga baholanadi. Davolash suyuqlik yo'qotilishini to'ldirishga, profilaktika esa emlash va gigiyenaga qaratiladi. {M, HOU, POL}
