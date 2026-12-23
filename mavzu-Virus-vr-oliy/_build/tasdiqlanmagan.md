@@ -66,3 +66,6 @@
 - 131–135: RNK viruslari tasnifi, transkripsiya/translyatsiya, oqsil tasnifi, mutatsiya tezliklari, parotit (emlash samaradorligi 88%, asoratlar ulushi) umumiy darslik ma'lumotiga tayanadi; sahifalar ochilmagan, raqamlar taxminiy.
 - 133–134: OIV oqsil funksiyalari va dori chidamliligi mutatsiyalari ro'yxati xotiraga tayanadi — qo'lda tekshirilsin.
 - 135: parotit emlash jadvali va kontaktlarga qo'shimcha doza milliy kalendar bilan solishtirilmagan.
+- 136–140: IXLT formatlari/sezgirlik, faol va passiv immunizatsiya taqqoslash, rekombinatsiya turlari, mikroRNK biogenezi va biomarker qo'llanishi umumiy darslik bilimiga tayanadi.
+- 139: SARS-CoV-2 variantlari ro'yxati (alfa…omikron avlodlari, JN.1, KP.2, KP.3, LP.8.1), ularning mutatsiyalari va yuqumlilik foizlari xotiraga tayanadi; variantlar tez almashadi — JSST joriy ro'yxati bilan solishtirilsin.
+- 140: mikroRNK bo'yicha Nobel mukofoti yili (2024) va miravirsen holati manbadan tekshirilmagan.
