@@ -1,0 +1,148 @@
+{
+ "number": 148,
+ "title": "148. Ebola virusi tomonidan chaqirilgan kasallik. Etiologiya va tashxisoti.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ebola virusi kasalligi (EVK) filoviruslar oilasiga mansub Ebola viruslari chaqiradigan og'ir, yuqori letallikli gemorragik isitma. Kasallik 1976-yilda Kongo va Sudanda birinchi marta qayd etilgan, 2014–2016 yillarda G'arbiy Afrikada katta epidemiya bo'lgan. Davolash va nazorat yuqori darajada tayyorgarlik talab qiladi. [1, 2]",
+    "Ushbu mavzuda virus etiologiyasi, turlari, rezervuari, epidemiologiyasi, yuqish yo'llari, patogenezi, klinik ko'rinishi, asoratlari, namuna olish, RT-PZR, antigen va serologiya, differensial tashxis, davolash, emlash, nazorat va biologik xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Etiologiya: virus tuzilishi",
+   "content": [
+    "Ebola viruslari Filoviridae oilasi, Orthoebolavirus avlodiga kiradi. Virion ipsimon yoki «6» shaklida, qobiqli, uzunligi 800–1000 nm (yuz mingdan ortiq nm gacha ko'p qismli), diametri taxminan 80 nm, manfiy qutbli bir zanjirli RNK (taxminan 19 ming nukleotid) saqlaydi. [1, 3]",
+    "Genom 7 gen kodlaydi: NP, VP35, VP40, GP, VP30, VP24, L. Glikoprotein (GP) hujayraga kirishni ta'minlaydi va asosiy neytrallovchi antitelolar nishoni. VP35 va VP24 interferon javobini bostiradi. NP nukleokapsid hosil qiladi, L esa RNK polimeraza. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Turlari",
+   "content": [
+    "Orthoebolavirus avlodida bir necha tur bor: Zaire ebolavirus (EBOV, eng ko'p chaqirilgan, letalligi 60–90 foiz), Sudan, Tai Forest, Bundibugyo va Reston (odam uchun patogen emas, maymunlar va cho'chqalarda). Bombali virusi ham tavsiflangan. [1, 3]",
+    "Zaire turi eng xavfli va 2014 va keyingi epidemiyalar sababchisi. Turlar genetik jihatdan farqlanadi, shu sababli vaksina va tashxis nishonlari tur-spetsifik. Tur aniqlash epidemiologik ahamiyatga ega. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Rezervuar va epidemiologiya",
+   "content": [
+    "Tabiiy rezervuar ehtimol mevaxo'r ko'rshapalaklar (Pteropodidae), lekin to'liq isbotlanmagan. Odamga infeksiya kasal yoki o'lik yovvoyi hayvonlar (maymunlar, ko'rshapalaklar, antilopalar) bilan kontakt orqali o'tadi. Keyin odamdan odamga tarqaladi. [1, 6]",
+    "Epidemiyalar Markaziy va G'arbiy Afrikada: Kongo Demokratik Respublikasi, Uganda, Gabon, Gvineya, Liberiya, Syerra-Leone. 2014–2016 yildagi epidemiya taxminan 28 ming holat va 11 mingdan ortiq o'lim bilan eng yirik bo'lgan. Keyingi chiqishlar ham qayd etilgan. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'llari",
+   "content": [
+    "Odamdan odamga yuqish bemor yoki o'lgan odamning qoni, ajratmalari (siydik, najas, qusuq, so'lak, ter, ona suti, sperma) bilan to'g'ridan-to'g'ri kontakt orqali, shikastlangan teri yoki shilliq qavat orqali. Ifloslangan buyumlar ham xavfli. [1, 8]",
+    "Dafn marosimlari (o'lik bilan kontakt) va tibbiyot xodimlari (himoya vositalarisiz) yuqori xavf. Havo-tomchi yo'li bilan keng yuqish isbotlanmagan. Virus tuzalgandan keyin spermada oylar davomida saqlanishi mumkin. Yuqumlilik belgilar paydo bo'lgandan keyin. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Patogenez",
+   "content": [
+    "Virus teri va shilliq qavatdan kirib, makrofaglar va dendrit hujayralarini zararlaydi, limfa tugunlari, jigar va taloqqa tarqaladi. Interferon javobi bostiriladi, immun tizimi buziladi, limfotsitlar apoptozga uchraydi. Sitokinlar «to'foni» rivojlanadi. [1, 10]",
+    "Endotel hujayralari zararlanishi, qon tomir o'tkazuvchanligi oshishi, koagulyatsiya buzilishi (DVS sindromi), ko'p a'zolar yetishmovchiligi va shok. Jigar va buyrak nekrozi. Qon ketish ko'pincha bemorlarning bir qismida. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Klinik ko'rinish",
+   "content": [
+    "Inkubatsiya 2–21 kun (odatda 8–10). Boshlanishi to'satdan: yuqori isitma, kuchli holsizlik, bosh, mushak va bo'g'im og'rig'i, tomoq og'rig'i. Keyin qusish, ich ketishi, qorin og'rig'i, toshma, ko'zlarning qizarishi. [1, 2]",
+    "Og'ir bosqichda qon ketishlari (milk, burun, oshqozon-ichak, ukol joylari), shok, ensefalopatiya, ko'p a'zolar yetishmovchiligi. O'lim odatda 6–16-kunlarda. Tirik qolgan bemorlarda tiklanish uzoq, ko'z (uveit), bo'g'imlar, eshitish asoratlari bo'lishi mumkin. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Letallik va asoratlar",
+   "content": [
+    "Letallik tur va yordam sifatiga bog'liq: Zaire turida o'rtacha 50 foiz atrofida (davolashsiz 60–90 foizgacha), zamonaviy yordam va maxsus dorilar bilan kamaygan. Homilador ayollarda va chaqaloqlarda o'lim yuqori. Tuzalganlarda postinfeksion sindrom. [1, 7]",
+    "Virus ko'z suyuqligi, sperma, orqa miya suyuqligi va ona sutida uzoq vaqt saqlanishi mumkin, bu qayta faollashish yoki epidemiyaning yangi o'chog'iga olib kelishi mumkin. Tuzalganlar kuzatiladi va maslahat oladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namuna olish faqat yuqori darajali himoya vositalarida, tayyorlangan xodimlar tomonidan bajariladi. Eng yaxshi namuna to'liq qon (EDTA) yoki plazma, shuningdek so'lak, siydik, qon dog'i. O'lgan odamdan teri yoki mushak ignasi bilan olinadigan biopsiya. [1, 8]",
+    "Namuna uch qavatli qadoqda, yuqumli moddalar qoidalariga muvofiq, ixtisoslashgan laboratoriyaga yuboriladi. Namuna olishda o'tkir asboblar ehtiyotkorlik bilan ishlatiladi. Ma'lumot maxfiy va epidemiologik xizmatga xabar beriladi. [8, 11]"
+   ]
+  },
+  {
+   "heading": "RT-PZR",
+   "content": [
+    "Eng asosiy tashxis usuli real vaqtli RT-PZR (NP, GP, L geni). U kasallikning ilk kunlaridan (belgilardan 3 kun o'tgach, ba'zan 1–3 kunda) virus RNK sini aniqlaydi. Tur ajratuvchi paneldar mavjud. Bir marta manfiy natija erta bosqichda kasallikni istisno qilmaydi, 48–72 soatdan keyin qayta tekshiriladi. [1, 12]",
+    "Tezkor kartridjli molekulyar testlar (masalan, GeneXpert Ebola) dalada ishlatiladi. RT-PZR natijasi tashxis, kuzatuv va izolyatsiyani tugatish qarorlari uchun. Sekvenirlash tarqalish zanjirlarini ko'rsatadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Antigen va serologiya",
+   "content": [
+    "Antigen aniqlash (VP40 va NP ga qarshi tezkor testlar) dalada va resurs cheklangan joylarda foydali, lekin sezgirligi RT-PZR dan past. Antigen musbat natija tasdiqlanishi kerak. Immunoferment tahlili antigenni ham aniqlaydi. [1, 12]",
+    "IgM va IgG antitelolar kasallikning keyingi bosqichida (kasallik 10-kundan keyin, tuzalganlarda) aniqlanadi. Serologiya tashxis uchun kamroq foydali, epidemiologik tadqiqot, tiklangan bemorlarni aniqlash va vaksina javobini baholash uchun muhim. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Virus ajratish",
+   "content": [
+    "Virus ajratish hujayra kulturasida (Vero E6) faqat to'rtinchi darajali biologik xavfsizlik laboratoriyalarida (BSL-4) mumkin. U tashxis uchun rutin emas. Elektron mikroskopiya xarakterli ipsimon zarrachalarni ko'rsatadi, lekin turni ajratmaydi. [8, 11]",
+    "BSL-4 laboratoriyalari kam, shu sababli tashxis RT-PZR ga asoslanadi. Namuna ba'zan sinovdan oldin inaktivatsiya qilinadi (lizis buferi, issiqlik), bu keyingi ishni boshqa darajada o'tkazishga imkon beradi. [8, 12]"
+   ]
+  },
+  {
+   "heading": "Differensial tashxis",
+   "content": [
+    "Ebola boshqa gemorragik isitmalar (Lassa, Marburg, Qrim-Kongo, sariq isitma, denge, Rift vodiysi), bezgak, tifo, meningokokkemiya, leptospiroz, shigelloz, sepsis, gripp va boshqa o'tkir isitmali kasalliklardan farqlanadi. Epidemiologik anamnez (endemik hudud, kontakt) hal qiluvchi. [1, 7]",
+    "Bezgak endemik hududlarda bir vaqtda bo'lishi mumkin, shu sababli bezgak tekshiriladi. Laboratoriya tasdig'i bilan tashxis aniqlanadi. Gumon qilingan holat darhol ajratiladi. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "Davolash qo'llab-quvvatlovchi: suyuqlik va elektrolitlar (og'iz yoki vena ichiga), qon bosimi va kislorod nazorati, simptomlarni davolash, ikkilamchi infeksiyalarni davolash, qon ketishda quyish. Erta va sifatli yordam o'limni kamaytiradi. [1, 13]",
+    "Zaire tur uchun monoklonal antitelolar (ansuvimab, atoltivimab-maftivimab-odesivimab) tasdiqlangan va letallikni sezilarli kamaytirgan. Remdesivir va boshqa dorilar sinovda. Davolash maxsus Ebola davolash markazlarida, shifokorlar nazoratida. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Emlash",
+   "content": [
+    "Zaire turiga qarshi rVSV-ZEBOV vaksinasi (Ervebo) halqali emlash (kontaktlar va kontaktlarning kontaktlari) strategiyasida va xavf ostidagi xodimlarda qo'llanadi, yuqori samaradorlik ko'rsatgan. Ad26.ZEBOV/MVA-BN-Filo ikki komponentli vaksinasi ham mavjud. [1, 14]",
+    "Vaksinalar faqat Zaire turiga qarshi, boshqa turlarga (Sudan, Bundibugyo) hali tasdiqlangan vaksina yo'q. Vaksina sovuq zanjir (rVSV uchun juda past harorat) talab qiladi. Emlashdan keyin ham ehtiyot choralari saqlanadi. [7, 14]"
+   ]
+  },
+  {
+   "heading": "Nazorat va profilaktika",
+   "content": [
+    "Nazorat choralari: erta aniqlash, bemorlarni ajratish, kontaktlarni 21 kun kuzatish, xavfsiz dafn, tibbiyot xodimlari uchun himoya vositalari, infeksiya nazorati, aholi bilan aloqa, yovvoyi hayvon go'shti bilan ehtiyotkorlik, sayohat nazorati. [1, 8]",
+    "Chiqish paytida tezkor laboratoriya tashxisi, kontaktlarni kuzatish va emlash epidemiyani to'xtatadi. Xalqaro hamkorlik va tayyorgarlik rejalari muhim. Tuzalganlar spermada virus mavjudligi bo'yicha kuzatiladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Ebola virusi xavf guruhi 4. Klinik namunalarni inaktivatsiyasiz ochish va ko'paytirish faqat BSL-4 da. Klinik namuna (tashxis) uchun muassasa xavfni baholab, maksimal himoya choralarida, ikkinchi-uchinchi daraja va qo'shimcha himoyada ishlaydi. [8, 11]",
+    "Shaxsiy himoya vositalari (kombinezon, ikki juft qo'lqop, respirator, himoya ko'zoynagi), maxsus kiyish va yechish tartibi, dezinfeksiya, chiqindini avtoklavlash zarur. Tasodifiy jarohat holatida darhol choralar ko'riladi. [8, 15]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ebola virusi kasalligi Filoviridae oilasining Orthoebolavirus avlodi viruslari chaqiradigan, qon va ajratmalar bilan yuqadigan og'ir gemorragik isitma. Tashxis maxsus himoya sharoitida olingan namunada RT-PZR bilan qo'yiladi, davolash qo'llab-quvvatlovchi va monoklonal antitelolar bilan, nazorat izolyatsiya, kontaktlarni kuzatish va emlashga asoslanadi. [1, 12, 13]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

@@ -74,3 +74,7 @@
 - 143: RSV vaksinalari va nirsevimab bo'yicha milliy ko'rsatmalar tekshirilmagan.
 - 144: chidamlilik mutatsiyalari ro'yxati (M184V, K103N, K65R, Q148H, H275Y, I38T) xotiraga tayanadi — Stenford HIVdb bilan solishtirilsin.
 - 145: gripp B Yamagata avlodi 2020-yildan keyin qayd etilmagani va vaksina tarkibidan chiqarilgani haqidagi ma'lumot tekshirilsin.
+- 146: mavzu sarlavhasidagi manba xatosi SSR5 → CCR5 deb tuzatildi. Delta 32 chastotasi, Berlin/London bemorlari, 2018-yilgi embrion tahriri haqidagi ma'lumotlar xotiraga tayanadi; G'arbiy Nil/kana ensefaliti bilan bog'liqlik ziddiyatli deb ko'rsatilgan.
+- 147: A260/A280 nisbatlari, ekstraksiya usullari umumiy laboratoriya amaliyotiga tayanadi; tijorat to'plamlari nomi keltirilmagan.
+- 148: Ebola epidemiyasi raqamlari (taxminan 28 ming holat, 11 ming o'lim), letallik oraliqlari, tasdiqlangan monoklonal antitelolar va vaksinalar holati xotiraga tayanadi — JSST ma'lumotlari bilan solishtirilsin.
+- 149: OIV genomi o'lchamlari (9,7 ming nukleotid, LTR 634), oqsil molekulyar massalari, ribosomali siljish ulushi (~5%) va dori nishonlari ro'yxati xotiraga tayanadi.

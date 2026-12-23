@@ -1,0 +1,143 @@
+{
+ "number": 147,
+ "title": "147. Nuklein kislotalarni ekstraksiya qilish usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nuklein kislotalarni ekstraksiya qilish, ya'ni ajratish, namunadan DNK yoki RNK ni boshqa hujayra komponentlaridan tozalab olish jarayoni. U polimeraza zanjir reaksiyasi, sekvenirlash va boshqa molekulyar tahlillarning birinchi va hal qiluvchi bosqichi. Ajratish sifati natija ishonchliligini belgilaydi. [1, 2]",
+    "Ushbu mavzuda ekstraksiyaning umumiy bosqichlari, lizis, tozalash, suyuq-suyuq usullar (fenol-xloroform, guanidin tiotsianat), cho'ktirish, kolonka, magnit zarrachalar, avtomatlashtirilgan tizimlar, namuna turlari, sifat baholash, ingibitorlar, RNK uchun ehtiyot choralari va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy bosqichlar",
+   "content": [
+    "Ekstraksiya odatda to'rt bosqichdan iborat: namunani tayyorlash, hujayra va virus qobig'ini parchalash (lizis), nuklein kislotani oqsil, lipid va boshqa moddalardan tozalash va yuvilgan nuklein kislotani eritish yoki cho'ktirish. Har bir bosqich natijaga ta'sir qiladi. [1, 3]",
+    "Usul tanlovi namuna turi, nuklein kislota turi (DNK yoki RNK), kerakli miqdor, sifat, tezlik va xarajatga bog'liq. Virologiyada klinik namunalar uchun tezkor, kontaminatsiyaga chidamli va avtomatlashtirilgan usullar afzal. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Namuna turlari",
+   "content": [
+    "Virologik tashxis namunalari: qon, zardob, plazma, burun-halqum surtmasi, balg'am, orqa miya suyuqligi, najas, siydik, to'qima biopsiyasi, quritilgan qon dog'i. Har birining tarkibi va ingibitorlari farq qiladi. Tashxis maqsadiga qarab namuna tanlanadi. [1, 2]",
+    "Namuna sifati va saqlash natijani belgilaydi: RNK beqaror, shu sababli namuna tez sovutiladi yoki stabilizatsiya muhitiga (guanidin tuzlari) solinadi. DNK barqarorroq. Qayta muzlatish va eritishdan saqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Lizis",
+   "content": [
+    "Lizis hujayra va virus qobig'ini buzadi va nuklein kislotani ajratadi. Qo'llaniladigan vositalar: detergentlar (SDS), xaotrop tuzlar (guanidin tiotsianat, guanidin gidroxlorid), fermentlar (proteinaza K, lizotsim), mexanik usullar (boncha, ultratovush) va issiqlik. [1, 3]",
+    "Xaotrop tuzlar oqsillarni denaturatsiya qiladi, RNKaza va DNKazalarni faolsizlantiradi va nuklein kislotani himoya qiladi. Proteinaza K oqsillarni parchalaydi. Qobiqli va qobiqsiz viruslar uchun lizis sharoitlari farq qilishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fenol-xloroform usuli",
+   "content": [
+    "Fenol-xloroform ekstraksiyasi klassik usul. Lizatga fenol va xloroform qo'shiladi, markazdan qochirilganda oqsillar va lipidlar organik faza va interfazaga o'tadi, nuklein kislota suvli fazada qoladi. Keyin etanol yoki izopropanol bilan cho'ktiriladi. [1, 3]",
+    "Usul yuqori toza va ko'p miqdorli nuklein kislota beradi, lekin ko'p vaqt oladi, zaharli reagentlar (fenol, xloroform) ishlatiladi, avtomatlashtirish qiyin va kontaminatsiya xavfi yuqori. Hozir tashxis laboratoriyalarida kam, tadqiqotlarda ishlatiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Guanidin tiotsianat va TRIzol usullari",
+   "content": [
+    "Guanidin tiotsianat-fenol-xloroform usuli (TRIzol va shunga o'xshash reagentlar) RNK ajratishning keng tarqalgan usuli: guanidin tiotsianat RNKazalarni faolsizlantiradi, kislotali fenol bilan RNK suvli fazaga, DNK va oqsillar organik fazaga o'tadi. [1, 3]",
+    "Usul bir namunadan RNK, DNK va oqsilni ajratishga imkon beradi, RNK uchun yuqori sifat beradi. Kamchiliklari: zaharli, ko'p bosqichli, qo'l mehnati. Namuna hajmi katta bo'lsa, qulay. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Cho'ktirish",
+   "content": [
+    "Nuklein kislotalar spirt (etanol yoki izopropanol) va tuz (natriy atsetat, ammoniy atsetat) ishtirokida cho'kadi. Markazdan qochirish cho'kmani to'playdi, 70 foizli etanol bilan yuviladi, quritiladi va suv yoki buferda eritiladi. Glikogen yoki lineer akrilamid tashuvchi sifatida past miqdorda yordam beradi. [1, 3]",
+    "Cho'ktirish nuklein kislotani konsentrlaydi va tuzlardan tozalaydi. Jarayon sovuq sharoitda samaraliroq. Cho'kmani ortiq quritish eruvchanlikni kamaytiradi. Bu usul boshqa usullarning oxirgi bosqichida ham ishlatiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Kolonkali usul",
+   "content": [
+    "Silika membranali kolonkalar xaotrop tuz sharoitida nuklein kislotani silikaga bog'laydi, ifloslantiruvchi moddalar yuviladi, nuklein kislota past tuzli bufer yoki suv bilan eritiladi. Usul tez (20–40 daqiqa), zaharli organik reagentlarsiz, tijorat to'plamlari bilan. [1, 2]",
+    "Kolonkali usul tashxis laboratoriyalarida eng keng tarqalgan. Nuklein kislota toza, PZR ga mos. Cheklovlar: to'plam narxi, ba'zi hollarda hosil kam, sentrifuga yoki vakuum kerak, kolonka tiqilishi mumkin. Virus RNK uchun maxsus to'plamlar bor. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Magnit zarrachalar usuli",
+   "content": [
+    "Paramagnit zarrachalar (silika yoki karboksil bilan qoplangan) xaotrop tuz sharoitida nuklein kislotani bog'laydi, magnit ularni ushlab turadi, yuvish va eritish amalga oshiriladi. Usul sentrifugasiz, avtomatlashtirishga qulay va yuqori o'tkazuvchanlik beradi. [1, 2]",
+    "Zamonaviy avtomatik ekstraktorlar yuzlab namunani bir vaqtda ishlaydi, kontaminatsiya xavfini kamaytiradi, takrorlanuvchanlikni oshiradi. Virus yuklamasi va ommaviy skrining (COVID-19) uchun ahamiyatli bo'lgan. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Avtomatlashtirilgan tizimlar",
+   "content": [
+    "Avtomatik tizimlar (magnit zarrachali yoki kolonkali) namuna lizisi, bog'lanish, yuvish va eritishni avtomatik bajaradi, ko'pincha PZR tayyorlash bilan birlashtiriladi. Ular qo'l xatolari, kontaminatsiya va vaqt sarfini kamaytiradi. [2, 4]",
+    "Tanlov ish hajmi va tashxis turiga bog'liq. Yopiq tizimlar (reagentlar maxsus) qulay, ochiq tizimlar moslashuvchan. Tizim validatsiyasi va profilaktik xizmat talab qilinadi. Xodimlar tayyorgarligi muhim. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Ekstraksiyasiz va tezkor usullar",
+   "content": [
+    "Ba'zi tezkor usullar ekstraksiyasiz yoki soddalashtirilgan: issiqlik bilan lizis, to'g'ridan-to'g'ri lizat bilan PZR (masalan, ba'zi SARS-CoV-2 testlari), tezkor kartridjlar. Ular vaqtni va resursni kamaytiradi, lekin ingibitorlar tufayli sezgirlik pasayishi mumkin. [2, 6]",
+    "Qo'llanishi namuna turi va tashxis maqsadiga mos bo'lishi kerak. Natija standart ekstraksiya bilan solishtirib validatsiya qilinadi. Tezkor usullar skrining va markazdan uzoq joylarda foydali. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Virus nuklein kislotasi uchun xususiyatlar",
+   "content": [
+    "Virusli nuklein kislota kam miqdorda bo'ladi, shu sababli sezgir ajratish zarur. Qobiqli viruslarda lizis oson, qobiqsiz viruslar (enteroviruslar, adenoviruslar) chidamli kapsid tufayli kuchliroq lizisni talab qilishi mumkin. RNK viruslari uchun RNKaza ehtiyoti shart. [1, 2]",
+    "Ichki nazorat (namunaga qo'shilgan RNK yoki DNK) ekstraksiya samaradorligini va ingibitorlarni kuzatadi. Tashuvchi RNK past miqdorli viruslar uchun yordam beradi. Viruslar bilan ishlashda inaktivatsiya lizis buferi bilan ham amalga oshadi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Ingibitorlar va tozalik",
+   "content": [
+    "Namunalardagi ingibitorlar (gem, heparin, safro tuzlari, gumus kislotalari, immunoglobulin G, spirt, tuz) PZR ni to'sadi. Yaxshi ekstraksiya ularni olib tashlaydi. Qon namunalarida heparin ishlatilmaydi, EDTA yoki sitrat afzal. [1, 2]",
+    "Tozalik spektrofotometriya (A260/A280 nisbati: DNK taxminan 1,8, RNK taxminan 2,0; A260/A230 nisbati tuz va fenol ifloslanishini ko'rsatadi) va floresent usullar bilan baholanadi. Past tozalik PZR ni susaytiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Miqdor va sifat baholash",
+   "content": [
+    "Nuklein kislota miqdori spektrofotometr (NanoDrop) yoki floresent usullar (Qubit) bilan o'lchanadi. Floresent usullar aniqroq. Butunlik agaroza gelida yoki bioanalizatorda (RNK uchun RIN ko'rsatkichi) baholanadi. [1, 2]",
+    "Sekvenirlash va miqdoriy PZR uchun yuqori sifat talab qilinadi. Klinik virusologiyada ko'pincha ichki nazorat kuchaytirish natijasi bilan sifatni baholash yetarli. Natijalar hujjatlashtiriladi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "RNK uchun ehtiyot choralari",
+   "content": [
+    "RNKazalar hamma joyda, juda barqaror, shu sababli RNK bilan ishlashda qo'lqop, RNKaza-erkin plastik va suv (DEPC bilan ishlangan), RNKaza ingibitorlari, sovuq sharoit va tez ish talab qilinadi. Sirtlar maxsus eritmalar bilan tozalanadi. [1, 4]",
+    "RNK minus 70 °C da saqlanadi, qayta muzlatishdan saqlanadi. Namuna olishda stabilizatorlar ishlatiladi. Ish zonasi alohida ajratiladi. Bu choralar virus RNK sini aniqlash ishonchliligini oshiradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Kontaminatsiyadan himoya",
+   "content": [
+    "PZR sezgir bo'lgani uchun ekstraksiya zonasi kuchaytirish zonasidan ajratiladi. Filtr uchli pipetkalar, bir martalik plastik, nazorat namunalari (ekstraksiya manfiy nazorati) ishlatiladi. Musbat nazorat alohida ishlanadi. [1, 4]",
+    "Ish yo'nalishi bir tomonlama bo'lishi kerak. Sirtlar muntazam dezinfeksiya qilinadi. Kontaminatsiya aniqlansa, ish to'xtatilib, sabab topiladi, tegishli choralar ko'riladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Klinik namunalardagi viruslar yuqumli bo'lishi mumkin. Lizis buferi ko'p viruslarni inaktivlaydi (guanidin), lekin namuna ochish va lizisgacha ish biologik xavfsizlik shkafida, tegishli darajada bajariladi. Xavfli viruslar uchun maxsus tartib. [5, 9]",
+    "Kimyoviy xavf: fenol, xloroform, guanidin tiotsianat (xlorli dezinfektantlar bilan birga zaharli gaz chiqaradi, aralashtirilmaydi). Tutatuvchi shkafda ishlanadi, chiqindi alohida yig'iladi. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Nuklein kislotalarni ekstraksiya qilish lizis, tozalash va eritish bosqichlarini o'z ichiga oladi; usullar fenol-xloroform, guanidin tiotsianat (TRIzol), cho'ktirish, kolonka va magnit zarrachali avtomatlashtirilgan tizimlarni qamrab oladi. Sifatli ajratish, RNK ehtiyoti va kontaminatsiyadan himoya molekulyar tashxis ishonchliligi uchun hal qiluvchi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
