@@ -1,0 +1,183 @@
+{
+ "number": 38,
+ "title": "38. OITS virusining xossalari, chidamliligi, patogenligi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "OITS (orttirilgan immun tanqislik sindromi) virusi - odamning immun tanqisligi virusi (OIV, HIV) bo'lib, Retroviridae oilasining Lentivirus avlodiga kiradi. Virus CD4 T-limfotsitlarni zararlab, hujayraviy immunitetni yo'qotadi va opportunistik infeksiyalar hamda o'smalar uchun zamin yaratadi. [1, 2]",
+    "Ushbu mavzuda OIV ning tasnifi, tuzilishi, genomi, replikatsiyasi, chidamliligi, patogenligi va o'zgaruvchanligi ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Kashf etilishi",
+   "content": [
+    "OITS birinchi marta 1981 yilda AQShda tasvirlangan, virus 1983 yilda Parij Pasteur institutida (Montanye va Barre-Sinussi) ajratildi, 1984 yilda Gallo guruhi ham tasdiqladi. 2008 yilda Nobel mukofoti berildi. OIV-2 1986 yilda G'arbiy Afrikada topilgan. Virusning kelib chiqishi primatlardagi SIV bilan bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnif",
+   "content": [
+    "OIV Retroviridae oilasi, Orthoretrovirinae kenja oilasi, Lentivirus avlodiga mansub. OIV-1 (M, N, O, P guruhlari; M guruhida A-K kichik tiplar va rekombinant shakllar) va OIV-2 (A-H guruhlari) ajratiladi. Lentivirus - sekin rivojlanuvchi infeksiyalar. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Morfologiya",
+   "content": [
+    "Virion sharsimon, diametri 100-120 nm, tashqi lipid o'ram, undagi gp120 (sirt) va gp41 (transmembran) glikoproteinlar. Ichida matriks oqsili (p17), konussimon kapsid (p24), ikki nusxa RNK nukleokapsid (p7) bilan, teskari transkriptaza, integraza va proteaza fermentlari. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Genom",
+   "content": [
+    "Genom - ikki nusxa musbat qutbli bir zanjirli RNK (9,2 kb). Strukturaviy genlar: gag (kapsid oqsillari), pol (fermentlar), env (o'ram oqsillari). Regulyator genlar: tat, rev. Yordamchi genlar: nef, vif, vpr, vpu (OIV-1) va vpx (OIV-2). Uchlarida LTR (uzun terminal takrorlar). [2, 3]"
+   ]
+  },
+  {
+   "heading": "Oqsillar va ahamiyati",
+   "content": [
+    "gp120 CD4 ga bog'lanadi, gp41 qo'shilishni ta'minlaydi, p24 kapsid antigeni (tashxisda), teskari transkriptaza RNK dan DNK sintez qiladi, integraza provirusni kiritadi, proteaza prekursor oqsillarni kesadi. Bu oqsillar davo dorilari nishoni. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Retseptorlar",
+   "content": [
+    "OIV CD4 retseptoriga va koretseptorlarga (CCR5 - makrofag tropik R5 virus, CXCR4 - T-limfotsit tropik X4 virus) bog'lanadi. CCR5 delta32 mutatsiyasi bor shaxslar (gomozigota) infeksiyaga chidamli. Bu CCR5 antagonistlari (maravirok) dori sifatida ishlatilishi asosi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya sikli",
+   "content": [
+    "Sikl: bog'lanish va qo'shilish, RNK kirishi, teskari transkripsiya (DNK hosil bo'lishi), yadroga o'tish va integratsiya (provirus), transkripsiya va translatsiya, virion yig'ilishi, kurtaklanish va proteaza bilan yetilish. Sikl 24-36 soat, kuniga 10 milliardgacha virion hosil bo'lishi mumkin. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Teskari transkripsiya",
+   "content": [
+    "Teskari transkriptaza RNK shablondan DNK sintez qiladi, xato tuzatish (korrektura) faolligi yo'q, shu sababli xatolik darajasi yuqori (har sikl 1 ta xato 10 ming nukleotidda). Bu tez mutatsiya va dori qarshiligining sababi. Teskari transkriptaza dorilar (NRTI, NNRTI) asosiy nishon. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Integratsiya va latentlik",
+   "content": [
+    "Integraza virus DNK sini hujayra genomiga kiritadi (provirus). Provirus yashirin (latent) qolishi mumkin, ayniqsa xotira CD4 hujayralarda. Latent rezervuar antiretrovirus davoga sezgir emas, shu sababli davo to'xtatilsa virus qayta ko'payadi. To'liq tuzalish hozircha yo'q. [2, 4]"
+   ]
+  },
+  {
+   "heading": "O'zgaruvchanlik",
+   "content": [
+    "OIV juda o'zgaruvchan: yuqori mutatsiya, rekombinatsiya (ikki virus bir hujayrada), kvazituzilma (bemor ichida ko'p variant). Bu immun qochishga, dori qarshiligiga va vaksina yaratishning murakkabligiga olib keladi. Genetik xilma-xillik hududlar bo'yicha farq qiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Chidamlilik",
+   "content": [
+    "OIV tashqi muhitda beqaror: quritilganda tez inaktivatsiya, 56 °C da 30 daqiqa, 70 foizli spirt, 0,1 foizli natriy gipoxlorit, vodorod peroksid, formalin, efir ta'sirida. Ultrabinafsha va gamma-nurlarga nisbatan chidamli. Qonda va muzlatilgan holatda uzoq saqlanadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Hujayra tropizmi",
+   "content": [
+    "Nishon hujayralar: CD4 T-limfotsitlar, monotsit va makrofaglar, dendritik hujayralar, mikrogliya. Makrofaglar virus rezervuari va tashuvchisi, miyaga virus kirishi mikrogliya orqali. R5 virus yuqishda, X4 virus kech bosqichda ko'p (CD4 tez kamayishi). [2, 4]"
+   ]
+  },
+  {
+   "heading": "Patogenlik",
+   "content": [
+    "OIV patogenligi CD4 hujayralar kamayishi bilan bog'liq: bevosita virus ta'siri, immun faollashuv, apoptoz, T-hujayra charchashi va ichak shilliq qavati zararlanishi. Natijada hujayraviy immunitet tanqisligi, opportunistik infeksiyalar va o'smalar. Virus miya (OIV ensefalopatiyasi) ni ham zararlaydi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Immun tizimga ta'sir",
+   "content": [
+    "Virus T-yordamchilar kamayishi bilan B-hujayralar, makrofag, NK va sitotoksik T-hujayralar faoliyatini ham buzadi. Poliklonal B-hujayra faollashuvi, giperglobulinemiya. Antitelolar paydo bo'ladi, ammo virusni to'liq neytrallay olmaydi. Surunkali immun faollashuv kasallik progressiyasini belgilaydi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Virus xossalarining klinikaga ta'siri",
+   "content": [
+    "Virus yuki (RNK nusxasi/ml) kasallik progressiyasi tezligini, CD4 soni immun holatni ko'rsatadi. Yuqori virus yuki va past CD4 - yuqori xavf. Bu ikki ko'rsatkich davo qarori va kuzatuvda asosiy. Davo virus yukini aniqlanmaydigan darajaga tushiradi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik xossalari",
+   "content": [
+    "Virus faqat odam organizmida ko'payadi, tabiatda rezervuari yo'q, shuning uchun dezinfeksiya va gigiyena tashqi xavfni kamaytiradi. Yuqumlilik virus yukiga bog'liq. Yuqumlilik past (jinsiy aloqada 0,1-1 foiz), ammo tez-tez qaytalanganda xavf to'planadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Dori qarshiligi",
+   "content": [
+    "OIV dorilarga qarshilik mutatsiyalari orqali rivojlanadi: teskari transkriptaza (M184V, K103N), proteaza, integraza. Qarshilik dori kam qabul qilinganda rivojlanadi. Oldindan qarshilik testi (genotiplash) davo tanlashga yordam beradi. Davoga rioya qarshilikni oldini oladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya o'rganish usullari",
+   "content": [
+    "Virus CD4 T-limfotsitlar kulturasida (PBMC) o'stiriladi, p24 antigen bilan kuzatiladi. Amalda virus ajratish kam, tashxis serologiya va PZR bilan. Virus yukini aniqlash real-vaqt PZR bilan. Sekvenslash qarshilikni aniqlaydi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Sintetik va dori nishonlari",
+   "content": [
+    "Dori nishonlari: teskari transkriptaza (NRTI, NNRTI), proteaza (PI), integraza (INSTI - dolutegravir), kirish (maravirok, enfuvirtid), kapsid ingibitori (lenakapavir). Kombinatsiyalangan davo virus ko'payishini bostiradi va qarshilikni kamaytiradi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Vaksina muammolari",
+   "content": [
+    "OIV ga qarshi vaksina yaratish qiyin: yuqori o'zgaruvchanlik, o'ramdagi glikan qalqoni, latent rezervuar, himoya korrelyatlarining noaniqligi. Keng neytrallovchi antitelolar (bnAb) ustida ishlar olib borilmoqda. Hozircha litsenziyalangan vaksina yo'q. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Odamdagi yuqumlilik",
+   "content": [
+    "OIV qon, sperma, qin ajralmasi, ona sutida ko'p. Viremiya o'tkir bosqichda va OITS da yuqori. Davo bilan virus yuki aniqlanmaydigan bo'lsa (6 oydan ortiq), yuqish xavfi yo'q (U=U). Shu sababli davo - profilaktika vositasi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya",
+   "content": [
+    "OIV o'ramli bo'lgani uchun dezinfektantlarga sezgir: 0,1-0,5 foiz natriy gipoxlorit, 70 foizli spirt, 3 foizli vodorod peroksid, glutaraldegid, qaynatish (1 daqiqa). Qon dog'lari avval tozalanib, keyin dezinfeksiya qilinadi. Asboblar sterilizatsiya qilinadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Tibbiyot xodimlari xavfsizligi",
+   "content": [
+    "Igna jarohatidan yuqish xavfi taxminan 0,3 foiz, shilliq qavat ta'sirida 0,09 foiz. Umumiy ehtiyot choralariga rioya, o'tkir buyum idishlari, jarohatdan keyin darhol yuvish va 72 soat ichida PEP xavfni keskin kamaytiradi. Hodisa qayd etiladi. [6, 11]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "OIV virusining molekulyar epidemiologiyasi (genotip, tarqalish zanjirlari) chiqishlarni aniqlashga yordam beradi. Virus yuki va CD4 monitoringi davo samaradorligini ko'rsatadi. Dori qarshiligi kuzatuvi milliy darajada olib boriladi. [5, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "OIV bilan BSL-2 (klinik namuna) va BSL-3 (konsentrlangan virus, kultura) sharoitida ishlanadi. Himoya vositalari, shkaf, o'tkir buyum idishlari, chiqindi avtoklavlanadi. Xodimlar tasodifiy ekspozitsiya algoritmini biladi. [6, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "OIV - Lentivirus avlodiga mansub, ikki nusxa musbat RNK genomli, teskari transkriptaza bilan DNK hosil qiluvchi va hujayra genomiga integratsiyalanuvchi retrovirus. U CD4 hujayralarni zararlaydi, juda o'zgaruvchan, tashqi muhitda beqaror. Patogenlik immun tanqislik bilan bog'liq, davo virus yukini bostiradi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
