@@ -1,0 +1,552 @@
+{
+ "001": [
+  {
+   "q": "Gerpes, adeno va chechak viruslarida DNK qanday shaklda bo'ladi?",
+   "c": "DNK chiziqli shaklda",
+   "w": [
+    "DNK halqasimon shaklda",
+    "DNK qisman halqasimon shaklda",
+    "DNK spiralli shaklda"
+   ],
+   "x": "«Gerpes, adeno va chechak viruslarida DNK chiziqli, papilloma va polioma viruslarida esa halqasimondir.»"
+  },
+  {
+   "q": "Qaysi viruslar lipidli tashqi qobiq bilan o'ralgan?",
+   "c": "gerpes viruslari",
+   "w": [
+    "adenoviruslar oilasi",
+    "papilloma viruslari",
+    "polioma viruslari"
+   ],
+   "x": "«Gerpes viruslari lipidli tashqi qobiq bilan o'ralgan, adenoviruslar, papilloma va polioma viruslari esa qobiqsizdir.»"
+  },
+  {
+   "q": "Chechak viruslari ko'payishi uchun nimaga deyarli muhtoj emas?",
+   "c": "yadro apparatiga",
+   "w": [
+    "hujayra retseptorlariga",
+    "virus fabrikalariga",
+    "yordamchi virusga"
+   ],
+   "x": "«Ular o'z DNKga bog'liq RNK-polimerazasi va replikatsiya fermentlarini saqlaydi, shuning uchun yadro apparatiga deyarli muhtoj emas.»"
+  },
+  {
+   "q": "Immun tanqisligida JC virusi qaysi kasallikni chaqiradi?",
+   "c": "avj oluvchi ko'p o'choqli leykoensefalopatiyani",
+   "w": [
+    "bolalarda gastroenterit va keratokonyunktivit",
+    "hiqildoq papillomatozini va kondilomalar",
+    "faringokonyunktival isitma va gastroenterit"
+   ],
+   "x": "«Immun tanqisligida JC virusi avj oluvchi ko'p o'choqli leykoensefalopatiyani, BK virusi esa buyrak ko'chirib o'tkazilgan bemorlarda nefropatiyani chaqiradi.»"
+  },
+  {
+   "q": "Birlamchi infeksiyadan keyin gerpes virusi genomi qayerda umrbod saqlanadi?",
+   "c": "nerv tugunlari yoki qon hujayralarida",
+   "w": [
+    "bodomcha bez va adenoid to'qimasida",
+    "burun-halqum va hiqildoq to'qimasida",
+    "teri va shilliq qavat hujayralarida"
+   ],
+   "x": "«Birlamchi infeksiyadan keyin genom nerv tugunlari yoki qon hujayralarida umrbod saqlanadi va immunitet susayganda qayta faollashadi.»"
+  },
+  {
+   "q": "Polioma viruslarida genom hajmi taxminan qancha?",
+   "c": "besh ming juft nukleotid",
+   "w": [
+    "ikki yuz ming juft nukleotid",
+    "ikki ming juft nukleotid",
+    "besh yuz ming juft nukleotid"
+   ],
+   "x": "«Genom hajmi juda keng oraliqda o'zgaradi: polioma viruslarida taxminan besh ming juft nukleotid, chechak viruslarida esa ikki yuz mingga yaqin yoki undan ko'proq.»"
+  },
+  {
+   "q": "Gepatit B virusi nima sababdan alohida sinfga kiritiladi?",
+   "c": "ko'payishi teskari transkripsiya orqali amalga oshadi",
+   "w": [
+    "genomi to'liq chiziqli ikki zanjirli bo'ladi",
+    "sitoplazmada virus fabrikalari hosil qiladi",
+    "genomi yadroga yetkazilmaydi"
+   ],
+   "x": "«Gepatit B virusi ham DNK saqlaydi, biroq uning halqasimon genomi qisman ikki zanjirli bo'lib, ko'payishi RNK oraliq molekulasi va teskari transkripsiya orqali amalga oshadi.»"
+  },
+  {
+   "q": "Ikki zanjirli DNKli viruslar Baltimor tasnifida nima uchun birinchi sinfga kiradi?",
+   "c": "RNK bevosita virus DNKsi asosida sintezlanadi",
+   "w": [
+    "RNK avval DNK oraliq molekulasi orqali hosil bo'ladi",
+    "genom teskari transkripsiya orqali ko'payadi",
+    "RNK sitoplazmada virus polimerazasi bilan sintezlanadi"
+   ],
+   "x": "«Baltimor tasnifida ular birinchi sinfni tashkil etadi, chunki axborot RNKsi bevosita virus DNKsi asosida sintezlanadi.»"
+  },
+  {
+   "q": "Tenofovir kabi nukleotid analoglari gepatit B virusida nimani to'xtatadi?",
+   "c": "virus polimerazasini",
+   "w": [
+    "virus fabrikalarining hosil bo'lishini",
+    "hujayra siklini nazorat qiluvchi oqsillarni",
+    "virusning hujayraga adsorbsiyasini"
+   ],
+   "x": "«Tenofovir kabi nukleotid analoglari virus polimerazasini to'xtatib, virus yuklamasini sezilarli kamaytiradi.»"
+  },
+  {
+   "q": "Ikki zanjirli DNKli viruslar laborator tashxisida qaysi usul asosiy hisoblanadi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "immunoferment tahlili",
+    "hujayra kulturasida ajratish",
+    "immunofluoressensiya usuli"
+   ],
+   "x": "«Asosiy usul polimeraza zanjir reaksiyasidir, u virus DNKsini yuqori sezgirlik bilan aniqlaydi va miqdorini o'lchash imkonini beradi.»"
+  },
+  {
+   "q": "Atsiklovir va gansiklovir qaysi viruslarga ta'sir qiladi?",
+   "c": "gerpes viruslariga",
+   "w": [
+    "chechak viruslariga",
+    "polioma viruslariga",
+    "papilloma viruslariga"
+   ],
+   "x": "«Atsiklovir va gansiklovir gerpes viruslariga, sidofovir esa keng doiradagi DNKli viruslarga ta'sir qiladi.»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Vektor yaratishda virusning qaysi qobiliyati saqlanadi?",
+   "c": "hujayraga kirish va genomini yetkazish",
+   "w": [
+    "nazoratsiz ko'payish va kasallik chaqirish",
+    "virulentlik genlarini ifodalash",
+    "yangi virionlar hosil qilish"
+   ],
+   "x": "«Vektor yaratishda virusning hujayraga kirish va genomini yetkazish qobiliyati saqlanadi, kasallik chaqirish hamda nazoratsiz ko'payish xususiyatlari esa olib tashlanadi.»"
+  },
+  {
+   "q": "Adenovirus vektorlarida gen ifodasi nima sababdan vaqtinchalik bo'ladi?",
+   "c": "genom xromosomaga qo'shilmaydi",
+   "w": [
+    "genom sitoplazmada ko'payib yo'qoladi",
+    "genom bo'linayotgan hujayralarga kirmaydi",
+    "genom lentivirus vektori bilan almashadi"
+   ],
+   "x": "«Genom hujayra xromosomasiga qo'shilmaydi, yadroda alohida molekula holida qoladi, shuning uchun gen ifodasi vaqtinchalik bo'ladi.»"
+  },
+  {
+   "q": "Adenoassotsiatsiyalangan virus vektorining asosiy cheklovi nima?",
+   "c": "sig'imning kichikligi",
+   "w": [
+    "kuchli immun javob hosil bo'lishi",
+    "yuqori dozalarda jigarga toksik ta'sir",
+    "bo'linmayotgan hujayralarga kira olmasligi"
+   ],
+   "x": "«Asosiy cheklovi sig'imning kichikligi, ya'ni taxminan 4,7 ming nukleotiddan katta genlar bir vektorga joylashmaydi.»"
+  },
+  {
+   "q": "Dastlabki klinik sinovlarda leykoz holatlariga qaysi xavf sabab bo'lgan?",
+   "c": "gen noqulay joyga qo'shilib, onkogen faollashishi",
+   "w": [
+    "yuqori dozalarda jigarga toksik ta'sir",
+    "replikatsiyaga qodir virusning paydo bo'lishi",
+    "oldindan mavjud antitelolar ta'siri"
+   ],
+   "x": "«Integratsiya uzoq muddatli davolash imkonini beradi, ammo gen noqulay joyga qo'shilsa, onkogen faollashishi mumkin.»"
+  },
+  {
+   "q": "Faqat bo'linayotgan hujayralarga gen kirita oladigan vektor qaysi?",
+   "c": "gammaretrovirus vektorlari",
+   "w": [
+    "lentivirus vektorlari",
+    "adenovirus vektorlari",
+    "adenoassotsiatsiyalangan virus vektorlari"
+   ],
+   "x": "«Gammaretrovirus vektorlari faqat bo'linayotgan hujayralarga, lentivirus vektorlari esa bo'linmayotgan hujayralarga ham gen kirita oladi.»"
+  },
+  {
+   "q": "Vezikulyar stomatit virusi asosida qaysi infeksiyaga qarshi vaksina yaratilgan?",
+   "c": "Ebola virusiga qarshi",
+   "w": [
+    "koronavirus infeksiyasiga qarshi",
+    "gerpes virusiga qarshi",
+    "melanomaga qarshi"
+   ],
+   "x": "«Vezikulyar stomatit virusi asosida Ebola virusiga qarshi vaksina yaratilgan.»"
+  },
+  {
+   "q": "Onkolitik viruslar o'sma hujayralariga qanday ta'sir qiladi?",
+   "c": "tanlab ko'payib, ularni parchalaydi",
+   "w": [
+    "genomini xromosomaga qo'shadi",
+    "genom nusxalari sonini kamaytiradi",
+    "hujayra xromosomasiga qo'shiladi"
+   ],
+   "x": "«Ular o'sma hujayralarida tanlab ko'payib, ularni parchalaydi va o'smaga qarshi immun javobni kuchaytiradi.»"
+  },
+  {
+   "q": "Tayyor vektor seriyasida replikatsiyaga qodir virusning yo'qligi qanday tasdiqlanadi?",
+   "c": "alohida sinov yordamida",
+   "w": [
+    "elektron mikroskopiya yordamida",
+    "sekvenirlash yordamida",
+    "hujayra kulturasi yordamida"
+   ],
+   "x": "«Replikatsiyaga qodir virusning yo'qligi alohida sinov bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Vektorlar ko'pincha qaysi hujayralarda ishlab chiqariladi?",
+   "c": "inson embrional buyragi hujayralarida",
+   "w": [
+    "nerv hujayralarida",
+    "o'sma hujayralarida",
+    "gematopoetik ildiz hujayralarida"
+   ],
+   "x": "«Vektorlar maxsus hujayra liniyalarida, ko'pincha inson embrional buyragi hujayralarida ishlab chiqariladi.»"
+  },
+  {
+   "q": "Katta genlar uchun qaysi vektorlar maqsadga muvofiq?",
+   "c": "adenovirus yoki gerpes vektorlari",
+   "w": [
+    "adenoassotsiatsiyalangan virus vektorlari",
+    "lentivirus vektorlari",
+    "gammaretrovirus vektorlari"
+   ],
+   "x": "«Katta genlar uchun adenovirus yoki gerpes vektorlari, bo'linmayotgan hujayralarga uzoq ta'sir uchun adenoassotsiatsiyalangan virus»"
+  },
+  {
+   "q": "Adenovirus vektorlarining vaksina yaratishdagi afzalligi nima?",
+   "c": "kuchli immun javob",
+   "w": [
+    "uzoq muddatli ifoda",
+    "kichik sig'im",
+    "xromosomaga integratsiya"
+   ],
+   "x": "«Kuchli immun javob adenovirus vektorlarining gen o'rnini bosishdagi asosiy kamchiligi, vaksina yaratishda esa afzalligidir.»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Somatik hujayralar gen terapiyasida kiritilgan o'zgarish qanday natija beradi?",
+   "c": "bemorning o'zida qoladi va avlodga o'tmaydi",
+   "w": [
+    "jinsiy hujayralarda saqlanib, avlodga o'tadi",
+    "embrionlar genomida davolash maqsadida qoladi",
+    "bemordan olingan hujayralarda yo'qoladi"
+   ],
+   "x": "«Tibbiyotda faqat somatik hujayralar gen terapiyasi qo'llaniladi, ya'ni o'zgarish bemorning o'zida qoladi va avlodga o'tmaydi.»"
+  },
+  {
+   "q": "Ex vivo usulining asosiy afzalligi nima?",
+   "c": "kiritilgan o'zgarishni yuborishdan oldin nazorat qilish",
+   "w": [
+    "vektor to'g'ridan-to'g'ri organizmga yuboriladi",
+    "texnik jihatdan qisqaroq bo'lishi",
+    "immun tizim zararsizlantirmasligi"
+   ],
+   "x": "«Bu yo'l kiritilgan o'zgarishni yuborishdan oldin nazorat qilish imkonini beradi.»"
+  },
+  {
+   "q": "In vivo usulida vektor qayerga yuboriladi?",
+   "c": "to'g'ridan-to'g'ri organizmga",
+   "w": [
+    "bemor hujayralariga",
+    "laboratoriyadagi T-limfotsitlarga",
+    "gematopoetik ildiz hujayralarga"
+   ],
+   "x": "«In vivo usulida vektor to'g'ridan-to'g'ri organizmga yuboriladi: venaga, mushakka, ko'z to'r pardasi ostiga yoki markaziy asab tizimiga.»"
+  },
+  {
+   "q": "Adenoassotsiatsiyalangan virus vektorlari nima uchun in vivo davolashda yetakchi o'rin tutadi?",
+   "c": "bo'linmayotgan hujayralarda uzoq ifoda beradi",
+   "w": [
+    "genni xromosomaga qo'shib, avlodda saqlaydi",
+    "yuqori, ammo vaqtinchalik ifoda beradi",
+    "bo'linuvchi hujayralar avlodida saqlanadi"
+   ],
+   "x": "«Adenoassotsiatsiyalangan virus vektorlari bo'linmayotgan hujayralarda uzoq ifoda bergani uchun in vivo davolashda yetakchi o'rin tutadi.»"
+  },
+  {
+   "q": "CRISPR-Cas9 tizimida fermentni DNKning kerakli qismiga nima olib boradi?",
+   "c": "yo'naltiruvchi RNK",
+   "w": [
+    "qisqa interferensiyalovchi RNK",
+    "antisens oligonukleotid",
+    "vektor kapsidi"
+   ],
+   "x": "«CRISPR-Cas9 tizimida yo'naltiruvchi RNK fermentni DNKning kerakli qismiga olib boradi va u yerda uzilish hosil qilinadi.»"
+  },
+  {
+   "q": "Qisqa interferensiyalovchi RNK va antisens oligonukleotidlar genga qanday ta'sir qiladi?",
+   "c": "genni o'zgartirmasdan susaytiradi",
+   "w": [
+    "genni xromosomaga qo'shadi",
+    "genni qolip asosida tuzatadi",
+    "uzilishni tiklash jarayonida genni o'chiradi"
+   ],
+   "x": "«Qisqa interferensiyalovchi RNK va antisens oligonukleotidlar genni o'zgartirmasdan, uning mahsuloti hosil bo'lishini susaytiradi yoki RNK splaysingini o'zgartiradi.»"
+  },
+  {
+   "q": "CAR-T terapiyasida T-limfotsitlarga qanday gen kiritiladi?",
+   "c": "o'sma antigenini taniydigan ximer retseptor geni",
+   "w": [
+    "adenozin dezaminaza tanqisligi geni",
+    "nuqsonli ketma-ketlikni tuzatuvchi yo'naltiruvchi RNK",
+    "vektor kapsidiga qarshi antitelo geni"
+   ],
+   "x": "«Bemorning T-limfotsitlariga lentivirus yoki retrovirus vektori bilan o'sma antigenini taniydigan ximer retseptor geni kiritiladi.»"
+  },
+  {
+   "q": "CAR-T terapiyasida qanday asoratlar kuzatilishi mumkin?",
+   "c": "sitokinlar ajralishi sindromi va nevrologik toksiklik",
+   "w": [
+    "maqsaddan tashqari o'zgarishlar va yirik deletsiyalar",
+    "jigar toksikligi va integratsion mutagenez",
+    "vektorga qarshi antitelolar va leykoz"
+   ],
+   "x": "«Bunday hujayralar o'smani maqsadli yo'qotadi, lekin sitokinlar ajralishi sindromi va nevrologik toksiklik kuzatilishi mumkin.»"
+  },
+  {
+   "q": "Birinchi klinik sinovlar qaysi tanqislikka ega bolalarda o'tkazilgan?",
+   "c": "adenozin dezaminaza tanqisligi",
+   "w": [
+    "orqa miya mushak atrofiyasi",
+    "o'roqsimon hujayrali anemiya",
+    "beta-talassemiya tanqisligi"
+   ],
+   "x": "«Birinchi klinik sinovlar o'tgan asrning to'qsoninchi yillarida adenozin dezaminaza tanqisligi bo'lgan bolalarda o'tkazilgan.»"
+  },
+  {
+   "q": "Davolashdan oldin bemor zardobida vektor kapsidiga qarshi nima tekshirilishi mumkin?",
+   "c": "neytrallovchi antitelolar",
+   "w": [
+    "immun ko'rsatkichlar",
+    "sitokinlar ajralishi",
+    "integratsiya joylari"
+   ],
+   "x": "«Davolashdan oldin bemor zardobida vektor kapsidiga qarshi neytrallovchi antitelolar tekshirilishi mumkin, chunki yuqori titr genning hujayraga yetib borishiga to'sqinlik qiladi.»"
+  },
+  {
+   "q": "Qaysi usullar ikki zanjirni to'liq kesmasdan o'zgartirish imkonini beradi?",
+   "c": "asosli va praym tahrirlash",
+   "w": [
+    "lipid nanozarrachalar va elektroporatsiya",
+    "CRISPR-Cas9 bilan uzilish hosil qilish",
+    "antisens oligonukleotidlar bilan tahrirlash"
+   ],
+   "x": "«Asosli va praym tahrirlash usullari ikki zanjirni to'liq kesmasdan o'zgartirish imkonini beradi.»"
+  }
+ ],
+ "004": [
+  {
+   "q": "Virulent fag hujayraga kirgach qaysi sikl bo'yicha ko'payadi?",
+   "c": "litik sikl",
+   "w": [
+    "lizogen sikl",
+    "profag holida",
+    "mo'tadil sikl"
+   ],
+   "x": "«Virulent fag hujayraga kirgach, faqat litik sikl bo'yicha ko'payadi, ko'p sonli yangi zarracha hosil qiladi va oxirida hujayrani parchalaydi.»"
+  },
+  {
+   "q": "Dumli faglarda boshchada qanday nuklein kislota zich joylashadi?",
+   "c": "ikki zanjirli DNK",
+   "w": [
+    "bir zanjirli DNK",
+    "bir zanjirli RNK",
+    "ikki zanjirli RNK"
+   ],
+   "x": "«Boshchada odatda ikki zanjirli DNK zich joylashadi.»"
+  },
+  {
+   "q": "Bakteriya yuzasida fag uchun retseptor vazifasini qaysi tuzilmalar bajaradi?",
+   "c": "lipopolisaxarid yoki pililar",
+   "w": [
+    "holin va endolizin oqsillari",
+    "bazal plastinka va ichki naycha",
+    "restriksiya-modifikatsiya tizimi"
+   ],
+   "x": "«Retseptor vazifasini lipopolisaxarid, teyxoy kislotalari, tashqi membrana oqsillari, xivchin yoki pililar bajaradi.»"
+  },
+  {
+   "q": "Dum g'ilofi qisqargach ichki naycha nima qiladi?",
+   "c": "qobiqni teshib o'tadi",
+   "w": [
+    "peptidoglikanni mahalliy parchalaydi",
+    "bazal plastinkaga birikadi",
+    "oqsil qobiqni sitoplazmaga o'tkazadi"
+   ],
+   "x": "«Dumli faglarda bazal plastinka hujayra devoriga o'rnashgach, dum g'ilofi qisqaradi va ichki naycha qobiqni teshib o'tadi.»"
+  },
+  {
+   "q": "Hujayrada yetuk virion bo'lmaydigan davr qanday ataladi?",
+   "c": "eklips davri",
+   "w": [
+    "latent davr",
+    "ko'tarilish davri",
+    "barqaror maydon"
+   ],
+   "x": "«Bu davrda hujayrada yetuk virion bo'lmaydi, shuning uchun u eklips davri deb ataladi.»"
+  },
+  {
+   "q": "Fag hujayradan chiqishida holin qanday vazifani bajaradi?",
+   "c": "sitoplazmatik membranada teshik ochadi",
+   "w": [
+    "peptidoglikanni mahalliy parchalaydi",
+    "dum va tolalar ulanadi",
+    "genom motor oqsillar yordamida joylanadi"
+   ],
+   "x": "«Holin sitoplazmatik membranada teshik ochadi, endolizin esa peptidoglikanni parchalaydi.»"
+  },
+  {
+   "q": "Bir zararlangan hujayradan chiqadigan virionlar soni nima deb ataladi?",
+   "c": "unumdorlik ko'rsatkichi",
+   "w": [
+    "infeksiya ko'pligi",
+    "fag titri",
+    "latent davr"
+   ],
+   "x": "«Bir zararlangan hujayradan chiqadigan virionlar soni unumdorlik ko'rsatkichi deb ataladi.»"
+  },
+  {
+   "q": "Qattiq oziq muhitida bakteriya gazoni ustida fag ko'payganda nima hosil bo'ladi?",
+   "c": "tiniq negativ koloniyalar",
+   "w": [
+    "xiraroq negativ koloniyalar",
+    "tiniq lizogen koloniyalar",
+    "loyqa bakteriya gazoni"
+   ],
+   "x": "«Qattiq oziq muhitida bakteriya gazoni ustida fag ko'payganda tiniq dog'lar, ya'ni negativ koloniyalar hosil bo'ladi.»"
+  },
+  {
+   "q": "CRISPR-Cas tizimi bakteriyani fagdan qanday himoya qiladi?",
+   "c": "ilgari uchragan fag ketma-ketligini eslab qoladi",
+   "w": [
+    "retseptorni o'zgartirib yashiradi",
+    "begona DNKni metillanish bilan kesadi",
+    "abortiv infeksiya yo'li bilan o'zini qurbon qiladi"
+   ],
+   "x": "«CRISPR-Cas tizimi ilgari uchragan fag ketma-ketligini eslab qoladi va takroriy kirishda uni maqsadli parchalaydi.»"
+  },
+  {
+   "q": "Davolash maqsadida nima uchun faqat virulent faglar tanlanadi?",
+   "c": "mo'tadil faglar toksin genlarini o'tkazishi mumkin",
+   "w": [
+    "virulent faglar profag holida saqlanadi",
+    "mo'tadil faglar hujayrani parchalab tashlaydi",
+    "virulent faglar xiraroq dog'lar hosil qiladi"
+   ],
+   "x": "«Davolash maqsadida faqat virulent faglar tanlanadi, chunki mo'tadil faglar toksin yoki chidamlilik genlarini bir bakteriyadan boshqasiga o'tkazishi mumkin.»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Tirik vaksinalar qanday shtammlardan tayyorlanadi?",
+   "c": "susaytirilgan, ko'payishini saqlagan shtammlardan",
+   "w": [
+    "formaldegid bilan ishlangan shtammlardan",
+    "ko'payish qobiliyatidan mahrum shtammlardan",
+    "ajratib olingan antigen shtammlaridan"
+   ],
+   "x": "«Tirik attenuatsiyalangan vaksinalar kasallik qo'zg'atish qobiliyati susaytirilgan, lekin ko'payishini saqlagan shtammlardan tayyorlanadi.»"
+  },
+  {
+   "q": "Tirik vaksinalarda virulentlikning tiklanishi qaysi vaksinada alohida kuzatiladi?",
+   "c": "og'iz poliomielit vaksinasida",
+   "w": [
+    "gepatit B vaksinasida",
+    "gripp vaksinasining subbirlik turida",
+    "papilloma virusiga qarshi vaksinada"
+   ],
+   "x": "«Og'iz orqali beriladigan poliomielit vaksinasida bu holat alohida kuzatiladi.»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksinalarda virus qanday moddalar bilan ko'payish qobiliyatidan mahrum qilinadi?",
+   "c": "formaldegid yoki beta-propiolakton",
+   "w": [
+    "adyuvant yoki lipid nanozarrachalar",
+    "elektroporatsiya yoki plazmida",
+    "L1 oqsili yoki gemagglyutinin"
+   ],
+   "x": "«Inaktivatsiyalangan vaksinalarda virus formaldegid, beta-propiolakton yoki boshqa usul bilan ko'payish qobiliyatidan mahrum qilinadi, antigen tuzilishi esa imkon qadar saqlanadi.»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksinalar nima uchun immun tanqisligi bor shaxslar uchun xavfsizroq?",
+   "c": "virus ko'paytirmaydi",
+   "w": [
+    "bir doza yetarli bo'ladi",
+    "hujayraviy immunitetni kuchli shakllantiradi",
+    "sovuq zanjirga sezgir emas"
+   ],
+   "x": "«Bu preparatlar virus ko'paytirmaydi, shuning uchun immun tanqisligi bor shaxslar uchun ham xavfsizroq.»"
+  },
+  {
+   "q": "Gripp vaksinasining subbirlik turida qaysi antigenlar ajratib olinadi?",
+   "c": "gemagglyutinin va neyraminidaza",
+   "w": [
+    "yuza antigeni va L1 oqsili",
+    "antigen geni va plazmida",
+    "formaldegid va adyuvant"
+   ],
+   "x": "«Gripp vaksinasining subbirlik turida gemagglyutinin va neyraminidaza ajratib olinadi.»"
+  },
+  {
+   "q": "Papilloma virusiga qarshi vaksina qaysi oqsildan yig'iladigan zarrachalarga asoslanadi?",
+   "c": "L1 oqsilidan",
+   "w": [
+    "yuza antigenidan",
+    "gemagglyutinindan",
+    "neyraminidazadan"
+   ],
+   "x": "«Papilloma virusiga qarshi vaksina L1 oqsilidan o'z-o'zidan yig'iladigan virussimon zarrachalarga asoslanadi.»"
+  },
+  {
+   "q": "DNK vaksinaning asosiy cheklovi nima?",
+   "c": "odamda immunogenligi ko'pincha past",
+   "w": [
+    "juda past haroratda saqlash talabi",
+    "virulentlikning tiklanishi mumkinligi",
+    "sovuq zanjirga sezgir bo'lishi"
+   ],
+   "x": "«Biroq odamda immunogenligi ko'pincha past bo'lib, elektroporatsiya kabi maxsus yuborish usullari talab etiladi.»"
+  },
+  {
+   "q": "Matritsa RNK vaksinalari qanday vositada yuboriladi?",
+   "c": "lipid nanozarrachalar ichida",
+   "w": [
+    "virussimon zarrachalar ichida",
+    "antigen geni saqlovchi plazmida ichida",
+    "zararsizlantirilgan adenovirus ichida"
+   ],
+   "x": "«Matritsa RNK vaksinalari lipid nanozarrachalar ichida yuboriladi, sitoplazmada antigen oqsiliga translyatsiya qilinadi va genomga qo'shilmaydi.»"
+  },
+  {
+   "q": "Vektorli vaksinalarda qo'zg'atuvchining antigen geni hujayraga nima yordamida yetkaziladi?",
+   "c": "zararsizlantirilgan virus",
+   "w": [
+    "lipid nanozarrachalar",
+    "antigen geni saqlovchi plazmida",
+    "tozalangan virus oqsili"
+   ],
+   "x": "«Vektorli vaksinalarda zararsizlantirilgan boshqa virus, masalan adenovirus yoki vezikulyar stomatit virusi, qo'zg'atuvchining antigen genini hujayraga yetkazadi.»"
+  },
+  {
+   "q": "Aholining yetarli qismida immunitet bo'lganda emlanmagan odamlar ham himoyalanishi nima deb ataladi?",
+   "c": "jamoa immuniteti",
+   "w": [
+    "faol immunitet",
+    "tug'ma immunitet",
+    "immun xotira"
+   ],
+   "x": "«Bu holat jamoa immuniteti deb ataladi.»"
+  },
+  {
+   "q": "Hujayra ichida sintezlanadigan antigen qaysi hujayralarni ham faollashtiradi?",
+   "c": "sitotoksik T-limfotsitlarni",
+   "w": [
+    "B-limfotsitlarni va T-xelperlarni",
+    "antigen taqdim etuvchi hujayralarni",
+    "xotira hujayralarini"
+   ],
+   "x": "«Hujayra ichida sintezlanadigan antigen esa sitotoksik T-limfotsitlarni ham faollashtiradi.»"
+  }
+ ]
+}

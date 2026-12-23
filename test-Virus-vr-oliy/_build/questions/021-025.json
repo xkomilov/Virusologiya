@@ -1,0 +1,562 @@
+{
+ "021": [
+  {
+   "q": "Restriktazalar DNKni qanday joyda kesadi?",
+   "c": "Aniq nukleotid ketma-ketligida",
+   "w": [
+    "Replikatsiya boshlanish joyida",
+    "Faol promotor ostida",
+    "Tanlov belgisi joyida"
+   ],
+   "x": "«Restriktazalar DNKni aniq nukleotid ketma-ketligida kesadigan fermentlardir.»"
+  },
+  {
+   "q": "DNK ligaza qanday vazifani bajaradi?",
+   "c": "Kesilgan bo'laklarni tutashtiradi",
+   "w": [
+    "DNKni aniq joyda kesadi",
+    "RNK asosida DNK hosil qiladi",
+    "Genni sun'iy sintezlaydi"
+   ],
+   "x": "«DNK ligaza kesilgan bo'laklarni fosfodiefir bog'i orqali tutashtiradi»"
+  },
+  {
+   "q": "Teskari transkriptaza RNK asosida nimani hosil qiladi?",
+   "c": "Komplementar DNK",
+   "w": [
+    "Halqasimon DNK",
+    "Tanlov belgisi geni",
+    "Virus oqsili"
+   ],
+   "x": "«Teskari transkriptaza RNK asosida komplementar DNK hosil qiladi.»"
+  },
+  {
+   "q": "Katta DNK bo'laklari uchun qanday vektorlar qo'llanadi?",
+   "c": "Bakteriofag, kosmida yoki sun'iy xromosomalar",
+   "w": [
+    "Faqat plazmida vektorlar",
+    "Adenoassotsiatsiyalangan virus vektorlari",
+    "Antibiotikka chidamlilik genlari"
+   ],
+   "x": "«Katta DNK bo'laklari uchun bakteriofag, kosmida yoki sun'iy xromosomalar, eukariot hujayralar uchun esa virus vektorlari qo'llanadi.»"
+  },
+  {
+   "q": "Aniqlangan klonlarning ketma-ketligi qaysi usul bilan tekshiriladi?",
+   "c": "Sekvenirlash yordamida",
+   "w": [
+    "Restriksion tahlil yordamida",
+    "Elektroporatsiya yordamida",
+    "Transformatsiya yordamida"
+   ],
+   "x": "«Aniqlangan klonlarning ketma-ketligi sekvenirlash yordamida tekshirilib, xato mutatsiyalari yo'qligi tasdiqlanadi.»"
+  },
+  {
+   "q": "Achitqi, hasharot va sut emizuvchi hujayralari qaysi jarayonni amalga oshiradi?",
+   "c": "Glikozillanish jarayonini",
+   "w": [
+    "Teskari transkripsiya jarayonini",
+    "Transformatsiya jarayonini",
+    "Elektroporatsiya jarayonini"
+   ],
+   "x": "«Achitqi, hasharot va sut emizuvchi hujayralari glikozillanishni amalga oshirib, virus oqsillarini tabiiyga yaqin holda hosil qiladi.»"
+  },
+  {
+   "q": "Gepatit B vaksinasi uchun yuza antigen qaysi hujayrada olinadi?",
+   "c": "Achitqi hujayrasida",
+   "w": [
+    "Hasharot hujayrasida",
+    "Bakteriya hujayrasida",
+    "Embrion hujayrasida"
+   ],
+   "x": "«Gepatit B vaksinasi uchun yuza antigen achitqida, papilloma virusiga qarshi vaksinada virussimon zarrachalar hasharot yoki achitqi hujayrasida olinadi.»"
+  },
+  {
+   "q": "Virus genomining DNK nusxasi hujayraga kiritilsa, nima hosil qilinadi?",
+   "c": "Yuqumli virus",
+   "w": [
+    "Sun'iy xromosoma",
+    "Monoklonal antitelo",
+    "Rekombinant interferon"
+   ],
+   "x": "«virus genomining DNK nusxasi hujayraga kiritilib, undan yuqumli virus hosil qilinadi.»"
+  },
+  {
+   "q": "CRISPR-Cas tizimi genomda nimaga imkon beradi?",
+   "c": "Genni o'chirish yoki o'zgartirish",
+   "w": [
+    "Genni tutashtirish yoki ajratish",
+    "Virusni ko'paytirish yoki ajratish",
+    "Genni sekvenirlash yoki klonlash"
+   ],
+   "x": "«CRISPR-Cas tizimi genomning kerakli joyida aniq uzilish hosil qilib, genni o'chirish yoki o'zgartirishga imkon beradi.»"
+  },
+  {
+   "q": "Gen injeneriyasida axloqiy jihatdan eng katta masala nima?",
+   "c": "Embrion genomini o'zgartirish",
+   "w": [
+    "Klonlangan genni ifodalash",
+    "Virus vektorlarini tanlash",
+    "Antibiotikka chidamlilik geni"
+   ],
+   "x": "«Axloqiy jihatdan eng katta masala jinsiy hujayralar va embrion genomini o'zgartirishdir.»"
+  },
+  {
+   "q": "Plazmida barqarorligi qaysi tahlil bilan tekshiriladi?",
+   "c": "Restriksion tahlil",
+   "w": [
+    "Sekvenirlash usuli",
+    "Immunoferment tahlili",
+    "Hujayra sinovlari"
+   ],
+   "x": "«plazmida barqarorligi restriksion tahlil bilan, oqsil miqdori va faolligi immunoferment tahlili yoki hujayra sinovlari bilan tekshiriladi»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Quturish virusining nukleokapsidida qaysi oqsil va ferment bor?",
+   "c": "Nukleoprotein va transkriptaza",
+   "w": [
+    "Glikoprotein va transkriptaza",
+    "Nukleoprotein va glikoprotein",
+    "Glikoprotein tikansimon o'simtasi"
+   ],
+   "x": "«nukleokapsid tarkibida nukleoprotein va transkriptaza fermenti bor.»"
+  },
+  {
+   "q": "Quturishning shahar turida asosiy manba qaysi hayvonlar?",
+   "c": "Kasal it va mushuk",
+   "w": [
+    "Tulki va bo'ri",
+    "Shakal va ko'rshapalak",
+    "Yirtqich va ko'rshapalak"
+   ],
+   "x": "«Shahar turida asosiy manba kasal it va mushuk, yovvoyi turida tulki, bo'ri, shakal, ko'rshapalaklar va boshqa yirtqichlar.»"
+  },
+  {
+   "q": "Babesh-Negri tanachalari qanday tuzilma hisoblanadi?",
+   "c": "Neyronlardagi eozinofil kiritmalar",
+   "w": [
+    "Mushak va biriktiruvchi to'qima",
+    "Soch ildizidagi antigenlar",
+    "Shox pardadagi antitelolar"
+   ],
+   "x": "«Neyronlarda qo'zg'atuvchining ko'payishi natijasida eozinofil kiritmalar, ya'ni Babesh-Negri tanachalari hosil bo'ladi.»"
+  },
+  {
+   "q": "Quturish virusi tishlash joyidan markaziy asab tizimiga qaysi yo'l bilan o'tadi?",
+   "c": "Periferik nerv aksonlari bo'ylab",
+   "w": [
+    "Orqa miya suyuqligi orqali",
+    "Biriktiruvchi to'qima orqali",
+    "So'lak bezlari orqali"
+   ],
+   "x": "«so'ng periferik nerv aksonlari bo'ylab markaziy asab tizimiga o'tadi.»"
+  },
+  {
+   "q": "Quturishning qo'zg'alish bosqichida qanday belgilar rivojlanadi?",
+   "c": "Gidrofobiya, aerofobiya va tutqanoq",
+   "w": [
+    "Og'riq, qichishish va isitma",
+    "Nafas va yurak to'xtashi",
+    "Bezovtalik va falaj"
+   ],
+   "x": "«Qo'zg'alish bosqichida gidrofobiya, aerofobiya va tutqanoq xurujlari rivojlanadi.»"
+  },
+  {
+   "q": "Hozirgi amaliyotda quturish tashxisida qaysi usul asosiy hisoblanadi?",
+   "c": "To'g'ridan-to'g'ri immunofluoressensiya",
+   "w": [
+    "Sichqon miyasiga yuqtirish",
+    "Neytrallash reaksiyasi",
+    "Babesh-Negri tanachalarini topish"
+   ],
+   "x": "«Hozirgi amaliyotda sezgirligi va tezligi yuqori bo'lgan to'g'ridan-to'g'ri immunofluoressensiya usuli asosiy hisoblanadi.»"
+  },
+  {
+   "q": "Tiriklik davrida immunofluoressensiyaning manfiy natijasi nimani anglatadi?",
+   "c": "Kasallikni inkor etmaydi",
+   "w": [
+    "Kasallikni inkor etadi",
+    "Emlash natijasi bo'ladi",
+    "Virus yo'qligi tasdiqlanadi"
+   ],
+   "x": "«Tiriklik davrida soch ildizi va shox parda surtmasida ham ishlatiladi, ammo bu holatda manfiy natija kasallikni inkor etmaydi.»"
+  },
+  {
+   "q": "Quturishda serologik tashxis nima sababdan hal qiluvchi emas?",
+   "c": "Antitelolar kech paydo bo'ladi",
+   "w": [
+    "Antitelolar erta paydo bo'ladi",
+    "Zardob olish imkoni yo'q",
+    "Neytrallash natijasi barqaror emas"
+   ],
+   "x": "«Zardob va orqa miya suyuqligida neytrallovchi antitelolarni aniqlash tiriklik davrida tashxisni qo'llab-quvvatlashi mumkin, lekin antitelolar klinik belgilardan keyin, kech paydo bo'ladi.»"
+  },
+  {
+   "q": "Quturish bilan tishlangan joyga birinchi yordam qanday ko'rsatiladi?",
+   "c": "Sovunli suv bilan yuviladi",
+   "w": [
+    "Vaksina bilan ishlanadi",
+    "Immunoglobulin bilan ishlanadi",
+    "Hayvon miyasi bilan ishlanadi"
+   ],
+   "x": "«Tishlangan yoki so'lak tekkan joy darhol sovunli suv bilan yuviladi va antiseptik bilan ishlanadi.»"
+  },
+  {
+   "q": "Hozirgi quturishga qarshi vaksinalar nimadan tayyorlanadi?",
+   "c": "Hujayra kulturasida o'stirilgan viruslar",
+   "w": [
+    "Nerv to'qimasidan olingan viruslar",
+    "Sichqon miyasida o'stirilgan viruslar",
+    "Hayvon miyasidan olingan viruslar"
+   ],
+   "x": "«Hozirgi vaksinalar hujayra kulturasida o'stirilgan inaktivatsiyalangan viruslardan tayyorlanadi.»"
+  },
+  {
+   "q": "Quturishga qarshi immunoglobulin qayerga yuboriladi?",
+   "c": "Jarohat atrofiga va mushak ichiga",
+   "w": [
+    "Nerv to'qimasi ichiga",
+    "Bo'yin terisiga va soch ildiziga",
+    "Kulrang modda ichiga"
+   ],
+   "x": "«Immunoglobulin jarohat atrofiga va qisman mushak ichiga yuboriladi, vaksina antitelolarni hosil qilguncha himoya beradi.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Gepadnaviruslar genomi qanday tuzilgan?",
+   "c": "Qisman ikki zanjirli halqasimon DNK",
+   "w": [
+    "Bir zanjirli halqasimon RNK",
+    "To'liq ikki zanjirli halqasimon DNK",
+    "Qisman bir zanjirli manfiy RNK"
+   ],
+   "x": "«jigar hujayralarini tanlab zararlaydigan, qisman ikki zanjirli halqasimon DNK saqlovchi qobiqli viruslar oilasidir.»"
+  },
+  {
+   "q": "Deyn zarrachasi nima?",
+   "c": "Gepatit B virusining to'liq virioni",
+   "w": [
+    "Yuza antigenidan iborat shar",
+    "Yadro oqsilining eriydigan shakli",
+    "Ipsimon qobiq zarrachasi"
+   ],
+   "x": "«Gepatit B virusi to'liq virioni, ya'ni Deyn zarrachasi, diametri taxminan 42 nm.»"
+  },
+  {
+   "q": "HBeAg nimani ko'rsatadi?",
+   "c": "Faol ko'payish va yuqumlilik",
+   "w": [
+    "Virus subtipi va genotipi",
+    "Jigar fibrozi va sirroz",
+    "Vaksina bilan emlanganlik"
+   ],
+   "x": "«HBeAg esa yadro oqsilining eriydigan shakli bo'lib, virus faol ko'payayotganini va yuqumlilik darajasi yuqori ekanini ko'rsatadi.»"
+  },
+  {
+   "q": "Yuza antigenining turli determinantlari nimani belgilaydi?",
+   "c": "Virus subtiplarini",
+   "w": [
+    "Virus yuklamasini",
+    "Davolash zaruratini",
+    "Jigar fibrozini"
+   ],
+   "x": "«Yuza antigenining turli determinantlari virus subtiplarini belgilaydi.»"
+  },
+  {
+   "q": "Kovalent yopiq halqasimon DNK virus RNKlari uchun qanday vazifani bajaradi?",
+   "c": "Qolip bo'lib xizmat qiladi",
+   "w": [
+    "Retseptor bo'lib xizmat qiladi",
+    "Kapsid bo'lib xizmat qiladi",
+    "Antigen bo'lib xizmat qiladi"
+   ],
+   "x": "«Bu molekula virus RNKlari uchun qolip bo'lib xizmat qiladi va yadroda uzoq muddat saqlanadi.»"
+  },
+  {
+   "q": "Qaysi marker surunkali infeksiyani bildiradi?",
+   "c": "HBsAg ning olti oydan ortiq saqlanishi",
+   "w": [
+    "HBsAg ning tuzalishda yo'qolishi",
+    "Yadro antigeniga IgM paydo bo'lishi",
+    "Vaksinadan keyin antitelolar aniqlanishi"
+   ],
+   "x": "«HBsAg ning olti oydan ortiq saqlanishi surunkali infeksiyani bildiradi.»"
+  },
+  {
+   "q": "Vaksinadan keyin qaysi markerlar aniqlanadi?",
+   "c": "Faqat yuza antigeniga antitelolar",
+   "w": [
+    "Yadro antigeniga IgM antitelolar",
+    "Yadro antigeniga IgG antitelolar",
+    "HBsAg va HBeAg antigenlari"
+   ],
+   "x": "«Vaksinadan keyin faqat yuza antigeniga antitelolar aniqlanadi.»"
+  },
+  {
+   "q": "Qonda virus DNKsini miqdoriy aniqlash qaysi usul bilan bajariladi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Genotipni sekvenirlash",
+    "Jigar fermentlari miqdori",
+    "Peginterferon preparati"
+   ],
+   "x": "«Qonda virus DNKsini polimeraza zanjir reaksiyasi bilan miqdoriy aniqlash faol ko'payish, davolash zarurati va samaradorligini baholash uchun asosiy ko'rsatkich.»"
+  },
+  {
+   "q": "Surunkali gepatit B da virus polimerazasini qaysi preparatlar to'xtatadi?",
+   "c": "Entekavir va tenofovir",
+   "w": [
+    "Peginterferon va immunoglobulin",
+    "Rekombinant vaksina va antitelolar",
+    "Immunoglobulin va rekombinant vaksina"
+   ],
+   "x": "«Surunkali gepatit B da nukleozid va nukleotid analoglari, masalan entekavir va tenofovir, virus polimerazasini to'xtatadi.»"
+  },
+  {
+   "q": "HBsAg musbat onadan tug'ilgan chaqaloqqa vaksinadan tashqari nima yuboriladi?",
+   "c": "Maxsus immunoglobulin",
+   "w": [
+    "Nukleozid analoglari",
+    "Peginterferon yuborish",
+    "Uch dozali vaksina"
+   ],
+   "x": "«HBsAg musbat onadan tug'ilgan chaqaloqqa vaksinadan tashqari maxsus immunoglobulin yuboriladi.»"
+  },
+  {
+   "q": "Gepatit B da hujayra shikastlanishi nima tufayli rivojlanadi?",
+   "c": "Immun javob tufayli",
+   "w": [
+    "Virusning to'g'ridan-to'g'ri ta'siri tufayli",
+    "Jigar fibrozi tufayli",
+    "Davolash to'xtatilishi tufayli"
+   ],
+   "x": "«Hujayra shikastlanishi virusning to'g'ridan-to'g'ri ta'siridan ko'ra immun javob tufayli rivojlanadi»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Viruslarning eng keng tarqalgan qochish usuli qaysi?",
+   "c": "Tanuvchi epitoplarni o'zgartirish",
+   "w": [
+    "Interferon retseptorini bloklash",
+    "Komplement oqsilini sintezlash",
+    "Apoptozni bostirish"
+   ],
+   "x": "«Antitelo va T-limfotsit tanuvchi epitoplarni o'zgartirish eng keng tarqalgan qochish usuli.»"
+  },
+  {
+   "q": "Gripp virusida qaysi hodisalar ko'p variantlar paydo bo'lishiga olib keladi?",
+   "c": "Antigen dreyfi va shifti",
+   "w": [
+    "Latentlik va persistensiya",
+    "Latentlik va qayta faollashish",
+    "Provirus va latentlik"
+   ],
+   "x": "«Gripp virusida antigen dreyfi va shifti, OIV da teskari transkriptaza xatolari tufayli ko'p variantlar paydo bo'ladi.»"
+  },
+  {
+   "q": "Gerpesviruslar qayerda latent holatda saqlanadi?",
+   "c": "Nerv tugunlari va limfotsitlarda",
+   "w": [
+    "Monotsit va makrofaglarda",
+    "T-xelper hujayralarda",
+    "Hujayra xromosomasida"
+   ],
+   "x": "«Gerpesviruslar nerv tugunlari va limfotsitlarda genomi ifodalanmaydigan latent holatda saqlanadi, immun tizim uni ko'rmaydi.»"
+  },
+  {
+   "q": "Retroviruslar genomi hujayrada qayerga qo'shiladi?",
+   "c": "Hujayra xromosomasiga",
+   "w": [
+    "Hujayra qobig'iga",
+    "Nerv tuguniga",
+    "Qon plazmasiga"
+   ],
+   "x": "«Retroviruslar genomi hujayra xromosomasiga qo'shiladi.»"
+  },
+  {
+   "q": "Denge isitmasida antitelo ta'sirida kasallik nima sababdan og'irlashadi?",
+   "c": "Virus kompleksi hujayralarga kiradi",
+   "w": [
+    "Virus antitelolarni bog'laydi",
+    "Virus qon plazmasiga chiqmaydi",
+    "Virus oqsili glikanlar bilan qoplanadi"
+   ],
+   "x": "«Antitelo ta'sirida virus kompleksi hujayralarga kirishi mumkin, bu denge isitmasida kasallik og'irlashuviga olib keladi.»"
+  },
+  {
+   "q": "Qaysi viruslar komplement kaskadini to'xtatuvchi oqsillar hosil qiladi?",
+   "c": "Poksviruslar va gerpesviruslar",
+   "w": [
+    "Adenoviruslar va retroviruslar",
+    "Qizamiq va denge viruslari",
+    "Gripp va OIV viruslari"
+   ],
+   "x": "«Poksviruslar va gerpesviruslar komplement kaskadini to'xtatuvchi oqsillar hosil qiladi.»"
+  },
+  {
+   "q": "Sitotoksik T-limfotsitlar virus peptidlarini qaysi molekula bilan taniydi?",
+   "c": "Gistomoslik kompleksi",
+   "w": [
+    "Interferon retseptori",
+    "Komplement kaskadi",
+    "Fc retseptorlari"
+   ],
+   "x": "«Sitotoksik T-limfotsitlar virus peptidlarini bosh gistomoslik kompleksining birinchi sinfi bilan taniydi.»"
+  },
+  {
+   "q": "OIV qaysi hujayralarni zararlab immun javobning markaziy bo'g'inini yo'q qiladi?",
+   "c": "T-xelper hujayralarni",
+   "w": [
+    "B-limfotsitlarni",
+    "Monotsit va makrofaglarni",
+    "Tabiiy killerlarni"
+   ],
+   "x": "«OIV T-xelper hujayralarni zararlab, immun javobning markaziy bo'g'inini yo'q qiladi.»"
+  },
+  {
+   "q": "Qizamiq virusi qanday holatga olib keladi?",
+   "c": "Immunosupressiya holatiga",
+   "w": [
+    "Doimiy latentlik holatiga",
+    "Antigen shifti holatiga",
+    "Surunkali latent holatga"
+   ],
+   "x": "«Qizamiq virusi vaqtinchalik immunosupressiyaga olib keladi.»"
+  },
+  {
+   "q": "Adenoviruslar apoptozni qanday boshqaradi?",
+   "c": "Apoptozga qarshi oqsillar hosil qiladi",
+   "w": [
+    "Hujayra o'limini faollashtiradi",
+    "Interferon retseptorini bloklaydi",
+    "Antitelolarni bog'laydigan oqsil hosil qiladi"
+   ],
+   "x": "«adenoviruslar, gerpesviruslar va poksviruslar apoptozga qarshi oqsillar hosil qiladi.»"
+  },
+  {
+   "q": "Immun tizimga kam tushadigan qaysi joylarda viruslar saqlanishi mumkin?",
+   "c": "Nerv to'qimasi, ko'z va moyaklarda",
+   "w": [
+    "Qon plazmasi va limfotsitlarda",
+    "Zararlangan hujayra yuzasida",
+    "Immun hujayralar ichida"
+   ],
+   "x": "«Viruslar immun tizimga kam tushadigan joylarda, masalan nerv to'qimasi, ko'z va moyaklarda saqlanishi mumkin.»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Rotavirus genomi nechta bo'lakka bo'lingan?",
+   "c": "11 bo'lakka",
+   "w": [
+    "Uch bo'lakka",
+    "Bir bo'lakka",
+    "To'rt bo'lakka"
+   ],
+   "x": "«Genomi 11 bo'lakka bo'lingan ikki zanjirli RNK, kapsid uch qavatli.»"
+  },
+  {
+   "q": "Qaysi rotavirus zarrachalari yuqumlilikka ega?",
+   "c": "To'liq uch qavatli zarrachalar",
+   "w": [
+    "Bo'sh bir qavatli zarrachalar",
+    "Faqat ichki kapsid zarrachasi",
+    "Genom segmentlari zarrachalari"
+   ],
+   "x": "«Faqat to'liq, uch qavatli zarrachalar yuqumlilikka ega.»"
+  },
+  {
+   "q": "Rotavirusning qaysi oqsillari genotiplash uchun asosiy nishon?",
+   "c": "VP7 va VP4 oqsillari",
+   "w": [
+    "NSP4 enterotoksin oqsili",
+    "Disaxaridaza fermentlari",
+    "Genom segmentlari oqsillari"
+   ],
+   "x": "«Tashqi kapsid oqsillari VP7 va VP4 genotiplash va neytrallovchi antitelolar uchun asosiy nishon.»"
+  },
+  {
+   "q": "Rotavirus ichak epiteliysida qanday o'zgarish chaqiradi?",
+   "c": "Ichak vorsinkalarini qisqartiradi",
+   "w": [
+    "Ichak vorsinkalarini kengaytiradi",
+    "Disaxaridazalar miqdorini oshiradi",
+    "Oziq moddalarni so'rishni kuchaytiradi"
+   ],
+   "x": "«Virus ingichka ichak epiteliysida ko'payib, hujayralarni nobud qiladi va ichak vorsinkalarini qisqartiradi.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasida qusish qancha davom etadi?",
+   "c": "Bir-ikki kun",
+   "w": [
+    "Taxminan bir hafta",
+    "Bir-to'rt kun",
+    "Bir oy"
+   ],
+   "x": "«Qusish bir-ikki kundan so'ng to'xtaydi, diareya taxminan bir hafta davom etadi.»"
+  },
+  {
+   "q": "Axlat namunasi laboratoriyaga qancha vaqt ichida yetkaziladi?",
+   "c": "24–48 soat ichida",
+   "w": [
+    "Bir-to'rt kun ichida",
+    "Bir hafta ichida",
+    "Bir oy ichida"
+   ],
+   "x": "«Axlat toza, dezinfektant qoldiqlarisiz idishga olinadi, sovutgichda saqlanadi va 24–48 soat ichida laboratoriyaga yetkaziladi.»"
+  },
+  {
+   "q": "Elektron mikroskopiyada axlat suspenziyasida qanday virionlar ko'rinadi?",
+   "c": "G'ildirak shaklidagi virionlar",
+   "w": [
+    "Sharsimon bir qavatli virionlar",
+    "Bir qavatli kapsid virionlari",
+    "Segmentlangan RNK virionlari"
+   ],
+   "x": "«Elektron mikroskopiyada axlat suspenziyasida g'ildirak shaklidagi virionlar bevosita ko'rinadi.»"
+  },
+  {
+   "q": "Axlatda virus antigenini qaysi usul aniqlaydi?",
+   "c": "Immunoferment tahlili",
+   "w": [
+    "Elektron mikroskopiya",
+    "Sekvenirlash usuli",
+    "Serologik tekshiruv"
+   ],
+   "x": "«Immunoferment tahlili yoki immunoxromatografik tezkor test axlatda virus antigenini aniqlaydi.»"
+  },
+  {
+   "q": "Emlangan bolalarda antigen testi qanday natija berishi mumkin?",
+   "c": "Soxta musbat natija",
+   "w": [
+    "Soxta manfiy natija",
+    "Genotip aniqlash natijasi",
+    "Aniq tashxis natijasi"
+   ],
+   "x": "«Emlangan bolalarda vaksina virusi qisqa muddat ajralib, soxta musbat natijani chalkashtirishi mumkin, shuning uchun emlash sanasi hisobga olinadi.»"
+  },
+  {
+   "q": "Polyakrilamid gel elektroforezi nimani ko'rsatadi?",
+   "c": "RNK segmentlarining xarakterli naqshini",
+   "w": [
+    "Virus antigenini axlatda aniqlash",
+    "Virus yuklamasini miqdoriy baholash",
+    "VP7 va VP4 genotipini aniqlash"
+   ],
+   "x": "«Polyakrilamid gel elektroforezi RNK segmentlarining xarakterli naqshini ko'rsatadi, bu epidemik o'choqda shtammlarni solishtirish uchun qadimdan qo'llanadi.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasida asosiy davolash chorasi qaysi?",
+   "c": "Suyuqlik va elektrolitlarni qaytarish",
+   "w": [
+    "Antibiotiklar bilan davolash",
+    "Tirik vaksinalar bilan davolash",
+    "Axlatni dezinfeksiya qilish"
+   ],
+   "x": "«Asosiy chora og'iz orqali yoki vena ichiga suyuqlik va elektrolitlarni qaytarish, ya'ni degidratatsiyaning oldini olish.»"
+  }
+ ]
+}

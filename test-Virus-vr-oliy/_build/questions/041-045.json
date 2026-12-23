@@ -1,0 +1,512 @@
+{
+ "041": [
+  {
+   "q": "Sekin infeksiyalarda yashirin davr qancha davom etadi?",
+   "c": "bir necha oydan o'nlab yillargacha",
+   "w": [
+    "bir necha yildan so'ng rivojlanadi",
+    "bir-ikki yilda o'lim bilan tugaydi",
+    "bir necha oydan so'ng tugaydi"
+   ],
+   "x": "«Sekin infeksiyalarda yashirin davr bir necha oydan o'nlab yillargacha davom etadi, kasallik asta-sekin rivojlanadi va o'lim bilan tugaydi.»"
+  },
+  {
+   "q": "Sekin avj oluvchi infeksiyalar asosan qaysi tizimni zararlaydi?",
+   "c": "markaziy asab tizimini",
+   "w": [
+    "ichak to'qimalarini",
+    "miya pardasini",
+    "immun tizimini"
+   ],
+   "x": "«Ular asosan markaziy asab tizimini zararlaydi va yallig'lanishsiz yoki kuchsiz yallig'lanish bilan kechadi.»"
+  },
+  {
+   "q": "Prionlar qanday tuzilishga ega yuqumli agent hisoblanadi?",
+   "c": "nuklein kislotasiz yuqumli oqsil",
+   "w": [
+    "bir zanjirli RNK virusi",
+    "qo'shaloq zanjirli DNK virusi",
+    "nuklein kislotali amiloid"
+   ],
+   "x": "«Prionlar nuklein kislotasiz, o'zgargan konformatsiyali yuqumli oqsildir.»"
+  },
+  {
+   "q": "O'tkir osti sklerozlovchi panensefalit qaysi virus bilan bog'liq?",
+   "c": "qizamiq virusi",
+   "w": [
+    "JC poliomavirus",
+    "qizilcha virusi",
+    "OIV virusi"
+   ],
+   "x": "«Virusli sekin infeksiyalarga kiradi: o'tkir osti sklerozlovchi panensefalit (qizamiq virusi), progressiv ko'p o'choqli leykoensefalopatiya (JC poliomavirus)»"
+  },
+  {
+   "q": "Prionlarni zararsizlantirish uchun qanday rejim talab etiladi?",
+   "c": "yuqori haroratdagi avtoklavlash",
+   "w": [
+    "oddiy dezinfeksiya bilan ishlov",
+    "ultrabinafsha bilan ishlov berish",
+    "qaynatish bilan ishlov berish"
+   ],
+   "x": "«Maxsus rejimlar, masalan yuqori haroratdagi avtoklavlash yoki kuchli ishqor bilan ishlov berish talab etiladi.»"
+  },
+  {
+   "q": "Normal hujayra oqsili PrPC qayerda joylashgan?",
+   "c": "neyronlar membranasida",
+   "w": [
+    "miya to'qimasida",
+    "amiloid to'plamlarda",
+    "ichak to'qimasida"
+   ],
+   "x": "«Normal hujayra oqsili PrPC neyronlar membranasida joylashgan.»"
+  },
+  {
+   "q": "Spongiform ensefalopatiya nomi miya to'qimasidagi qanday o'zgarishdan kelib chiqqan?",
+   "c": "vakuolalar, ya'ni g'ovaklar",
+   "w": [
+    "amiloid to'plamlar",
+    "yallig'lanish o'choqlari",
+    "neyronlar membranasi"
+   ],
+   "x": "«Neyronlar o'ladi, miya to'qimasida vakuolalar, ya'ni g'ovaklar paydo bo'ladi»"
+  },
+  {
+   "q": "Kuru kasalligining kelib chiqishida qaysi omil bo'lgan?",
+   "c": "marosimiy kannibalizm",
+   "w": [
+    "zararlangan oziqa",
+    "qon quyish",
+    "jarrohlik asboblari"
+   ],
+   "x": "«Kuru kasalligi marosimiy kannibalizm bilan bog'liq edi.»"
+  },
+  {
+   "q": "Prion kasalliklarida orqa miya suyuqligida qaysi oqsil aniqlanadi?",
+   "c": "14-3-3 oqsili",
+   "w": [
+    "PrPC oqsili",
+    "amiloid oqsili",
+    "IgG oqsili"
+   ],
+   "x": "«Prion kasalliklarida orqa miya suyuqligida 14-3-3 oqsili, elektroentsefalografiyada xarakterli davriy kompleks»"
+  },
+  {
+   "q": "Qaysi usul orqa miya suyuqligida patologik oqsilning juda kam miqdorini aniqlaydi?",
+   "c": "real vaqtli kvaking-induksiyalangan konversiya",
+   "w": [
+    "immunoblot yoki immunogistokimyo",
+    "elektroentsefalografiya va magnit-rezonans",
+    "polimeraza zanjir reaksiyasi"
+   ],
+   "x": "«Yangi usullar, masalan real vaqtli kvaking-induksiyalangan konversiya, orqa miya suyuqligida patologik oqsilning juda kam miqdorini aniqlaydi.»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Skrining uchun asosan qaysi tahlil ishlatiladi?",
+   "c": "immunoferment tahlili",
+   "w": [
+    "immunoblot tahlili",
+    "oqim sitometriyasi",
+    "genotipik sekvenirlash"
+   ],
+   "x": "«Skrining uchun asosan immunoferment tahlili ishlatiladi.»"
+  },
+  {
+   "q": "To'rtinchi avlod testlari antitelolardan tashqari qaysi antigenni aniqlaydi?",
+   "c": "p24 antigenini",
+   "w": [
+    "CD4 antigenini",
+    "CD8 antigenini",
+    "DNK antigenini"
+   ],
+   "x": "«Zamonaviy to'rtinchi avlod testlari antitelolarni ham, p24 antigenini ham aniqlaydi.»"
+  },
+  {
+   "q": "Tezkor testlar qancha vaqtda natija beradi?",
+   "c": "15–30 daqiqada",
+   "w": [
+    "bir necha haftada",
+    "o'n kundan keyin",
+    "15–30 haftada"
+   ],
+   "x": "«Tezkor testlar xona haroratida qon, so'lak yoki zardobda 15–30 daqiqada natija beradi.»"
+  },
+  {
+   "q": "Virus RNKsini polimeraza zanjir reaksiyasi bilan aniqlash zararlanishdan qancha vaqt keyin musbat bo'ladi?",
+   "c": "taxminan o'n kundan keyin",
+   "w": [
+    "taxminan o'n sakkiz oydan keyin",
+    "taxminan o'n daqiqadan keyin",
+    "taxminan o'n haftadan keyin"
+   ],
+   "x": "«U zararlanishdan taxminan o'n kundan keyin musbat bo'ladi.»"
+  },
+  {
+   "q": "Og'ir immun tanqisligi kuzatiladigan CD4 limfotsitlari soni qancha?",
+   "c": "200 hujayra/mikrolitrdan past",
+   "w": [
+    "200 hujayra/mikrolitrdan yuqori",
+    "15 hujayra/mikrolitrdan past",
+    "30 hujayra/mikrolitrdan past"
+   ],
+   "x": "«Soni 200 hujayra/mikrolitrdan past bo'lsa, og'ir immun tanqisligi kuzatiladi.»"
+  },
+  {
+   "q": "Chaqaloqda OIV ona antitelolari qancha vaqtgacha saqlanadi?",
+   "c": "o'n sakkiz oygacha",
+   "w": [
+    "o'n sakkiz haftagacha",
+    "bir necha oygacha",
+    "o'n kundan oldin"
+   ],
+   "x": "«OIV ona antitelolari yo'ldosh orqali o'tadi va chaqaloqda o'n sakkiz oygacha saqlanadi»"
+  },
+  {
+   "q": "Bolalarda OIV tashxisi nimani aniqlash bilan qo'yiladi?",
+   "c": "virus DNK yoki RNKsini",
+   "w": [
+    "ona antitelolarini",
+    "p24 antigenini",
+    "CD4 limfotsitlarini"
+   ],
+   "x": "«Tashxis virus DNK yoki RNKsini aniqlash bilan, odatda tug'ilgandan keyin bir necha haftada va takroran o'tkaziladi.»"
+  },
+  {
+   "q": "Davolash samarasiz bo'lsa, virusga qaysi test o'tkaziladi?",
+   "c": "genotipik chidamlilik testi",
+   "w": [
+    "immunoblot testi",
+    "o'z-o'zini tekshirish testi",
+    "CD4 sanash testi"
+   ],
+   "x": "«Davolash samarasiz bo'lsa, virus genotipik chidamlilik testi o'tkaziladi.»"
+  },
+  {
+   "q": "Muvaffaqiyatli davolashda virus yuklamasi qanday bo'ladi?",
+   "c": "yuklama aniqlanmaydigan darajaga tushadi",
+   "w": [
+    "yuklama oshishi kuzatiladi",
+    "yuklama takroran tekshiriladi",
+    "yuklama chidamlilikni ko'rsatadi"
+   ],
+   "x": "«Muvaffaqiyatli davolashda yuklama aniqlanmaydigan darajaga tushadi.»"
+  },
+  {
+   "q": "Namunalarni tashishda qanday qadoq ishlatiladi?",
+   "c": "uch qavatli qadoq",
+   "w": [
+    "bir qavatli qadoq",
+    "ikki qavatli qadoq",
+    "to'rt qavatli qadoq"
+   ],
+   "x": "«Tashishda kontaktni oldini oluvchi uch qavatli qadoq ishlatiladi.»"
+  }
+ ],
+ "043": [
+  {
+   "q": "Birinchi bosqichda virus yuza oqsili nimaga bog'lanadi?",
+   "c": "hujayra yuzasidagi retseptorga",
+   "w": [
+    "hujayra ichidagi ribosomalarga",
+    "hujayra yadrosidagi polimerazaga",
+    "hujayra ichidagi fermentlarga"
+   ],
+   "x": "«Birinchi bosqichda virus yuza oqsili hujayra yuzasidagi o'ziga xos retseptorga bog'lanadi.»"
+  },
+  {
+   "q": "SARS-CoV-2 hujayraga qaysi retseptor orqali birikadi?",
+   "c": "ACE2 retseptoriga",
+   "w": [
+    "CD4 retseptoriga",
+    "sialik kislotaga",
+    "xemokin retseptoriga"
+   ],
+   "x": "«Masalan, OIV CD4 va xemokin retseptorlari, gripp viruslari sialik kislota, SARS-CoV-2 esa ACE2 ga birikadi.»"
+  },
+  {
+   "q": "Amantadin gripp virusining qaysi tuzilmasini to'sadi?",
+   "c": "M2 ion kanalini",
+   "w": [
+    "virus proteazasini",
+    "teskari transkriptazani",
+    "neyraminidaza kanalini"
+   ],
+   "x": "«Amantadin gripp virusining M2 ion kanalini to'sib, qobiqni yo'qotishni cheklaydi.»"
+  },
+  {
+   "q": "Gerpes va adenoviruslar hujayraning qayerida ko'payadi?",
+   "c": "hujayra yadrosida",
+   "w": [
+    "hujayra sitoplazmasida",
+    "hujayra membranasida",
+    "hujayra devorida"
+   ],
+   "x": "«Qo'shaloq zanjirli DNK viruslari, masalan gerpes va adenoviruslar, hujayra yadrosida ko'payadi va hujayra polimerazasidan foydalanadi.»"
+  },
+  {
+   "q": "Qobiqli viruslar hujayradan qanday usulda chiqadi?",
+   "c": "kurtaklanib chiqadi",
+   "w": [
+    "lizis bilan chiqadi",
+    "hujayrani parchalab chiqadi",
+    "endotsitoz bilan chiqadi"
+   ],
+   "x": "«Qobiqli viruslar kurtaklanib chiqadi, shunda hujayra ancha vaqt tirik qoladi va virus ishlab chiqarishda davom etadi.»"
+  },
+  {
+   "q": "Oseltamivir va zanamivir qaysi fermentni bloklaydi?",
+   "c": "neyraminidaza fermentini",
+   "w": [
+    "virus proteazasini",
+    "teskari transkriptazani",
+    "virus polimerazasini"
+   ],
+   "x": "«Oseltamivir va zanamivir neyraminidazani bloklab, yangi virionlarning chiqishini cheklaydi.»"
+  },
+  {
+   "q": "Bir bosqichli o'sish tajribasida virus miqdori oshishidan oldin qaysi davr bo'ladi?",
+   "c": "eklips davri",
+   "w": [
+    "plato davri",
+    "lizogeniya davri",
+    "kirish davri"
+   ],
+   "x": "«Avval eklips davri bo'lib, hujayra ichida yuqumli virus topilmaydi»"
+  },
+  {
+   "q": "Mo'tadil fagda genom xromosomaga qo'shilib nimaga aylanadi?",
+   "c": "profagga aylanadi",
+   "w": [
+    "xromosomaga aylanadi",
+    "virionga aylanadi",
+    "nukleokapsidga aylanadi"
+   ],
+   "x": "«Litik fagda hujayra o'ladi, mo'tadil fagda esa genom xromosomaga qo'shilib profagga aylanadi.»"
+  },
+  {
+   "q": "Polimeraza zanjir reaksiyasi natijasi nimani ko'rsatadi?",
+   "c": "genom borligini",
+   "w": [
+    "virus ko'payayotganini",
+    "hujayra tropizmini",
+    "antitelo ta'sirini"
+   ],
+   "x": "«polimeraza zanjir reaksiyasi natijasi virusning ko'payayotganini bildirmasdan, faqat genom borligini ko'rsatadi.»"
+  },
+  {
+   "q": "Qobiqli viruslarda yig'ilishda glikoproteinlar qayerga joylashadi?",
+   "c": "hujayra membranasiga",
+   "w": [
+    "hujayra yadrosiga",
+    "hujayra ribosomasiga",
+    "endosoma membranasiga"
+   ],
+   "x": "«Qobiqli viruslarda glikoproteinlar hujayra membranasiga joylashib»"
+  }
+ ],
+ "044": [
+  {
+   "q": "Paragripp viruslari qaysi oilaga kiradi?",
+   "c": "Paramyxoviridae oilasiga",
+   "w": [
+    "adenoviruslar oilasiga",
+    "koronaviruslar oilasiga",
+    "gripp viruslari oilasiga"
+   ],
+   "x": "«Ular Paramyxoviridae oilasiga kiradi va gripp viruslaridan farqlanadi.»"
+  },
+  {
+   "q": "Paragripp viruslarining genomi qanday?",
+   "c": "bir zanjirli manfiy RNK",
+   "w": [
+    "qo'shaloq zanjirli manfiy RNK",
+    "bir zanjirli musbat RNK",
+    "bir zanjirli manfiy DNK"
+   ],
+   "x": "«Paragripp viruslari qobiqli, plevromorf, o'lchami 150–250 nm, genomi bir zanjirli manfiy RNK.»"
+  },
+  {
+   "q": "Hiqildoq va traxeyani shikastlab, krup chaqiradigan turlar qaysilar?",
+   "c": "birinchi va ikkinchi turlar",
+   "w": [
+    "uchinchi va to'rtinchi turlar",
+    "uchinchi tur",
+    "to'rtinchi tur"
+   ],
+   "x": "«Birinchi va ikkinchi turlar hiqildoq va traxeyani shikastlab, krup chaqiradi.»"
+  },
+  {
+   "q": "Uchinchi tur pastki yo'llarni zararlab, qaysi kasalliklarga olib keladi?",
+   "c": "bronxiolit va zotiljamga",
+   "w": [
+    "krup va stridorga",
+    "burun oqishi va yo'talga",
+    "krup va difteriyaga"
+   ],
+   "x": "«Uchinchi tur pastki yo'llarni zararlab, bronxiolit va zotiljamga olib keladi.»"
+  },
+  {
+   "q": "To'g'ridan-to'g'ri immunofluoressensiya natijasi qancha vaqtda tayyor bo'ladi?",
+   "c": "bir-ikki soatda",
+   "w": [
+    "bir-besh kun ichida",
+    "bir necha haftada",
+    "bir hafta ichida"
+   ],
+   "x": "«Natija bir-ikki soatda tayyor bo'ladi. Usul bir vaqtda gripp A, B, RSV, adenovirus va paragripp viruslarini aniqlay oladi.»"
+  },
+  {
+   "q": "Qaysi usul eng sezgir va o'ziga xos hisoblanadi?",
+   "c": "teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "to'g'ridan-to'g'ri immunofluoressensiya usuli",
+    "gemadsorbsiyani to'xtatish reaksiyasi",
+    "kompleksni bog'lash reaksiyasi"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir va o'ziga xos usul, to'rt turni ajratadi.»"
+  },
+  {
+   "q": "Virus qaysi hujayra kulturasida ajratiladi?",
+   "c": "maymun buyragi hujayra kulturasida",
+   "w": [
+    "tovuq buyragi hujayra kulturasida",
+    "odam buyragi hujayra kulturasida",
+    "maymun embrioni hujayra kulturasida"
+   ],
+   "x": "«Virus maymun buyragi hujayra kulturasida yoki tovuq embrionida ajratiladi.»"
+  },
+  {
+   "q": "Serologik tashxisda yaqinda infeksiyani nima ko'rsatadi?",
+   "c": "titrning to'rt barobar oshishi",
+   "w": [
+    "titrning ikki barobar oshishi",
+    "titrning to'rt barobar kamayishi",
+    "titrning uch barobar oshishi"
+   ],
+   "x": "«Titrning to'rt barobar oshishi yaqinda infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Difteriyada krupdan farqli ravishda qanday belgilar bo'ladi?",
+   "c": "yopishgan parda va yuqori zaharlanish",
+   "w": [
+    "burun oqishi va tomoq og'rig'i",
+    "qichqiriqsimon yo'tal va stridor",
+    "ovozning bo'g'iqligi va nafas qisilishi"
+   ],
+   "x": "«Krup uchun xarakterli yo'tal va stridor, lekin difteriyada yopishgan parda va yuqori zaharlanish bo'ladi.»"
+  },
+  {
+   "q": "Krupda nafas yo'llari shishini nima kamaytiradi?",
+   "c": "glyukokortikoidlar va adrenalin ingalyatsiyasi",
+   "w": [
+    "ribavirin va immunoglobulin ingalyatsiyasi",
+    "suyuqlik va nafas yo'lini namlash",
+    "antivirallar va ribavirin qabul qilish"
+   ],
+   "x": "«Krupda glyukokortikoidlar va adrenalin ingalyatsiyasi nafas yo'llari shishini kamaytiradi.»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Poliovirus uchun qaysi retseptor xizmat qiladi?",
+   "c": "CD155 retseptori",
+   "w": [
+    "CD4 retseptori",
+    "ACE2 retseptori",
+    "CXCR4 retseptori"
+   ],
+   "x": "«Poliovirus uchun CD155, OIV uchun CD4 va CCR5 yoki CXCR4, gripp uchun sialik kislotalar, SARS-CoV-2 uchun ACE2 retseptorlari xizmat qiladi.»"
+  },
+  {
+   "q": "Hujayra va to'qimaning virusga sezgirligini nima belgilaydi?",
+   "c": "retseptor mavjudligi",
+   "w": [
+    "fuziya oqsili mavjudligi",
+    "antitelolar mavjudligi",
+    "kapsid mavjudligi"
+   ],
+   "x": "«Retseptor mavjudligi hujayra va to'qimaning sezgirligini belgilaydi.»"
+  },
+  {
+   "q": "Genomni yadroga yetkazishda harakat qaysi hujayra motor oqsillari bilan amalga oshadi?",
+   "c": "mikronaychalar va dinein",
+   "w": [
+    "kletrin va kaveola",
+    "makropinotsitoz va kaveola",
+    "glikozaminoglikanlar va ACE2"
+   ],
+   "x": "«Harakat mikronaychalar va dinein kabi hujayra motor oqsillari bilan amalga oshadi.»"
+  },
+  {
+   "q": "Fuziya ingibitori enfuvirtid qaysi virusning kirishini to'sadi?",
+   "c": "OIV kirishini",
+   "w": [
+    "gripp kirishini",
+    "poliovirus kirishini",
+    "RSV kirishini"
+   ],
+   "x": "«Fuziya ingibitorlari, masalan enfuvirtid, OIV kirishini to'sadi.»"
+  },
+  {
+   "q": "Qobiqsiz viruslarning kapsid oqsili endosoma membranasiga qanday ta'sir qiladi?",
+   "c": "teshik hosil qiladi yoki buzadi",
+   "w": [
+    "membranani birlashtiradi",
+    "membranani yaqinlashtiradi",
+    "endosomaga tushadi"
+   ],
+   "x": "«kapsid oqsili konformatsiyasi o'zgarib, endosoma membranasida teshik hosil qiladi yoki uni buzadi»"
+  },
+  {
+   "q": "OIV qaysi hujayralarni ham zararlay oladi?",
+   "c": "bo'linmaydigan hujayralarni",
+   "w": [
+    "bo'linayotgan hujayralarni",
+    "ko'p yadroli hujayralarni",
+    "retseptorsiz hujayralarni"
+   ],
+   "x": "«OIV bo'linmaydigan hujayralarni ham zararlay oladi»"
+  },
+  {
+   "q": "Qizamiq va RSV infeksiyasida qaysi hodisa xarakterli?",
+   "c": "sinsitiy paydo bo'ladi",
+   "w": [
+    "endosoma paydo bo'ladi",
+    "kapsid paydo bo'ladi",
+    "kaveola paydo bo'ladi"
+   ],
+   "x": "«Hujayralar qo'shilishi natijasida ko'p yadroli yirik hujayralar, sinsitiy, paydo bo'ladi. Qizamiq va RSV infeksiyasida sinsitiy xarakterli.»"
+  },
+  {
+   "q": "Bakteriofag bakteriya devoriga nima orqali bog'lanadi?",
+   "c": "reseptor tolalari",
+   "w": [
+    "tikanli glikoproteinlar",
+    "kapsid oqsili",
+    "fuziya oqsili"
+   ],
+   "x": "«Bakteriofag bakteriya devoriga o'z reseptor tolalari orqali bog'lanadi, dum qismi qisqarib, DNKni hujayra ichiga kiritadi.»"
+  },
+  {
+   "q": "Maravirok qaysi retseptorni to'sadi?",
+   "c": "CCR5 retseptorini",
+   "w": [
+    "CD4 retseptorini",
+    "CXCR4 retseptorini",
+    "ACE2 retseptorini"
+   ],
+   "x": "«Ba'zi dori preparatlari retseptorni yoki fuziya oqsilini to'sadi: OIV da maravirok CCR5 ni, enfuvirtid gp41 ni.»"
+  },
+  {
+   "q": "CRISPR bilan nimani o'chirib, virus kirishi uchun zarur omillar aniqlanadi?",
+   "c": "retseptor genini",
+   "w": [
+    "fuziya oqsili genini",
+    "kapsid oqsili genini",
+    "virus oqsili genini"
+   ],
+   "x": "«CRISPR bilan retseptor genini o'chirib, virus kirishi uchun zarur omillar aniqlanadi.»"
+  }
+ ]
+}

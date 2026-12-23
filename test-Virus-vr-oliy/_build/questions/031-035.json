@@ -1,0 +1,562 @@
+{
+ "031": [
+  {
+   "q": "Qrim-Kongo gemorragik isitmasi qo'zg'atuvchisi qaysi avlodga mansub?",
+   "c": "Nairovirus avlodi",
+   "w": [
+    "Hyalomma avlodi",
+    "Bunyavirales avlodi",
+    "Hyalomma tartibi"
+   ],
+   "x": "«Qrim-Kongo gemorragik isitmasi Bunyavirales tartibining Nairovirus avlodi qo'zg'atadigan, o'ta xavfli zoonoz virusli infeksiyadir.»"
+  },
+  {
+   "q": "Qrim-Kongo virusi genomi nechta segmentdan iborat?",
+   "c": "uch segmentdan",
+   "w": [
+    "bir segmentdan",
+    "besh segmentdan",
+    "oltita segmentdan"
+   ],
+   "x": "«Genomi uch segmentdan iborat: katta, o'rta va kichik, ular polimeraza, glikoprotein va nukleoproteinni kodlaydi.»"
+  },
+  {
+   "q": "Qrim-Kongo virusi qaysi yilda ajratilgan?",
+   "c": "1945-yilda",
+   "w": [
+    "2003-yilda",
+    "2012-yilda",
+    "2016-yilda"
+   ],
+   "x": "«Virus 1945-yilda M. P. Chumakov tomonidan ajratilgan.»"
+  },
+  {
+   "q": "Hyalomma kanalari qo'zg'atuvchini avlodga qaysi yo'l orqali o'tkazadi?",
+   "c": "transovarial yo'l",
+   "w": [
+    "kontakt yo'l",
+    "gemorragik yo'l",
+    "kapillyar yo'l"
+   ],
+   "x": "«ular qo'zg'atuvchini avlodga, ya'ni transovarial yo'l bilan ham o'tkazadi.»"
+  },
+  {
+   "q": "Kana chaqqanda yashirin davr qancha davom etadi?",
+   "c": "bir-uch kun",
+   "w": [
+    "besh-oltita kun",
+    "yetti-to'qqizinchi kun",
+    "o'ndan o'ttiz kun"
+   ],
+   "x": "«Yashirin davr kana chaqqanda bir-uch kun, kontakt orqali yuqqanda besh-oltita kungacha.»"
+  },
+  {
+   "q": "Kasallikning birinchi kunlaridan virus RNKsini aniqlaydigan sezgir usul qaysi?",
+   "c": "Teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "Juft zardoblarda titrning oshishini aniqlash",
+    "Sichqon miyasiga yuqtirish usulini qo'llash",
+    "Gemagglyutinatsiya reaksiyasini qo'yish"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi kasallikning birinchi kunlaridan virus RNKsini aniqlaydi»"
+  },
+  {
+   "q": "IgM antitelolari kasallikning qaysi kunlaridan topiladi?",
+   "c": "yetti-to'qqizinchi kunlaridan",
+   "w": [
+    "kasallikning birinchi kunlaridan",
+    "besh-oltita kunlaridan",
+    "bir-uch kunlaridan"
+   ],
+   "x": "«Immunoferment tahlili bilan IgM antitelolari kasallikning yetti-to'qqizinchi kunlaridan topiladi, IgG undan keyin paydo bo'ladi.»"
+  },
+  {
+   "q": "Virusni ajratish uchun qaysi hayvonlar miyasiga yuqtiriladi?",
+   "c": "yosh sichqonlar",
+   "w": [
+    "yosh qoramollar",
+    "yosh quyonlar",
+    "yosh kanalar"
+   ],
+   "x": "«Virusni ajratish uchun yosh sichqonlar miyasiga yuqtirish yoki sezgir hujayra kulturasi ishlatiladi.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida davolashning asosiy turi qaysi?",
+   "c": "simptomatik davo",
+   "w": [
+    "maxsus etiotrop davo",
+    "vaksina bilan davo",
+    "ribavirin bilan davo"
+   ],
+   "x": "«Maxsus etiotrop davo yo'q, davolash simptomatik va intensiv, suyuqlik, qon ivish buzilishini tuzatish, trombotsit va qon mahsulotlarini quyish.»"
+  },
+  {
+   "q": "Profilaktikada eng muhim chora qaysi?",
+   "c": "kanalardan himoya",
+   "w": [
+    "laboratoriya tekshiruvi",
+    "tuzalish davri",
+    "hayvonlar qoni"
+   ],
+   "x": "«Eng muhim chora kanalardan himoya: yopiq kiyim, repellentlar, kanalarni muntazam tekshirish, hayvonlarni akaritsid bilan ishlash.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida o'limning asosiy sababi nima?",
+   "c": "shok va ko'p a'zolar yetishmovchiligi",
+   "w": [
+    "jigar va buyrak shikastlanishi",
+    "qon ivish buzilishi",
+    "burun va oshqozon-ichak qon ketishi"
+   ],
+   "x": "«O'limning asosiy sababi shok va ko'p a'zolar yetishmovchiligidir.»"
+  }
+ ],
+ "032": [
+  {
+   "q": "G'arbiy Nil virusi genomi qanday?",
+   "c": "musbat bir zanjirli RNK",
+   "w": [
+    "manfiy bir zanjirli RNK",
+    "musbat ikki zanjirli RNK",
+    "chiziqli bir zanjirli RNK"
+   ],
+   "x": "«Genomi bitta musbat bir zanjirli RNK bo'lib, bir uzun poliproteinni kodlaydi»"
+  },
+  {
+   "q": "G'arbiy Nil virusining diametri taxminan qancha?",
+   "c": "taxminan 50 nm",
+   "w": [
+    "taxminan 20 nm",
+    "taxminan 70 nm",
+    "taxminan 30 nm"
+   ],
+   "x": "«G'arbiy Nil virusi Flavivirus avlodiga kiradi, qobiqli, ikosaedral nukleokapsidli, kichik, diametri taxminan 50 nm.»"
+  },
+  {
+   "q": "G'arbiy Nil virusi qaysi yilda birinchi bo'lib ajratilgan?",
+   "c": "1937-yilda",
+   "w": [
+    "2012-yilda",
+    "2016-yilda",
+    "2024-yilda"
+   ],
+   "x": "«Virus birinchi bo'lib 1937-yilda Uganda G'arbiy Nil tumanida ajratilgan.»"
+  },
+  {
+   "q": "Virusni uzoq masofalarga kimlar tarqatadi?",
+   "c": "ko'chib yuruvchi qushlar",
+   "w": [
+    "tasodifiy xo'jayin otlar",
+    "otlar va odamlar",
+    "sug'oriladigan yerlar"
+   ],
+   "x": "«Ko'chib yuruvchi qushlar virusni uzoq masofalarga tarqatadi.»"
+  },
+  {
+   "q": "Odam va otning qanday xususiyati chivinni zararlashga yo'l qo'ymaydi?",
+   "c": "past virusemiya",
+   "w": [
+    "kuchli virusemiya",
+    "qisqa yashirin davr",
+    "yuqori immunitet"
+   ],
+   "x": "«Odam va ot tasodifiy xo'jayin hisoblanadi, ularning virusemiyasi past bo'lgani uchun chivinni zararlay olmaydi.»"
+  },
+  {
+   "q": "Zararlanganlarning qancha qismida belgi bo'lmaydi?",
+   "c": "taxminan to'rtdan uch qismida",
+   "w": [
+    "taxminan beshdan bir qismida",
+    "taxminan yuzdan bir qismida",
+    "taxminan to'rtdan bir qismida"
+   ],
+   "x": "«Zararlanganlarning taxminan to'rtdan uch qismida belgi bo'lmaydi.»"
+  },
+  {
+   "q": "G'arbiy Nil isitmasida yashirin davr qancha davom etadi?",
+   "c": "ikki kundan o'n to'rt kungacha",
+   "w": [
+    "ikki kundan besh kungacha",
+    "bir kundan o'n kungacha",
+    "o'n kundan o'n to'rt kungacha"
+   ],
+   "x": "«Yashirin davr odatda ikki kundan o'n to'rt kungacha.»"
+  },
+  {
+   "q": "Boshqa flaviviruslar bilan o'zaro reaksiyada eng o'ziga xos tasdiqlovchi usul qaysi?",
+   "c": "neytrallash reaksiyasi",
+   "w": [
+    "immunoferment tahlili",
+    "polimeraza zanjir reaksiyasi",
+    "sekvenirlash usuli"
+   ],
+   "x": "«Natijani tasdiqlash uchun neytrallash reaksiyasi qo'llanadi: u eng o'ziga xos usul.»"
+  },
+  {
+   "q": "IgM antitelolari immunoferment tahlili bilan nimani ko'rsatadi?",
+   "c": "yaqin infeksiyani",
+   "w": [
+    "o'zaro reaksiyani",
+    "genetik chiziqni",
+    "qushlar o'limini"
+   ],
+   "x": "«Orqa miya suyuqligi yoki zardobda virusga IgM antitelolari immunoferment tahlili bilan aniqlanadi va yaqin infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "G'arbiy Nil isitmasida davolash qaysi tamoyilga asoslanadi?",
+   "c": "simptomatik davo",
+   "w": [
+    "antiviral davo",
+    "immunoglobulin bilan davo",
+    "vaksina bilan davo"
+   ],
+   "x": "«Maxsus davo yo'q, davolash simptomatik: isitma tushirish, suyuqlik, miya shishining oldini olish va nafas yordami.»"
+  },
+  {
+   "q": "Qaysi struktura zararlansa poliomielitga o'xshash sust falaj paydo bo'ladi?",
+   "c": "orqa miya old shoxlari",
+   "w": [
+    "orqa miya suyuqligi",
+    "regionar limfa tugunlari",
+    "qon-miya to'sig'i"
+   ],
+   "x": "«Orqa miya old shoxlari zararlansa, poliomielitga o'xshash sust falaj paydo bo'ladi.»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Ikosaedr nechta qirradan iborat?",
+   "c": "o'ttizta qirradan",
+   "w": [
+    "o'n ikkita qirradan",
+    "yigirma qirradan",
+    "olti qirradan"
+   ],
+   "x": "«Ikosaedr yigirma teng yonli uchburchak yoqdan, o'n ikkita uchdan va o'ttizta qirradan iborat jism.»"
+  },
+  {
+   "q": "Pentonlar nechta qo'shni kapsomer bilan bog'lanadi?",
+   "c": "besh qo'shni",
+   "w": [
+    "uch qo'shni",
+    "ikki qo'shni",
+    "olti qo'shni"
+   ],
+   "x": "«Pentonlar uch uchlarda besh qo'shni bilan, geksonlar esa qirra va yoqlarda olti qo'shni bilan bog'lanadi.»"
+  },
+  {
+   "q": "Prokapsidga DNKni energiya sarflab kiritish qaysi viruslarda uchraydi?",
+   "c": "bakteriofag va gerpesviruslarda",
+   "w": [
+    "ko'p RNKli viruslarda",
+    "pikornaviruslarda va togaviruslarda",
+    "parvoviruslarda va adenoviruslarda"
+   ],
+   "x": "«Birinchisi bakteriofag va gerpesviruslarda, ikkinchisi ko'p RNKli viruslarda uchraydi.»"
+  },
+  {
+   "q": "Triangulyatsiya soni T qancha katta bo'lsa, kapsid qanday bo'ladi?",
+   "c": "ko'p subbirlikdan iborat",
+   "w": [
+    "kam subbirlikdan iborat",
+    "bir xil subbirlikdan iborat",
+    "kam oqsildan iborat"
+   ],
+   "x": "«T qancha katta bo'lsa, kapsid shuncha ko'p subbirlikdan iborat.»"
+  },
+  {
+   "q": "Poliovirusda nima virionni yetiltiradi?",
+   "c": "prokapsid oqsil bo'laklariga ajratilishi",
+   "w": [
+    "skafold oqsillarning chiqib ketishi",
+    "o'rash signalining o'zgarishi",
+    "genomning prokapsidga kiritilishi"
+   ],
+   "x": "«Poliovirusda prokapsid oqsil bo'laklariga ajratilishi virionni yetiltiradi.»"
+  },
+  {
+   "q": "O'rash signalining o'zgarishi virusga qanday ta'sir qiladi?",
+   "c": "yuqumlilikni yo'qotadi",
+   "w": [
+    "kapsidni hosil qiladi",
+    "qobiqni hosil qiladi",
+    "immunogen bo'ladi"
+   ],
+   "x": "«O'rash signalining o'zgarishi yuqumlilikni yo'qotadi.»"
+  },
+  {
+   "q": "Qaysi viruslar qobiqsiz ikosaedral viruslar jumlasiga kiradi?",
+   "c": "adenoviruslar va parvoviruslar",
+   "w": [
+    "gerpesviruslar va togaviruslar",
+    "poksviruslar va bakteriofaglar",
+    "gerpesviruslar va poksviruslar"
+   ],
+   "x": "«Pikornaviruslar, adenoviruslar va parvoviruslar qobiqsiz bo'lib, kapsid orqali hujayraga bog'lanadi.»"
+  },
+  {
+   "q": "T-juft bakteriofaglarda simmetriya qanday?",
+   "c": "boshchasi ikosaedral, dum o'qi spiral",
+   "w": [
+    "boshchasi spiral, dum o'qi ikosaedral",
+    "boshchasi ham, dumi ham ikosaedral",
+    "boshchasi ham, dumi ham spiral"
+   ],
+   "x": "«Eng yaxshi namuna T-juft bakteriofaglar: boshchasi ikosaedral, dum o'qi spiral.»"
+  },
+  {
+   "q": "T-juft fag morfogenezi nechta mustaqil yo'nalishdan iborat?",
+   "c": "uchta mustaqil yo'nalishdan",
+   "w": [
+    "ikkita mustaqil yo'nalishdan",
+    "yigirma mustaqil yo'nalishdan",
+    "o'n ikkita mustaqil yo'nalishdan"
+   ],
+   "x": "«T-juft fag morfogenezi uchta mustaqil yo'nalishdan iborat: boshcha, dum va dum tolalari.»"
+  },
+  {
+   "q": "Yetilmagan zarrachalar qanday bo'ladi?",
+   "c": "yuqumli bo'lmaydi",
+   "w": [
+    "yuqumli bo'ladi",
+    "immunogen bo'lmaydi",
+    "litik ta'sir ko'rsatadi"
+   ],
+   "x": "«Yetilmagan zarrachalar yuqumli bo'lmaydi, shuning uchun yetilishni to'xtatish antiviral yondashuv hisoblanadi.»"
+  },
+  {
+   "q": "Qaysi vaksinalar virus o'xshash zarrachalar asosida yaratilgan?",
+   "c": "papilloma virusi va gepatit B vaksinalari",
+   "w": [
+    "gripp virusi va OIV vaksinalari",
+    "poliovirus va adenovirus vaksinalari",
+    "bakteriofag va parvovirus vaksinalari"
+   ],
+   "x": "«Papilloma virusi va gepatit B vaksinalari shunday asosda yaratilgan.»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Chin chechak qaysi yilda jahon bo'yicha tugatilgan deb e'lon qilingan?",
+   "c": "1980-yilda",
+   "w": [
+    "1796-yilda",
+    "1977-yilda",
+    "2024-yilda"
+   ],
+   "x": "«Kasallik 1980-yilda jahon bo'yicha tugatilgan deb e'lon qilingan»"
+  },
+  {
+   "q": "Variola virusining ko'payishi qayerda kechadi?",
+   "c": "butunlay sitoplazmada",
+   "w": [
+    "limfa tugunlarida",
+    "ichki a'zolarda",
+    "terida va shilliq qavatda"
+   ],
+   "x": "«Genomi chiziqli ikki zanjirli DNK, ko'payishi butunlay sitoplazmada kechadi.»"
+  },
+  {
+   "q": "Jenner birinchi vaksinani qaysi materialni ishlatib yaratgan?",
+   "c": "sigir chechagi materialini",
+   "w": [
+    "maymun chechagi materialini",
+    "suvchechak materialini",
+    "qo'tir materialini"
+   ],
+   "x": "«1796-yilda Jenner sigir chechagi materialini ishlatib, birinchi vaksinani yaratgan.»"
+  },
+  {
+   "q": "Chechakning manbai kim bo'lgan?",
+   "c": "faqat kasal odam",
+   "w": [
+    "maymun va sigir",
+    "kasal hayvon rezervuari",
+    "ifloslangan kiyim"
+   ],
+   "x": "«Manba faqat kasal odam bo'lgan, hayvon rezervuari yo'q.»"
+  },
+  {
+   "q": "Variola major o'lim ko'rsatkichi qancha bo'lgan?",
+   "c": "o'ttiz foizdan yuqori",
+   "w": [
+    "bir foizdan kam",
+    "o'ttiz foizdan kam",
+    "bir foizdan yuqori"
+   ],
+   "x": "«Variola major o'lim ko'rsatkichi o'ttiz foizdan yuqori, variola minor (alastrim) bir foizdan kam bo'lgan.»"
+  },
+  {
+   "q": "Chechakda yashirin davr taxminan necha kun bo'lgan?",
+   "c": "taxminan o'n ikki kun",
+   "w": [
+    "taxminan o'ttiz kun",
+    "taxminan to'rt kun",
+    "taxminan uch kun"
+   ],
+   "x": "«Yashirin davr taxminan o'n ikki kun bo'lgan, so'ng isitma, bosh og'rig'i va bel og'rig'i bilan prodromal davr, keyin toshma boshlangan.»"
+  },
+  {
+   "q": "Variola virusi hozir qayerda saqlanadi?",
+   "c": "cheklangan miqdordagi laboratoriyada",
+   "w": [
+    "tabiatdagi hayvon rezervuarida",
+    "emlangan odamlar organizmida",
+    "ixtisoslashgan markazlarda"
+   ],
+   "x": "«Virus tabiatda yo'q, lekin rasmiy ravishda cheklangan miqdordagi laboratoriyada saqlanadi.»"
+  },
+  {
+   "q": "Chechak vaksinasi qaysi asosda tayyorlangan?",
+   "c": "boshqa orthopoxvirus asosida",
+   "w": [
+    "sigir chechagi asosida",
+    "variola virusi asosida",
+    "maymun chechagi asosida"
+   ],
+   "x": "«Chechak vaksinasi sigir chechagi emas, vaksina virusi, ya'ni boshqa orthopoxvirus asosida tayyorlangan.»"
+  },
+  {
+   "q": "Chechak vaksinasi aloqadan keyin necha kun ichida kasallanishning oldini olishi mumkin?",
+   "c": "to'rt kun ichida",
+   "w": [
+    "bir kun ichida",
+    "o'n ikki kun ichida",
+    "o'ttiz kun ichida"
+   ],
+   "x": "«U aloqadan keyin ham, to'rt kun ichida, kasallanishning oldini olishi mumkin.»"
+  },
+  {
+   "q": "Chin chechakda toshma qaysi joylarda ko'proq bo'ladi?",
+   "c": "yuz va qo'llarda",
+   "w": [
+    "tanada ko'proq",
+    "faqat tanada",
+    "yuz va tanada"
+   ],
+   "x": "«Suvchechakda toshma bir vaqtda turli bosqichda va ko'proq tanada, chin chechakda esa bir xil bosqichda va yuz, qo'llarda ko'proq.»"
+  },
+  {
+   "q": "Tekovirimat qaysi infeksiyalar uchun ishlab chiqilgan?",
+   "c": "poksvirus infeksiyalari",
+   "w": [
+    "sifilis infeksiyalari",
+    "kuydirgi infeksiyalari",
+    "gerpetik infeksiyalar"
+   ],
+   "x": "«Tekovirimat va boshqa dorilar poksvirus infeksiyalari uchun ishlab chiqilgan»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Rabdoviruslar genomi qanday?",
+   "c": "bir zanjirli manfiy RNK",
+   "w": [
+    "bir zanjirli musbat RNK",
+    "segmentlangan manfiy RNK",
+    "bir zanjirli segmentlangan RNK"
+   ],
+   "x": "«Genom bir zanjirli, manfiy qutbli, segmentlanmagan RNK bo'lib, taxminan 11–12 ming nukleotid.»"
+  },
+  {
+   "q": "L harfi qaysi oqsilni bildiradi?",
+   "c": "katta polimeraza",
+   "w": [
+    "matriks oqsili",
+    "fosfoprotein oqsili",
+    "glikoprotein oqsili"
+   ],
+   "x": "«U beshta asosiy oqsilni kodlaydi: N, P, M, G va L. N nukleoprotein, P fosfoprotein, M matriks, G glikoprotein va L katta polimeraza.»"
+  },
+  {
+   "q": "Virus hujayra retseptoriga qaysi oqsil orqali bog'lanadi?",
+   "c": "G oqsil",
+   "w": [
+    "M oqsil",
+    "N oqsil",
+    "L oqsil"
+   ],
+   "x": "«Virus hujayra retseptoriga G oqsil orqali bog'lanib, endotsitoz bilan hujayraga kiradi.»"
+  },
+  {
+   "q": "Matriks oqsili virionda qayerda joylashgan?",
+   "c": "qobiq va nukleokapsid o'rtasida",
+   "w": [
+    "qobiq va yadro o'rtasida",
+    "nukleokapsid va RNK o'rtasida",
+    "qobiq va membrana o'rtasida"
+   ],
+   "x": "«Matriks oqsili qobiq va nukleokapsid o'rtasida joylashgan va yig'ilishni boshqaradi.»"
+  },
+  {
+   "q": "Veziqulyar stomatit virusi qaysi avlodga kiradi?",
+   "c": "Vesiculovirus avlodi",
+   "w": [
+    "Lyssavirus avlodi",
+    "Ephemerovirus avlodi",
+    "Chandipura avlodi"
+   ],
+   "x": "«Vesiculovirus avlodi veziqulyar stomatit virusi va Chandipura virusini»"
+  },
+  {
+   "q": "Virion polimerazasi manfiy RNKdan avval nimani transkripsiya qiladi?",
+   "c": "qisqa lider RNK va mRNK",
+   "w": [
+    "komplementar genom nusxasini",
+    "yangi nukleokapsid oqsilini",
+    "qobiq glikoproteinini"
+   ],
+   "x": "«Virion polimerazasi manfiy RNKdan avval qisqa lider RNK va beshta mRNK transkripsiya qiladi»"
+  },
+  {
+   "q": "Quturish virusi nerv bo'ylab qayerga boradi?",
+   "c": "markaziy asab tizimiga",
+   "w": [
+    "yadro membranasiga",
+    "hayvon so'lagiga",
+    "hujayra retseptoriga"
+   ],
+   "x": "«U zararlangan hayvonning so'lagi bilan tishlash orqali o'tadi, nerv bo'ylab markaziy asab tizimiga boradi.»"
+  },
+  {
+   "q": "Quturishda neyronlarda hosil bo'ladigan eozinofil kiritmalar nima deb ataladi?",
+   "c": "Babesh-Negri tanachalari",
+   "w": [
+    "nukleokapsid tanachalari",
+    "matriks tanachalari",
+    "glikoprotein tanachalari"
+   ],
+   "x": "«Neyronlarda eozinofil kiritmalar, Babesh-Negri tanachalari hosil bo'ladi.»"
+  },
+  {
+   "q": "Quturishdan o'lim asosan qaysi hududlarda uchraydi?",
+   "c": "Osiyo va Afrikada",
+   "w": [
+    "Avstraliya va Osiyoda",
+    "Afrika va Avstraliyada",
+    "Osiyo va Avstraliyada"
+   ],
+   "x": "«Quturish yer yuzida yiliga o'n minglab odamning o'limiga sabab bo'ladi, asosan Osiyo va Afrikada, itlar manba.»"
+  },
+  {
+   "q": "Veziqulyar stomatit virusi odamda qanday kasallik beradi?",
+   "c": "grippga o'xshash yengil kasallik",
+   "w": [
+    "og'ir ensefalit",
+    "quturishga o'xshash kasallik",
+    "efemer isitma"
+   ],
+   "x": "«Veziqulyar stomatit virusi qoramol, ot va cho'chqa og'zi, tuyoq va emchagida pufakchalar keltirib chiqaradi, odamda grippga o'xshash yengil kasallik beradi.»"
+  },
+  {
+   "q": "G oqsili bilan pseudotiplashgan vektorlari gen terapiyasida ishlatiladigan virus qaysi?",
+   "c": "veziqulyar stomatit virusi",
+   "w": [
+    "Mokola va Duvenhage viruslari",
+    "Avstraliya ko'rshapalak lissavirusi",
+    "quturish virusi va Mokola virusi"
+   ],
+   "x": "«veziqulyar stomatit virusi G oqsili bilan pseudotiplashgan vektorlar gen terapiyasi va tadqiqotda keng ishlatiladi.»"
+  }
+ ]
+}
