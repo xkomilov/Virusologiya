@@ -1,0 +1,142 @@
+{
+ "number": 54,
+ "title": "54. Gepatit D virusi tuzilishi va genomi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gepatit D virusi (HDV, delta virus) odamda ma'lum bo'lgan eng kichik RNK viruslaridan biri bo'lib, ko'payishi uchun gepatit B virusining yuza antigeniga muhtoj. Tuzilishi va genomi o'ziga xos, shu sababli ushbu virus alohida oila (Kolmioviridae) ga ajratilgan. Uni bilish tashxis va davolash yo'llarini tushunishga yordam beradi. [1, 2]",
+    "Ushbu mavzuda virion tuzilishi, genom, delta antigenlar, RNK shakli, ribozim, replikatsiya, HBV bilan o'zaro ta'sir, genotiplar, tashxis nishonlari, davolash nishonlari va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Taksonomiya",
+   "content": [
+    "HDV Kolmioviridae oilasi, Deltavirus avlodiga kiradi. Dastlab alohida virus sifatida o'rganilgan, so'nggi tadqiqotlar uni hayvonlarda topilgan deltaviruslar bilan bog'laydi. Virus viroidlarga o'xshash halqasimon RNK genomiga ega, lekin oqsil kodlaydi. [1, 3]",
+    "Odamning boshqa viruslariga uncha o'xshamaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Virion tuzilishi",
+   "content": [
+    "Virion sharsimon, diametri taxminan 36–43 nm. Tashqi qobig'i lipid va gepatit B virusining yuza oqsillari (HBsAg: kichik, o'rta, katta) dan iborat. Ichkarida ribonukleoprotein: RNK genomi va delta antigen (HDAg) oqsili. U HBV ning o'z nukleokapsidiga ega emas. [1, 2]",
+    "HBsAg virionni hujayralarga kiritishga imkon beradi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Genom tuzilishi",
+   "content": [
+    "Genom halqasimon, bir zanjirli, manfiy qutbli RNK, uzunligi taxminan 1,7 ming nukleotid, bu hayvonlar viruslari orasida eng kichigi. RNK o'z-o'zidan juftlashib, tayoqsimon (unbranched rod-like) tuzilma hosil qiladi (taxminan 70 foiz asos juftlashgan). [1, 2]",
+    "Genomda faqat bitta ochiq o'qish ramkasi (HDAg uchun) bor. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Delta antigenlar",
+   "content": [
+    "HDAg ikki shaklda: kichik (S-HDAg, 195 aminokislota) replikatsiyani faollashtiradi, katta (L-HDAg, 214 aminokislota) replikatsiyani to'xtatadi va virion yig'ilishini boshqaradi. L-shakl RNK tahrirlash (editing) natijasida ochiq o'qish ramkasidagi stop-kodonning o'zgarishidan hosil bo'ladi. [2, 5]",
+    "Ikkala shakl RNK bilan bog'lanadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Ribozim faolligi",
+   "content": [
+    "HDV genomi va antigenomi o'z-o'zini qirqadigan ribozim (katalitik RNK) elementini saqlaydi. Bu replikatsiya paytida ko'p birliklik RNK ni birlik uzunlikka bo'lish uchun zarur. Ribozim faol uchun hujayra oqsillari talab qilinmaydi. [2, 4]",
+    "Ribozim biologiyada eng kichik katalitik RNKlardan biri hisoblanadi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya",
+   "content": [
+    "HDV hujayraga HBsAg orqali kiradi (NTCP retseptori), RNK yadroga o'tadi. Replikatsiya hujayra RNK-polimerazasi II bilan «dumaloq» (rolling-circle) mexanizmda boradi: genom, antigenom va ko'p birlikli oraliq shakllar hosil bo'ladi. Ribozim ularni birlikka bo'ladi. [4, 5]",
+    "Virus o'zining replikaza fermentini kodlamaydi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "HBV bilan o'zaro ta'sir",
+   "content": [
+    "HDV ko'payishi uchun HBV genlari faqat HBsAg ni ta'minlashi kerak, HBV replikatsiyasi esa shart emas. Shu sababli HDV zararlangan hujayralarda HBV DNK ko'pincha kam bo'ladi. HDV HBV ni susaytirishi mumkin, lekin jigar zararlanishini kuchaytiradi. [2, 5]",
+    "Shu bois HBV yo'q bo'lsa, HDV tarqalmaydi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Genotiplar",
+   "content": [
+    "HDV sakkizta genotipga (1–8) bo'linadi, nukleotid ketma-ketligi farqi 20–40 foiz. Genotip 1 keng tarqalgan, 3 Janubiy Amerikada va og'ir fulminant gepatit bilan bog'liq, 5–8 Afrikada. Genotip kasallik kechishi va davo javobiga ta'sir qiladi. [1, 3]",
+    "Sekvenslash genotipni aniqlash uchun ishlatiladi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Tashxis nishonlari",
+   "content": [
+    "Virus komponentlari tashxis nishoni: anti-HDV antitelolari (IFT), HDAg (qonda erta), HDV RNK (RT-PZR). Genomning saqlangan hududlari PZR primerlari uchun tanlanadi. Genotip farqlari testlar sezgirligiga ta'sir qilishi mumkin, shu sababli universal primerlar kerak. [2, 6]",
+    "Xalqaro standartlar RNK miqdorini solishtirishga imkon beradi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Davolash nishonlari",
+   "content": [
+    "Bulevirtid HBsAg NTCP bilan bog'lanishini to'sib, virus kirishini to'xtatadi. Lonafarnib (prenilatsiya ingibitori) L-HDAg ning HBsAg bilan bog'lanishini buzadi va virion yig'ilishini to'sadi. Peginterferon immun javobni kuchaytiradi. [2, 7]",
+    "Nukleozid analoglar HDV polimerazasi bo'lmagani uchun ta'sir qilmaydi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Immunitet va qochish",
+   "content": [
+    "HDV hujayra ichida ribonukleoprotein sifatida saqlanadi va innat immunitet sensorlarini chetlab o'tadi. Delta antigenga antitelo va T-hujayra javobi hosil bo'ladi, lekin virusni yo'qotolmaydi, ko'pchilikda infeksiya surunkali bo'ladi. [2, 8]",
+    "Jigar zararlanishi immun javob bilan bog'liq. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Virion barqarorligi",
+   "content": [
+    "HDV virioni HBsAg qobig'i tufayli HBV ga o'xshash chidamlilikka ega: quritish va xona haroratida bir necha hafta yuqumli bo'ladi, issiqlik (60 °C da 30 daqiqa), natriy gipoxlorit va formalin bilan inaktivlanadi. Qonda uzoq saqlanishi xavfni oshiradi. [2, 9]",
+    "Bu xususiyatlar laboratoriya xavfsizligida muhim. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Evolyutsiya va kelib chiqish",
+   "content": [
+    "Deltavirus nomi bilan o'xshash viruslar ilon, qush va sutemizuvchilarda topilgan, ular HBV ga muhtoj emas. Bu HDV ning kelib chiqishi viroidlarga yoki hujayra RNKlariga bog'liqligini ko'rsatadi. Tadqiqotlar davom etmoqda. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "HDV qon bilan yuqadigan virus: namunalar universal ehtiyot choralari, biologik xavfsizlik shkafi, xavfsiz o'tkir buyumlar bilan ishlanadi. Xodimlar B gepatitga emlanadi. Jarohatdan keyin immunoglobulin va kuzatuv. [2, 9]",
+    "Chiqindi avtoklavlanadi, yuzalar 0,5 foizli gipoxlorit bilan ishlanadi. [9, 11]"
+   ]
+  },
+  {
+   "heading": "Virus oqsillarining vazifalari",
+   "content": [
+    "HDAg RNK bilan bog'lanib uni himoya qiladi va yadroga olib boradi, replikatsiyani va transkripsiyani boshqaradi, S va L shakllar nisbati virus ko'payishi va yig'ilish bosqichlarini almashtiradi. HBsAg faqat virion qobig'i vazifasini bajaradi va hujayra tanlovini belgilaydi. [2, 5]",
+    "Bu ikki oqsil birgalikda virusning to'liq hayot siklini ta'minlaydi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Genom o'zgaruvchanligi",
+   "content": [
+    "HDV genomi yuqori mutatsiya tezligiga ega (hujayra RNK-polimerazasi aniqligi past), shu sababli bir bemorda ham kvazituryalar hosil bo'ladi. Genotiplar orasidagi farq 20–40 foiz, ichki genotipik farq esa 10–15 foiz. Bu tashxis testlari primerlarini tanlashga ta'sir qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gepatit D virusi halqasimon manfiy qutbli RNK genomiga (taxminan 1,7 ming nukleotid), ikkita delta antigeniga, ribozim faolligiga va HBsAg qobig'iga ega nuqsonli virus. Tuzilishi uning HBV ga bog'liqligini, tashxis nishonlarini (anti-HDV, HDV RNK) va davolash nishonlarini (bulevirtid, lonafarnib) belgilaydi. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "number": 120,
+ "title": "120. DNK-saqlovchi viruslar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "DNK-saqlovchi viruslar genomi dezoksiribonuklein kislotadan iborat bo'lgan viruslar guruhi bo'lib, ular odamda adenovirus, gerpesvirus, poksvirus, papillomavirus, poliomavirus, gepatit B virusi, parvovirus kabi tibbiy ahamiyatli oilalarni o'z ichiga oladi. Ular ikki zanjirli yoki bir zanjirli DNK ga ega. [1, 2]",
+    "Ushbu mavzuda DNK viruslarining umumiy xususiyatlari, tasnifi, replikatsiyasi, asosiy oilalar (Adenoviridae, Herpesviridae, Poxviridae, Papillomaviridae, Polyomaviridae, Hepadnaviridae, Parvoviridae), latentlik, onkogenlik, tashxis, davolash, profilaktika va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy xususiyatlari",
+   "content": [
+    "DNK viruslari genomini ko'pincha yadroda (poksviruslardan tashqari, ular sitoplazmada) ko'paytiradi, hujayra DNK polimerazasidan yoki o'zining polimerazasidan foydalanadi. Genom RNK viruslariga qaraganda barqaror, mutatsiya tezligi pastroq. Katta DNK viruslari ko'p genlarni kodlaydi. [1, 3]",
+    "Ular ko'pincha uzoq muddat saqlanadi (latentlik, persistensiya) va immun nazoratdan qochadi. Hujayra siklini boshqaradi, ba'zilari onkogen. Infeksiya turi: o'tkir, surunkali, latent yoki transformatsiyalovchi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Baltimor tasnifidagi o'rni",
+   "content": [
+    "DNK viruslari Baltimor tasnifining I (ikki zanjirli DNK: adeno, gerpes, pokks, papilloma, poliomavirus), II (bir zanjirli DNK: parvovirus) va VII (teskari transkripsiyali ikki zanjirli DNK: gepatit B) sinflariga kiradi. [1, 2]",
+    "Sinf replikatsiya strategiyasini belgilaydi: I sinf ikki zanjirli DNK matritsasidan transkripsiya, II sinf oraliq ikki zanjirli shakl hosil qiladi, VII sinf RNK oraliq shakl va teskari transkriptazadan foydalanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Adenoviruslar",
+   "content": [
+    "Adenoviruslar qobiqsiz, ikosaedral, ikki zanjirli chiziqli DNK saqlaydi, kapsid yuzasida fibrillar (pentonlar) bor. Odamda 50 dan ortiq serotip nafas yo'llari kasalligi (faringit, pnevmoniya), konyunktivit, gastroenterit, sistit chaqiradi. Ular tashqi muhitda chidamli. [1, 2]",
+    "Tashxis PZR, antigen aniqlash va virus ajratish bilan. Maxsus davolash yo'q (immuniteti susaygan bemorlarda sidofovir). Harbiy yangi xodimlar uchun vaksina bor. Adenovirus vektorlari gen terapiya va vaksinalarda ishlatiladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Gerpesviruslar",
+   "content": [
+    "Gerpesviruslar (Herpesviridae) qobiqli, ikosaedral kapsidli, katta ikki zanjirli DNK viruslari, sakkiz turi odamda: HSV-1, HSV-2, VZV, EBV, CMV, HHV-6, HHV-7, HHV-8. Barchasi tuzalgandan keyin umr bo'yi latent holda saqlanadi va qayta faollashishi mumkin. [1, 2]",
+    "Kasalliklar: lablardagi gerpes, genital gerpes, suvchechak va belbog'li temiratki, mononukleoz, sitomegalovirus infeksiyasi, ekzantema, Kaposhi sarkomasi. Davolash asiklovir va analoglari, sitomegalovirusda gansiklovir. Suvchechak uchun vaksina bor. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Poksviruslar",
+   "content": [
+    "Poksviruslar (Poxviridae) eng yirik va murakkab viruslar, g'ishtsimon shaklda, ikki zanjirli DNK saqlaydi va sitoplazmada ko'payadi, o'zining transkripsiya fermentlariga ega. Chechak virusi (yo'q qilingan, 1980), maymun chechagi, molluskum kontagiozum, sigir chechagi odamda kasallik chaqiradi. [1, 8]",
+    "Chechak vaksinatsiya orqali tugatilgan birinchi odam kasalligi. Maymun chechagi 2022 yildan global tarqaldi, tekovirimat va vaksina qo'llanadi. Tashxis PZR va elektron mikroskopiya bilan. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Papilloma va poliomaviruslar",
+   "content": [
+    "Papillomaviruslar (Papillomaviridae) kichik qobiqsiz, aylana ikki zanjirli DNK viruslari, teri va shilliq qavat epiteliysini zararlaydi: kondilomalar, siğallar, bachadon bo'yni saratoni (yuqori xavfli turlar). Vaksina (HPV) samarali. [1, 9]",
+    "Poliomaviruslar (BK, JC, SV40, Merkel hujayrali poliomavirus) immuniteti susaygan odamlarda kasallik chaqiradi: BK nefropatiyasi, JC virusi progressiv multifokal leykoensefalopatiya. Ular onkogen xususiyatga ega bo'lishi mumkin. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Gepatit B virusi",
+   "content": [
+    "Gepatit B virusi (Hepadnaviridae) qisman ikki zanjirli aylana DNK saqlaydi va replikatsiyada teskari transkriptazadan foydalanadi. U o'tkir va surunkali gepatit, tsirroz va jigar saratonini chaqiradi. Vaksina va antiviral davo mavjud. [2, 10]",
+    "Qon, jinsiy aloqa va onadan bolaga yuqadi. Serologik markerlar (HBsAg, anti-HBc, anti-HBs) tashxis uchun. Emlash dasturlari kasallanishni keskin kamaytirgan. [7, 10]"
+   ]
+  },
+  {
+   "heading": "Parvoviruslar",
+   "content": [
+    "Parvoviruslar (Parvoviridae) eng kichik DNK viruslar, qobiqsiz, bir zanjirli chiziqli DNK saqlaydi. Parvovirus B19 «beshinchi kasallik» (infeksion eritema), bolalarda yuz toshmasi, homilador ayollarda homila gidropsi va aplastik inqirozni chaqiradi. [1, 2]",
+    "Parvoviruslar bo'linayotgan hujayralarda (eritroid prekursorlar) ko'payadi. Tashxis IgM va PZR bilan. Maxsus davolash yo'q, kerak bo'lsa, immunoglobulin va qon quyish. Adeno-assotsiirlangan virus gen terapiya vektori sifatida ishlatiladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "DNK replikatsiyasi",
+   "content": [
+    "Replikatsiya hujayra yadrosida ko'pincha hujayra DNK polimerazasi yordamida (papilloma, polioma, parvo) yoki virus polimerazasi bilan (gerpes, adeno, pokks). Birinchi navbatda erta genlar (regulyator oqsillar), keyin DNK sintezi, kech genlar (strukturaviy oqsillar), yig'ilish va chiqish. [1, 3]",
+    "Gerpes va adenoviruslar yadroda kapsid yig'adi, qobiqlilar yadro yoki sitoplazma membranasida qobiq oladi. Hujayra sikliga ta'sir qilish uchun virus oqsillari p53 va Rb ni faolsizlantiradi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Latentlik va persistensiya",
+   "content": [
+    "DNK viruslari (ayniqsa gerpesviruslar) latent holatda saqlanadi: genom hujayrada episoma yoki integratsiya shaklida, ko'payish yo'q, immun nazoratdan qochadi. Stress, immunosupressiya, isitma qayta faollashtirishi mumkin (labial gerpes, belbog'li temiratki). [1, 4]",
+    "Adenoviruslar va poliomaviruslar limfoid to'qimada saqlanishi mumkin. Latentlik davolashni qiyinlashtiradi: dorilar faqat ko'payayotgan virusga ta'sir qiladi. Immun tanqislikda qayta faollashish og'ir. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Onkogenlik",
+   "content": [
+    "Ko'p DNK viruslari onkogen: HPV (bachadon bo'yni saratoni), EBV (Burkitt limfomasi, nazofaringeal karsinoma), KSHV (Kaposhi sarkomasi), gepatit B (jigar saratoni), Merkel hujayrali poliomavirus. Ular hujayra siklini nazoratdan chiqaruvchi onkooqsillarni ishlab chiqaradi. [2, 9]",
+    "Onkogenlik uchun odatda qo'shimcha omillar (immunosupressiya, kanserogenlar, genetik) kerak. Emlash (HPV, gepatit B) saraton oldini oladi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "DNK viruslarini aniqlash: real vaqtli PZR (eng sezgir va keng qo'llanadigan; virus yuklamasi), antigenni aniqlash, serologiya (IgM, IgG), virus ajratish (gerpes, adeno, sitomegalovirus), sitologiya va gistologiya (inklyuziyalar), elektron mikroskopiya. [5, 11]",
+    "Miqdoriy PZR transplantatsiyadan keyin sitomegalovirus, BK va EBV monitoring uchun. Genotiplash (HPV, gepatit B) xavfni baholaydi. Chidamlilik mutatsiyalari sekvenirlash bilan aniqlanadi. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Davolash va profilaktika",
+   "content": [
+    "Antiviral dorilar: DNK polimeraza ingibitorlari (asiklovir, valasiklovir, gansiklovir, foskarnet, sidofovir), nukleozid analoglari (gepatit B: entekavir, tenofovir), maymun chechagi uchun tekovirimat. Ko'p DNK infeksiyalarida immun tizim nazorat qiladi. [6, 7]",
+    "Vaksinalar: gepatit B, HPV, suvchechak, belbog'li temiratki, chechak/maymun chechagi, adenovirus (xizmatchilar). Qo'shimcha choralar: xavfsiz jinsiy xulq, qon xavfsizligi, kontakt nazorati. [7, 12]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Ko'pchilik DNK viruslari (gerpes, adeno, papilloma) ikkinchi darajada ishlanadi. Chechak va maymun chechagi yuqori xavfsizlik darajasini talab qiladi. Gepatit B juda yuqumli, xodimlar emlanishi shart. Qobiqsiz DNK viruslari dezinfektantlarga chidamli. [13, 14]",
+    "Namunalar biologik xavfsizlik shkafida, himoya vositalarida ishlanadi. Chiqindi avtoklavlanadi, sirtlar gipoxlorit bilan dezinfeksiya qilinadi. Xodimlar o'qitiladi. [13, 15]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "DNK-saqlovchi viruslar adeno-, gerpes-, poks-, papilloma-, poliomavirus, gepatit B va parvoviruslarni o'z ichiga oladi; ular odatda yadroda ko'payadi, latent va persistent bo'lishi, onkogenlik xususiyatiga ega bo'lishi mumkin. Tashxis PZR bilan, davolash polimeraza ingibitorlari, profilaktika vaksinalar va xavfsiz xulq bilan amalga oshiriladi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Mpox: fact sheet. https://www.who.int/news-room/fact-sheets/detail/mpox, 2024.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

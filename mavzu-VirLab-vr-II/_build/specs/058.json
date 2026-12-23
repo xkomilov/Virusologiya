@@ -1,0 +1,144 @@
+{
+ "number": 58,
+ "title": "58. Immunoblot usuli.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunoblot (Western blot, immunoblotting) oqsillarni elektroforez bilan ajratib, ularga qarshi maxsus antitelolar yordamida aniqlaydigan yuqori o'ziga xoslikka ega usul. Virusologiyada u skrining testi musbat bo'lgan holatlarda antitelolarni tasdiqlash uchun ishlatiladi (masalan, OIV). [1, 2]",
+    "Ushbu mavzuda usul tamoyili, bosqichlari, tayyor strip variantlari, talqin qilish, qo'llanilishi, afzalliklari va cheklovlari, xatolar, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Usul tamoyili",
+   "content": [
+    "Virus oqsillari poliakrilamid gelda elektroforez bilan molekulyar og'irligi bo'yicha ajratiladi, keyin membranaga (nitrotsellyuloza yoki PVDF) ko'chiriladi. Bemor zardobi bilan inkubatsiya qilinadi, oqsilga xos antitelolar bog'lanadi, ikkilamchi ferment-belgilangan antitelo va substrat bilan ko'rinadigan chiziq hosil bo'ladi. [1, 3]",
+    "Chiziqning joylashuvi oqsil turini ko'rsatadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bosqichlar",
+   "content": [
+    "Tayyorgarlik: virus lizati yoki rekombinant oqsillar. Elektroforez (SDS-PAGE). Ko'chirish (blotting). Membranani bloklash (nospesifik bog'lanishni kamaytirish). Zardob inkubatsiyasi. Yuvish. Konyugat. Substrat. Chiziqlarni baholash. Har bosqichda vaqt, harorat va bufer sifati nazorat qilinadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tayyor strip testlar",
+   "content": [
+    "Amaliyotda oqsillari oldindan ko'chirilgan tayyor strip (membrana tasmasi) ishlatiladi. Ular tez va standartlashtirilgan, har strip nazorat chiziqlariga ega. Zardob stripga qo'yiladi va avtomatik yoki qo'lda ishlov beriladi. Liniya immunoblot (rekombinant oqsillar bilan) o'ziga xosligi yuqori. [1, 4]"
+   ]
+  },
+  {
+   "heading": "OIV uchun immunoblot",
+   "content": [
+    "OIV immunoblotida gp160, gp120, gp41 (env), p66, p51, p31 (pol), p55, p24, p17 (gag) chiziqlari baholanadi. Musbat natija uchun odatda kamida ikkita env chizig'i (yoki env va gag/pol) bo'lishi kerak. Faqat bitta chiziq noaniq natija. Chiziqlar kombinatsiyasi qat'iy qoidalarga mos talqin qilinadi. [1, 2]",
+    "Hozir ko'p mamlakatlarda tasdiqlash uchun tezkor testlar va PZR kombinatsiyasi ishlatiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Boshqa virus infeksiyalarida",
+   "content": [
+    "Immunoblot gepatit C (rekombinant immunoblot), HTLV-1/2, Epshteyn-Barr, Borrelia, SARS-CoV-2 antitelolari va boshqa tashxislarda tasdiqlovchi test sifatida ishlatiladi. Usul antitelolar qaysi virus oqsillariga qarshiligini ko'rsatadi. [1, 5]",
+    "Serologik tasdiqlash boshqa usullar bilan to'ldiriladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Talqin qilish",
+   "content": [
+    "Natija musbat (mezonga mos chiziqlar), manfiy (chiziq yo'q) yoki noaniq (qisman chiziqlar) bo'ladi. Noaniq natijada 2–4 haftadan keyin yangi namuna yoki molekulyar test (PZR) o'tkaziladi. Talqin yozma mezonlarga mos amalga oshiriladi, ikki mutaxassis tomonidan tekshiriladi. [1, 4]",
+    "Nazorat chiziqlari bo'lmasa, natija yaroqsiz. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Usul yuqori o'ziga xoslik beradi, aniq antitelo qaysi oqsilga qarshiligini ko'rsatadi, yolg'on musbat IFT natijalarini tasdiqlashda foydali. Bir namunada ko'p oqsilga javobni baholaydi. Ko'pchilik uchun tasdiqlovchi usul hisoblanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Cheklovlari",
+   "content": [
+    "Usul ko'p mehnat, vaqt va tajriba talab qiladi, IFT dan qimmat. Sezgirligi erta infeksiyada past, oyna davrida noaniq bo'lishi mumkin. Noaniq natijalar ko'p. Tasdiqlashda zamonaviy algoritmlar PZRga o'tmoqda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Namuna va reagentlar",
+   "content": [
+    "Zardob yoki plazma gemolizsiz bo'lishi, suyultirish aniq bajarilishi kerak. Reagentlar (bufer, konyugat, substrat) muddati va saqlashi nazorat qilinadi. Strip tayyor holda sovuq saqlanadi. Har seriyada musbat va manfiy nazorat qo'yiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xatolar va fon",
+   "content": [
+    "Noto'g'ri bloklash, yetarli yuvmaslik, yuqori konyugat konsentratsiyasi, ifloslangan idishlar, qurib qolgan membrana fon va yolg'on chiziqlar beradi. Qisqa inkubatsiya sezgirlikni pasaytiradi. Strip tegishli idishda to'liq suv ostida bo'lishi kerak. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Nazorat namunalari, strip ichidagi nazorat chiziqlari, jurnallar, malakali xodim va tashqi baholash qo'llanadi. Natijalar ikki mutaxassis bilan tekshiriladi. Chiziq tasvirlari fotosurat yoki skaner bilan arxivlanadi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Boshqa blot usullari",
+   "content": [
+    "Southern blot (DNK), Northern blot (RNK) va Western blot (oqsil) hujayra va virus tadqiqotlarida ishlatiladi. Dot-blot soddalashtirilgan variant. Usullar genomik va oqsil tahlilida mos qo'llanadi, bugun PZR va sekvenslash ular o'rnini bosmoqda. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Tashxis algoritmidagi o'rni",
+   "content": [
+    "Zamonaviy algoritmda skrining (IFT) musbat bo'lsa, tasdiqlash uchun ikkinchi test (tezkor test, immunoblot yoki molekulyar usul) o'tkaziladi. Immunoblot ayniqsa antitelolar profili kerak bo'lganda ishlatiladi. Qaror kasallik bosqichi va mahalliy imkoniyatga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Usul zardobni ishlatadi, shu sababli universal ehtiyot choralari qo'llanadi. Akrilamid zaharli, qo'lqop bilan ishlanadi. Chiqindi gel va membranalar xavfli chiqindi sifatida utilizatsiya qilinadi. Shkaf va himoya vositalari ishlatiladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Usul validatsiyasi va verifikatsiyasi",
+   "content": [
+    "Yangi immunoblot to'plami ishlatishdan oldin musbat va manfiy panellar bilan sinab ko'riladi: sezgirlik, o'ziga xoslik, takrorlanuvchanlik. Seriya o'zgarganda tekshiruv takrorlanadi. Natijalar jurnalga yoziladi. Validatsiya o'tmagan test tashxis uchun ishlatilmaydi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Immunoblot va PZR taqqoslash",
+   "content": [
+    "Immunoblot antitelolarni aniqlaydi, PZR esa virusni. Erta infeksiyada PZR sezgirroq, kechroq davrda immunoblot ma'lumot beradi. Ikkala usul bir-birini to'ldiradi, shu sababli noaniq natijada ikkinchisi tanlanadi. Qaror kasallik bosqichiga qarab qabul qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immunoblot natijalarini hujjatlashtirish",
+   "content": [
+    "Har bir stripning surati yoki skaneri saqlanadi, chiziqlar tavsifi yoziladi, kerakli mezonlar bilan baholanadi va natija ikki mutaxassis tomonidan tasdiqlanadi. Nazorat chiziqlari, reagent seriyasi, sana va ijrochi qayd etiladi. Bu keyingi audit va tekshiruv uchun zarur. [4, 7]",
+    "Noaniq natija ro'yxatga alohida belgilanadi va qayta tekshiruv rejalashtiriladi. Bemorga maslahat beriladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Immunoblotda chiziqlarning ma'nosi",
+   "content": [
+    "Har bir chiziq ma'lum virus oqsiliga qarshi antitelo borligini bildiradi. Masalan, gag oqsillariga (p24) antitelolar infeksiyaning erta davrida paydo bo'ladi, env oqsillariga (gp41, gp120) antitelolar esa eng barqaror va uzoq saqlanadi. Shu sababli env chiziqlari tasdiqlash uchun muhim. Chiziqlar ketma-ketligi serokonversiya bosqichini ko'rsatishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunoblot virus oqsillariga qarshi antitelolarni elektroforez va ko'chirish asosida yuqori o'ziga xoslik bilan aniqlaydigan usul bo'lib, OIV va boshqa infeksiyalarda tasdiqlash uchun ishlatiladi. Natijasi chiziqlar kombinatsiyasi bilan talqin qilinadi, usul mehnat talab qiladi va zamonaviy algoritmlarda PZR bilan to'ldiriladi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Human T-lymphotropic virus type 1: technical report. Geneva: WHO, 2021. https://www.who.int/publications/i/item/9789240020221",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Sanger F., Nicklen S., Coulson A.R. DNA sequencing with chain-terminating inhibitors. Proceedings of the National Academy of Sciences, 74(12): 5463-5467. DOI: 10.1073/pnas.74.12.5463, 1977.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

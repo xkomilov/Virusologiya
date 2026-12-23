@@ -1,0 +1,154 @@
+{
+ "number": 145,
+ "title": "145. Tadqiqot uchun ishlatiladigan laborator hayvonlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laborator hayvonlar virusologiyada virus patogenezi, immun javob, vaksina va antiviral dori samaradorligi, virusni ajratish va titrlashni o'rganishda ishlatiladi. Hujayra kulturasi hamma savollarga javob bermaydi, chunki butun organizmdagi o'zaro ta'sirni faqat tirik hayvonda ko'rish mumkin. Ularni ishlatish axloqiy va xavfsizlik talablariga bo'ysunadi. [1, 2]",
+    "Ushbu mavzuda hayvon turlari (sichqon, kalamush, dengiz cho'chqasi, quyon, xomyak, ilkis, primatlar), tovuq embrioni, tanlash mezonlari, genetik toifalar, sharoit, axloq, tajriba usullari, xavfsizlik va chiqindi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qo'llanish maqsadlari",
+   "content": [
+    "Hayvonlar virus virulentligini baholash (LD50), vaksina immunogenligi va himoya samarasi, antiviral dorilar farmakokinetikasi va ta'siri, antitelo ishlab chiqarish (immun zardob), virus ajratish hamda patogenezni o'rganishda ishlatiladi. Ayrim holda ular yagona mavjud model bo'ladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sichqonlar",
+   "content": [
+    "Sichqon eng keng tarqalgan model: kichik, arzon, tez ko'payadi, genetik toifalari ko'p (inbred, transgen, nokaut). Bir kunlik emizikli sichqonlar kokssaki, quturish va arboviruslarni ajratishda sezgir. BALB/c va C57BL/6 toifalari immunologiyada, immuniteti susaytirilgan (SCID) toifalar xenotransplantatsiyada ishlatiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Kalamushlar",
+   "content": [
+    "Kalamushlar kattaroq, qon olish va jarrohlik muolajalar uchun qulay, ayrim viruslar (gepatit E, Seul xantavirusi, respirator infeksiyalar) uchun model. Paxta kalamushi poliovirus uchun sezgir. Kalamushlar ham inbred toifalarga ega, lekin sichqonga qaraganda qimmatroq. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Dengiz cho'chqalari va xomyaklar",
+   "content": [
+    "Dengiz cho'chqasi gerpes, tuberkulyoz, kuydirgi va ayrim respirator infeksiyalar modeli, suriya xomyagi SARS-CoV-2, Nipax, Lassa va boshqa viruslar uchun patogenezni yaxshi aks ettiradi. Xomyaklar COVID-19 tadqiqotlarida o'pka shikastlanishini ko'rsatdi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Quyonlar",
+   "content": [
+    "Quyonlar antitelo ishlab chiqarish (poliklonal zardob), pirogen sinov, vaksina xavfsizligi tekshiruvi va ayrim viruslar (gerpes keratiti, quyon chechagi) uchun ishlatiladi. Hajmi kattaligi sababli ko'p zardob olinadi. Immunizatsiya sxemasi va qon olish qoidalari qat'iy. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Ilkislar (xorak)",
+   "content": [
+    "Ilkislar gripp virusiga o'xshash respirator belgilar bilan sezgir, shu sababli gripp tadqiqotlari uchun asosiy model. Ular odamga o'xshash retseptorlar va yuqish yo'llariga ega. SARS-CoV-2 ning ilkislarga yuqishi ham o'rganilgan. Ular katta va parvarishi murakkab. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Primatlar",
+   "content": [
+    "Primatlar (makaka, shimpanze) odamga genetik jihatdan yaqin, OIV (SIV modeli), poliomielit, Ebola, sariq isitma, gepatit tadqiqotlarida ishlatiladi. Ular qimmat, axloqiy jihatdan sezgir va xavfsizlik talablari yuqori. Mumkin bo'lsa muqobil modellar tanlanadi. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Tovuq embrioni",
+   "content": [
+    "Urug'langan tovuq tuxumi (9–12 kunlik embrion) gripp, paramiksoviruslar va ayrim vaksina viruslarini ko'paytirish va ajratishda ishlatiladi. Virus allantois yoki amnion bo'shlig'iga yuboriladi. Bu arzon, tez va oddiy model, an'anaviy gripp vaksinasi ishlab chiqarishda asosiy. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Genetik toifalar",
+   "content": [
+    "Inbred toifalar genetik bir xil, natija takrorlanuvchan. Transgen va nokaut hayvonlar maxsus gen vazifasini o'rganadi, gumanizatsiyalangan sichqonlar odam retseptorlarini ifodalaydi (masalan, ACE2 transgen sichqonlar SARS-CoV-2 uchun). Genetik nazorat va sertifikat zarur. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Hayvon tanlash mezonlari",
+   "content": [
+    "Model tanlashda virus bilan ta'sirlanish (sezgirlik), kasallik odamga o'xshashligi, hayvon hajmi va narxi, immunologik reagentlar mavjudligi, parvarish qulayligi, axloqiy jihat va xavfsizlik hisobga olinadi. Bir model hammasi uchun mos kelmaydi, shu sababli sinov rejasi oldindan asoslanadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Saqlash sharoitlari",
+   "content": [
+    "Hayvonlar vivariy (hayvonxona)da nazorat qilinadigan harorat (20–24 °C), namlik, yorug'lik sikli (12/12 soat), ventilyatsiya va ozuqada saqlanadi. Qafaslar standart, to'shama, suv va ozuqa steril yoki toza. Yuqumli tajribalar uchun maxsus ventilyatsiyalangan qafaslar (IVC). [2, 10]"
+   ]
+  },
+  {
+   "heading": "Hayvon salomatligi",
+   "content": [
+    "Hayvonlar spesifik patogenlardan xoli (SPF) bo'lishi kerak, aks holda yashirin infeksiyalar natijani buzadi. Muntazam veterinar nazorati, karantin va salomatlik monitoringi o'tkaziladi. Yangi hayvon alohida karantindan keyin joylashtiriladi. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Axloq va 3R tamoyili",
+   "content": [
+    "Hayvon bilan tadqiqot axloq qo'mitasi tomonidan ko'rib chiqiladi va tasdiqlanadi. 3R tamoyili: almashtirish (muqobil usullar: hujayra kulturasi, kompyuter modeli), kamaytirish (kerakli minimal soni), takomillashtirish (azob kamaytirish, og'riqsizlantirish, gumanitar yakun). Hayvonga mehr va javobgarlik talab etiladi. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Tajriba usullari",
+   "content": [
+    "Virus burun ichi, teri ostiga, tomir ichiga, mushak ichiga, miya ichiga yoki aerozol bilan yuboriladi. Hayvon vazni, harorati, kasallik belgilari kuzatiladi. Qon, to'qima va ajratmalar belgilangan vaqtda olinadi, titrlash va gistologiya o'tkaziladi. Og'ir azob chekayotgan hayvon tajribadan chiqariladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Anesteziya va yakun",
+   "content": [
+    "Hayvonlar muolajalar uchun og'riqsizlantiriladi, tajriba oxirida insoniy usul (CO2, anesteziya ortiqcha dozasi) bilan evtanaziya qilinadi. Usul hayvon turiga mos va azobsiz bo'lishi kerak. Evtanaziya o'lim tasdig'i bilan yakunlanadi. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Hayvon bilan ishlashda biologik xavfsizlik",
+   "content": [
+    "Zararlangan hayvonlar bilan ishlash qo'shimcha daraja (ABSL-2 yoki 3) xavfsizlikni talab qiladi: yuqumli hayvon qafaslari yopiq, ishlov biologik xavfsizlik shkafida, xodim himoya vositalari, aerozol va tishlash/tirnash xavfidan himoya. O'tkir buyum minimal. [2, 12]"
+   ]
+  },
+  {
+   "heading": "Hayvon bilan bog'liq xavflar",
+   "content": [
+    "Tishlash, tirnash, zoonoz infeksiyalar (kalamush bilan xantavirus, maymun B virusi), allergiya va hayvon chiqindilari xavf manbai. Xodimlar emlanadi, allergiya kuzatiladi, jarohat bo'lsa darhol yuvib, xabar beradi. Primatlar bilan ishlashda B virus profilaktikasi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Chiqindi va jasadlar",
+   "content": [
+    "Zararlangan hayvon jasadlari, to'shama va chiqindi yuqumli hisoblanadi, avtoklavlanadi yoki yoqiladi. Jasadlar muzlatgichda saqlanadi, keyin yoqiladi. Qafaslar dezinfeksiya qilinib yuviladi. Yuqumli bo'lmagan chiqindi alohida. [2, 13]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Hayvon kelishi, joylashuvi, tajriba protokoli, kuzatuv, evtanaziya va jasadlarni yo'q qilish yozib boriladi. Axloq qo'mitasi ruxsati, veterinar nazorati hisobotlari saqlanadi. Bu natija ishonchliligi va audit uchun muhim. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Muqobil usullar",
+   "content": [
+    "Hujayra kulturasi, organoidlar, kompyuter modellari, in vitro tizimlar hayvon sonini kamaytiradi. Lekin immun javob va patogenezni to'liq aks ettirmaydi. Mumkin bo'lganda dastlabki natijalar muqobil usullar bilan, tasdiqlash esa kichik sondagi hayvonda amalga oshiriladi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusologiyada laborator hayvonlar (sichqon, kalamush, dengiz cho'chqasi, xomyak, quyon, ilkis, primatlar va tovuq embrioni) virus patogenezi, vaksina va dori samarasini o'rganishda ishlatiladi. Model sezgirlik va maqsadga qarab tanlanadi, axloq (3R), veterinar nazorat va yuqori biologik xavfsizlik talab qilinadi. [1, 2, 10]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

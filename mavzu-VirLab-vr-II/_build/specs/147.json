@@ -1,0 +1,148 @@
+{
+ "number": 147,
+ "title": "147. Laborator tadqiqotlar bosqichi (preanalitik, analitik, postanalitik).",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laborator tadqiqot jarayoni uch bosqichga bo'linadi: preanalitik (tahlildan oldingi), analitik (tahlilning o'zi) va postanalitik (tahlildan keyingi). Natija ishonchliligi uch bosqichning har birida sifat nazoratiga bog'liq: xatolarning ko'pi tahlil oldi bosqichida sodir bo'ladi. Virusologik tashxisda bu bosqichlarning birligi alohida ahamiyatga ega. [1, 2]",
+    "Ushbu mavzuda har bosqichning tarkibi, xatolari, sifat nazorati, jarayonlarni birlashtirish, virusologik xususiyatlar, hujjatlar, xavfsizlik va doimiy yaxshilash tizimi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy jarayon (total testing process)",
+   "content": [
+    "Tadqiqot shifokor tahlil buyurishidan boshlanadi va natija shifokorga yetib borib, tushunilib, bemor davolanishiga ta'sir qilgunicha davom etadi. Jarayon preanalitik, analitik va postanalitik bosqichlardan iborat, hammasi laboratoriya sifati tizimi ichida nazorat qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Preanalitik bosqich: tarkibi",
+   "content": [
+    "Bu bosqich tahlil buyurish, bemorni tayyorlash, namuna olish, belgilash, saqlash, tashish, qabul qilish va namunani tayyorlash (markazdan qochirish, alikvotlash) ni o'z ichiga oladi. Bu bosqichda laboratoriya nazorati ko'pincha cheklangan, chunki jarayonning bir qismi laboratoriyadan tashqarida. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Preanalitik xatolar",
+   "content": [
+    "Xatolarning 60–70 foizi preanalitik bosqichda sodir bo'ladi: noto'g'ri bemor yoki idish belgisi, noto'g'ri idish yoki antikoagulyant, kam hajm, gemoliz, noto'g'ri saqlash harorati va uzoq tashish. Bunday xatolar natijani butunlay buzadi va ko'pincha laboratoriya tomonidan tuzatilmaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virusologik namunalar",
+   "content": [
+    "Virus uchun namuna turi infeksiyaga mos: nafas yo'llari uchun burun-halqum surtmasi, qon infeksiyalari uchun zardob yoki plazma, nerv infeksiyalari uchun likvor, ichak uchun najas. Namuna kasallik bosqichiga mos vaqtda olinadi (virus erta, antitelo kech). Transport muhiti va harorat virus barqarorligiga ta'sir qiladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Bemorni tayyorlash va ma'lumot",
+   "content": [
+    "Bemorga namuna olish qoidalari tushuntiriladi, kerak bo'lsa ovqatlanish va dori talablari aytiladi. Rozilik olinadi, yo'llanma to'liq to'ldiriladi (tashxis, kasallik boshlanishi, emlash). Noto'liq ma'lumot natijani talqin qilishni qiyinlashtiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namuna qabul qilish mezonlari",
+   "content": [
+    "Laboratoriya namunani qabul qilishda belgilash, hajm, idish turi, muddat, harorat va yo'llanma mosligini tekshiradi. Nomuvofiq namuna rad qilinadi yoki shartli qabul qilinadi va bu yozib boriladi. Mezonlar yozma ravishda belgilanadi va xodimlarga ma'lum. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Analitik bosqich: tarkibi",
+   "content": [
+    "Analitik bosqich haqiqiy tahlilni o'z ichiga oladi: reagent va nazorat tayyorlash, kalibrovka, namuna tahlili (PZR, IFT, kultura), natijani hisoblash va texnik tasdiqlash. Bu bosqich laboratoriya nazorati ostida va eng yaxshi standartlashtirilgan. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Analitik xatolar",
+   "content": [
+    "Analitik bosqichda xatolar reagent muddati, noto'g'ri kalibrovka, jihoz nosozligi, ifloslanish (PZR da amplikonlar), noto'g'ri pipetkalash, inhibitorlar va xodim xatosi bilan bog'liq. Bu xatolar odatda 10–15 foizni tashkil etadi va ichki nazorat bilan aniqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ichki sifat nazorati",
+   "content": [
+    "Har bir tahlil seriyasida musbat, manfiy va ichki nazorat namunalari (masalan, PZR da ichki amplifikatsiya nazorati) ishlatiladi. Nazorat natijasi kutilganidan chetlansa, seriya natijalari chiqarilmaydi, sabab aniqlanadi. Levi-Jennings grafiklari trendlarni ko'rsatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tashqi baholash",
+   "content": [
+    "Laboratoriya malaka sinovlarida (tashqi sifat baholash) qatnashadi: nomalum namunalarni tahlil qilib, natijani boshqa laboratoriyalar bilan solishtiradi. Bu analitik aniqlikni mustaqil baholaydi. Chetlanish tahlil qilinadi va tuzatuvchi harakatlar belgilanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Jihozlarni kalibrovkalash va tasdiqlash",
+   "content": [
+    "Pipetkalar, haroratni o'lchagichlar, sentrifugalar, PZR amplifikatorlari, inkubatorlar muntazam kalibrovkalanadi, usullar joriy etilishidan oldin tasdiqlanadi (validatsiya: sezgirlik, o'ziga xoslik, aniqlik). Hujjatlar saqlanadi. Bu natija to'g'riligining asosi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Postanalitik bosqich: tarkibi",
+   "content": [
+    "Bu bosqich natijani tekshirish va tasdiqlash, talqin qilish, hisobotga yozish, shifokorga yetkazish, namunani saqlash va yo'q qilishni o'z ichiga oladi. Natija bemorga to'g'ri va o'z vaqtida yetkazilishi, shifokor uni to'g'ri tushunishi muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Postanalitik xatolar",
+   "content": [
+    "Xatolar: natijani noto'g'ri bemorga yozish, birliklar yoki ma'lumotlarni noto'g'ri ko'chirish, kechikish, kritik natijani xabar qilmaslik, noto'g'ri talqin, hisobot formati noaniq. Bu xatolar 15–20 foizgacha bo'ladi. Avtomatik tizim (LIS) ularni kamaytiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Natijani talqin qilish",
+   "content": [
+    "Virusologik natija klinik holat bilan birga baholanadi: PZR musbat — virus genomi bor, lekin yuqumlilikni kafolatlamaydi; antitelo IgM va IgG bosqichni ko'rsatadi; salbiy natija erta davr yoki namuna sifatsizligi sababli bo'lishi mumkin. Izoh berilsa, shifokorga yordam bo'ladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Kritik natijalar",
+   "content": [
+    "Hayot yoki jamoat salomatligi uchun muhim natijalar (masalan, xavfli virus musbat, OIV tasdiqlangan) darhol mas'ul shifokor va epidemiologga telefon yoki rasmiy kanal orqali xabar qilinadi, qabul qilish yozib boriladi. Maxfiylik saqlanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Namunani saqlash va yo'q qilish",
+   "content": [
+    "Namunalar tahlildan keyin belgilangan muddatda (odatda 1–4 hafta, virusologiyada ko'proq) saqlanadi, qayta tekshirish va nizoli holatlar uchun. Keyin avtoklavlanib yoki dezinfeksiya qilinib yo'q qilinadi. Qimmatli namunalar biobankda. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish va izlanuvchanlik",
+   "content": [
+    "Har bosqichda kim, qachon, nima qilgani yoziladi: namuna kelishi, tahlil, reagent seriyasi, nazorat natijasi, tasdiqlash. Namuna va natija o'rtasida to'liq izlanuvchanlik bo'ladi. Bu auditdan va xatolarni tahlil qilishdan o'tadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Barcha bosqichlarda xavfsizlik saqlanadi: namuna olishda o'tkir buyum jarohatidan ehtiyot, qabulda sizish tekshiruvi, tahlilda biologik xavfsizlik shkafi, postanalitikada chiqindi dezinfeksiyasi. Xodim emlanadi va o'qitiladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Sifatni doimiy yaxshilash",
+   "content": [
+    "Xatolar va nomuvofiqliklar yozib boriladi, sabablar tahlil qilinadi, tuzatuvchi va oldini oluvchi harakatlar belgilanadi. Sifat ko'rsatkichlari (rad etilgan namunalar ulushi, natija vaqti) kuzatiladi. Bu sikl tizimni doimiy yaxshilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Laboratoriyalararo ma'lumot almashinuvi",
+   "content": [
+    "Namuna boshqa laboratoriyaga yuborilganda preanalitik ma'lumotlar (olish vaqti, harorat, yo'llanma) ham uzatiladi. Yuboruvchi va qabul qiluvchi natija bo'yicha kelishadi, noaniqlik bo'lsa so'raladi. Bu ma'lumot yo'qolishi va noto'g'ri talqinni kamaytiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laborator tadqiqot uch bosqichdan iborat: preanalitik (namuna olish, tashish, qabul), analitik (tahlil, nazorat) va postanalitik (talqin, hisobot, saqlash). Xatolarning eng ko'pi preanalitik bosqichda bo'lgani uchun uning nazorati muhim, uch bosqichning birgalikdagi sifat tizimi ishonchli natija beradi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

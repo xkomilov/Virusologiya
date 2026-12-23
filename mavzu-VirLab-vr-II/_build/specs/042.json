@@ -1,0 +1,146 @@
+{
+ "number": 42,
+ "title": "42. Laborator tadqiqotlarning analitik bosqichida yo'l qo'yilgan xatolar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Analitik bosqich namuna laboratoriyaga kelganidan boshlab natija olinguniga qadar bo'lgan tahlilning o'zini qamrab oladi. Bu bosqichda xatolar preanalitikaga nisbatan kam (taxminan 10–15 foiz), lekin ular natijaning aniqligiga bevosita ta'sir qiladi. Ularni bilish sifat nazoratining asosi. [1, 2]",
+    "Ushbu mavzuda xatolar tasnifi, uskuna, reagent, kalibrovka, pipetkalash, inkubatsiya, nazorat, kontaminatsiya, inson omili, xatolarni aniqlash va oldini olish hamda xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xatolar tasnifi",
+   "content": [
+    "Analitik xatolar tizimli (doimiy siljish, masalan, noto'g'ri kalibrovka) va tasodifiy (o'zgaruvchan, masalan, pipetkalash noaniqligi) bo'ladi. Tizimli xato aniqlikni, tasodifiy xato takrorlanuvchanlikni buzadi. Bundan tashqari qo'pol xatolar (noto'g'ri namuna, xato reagent) ham uchraydi. [1, 2]",
+    "Sifat nazorati tizimli va tasodifiy xatoni aniqlash uchun mo'ljallangan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Uskuna xatolari",
+   "content": [
+    "Termosikler, ridyer, yuvgich, markazdan qochirgich, termostat, pipetka kalibrovkasining buzilishi, lampa eskirishi va optik tizim ifloslanishi natijaga ta'sir qiladi. Noto'g'ri harorat, noto'g'ri to'lqin uzunligi yoki yuvgich nasadkasining tiqilishi xatolarga olib keladi. [1, 2]",
+    "Uskunalar muntazam texnik xizmat va kalibrovkadan o'tmasa, xatolar yig'iladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Reagent xatolari",
+   "content": [
+    "Muddati o'tgan, noto'g'ri saqlangan, namlangan yoki muzlatilib qayta eritilgan reagentlar faolligini yo'qotadi. Turli seriyalarni aralashtirish, reagentni noto'g'ri suyultirish, noto'g'ri primer yoki konyugat ishlatish tahlil sifatini buzadi. Reagent xona haroratiga yetmay ishlatilsa, reaksiya tezligi o'zgaradi. [1, 3]",
+    "Yangi seriya sinovdan o'tkazilishi shart. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kalibrovka va nazorat",
+   "content": [
+    "Kalibrator noto'g'ri tayyorlansa yoki eskirgan bo'lsa, miqdoriy natijalar siljiydi. Nazorat namunalarini qo'ymaslik yoki ularning chetlanishini e'tiborsiz qoldirish tizimli xatolarni yashiradi. Nazorat qiymatlari Levi-Jenningsga o'xshash grafiklarda kuzatilib, Westgard qoidalari bilan baholanadi. [1, 2]",
+    "Nazoratdan chiqqan seriya natijalari berilmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Pipetkalash xatolari",
+   "content": [
+    "Hajmni noto'g'ri o'lchash, havo pufagi, uchni yetarli botirmaslik, noto'g'ri bosish texnikasi, bir uchni bir necha namunada ishlatish, tomchi devorga tushishi kross-kontaminatsiya va aniqlik xatolariga olib keladi. Pipetkalar muntazam kalibrovkadan o'tmasa, tizimli xato paydo bo'ladi. [1, 3]",
+    "Katta partiyalarda xodim charchog'i bu xatoni oshiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Inkubatsiya va yuvish xatolari",
+   "content": [
+    "Harorat va vaqtning noto'g'ri tanlanishi, plastinka qopqog'ining yo'qligi, termostatda notekis isish, kechikib yuvish, yuvish tsikllarining kamligi yoki ko'pligi signal va fonga ta'sir qiladi. Yuvgichning ishlamasligi eng ko'p noto'g'ri musbat sababi. [1, 3]",
+    "Vaqt aniq o'lchanadi, taymer ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Kontaminatsiya",
+   "content": [
+    "PZR da amplikonlar bilan ifloslanish noto'g'ri musbat natijalarni ko'paytiradi, IFTda esa chuqurchalar orasida sachrash va uch almashtirmaslik. Reagentlarning kontaminatsiyasi manfiy nazoratni musbat qiladi. Zonalash va filtrli uchlar xavfni kamaytiradi. [3, 4]",
+    "Kontaminatsiya aniqlansa, tahlil to'xtatilib, sabab topiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namuna aralashishi",
+   "content": [
+    "Namunalarning noto'g'ri joylashtirilishi plastinkada, probirkalar tartibining buzilishi, bir xil raqamli idishlar, qo'lda yozish noaniqligi bemor natijalarini almashtiradi. Shtrix-kod va ikki xodim tomonidan tekshiruv bu xatoni kamaytiradi. [1, 2]",
+    "Plastinka xaritasi har ishda tuziladi va natijalar bilan solishtiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Usulning cheklovlari",
+   "content": [
+    "Usulning sezgirligi, o'ziga xosligi, interferensiyalar (gemoliz, lipemiya, ingibitorlar), o'zaro reaksiya (kross-reaktivlik) va antigen o'zgaruvchanligi analitik xato manbalari bo'lishi mumkin. Mutatsiya primer bog'lanishini buzsa, PZR noto'g'ri manfiy beradi. [3, 5]",
+    "Cheklovlar validatsiyada aniqlanadi va talqinda hisobga olinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Inson omili",
+   "content": [
+    "Xodim malakasining yetishmasligi, e'tiborsizlik, charchoq, shoshilish, yozma yo'riqnomadan chetga chiqish eng ko'p xato manbai. Xodim muntazam o'qitiladi, ish hajmi me'yorida taqsimlanadi, murakkab bosqichlarda ikkinchi shaxs tekshiradi. [1, 2]",
+    "Xodim xatoni yashirmasligi va xabar berishi qo'llab-quvvatlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Dasturiy va ma'lumotlar xatolari",
+   "content": [
+    "Tahlil dasturida noto'g'ri sozlama, chegara qiymatining xato kiritilishi, ma'lumotni qo'lda ko'chirishdagi xato, avtomatik talqin algoritmining noto'g'riligi ham analitik xatolarga kiradi. Dastur yangilanishi validatsiyadan keyin amalga oshiriladi. [1, 2]",
+    "Axborot tizimida kirish nazorati va nusxa saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xatolarni aniqlash usullari",
+   "content": [
+    "Xatolar ichki nazorat, takroriy tahlil, ikkilamchi tekshiruv, tashqi sifat baholash, ichki audit va natijalarning klinik mosligi bilan aniqlanadi. Bir xil namunani turli usullar bilan solishtirish ham foydali. Trendlar monitoring qilinadi. [1, 2]",
+    "Aniqlangan xato yozib qo'yiladi va sabablari tahlil qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xatolarni oldini olish",
+   "content": [
+    "Profilaktika: validatsiyalangan usullar, yozma yo'riqnomalar (SOP), uskuna texnik xizmati, reagent nazorati, har seriyada nazorat, xodimlar malakasi, zonalash, avtomatlashtirish, tashqi baholashda qatnashish va doimiy takomillashtirish. [1, 2]",
+    "Tuzatuvchi va oldini oluvchi harakatlar rejalashtiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Tahlilda universal ehtiyot choralari, himoya vositalari, biologik xavfsizlik shkafi ishlatiladi. Xato tufayli takroriy ish xavfni oshiradi, shu sababli sifatli ishlash xavfsizlikning ham qismi. Sachrash va to'kilishda avariya algoritmi bajariladi. [4, 6]",
+    "Chiqindi dezinfeksiya qilinadi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Natijani tasdiqlash va tekshirish",
+   "content": [
+    "Natija berilishidan oldin mas'ul mutaxassis nazorat natijalari, plastinka xaritasi, hisoblash va klinik mosligini tekshiradi. Kutilmagan yoki shubhali natija takrorlanadi yoki boshqa usul bilan tasdiqlanadi. Tasdiqlanmagan natija bemorga yetkazilmaydi. [1, 2]",
+    "Ikki bosqichli tekshiruv noto'g'ri natijani chiqib ketishdan saqlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xatolarning iqtisodiy va klinik ta'siri",
+   "content": [
+    "Analitik xato takroriy tahlil, reagent sarfi, vaqt yo'qotish va noto'g'ri davolash xarajatlariga olib keladi. Noto'g'ri manfiy natija bemorni kech davolashga, noto'g'ri musbat esa keraksiz izolyatsiyaga sabab bo'ladi. Shu sababli xatolarning oldini olish sifat tizimining muhim vazifasi. [1, 2]",
+    "Xato statistikasi har chorakda tahlil qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tashqi sifat baholash",
+   "content": [
+    "Laboratoriya tashqi sifat baholash dasturlarida (nomsiz namunalar bilan) muntazam qatnashadi. Natijalar etalon qiymatlar bilan solishtiriladi, chetlanishlar tahlil qilinadi va tuzatiladi. Bu usul laboratoriyaning boshqalar bilan taqqoslanishini va tizimli xatolarni topishni ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Analitik bosqich xatolari uskuna, reagent, kalibrovka, nazorat, pipetkalash, inkubatsiya, kontaminatsiya, namuna aralashishi, usul cheklovlari va inson omili bilan bog'liq. Ularni ichki va tashqi nazorat bilan aniqlash, validatsiya, texnik xizmat va o'qitish bilan oldini olish mumkin. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

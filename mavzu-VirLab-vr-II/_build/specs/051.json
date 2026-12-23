@@ -1,0 +1,151 @@
+{
+ "number": 51,
+ "title": "51. O'tkir virusli ichak kasalliklarining qo'zg'atuvchilari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "O'tkir ichak infeksiyalari jahonda bolalar kasallanishi va o'limining asosiy sabablaridan, ularning katta qismini viruslar chaqiradi. Virusli diareya qisqa inkubatsiya, qusish, ich ketish va suvsizlanish bilan kechadi. Qo'zg'atuvchini aniqlash davolash, epidemik nazorat va profilaktika uchun muhim. [1, 2]",
+    "Ushbu mavzuda asosiy qo'zg'atuvchilar (rotavirus, norovirus, adenovirus, astrovirus, sapovirus, enteroviruslar, gepatit A va E), ularning tuzilishi, epidemiologiyasi, klinikasi, tashxis, davolash va profilaktikasi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy xususiyatlar",
+   "content": [
+    "Ichak viruslarining ko'pchiligi qobiqsiz, shu sababli kislota, safro va dezinfektantlarga chidamli. Ular fekal-oral yo'l bilan, ifloslangan suv, oziq-ovqat va qo'l orqali yuqadi, kam miqdorda ham kasallik chaqiradi. Najas bilan ko'p virus ajraladi. [1, 2]",
+    "Jamoalarda tez tarqaladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Rotavirus",
+   "content": [
+    "Rotavirus (Reoviridae) ikki qavatli kapsidga ega, genomi 11 segmentli ikki zanjirli RNK. A guruhi bolalarda og'ir diareya chaqiradi. 5 yoshgacha deyarli har bola kasallanadi. Qusish, suvsimon diareya, isitma. Emlash (og'iz vaksinalari) og'ir shakllarni keskin kamaytirdi. [1, 3]",
+    "Tashxis najasda antigen aniqlash (IFT, immunoxromatografiya) va RT-PZR bilan. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Norovirus",
+   "content": [
+    "Norovirus (Caliciviridae) musbat qutbli RNK virusi, o'tkir gastroenteritning asosiy sababi katta yoshlilarda va epidemik chiqishlarda (kruiz kemalari, kasalxonalar, maktablar). Inkubatsiya 12–48 soat, qusish va diareya 1–3 kun. Juda yuqumli va tashqi muhitda chidamli. [1, 2]",
+    "Tashxis RT-PZR bilan, tezkor antigen testlari sezgirligi past. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Adenoviruslar",
+   "content": [
+    "Enterik adenoviruslar (40, 41 turlari) ikki zanjirli DNK viruslari, bolalarda uzoqroq davom etadigan diareya chaqiradi. Boshqa adenovirus turlari nafas yo'li, konyunktiva va siydik yo'llarini zararlaydi. Tashxis antigen yoki PZR bilan. [1, 5]",
+    "Immuniteti susaygan bemorlarda og'ir kechadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Astrovirus va sapovirus",
+   "content": [
+    "Astroviruslar (Astroviridae) va sapoviruslar (Caliciviridae) bolalarda yengil va o'rtacha diareya chaqiradi, ko'pincha kasalxona va bolalar bog'chalarida. Kasallik 1–4 kun, qusish kamroq. Molekulyar usullar bilan aniqlanadi. [1, 2]",
+    "Ular rotavirusga nisbatan kam uchraydi, lekin epidemik ahamiyati bor. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Enteroviruslar",
+   "content": [
+    "Poliovirus, Koksaki va ECHO viruslari, boshqa enteroviruslar ichakda ko'payadi. Ko'pincha belgisiz, lekin turli a'zolarni zararlashi mumkin (meningit, miokardit, falaj). Diareya ular uchun xos emas. Najasdan virus ajralishi uzoq davom etadi. [1, 3]",
+    "Poliomielit kuzatuvi uchun najas tekshiriladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Gepatit A va E viruslari",
+   "content": [
+    "Bu viruslar ham fekal-oral yo'l bilan yuqadi, lekin asosiy zarar jigarga. Ichak belgilari (ko'ngil aynishi, qorin og'rig'i) prodromal davrda bo'lishi mumkin. Gepatit A bolalarda yengil, gepatit E homilador ayollarda og'ir kechadi. [2, 7]",
+    "Ular alohida laborator tashxis (IgM, PZR) talab qiladi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Boshqa viruslar",
+   "content": [
+    "Koronaviruslar (shu jumladan SARS-CoV-2 ichak belgilari), parvovirus, bokavirus, Aichi virusi, toroviruslar va pikobirnaviruslar ham ichak infeksiyasi bilan bog'liq. Immuniteti susaygan bemorlarda sitomegalovirus ichak kasalligi chaqiradi. [1, 8]",
+    "Ularning rolining ayrimi hali to'liq o'rganilmagan. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Epidemiologiya",
+   "content": [
+    "Rotavirus global miqyosda bolalar diareyasining eng ko'p sababi, rivojlanayotgan mamlakatlarda o'limga olib keladi. Norovirus mavsumiy (qishda ko'p), epidemik chiqishlar bilan. Kasallanish gigiena, sanitariya va emlash qamroviga bog'liq. [1, 2]",
+    "Mahalliy epidemik ma'lumotlar kuzatuv orqali olinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Patogenez",
+   "content": [
+    "Viruslar ichak vorsinkalari epiteliysiga kirib, hujayralarni shikastlaydi: so'rilish buziladi, osmotik diareya rivojlanadi. Rotavirus NSP4 enterotoksin ta'sirida ham sekretor diareya chaqiradi. Natijada suv va elektrolitlar yo'qotiladi, bolalarda suvsizlanish xavfi bor. [1, 10]",
+    "Ichak shilliq qavati tez tiklanadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Klinik ko'rinish",
+   "content": [
+    "Qusish, suvsimon ich ketish, qorin og'rig'i, ba'zan isitma. Og'irligi suvsizlanish darajasiga bog'liq. Bolalarda tez rivojlanadi, keksalarda xavfli. Odatda 2–7 kun ichida tuzaladi. Qonli ich ketish virus uchun xos emas, bakterial infeksiyani ko'rsatadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Namuna: najas (o'tkir davrda, suyuq holatda), kam hollarda qusuq massasi. Usullar: antigen aniqlash (IFT, immunoxromatografiya), RT-PZR (multipleks ichak paneli, eng sezgir), elektron mikroskopiya (tadqiqot), kasalxona chiqishlarida genotiplash. Bakterial va parazitar sabablar ham tekshiriladi. [1, 4]",
+    "Namuna sovuq zanjirda yuboriladi. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Differensial tashxis",
+   "content": [
+    "Virusli diareya bakterial (salmonella, shigella, kampilobakter, E. coli, xolera), parazitar (lyamblioz, kriptosporidioz) va noinfeksion (zaharlanish, dori) sabablardan farqlanadi. Qonli ich ketish, yuqori isitma bakterial sababni ko'rsatadi. [1, 6]",
+    "Chiqish bo'lsa, umumiy manba aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Davolash va profilaktika",
+   "content": [
+    "Davolash asosan regidratatsiya (og'iz orqali yoki tomir ichiga), ovqatlanishni davom ettirish; antibiotiklar foydasiz. Profilaktika: rotavirus emlash, qo'l yuvish, toza suv, oziq-ovqat xavfsizligi, bemorlarni ajratish, dezinfeksiya (gipoxlorit, chunki qobiqsiz viruslar spirtga chidamli). [3, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Najas namunalari yuqumli, shu sababli qo'lqop, xalat, niqob bilan, ehtiyotkorlik bilan ishlanadi. Dezinfeksiya gipoxlorit bilan. Chiqindi avtoklavlanadi, qo'l gigienasi qat'iy saqlanadi. [12, 13]",
+    "Laboratoriya xodimlari rotavirus, gepatit A ga emlanadi. [3, 12]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya tashxisida namuna masalalari",
+   "content": [
+    "Najas namunasi diareya boshlanishidan keyingi dastlabki kunlarda, yangi, toza idishda, siydik va suv bilan aralashtirmasdan olinadi. Rektal surtma kichik bolalar uchun muqobil. Namuna 2–8 °C da 48 soatgacha, uzoq muddatda muzlatiladi. Transport muhitiga solinsa, virus saqlanadi. [4, 11]",
+    "Qusuq massasi va ovqat namunalari chiqish tekshiruvida tekshiriladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Epidemik chiqishlarni tekshirish",
+   "content": [
+    "Chiqishda kasallar ro'yxati, boshlanish vaqti, umumiy manba (suv, ovqat, tadbir) aniqlanadi. Bir nechta bemordan namuna olinadi, genotiplash umumiy manbani tasdiqlaydi. Sanitariya chora-tadbirlari (dezinfeksiya, ajratish, ovqat manbasini cheklash) darhol boshlanadi. [2, 4]",
+    "Norovirus chiqishlari kasalxona va jamoalarda tez kengayadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "O'tkir virusli ichak infeksiyalarini rotavirus, norovirus, enterik adenovirus, astrovirus, sapovirus, enteroviruslar, gepatit A va E viruslari chaqiradi. Tashxis najasda antigen va RT-PZR bilan, davolash regidratatsiya, profilaktika emlash, gigiena va dezinfeksiyaga asoslanadi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

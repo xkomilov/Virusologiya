@@ -1,0 +1,143 @@
+{
+ "number": 49,
+ "title": "49. IFTni amalga oshirish uchun foydalaniladigan asosiy va yordamchi uskunalar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunoferment tahlil (IFT) ishonchli natija berishi uchun maxsus uskunalar majmuasi talab qilinadi. Ular asosiy (tahlil to'g'ridan-to'g'ri bog'liq) va yordamchi (ishni ta'minlovchi) guruhlarga bo'linadi. Har bir uskunaning aniqligi, tozaligi va muntazam kalibrovkasi natija sifatiga bevosita ta'sir qiladi. [1, 2]",
+    "Ushbu mavzuda asosiy uskunalar (ridyer, yuvgich, termostat, pipetkalar), yordamchi jihozlar (markazdan qochirgich, muzlatgich, shkaf), avtomatik tizimlar, kalibrovka, texnik xizmat, hujjatlashtirish va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Uskunalar tasnifi",
+   "content": [
+    "Asosiy uskunalar tahlil bosqichlarini bajaradi: pipetkalash, inkubatsiya, yuvish va optik o'lchash. Yordamchi uskunalar namunani tayyorlash, saqlash, xavfsiz ishlash va ma'lumotlarni qayta ishlashni ta'minlaydi. Ikkala guruh ham sifat tizimi nazoratida bo'ladi. [1, 2]",
+    "Uskunalar ro'yxati, pasporti va javobgar shaxsi aniq bo'lishi kerak. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Spektrofotometr (ridyer)",
+   "content": [
+    "Plastinka ridyeri chuqurchalardagi rang zichligini (optik zichlik) tegishli to'lqin uzunligida (odatda 450 nm, mos qiymatlar 620–650 nm taqqoslash uchun) o'lchaydi. Qurilma ishga tushishdan oldin tekshiruvdan o'tadi, filtrlari va lampasi muntazam almashtiriladi. Natija kompyuterga uzatiladi va hisoblanadi. [1, 2]",
+    "Qurilma changdan va yorug'likdan himoyalanadi, plastinka tubi toza bo'lishi kerak. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Plastinka yuvgich",
+   "content": [
+    "Yuvgich chuqurchalardagi bog'lanmagan komponentlarni olib tashlaydi. Qo'lda yuvish noaniq, avtomatik yuvgich bir xil natija beradi. Nasadkalar tiqilib qolmasligi, hajm to'g'ri sozlanishi va qoldiq suyuqlik so'rib olinishi muhim. Har ishdan keyin tizim distillangan suv bilan chayiladi. [1, 2]",
+    "Yuvgich sifati fon qiymati bilan nazorat qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Termostat va inkubator",
+   "content": [
+    "Inkubatsiya aniq haroratda (odatda 37 °C) bir tekis o'tishi kerak. Quruq termostat yoki namlik kamerasi plastinkani bir xil isitadi, bug'lanishni kamaytiradi. Harorat datchigi va muntazam tekshiruv chetdagi chuqurchalar effektini oldini oladi. Plastinkalar plyonka bilan yopiladi. [1, 2]",
+    "Shaker (aralashtirgich) ayrim testlarda reaksiyani tezlashtiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mikropipetkalar",
+   "content": [
+    "Bir va ko'p kanalli, o'zgaruvchan hajmli pipetkalar namuna va reagentni aniq o'lchaydi. Ko'p kanalli pipetka vaqtni qisqartiradi, lekin uchlar mahkam o'rnatilishi kerak. Pipetkalar yiliga kamida bir marta kalibrovka qilinadi va kunlik tekshiriladi. Filtrli uchlar aerozol xavfini kamaytiradi. [2, 3]",
+    "Pipetka tozaligi va to'g'ri saqlanishi aniqlikni ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Avtomatik IFT tizimlari",
+   "content": [
+    "Avtomatik analizatorlar barcha bosqichlarni (pipetkalash, inkubatsiya, yuvish, o'lchash) o'zi bajaradi, shu sababli inson xatosi kamayadi, ish tezligi oshadi. Ular kam xodim bilan ko'p namunani tekshiradi, shtrix-kod bilan ishlaydi. Qimmat, texnik xizmat va reagent ta'minoti talab qiladi. [1, 2]",
+    "Xemilyuminessent analizatorlar yuqori sezgirlikka ega. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik shkafi",
+   "content": [
+    "Yuqumli namuna bilan ishlash (suyultirish, zardobni olish) II sinf shkafida o'tkaziladi. U havo oqimi bilan xodimni, namunani va atrof-muhitni himoyalaydi. Shkaf har yili sertifikatlanadi, filtr almashtiriladi. Ishdan oldin va keyin yuzalar dezinfeksiya qilinadi. [4, 5]",
+    "Shkaf ichiga ortiqcha narsa qo'yilmaydi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Markazdan qochirgich",
+   "content": [
+    "Qon namunasidan zardob yoki plazma ajratish, cho'kma olish uchun ishlatiladi. Germetik rotorlar aerozolni ushlaydi. Muvozanat saqlanadi, tezlik va vaqt to'g'ri tanlanadi. Har ishdan keyin tozalanadi, jurnal yuritiladi. [2, 4]",
+    "Avariya (idish sinishi) bo'lsa, maxsus algoritm bajariladi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Muzlatgich va sovutgich",
+   "content": [
+    "Reagentlar (2–8 °C), namunalar va kontrollar (minus 20 °C yoki past) saqlanadi. Harorat datchik va jurnal bilan nazorat qilinadi, signal tizimi bor. Reagent va namuna uchun alohida jihozlar yoki javonlar ajratiladi. Elektr uzilishiga qarshi zaxira bo'ladi. [2, 3]",
+    "Eshikni keraksiz ochish harorat o'zgarishiga olib keladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yordamchi jihozlar",
+   "content": [
+    "Vorteks (aralashtirish), suv hammomi, analitik tarozi, pH-metr, suv tozalash tizimi (distillyator yoki deionizator), taymer, termometr, mikrosentrifuga, plastinka plyonkalari, tomchi idishlar, ko'rsatkichli paketlar. Ular reagent tayyorlash va ishlov berishda ishlatiladi. [1, 2]",
+    "Suv sifati (tozaligi, o'tkazuvchanligi) reaksiyaga ta'sir qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sarflov materiallari",
+   "content": [
+    "Filtrli uchlar, mikroprobirkalar, polistirol plastinkalar (IFT uchun mo'ljallangan, oldindan qoplangan), reagent idishlari, qo'lqoplar, himoya xalatlari, yutuvchi qog'oz. Plastinkalar tozaligi va muddati tekshiriladi. Sarflov materiallari alohida omborda saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kompyuter va dasturiy ta'minot",
+   "content": [
+    "Ridyer dasturi optik zichlikni yozadi, chegara qiymatini hisoblaydi, kalibrovka egri chizig'ini tuzadi va natijani chiqaradi. Axborot tizimi natijalarni bemorlar bilan bog'laydi. Dasturiy sozlamalar o'zgartirilishi nazorat qilinadi, ma'lumotlarning nusxasi saqlanadi. [2, 3]",
+    "Kirish parol bilan cheklanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Kalibrovka va tekshirish",
+   "content": [
+    "Uskunalar muntazam kalibrovka qilinadi: ridyer (optik tekshiruv plastinkasi bilan), pipetkalar (gravimetrik), termostat (referens termometr), yuvgich (hajm). Kalibrovka sanasi va natijasi yoziladi. Muddati o'tgan yoki nosoz uskuna ishlatilmaydi. [2, 3]",
+    "Kalibrovkani akkreditatsiyalangan tashkilot o'tkazishi mumkin. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Texnik xizmat",
+   "content": [
+    "Ishlab chiqaruvchi yo'riqnomasiga mos kunlik, haftalik va yillik xizmat o'tkaziladi: tozalash, nasadkalar tekshiruvi, filtrlarni almashtirish, lampa tekshiruvi. Nosozlik haqida xabar beriladi, ta'mirdan keyin qayta tekshiriladi. Zaxira qismlar mavjud bo'lishi foydali. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Uskuna pasporti va jurnali",
+   "content": [
+    "Har bir uskunaga pasport (model, seriya, o'rnatilgan sana, mas'ul), ekspluatatsiya jurnali (foydalanish, tozalash, nosozlik) va kalibrovka jurnali yuritiladi. Bu izlanuvchanlikni ta'minlaydi va audit uchun kerak. Yangi uskuna ishga tushirishdan oldin tekshiruvdan o'tadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Uskunalar bilan ishlashda qo'lqop, xalat va ko'zoynak kiyiladi. Yuzalar muntazam dezinfeksiya qilinadi, ridyerga suyuqlik tushsa, darhol tozalanadi. Yuvgich chiqindisi dezinfektantga tushiriladi. Ta'mirdan oldin uskuna dezinfeksiya qilinadi. [4, 5]",
+    "Xodimlar emlanadi va o'qitiladi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Uskunani tanlash mezonlari",
+   "content": [
+    "Uskuna tanlashda sezgirlik, takrorlanuvchanlik, ish unumdorligi, xizmat ko'rsatish imkoniyati, narx va xavfsizlik hisobga olinadi. Kichik laboratoriya uchun qo'lda ishlaydigan jihozlar, yirik markaz uchun avtomatik tizimlar mos. Tanlovdan oldin sinov va validatsiya o'tkaziladi. [2, 3]",
+    "Ishlab chiqaruvchi yordami va zaxira qismlar mavjudligi ham muhim. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "IFT uchun asosiy uskunalar ridyer, yuvgich, termostat va mikropipetkalar, yordamchi uskunalar biologik xavfsizlik shkafi, markazdan qochirgich, muzlatgich va suv tozalash tizimi hisoblanadi. Ularning kalibrovkasi, texnik xizmati, hujjatlashtirilishi va xavfsizligi natija ishonchliligini ta'minlaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
