@@ -1,0 +1,126 @@
+{
+ "number": 141,
+ "title": "141. RNK turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ribonuklein kislota, ya'ni RNK, hujayra va viruslarda genetik axborotni uzatish, oqsil sintezi, gen ifodasini boshqarish va katalitik vazifalarni bajaruvchi nuklein kislota. Hujayrada bir necha RNK turi mavjud: mRNK, tRNK, rRNK va ko'plab tartibga soluvchi kichik RNKlar. Viruslarda RNK genom vazifasini ham bajaradi. [1, 2]",
+    "Ushbu mavzuda RNK tuzilishi, DNK dan farqi, matritsa, transport va ribosomal RNK, kichik yadro va nukleolyar RNK, mikroRNK, siRNK, uzun kodlamaydigan RNK, virus RNKlari, RNK-interferensiya, tashxis va dori vositasi sifatidagi qo'llanishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tuzilishi va DNK dan farqi",
+   "content": [
+    "RNK nukleotidlardan iborat: azot asosi (adenin, guanin, sitozin, uratsil), riboza shakari va fosfat. DNK dan farqi: riboza (dezoksiriboza emas), uratsil (timin o'rniga) va odatda bir zanjirli. RNK ikkilamchi tuzilma, ya'ni shpilkalar va halqalar, hosil qiladi. [1, 2]",
+    "Bir zanjirli tuzilma RNK ni egiluvchan qiladi: u uch o'lchamli shakl olib, katalitik vazifa, ya'ni ribozim, bajarishi mumkin. Riboza 2'-gidroksil guruhi RNK ni DNK ga qaraganda gidrolizga sezgir va kam barqaror qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Matritsa RNK",
+   "content": [
+    "Matritsa RNK, ya'ni mRNK, yadrodan ribosomaga genetik axborotni olib boradi va oqsil sintezi uchun matritsa vazifasini bajaradi. Eukariotlarda mRNK 5' qalpoqcha va 3' poli-A dumga ega, bu barqarorlik va translyatsiyani ta'minlaydi. Hujayra RNK sining taxminan 3–5 foizi. [1, 2]",
+    "Eukariot mRNK bitta gen uchun (monosistronli), prokariotda bir necha gen (polisistronli). Splaysing intronlarni olib tashlaydi. mRNK umri qisqa (daqiqa-soatlar), bu gen ifodasini tez boshqarishga imkon beradi. Virus mRNK lari hujayra mRNK siga o'xshash. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Transport RNK",
+   "content": [
+    "Transport RNK, ya'ni tRNK, aminokislotalarni ribosomaga yetkazadi. U kichik (taxminan 76–90 nukleotid), «beda barg» ikkilamchi tuzilishi va «L» shaklidagi uch o'lchamli tuzilishga ega. Antikodon mRNK kodoni bilan juftlashadi, 3' uchi aminokislota bilan bog'lanadi. [1, 2]",
+    "Har bir aminokislota uchun bir nechta tRNK bor, aminoatsil-tRNK sintetazalar to'g'ri aminokislotani biriktiradi. Retroviruslar tRNK ni teskari transkripsiya uchun praymer sifatida ishlatadi (OIV da tRNK-Lys3). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ribosomal RNK",
+   "content": [
+    "Ribosomal RNK, ya'ni rRNK, ribosomaning asosiy tarkibiy va katalitik qismi. U hujayra RNK sining 80 foizdan ortig'ini tashkil qiladi. Eukariotlarda 28S, 18S, 5.8S, 5S rRNK, prokariotlarda 23S, 16S, 5S. rRNK peptid bog'ini hosil qiluvchi peptidiltransferaza markazini hosil qiladi. [1, 2]",
+    "16S rRNK geni bakteriyalarni aniqlash va filogenetik tasniflashda ishlatiladi. Ribosoma antibiotiklar (aminoglikozidlar, makrolidlar) nishoni. Virusning o'z ribosomasi yo'q, shu sababli hujayra ribosomalaridan foydalanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Kichik yadro va nukleolyar RNK",
+   "content": [
+    "Kichik yadro RNK lari (snRNK) splaysosoma tarkibida mRNK splaysingida ishtirok etadi. Kichik nukleolyar RNK (snoRNK) rRNK ni kimyoviy modifikatsiya qiladi. Ular oqsillar bilan birga kompleks hosil qiladi. Bu RNK lar gen ifodasi uchun zarur. [1, 2]",
+    "Gripp, OIV, adenovirus va boshqa viruslar hujayra splaysing mexanizmidan foydalanadi. Splaysing nuqsonlari kasalliklarga olib kelishi mumkin. Splaysingni o'zgartiruvchi oligonukleotid dorilar mavjud. [2, 5]"
+   ]
+  },
+  {
+   "heading": "MikroRNK va siRNK",
+   "content": [
+    "MikroRNK (miRNK) taxminan 22 nukleotidli, gen ifodasini boshqaruvchi kichik RNK. U mRNK ga komplementar bog'lanib, translyatsiyani to'xtatadi yoki mRNK ni parchalaydi. Kichik interferensiyalovchi RNK (siRNK) ham shu mexanizm (RNK-interferensiya) orqali ishlaydi. [2, 6]",
+    "Ular Dicer fermenti bilan hosil bo'ladi, RISC kompleksiga kiradi. miRNK hujayra differensiatsiyasi, rivojlanish va kasalliklarda rol o'ynaydi. Ba'zi viruslar o'z miRNK lariga ega (gerpesviruslar) yoki hujayra miRNK ni ishlatadi (gepatit C: miR-122). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Uzun kodlamaydigan RNK",
+   "content": [
+    "Uzun kodlamaydigan RNK (lncRNK) 200 dan ortiq nukleotid uzunlikda, oqsilni kodlamaydi, lekin xromatin tuzilishi, transkripsiya va hujayra signalizatsiyasini boshqaradi. Ular, ya'ni XIST, X-xromosoma inaktivatsiyasida ishtirok etadi. [2, 6]",
+    "Ko'p lncRNK lar virus infeksiyasi paytida ifodasi o'zgaradi va tug'ma immunitetni modulyatsiya qiladi. Ularning ayrimlari saraton biomarkerlari. Bu soha tez rivojlanmoqda. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Boshqa RNK turlari",
+   "content": [
+    "Sirkulyar RNK (sirkRNK) yopiq halqa shaklida, barqaror, miRNK ni «sho'ngiydi» va boshqa vazifalar. PIWI-o'zaro ta'sirlashuvchi RNK (piRNK) transpozonlarni bostirib, genom barqarorligini saqlaydi. Telomeraza RNK telomerani uzaytirish matritsasi. [2, 3]",
+    "CRISPR RNK bakteriyalarda fag DNK sini tanib, Cas fermenti yordamida yo'q qiladi. Bu tizim gen tahrirlash vositasiga aylandi. Bunday RNK turlari tashxis va davolashda keng qo'llanilmoqda. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Virus RNK lari",
+   "content": [
+    "Viruslar uchun RNK genom vazifasini bajaradi: musbat qutbli (mRNK vazifasini), manfiy qutbli, ikki zanjirli va retrovirus RNK. Virus RNK si qalpoqchaga ega (koronavirus), poli-A dumga, IRES elementlariga (pikornavirus) yoki VPg oqsiliga ega bo'lishi mumkin. [1, 8]",
+    "Viroidlar va satellit RNK lar nuklein kislotasi oqsilsiz bir zanjirli halqasimon RNK. Virus replikatsiya oralig'ida ikki zanjirli RNK hosil bo'ladi, bu hujayra interferon javobini faollashtiradi. Virus RNK lari tashxis va dori nishoni. [1, 6]"
+   ]
+  },
+  {
+   "heading": "RNK-interferensiya",
+   "content": [
+    "RNK-interferensiya kichik ikki zanjirli RNK ta'sirida gen ifodasini bostirish mexanizmi. O'simlik va hasharotlarda virusga qarshi asosiy himoya, sut emizuvchilarda interferon tizimi birinchi o'rinda. Viruslar RNK-interferensiyadan qochuvchi oqsillar ishlab chiqaradi. [2, 6]",
+    "Laboratoriyada siRNK gen o'chirish uchun ishlatiladi. Antiviral siRNK dorilar (gepatit B va boshqa) tadqiqot va klinik bosqichda. Ba'zi siRNK dorilari (patisiran, inklisiran) boshqa kasalliklarda tasdiqlangan. [5, 7]"
+   ]
+  },
+  {
+   "heading": "RNK modifikatsiyalari",
+   "content": [
+    "RNK ga kimyoviy modifikatsiyalar qo'shiladi: qalpoqcha, metillanish (m6A), psevdouridin va boshqalar. Ular RNK barqarorligi, translyatsiyasi va immun taniluvchanligini belgilaydi. Virus RNK si ham hujayra modifikatsiyalaridan foydalanib, immunitetdan qochadi. [2, 6]",
+    "mRNK vaksinalarda psevdouridin (yoki N1-metilpsevdouridin) ishlatiladi, bu immun javobni kamaytirib, oqsil sintezini oshiradi. Bu RNK modifikatsiyalari tadqiqotining amaliy natijasi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "RNK ning tibbiy qo'llanishi",
+   "content": [
+    "mRNK vaksinalar (COVID-19) virus oqsili mRNK sini lipid nanozarrachada yetkazadi. Antisens oligonukleotidlar va siRNK dorilar kasallik genlarini bostiradi. RNK aptamerlar va ribozimlar tadqiqotda. RNK terapiyasi tez rivojlanayotgan soha. [5, 9]",
+    "RNK tashxisda ham: RT-PZR, RNK sekvenirlash, ifoda tahlili, miRNK biomarkerlari. Virus RNK sini aniqlash infeksiya tashxisining asosi. Namunada RNK beqaror, shuning uchun RNKaza ingibitorlari va sovuq zanjir kerak. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Laborator ishlash",
+   "content": [
+    "RNK bilan ishlashda RNKaza ifloslanishidan saqlanish: maxsus idishlar, qo'lqop, RNKaza-erkin reagentlar. Ekstraksiya guanidin tuzlari bilan, kolonka yoki cho'ktirish bilan. RNK sifati va miqdori spektrofotometriya va elektroforez bilan baholanadi. [12, 13]",
+    "RNK minus 70 °C da yoki maxsus stabilizatorda saqlanadi, qayta muzlatishdan saqlanadi. Virus RNK bilan ishlashda biologik xavfsizlik choralari. Natija sifati RNK butunligiga bog'liq. [13, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "RNK turlariga mRNK, tRNK, rRNK, snRNK, snoRNK, mikroRNK, siRNK, uzun kodlamaydigan, sirkulyar va CRISPR RNK lari kiradi, ular axborot uzatish, oqsil sintezi, gen ifodasini boshqarish va himoyada ishtirok etadi. Viruslarda RNK genom vazifasini ham bajaradi, RNK usullari tashxis va terapiyada keng qo'llanadi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

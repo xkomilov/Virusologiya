@@ -1,0 +1,114 @@
+{
+ "number": 59,
+ "title": "59. Viruslarning reproduksiya fazalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus reproduksiyasi virus genomi va oqsillarining xo'jayin hujayrada sintezlanishi va yangi virionlarning yig'ilishidir. U ketma-ket bosqichlardan iborat va har bir bosqich antiviral dori uchun nishon bo'lishi mumkin. Jarayonni bilish tashxis, davolash va emlash asosini tashkil qiladi. [1, 2]",
+    "Ushbu mavzuda adsorbsiya, kirish, genomning ajralishi, biosintez, yig'ilish, chiqish, DNK va RNK viruslar farqlari, hujayra ichidagi joylashuv, bir bosqichli o'sish egri chizig'i va dori nishonlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tavsif",
+   "content": [
+    "Viruslar hujayrada ikki holatda mavjud: hujayradan tashqarida inert virion, ichkarida esa faol replikatsiya shaklida. Reproduksiya davomida virion buziladi, ya'ni eklips davri boshlanadi, keyin yangi zarrachalar paydo bo'ladi. Shu davr tugab, zarrachalar yig'iladi. [1, 2]",
+    "Jarayon bir hujayrada soatlardan kunlargacha davom etishi mumkin. Har bir hujayradan o'nlab yoki minglab yangi virion chiqadi. Natijada hujayra halok bo'ladi yoki uzoq vaqt sekin virus ishlab chiqarishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Adsorbsiya",
+   "content": [
+    "Birinchi bosqichda virus yuza oqsili hujayra yuzasidagi o'ziga xos retseptorga bog'lanadi. Bu bog'lanish virusning hujayra tropizmini belgilaydi. Masalan, OIV CD4 va xemokin retseptorlari, gripp viruslari sialik kislota, SARS-CoV-2 esa ACE2 ga birikadi. [1, 2]",
+    "Bog'lanish elektrostatik kuchlar bilan boshlanadi, keyin aniq ligand-retseptor o'zaro ta'siri bilan mustahkamlanadi. Antitelolar shu bosqichni to'sib virusni neytrallaydi. Retseptor bo'lmagan hujayralar zararlanmaydi, shuning uchun tropizm to'qima va xo'jayin doirasini belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus hujayraga retseptor vositali endotsitoz yoki qobiqli viruslarda qobiqlarni hujayra membranasi bilan qo'shish orqali kiradi. Endotsitozda virus endosomada bo'ladi, kislotali muhit konformatsion o'zgarishni boshlab, qobiqni birlashtiradi. [1, 2]",
+    "Ba'zi viruslar, masalan bakteriofaglar, nuklein kislotasini bevosita hujayraga yuboradi, qobiq tashqarida qoladi. O'simlik viruslari hujayra devoridagi jarohatdan yoki tashuvchi orqali kiradi. Kirish usuli antiviral vositalarning ta'sir joyini belgilaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Qobiqni yo'qotish",
+   "content": [
+    "Virus kapsidi yoki qobig'i hujayra fermentlari va kislotali muhit ta'sirida buzilib, genom ajraladi. Bu jarayon eklips davrining boshlanishi. Ayrim viruslarda genom yadroga, boshqalarida sitoplazmada ishlaydigan ferment tizimiga yo'naltiriladi. [1, 2]",
+    "Qobiqni yo'qotishdagi nuqsonlar infeksiyani to'xtatadi. Amantadin gripp virusining M2 ion kanalini to'sib, qobiqni yo'qotishni cheklaydi. Boshqa preparatlar kapsid yuzasiga bog'lanib, uni barqarorlashtiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Genom replikatsiyasi va transkripsiya",
+   "content": [
+    "Qo'shaloq zanjirli DNK viruslari, masalan gerpes va adenoviruslar, hujayra yadrosida ko'payadi va hujayra polimerazasidan foydalanadi. Poksviruslar esa sitoplazmada o'z fermentlari bilan ko'payadi. Replikatsiya bosqichma-bosqich: erta, oraliq va kech genlar ifodalanadi. [1, 2]",
+    "Musbat RNK viruslari genomi bevosita mRNK vazifasini bajaradi va RNK-bog'liq RNK polimerazasini sintezlaydi. Manfiy RNK viruslari virion polimerazasini olib kiradi. Retroviruslar teskari transkripsiya bilan DNK hosil qiladi va xromosomaga integratsiyalanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biosintez",
+   "content": [
+    "Virus mRNKsi hujayra ribosomalarida translyatsiya qilinadi. Katta poliprotein ko'pincha virus proteazasi bilan bo'laklanadi, shu bilan alohida oqsillar hosil bo'ladi. Strukturaviy oqsillar kapsid va qobiq uchun, fermentlar esa replikatsiya uchun kerak. [1, 2]",
+    "Virus hujayra oqsil sintezini o'ziga yo'naltirishi, hujayra mRNKsini parchalashi va hujayra funksiyasini o'zgartirishi mumkin. Shu bosqichda interferon tizimi javob beradi. Biosintezni bostirish ko'p antiviral yondashuvlarning asosi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Yig'ilish",
+   "content": [
+    "Yangi sintezlangan genom va kapsid oqsillari yig'ilib, nukleokapsid hosil qiladi. Yig'ilish joyi virusga bog'liq: yadro, sitoplazma yoki membrana. Qobiqli viruslarda glikoproteinlar hujayra membranasiga joylashib, nukleokapsid shu yerga yo'naltiriladi. [1, 2]",
+    "Jarayonda nuklein kislota o'rash signali yordamida o'raladi. Qo'shimcha oqsillar yig'ilishni boshqaradi. Yetilmagan zarrachalar proteaza ta'sirida yetiladi. Proteaza ingibitorlari shu bosqichni to'sadi va yuqumsiz zarrachalar hosil qiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Chiqish",
+   "content": [
+    "Qobiqsiz viruslar hujayrani parchalab, lizis bilan chiqadi. Qobiqli viruslar kurtaklanib chiqadi, shunda hujayra ancha vaqt tirik qoladi va virus ishlab chiqarishda davom etadi. Chiqish bosqichida neyraminidaza gripp viruslarini hujayradan ajratadi. [1, 2]",
+    "Oseltamivir va zanamivir neyraminidazani bloklab, yangi virionlarning chiqishini cheklaydi. Virus ba'zan hujayradan hujayraga to'g'ridan-to'g'ri o'tadi, bu antitelo ta'sirini chetlab o'tishga imkon beradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "O'sish egri chizig'i",
+   "content": [
+    "Bir bosqichli o'sish tajribasida barcha hujayralar bir vaqtda zararlanadi va virus miqdori vaqt davomida o'lchanadi. Avval eklips davri bo'lib, hujayra ichida yuqumli virus topilmaydi, so'ng virus miqdori tez oshadi va plato hosil qiladi. [1, 2]",
+    "Egri chiziqning shakli virus turi va hujayra turiga bog'liq. U yangi viruslar, dori ta'siri va mutantlarni tavsiflash uchun ishlatiladi. Titr blyashka usuli yoki hujayra kulturasida infeksion doza bilan aniqlanadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Bakteriofagda reproduksiya",
+   "content": [
+    "Bakteriofaglar ham ketma-ket bosqichlardan o'tadi: adsorbsiya, DNK kiritish, biosintez, yig'ilish va lizis. Litik fagda hujayra o'ladi, mo'tadil fagda esa genom xromosomaga qo'shilib profagga aylanadi. Bu hodisa lizogeniya deyiladi. [2, 3]",
+    "Faglar virus reproduksiyasi uchun qulay model, chunki ular tez ko'payadi. Fag davolash bakteriyaga qarshi vosita sifatida qaytadan o'rganilmoqda. Faglarning ko'payish bosqichlari antiviral tadqiqotga ham ilhom beradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Dori nishonlari",
+   "content": [
+    "Antiviral dorilar ko'payish bosqichlariga qarab tanlanadi: kirishni to'suvchi, qobiqni yo'qotishni to'xtatuvchi, polimerazani bostiruvchi, proteaza ingibitorlari va chiqishni to'xtatuvchilar. Masalan, OIV da kirish, teskari transkriptaza, integraza va proteaza ingibitorlari qo'llanadi. [1, 4]",
+    "Davolashda ko'pincha dori kombinatsiyasi ishlatiladi, chunki bir nishonga ta'sir qilganda chidamli mutantlar tez paydo bo'ladi. Dori tanlash qo'zg'atuvchi, kasallik bosqichi va chidamlilik natijasiga bog'liq. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Laborator ahamiyati",
+   "content": [
+    "Reproduksiyani bilish virusni o'stirish va aniqlash usullarini tanlashda zarur. Sitopatik ta'sir, gemadsorbsiya, immunofluoressensiya va molekulyar usullar virus ko'payishining turli bosqichlarini aniqlaydi. Kulturada ko'payish virus ajratish va titrlashga asos bo'ladi. [1, 2]",
+    "Molekulyar tahlil virus genomi transkripti va replikativ oraliq shaklini aniqlaydi, bu faol ko'payishni isbotlaydi. Shu sababli polimeraza zanjir reaksiyasi natijasi virusning ko'payayotganini bildirmasdan, faqat genom borligini ko'rsatadi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus reproduksiyasi adsorbsiya, kirish, qobiqni yo'qotish, genom replikatsiyasi va transkripsiya, biosintez, yig'ilish va chiqish bosqichlaridan iborat. Har bir bosqich antiviral dori, vaksina va laborator tashxis uchun nishon beradi. Shuning uchun uni bilish virusologiyaning asosidir. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

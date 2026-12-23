@@ -1,0 +1,3 @@
+# Tasdiqlanmagan ma'lumotlar (Virus-vr-II)
+- 79 ta mavzu oliy yoki I-toifa to'plamidan qayta ishlatilgan; ularning tekshirilmagan jihatlari o'sha papkalardagi fayllarda.
+- Yangi mavzular: 2, 4, 6, 7, 8, 11 (tabiiy o'choq, tashxis usullari, yuqish yo'llari, vaksinalar, T/B javob, tarix); sanalar va nomlar (Jenner, Paster, Ivanovskiy) umumiy tarix manbalariga tayanadi, aniq yillar tekshirilishi kerak.

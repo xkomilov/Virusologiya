@@ -1,0 +1,148 @@
+{
+ "number": 4,
+ "title": "4. Viruslarni tashxislash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslarni tashxislash usullari kasallik qo'zg'atuvchisini, uning komponentlarini yoki organizm javobini aniqlashga qaratilgan laborator yondashuvlar majmuasi. To'g'ri usulni tanlash davolash va profilaktikani belgilaydi, epidemik nazoratni qo'llab-quvvatlaydi. Usullar bir-birini to'ldiradi va kasallik bosqichiga qarab ishlatiladi. [1, 2]",
+    "Ushbu mavzuda usullar tasnifi, namuna olish, mikroskopiya, antigen aniqlash, nuklein kislota usullari, virus ajratish, serologiya, tezkor testlar, sekvenslash, usul tanlash, sifat va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Usullar tasnifi",
+   "content": [
+    "Usullar to'rt guruhga bo'linadi: virusni bevosita ko'rish (elektron mikroskopiya), antigenni aniqlash (immunofluoressensiya, IFT), nuklein kislotani aniqlash (PZR, sekvenslash), virus ajratish (hujayra kulturasi) va antitelolarni aniqlash (serologiya). [1, 2]",
+    "Har bir guruh sezgirlik, tezlik, narx va xavfsizlik jihatidan farqlanadi. Zamonaviy amaliyotda molekulyar usullar ustun, serologiya immunitet va retrospektiv tashxis uchun. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namuna kasallik shakliga mos olinadi: nafas yo'llari surtmasi, najas, zardob, orqa miya suyuqligi, pufakcha suyuqligi, siydik, to'qima. Kasallikning erta davrida olingan namunada virus ko'p bo'ladi. Juft zardob antitelolar dinamikasini ko'rsatadi. [1, 4]",
+    "Namuna transport muhitida sovuq zanjirda tez yuboriladi, RNK viruslari uchun uzoq saqlashda muzlatiladi. Noto'g'ri olingan namuna noto'g'ri manfiy natija beradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Mikroskopik usullar",
+   "content": [
+    "Elektron mikroskopiya virusni to'g'ridan-to'g'ri ko'rsatadi, najas va pufakcha suyuqligida ayniqsa foydali. Yorug'lik mikroskopiyasi hujayradagi inklyuziyalar va ko'p yadroli hujayralarni topadi. Usullar tez, lekin sezgirligi past. [2, 6]",
+    "Immunoelektron mikroskopiya aniqlikni oshiradi. Bu usullar asosan ixtisoslashgan laboratoriyalarda va yangi viruslarni izlashda ishlatiladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Antigenni aniqlash",
+   "content": [
+    "Immunofluoressensiya hujayralardagi virus antigenini, immunoferment tahlil (IFT) zardob yoki najasdagi antigenni aniqlaydi (HBsAg, rotavirus, p24, NS1). Tezkor immunoxromatografik testlar 10–30 daqiqada natija beradi. [1, 7]",
+    "Antigen usullari tez va oddiy, lekin sezgirligi PZR dan past, shu sababli manfiy natija infeksiyani istisno qilmaydi. Musbat natija tasdiqlanishi mumkin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotani aniqlash",
+   "content": [
+    "PZR va RT-PZR virus DNK yoki RNK sini juda sezgir va o'ziga xos aniqlaydi, real vaqtli variant virus yuklamasini o'lchaydi. Multipleks panellar bir namunada ko'p virusni tekshiradi. Bu zamonaviy tashxisning asosi. [1, 8]",
+    "Izotermik usullar (LAMP) oddiy sharoit uchun. Kontaminatsiya, ingibitorlar va primer o'zgarishi nazorat qilinadi. Natija ichki nazorat bilan tasdiqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virus ajratish",
+   "content": [
+    "Virus hujayra kulturasida, tovuq embrionida yoki hayvonda o'stiriladi, sitopatik ta'sir, gemadsorbsiya, immunofluoressensiya yoki PZR bilan aniqlanadi. Usul tirik virusni beradi va antiviral sezgirlikni o'rganishga imkon beradi. [2, 6]",
+    "Sekin va xavfsizlik jihatidan qimmat bo'lgani uchun rutin tashxisda kam. Referens ishlar, vaksina va yangi viruslar uchun zarur. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Serologik usullar",
+   "content": [
+    "IFT, xemilyuminessent tahlil, neytralizatsiya, gemagglyutinatsiyani to'sish, komplementni bog'lash va immunobloting antitelolarni aniqlaydi. IgM yangi infeksiyani, IgG o'tgan yoki immunitetni bildiradi. Juft zardobda titr to'rt barobar oshishi tashxisni tasdiqlaydi. [1, 9]",
+    "Immuniteti susaygan odamlar va chaqaloqlarda talqin qiyin. IgG avidligi infeksiya muddatini baholaydi. Serologiya epidemiologik so'rovlarda ham ishlatiladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Tezkor testlar",
+   "content": [
+    "Tezkor testlar bemor yonida natija beradi: gripp, RSV, SARS-CoV-2, OIV, gepatit B va C, denge. Ular qulay, lekin laboratoriya usullaridan sezgirligi past bo'lishi mumkin. Musbat natija odatda qo'shimcha tasdiqlanadi. [1, 4]",
+    "Molekulyar nuqtaviy tizimlar (kartridj PZR) tezkor va sezgir. Ular sifat nazorati va o'qitilgan xodim talab qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sekvenslash va genotiplash",
+   "content": [
+    "Sekvenslash virus genotipi, mutatsiyalari va dori chidamliligini aniqlaydi, kuzatuvda ishlatiladi. Metagenomik yondashuv noma'lum qo'zg'atuvchini topadi. Ma'lumotlar xalqaro bazalarga yuboriladi. [1, 8]",
+    "Usul rutin tashxis emas, chuqur tahlil uchun. Natijalar bioinformatik tahlil va sifat nazoratiga muhtoj. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Usul tanlash",
+   "content": [
+    "Erta bosqichda virus, antigen yoki nuklein kislota, kechroq antitelolar aniqlanadi. Shoshilinch holatda tezkor test va PZR, murakkab holatda usullar kombinatsiyasi qo'llanadi. Imkoniyat va narx hisobga olinadi. [1, 2]",
+    "OIV, gepatit B va C da skrining va tasdiqlash ketma-ketligi mavjud. Klinik ko'rinish va epidemiologik ma'lumot natijani to'ldiradi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Natijalarni talqin qilish",
+   "content": [
+    "Musbat natija virus yoki javob borligini ko'rsatadi, lekin faol kasallikni emas. Manfiy natija infeksiyani istisno qilmaydi (erta bosqich, noto'g'ri namuna). Noto'g'ri natijalar sabablari: o'zaro reaksiya, kontaminatsiya, ingibitor, oyna davri. [1, 3]",
+    "Shubhali natija takrorlanadi yoki boshqa usul bilan tasdiqlanadi. Hisobotda usul va cheklovlar ko'rsatiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Musbat, manfiy va ichki nazorat, reagent sifati, kalibrovka, xodim malakasi, tashqi baholash va hujjatlashtirish qo'llanadi. Laboratoriya sifat tizimi ISO 15189 ga mos bo'lishi kerak. [4, 11]",
+    "Namuna kuzatuv zanjiri saqlanadi, natija vaqtida va maxfiy beriladi. Nomuvofiqliklar tahlil qilinadi. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik ahamiyat",
+   "content": [
+    "Laborator tasdiq holatlarni ro'yxatga olish, epidemik chiqishlarni aniqlash va javob choralarini boshlash uchun muhim. Kuzatuv tarmoqlari (gripp, qizamiq, poliomielit) standart usullar bilan ishlaydi. [12, 13]",
+    "Xalqaro hamkorlik yangi patogenlarni tez aniqlashga yordam beradi. [8, 12]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Barcha namunalar potensial yuqumli: universal ehtiyot choralari, biologik xavfsizlik shkafi, himoya vositalari, dezinfeksiya. Virus ajratish va xavfli viruslar yuqori xavfsizlik darajasida. [5, 14]",
+    "Xodimlar emlanadi va o'qitiladi. Chiqindi avtoklavlanadi. [5, 15]"
+   ]
+  },
+  {
+   "heading": "Usullarning sezgirligi va o'ziga xosligi",
+   "content": [
+    "Sezgirlik kasal odamni aniqlash ehtimoli, o'ziga xoslik sog' odamni to'g'ri manfiy deb topish ehtimolidir. PZR yuqori sezgirlikka ega, tezkor antigen testlari esa pastroq. Skrining uchun sezgir, tasdiqlash uchun o'ziga xos test tanlanadi. [1, 3]",
+    "Kasallik tarqalganligi (prevalentlik) natijaning bashoratli qiymatiga ta'sir qiladi: kam uchraydigan infeksiyada musbat natija ko'pincha yolg'on bo'ladi. Shu sababli ketma-ket testlar qo'llanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Usullarni takomillashtirish yo'nalishlari",
+   "content": [
+    "Zamonaviy tashxis avtomatlashtirish, multipleks panellar, mikrofluidika va sun'iy intellekt bilan rivojlanmoqda. Maqsad natijani tezlashtirish, namuna hajmini kamaytirish va xarajatni pasaytirish. Yangi usullar validatsiyadan o'tishi shart. [1, 8]",
+    "Maishiy o'z-o'zini tekshirish testlari ham tarqalmoqda, lekin ularning natijasi laboratoriya bilan tasdiqlanishi kerak. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslarni tashxislash usullari bevosita ko'rish, antigenni aniqlash, nuklein kislota (PZR), virus ajratish, serologiya, tezkor testlar va sekvenslashni o'z ichiga oladi. Usul kasallik bosqichi, namuna va imkoniyatga qarab tanlanadi, natija sifat nazorati va klinika bilan talqin qilinadi. [1, 4, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
