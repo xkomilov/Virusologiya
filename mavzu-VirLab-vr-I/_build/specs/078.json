@@ -1,0 +1,110 @@
+{
+ "number": 78,
+ "title": "78. Biologik xavfsizlik darajalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Biologik xavfsizlik darajalari laboratoriyada ishlatiladigan mikroorganizmlarning xavfliligiga mos keladigan himoya talablarining ketma-ket tizimidir. Ular birinchidan to'rtinchigacha raqamlanadi: daraja oshgan sari patogen xavfi, laboratoriya jihozi va xodim cheklovlari ham oshadi. [1, 2]",
+    "Ushbu mavzuda xavf guruhlari, har bir daraja talablari, amaliyot, jihoz, bino, xodim tayyorgarligi, xavf baholash, tanlash, sertifikatlash, patogenlar misollari, hodisalar va milliy sanitariya asoslari ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari",
+   "content": [
+    "Mikroorganizmlar xavfiga qarab to'rt guruhga bo'linadi: birinchi guruh odam va hayvonlar uchun xavf tug'dirmaydi yoki juda kam; ikkinchi guruh o'rtacha shaxsiy, kam jamoat xavfi; uchinchi guruh yuqori shaxsiy, o'rtacha jamoat xavfi; to'rtinchi guruh yuqori shaxsiy va jamoat xavfi. [1, 2]",
+    "Guruh mikroorganizmning patogenligi, yuqish yo'llari, davolash va emlash mavjudligi bilan baholanadi. Ekstremal xavfli patogenlar, ya'ni Ebola, Marburg, Lassa, chechak, to'rtinchi guruhda. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Birinchi daraja",
+   "content": [
+    "Birinchi daraja (BSL-1) sog'lom odam uchun xavf tug'dirmaydigan xavf guruhi 1 mikroorganizmlar uchun. Ish ochiq stolda bajariladi, maxsus shkaf kerak emas. Qo'l yuvish, himoya xalati, ish joyini dezinfeksiya qilish talab qilinadi. [1, 2]",
+    "Bu daraja ta'lim laboratoriyalari va tarkibida patogen bo'lmagan ishlar uchun. Ovqat yeyish, ichish, kosmetika ishlatish ruxsat etilmaydi. Chiqindi dezinfeksiya qilinadi. Xodimlar asosiy mikrobiologik amaliyotni biladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ikkinchi daraja",
+   "content": [
+    "Ikkinchi daraja (BSL-2) inson kasalligini chaqirishi mumkin, lekin og'ir xavf tug'dirmaydigan va davolash yoki emlash mavjud patogenlar uchun: gepatit B, gripp, OIV (klinik namunalar), gerpes, salmonella. Ish aerozol xavfi bo'lsa, biologik xavfsizlik shkafida. [1, 3]",
+    "Talablar: cheklangan kirish, xavf belgisi, o'tkir asboblarga ehtiyot, avtoklav, ko'z yuvish qurilmasi, himoya kiyimi, qo'lqop, emlash (gepatit B). Hodisalar qayd etiladi. Bu eng ko'p ishlatiladigan daraja klinik virusologiyada. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Uchinchi daraja",
+   "content": [
+    "Uchinchi daraja (BSL-3) havo orqali yuqadigan, jiddiy yoki o'limga olib keladigan kasalliklar chaqiradigan patogenlar uchun: sil mikobakteriyasi, SARS-CoV-2 (ayrim ishlar), MERS, sariq isitma, kana ensefaliti, quturish virusi (ko'paytirish). Barcha ish biologik xavfsizlik shkafida. [1, 2]",
+    "Talablar: ikki eshikli kirish, manfiy bosim, yo'naltirilgan havo oqimi, chiqarish havosi filtrlanishi, avtoklav laboratoriya ichida, maxsus himoya kiyimi (xalat, respirator), ish yuzalari oson tozalanadigan bo'lishi. Xodimlar nazorat ostida. [1, 3]"
+   ]
+  },
+  {
+   "heading": "To'rtinchi daraja",
+   "content": [
+    "To'rtinchi daraja (BSL-4) hayot uchun xavfli, aerozol orqali yuqadigan, davolash va emlash yo'q patogenlar uchun: Ebola, Marburg, Lassa, Qrim-Kongo isitmasi, Nipah, chechak. Ish III sinf shkafida yoki ijobiy bosimli himoya kostyumida bajariladi. [1, 2]",
+    "Bino alohida yoki izolyatsiyalangan bo'lib, ikki bosqichli havo filtrlash, kimyoviy dush, suyuq chiqindi zararsizlantirish, qat'iy kirish nazorati bor. Dunyoda bunday laboratoriyalar kam. Xodimlar maxsus tayyorgarlikdan o'tadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Mikrobiologik amaliyot",
+   "content": [
+    "Har daraja mikrobiologik amaliyot qoidalariga ega: pipetkani og'iz bilan so'rish taqiqlanadi, aerozol hosil bo'lishi kamaytiriladi, sirtlar dezinfeksiya qilinadi, o'tkir buyumlar xavfsiz utilizatsiya qilinadi, ish bilan bog'liq hodisa xabar beriladi. Bu har darajada asosiy. [1, 4]",
+    "Amaliyot jihozdan muhimroq: yaxshi jihozlangan laboratoriyada ham noto'g'ri harakat xavfli. Shu sababli xodimlar o'qitiladi va ishi kuzatiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Jihoz va ikkilamchi to'siq",
+   "content": [
+    "Birlamchi to'siq jihozlar: biologik xavfsizlik shkaflari, yopiq markazdan qochirma stakanlar, himoya vositalari. Ikkilamchi to'siq esa bino va ventilyatsiya: eshiklar, filtrlar, manfiy bosim. Daraja oshgan sari ularning ikkalasi ham murakkablashadi. [1, 3]",
+    "Avtoklav, dush, ko'z yuvish qurilmasi, favqulodda signal va rezerv energiya laboratoriya darajasiga mos bo'lishi kerak. Ventilyatsiya tizimi va filtrlar tekshiriladi. Bu uskunalar muntazam sertifikatlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xodim tayyorgarligi",
+   "content": [
+    "Xodimlar xavfsizlik, patogenlar, jihozlar va hodisa chog'ida harakat bo'yicha o'qitiladi. Yuqori darajalarda mashg'ulot nazorat ostida, malaka sinovi bilan. Emlash va tibbiy kuzatuv xodimlar xavfsizligini oshiradi. [1, 4]",
+    "Xodim o'z holati haqida xabar beradi: kasallik, jarohat, homiladorlik, immun tanqisligi. Bunday holatlarda ish xavfi qayta baholanadi. Laboratoriya rahbari xavfsizlik uchun mas'ul. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xavf baholash",
+   "content": [
+    "Daraja patogen xususiyatlari (xavf guruhi, yuqish, dozasi, davolash), ish turi (ko'paytirish, aerozol, hayvon bilan) va xodim omillari hisobga olingan xavf baholash bilan tanlanadi. Bir patogen uchun ish turi bo'yicha daraja farq qilishi mumkin. [1, 4]",
+    "Masalan, klinik namuna bilan ishlash past daraja, virusni ko'paytirish yuqoriroq. Xavf baholash o'zgarganda, ya'ni yangi usul yoki yangi patogen, qayta ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sertifikatlash va nazorat",
+   "content": [
+    "Laboratoriya darajasi vakolatli organ tomonidan tasdiqlanadi, tekshiriladi va davriy qayta baholanadi. Yuqori darajalar uchun maxsus ruxsat va inspeksiyalar talab qilinadi. Jihoz va tizimlar yillik sinovdan o'tadi. [1, 3]",
+    "Ichki nazorat biologik xavfsizlik bo'yicha mas'ul xodim tomonidan olib boriladi. Hodisalar tahlil qilinadi, tuzatuvchi choralar ko'riladi. Hujjatlar saqlanadi. Natijalar rahbariyatga taqdim etiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Hodisalar va avariya",
+   "content": [
+    "Hodisalar: to'kilish, o'tkir asbob bilan jarohat, aerozol chiqishi, xodimning zararlanishi. Har bir hodisa uchun tartib bor: to'xtatish, himoya, dezinfeksiya, xabar berish, tibbiy yordam, tahlil. Xodimlar bu tartibni mashq qiladi. [1, 3]",
+    "Kontaktdan keyingi profilaktika OIV va gepatit B da muhim. Hodisa haqida o'z vaqtida xabar berish xavfni kamaytiradi va xulosa chiqarishga imkon beradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Milliy sanitariya asoslari",
+   "content": [
+    "Sanitariya qoidalari mikroorganizmlarni patogenlik guruhlariga ajratib, ularning har biri uchun laboratoriya talablarini belgilaydi. Bu qoidalar xalqaro biologik xavfsizlik qo'llanmasiga yaqin, lekin guruhlarning nomlanishi va tasnifi farq qilishi mumkin. [2, 3]",
+    "Laboratoriya amaldagi milliy qoidalarga amal qiladi va xalqaro amaliyotni qo'shimcha tayanch sifatida ishlatadi. Ikkala manba mos kelmaganda, qat'iy talab tanlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Biologik xavfsizlik darajalari (BSL-1–4) mikroorganizmlar xavf guruhi, ish turi va xavf baholashga mos laboratoriya amaliyoti, jihozi va binosini belgilaydi. Daraja oshgan sari birlamchi va ikkilamchi to'siqlar, xodim tayyorgarligi va nazorat kuchayadi, shu tariqa xodim, jamoat va atrof-muhit himoya qilinadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024."
+ ]
+}

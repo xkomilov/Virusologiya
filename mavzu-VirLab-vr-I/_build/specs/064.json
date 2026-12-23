@@ -1,0 +1,126 @@
+{
+ "number": 64,
+ "title": "64. Immunobloting.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunobloting (Western blot) oqsillarni elektroforezda ajratib, membranaga ko'chirish va antitelolar yordamida aniqlash usuli. Virusologiyada u virus oqsillariga qarshi antitelolarni tasdiqlash (OIV, HTLV, gepatit C), virus oqsillarini aniqlash va xarakterlash uchun ishlatiladi. Usul yuqori o'ziga xoslikka ega va tasdiqlovchi test sifatida keng qo'llanadi. [1, 2]",
+    "Ushbu mavzuda usul tamoyili, bosqichlari (elektroforez, ko'chirish, blokirovka, antitelolar, aniqlash), virusologik qo'llanilishi, OIV tasdiqlovchi testi, natijalarni talqin qilish, variantlar, afzallik va cheklovlar, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Usul tamoyili",
+   "content": [
+    "Immunobloting uch asosiy bosqichdan iborat: oqsillarni gel elektroforezida molekulyar og'irligi bo'yicha ajratish, gel dan membranaga (nitrotsellyuloza yoki PVDF) ko'chirish (blotting), membranadagi oqsillarni o'ziga xos antitelolar bilan aniqlash. [1, 2]",
+    "Usulning kuchi shundaki, u antigen-antitelo o'ziga xosligini oqsil o'lchami bilan birlashtiradi: antitelo qaysi aniq oqsil (masalan, gp41, p24) ga qarshi ekanligi ko'rinadi. Bu skrining testlaridagi noto'g'ri musbat natijalarni ajratadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Elektroforez",
+   "content": [
+    "Oqsillar natriy dodesilsulfat bilan denaturatsiya qilinadi (SDS-PAGE) va poliakrilamid gelida elektr maydonida ajratiladi. Mayda oqsillar tez harakatlanadi, kattalari sekin, shu sababli oqsillar molekulyar og'irligi bo'yicha ajraladi. Standart (marker) bilan o'lcham aniqlanadi. [2, 4]",
+    "Virus lizati yoki rekombinant oqsillar elektroforezga qo'yiladi. OIV da virus lizatidan (gp160, gp120, gp41, p31, p24, p17 oqsillari) foydalaniladi. Gel kontsentratsiyasi oqsil o'lchamiga mos tanlanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Ko'chirish (blotting)",
+   "content": [
+    "Gel dagi oqsillar elektr maydoni yordamida (elektroblotting) membranaga ko'chiriladi. Membrana oqsillarni mustahkam bog'laydi. Ko'chirish samaradorligi Ponso bo'yog'i bilan tekshirilishi mumkin. Ko'chirish sharoitlari (bufer, vaqt, tok) oqsil o'lchamiga bog'liq. [2, 4]",
+    "Boshqa shaklda, oqsil chiziqlari sinov uchun tayyor membrana tasmalarida beriladi (tijorat test to'plamlari). Tasmalar bilan ishlash oddiy va standartlashgan, shu sababli klinik laboratoriyalarda keng tarqalgan. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Blokirovka",
+   "content": [
+    "Membrana bog'lanmagan joylari nospesifik bog'lanishning oldini olish uchun blokirovka qilinadi (sut oqsili, albumin, yoki maxsus eritmalar). Bu fon signalini kamaytiradi. Blokirovka vaqti odatda 30–60 daqiqa. [2, 4]",
+    "Blokirovka sifati natija aniqligiga ta'sir qiladi. Noto'g'ri blokirovka yuqori fonni yoki noto'g'ri musbat natijani beradi. Tijorat tasmalarida blokirovka tayyor bufer bilan ishlanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Antitelolar bilan inkubatsiya",
+   "content": [
+    "Birlamchi antitelo (bemor zardobi yoki tadqiqot antitelosi) membrana bilan inkubatsiya qilinadi va nishon oqsilga bog'lanadi. Yuvilgach, ikkilamchi antitelo (ferment bilan belgilangan anti-immunoglobulin) qo'shiladi. Har bosqichda yuvish zarur. [1, 2]",
+    "Zardob suyultirish nisbati va inkubatsiya vaqti ko'rsatmada belgilanadi. Zardob haddan ko'p bo'lsa, fon oshadi, kam bo'lsa, signal pasayadi. Nazorat zardoblari (musbat va manfiy) har ishda ishlatiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Signal ferment substrati bilan aniqlanadi: xromogen substrat (rang chiziqlar), xemilyuminessent substrat (rentgen plyonka yoki raqamli kamera bilan) yoki floresent belgilar. Xromogen usul oddiy, xemilyuminessent sezgirroq. Chiziqlar intensivligi baholanadi. [1, 2]",
+    "Natija tasma yoki membranada chiziqlar naqshi sifatida ko'rinadi, ularning o'rni oqsil molekulyar og'irligiga mos. Natija nazorat chiziqlari bilan solishtiriladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "OIV tasdiqlovchi testi",
+   "content": [
+    "OIV bo'yicha immunobloting avval keng ishlatilgan tasdiqlovchi usul bo'lgan. Test tasmasida gp160, gp120, gp41, p66, p51, p31, p24, p17 oqsillari bor. Musbat natija belgilangan mezonlar bo'yicha (masalan, kamida ikkita env chizig'i: gp160, gp120, gp41 yoki bir gp va p24) beriladi. [1, 3]",
+    "Chiziqlar to'liq bo'lmasa, «noaniq» natija, bunday holatda takroriy tekshiruv va OIV RNK PZR kerak. Hozirgi algoritmlarda immunobloting o'rniga tezkor testlar va nuklein kislota testlari ishlatiladi, lekin usul tarixiy va ayrim joylarda hali ham qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "HTLV va gepatit C",
+   "content": [
+    "HTLV-1/2 uchun immunobloting tasdiqlovchi test: tasmada gag (p19, p24) va env (gp21, gp46) oqsillari. Natija musbat, manfiy yoki noaniq bo'lishi mumkin. Gepatit C uchun rekombinant immunoblot (RIBA) avval tasdiqlovchi usul sifatida ishlatilgan. [1, 6]",
+    "Hozirgi vaqtda gepatit C da tasdiq uchun virus RNK PZR ishlatiladi. Boshqa infeksiyalar uchun (Lyme borrelioz, EBV) ham immunobloting tasmalari bor. Tasdiqlovchi testlar skrining ijobiy natijalardan keyin qo'llanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Virus oqsillarini tadqiq qilish",
+   "content": [
+    "Tadqiqotlarda immunobloting virus oqsillarining ifodasini, ularning molekulyar og'irligini, qirqilishini (proteoliz), fosforillanish va hujayradagi o'zgarishini baholaydi. Virus infeksiyasi paytida hujayra oqsillari ifodasi o'zgarishi ham aniqlanadi. [2, 8]",
+    "Usul vaksina antigenlarini xarakterlash, monoklonal antitelolar o'ziga xosligini tekshirish va rekombinant oqsillar sifatini baholash uchun ishlatiladi. Miqdoriy baholash (densitometriya) nisbiy miqdorni beradi. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Natijalarni talqin qilish",
+   "content": [
+    "Natijaning talqini aniq mezonlarga asoslanadi: qaysi chiziqlar kerak va ularning intensivligi. Musbat, manfiy va noaniq natijalar ajratiladi. Noaniq natija bemorning erta infeksiya (serokonversiya jarayoni), noto'g'ri musbat yoki boshqa sabab tufayli bo'lishi mumkin. [1, 3]",
+    "Noaniq natija bo'lsa, 2–4 haftadan keyin qayta tekshiriladi yoki RNK testi o'tkaziladi. Natija klinik va epidemiologik ma'lumot bilan birga baholanadi. Bemorga ma'lumot maslahat bilan beriladi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari va cheklovlari",
+   "content": [
+    "Afzalliklari: yuqori o'ziga xoslik, oqsil o'lchamini ko'rsatish, bir nechta oqsilga antitelolarni bir vaqtda aniqlash, noto'g'ri musbat natijalarni ajratish. Cheklovlari: sekin (soatlar-kun), mehnat talab, sub'ektiv talqin, sezgirlik past (erta infeksiyada), qimmat, avtomatlashtirish qiyin. [1, 5]",
+    "Shu sababli immunobloting uchun kamroq ishlatiladi va nuklein kislota testlari, xemilyuminessent testlar bilan almashtirilgan. Lekin murakkab holatlarda va tadqiqotda hali ham foydali. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir ishlashda musbat va manfiy nazorat zardoblari, marker va ichki nazorat chiziqlari ishlatiladi. Tasmalar muddati, saqlash va partiya nazorat qilinadi. Natijani ikki mutaxassis mustaqil baholashi mumkin. [5, 11]",
+    "Texnik sifat: bir xil sharoitda, kalibrovkalangan asboblarda ishlash. Natijalar rasmga olinadi va saqlanadi. Xodimlar maxsus tayyorgarlikdan o'tadi, kontrol sifat dasturlarida qatnashadi. [5, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Immunobloting uchun zardob va virus lizatlari yuqumli bo'lishi mumkin. Zardoblar universal ehtiyot choralari bilan ishlanadi. Virus lizatlari inaktivlangan bo'lishi kerak. Tijorat tasmalari odatda inaktivlangan antigenlarni saqlaydi. [12, 13]",
+    "Kimyoviy xavf: akrilamid (nevrotoksin), SDS, metanol va boshqa. Akrilamid tayyor gel yoki ehtiyotkorlik bilan ishlatiladi. Chiqindi alohida yig'iladi. [12, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunobloting oqsillarni elektroforezda ajratib, membranaga ko'chirib, antitelolar bilan aniqlaydigan yuqori o'ziga xos usul, OIV, HTLV va boshqa infeksiyalarda tasdiqlovchi test sifatida ishlatilgan. U oqsil o'lchami bilan o'ziga xoslikni birlashtiradi, lekin sekin va sub'ektiv bo'lgani uchun hozir nuklein kislota usullari bilan to'ldiriladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Human T-lymphotropic virus type 1: technical report. Geneva: WHO, 2021. https://www.who.int/publications/i/item/9789240020221",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

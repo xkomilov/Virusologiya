@@ -1,0 +1,135 @@
+{
+ "number": 133,
+ "title": "133. DNKning tuzilishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "DNK (dezoksiribonuklein kislota) barcha tirik organizmlar va ko'p viruslarda irsiy axborotni saqlovchi molekula. Uning tuzilishi 1953 yilda Uotson va Krik tomonidan ikki zanjirli spiral sifatida taklif etilgan. Tuzilish axborotni saqlash, ko'chirish va ifodalash imkoniyatini belgilaydi. [1, 2]",
+    "Ushbu mavzuda DNK nukleotidlari, birlamchi tuzilma, ikkilamchi tuzilma (qo'sh spiral), komplementarlik, spiral shakllari, o'ta buralish, xromatin, virus DNK si, denaturatsiya, replikatsiya, tahlil usullari va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nukleotidlar",
+   "content": [
+    "DNK dezoksiribonukleotidlardan tuzilgan: har biri dezoksiriboza shakari, fosfat va to'rtta azotli asosdan biri (adenin, guanin, sitozin, timin). Purinlar (A, G) ikki halqali, pirimidinlar (C, T) bir halqali. Nukleotidlar 3'-5' fosfodiefir bog'lari bilan birlashadi. [1, 2]",
+    "Nukleotid ketma-ketligi genetik axborotni kodlaydi. Dezoksiriboza 2' uglerodda gidroksilga ega emas, shu sababli DNK RNK dan kimyoviy barqarorroq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Birlamchi tuzilma",
+   "content": [
+    "Birlamchi tuzilma bitta polinukleotid zanjirining nukleotid ketma-ketligi. Zanjir yo'nalishga ega: 5' uchi (erkin fosfat) va 3' uchi (erkin gidroksil). Ketma-ketlik odatda 5' dan 3' ga yoziladi. Shakar-fosfat skeleti manfiy zaryadli. [1, 2]",
+    "Genomlar o'lchami turlicha: virus uchun ming nukleotidlar, bakteriya uchun millionlab, odam uchun taxminan 3,2 milliard juft asos. Ketma-ketlik axborotni belgilaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ikkilamchi tuzilma",
+   "content": [
+    "DNK ikki antiparallel zanjirdan iborat o'ng buramli qo'sh spiral hosil qiladi. Skelet tashqarida, asoslar ichkarida juft-juft joylashadi. Spiral bir burami 10,5 juft asos, uzunligi 3,4 nm, diametri 2 nm. Asoslar orasidagi masofa 0,34 nm. [1, 2]",
+    "Spiral katta va kichik egatlarga ega: katta egat orqali oqsillar ketma-ketlikni o'qiydi. Spiral barqarorligi vodorod bog'lari va asoslar o'rtasidagi stekking o'zaro ta'siri bilan ta'minlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Komplementarlik",
+   "content": [
+    "Asoslar o'ziga xos juftlashadi: adenin timin bilan (ikki vodorod bog'i), guanin sitozin bilan (uch bog'). Natijada bir zanjir ketma-ketligi ikkinchisini belgilaydi (komplementar). Chargaff qoidasi: A=T, G=C. [1, 2]",
+    "Komplementarlik replikatsiya, transkripsiya, PZR va gibridizatsiya asosi. G-C boy hududlar yuqori erish haroratiga ega. Noto'g'ri juftlashishlar mutatsiyalarga sabab bo'ladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "DNK shakllari",
+   "content": [
+    "Spiralning asosiy shakli B-DNK (fiziologik sharoitda eng ko'p). A-DNK (qalinroq, quruq sharoit, RNK-DNK gibridlari) va Z-DNK (chap buramli, G-C boy hududlar) ham uchraydi. Shakllar tuz konsentratsiyasi va ketma-ketlikka bog'liq. [1, 4]",
+    "Ayrim hududlarda uchlamchi tuzilmalar (uch spiral), G-kvadruplekslar va shpilkalar hosil bo'ladi, gen ifodasini boshqarishda va telomeralarda rol o'ynaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "O'ta buralish va topologiya",
+   "content": [
+    "Aylana DNK (bakteriyalar, plazmidlar, ko'p viruslar) o'ta buralgan bo'lishi mumkin, bu DNK ni ixcham qiladi. Topoizomerazalar (I va II tur) buralishni boshqaradi, DNK replikatsiyasi va transkripsiyasi uchun zarur. [1, 2]",
+    "Topoizomeraza ingibitorlari (xinolonlar, ba'zi saraton dorilari) bu fermentlarni nishonga oladi. DNK topologiyasi virus genomi yig'ilishida ham ahamiyatli. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Xromatin va o'rama",
+   "content": [
+    "Eukariotlarda DNK gistonlar bilan o'raladi: nukleosoma (146 juft asos, 8 gistondan iborat o'zak atrofida), keyin 30 nm tola va yuqori darajadagi tuzilmalar, xromosomalar. Bu DNK ni yadroga sig'dirish va gen ifodasini boshqarish imkonini beradi. [1, 3]",
+    "Gistonlar kimyoviy o'zgarishi (atsetillanish, metillanish) xromatin holatini, gen faolligini belgilaydi. DNK metillanishi epigenetik boshqaruvning bir qismi. Viruslar xromatin o'zgartirib, ifodani boshqaradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Prokariot va virus DNK si",
+   "content": [
+    "Bakteriyalar genomi odatda bitta aylana xromosoma va plazmidlar, gistonsiz. Viruslar DNK si turlicha: ikki zanjirli chiziqli (adeno, gerpes, pokks), aylana (papilloma, polioma, gepatit B qisman), bir zanjirli (parvovirus). Genomlar kapsid ichiga zich o'ralgan. [2, 7]",
+    "Virus DNK si hujayra DNK polimerazasi yoki o'z fermentlaridan foydalanadi. Ba'zi viruslar genomi hujayra genomiga qo'shiladi (integratsiya) yoki episoma holida saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Denaturatsiya va renaturatsiya",
+   "content": [
+    "Qizdirish, ishqoriy muhit yoki denaturantlar vodorod bog'larini uzib, ikki zanjirni ajratadi (denaturatsiya, erish). Erish harorati (Tm) G-C ulushi va tuz konsentratsiyasiga bog'liq. 260 nm da yutilish ortadi (giperxrom effekt). [1, 5]",
+    "Sekin sovutilganda zanjirlar qayta birlashadi (renaturatsiya). Bu PZR, gibridizatsiya (Sautern blotting, probalar) va erish egri chizig'i tahlili asosi. [5, 8]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya",
+   "content": [
+    "DNK replikatsiyasi yarim konservativ: har yangi molekulada bitta eski va bitta yangi zanjir. DNK polimeraza dNTP ni qo'shib, 5'→3' yo'nalishda sintezlaydi, praymer talab qiladi. Yetakchi zanjir uzluksiz, ortda qoluvchi Okazaki fragmentlari bilan. [1, 2]",
+    "Helikaza zanjirlarni ajratadi, primaza praymer sintezlaydi, ligaza fragmentlarni birlashtiradi. Polimeraza korreksiyasi xatolarni kamaytiradi. Virus DNK polimerazalari antiviral dorilar nishoni (asiklovir va analoglari). [1, 6]"
+   ]
+  },
+  {
+   "heading": "Mutatsiya va tuzatish",
+   "content": [
+    "DNK zararlanishi (ultrabinafsha, kimyoviy moddalar, replikatsiya xatolari) mutatsiyalarga olib keladi. Hujayrada tuzatish tizimlari ishlaydi: nomuvofiqlikni tuzatish, bazani kesib tashlash, nukleotidni kesib tashlash, ikki zanjirli uzilishlarni tiklash. Nuqson saraton xavfini oshiradi. [1, 9]",
+    "Viruslar tuzatish tizimlariga ta'sir qilishi mumkin (papilloma E6/E7 orqali p53 ni faolsizlantirib). Radiatsiya va kimyoterapiya DNK ni zararlab, o'sma hujayralarni o'ldiradi. [6, 9]"
+   ]
+  },
+  {
+   "heading": "DNK ni tahlil qilish usullari",
+   "content": [
+    "DNK ajratiladi (lizis, kolonka), miqdori va sifati spektrofotometr (A260/A280 taxminan 1,8) bilan, elektroforez bilan butunligi tekshiriladi. Keyin PZR, restriksiya tahlili, gibridizatsiya, sekvenslash qo'llanadi. [5, 8]",
+    "Sekvenslash ketma-ketlikni aniqlaydi, virus genotipi va mutatsiyalarini ko'rsatadi. Restriksiya endonukleazalari ma'lum ketma-ketliklarni kesadi (klonlash va RFLP uchun). [1, 10]"
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati virusologiyada",
+   "content": [
+    "DNK tuzilishini bilish PZR primerlari loyihalash, virus genomlarini tasniflash, gen terapiya vektorlari, DNK vaksinalari, antiviral dorilar (nukleozid analoglari) yaratishda zarur. DNK virus genomlari tahlili epidemik kuzatuvni qo'llab-quvvatlaydi. [5, 11]",
+    "Qurilma va reagentlar sifati nazorat qilinadi, ishlar kontaminatsiyadan himoyalangan holda o'tkaziladi. [12, 13]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "DNK ajratish uchun lizis va fenol-xloroform yoki guanidin tuzlari (zaharli) ishlatiladi: tutatuvchi shkaf, himoya vositalari. Etidiy bromid mutagen, xavfsizroq bo'yoqlar afzal. Ultrabinafsha nur ko'z va teriga zararli. [14, 15]",
+    "Yuqumli namunalar (virus DNK) biologik xavfsizlik qoidalariga muvofiq ishlanadi, ekstraksiya inaktivlashni ta'minlashi kerak. Chiqindi alohida yig'iladi. [14, 16]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "DNK nukleotidlardan tuzilgan ikki antiparallel zanjirli o'ng buramli qo'sh spiral bo'lib, zanjirlar A=T va G≡C komplementar asoslar bilan birlashadi. U xromatinda o'ralgan, replikatsiya yarim konservativ; DNK tuzilishini bilish PZR, sekvenslash, vaksina va antiviral dori yaratishda zarur. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

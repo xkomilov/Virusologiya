@@ -1,0 +1,120 @@
+{
+ "number": 85,
+ "title": "85. SARS-CoV-2 ning eng keng tarqalgan mutatsiyalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "SARS-CoV-2 RNK virusi bo'lib, replikatsiya paytida genomda mutatsiyalar to'planadi. Ko'pchilik mutatsiyalar virus xususiyatiga ta'sir qilmaydi, lekin ayrimlari yuqumlilik, antitelodan qochish va kasallik og'irligini o'zgartiradi. Eng keng tarqalgan mutatsiyalar spayk oqsilida to'plangan. [1, 2]",
+    "Ushbu mavzuda mutatsiyalar kelib chiqishi, D614G, N501Y, E484K, K417N, L452R, P681H va P681R, deletsiyalar, omikron mutatsiyalari, boshqa genlardagi o'zgarishlar, variantlar, kuzatuv usullari va amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mutatsiyalarning kelib chiqishi",
+   "content": [
+    "Mutatsiyalar RNK polimeraza xatolari, hujayra fermentlari ta'siri (APOBEC, ADAR) va rekombinatsiya natijasida paydo bo'ladi. Koronaviruslar tuzatish fermentiga ega, shu sababli mutatsiya tezligi gripp virusidan past. Shunga qaramay, keng tarqalish ko'p mutatsiya imkonini beradi. [1, 3]",
+    "Immunosupressiyali bemorlarda uzoq davom etgan infeksiya ko'p mutatsiyali variantlar paydo bo'lishiga olib kelishi mumkin. Tabiiy tanlanish yuqumlilikni yoki immunitetdan qochishni oshiruvchi mutatsiyalarni afzal ko'radi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Mutatsiyalarni belgilash",
+   "content": [
+    "Mutatsiya oqsil nomi va aminokislota o'zgarishi bilan belgilanadi: masalan D614G, ya'ni 614-o'rindagi aspartat glitsin bilan almashgan. Deletsiyalar delta belgisi bilan yoziladi. Variantlar tasnifi JSST nomlari (alfa, beta, delta, omikron) va Pango nomenklaturasi bilan. [1, 2]",
+    "Variantlar kuzatuv ostidagi (VOM), qiziqish uyg'otuvchi (VOI) va xavotirli (VOC) toifalarga bo'linadi. Bu tasnif yuqumlilik, og'irlik va vaksina samaradorligiga ta'siriga asoslanadi. Ro'yxat yangilanib turadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "D614G",
+   "content": [
+    "D614G spayk oqsilidagi mutatsiya bo'lib, 2020-yil boshida paydo bo'lgan va tez ustun bo'lib qolgan. U spayk oqsili barqarorligini oshiradi va virus yuqumliligini ko'paytiradi. Keyingi deyarli barcha variantlarda bu mutatsiya bor. [1, 3]",
+    "D614G klinik og'irlikni sezilarli o'zgartirmadi, lekin tarqalish tezligini oshirdi. Antitelo neytralizatsiyasiga sezilarli ta'sir qilmaydi. Bu mutatsiya SARS-CoV-2 ning inson populyatsiyasiga moslashuvining birinchi namunasi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "N501Y",
+   "content": [
+    "N501Y mutatsiyasi spayk oqsili retseptor bog'lanish domenida, ya'ni ACE2 bilan bog'lanish yuzasida, joylashgan. U oqsilning retseptorga yaqinligini oshiradi va yuqumlilikni kuchaytiradi. Alfa, beta, gamma va omikron variantlarida uchraydi. [1, 3]",
+    "Bu mutatsiya turli viruslarda mustaqil ravishda paydo bo'lgan, bu uning afzalligini ko'rsatadi. Ba'zi monoklonal antitelolar neytralizatsiyasiga ta'sir qiladi. Sekvenirlash bilan oson aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "E484K va E484A",
+   "content": [
+    "E484K spayk oqsilidagi mutatsiya antitelodan qochishga yordam beradi: neytrallovchi antitelolar bog'lanishini kamaytiradi. U beta va gamma variantlarida uchraydi. Omikronda E484A mutatsiyasi bor. [1, 3]",
+    "Mutatsiya emlangan va tiklangan odamlarda neytralizatsiya titrini pasaytiradi. Vaksina samaradorligi infeksiyaga qarshi biroz kamayadi, og'ir kasallikka qarshi himoya ko'proq saqlanadi. Vaksinalar variantlarga moslashtirilgan. [1, 5]"
+   ]
+  },
+  {
+   "heading": "K417N va L452R",
+   "content": [
+    "K417N mutatsiyasi beta va omikron variantlarida bo'lib, antitelolar bog'lanishini kamaytirishi mumkin. L452R delta variantida bor: u yuqumlilikni oshiradi va ba'zi antitelolarga qarshi himoyani pasaytiradi. Ular retseptor bog'lanish domenida joylashgan. [1, 3]",
+    "Bu mutatsiyalar kombinatsiyada ishlaydi: har bir mutatsiyaning ta'siri boshqalariga bog'liq. Variantning xossalari mutatsiyalar yig'indisidan kelib chiqadi. Laborator tadqiqotlar ularning alohida ta'sirini baholaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "P681H va P681R",
+   "content": [
+    "P681H va P681R mutatsiyalari spayk oqsilining furin qirqilish joyi yaqinida joylashgan. Ular spaykning S1/S2 qirqilishini yaxshilab, virusning hujayraga kirishini yengillashtiradi. P681R delta variantida, P681H alfa va omikronda. [1, 3]",
+    "Furin joyi o'zgarishi virus patogenligi va hujayra sinsitiyasi hosil qilishiga ta'sir qiladi. Delta varianti og'irroq kasallik chaqirgani bilan bog'lanadi. Bu mutatsiya virus kirish usuliga ham ta'sir qilishi mumkin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Deletsiyalar",
+   "content": [
+    "H69/V70 deletsiyasi alfa va omikronda uchraydi: u ba'zi polimeraza zanjir reaksiyasi testlarida S-gen nishonining o'tkazib yuborilishiga olib keladi, shuning uchun S-gen tushib qolishi variantni taxmin qilishga imkon beradi. Y144 deletsiyasi ham tarqalgan. [1, 6]",
+    "Deletsiyalar ko'pincha spaykning N-terminal domenida, antigen yuzasi o'zgargan joylarda uchraydi. Ular antitelolardan qochishga hissa qo'shadi. Deletsiyalar uzoq muddatli infeksiyalarda ham paydo bo'ladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Omikron mutatsiyalari",
+   "content": [
+    "Omikron varianti 2021-yil oxirida paydo bo'lgan va spayk oqsilida 30 dan ortiq mutatsiyaga ega. Ular retseptor bog'lanish domeni (G339D, S371L, S373P, S375F, K417N, N440K, G446S, S477N, T478K, E484A, Q493R, G496S, Q498R, N501Y, Y505H) va boshqa joylardadir. [1, 2]",
+    "Omikron yuqumliligi yuqori, antitelodan qochishi kuchli, lekin pastki nafas yo'llariga ta'siri kamroq. Vaksina va avvalgi infeksiya himoyasini kamaytiradi, lekin og'ir kasallikka qarshi himoya qoladi. Ko'p kenja variantlari paydo bo'lgan. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Boshqa genlardagi mutatsiyalar",
+   "content": [
+    "Mutatsiyalar spayk bilan chegaralanmaydi: nukleokapsid (N) oqsilidagi R203K/G204R, ORF1ab (masalan P323L polimerazada), ORF8 va boshqa genlarda ham keng tarqalgan. Ba'zilari virus ko'payishi va immun javobni o'zgartirishi mumkin. [1, 3]",
+    "Nirmatrelvir nishoni 3CLpro dagi mutatsiyalar kam uchraydi, chunki ferment saqlangan. Dori chidamliligi hozircha kam kuzatilgan, lekin kuzatuv davom etadi. Polimeraza mutatsiyalari remdesivir sezgirligiga ta'sir qilishi mumkin. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Mutatsiyalar va diagnostika",
+   "content": [
+    "Mutatsiyalar polimeraza zanjir reaksiyasi praymerlari va zondlari bog'lanadigan joylarda bo'lsa, test sezgirligi kamayadi. Shu sababli bir necha nishonli testlar qo'llanadi. Laboratoriya testlarini yangi variantlar bilan doimiy tekshiradi. [6, 8]",
+    "Antigen testlari nukleokapsid oqsiliga mo'ljallangan, shu sababli ularning ishlashi mutatsiyalardan unchalik buzilmaydi. Variantlarni aniqlash uchun sekvenirlash yoki maxsus polimeraza zanjir reaksiyasi qo'llanadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Kuzatuv va sekvenirlash",
+   "content": [
+    "Genom sekvenirlash mutatsiyalar va variantlarni aniqlashning asosiy usuli. Ma'lumotlar xalqaro bazalarga (GISAID) yuboriladi va filogenetik tahlil qilinadi. Bu yangi variantlarni erta aniqlash va tarqalishni kuzatishga imkon beradi. [1, 2]",
+    "Oqova suvlarni sekvenirlash ham aholi darajasida kuzatuv usuli. Mamlakatlar o'z laboratoriya tarmog'ini sekvenirlash imkoniyati bilan ta'minlaydi. Natijalar emlash siyosatini va davolash tavsiyalarini yangilashga yordam beradi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Vaksina va davolashga ta'siri",
+   "content": [
+    "Mutatsiyalar vaksinalar tarkibini yangilash zaruratini keltirib chiqardi: variantga mos, ikki valentli yoki yangi variantli vaksinalar. Monoklonal antitelolar yangi variantlarga qarshi samarasini yo'qotishi mumkin, shuning uchun ular yangilanadi. [5, 7]",
+    "Davolash tanlovi variantga bog'liq bo'lishi mumkin. Antiviral dorilar polimeraza va proteazani nishonga oladi, bu fermentlar saqlangan bo'lgani uchun variantlarga qarshi samarasi yuqori qoladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "SARS-CoV-2 ning eng keng tarqalgan mutatsiyalari spayk oqsilida: D614G (yuqumlilik), N501Y (retseptor bog'lanishi), E484K/A, K417N, L452R (antitelodan qochish), P681H/R (furin joyi) va deletsiyalar. Omikron o'ttizdan ortiq spayk mutatsiyasiga ega; kuzatuv sekvenirlashga, ahamiyati vaksina, tashxis va davolashni yangilashga asoslanadi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004."
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "number": 132,
+ "title": "132. Vaksina bilan oldini olish mumkin bo'lgan infeksiyalar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Vaksina bilan oldini olish mumkin bo'lgan infeksiyalar emlash dasturlari orqali kasallanish va o'limni kamaytirish yoki yo'qotish mumkin bo'lgan kasalliklar. Emlash jamoat salomatligining eng samarali choralaridan biri bo'lib, chechakni tugatgan va poliomielitni yo'qotish arafasiga olib kelgan. [1, 2]",
+    "Ushbu mavzuda emlash tamoyillari, virusli infeksiyalar (qizamiq, parotit, qizilcha, poliomielit, gepatit A va B, gripp, suvchechak, rotavirus, HPV, COVID-19, quturish, sariq isitma, kana ensefaliti), bakterial infeksiyalar, emlash kalendari, jamoaviy immunitet, qarshi ko'rsatmalar va nazorat ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Emlash tamoyillari",
+   "content": [
+    "Emlash organizmda antigen kiritib, immun xotira hosil qiladi, shu sababli haqiqiy infeksiya bilan uchrashganda tez va kuchli javob beradi. Vaksina turlari: tirik susaytirilgan, inaktivlangan, subbirlik, konyugat, anatoksin, vektorli va mRNK. [1, 3]",
+    "Emlash individual himoya va jamoaviy immunitet beradi: aholining yetarli qismi emlansa, emlanmaganlar ham himoyalanadi. Chegara kasallik yuqumlilik darajasiga (R0) bog'liq, masalan, qizamiq uchun 95 foizga yaqin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Qizamiq, parotit, qizilcha",
+   "content": [
+    "Qizamiq juda yuqumli, pnevmoniya, ensefalit va o'limga olib kelishi mumkin. Parotit (tepki) meningit, orxit va karlik asorati bilan. Qizilcha homiladorlikda tug'ma qizilcha sindromiga sabab bo'ladi. Uch komponentli tirik vaksina (QPQ) ikki dozada beriladi. [1, 4]",
+    "Emlash bu kasalliklarni keskin kamaytirgan. Qizamiq va qizilchani yo'qotish global maqsad, lekin qamrov pasayganda epidemiyalar qayta paydo bo'ladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Poliomielit",
+   "content": [
+    "Poliomielit poliovirus (enterovirus) qo'zg'atadi, o'tkir falaj chaqiradi. Og'iz (tirik, Sabin) va inyeksion (inaktivlangan, Salk) vaksinalar ishlatiladi. Global dastur vahshiy poliovirusni deyarli yo'qotdi (ikki mamlakat qoldi). [1, 2]",
+    "Vaksina kelib chiqishli poliovirus xavfi tufayli og'iz vaksinasidan inaktivlangan vaksinaga o'tilmoqda. Kuzatuv (o'tkir bo'shashgan falaj) va atrof-muhit nazorati muhim. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Gepatit A va B",
+   "content": [
+    "Gepatit A inaktivlangan vaksina bilan (2 doza), gepatit B rekombinant HBsAg vaksina bilan (3 doza, yangi tug'ilganlardan boshlanadi) oldi olinadi. Gepatit B ga qarshi emlash jigar saratonini ham kamaytiradi. Kombinatsiyalangan vaksinalar mavjud. [1, 6]",
+    "Gepatit B uchun tug'ruqdagi birinchi doza onadan bolaga yuqishni oldini olishda muhim. Emlangan odamlarda anti-HBs himoya markeri. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Gripp",
+   "content": [
+    "Gripp kasalligi har yili mavsumiy epidemiyalar chaqiradi. Emlash har yili (shtamm yangilanishi tufayli) inaktivlangan, rekombinant yoki tirik burun vaksinalari bilan o'tkaziladi. Xavf guruhlari (65 yoshdan katta, homilador, bolalar, surunkali kasalliklar, tibbiyot xodimlari) ustuvor. [1, 7]",
+    "Samaradorlik yiliga qarab 40–60 foiz, lekin og'ir kasallik va o'limdan himoya qiladi. Pandemik vaksinalar yangi subtip paydo bo'lganda tayyorlanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Suvchechak va belbog'li temiratki",
+   "content": [
+    "Suvchechak (varitsella-zoster virusi) tirik vaksina bilan (2 doza) oldi olinadi; kasallanish va asoratlar kamaygan. Belbog'li temiratki uchun alohida vaksina (rekombinant subbirlik) 50 yoshdan katta odamlarga beriladi. [1, 8]",
+    "Vaksina latent infeksiyani qayta faollashishini kamaytiradi. Immuniteti susaygan va homilador ayollarga tirik vaksina beriladi emas. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Rotavirus, HPV",
+   "content": [
+    "Rotavirus vaksinalari (og'iz orqali, tirik) bolalarda og'ir ich ketishi va kasalxonaga yotqizishni kamaytiradi. Birinchi doza erta (15 haftagacha) beriladi. HPV vaksinasi (2, 4, 9 valentli) saraton oldi o'zgarishlar va bachadon bo'yni saratonini oldini oladi, 9–14 yoshda eng samarali. [1, 10]",
+    "Ikkala vaksina xavfsiz va dunyoning ko'p mamlakatlari kalendarlariga kiritilgan. HPV vaksinasi o'g'il bolalarga ham tavsiya etiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "COVID-19 va boshqa viruslar",
+   "content": [
+    "COVID-19 ga qarshi vaksinalar (mRNK, vektorli, inaktivlangan, rekombinant oqsil) og'ir kasallik va o'limni sezilarli kamaytirgan. Variantlar tufayli yangilash va booster zarur. Xavf guruhlariga ustuvorlik beriladi. [1, 11]",
+    "Boshqa viruslar: sariq isitma, kana ensefaliti, yapon ensefaliti, quturish (profilaktik va postekspozitsion), Ebola (vektorli vaksina), chechak/maymun chechagi, respirator sinsitial virus (yangi vaksinalar), denge. Ular xavf guruhlari va endemik hududlar uchun. [12, 13]"
+   ]
+  },
+  {
+   "heading": "Bakterial infeksiyalar",
+   "content": [
+    "Vaksina bilan oldini olish mumkin bo'lgan bakterial infeksiyalar: difteriya, qoqshol, ko'k yo'tal, tuberkulyoz (BCG), Haemophilus influenzae b, pnevmokokk, meningokokk, tif, vabo. Anatoksinlar va konyugat vaksinalar ishlatiladi. Ular emlash kalendarida virusli vaksinalar bilan birga. [1, 2]",
+    "Kombinatsiyalangan vaksinalar (beshta, oltita komponentli) emlash sonini kamaytiradi. Kalendarga rioya samaradorlikni oshiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Emlash kalendari",
+   "content": [
+    "Milliy emlash kalendari tug'ilgandan boshlab yosh bo'yicha qaysi vaksina, qachon va necha doza berilishini belgilaydi. Kalendar mamlakat epidemiologiyasi va xalqaro tavsiyalarga asoslanadi. Dozalar orasidagi minimal masofalarga rioya qilinadi. [1, 2]",
+    "Qoldirilgan dozalar davom ettiriladi (qayta boshlanmaydi). Kattalar, homilador ayollar, sayohatchilar va tibbiyot xodimlari uchun alohida sxema. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qarshi ko'rsatmalar va xavfsizlik",
+   "content": [
+    "Umumiy qarshi ko'rsatmalar: oldingi dozaga og'ir allergik reaksiya. Tirik vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi. Yengil kasallik qarshi ko'rsatma emas. Nojo'ya hodisalar kuzatiladi va xabar qilinadi. [1, 9]",
+    "Vaksinalar xavfsizlik uchun keng sinovdan o'tadi va doimiy kuzatuv ostida. Ommaviy axborotda noto'g'ri ma'lumotlar emlashdan voz kechishga olib kelishi mumkin; aniq ma'lumot berish muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Jamoaviy immunitet va yo'q qilish",
+   "content": [
+    "Yuqori qamrov jamoaviy immunitet hosil qiladi va kasalliklarni yo'q qilish (chechak) yoki yo'qotishga (poliomielit, qizamiq) imkon beradi. Qamrov pasayganda epidemiyalar qaytadi. Yo'q qilish uchun laborator kuzatuv zarur. [1, 2]",
+    "Dasturlar sovuq zanjir, aholini xabardor qilish, kuzatuv va ma'lumotlar tizimiga tayanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Laborator nazorat",
+   "content": [
+    "Laboratoriya emlash dasturida kuzatuv (qizamiq, poliomielit, qizilcha tashxisi), immunitetni baholash (serologiya), vaksina shtammlarini nazorat qilish va nojo'ya hodisalarni tekshirishda ishtirok etadi. Jahon sog'liqni saqlash tashkiloti laborator tarmoqlari (qizamiq, polio) standartlashgan. [5, 14]",
+    "Seroprevalentlik so'rovlari aholi immuniteti bo'shliqlarini ko'rsatadi. [2, 14]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Vaksina tayyorlash va tirik viruslar bilan ishlash tegishli xavfsizlik darajasini talab qiladi. Emlash punktlarida o'tkir buyumlar xavfsizligi, steril in'ektsiya va chiqindini utilizatsiya qilish saqlanadi. Laboratoriya xodimlari emlanadi. [1, 15]",
+    "Tirik vaksina viruslari bilan ishlovchi xodimlar immuniteti susaygan odamlar bilan ehtiyot bo'ladi. Ishlatilmagan vaksinalar yo'q qilinadi. [15, 16]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Vaksina bilan oldini olish mumkin bo'lgan infeksiyalarga qizamiq, parotit, qizilcha, poliomielit, gepatit A va B, gripp, suvchechak, rotavirus, HPV, COVID-19, quturish va ko'plab bakterial kasalliklar kiradi. Emlash kalendari, yuqori qamrov va jamoaviy immunitet, sovuq zanjir va xavfsizlik nazorati ularni kamaytirish va yo'qotish imkonini beradi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "number": 48,
+ "title": "48. Laminar shkaflar tuzilishi va qo'llanilishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laminar shkaflar laboratoriyada ish zonasini ifloslanishdan yoki xodimni xavfli materialdan himoya qilish uchun filtrlangan havo oqimi bilan ishlaydigan jihozlardir. Ularning ikki asosiy turi bor: toza havo shkafi, ya'ni mahsulotni himoya qiladi, va biologik xavfsizlik shkafi, xodim, mahsulot va atrof-muhitni himoya qiladi. [1, 2]",
+    "Ushbu mavzuda laminar oqim tamoyili, HEPA filtr, shkaflar turlari va sinflari, tuzilishi, o'rnatish, ishlatish tartibi, dezinfeksiya, sertifikatlash, texnik xizmat va xatolar ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Laminar oqim tamoyili",
+   "content": [
+    "Laminar oqim deb havoning parallel qatlamlarda, tartibli, turbulentliksiz harakatiga aytiladi. Tekis oqim ish yuzasidan zarrachalarni olib ketadi va sirtni bir xil toza havo bilan ta'minlaydi. Oqimning bir tekisligi to'siqlar va tez harakatlardan buziladi. [1]",
+    "Oqim yo'nalishi vertikal (yuqoridan pastga) yoki gorizontal (orqadan oldinga) bo'lishi mumkin. Vertikal oqim xavfsizlik shkaflarida, gorizontal oqim esa toza stol shkaflarida keng qo'llanadi. Oqim tezligi me'yorida saqlanadi va muntazam o'lchanadi. [1]"
+   ]
+  },
+  {
+   "heading": "HEPA filtr",
+   "content": [
+    "HEPA, ya'ni yuqori samarali zarrachalarni ushlab qoluvchi filtr, 0,3 mikrometr o'lchamli zarrachalarni kamida 99,97 foiz ushlaydi. U shisha tolali qatlamdan iborat bo'lib, bakteriya, spora va ko'p virusli zarrachalarni, ularning aerozol shaklida kelganda, to'sadi. [1]",
+    "Filtr viruslarning o'zini emas, ularni tashuvchi zarrachalarni ushlaydi. Ifloslanishi va yaroqlilik muddati sinov bilan nazorat qilinadi. Filtr almashtirishda xodim himoya vositalarida ishlaydi va eski filtrni zararsizlantirib yo'q qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Toza havo shkafi",
+   "content": [
+    "Toza havo shkafi, ya'ni laminar bokslarda, filtrlangan havo ish zonasiga yo'naltiriladi va xonaga ham chiqadi. Bu shkaf faqat mahsulotni, masalan hujayra kulturasi, reagent yoki steril eritma, ifloslanishdan himoya qiladi. Xodimni himoya qilmaydi. [1, 4]",
+    "Shu sababli toza havo shkafida yuqumli yoki xavfli material, ya'ni virus va patogen bilan ishlab bo'lmaydi. U faqat steril ish, masalan muhit tayyorlash yoki reagent aralashtirish uchun mos. Ishlatilishidagi xato xodimni zararlanish xavfiga olib keladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik shkafi",
+   "content": [
+    "Biologik xavfsizlik shkafi yuqumli materiallar bilan ishlaganda xodim, mahsulot va atrof-muhitni himoya qiladi. Havo shkafga old tirqish orqali kiradi va xodimni himoya qiladi, ish zonasiga HEPA filtrdan o'tgan toza havo tushadi, chiqarilayotgan havo ham HEPA filtrdan o'tadi. [1, 2]",
+    "Shkaf old oynasi mo'ljallangan balandlikda ushlanadi. Shkafdagi havo oqimi muvozanati ichki va tashqi bosim, ventilyator tezligi va filtrlar bilan boshqariladi. Shkafning ishlashi doimiy indikator, signalizatsiya va davriy sertifikatlash bilan tekshiriladi. [1]"
+   ]
+  },
+  {
+   "heading": "Shkaflar sinflari",
+   "content": [
+    "Biologik xavfsizlik shkaflari uch sinfga bo'linadi. Birinchi sinf xodim va atrof-muhitni himoya qiladi, mahsulotni emas, havo filtrdan chiqadi. Ikkinchi sinf, eng keng tarqalgan, uchalasini ham himoya qiladi, A1, A2, B1, B2 turlari bor. Uchinchi sinf yopiq, qo'lqop bilan ishlanadi. [1, 2]",
+    "Ikkinchi sinf A2 turi havoning taxminan 70 foizini qayta aylantiradi va 30 foizini chiqaradi; B2 turi esa to'liq chiqaradi va uchuvchi kimyoviy moddalar bilan ishlaganda ishlatiladi. Uchinchi sinf eng xavfli viruslar, masalan gemorragik isitmalar uchun mo'ljallangan. [1]"
+   ]
+  },
+  {
+   "heading": "Tuzilishi",
+   "content": [
+    "Shkaf ishchi kameradan, korpus, old oyna, havo kirish tirqishi, ventilyator, kirish va chiqish HEPA filtrlar, yoritish, ultrabinafsha chiroq (ba'zi modellarda), ishchi stol va elektr boshqaruv bloklaridan iborat. Ishchi sirt zanglamaydigan po'latdan, oson tozalanadigan. [1, 2]",
+    "Old oyna yuqoriga-pastga suriladi. Ichki devorlar silliq, burchaklar yumaloq, tozalash oson. Kommunikatsiyalar, ya'ni gaz va suv, qo'shimcha xavfsizlik talablariga bo'ysunadi. Shkaf havo chiqish tizimiga yoki xonaga ulanishi mumkin. [1]"
+   ]
+  },
+  {
+   "heading": "O'rnatish",
+   "content": [
+    "Shkaf eshik, deraza, tashqi havo oqimi va odamlar o'tish joyidan uzoqda, tebranishsiz tekis yuzaga o'rnatiladi. Atrofida yetarli bo'sh joy bo'lishi kerak. Noto'g'ri joylashtirish havo oqimini buzadi va himoyani pasaytiradi. [1, 2]",
+    "O'rnatilgandan keyin shkaf sertifikatlanadi: havo tezligi, filtr yaxlitligi, oqim tasviri, yorug'lik, shovqin va tebranish tekshiriladi. Yiliga kamida bir marta, shuningdek ko'chirilgandan yoki filtr almashtirilgandan keyin takrorlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ishlatish tartibi",
+   "content": [
+    "Ishni boshlashdan oldin shkafni yoqib, bir necha daqiqa ishga tushiriladi, ishchi sirt dezinfeksiya qilinadi, kerakli material oldindan joylashtiriladi. Xodim xalat, qo'lqop va zarur hollarda niqob va ko'zoynak kiyadi. Old tirqish va orqa panjara to'sib qo'yilmaydi. [1, 4]",
+    "Ish shkaf o'rtasida, old tirqishdan kamida bir necha santimetr uzoqlikda bajariladi, qo'llar sekin harakatlanadi. Toza va ifloslangan materiallar alohida joylashtiriladi. Ish davomida shkaf oldidan o'tish va eshik ochish havo oqimini buzadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya",
+   "content": [
+    "Ishdan keyin ish yuzasi, devorlar va sirtlar dezinfeksiya qilinadi, odatda spirt yoki boshqa tegishli vosita bilan. Ultrabinafsha nuri yordamchi vosita, uni asosiy dezinfeksiya sifatida qo'llab bo'lmaydi, chunki soya va chang ta'sirini pasaytiradi. [1, 4]",
+    "Shkafni ko'chirish yoki filtrlarni almashtirishdan oldin to'liq dezinfeksiya, ya'ni gaz bilan dezinfeksiya bajariladi. Chiqindilar shkaf ichida yig'ilib, avtoklavlanadi. Spirt va oq dori kabi vositalar sirtni zararlaydi, shuning uchun tozalash tartibi aniq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Qo'llanilishi virusologiyada",
+   "content": [
+    "Virusologik laboratoriyada shkaf hujayra kulturasi, virusni ajratish, titrlash, nuklein kislota ajratish va yuqumli materialni ochish ishlarida qo'llanadi. Virus aerozoli hosil bo'ladigan barcha amallar, ya'ni aralashtirish, sentrifuga qilish, pipetka bilan chayqatish, shkafda bajariladi. [1, 5]",
+    "Polimeraza zanjir reaksiyasi laboratoriyasida toza shkaflar reagent tayyorlash zonasida, xavfsizlik shkaflari esa namuna ochish zonasida ishlatiladi. Kontaminatsiyani oldini olish uchun zonalar ajratiladi, ish bir yo'nalishda boradi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Xavf va xatolar",
+   "content": [
+    "Eng ko'p xato: shkafda ortiqcha buyum, old tirqishni to'sish, tez harakat, shkaf yonida eshik ochish, Bunzen gorelkasini ishlatish, yomon dezinfeksiya, filtr muddatini o'tkazib yuborish. Bu xatolar himoyani yo'qotib, xodimni zararlash va mahsulotni ifloslash xavfini oshiradi. [1, 4]",
+    "Shkafda ochiq alanga havo oqimini buzadi va filtrga zarar yetkazadi. Elektr uzilgan yoki signalizatsiya ishlasa, ish to'xtatiladi va material yopiladi. Hodisa qayd etilib, shkaf tekshiriladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Texnik xizmat va sifat",
+   "content": [
+    "Shkafning ishlash tarixi daftarda yuritiladi: sertifikatlash sanasi, filtr almashtirish, ta'mirlash va dezinfeksiya. Har kuni indikator va signalizatsiya tekshiriladi. Xodimlar shkafdan to'g'ri foydalanishga o'qitiladi. [4, 7]",
+    "Sifat boshqaruvi shkafning tekshirilganligini, o'qitilgan xodimlarni va yozma tartibni talab qiladi. Ish zonasidagi havo va sirtlarning mikrobiologik nazorati ham o'tkaziladi. Buzilishlar tuzatuvchi chora bilan bartaraf etiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laminar shkaflar HEPA filtrlangan tartibli havo oqimi bilan mahsulot, xodim va atrof-muhitni himoya qiladi. Toza havo shkafi faqat mahsulotni, ikkinchi sinf biologik xavfsizlik shkafi esa uchalasini himoya qiladi. To'g'ri o'rnatish, ishlatish, sertifikatlash va dezinfeksiya himoyani ta'minlaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015."
+ ]
+}
