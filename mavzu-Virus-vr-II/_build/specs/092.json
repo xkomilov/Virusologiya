@@ -1,0 +1,156 @@
+{
+ "number": 92,
+ "title": "92. Virus replikatsiyasi nima?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus replikatsiyasi viruslarning xo'jayin hujayrasi ichida ko'payib, yangi yuqumli zarrachalar hosil qilish jarayoni. Viruslar o'zi ko'payolmaydi, hujayra fermentlari, ribosomalari va energiyasidan foydalanadi. Replikatsiya mexanizmini bilish tashxis, antiviral dori va vaksina yaratishning asosi. [1, 2]",
+    "Ushbu mavzuda replikatsiya bosqichlari (birikish, kirish, kapsidni yo'qotish, genom sintezi, oqsil sintezi, yig'ilish, chiqish), DNK va RNK viruslari farqlari, retroviruslar, tsikl davomiyligi, hosildorlik, hujayra ta'siri, antiviral nishonlar va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tamoyil",
+   "content": [
+    "Virus hujayraga kirib, o'z genomini ko'paytiradi va oqsil sintezi uchun hujayra mexanizmini ishlatadi. Bir virion yuzlab-minglab yangi virion hosil qilishi mumkin. Replikatsiya bosqichma-bosqich, vaqt bo'yicha tartibli kechadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Birikish (adsorbsiya)",
+   "content": [
+    "Virus yuza oqsili hujayra yuzasidagi maxsus retseptorga bog'lanadi: gripp (sialik kislota), OIV (CD4, CCR5/CXCR4), SARS-CoV-2 (ACE2), poliovirus (CD155), HBV (NTCP). Retseptor virus tropizmini belgilaydi. Birikish qaytar bo'ladi, keyin mustahkam bog'lanish. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Kirish (penetratsiya)",
+   "content": [
+    "Virus hujayraga retseptor vositasida endotsitoz (gripp, poliovirus) yoki qobiq bilan hujayra membranasining to'g'ridan-to'g'ri qo'shilishi (OIV, gerpes) orqali kiradi. Endosomada pH pasayishi qobiq qo'shilishini boshlaydi. Kirish ingibitorlari (enfuvirtid, maravirok) shu bosqichni to'sadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Kapsidni yo'qotish (uncoating)",
+   "content": [
+    "Kapsid qisman yoki to'liq yemiriladi, genom ozod bo'ladi. Gripp M2 kanali orqali kislota virus ichiga kirib, ribonukleoproteinni ozod qiladi (amantadin M2 ni to'sadi). Poliovirusda kapsid shakli o'zgaradi. Genom yadroga (DNK viruslari, gripp) yoki sitoplazmada qoladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Genom replikatsiyasi: DNK viruslari",
+   "content": [
+    "Ko'pchilik DNK viruslari yadroda hujayra DNK-polimerazasi bilan (yoki o'z polimerazasi bilan, gerpes, poks) ko'payadi. Erta oqsillar replikatsiyani boshlaydi, DNK sintezidan keyin kech oqsillar sintezlanadi. Poks viruslar sitoplazmada ko'payadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genom replikatsiyasi: RNK viruslari",
+   "content": [
+    "RNK viruslari sitoplazmada virus RNK-bog'liq RNK-polimerazasi bilan ko'payadi (gripp va OIV yadro bilan bog'liq). Musbat qutbli RNK to'g'ridan-to'g'ri translyatsiya qilinadi, manfiy qutbli RNK avval transkriptaza bilan mRNKga o'giriladi. Replikatsiya oraliq (komplementar) zanjir orqali. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Retroviruslar",
+   "content": [
+    "OIV genomi (RNK) teskari transkriptaza bilan DNKga o'giriladi, DNK yadroga o'tib, integraza bilan hujayra genomiga qo'shiladi (provirus). Keyin hujayra fermentlari provirusni o'qiydi. Bu siklni boshqa viruslardan farqli qiladi va dori nishonlarini yaratadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Oqsil sintezi",
+   "content": [
+    "Virus mRNKsi hujayra ribosomalarida translyatsiya qilinadi. Ko'p RNK viruslarida bitta poliprotein hosil bo'lib, virus proteazasi bilan bo'laklanadi (picornavirus, flavivirus, OIV). Hujayra oqsil sintezini virus o'ziga bo'ysundiradi (host shutoff). Proteaza ingibitorlari bu bosqichga ta'sir qiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Yig'ilish",
+   "content": [
+    "Yangi sintezlangan genom va oqsillar hujayrada yig'ilib, zarracha hosil qiladi: qobiqsiz viruslar sitoplazmada yoki yadroda, qobiqli viruslar hujayra membranasi, endoplazmatik to'r yoki Golji apparati bilan. Oqsillar o'z-o'zidan kapsidga yig'iladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Chiqish",
+   "content": [
+    "Qobiqsiz viruslar ko'pincha hujayra lizisi bilan, qobiqli viruslar kurtaklanish (budding) bilan chiqadi, hujayra membranasi qobiqni hosil qiladi. Gripp neyraminidazasi yangi virionni hujayradan ajratadi (oseltamivir uni to'sadi). OIV proteazasi virionni yetiltiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya davomiyligi va hosildorlik",
+   "content": [
+    "Replikatsiya sikli virusga bog'liq: poliovirus 6–8 soat, gripp 8–12 soat, gerpes 18–24 soat, gepatit B bir necha kun. Bitta hujayra 100–10000 virion chiqarishi mumkin. Yangi zarrachalarning ko'pi yuqumli emas (nuqsonli). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayraga ta'siri",
+   "content": [
+    "Replikatsiya hujayra funksiyasini buzadi: sitopatik ta'sir (lizis, sinsitiy), apoptoz, o'sma transformatsiyasi (onkogen viruslar) yoki doimiy infeksiya (virus ko'payadi, hujayra yashaydi). Hujayra javobi interferon bilan. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Latentlik",
+   "content": [
+    "Ayrim viruslar (gerpes) replikatsiyasini to'xtatib, hujayrada yashirinadi, immunitet susayganda qayta faollashadi. Retroviruslarda provirus yashirin bo'lishi mumkin. Latent holat davolashni qiyinlashtiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Antiviral nishonlar",
+   "content": [
+    "Antiviral dorilar replikatsiyaning bosqichlariga qaratilgan: kirishni to'sish, kapsid yo'qotishni to'sish, polimeraza ingibitorlari (asiklovir, sofosbuvir), teskari transkriptaza, integraza, proteaza va neyraminidaza ingibitorlari. Bosqichlarni bilish yangi dori yaratishga imkon beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Laboratoriyada o'rganish",
+   "content": [
+    "Replikatsiya hujayra kulturasida (bir bosqichli o'sish egri chizig'i, titrlash), PZR (genom nusxalari), plaque usuli bilan o'rganiladi. Natijalar virus ko'payish tezligi va dori ta'sirini ko'rsatadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Replikatsiyani o'rganish tirik viruslar bilan ishlashni talab qiladi, shu sababli virus xavf guruhiga mos laboratoriyada, biologik xavfsizlik shkafida o'tkaziladi. Kulturalar va chiqindi avtoklavlanadi yoki dezinfeksiya qilinadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya va tropizm",
+   "content": [
+    "Hujayra retseptorlarining mavjudligi virusning qaysi to'qimaga kirishini belgilaydi (tropizm). Masalan, gepatit B virusi gepatotsitlarga, OIV CD4 hujayralarga, quturish virusi neyronlarga. Retseptor bo'lmasa, hujayra virusga chidamli. Retseptorlarni to'sish yangi davolash usullariga imkon beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya va yuqumlilik",
+   "content": [
+    "Hosil bo'lgan virionlar soni va ularning yuqumliligi kasallikning kechishiga ta'sir qiladi. Yuqori replikatsiya tezligi og'ir kasallik va yuqumlilikka olib kelishi mumkin. Virus yuklamasi (qonda RNK nusxalari) kasallik faolligi va davo samarasining ko'rsatkichi sifatida OIV va gepatit C da o'lchanadi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya va tashxis usullari",
+   "content": [
+    "Virus replikatsiyasi tashxis usullarini belgilaydi: virus ko'payishi PZR bilan genom nusxalari ko'payishini, antigen testlari yangi oqsillarni, serologiya esa javob antitelolarni aniqlaydi. Replikatsiya fazasini bilish (erta-kech) natijani to'g'ri talqin qilishga yordam beradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya va dori chidamliligi",
+   "content": [
+    "Replikatsiyada yuzaga keladigan mutatsiyalar dori nishonlarini o'zgartirib, chidamlilikka olib keladi. Shu sababli dorilar kombinatsiyasi qo'llanadi va chidamlilik genotipik tekshiruv bilan kuzatiladi. Replikatsiyani to'liq bostirish chidamli variantlarning tanlanishini oldini oladi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya va virus sinovlari",
+   "content": [
+    "Virus ko'payishini baholash uchun laboratoriyada bir bosqichli o'sish tajribasi qo'yiladi: hujayralar bir vaqtda zararlanadi va har soatda virus miqdori o'lchanadi. Natija «yashirin davr» (eklips), tez o'sish va platoni ko'rsatadi. Bu antiviral dori ta'sirini o'rganishda ishlatiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus replikatsiyasi hujayraga birikish, kirish, kapsidni yo'qotish, genom va oqsil sintezi, yig'ilish va chiqish bosqichlaridan iborat. DNK va RNK viruslari, retroviruslar farqlanadi, bosqichlar antiviral dorilar nishoni va tashxis usullarini belgilaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021."
+ ]
+}
