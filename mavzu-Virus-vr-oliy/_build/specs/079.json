@@ -1,0 +1,125 @@
+{
+ "number": 79,
+ "title": "79. Mo'tadil bakteriofaglar. Ularning bakteriya hujayralari bilan o'zaro bog'lanishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mo'tadil bakteriofaglar bakteriyalarni zararlab, ularni darhol yo'q qilmaydi: genomini xromosomaga qo'shib, profag sifatida saqlaydi. Bu hodisa lizogeniya deyiladi. Mo'tadil fag bilan bakteriya o'rtasidagi bog'liqlik bakteriya genetikasi, patogenligi va evolyutsiyasiga ta'sir qiladi. [1, 2]",
+    "Ushbu mavzuda mo'tadil faglar turlari, genom shakllari, integratsiya va plazmid holati, regulyatsiya, fag immuniteti, fag konversiyasi, transduksiya, bakteriya himoya tizimlari va amaliy qo'llanishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Faglar tasnifi",
+   "content": [
+    "Bakteriofaglar litik, ya'ni virulent, va mo'tadil guruhlarga bo'linadi. Virulent fag doim hujayrani yo'q qiladi, mo'tadil fag esa ikki yo'l tanlay oladi. Mo'tadil faglarga lambda, P22, Mu, P1, CTX, beta va boshqalar kiradi. [2, 3]",
+    "Morfologiya bo'yicha faglar dumli (Caudovirales), ipsimon (M13) va ikosaedral turlarga bo'linadi. Mo'tadil faglarning ko'pi dumli. Ipsimon fag M13 lizogen emas, lekin bakteriyani o'ldirmasdan, chiqib turadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Genom shakllari",
+   "content": [
+    "Mo'tadil fag genomi odatda chiziqli ikki zanjirli DNK. Hujayrada u halqaga aylanishi mumkin. Profag holatida u bakteriya xromosomasiga qo'shiladi (lambda) yoki plazmid shaklida mustaqil replikatsiyalanadi (P1). Mu fagi xromosomaga tasodifiy joyga ko'chadi. [2, 3]",
+    "Genomning bir qismi fagning hayot siklini boshqaradi, boshqa qismi, ya'ni morons, bakteriya uchun foydali bo'lishi mumkin: toksin, chidamlilik, adgeziya genlari. Bu tuzilma fag-xo'jayin evolyutsion aloqasini ko'rsatadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Integratsiya",
+   "content": [
+    "Lambda fagi attP joyi orqali bakteriya xromosomasidagi attB joyiga integraza va hujayra integratsiya omili yordamida qo'shiladi. Bu maxsus rekombinatsiya. Profag atrofida bakteriya genlari bilan birga ko'payadi. [2, 3]",
+    "Mu fagi transpozitsiya orqali ko'p joyga qo'shiladi va mutatsiyalar chaqiradi. P1 plazmid sifatida, kam nusxada saqlanadi. Integratsiya turi fag biologiyasiga va bakteriya genomi o'zgarishlariga ta'sir qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Lizogeniyani boshqarish",
+   "content": [
+    "Lizogeniya repressor oqsili bilan saqlanadi, bu litik genlarni o'chiradi. Hujayra holati o'zgarsa, masalan DNK shikastlansa, repressor parchalanadi va fag litik yo'lga o'tadi. Bu mexanizm genetik kalitga o'xshaydi. [2, 3]",
+    "Yo'l tanlashda infeksiya ko'pligi ta'sir qiladi: ko'p fag zarrachasi bir hujayrani zararlaganda lizogeniya ehtimoli oshadi. Oziqa bo'lmaganda hujayra lizogen yo'lni tanlashi mumkin, chunki faglar yangi xo'jayinsiz tarqala olmaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Fag immuniteti",
+   "content": [
+    "Lizogen bakteriya profag repressori bilan bir xil yoki yaqin fagni qayta zararlashga chidamli. Ba'zi profaglar boshqa fag infeksiyasini to'suvchi genlarga ega, bu superinfeksiya istisnosi. Bu bakteriyaga raqobatchi faglardan himoya beradi. [2, 3]",
+    "Bakteriya o'z himoya tizimlariga ham ega: restriksiya-modifikatsiya, CRISPR-Cas, abortiv infeksiya. Profaglar ba'zan bunday himoya tizimlarini ham tashiydi. Fag va bakteriya o'rtasidagi bu «qurollanish poygasi» evolyutsiyani harakatlantiradi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Fag konversiyasi",
+   "content": [
+    "Mo'tadil fag profagi tarkibidagi genlar bakteriya fenotipini o'zgartiradi, bu fag konversiyasi yoki lizogen konversiya. Toksin hosil qilish, antigen o'zgarishi va virulentlikni oshirish shu mexanizm bilan bo'ladi. [1, 2]",
+    "Difteriya toksini, kolera toksini, botulizm toksini, Shiga toksini va stafilokokk virulentlik omillari fag tomonidan beriladi. Bu bakterial patogenlikning gorizontal tarqalishiga ahamiyatli ta'sir qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Transduksiya",
+   "content": [
+    "Mo'tadil fag bakteriya genlarini boshqa hujayraga o'tkazishi mumkin. Umumiy transduksiyada fag tasodifiy bakteriya DNKsi bo'lagini kapsidga o'raydi (P1, P22). Maxsus transduksiyada noto'g'ri ajralish natijasida profag yaqinidagi genlar fag bilan birga o'tadi (lambda). [2, 3]",
+    "Transduksiya antibiotik chidamlilik genlari tarqalishiga ham olib kelishi mumkin. Shu sababli tabiiy muhitda faglar bakteriyalar o'rtasida genetik almashinuvning muhim vositasi. Bu jarayon ayniqsa oqova suv va ichak mikrobiotasida kuzatiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Fag va bakteriya populyatsiyasi",
+   "content": [
+    "Mo'tadil faglar bakteriya populyatsiyasi tarkibini boshqaradi. Profag induksiyasi populyatsiyadagi ayrim hujayralarni yo'q qilib, boshqalarga foyda beradi: toksin chiqishi yoki raqobatchi bakteriyalarning yo'q qilinishi. Bu modelda «yig'ilgan o'lim» deb ataladi. [2, 5]",
+    "Ichak mikrobiotasida mo'tadil faglar keng tarqalgan, ularning induksiyasi ovqatlanish, antibiotik va yallig'lanish bilan bog'liq. Mikrobiota faglari sog'liq va kasalliklarda rol o'ynashi tadqiq qilinmoqda. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Amaliy qo'llanishi",
+   "content": [
+    "Lambda fag gen injeneriyasida vektor sifatida DNK klonlash uchun ishlatilgan. Mo'tadil fag transduksiyasi bakteriya genetikasini o'rganishda qulay vosita. Faglar bakteriya turlarini aniqlash, ya'ni fag tiplash, epidemiologiyada ishlatiladi. [2, 8]",
+    "Fag terapiyasida mo'tadil fag odatda ishlatilmaydi, chunki toksin va chidamlilik genlarini o'tkazishi mumkin. Terapevtik fag xavfsizligi uchun genom ketma-ketligi tekshiriladi. Modifikatsiyalangan faglar lizogeniyadan mahrum etilgan. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Laborator aniqlash",
+   "content": [
+    "Mo'tadil fag lizogen bakteriyani induksiya qilib aniqlanadi: mitomitsin C yoki ultrabinafsha nurlari ta'sirida fag chiqadi. Fag sezgir bakteriya o'sgan agarda xira pocklar hosil qiladi. Profag genomi sekvenirlash va bioinformatik tahlil bilan topiladi. [3, 9]",
+    "Polimeraza zanjir reaksiyasi fag genlarini, jumladan toksin geni, aniqlaydi. Klinik laboratoriyada toksigenlik testi, masalan difteriya batsillasida, shu printsipga asoslangan. Natija epidemiologik qarorlar uchun ishlatiladi. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va sifat",
+   "content": [
+    "Fag bilan ishlash kontaminatsiyani oldini olish uchun ajratilgan sharoitda bajariladi, chunki fag bakteriya kulturalarini buzishi mumkin. Mikrobiologik ishlab chiqarishda fag zararlanishi nazorat qilinadi. Laboratoriya fag va ishlatilgan bakteriya shtammlari to'g'risida yozuv yuritadi. [2, 11]",
+    "Fag chiqindilari avtoklavlanadi yoki dezinfeksiya qilinadi. Fag preparatlari terapevtik maqsadda sifat nazoratidan o'tishi shart: toksin va chidamlilik genlari yo'qligi, sterillik va faollik. Standartlashtirilgan usullar kerak. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Mo'tadil fag va epidemiologiya",
+   "content": [
+    "Kolera, difteriya va Shiga-toksin hosil qiluvchi ichak tayoqchasi epidemiyalarida toksin tarqalishi fag orqali bo'lishi epidemik shtammlarning tez paydo bo'lishini tushuntiradi. Epidemiologik tahlilda profag tarkibi shtammlarni ajratish va tarqalish yo'lini aniqlash vositasi. [1, 2]",
+    "Genomni sekvenirlash profaglarni aniqlaydi va kasallik chiqishlarini bog'lashga yordam beradi. Bu usul zamonaviy epidemiologik kuzatuvda qo'llanadi va oziq-ovqat bilan bog'liq infeksiyalar manbasini topishda foydali. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Fag va antibiotiklarga chidamlilik",
+   "content": [
+    "Mo'tadil fag antibiotik chidamlilik genlarini bakteriyalar o'rtasida tarqatishi mumkin, ayniqsa stafilokokklar va ichak bakteriyalarida. Antibiotik ta'siri profag induksiyasini kuchaytiradi, bu genlar almashinuvini tezlashtiradi. Bu holat davolashda chidamlilik tarqalishining qo'shimcha yo'li. [2, 7]",
+    "Shu sababli chidamlilik kuzatuvida faglar roli hisobga olinadi. Oqova suv va chorvachilik muhitida faglar bilan bog'liq chidamlilik genlari aniqlangan. Bu bitta salomatlik yondashuvi nuqtai nazaridan ahamiyatli. [2, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Mo'tadil bakteriofaglar bakteriya xromosomasiga profag sifatida qo'shilib, lizogeniya hosil qiladi, uni repressor boshqaradi, induksiyada esa litik yo'lga o'tadi. Ular fag konversiyasi va transduksiya orqali bakteriya patogenligi va gen tarqalishiga ta'sir qiladi, shuning uchun tibbiyot va mikrobiologiyada alohida ahamiyatga ega. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024."
+ ]
+}
