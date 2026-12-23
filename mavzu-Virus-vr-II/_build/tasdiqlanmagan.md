@@ -4,3 +4,4 @@
 - 19–34: IFT, PZR, preanalitika, materiallar tashish, gepatit A va tasnifi: namuna hajmlari, haroratlar, emlash sxemalari umumiy amaliyotga tayanadi, milliy yo'riqnomalar bilan solishtirilmagan.
 - 35–47: sentrifuga avariyasi, I–IV patogenlik guruhlari ro'yxati (milliy sanitariya qoidalaridagi aniq ro'yxat bilan solishtirilmagan), dezinfeksiya konsentratsiyalari, gepatit D, gripp/O'RVI, kana infeksiyalari.
 - 49–63: IFT uskunalari, SOP, virusli ichak kasalliklari, HDV genomi, postanalitik xatolar, immunoblot, SHHV, ekspress tashxis; sezgirlik foizlari va texnik parametrlar umumiy manbalarga tayanadi.
+- 64–78: material turlari, HPV, DNK/RNK viruslari, tezkor testlar, shtamm saqlash harorati, virusologiya tarixi (olimlar va yillar umumiy tarix manbalariga tayanadi; mahalliy olimlar nomlari tekshirilmagan).

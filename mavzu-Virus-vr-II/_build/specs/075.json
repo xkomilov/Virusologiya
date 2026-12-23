@@ -1,0 +1,162 @@
+{
+ "number": 75,
+ "title": "75. Immunoxromatografiya usuli.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunoxromatografiya (lateral flow, tezkor test) antigen yoki antitelolarni bir necha daqiqada aniqlaydigan, jihozsiz ishlaydigan usul. U bemor yonida tashxis, aholi skriningi va epidemik nazoratda keng ishlatiladi. Natija test tasmasida rangli chiziq ko'rinishida beriladi. [1, 2]",
+    "Ushbu mavzuda usul tamoyili, test tuzilishi, formatlari, qo'llanilishi, afzalliklari va cheklovlari, talqin, sifat nazorati, xatolar va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Usul tamoyili",
+   "content": [
+    "Namuna test kassetasidagi tasmaning kirish qismiga tomiziladi, kapillyar kuch bilan oqadi. Oqim yo'lida belgilangan (oltin nanozarrachali) antitelolar aniqlanayotgan modda bilan bog'lanadi, kompleks test chizig'idagi qo'zg'almas antitelo tomonidan ushlanadi va rangli chiziq hosil qiladi. Ortiqcha reagent nazorat chizig'ida qoladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Test tuzilishi",
+   "content": [
+    "Test tasmasi quyidagilardan iborat: namuna yostig'i, konyugat yostig'i (oltin zarrachalar bilan antitelo), nitrotsellyuloza membrana (test va nazorat chiziqlari), yutuvchi yostiq. Hammasi plastik kassetada. Ba'zi testlarda ekstraksion bufer qo'shiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Test formatlari",
+   "content": [
+    "Sendvich format antigenni (SARS-CoV-2, gripp, HBsAg) aniqlaydi, raqobatli format kichik molekulalarni aniqlaydi, bilvosita format antitelolarni (OIV, dengi, sifilis) aniqlaydi. IgM/IgG kombinatsiyalangan testlar infeksiya bosqichini ko'rsatadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Qo'llanilishi",
+   "content": [
+    "Usul gripp, RSV, SARS-CoV-2, rotavirus, OIV, gepatit B va C, dengi, malyariya va boshqalarda tezkor tashxis uchun ishlatiladi. Bemor yonida, kichik klinikalarda, uyda, epidemik chiqish joylarida, chekka hududlarda qulay. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Tezkor (10–30 daqiqa), oddiy (kam o'qitilgan xodim ham bajaradi), arzon, uskunasiz, ko'chma, xona haroratida saqlanadi. Aholi skrininglarida va resurs cheklangan joylarda qulay. Natija ko'z bilan o'qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Cheklovlari",
+   "content": [
+    "Sezgirlik IFT va PZRdan past, ayniqsa erta bosqichda. O'ziga xoslik testga bog'liq. Natija sifatli (ha/yo'q), miqdoriy emas. Subyektiv talqin, xira chiziqlar qiyinchilik tug'diradi. Yolg'on natijalar mumkin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namuna turi test uchun belgilangan: qon (barmoq), zardob, plazma, surtma, najas, siydik, so'lak. Hajm aniq o'lchanadi (tomchi). Namuna to'g'ri olinmasa, natija noto'g'ri bo'ladi. Qonli yoki ifloslangan namuna oqimni to'sishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Testni bajarish",
+   "content": [
+    "Yo'riqnoma bo'yicha: qo'lni yuvib, testni ochish, namuna va bufer tomizish, vaqtni kuzatish, belgilangan oynada natijani o'qish. Vaqtdan oldin yoki keyin o'qish xato. Test muddati va qadoq butunligi tekshiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Natijani talqin qilish",
+   "content": [
+    "Nazorat chizig'i ko'rinsa test yaroqli. Test chizig'i bilan nazorat chizig'i musbat natija, faqat nazorat chizig'i manfiy, nazorat yo'q bo'lsa yaroqsiz. Xira test chizig'i ham musbat hisoblanadi. Antitelo testlarida IgM va IgG chiziqlari alohida baholanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xatolar",
+   "content": [
+    "Noto'g'ri namuna hajmi, yetarli kutmaslik, kechikib o'qish, namlangan test, eskirgan muddat, bufer ortiqchaligi, juda yuqori antigen miqdorida «huk effekti», o'zaro reaksiya va noto'g'ri saqlash xato sabablari. Yo'riqnomaga rioya qilish xavfni kamaytiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasdiqlash algoritmi",
+   "content": [
+    "Musbat tezkor test ko'pincha laborator usul bilan tasdiqlanadi, ayniqsa OIV, gepatit va yangi infeksiyalarda. Manfiy test shubhali klinikada PZR bilan tekshiriladi. Tasdiqlash algoritmi mahalliy yo'riqnomalar bilan belgilanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Test to'plamlari sertifikatlangan, saqlash harorati va muddati nazorat qilinadi, yangi partiya musbat va manfiy nazorat bilan tekshiriladi. Xodim o'qitiladi, natijalar jurnalda yoziladi. Tashqi sifat baholashda ishtirok etish tavsiya etiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik ahamiyat",
+   "content": [
+    "Tezkor testlar kasallanish kuzatuvi, chiqishlarni aniqlash, kontaktlarni tez tekshirish va ommaviy skrining uchun mos. Natijalar markazlashtirilgan hisobotga yuboriladi. Tezlik tarqalishni cheklashga yordam beradi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Uskunasiz va kelajak yo'nalishlari",
+   "content": [
+    "Kassetalarni o'qiydigan elektron ridyerlar natijani ob'ektiv qiladi va ma'lumotlarni uzatadi. Multipleks testlar bir namunadan bir nechta virusni aniqlaydi, smartfon ilovalari natijani yozadi. Yangi texnologiyalar (nanozarrachalar, fluoressensiya) sezgirlikni oshiradi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Qon yoki surtma bilan ishlashda qo'lqop, niqob, xalat kiyiladi, o'tkir asboblar (lansetlar) maxsus idishga tashlanadi. Ishlatilgan kassetalar xavfli chiqindi. Ish joyi dezinfeksiya qilinadi. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Antitelolar va nanozarrachalar",
+   "content": [
+    "Oltin nanozarrachalar (taxminan 20–40 nm) antitelolarga bog'lanib, to'planganda qizil-binafsha rang beradi, shu sababli ko'rinadigan signal hosil qiladi. Zarracha o'lchami, antitelo sifati va membrana oqim tezligi test sezgirligini belgilaydi. Boshqa belgilar (lateks, floressent zarrachalar) ham ishlatiladi. [1, 3]",
+    "Antitelolar o'ziga xosligi yuqori monoklonal bo'lishi kerak. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Membrana va oqim xususiyatlari",
+   "content": [
+    "Nitrotsellyuloza membrananing g'ovakligi va namlanish tezligi reagentlarning bog'lanish vaqtini belgilaydi. Oqim juda tez bo'lsa, bog'lanish yetarli bo'lmaydi, juda sekin bo'lsa, fon oshadi. Ishlab chiqarishda bu parametrlar sinchiklab nazorat qilinadi. [1, 2]",
+    "Namlik va harorat ham oqimga ta'sir qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Test sifatini baholash",
+   "content": [
+    "Yangi tezkor test mustaqil laboratoriyada etalon usul (PZR, IFT) bilan taqqoslanadi: sezgirlik, o'ziga xoslik, bashoratli qiymatlar, kross-reaktivlik. Natija test ishlatishdan oldin tasdiqlanadi. Seriyadan seriyaga farq ham tekshiriladi. Bu epidemik davrda sifatsiz testlar tarqalishini oldini oladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Uy sharoitida o'zini o'zi tekshirish",
+   "content": [
+    "Uyda tekshirish (SARS-CoV-2, OIV so'lak testlari) skrining qamrovini oshiradi, stigmani kamaytiradi. Lekin noto'g'ri bajarilsa, noto'g'ri natija beradi. Foydalanuvchi uchun aniq yo'riqnoma, qo'llab-quvvatlash va tasdiqlash yo'li zarur. Musbat natija shifokorga murojaat bilan tasdiqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Natijani yozib borish va hisobotga uzatish",
+   "content": [
+    "Musbat va manfiy natijalar test jurnaliga yoziladi: bemor identifikatori, sana, test turi, partiya raqami, natija va ijrochi. Test kassetasining fotosurati ham saqlanishi mumkin. Epidemik davrda natijalar tegishli sog'liqni saqlash tizimiga elektron yuboriladi. Maxfiylik saqlanadi. [2, 8]",
+    "Ma'lumotlar tahlili kasallanish dinamikasini ko'rsatadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Saqlash va yaroqlilik",
+   "content": [
+    "Tezkor testlar ishlab chiqaruvchi ko'rsatgan haroratda (odatda 2–30 °C) quruq joyda saqlanadi. Qadoq ochilgach tezda ishlatiladi, namlik zarar yetkazadi. Muzlatib qo'ymaslik kerak. Muddati o'tgan test ishlatilmaydi, partiya raqami yozib qo'yiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunoxromatografiya kapillyar oqim va oltin nanozarrachali antitelolarga asoslangan, tez, oddiy va arzon usul bo'lib, antigen va antitelolarni aniqlaydi. Sezgirligi cheklangan, shu sababli to'g'ri namuna, vaqtga rioya, talqin va tasdiqlash algoritmi zarur. [1, 2, 10]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014."
+ ]
+}

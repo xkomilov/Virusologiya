@@ -1,0 +1,156 @@
+{
+ "number": 77,
+ "title": "77. Viruslar RNKsi. Xususiyatlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "RNK-saqlovchi viruslar genetik materiali ribonuklein kislota bo'lgan viruslar katta guruhi. Ularga gripp, koronavirus, OIV, gepatit C, qizamiq, quturish, Ebola va boshqa muhim patogenlar kiradi. RNK genomining xususiyatlari ularning tez o'zgarishi, keng tarqalishi va davolashdagi qiyinchiliklarini tushuntiradi. [1, 2]",
+    "Ushbu mavzuda RNK turlari, genom tuzilishi, replikatsiya, polimeraza xatosi, kvazituryalar, rekombinatsiya va reassortatsiya, retroviruslar, tashxis, davolash va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "RNK viruslari turlari",
+   "content": [
+    "RNK viruslari musbat qutbli bir zanjirli (koronavirus, flavivirus, pikornavirus, kaliqivirus), manfiy qutbli bir zanjirli (gripp, qizamiq, quturish, Ebola), ikki zanjirli (rotavirus) va teskari transkripsiyali (OIV, HTLV) guruhlarga bo'linadi. Baltimor tasnifida III–VI guruhlar. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Musbat qutbli RNK",
+   "content": [
+    "Musbat qutbli genom to'g'ridan-to'g'ri mRNK vazifasini bajaradi: hujayraga kirgach darhol translyatsiya qilinadi va virus polimerazasi hosil bo'ladi. Shu sababli tozalangan RNK infeksiya chaqirishi mumkin. Poliprotein hosil bo'lib, proteaza bilan bo'laklanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Manfiy qutbli RNK",
+   "content": [
+    "Manfiy qutbli genom to'g'ridan-to'g'ri translyatsiya qilinmaydi, virionning ichida RNK-bog'liq RNK-polimeraza (transkriptaza) bo'ladi va hujayraga u bilan kiradi. Genom nukleoprotein bilan (ribonukleoprotein) birga yuqumli. Gripp segmentli, qizamiq bitta zanjirli. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Ikki zanjirli RNK",
+   "content": [
+    "Ikki zanjirli RNK viruslari (rotavirus, reovirus) segmentli genomga (rotavirusda 11 segment) ega. Ular hujayraga ikki zanjirli RNK interferon javobini faollashtirmaslik uchun kapsid ichida replikatsiya qiladi. Segmentlar reassortatsiya imkonini beradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Retroviruslar",
+   "content": [
+    "Retroviruslar (OIV) ikki nusxa musbat qutbli RNKga ega, teskari transkriptaza yordamida RNKdan DNK hosil qiladi va uni hujayra genomiga qo'shadi (integraza). Provirus umr bo'yi saqlanadi. Bu ularni davolashni qiyinlashtiradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Genom hajmi",
+   "content": [
+    "RNK viruslarining genomi odatda kichik: 2–30 ming nukleotid (koronavirus 30 ming, eng katta RNK genomi). Kichik hajm polimerazaning xatosi tufayli bir nechta gen bilan cheklangan. Viroidlar va satellitlar juda kichik RNK. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Polimeraza xatosi",
+   "content": [
+    "RNK-bog'liq RNK-polimeraza va teskari transkriptaza «tuzatish» (proofreading) faolligiga ega emas (koronaviruslar bundan mustasno, ekzonukleaza bor). Shu sababli xato chastotasi yuqori: 10^-4–10^-5 xato/nukleotid, har yangi genomda bir yoki bir nechta mutatsiya. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Kvazituryalar",
+   "content": [
+    "Yuqori mutatsiya tezligi tufayli viruslar bir bemorda bir-biriga yaqin, lekin bir xil bo'lmagan variantlar to'dasi (kvazituryalar) bo'lib mavjud bo'ladi. Tanlov bosimi (immunitet, dori) ostida chidamli variantlar tez tanlanadi. Bu OIV va gepatit C da ayniqsa muhim. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Antigen o'zgaruvchanlik",
+   "content": [
+    "Gripp (drift va shift), OIV, gepatit C, koronaviruslar antigen o'zgaruvchanligi tufayli immunitetdan qochadi, vaksina muntazam yangilanadi. Qizamiq va qizilcha esa antigen barqaror, shu sababli vaksina uzoq ishlaydi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Rekombinatsiya va reassortatsiya",
+   "content": [
+    "Rekombinatsiya (RNK zanjirlarini almashish: koronavirus, enterovirus, OIV) va reassortatsiya (segmentlarni almashish: gripp, rotavirus) yangi variantlar hosil qiladi va ba'zan pandemiyaga olib keladi. Yangi gripp pandemiyalari shu yo'l bilan paydo bo'lgan. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya",
+   "content": [
+    "RNK viruslari ko'pincha sitoplazmada ko'payadi (yadroda gripp, OIV bundan mustasno). Replikatsiya membrana tuzilmalarida kechadi, virus RNK-polimerazasi komplementar zanjir va yangi genomlar yaratadi. Subgenomik RNKlar oqsil ifodasini boshqaradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Dori nishonlari",
+   "content": [
+    "Viruslar RNK-polimerazasi (remdesivir, sofosbuvir, favipiravir), teskari transkriptaza (tenofovir, zidovudin), proteaza (nirmatrelvir, darunavir), integraza, neyraminidaza (oseltamivir) antiviral dori nishonlari. Chidamlilik mutatsiyalar bilan bog'liq, shu sababli kombinatsiyalangan davo qo'llanadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Tashxis",
+   "content": [
+    "RNK viruslari RT-PZR (real vaqtli) bilan aniqlanadi, RNK beqaror bo'lgani uchun namuna sovuq zanjirda, RNaza-free sharoitda tashiladi va tez ishlanadi. Sekvenslash variantlarni kuzatadi. Serologiya va antigen testlari ham qo'llanadi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Barqarorlik va tashqi muhit",
+   "content": [
+    "RNK DNKga nisbatan beqaror (nukleazalar, ishqoriy pH, issiqlik), shu sababli qobiqli RNK viruslari (gripp, koronavirus, OIV) tashqi muhitda tez nobud bo'ladi. Qobiqsiz (polio, norovirus, gepatit A) chidamli. Shu sababli dezinfektant tanlash farqlanadi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Yangi paydo bo'lgan infeksiyalar",
+   "content": [
+    "RNK viruslari yuqori o'zgaruvchanligi tufayli yangi xo'jayinga osonroq moslashadi: Ebola, SARS, MERS, Zika, SARS-CoV-2, parranda grippi. Kuzatuv va genomik monitoring yangi variantlarni erta aniqlaydi. [10, 13]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "RNK viruslari bilan ishlash virus guruhiga mos darajada o'tkaziladi. RNaza ifloslanishidan himoya (tashxis uchun) va xodim himoyasi (BSL) birga ko'riladi. Chiqindi avtoklavlanadi, qobiqli viruslar spirt va gipoxlorit bilan inaktivlanadi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Viroidlar va satellitlar",
+   "content": [
+    "Viroidlar (o'simliklarda) oqsil kodlamaydigan kichik halqasimon RNK, satellit viruslar (masalan, HDV) boshqa virusga bog'liq RNK. Ular RNK genomining eng kichik shakllari bo'lib, kasallik chaqirishi mumkin. Ularning tadqiqoti RNK evolyutsiyasini tushunishga yordam beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "RNK interferensiyasi va viruslar",
+   "content": [
+    "Hujayrada virus RNKsini aniqlovchi tizimlar mavjud: RIG-I, MDA5, TLR3, TLR7 sensorlari ikki zanjirli RNKni aniqlab, interferon javobini boshlaydi. O'simlik va hasharotlarda RNK interferensiyasi antiviral himoya. Viruslar bu javobni to'sish uchun oqsillar kodlaydi. [3, 14]"
+   ]
+  },
+  {
+   "heading": "RNK viruslarining kelib chiqishi",
+   "content": [
+    "RNK viruslari evolyutsiyada juda qadimiy bo'lib, «RNK dunyosi» qoldig'i deb hisoblanadi. Ular yuqori o'zgaruvchanligi sababli tez moslashadi, hayvonlardan odamga o'tadi (zoonoz). Yangi viruslarning katta qismi RNK viruslari. Bu ularni epidemik xavf nuqtai nazaridan eng muhim guruh qiladi. [1, 15]"
+   ]
+  },
+  {
+   "heading": "RNK viruslari tasnifining tibbiy ahamiyati",
+   "content": [
+    "RNK viruslarini guruhlash davolash va profilaktikani tanlashga yordam beradi: musbat qutbli viruslar uchun polimeraza ingibitorlari, retroviruslar uchun teskari transkriptaza va integraza ingibitorlari, gripp uchun neyraminidaza ingibitorlari. Tasnif tashxis usulini ham belgilaydi: RT-PZR primerlari virus guruhi va saqlangan hududlarga mos tanlanadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "RNK viruslari musbat yoki manfiy qutbli, bir yoki ikki zanjirli yoki teskari transkripsiyali RNKga ega, polimeraza xatosi tufayli yuqori o'zgaruvchan, kvazituryalar, rekombinatsiya va reassortatsiya bilan tez moslashadi. Tashxis RT-PZR bilan, davolash polimeraza, proteaza va teskari transkriptaza ingibitorlari bilan amalga oshiriladi. [1, 2, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies"
+ ]
+}
