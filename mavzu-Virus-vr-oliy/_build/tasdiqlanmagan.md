@@ -69,3 +69,8 @@
 - 136–140: IXLT formatlari/sezgirlik, faol va passiv immunizatsiya taqqoslash, rekombinatsiya turlari, mikroRNK biogenezi va biomarker qo'llanishi umumiy darslik bilimiga tayanadi.
 - 139: SARS-CoV-2 variantlari ro'yxati (alfa…omikron avlodlari, JN.1, KP.2, KP.3, LP.8.1), ularning mutatsiyalari va yuqumlilik foizlari xotiraga tayanadi; variantlar tez almashadi — JSST joriy ro'yxati bilan solishtirilsin.
 - 140: mikroRNK bo'yicha Nobel mukofoti yili (2024) va miravirsen holati manbadan tekshirilmagan.
+- 141–145: bokavirus (turlar, seroprevalentlik, kasallik bilan bog'liqlik), OIV tasnifi (CRF soni, subtip foizlari), RSV (antigen testi sezgirligi, monoklonal antitelo va vaksina ko'rsatmalari), chidamlilik mutatsiyalari va gripp dreyfi (HI usuli, vaksina samaradorligi 30–60%) umumiy ma'lumotga tayanadi, sahifalar ochilmagan.
+- 142: CRF soni (100+) va guruhlar nomlanishi o'zgarib turadi; JSST/CDC bosqichlari tavsifi xotiraga tayanadi.
+- 143: RSV vaksinalari va nirsevimab bo'yicha milliy ko'rsatmalar tekshirilmagan.
+- 144: chidamlilik mutatsiyalari ro'yxati (M184V, K103N, K65R, Q148H, H275Y, I38T) xotiraga tayanadi — Stenford HIVdb bilan solishtirilsin.
+- 145: gripp B Yamagata avlodi 2020-yildan keyin qayd etilmagani va vaksina tarkibidan chiqarilgani haqidagi ma'lumot tekshirilsin.
