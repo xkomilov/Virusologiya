@@ -1,0 +1,145 @@
+{
+ "number": 118,
+ "title": "118. SARS-CoV, MERS-CoV va SARS-CoV-2 koronaviruslar oilasi vakillari qaysi patogenlik guruhiga kiradi?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "SARS-CoV, MERS-CoV va SARS-CoV-2 Coronaviridae oilasi, Betacoronavirus avlodiga mansub odam uchun xavfli viruslar. Patogenlik (xavf) guruhi bo'yicha ular odatda III guruhga (yuqori shaxsiy xavf, cheklangan jamoat xavfi) kiritiladi, tirik virus bilan ishlash uchun 3-biologik xavfsizlik darajasi (BSL-3) talab qilinadi. [1, 2]",
+    "Ushbu mavzuda patogenlik guruhlari tushunchasi, koronaviruslar tasnifi, har bir virus xususiyati, guruhga kiritish asoslari, laboratoriya ishlari darajalari, klinik namunalar, inaktivlangan material, SARS-CoV-2 xususiyati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Patogenlik guruhlari",
+   "content": [
+    "Mikroorganizmlar odam va jamoaga xavfiga ko'ra to'rt guruhga bo'linadi. I guruh: kam xavf; II: o'rtacha xavf; III: yuqori shaxsiy xavf, past-o'rta jamoat xavfi, davolash va oldini olish imkoni bor; IV: yuqori shaxsiy va jamoat xavfi, davo yoki profilaktika odatda yo'q (Ebola, Marburg). Guruh laboratoriya darajasini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Koronaviruslar oilasi",
+   "content": [
+    "Coronaviridae oilasi musbat qutbli RNK viruslarini o'z ichiga oladi, genomi ~26–32 ming nukleotid (RNK viruslari ichida eng kattasi). Odamda kasallik keltirib chiqaradigan yettita koronavirus ma'lum: to'rttasi shamollash (229E, OC43, NL63, HKU1), uchtasi og'ir (SARS-CoV, MERS-CoV, SARS-CoV-2). [2, 4]"
+   ]
+  },
+  {
+   "heading": "SARS-CoV",
+   "content": [
+    "SARS-CoV 2002–2003 yillarda SARS epidemiyasini chaqirgan Betacoronavirus (Sarbecovirus). O'lim darajasi taxminan 10 foiz. Xavf guruhi bo'yicha III guruhga kiradi, tirik virus bilan ishlash BSL-3 laboratoriyasi talab qiladi, chunki aerozol orqali laboratoriya infeksiyalari kuzatilgan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "MERS-CoV",
+   "content": [
+    "MERS-CoV 2012 yilda Saudiya Arabistonida aniqlangan Betacoronavirus (Merbecovirus), hayvon rezervuari — tuyalar (dromedar), ko'rshapalaklar. O'lim darajasi taxminan 35 foiz. Odamdan odamga yuqishi cheklangan. U ham III guruh, BSL-3 laboratoriyasi talab qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "SARS-CoV-2",
+   "content": [
+    "SARS-CoV-2 2019 yil oxirida aniqlangan Betacoronavirus (Sarbecovirus), COVID-19 pandemiyasini chaqirdi. Yuqumliligi yuqori, o'lim darajasi SARS dan past, lekin tarqalish ko'lami juda katta. Odatda III guruhga kiritiladi, tirik virus bilan ishlash BSL-3 laboratoriyasida. Ko'p mamlakatlarda klinik namunalar bilan ishlash BSL-2 da. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nima uchun III guruh",
+   "content": [
+    "III guruhga kiritish asoslari: odamlarda og'ir kasallik, aerozol orqali yuqish, laboratoriya infeksiyalari xavfi, lekin davolash va nazorat imkoni (izolyatsiya, qo'llab-quvvatlovchi davo, SARS-CoV-2 uchun vaksina va antiviral dorilar) bor. Shu sababli IV guruh (davosi yo'q) emas. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya darajalari",
+   "content": [
+    "Tirik SARS-CoV, MERS-CoV va SARS-CoV-2 virusini ko'paytirish, titrlash va konsentrlash BSL-3 laboratoriyasida bajariladi. Klinik namunalarni qabul qilish, nuklein kislota ajratish (lizis buferi bilan) va PZR odatda BSL-2 da, xavfsizlik shkafi va kengaytirilgan himoya bilan. Aniq daraja milliy qoidalarga bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "BSL-3 talablari",
+   "content": [
+    "BSL-3 laboratoriyasi: nazorat qilinadigan kirish, ikki eshikli shlyuz, manfiy bosim, HEPA filtrli chiqarish havosi, biologik xavfsizlik shkafi, nafas himoyasi (respirator), maxsus kiyim, avtoklav ichkarida. Xodimlar maxsus o'qitiladi va tibbiy kuzatuvda bo'ladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Inaktivlangan material",
+   "content": [
+    "Virus inaktivatsiyasi (guanidin lizis buferi, formalin, qizdirish, gamma-nur) tasdiqlangan holatda bo'lsa, material past darajada ishlanishi mumkin. Inaktivatsiya samarasi tasdiqlanishi shart. Tasdiqlanmagan inaktivatsiya xavfli deb qaraladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Klinik namunalar",
+   "content": [
+    "Nafas yo'llari namunalari (burun-halqum surtmasi, balg'am) yuqori viral yuklamaga ega bo'lishi mumkin. Ular bilan ishlashda aerozol xavfi: biologik xavfsizlik shkafi, respirator (FFP2/N95), ko'zoynak, qo'lqop, xalat. Namuna transporti B toifa (UN3373). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xodim himoyasi",
+   "content": [
+    "Xodim emlanadi (SARS-CoV-2 uchun vaksina mavjud), SHHV to'g'ri kiyadi, ish joyida simptomlar kuzatiladi. Ekspozitsiya bo'lsa, tibbiy ko'rik, karantin va test o'tkaziladi. Tibbiy kuzatuv va psixologik yordam. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Shamollash koronaviruslari",
+   "content": [
+    "229E, OC43, NL63 va HKU1 odatda yengil kasallik chaqiradi, II guruh (xavf guruhi 2) deb hisoblanadi va BSL-2 da ishlanadi. Ular SARS-CoV, MERS-CoV, SARS-CoV-2 dan farqli o'laroq yuqori xavf tug'dirmaydi. Farq klinik og'irlik va jamoat xavfida. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Variantlar va guruh",
+   "content": [
+    "SARS-CoV-2 variantlari (Delta, Omicron) paydo bo'lganda guruh o'zgarmaydi, ammo xavf baholashi qayta ko'rib chiqiladi. Yangi variantlar yuqumliligi va patogenligiga qarab laboratoriya choralari yangilanishi mumkin. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Tasniflash manbalari",
+   "content": [
+    "Guruh milliy sanitariya qoidalari va xalqaro tasniflar (JSST laboratoriya xavfsizligi bo'yicha qo'llanma, ayrim mamlakatlarning ro'yxatlari) asosida belgilanadi, mamlakatlar o'rtasida biroz farq qilishi mumkin. Hozirgi amaldagi ro'yxat doim tekshiriladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Xavfni baholash",
+   "content": [
+    "Laboratoriya har ish uchun xavfni baholaydi: virus konsentratsiyasi, hajmi, amal (aerozol hosil qilish), xodim malakasi, jihoz. Baho natijasida kerakli himoya darajasi belgilanadi, guruhdan farq qilishi mumkin. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Aerozol xavfi eng muhim: sentrifuga germetik, pipetkalash sekin, shkafda ishlash. Chiqindi avtoklavlanadi. Avariya algoritmi tayyor. Laboratoriya infeksiyalari holatlari SARS-CoV bilan kuzatilgan, shu sababli qoidalarga rioya qat'iy. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Patogenlik guruhi va emlash",
+   "content": [
+    "SARS-CoV-2 uchun xodimlarni emlash mavjud, bu laboratoriya xavfini kamaytiradi, lekin biologik xavfsizlik choralarini bekor qilmaydi. SARS-CoV va MERS-CoV uchun xodim emlash vositasi yo'q, shu sababli ular bilan ishlashda texnik choralar va xodim malakasi yanada muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Guruh o'zgarishi ehtimoli",
+   "content": [
+    "Virus xususiyatlari yoki tibbiy imkoniyatlar o'zgarsa, patogenlik guruhi qayta ko'rib chiqilishi mumkin: masalan, vaksina va dori paydo bo'lgach, ayrim mamlakatlarda SARS-CoV-2 uchun talablar yengillashtirilgan. Bunday o'zgarishlar milliy xizmatlar tomonidan rasman e'lon qilinadi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya ishlarini rejalashtirish",
+   "content": [
+    "Koronaviruslar bilan ishni rejalashtirishda avval xavf guruhi, mavjud laboratoriya darajasi va xodimlar tayyorgarligi tekshiriladi. Daraja yetarli bo'lmasa, ish boshlanmaydi yoki namuna yuqori darajali laboratoriyaga yuboriladi. Reja rahbariyat va biologik xavfsizlik mutaxassisi tomonidan tasdiqlanadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "SARS-CoV, MERS-CoV va SARS-CoV-2 Betacoronavirus avlodiga mansub bo'lib, odatda III patogenlik guruhiga kiradi: tirik virus bilan BSL-3 darajasida, klinik namunalar va inaktivlangan material esa tegishli xavf baholashidan keyin BSL-2 da ishlanadi. Aniq talablar milliy qoidalar bilan tekshiriladi. [1, 2, 9]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}
