@@ -1,0 +1,110 @@
+{
+ "number": 18,
+ "title": "18. Laboratoriya ichi nazorati. Tashkil etish va amalga oshirish tamoyillari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya ichi nazorati tahlil jarayonining to'g'ri ishlayotganini kundalik tekshirish tizimidir. U tahlil natijalarining aniqligi va takrorlanuvchanligini kuzatadi va xato bo'lganda uni bemorga natija berilishidan oldin aniqlashga imkon beradi. [1, 2]",
+    "Ushbu mavzuda nazorat namunalari, qabul chegaralari, Levi-Jennings diagrammalari, nazorat qoidalari, virusologik tekshiruvlardagi o'ziga xosliklar, nazorat natijasi buzilganda amallar va yozuvlar yuritish ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Maqsad va tamoyil",
+   "content": [
+    "Nazoratning maqsadi tizimli va tasodifiy xatolarni aniqlash, jarayon barqarorligini tasdiqlash hamda natijani chiqarish yoki to'xtatish haqida qaror qabul qilishdir. U tahlil bosqichiga qaratilgan, lekin tahlilgacha va tahlildan keyingi bosqichlarni to'liq qoplamaydi. [1]",
+    "Asosiy tamoyil: nazorat namunasi bemor namunasi kabi to'liq jarayondan o'tadi. Uning natijasi oldindan ma'lum yoki belgilangan chegaraga muvofiq bo'lishi kerak. Chegaradan chiqqan nazoratda bemor natijalari berilmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nazorat namunalari",
+   "content": [
+    "Nazorat namunalari musbat, manfiy va chegaraviy turlarga bo'linadi. Musbat nazorat reaksiya ishlayotganini, manfiy esa kontaminatsiya yo'qligini ko'rsatadi. Chegaraviy nazorat kuchsiz musbat natijani aniqlash qobiliyatini tekshiradi. [1, 3]",
+    "Nazorat materiali ishlab chiqaruvchi to'plamidan, tijoriy mustaqil nazoratdan yoki laboratoriyaning o'zi tayyorlagan, qiymati belgilangan zardob aralashmasidan bo'lishi mumkin. Mustaqil nazorat to'plamning ishdan chiqishini yaxshiroq aniqlaydi, shuning uchun u afzal. [1]"
+   ]
+  },
+  {
+   "heading": "Sifatli va miqdoriy usullar",
+   "content": [
+    "Sifatli usullarda nazorat natijasi kutilgan musbat yoki manfiy bo'lishi kerak. Immunoferment tahlilida nazorat optik zichligi belgilangan oraliqda bo'lishi talab etiladi. Chegaraviy qiymat nazoratlardan hisoblanadi, shuning uchun uning o'zgarishi natijaga ta'sir qiladi. [1, 3]",
+    "Miqdoriy usullarda, masalan virus yuklamasini o'lchashda, nazorat bir necha konsentratsiyada qo'yiladi va o'rtacha qiymat va standart og'ish bilan baholanadi. Natijalar vaqt davomida kuzatilib, tizimli siljish aniqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Levi-Jennings diagrammasi",
+   "content": [
+    "Diagrammada vertikal o'qda nazorat qiymati, gorizontal o'qda sana yoki tahlil raqami joylashadi. O'rtacha qiymat va bir, ikki, uch standart og'ish chiziqlari belgilanadi. Har bir yangi nazorat qiymati diagrammaga kiritilib, trend ko'riladi. [1]",
+    "Qiymatlar ketma-ket o'rtacha chiziqdan bir tomonga chiqishi tizimli xatoni, tarqoqlik oshishi tasodifiy xatoni bildiradi. Diagrammani muntazam ko'rib chiqish nosozlikni erta aniqlashga imkon beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nazorat qoidalari",
+   "content": [
+    "Qoidalar qaror qabul qilishni soddalashtiradi. Bitta nazorat qiymati uch standart og'ishdan chiqsa, tahlil rad etiladi. Ketma-ket ikki qiymat ikki og'ishdan oshsa yoki bir necha qiymat bir tomonda bo'lsa, tizimli xato gumon qilinadi. [1]",
+    "Qoida laboratoriya talablariga va usul xususiyatiga mos tanlanadi. Haddan tashqari qattiq qoida ortiqcha qayta tekshiruv, yumshoq qoida xatoning o'tkazib yuborilishiga olib keladi. Qoidalar standart ish tartibida yozma ko'rsatiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virusologik tekshiruvlardagi nazorat",
+   "content": [
+    "Polimeraza zanjir reaksiyasida manfiy nazorat, musbat nazorat va ichki nazorat birga qo'yiladi. Ichki nazorat har bir namunada ajratish va amplifikatsiya jarayoni muvaffaqiyatli o'tganini tasdiqlaydi, shu tufayli ingibitor sabab bo'lgan soxta manfiy natijalar aniqlanadi. [1, 4]",
+    "Hujayra kulturasi bilan ishlashda hujayralar holati, mikoplazma yo'qligi va nazorat virus bilan sezgirlik tekshiriladi. Serologiyada zardob nazoratlari, neytrallashda virus titrini tekshirish va mustaqil nazorat zardoblari qo'llanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Kontaminatsiya nazorati",
+   "content": [
+    "Molekulyar laboratoriyada amplikon va namuna kontaminatsiyasi eng katta xavflardan biri. Manfiy nazorat va ekstraksiya nazorati musbat chiqsa, kontaminatsiya manbai qidiriladi. Ish zonalari bir yo'nalishda tashkil etiladi, sirtlar muntazam tozalanadi. [1, 5]",
+    "Kontaminatsiya aniqlansa, tahlil seriyasi bekor qilinadi, reagentlar va jihoz tekshiriladi, kerak bo'lsa yangi seriya bilan qaytariladi. Hodisa qayd etilib, tuzatuvchi chora belgilanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nazorat buzilganda amallar",
+   "content": [
+    "Nazorat chegaradan chiqsa, avval oddiy sabablar tekshiriladi: reagent muddati, harorat, pipetka, hisob xatosi. So'ngra nazorat qayta o'tkaziladi. Bemor natijalari berilmaydi, tizim ishlayotgani tasdiqlanmaguncha tahlil to'xtatiladi. [1]",
+    "Agar muammo oldingi seriyalarda ham mavjud bo'lsa, ular qayta ko'rib chiqiladi. Zarur bo'lsa, natijalar tuzatiladi va mijozga xabar beriladi. Hodisa, sabab va ko'rilgan choralar yozma qayd etiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yozuvlar va tahlil",
+   "content": [
+    "Nazorat natijalari, diagrammalar va tuzatish yozuvlari talab etilgan muddat saqlanadi. Har oyda nazorat statistikasi ko'rib chiqiladi: o'rtacha, tarqoqlik, chegaradan chiqish soni. Rahbariyat natijalarni tahlil qilib, qaror qabul qiladi. [1, 2]",
+    "Ichki nazorat tashqi sifat baholash bilan to'ldiriladi. Ichki nazorat barqarorlikni kuzatsa, tashqi baholash boshqa laboratoriyalar bilan mosligini tekshiradi. Birgalikda ular natija sifatiga to'liq ishonch beradi. [1]"
+   ]
+  },
+  {
+   "heading": "Statistik asoslar",
+   "content": [
+    "Nazorat chegaralari laboratoriyaning o'zida to'plangan natijalar asosida hisoblanadi. Odatda kamida yigirmata o'lchov bilan o'rtacha qiymat va standart og'ish topiladi, so'ngra chegaralar o'rtacha qiymatdan ikki va uch standart og'ish oralig'ida belgilanadi. Yangi seriya nazorati kiritilganda, hisob qayta bajariladi. [1]",
+    "Variatsiya koeffitsienti jarayonning tarqoqligini foizda ifodalaydi. Past qiymat yaxshi takrorlanuvchanlikni bildiradi. Doimiy yuqori tarqoqlik jihoz, reagent yoki xodim texnikasida muammo borligini ko'rsatadi. Ko'rsatkichlarni usul va ishlab chiqaruvchi ma'lumotlari bilan solishtirish ham foydali. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nazorat sifatini tanlash",
+   "content": [
+    "Nazorat materiali bemor namunasiga yaqin matritsada bo'lishi, bir seriyada uzoq muddat yetishi va barqaror saqlanishi kerak. Bir qismga bo'linib muzlatilgan nazorat uzoq muddat ishlatiladi, bunda har safar yangi aliquot eritiladi va qayta muzlatilmaydi. [1]",
+    "Yangi seriyadagi nazorat ishlatishdan oldin eski seriya bilan parallel tekshiriladi. Qiymatlar mos kelsa, yangi seriya chegaralari belgilanadi. Nazorat to'plamning kalibratori bilan bir vaqtda ishlatilmasligi kerak, aks holda kalibrlash xatosini aniqlab bo'lmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nazoratni tashkil etish tartibi",
+   "content": [
+    "Laboratoriyada nazorat uchun mas'ul xodim tayinlanadi, nazorat jadvali tuziladi va standart ish tartibi yoziladi. Har bir tahlil kunida nazorat natijasi bemor natijalaridan oldin baholanadi. Natijalarni ko'rib chiqish va tasdiqlash uchun mas'ul shaxs imzosi talab qilinadi. [1, 2]",
+    "Xodimlar nazorat qoidalari va diagrammalarni to'g'ri o'qish bo'yicha o'qitiladi. Elektron laboratoriya tizimlari nazorat qoidalarini avtomatik tekshiradi, lekin natijani baholash va qaror qabul qilish mas'uliyati insonda qoladi. [1]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya ichi nazorati nazorat namunalari, chegaralar, diagrammalar va aniq qoidalarga asoslangan kundalik jarayondir. U xatolarni erta aniqlab, natijani chiqarish yoki to'xtatish haqida asosli qaror qabul qilishga imkon beradi. Yozuvlar yuritish va tahlil tizim samaradorligini ta'minlaydi. [1, 2]"
+   ]
+  }
+ ],
+ "references": [
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016."
+ ]
+}

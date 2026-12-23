@@ -13,7 +13,7 @@ def emit(s, out):
             nums.append(order.index(k) + 1)
         return '[' + ', '.join(map(str, sorted(nums))) + ']'
     for sec in s['sections']:
-        sec['content'] = [re.sub(r'\{([A-Z, ]+)\}', sub, p) for p in sec['content']]
+        sec['content'] = [re.sub(r'\{([A-Z0-9, ]+)\}', sub, p) for p in sec['content']]
     s['references'] = [REFS[k] for k in order]
     json.dump(s, open(f"{out}/{s['number']:03d}.json", 'w'), ensure_ascii=False, indent=1)
 out = sys.argv[1]

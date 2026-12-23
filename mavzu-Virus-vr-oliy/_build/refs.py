@@ -27,3 +27,10 @@ REFS.update({
  'FDA': "U.S. Food and Drug Administration. FDA approves first gene therapies to treat patients with sickle cell disease. https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease, 2023.",
  'MPOX': "World Health Organization. Mpox: fact sheet. https://www.who.int/news-room/fact-sheets/detail/mpox, 2024.",
 })
+REFS.update({
+ 'LQ': "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; "+KUT+"2047, 2013.",
+ 'ISO15': "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; "+KUT+"981, 2015.",
+ 'MEAS': "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); "+KUT+"1892, 2015.",
+ 'HIVB': "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; "+KUT+"459, 2021.",
+
+})
