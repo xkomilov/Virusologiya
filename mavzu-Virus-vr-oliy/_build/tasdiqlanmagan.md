@@ -47,3 +47,7 @@
 - 102: Fraenkel-Conrat va Williams (1955) hamda TMV raqamlari (2130 subbirlik, 6400 nukleotid) darslik ma'lumoti; manba sahifasi ochilmagan.
 - 103: uzluksiz yaxshilash PDCA tamoyili ISO 15189 mantig'ida; muddatlar (yiliga bir marta tahlil) umumiy amaliyot.
 - 105: xantavirus letalligi va klinik raqamlar taxminiy, WHO sahifasi ochilmagan; ribavirin samarasi haqida ehtiyotkor yozilgan.
+- 106: baholash mezonlari WHO biosafety manual va СП 1.3.2322-08 mantig'ida umumlashtirilgan; milliy nazorat ro'yxati va ball tizimi o'rganilmadi.
+- 107, 110: MERS letalligi (~35%), SARS (~10%), tuya rezervuari, inkubatsiya (2–14 kun), 2015 Koreya chiqishi umumiy WHO ma'lumoti; sahifalar ochilmagan, raqamlar taxminiy. Davolash bo'yicha klinik ko'rsatmalar milliy protokol bilan solishtirilmagan.
+- 109: SARS-CoV-2 mutatsiyalari (D614G, N501Y, E484K va b.) va omikron ro'yxati xotira/umumiy bilimga tayanadi, GISAID/WHO variant jadvali bilan solishtirilmagan — qo'lda tekshirilsin.
+- 108: qobiqli viruslar morfogenezi darslik va umumiy molekulyar virusologiya bilimi.
