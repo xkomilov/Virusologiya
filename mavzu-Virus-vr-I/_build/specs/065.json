@@ -1,0 +1,132 @@
+{
+ "number": 65,
+ "title": "65. RNK-saqlovchi viruslar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "RNK-saqlovchi viruslar genomi ribonuklein kislotadan iborat bo'lgan keng guruh bo'lib, ularga odam va hayvon kasalliklarining ko'pchiligini chaqiruvchi viruslar kiradi. Ular bir zanjirli (musbat yoki manfiy qutbli) yoki ikki zanjirli RNK ga ega, ba'zilari retrovirus (teskari transkripsiya). Yuqori mutatsiya tezligi ularni epidemik jihatdan xavfli qiladi. [1, 2]",
+    "Ushbu mavzuda RNK viruslarining umumiy xususiyatlari, tasnifi (Baltimor), musbat va manfiy qutbli viruslar, ikki zanjirli RNK viruslari, retroviruslar, replikatsiya, mutatsiya va evolyutsiya, tibbiy ahamiyatli oilalar, laborator tashxis, davolash va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy xususiyatlari",
+   "content": [
+    "RNK viruslari genomini o'z RNK-bog'liq RNK polimerazasi (retroviruslarda teskari transkriptaza) bilan ko'paytiradi. Hujayrada bunday ferment yo'q, shu sababli virus uni olib keladi yoki kodlaydi. Replikatsiya ko'pincha sitoplazmada bo'ladi (gripp va retroviruslardan tashqari: yadroga bog'liq). [1, 3]",
+    "Genom o'lchami 7–32 ming nukleotid. RNK polimeraza xatolarni deyarli tuzatmaydi, mutatsiya tezligi yuqori (10^-3–10^-5). Bu antigen o'zgaruvchanlik, dori chidamliligi va yangi variantlarning tez paydo bo'lishiga olib keladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Baltimor tasnifidagi o'rni",
+   "content": [
+    "RNK viruslari Baltimor tasnifining III–VI sinflarida: III – ikki zanjirli RNK (reoviruslar, rotaviruslar), IV – musbat qutbli bir zanjirli RNK (pikorna, flavi, korona, toga, kalici), V – manfiy qutbli bir zanjirli RNK (ortomikso, paramikso, rabdo, filo, bunya, arena), VI – retroviruslar. [1, 2]",
+    "Sinf mRNK hosil qilish yo'lini va dori nishonlarini ko'rsatadi: musbat qutbli virus genomi bevosita mRNK, manfiy qutbli virus esa o'zi bilan polimeraza olib kiradi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Musbat qutbli viruslar",
+   "content": [
+    "Musbat qutbli RNK viruslarida genom mRNK vazifasini bajaradi va hujayra ribosomalari bilan translyatsiya qilinadi. Poliprotein sintezlanib, proteaza bilan bo'laklanadi. Tozalangan RNK o'zi yuqumli. Bu guruhga pikornaviruslar, flaviviruslar, koronaviruslar, togaviruslar va kaliciviruslar kiradi. [1, 2]",
+    "Kasalliklar: poliomielit, gepatit A, rinovirus (shamollash), denge, Zika, sariq isitma, G'arbiy Nil, gepatit C, COVID-19, qizilcha, norovirus gastroenteriti. Ko'pchiligi vaksina yoki antiviral dorilar bilan boshqariladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Manfiy qutbli viruslar",
+   "content": [
+    "Manfiy qutbli viruslar genomi mRNK ga komplementar, shuning uchun virion RNK-bog'liq RNK polimerazani olib keladi. Ko'pi qobiqli, spiral nukleokapsidli. Gripp (segmentlangan, 8 segment), qizamiq, parotit, RSV, quturish, Ebola va Marburg, Qrim-Kongo, Lassa va xantavirus shu guruhda. [8, 9]",
+    "Ular og'ir nafas, nevrologik va gemorragik kasalliklarni chaqiradi. Vaksina mavjud (gripp, qizamiq, parotit, quturish, Ebola), antiviral dorilar (oseltamivir, baloksavir, ribavirin). Segmentlilik reassortatsiyaga imkon beradi. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Ikki zanjirli RNK viruslari",
+   "content": [
+    "Ikki zanjirli RNK viruslari (Reoviridae: rotavirus, reovirus, Colorado kana isitmasi virusi) segmentlangan genomga (rotavirusda 11 segment) va ikki qavatli kapsidga ega. Polimeraza virion ichida, mRNK ichki zarrachada sintezlanadi. Rotavirus bolalarda og'ir ich ketishi sababchisi. [1, 2]",
+    "Segmentlar reassortatsiya qiladi, bu yangi shtammlar beradi. Rotaviruslarga qarshi og'iz vaksinalari bolalarda og'ir kasallik va o'limni kamaytirgan. Tashxis najas antigeni va RT-PZR bilan. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Retroviruslar",
+   "content": [
+    "Retroviruslar musbat qutbli bir zanjirli RNK saqlaydi, lekin teskari transkriptaza yordamida DNK hosil qilib, uni hujayra genomiga qo'shadi (provirus). Ularga OIV, HTLV-1 kiradi. Ular umr bo'yi saqlanadi va davolash qiyin. [12, 13]",
+    "OIV orttirilgan immun tanqisligini, HTLV-1 leykemiya va miyelopatiyani chaqiradi. Davolash teskari transkriptaza, proteaza va integraza ingibitorlari bilan. Profilaktika xavfsiz xulq, profilaktik dorilar va qon xavfsizligiga asoslanadi. [5, 12]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya",
+   "content": [
+    "RNK viruslari replikatsiyasi umumiy bosqichlardan iborat: retseptorga bog'lanish, kirish, kapsiddan ajralish, genom replikatsiyasi va transkripsiyasi (RNK polimeraza), translyatsiya, yig'ilish va chiqish. Replikatsiya oraliq ikki zanjirli shakl orqali, odatda hujayra sitoplazmasida, ko'pincha membrana tuzilmalarida. [1, 3]",
+    "Virus oqsillari xo'jayin hujayrasi mexanizmini o'zgartiradi, interferon javobini bostiradi. RNK polimeraza va proteazalar dori nishoni. Hayot sikli bir necha soatdan bir necha kungacha davom etadi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Mutatsiya va evolyutsiya",
+   "content": [
+    "Yuqori mutatsiya tezligi va katta populyatsiya tufayli RNK viruslari kvazituri, ya'ni yaqin variantlar to'plami sifatida mavjud. Tanlov bosimi (immunitet, dori) mos variantlarni tanlaydi. Rekombinatsiya va reassortatsiya sakrashli evolyutsiyani beradi. [3, 4]",
+    "Misollar: gripp antigen dreyfi va shifti, OIV dori chidamliligi, SARS-CoV-2 variantlari. Koronaviruslarda korreksiyalovchi ekzonukleaza mutatsiya tezligini kamaytiradi. Evolyutsiya vaksina va dorilarni yangilashni talab qiladi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Tibbiy ahamiyatli oilalar",
+   "content": [
+    "Asosiy oilalar: Picornaviridae, Caliciviridae, Flaviviridae, Togaviridae, Coronaviridae, Orthomyxoviridae, Paramyxoviridae, Pneumoviridae, Rhabdoviridae, Filoviridae, Bunyavirales, Arenaviridae, Reoviridae, Retroviridae, Hepeviridae. Ular nafas, ichak, jigar, asab va qon tizimlari kasalliklarini chaqiradi. [1, 2]",
+    "Ko'p yangi epidemiyalar (Ebola, SARS, MERS, Zika, COVID-19, qush grippi) RNK viruslari bilan bog'liq, ko'pi zoonoz kelib chiqishli. Shu sababli ularni kuzatish global sog'liq xavfsizligi uchun muhim. [7, 14]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "RNK viruslarini aniqlashning asosiy usuli RT-PZR (real vaqtli). Shuningdek antigen testlari, serologiya (IgM, IgG), virus ajratish, sekvenirlash va elektron mikroskopiya qo'llanadi. Namuna RNK beqaror bo'lgani uchun tez va sovuq zanjirda yuboriladi, RNKaza ifloslanishidan saqlanadi. [11, 15]",
+    "Multipleks panellar ko'p nafas yoki ichak viruslarini bir vaqtda aniqlaydi. Genom sekvenirlash variantlarni va tarqalishni kuzatadi. Sifat nazorati va kontaminatsiyaning oldini olish zarur. [16, 17]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "RNK viruslari uchun antiviral dorilar polimeraza va proteaza ingibitorlari (remdesivir, favipiravir, sofosbuvir, nirmatrelvir), neyraminidaza ingibitorlari (oseltamivir), baloksavir, ribavirin, teskari transkriptaza va integraza ingibitorlari (OIV) va monoklonal antitelolar. [5, 7]",
+    "Ko'p RNK infeksiyalarida davolash qo'llab-quvvatlovchi. Chidamlilik mutatsiyalari tez paydo bo'ladi, kombinatsiyalangan davo va monitoring zarur. Interferon ba'zi infeksiyalarda ishlatilgan. [5, 12]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Vaksinalar tirik (qizamiq, parotit, qizilcha, sariq isitma, poliomielit, rotavirus), inaktivlangan (poliomielit, gripp, gepatit A, quturish), rekombinant va mRNK (COVID-19) turlarida. O'zgaruvchan viruslar uchun vaksina yangilanadi. [8, 10]",
+    "Boshqa choralar: kuzatuv, gigiena, vektor nazorati (arboviruslar), zoonoz nazorati, xavfsiz qon va jinsiy xulq (OIV), infeksiya nazorati. Bitta salomatlik yondashuvi muhim. [4, 14]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "RNK viruslari bilan ishlash xavf guruhiga mos: ko'p nafas va ichak viruslari ikkinchi daraja, gemorragik isitma viruslari (Ebola, Lassa, Qrim-Kongo) to'rtinchi daraja, SARS-CoV-2 ko'paytirish uchinchi daraja. Namuna biologik xavfsizlik shkafida. [18, 19]",
+    "Qobiqli viruslar dezinfektantlarga sezgir, qobiqsiz (pikorna, kalici, rotavirus) chidamli. Chiqindi avtoklavlanadi. RNK bilan ishlashda RNKaza ehtiyoti saqlanadi. Xodimlar emlanadi va o'qitiladi. [18, 20]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "RNK-saqlovchi viruslar musbat, manfiy qutbli, ikki zanjirli va retrovirus turlariga bo'linib, o'z RNK polimerazasi va yuqori mutatsiya tezligi bilan ajraladi. Ular odamdagi ko'p kasalliklar va epidemiyalar (gripp, koronavirus, flavivirus, filovirus, OIV) sababchisi; tashxis RT-PZR bilan, davolash va profilaktika antiviral dorilar va vaksinalar bilan amalga oshiriladi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Human T-lymphotropic virus type 1: technical report. Geneva: WHO, 2021. https://www.who.int/publications/i/item/9789240020221",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

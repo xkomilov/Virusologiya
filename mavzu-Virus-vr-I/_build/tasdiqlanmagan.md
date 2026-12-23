@@ -5,3 +5,4 @@
 - 29: SHHV kiyish/yechish ketma-ketligi umumiy xalqaro amaliyotga asoslangan; muassasaning ichki ko'rsatmasi bilan moslash kerak.
 - 41–61: gripp tiplari, gepatit B virion va markerlari (genotiplar, o'lchamlar, serologik kombinatsiyalar), spesifik immunitet, virusga qarshi immunitet va elektron mikroskopiya umumiy darslik bilimiga tayanadi; antigen testi sezgirligi va HBV genotiplari tarqalishi taxminiy.
 - 53: sarlavhadagi «VGV» manbadagi qisqartma saqlandi (virusli gepatit B).
+- 62–69: hayvon modellari, immunobloting (OIV mezonlari), RNK viruslari, arboviruslar rezervuarlari, SBT va xavfsizlik mavzulari umumiy darslik/xalqaro amaliyotga tayanadi; konkret raqamlar (inkubatsiya, ta'sir vaqtlari) milliy ko'rsatmalar bilan solishtirilmagan.
