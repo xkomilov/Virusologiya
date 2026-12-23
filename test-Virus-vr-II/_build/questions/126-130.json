@@ -1,0 +1,542 @@
+{
+ "126": [
+  {
+   "q": "Immunoxemilyuminissent tahlilda o'lchanadigan signal nima?",
+   "c": "kimyoviy reaksiyada hosil bo'ladigan yorug'lik",
+   "w": [
+    "reaksiyada hosil bo'ladigan rang",
+    "qo'zg'atuvchi nur bilan floresensiya",
+    "kalibrovka egri chizig'i"
+   ],
+   "x": "«Farqi shundaki, o'lchanadigan signal rang emas, balki xemilyuminessensiya, ya'ni kimyoviy reaksiyada hosil bo'ladigan yorug'lik.»"
+  },
+  {
+   "q": "Luminometr signali qaysi birlikda o'lchanadi?",
+   "c": "nisbiy yorug'lik birliklarida",
+   "w": [
+    "indeks birliklarida",
+    "signal/kesish nisbati",
+    "pikogramm/ml darajasida"
+   ],
+   "x": "«Yorug'lik luminometr yordamida nisbiy yorug'lik birliklarida (RLU) o'lchanadi.»"
+  },
+  {
+   "q": "Xemilyuminessensiyada fon signal past bo'lishiga nima sabab?",
+   "c": "qo'zg'atuvchi nur kerak emasligi",
+   "w": [
+    "reaksiya yuzasining kattaligi",
+    "magnit maydonda yuvish",
+    "avtomatik yuvish"
+   ],
+   "x": "«Floresensiyadan farqli, qo'zg'atuvchi nur kerak emas»"
+  },
+  {
+   "q": "Akridinium efirlari qanday belgi turiga kiradi?",
+   "c": "xemilyuminessent molekulalar",
+   "w": [
+    "ferment belgilar",
+    "paramagnit mikrozarrachalar",
+    "luminol hosilalari"
+   ],
+   "x": "«Belgi sifatida bevosita xemilyuminessent molekulalar (akridinium efirlari) yoki ferment belgilar (gorchitsa peroksidazasi, ishqoriy fosfataza) ishlatiladi.»"
+  },
+  {
+   "q": "Zamonaviy tizimlarda qattiq faza sifatida nima ishlatiladi?",
+   "c": "paramagnit mikrozarrachalar",
+   "w": [
+    "plastinkali immunoferment tahlili",
+    "akridinium efirlari",
+    "adamantil-dioksetanlar"
+   ],
+   "x": "«Zamonaviy tizimlarda qattiq faza sifatida paramagnit mikrozarrachalar ishlatiladi.»"
+  },
+  {
+   "q": "Sendvich format qaysi analitlarni aniqlash uchun ishlatiladi?",
+   "c": "p24, HBsAg kabi antigenlarni",
+   "w": [
+    "kichik molekulali analitlarni",
+    "IgM antitelolarini",
+    "gormonlarni"
+   ],
+   "x": "«Sendvich format antigenni (masalan, p24, HBsAg) aniqlash uchun ishlatiladi.»"
+  },
+  {
+   "q": "Raqobatli formatda signal analit miqdoriga qanday bog'liq?",
+   "c": "teskari mutanosib",
+   "w": [
+    "to'g'ri mutanosib",
+    "kesish nuqtasiga mutanosib",
+    "indeksga mutanosib"
+   ],
+   "x": "«Namunadagi analit belgilangan analog bilan antitelo uchun raqobatlashadi. Signal analit miqdoriga teskari mutanosib.»"
+  },
+  {
+   "q": "IgM aniqlashda qaysi format ishlatiladi?",
+   "c": "m-capture formati",
+   "w": [
+    "sendvich format",
+    "bilvosita format",
+    "raqobatli format"
+   ],
+   "x": "«IgM aniqlashda antitelo-ushlash (m-capture) formati ishlatiladi: qattiq fazadagi anti-IgM antitelo namunadagi IgM ni ushlaydi, so'ng belgilangan antigen bilan aniqlanadi.»"
+  },
+  {
+   "q": "Biotin-streptavidin tizimlarida qaysi modda xalaqit beradi?",
+   "c": "biotin yuqori dozalari",
+   "w": [
+    "gorchitsa peroksidazasi",
+    "luminol hosilalari",
+    "ishqoriy fosfataza"
+   ],
+   "x": "«xalaqitlar (biotin yuqori dozalari biotin-streptavidin tizimlarida)»"
+  },
+  {
+   "q": "Xemilyuminessensiya signali qancha tartibli dinamik diapazon beradi?",
+   "c": "4–6 tartib",
+   "w": [
+    "2–3 tartib",
+    "6–8 tartib",
+    "1–2 tartib"
+   ],
+   "x": "«Xemilyuminessensiya signali keng dinamik diapazonni (4–6 tartib) beradi.»"
+  },
+  {
+   "q": "Noto'g'ri musbat natijaga qaysi omil sabab bo'ladi?",
+   "c": "geterofil antitelolar",
+   "w": [
+    "erta infeksiya davri",
+    "yuqori dozali hook effekti",
+    "reagent partiyalari"
+   ],
+   "x": "«Noto'g'ri musbat natija o'zaro reaksiya, revmatoid omil, geterofil antitelolar va autoantitelolar tufayli bo'lishi mumkin.»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Faol immunizatsiyada organizmga nima kiritiladi?",
+   "c": "vaksina yoki anatoksin",
+   "w": [
+    "tayyor antitelolar",
+    "gipermmun zardob",
+    "monoklonal antitelolar"
+   ],
+   "x": "«Faol immunizatsiya vaksina (tirik susaytirilgan, inaktivlangan, subbirlik, konyugat, rekombinant, mRNK, vektorli) yoki anatoksin kiritish orqali amalga oshadi.»"
+  },
+  {
+   "q": "Passiv immunizatsiyada himoya qanday boshlanadi?",
+   "c": "darhol, lekin vaqtinchalik",
+   "w": [
+    "asta-sekin, uzoq muddatli",
+    "kunlar-haftalar talab qiladi",
+    "revaksinatsiyadan keyin"
+   ],
+   "x": "«Himoya darhol boshlanadi, lekin vaqtinchalik. Antitelolar parchalanadi (IgG yarim yemirilish davri taxminan 21 kun)»"
+  },
+  {
+   "q": "Faol immunizatsiyaning asosiy ustunligi nima?",
+   "c": "himoya davomiyligi",
+   "w": [
+    "himoya darhol boshlanishi",
+    "donor antitelolardan foydalanish",
+    "platsenta orqali o'tish"
+   ],
+   "x": "«Faol immunizatsiyaning birinchi va asosiy ustunligi himoya davomiyligi: yillar, ba'zan umr bo'yi (qizamiq, qizilcha, sariq isitma, gepatit B).»"
+  },
+  {
+   "q": "Passiv immunizatsiyada antitelolar yo'qolgach nima bo'ladi?",
+   "c": "himoya tugaydi",
+   "w": [
+    "xotira hujayralar faollashadi",
+    "jamoaviy immunitet hosil bo'ladi",
+    "ikkilamchi javob kuchli"
+   ],
+   "x": "«Passiv immunizatsiya xotira hosil qilmaydi, antitelolar yo'qolgach himoya tugaydi.»"
+  },
+  {
+   "q": "Faol immunizatsiya yuqori qamrovda aholida qanday himoya hosil qiladi?",
+   "c": "jamoaviy immunitet",
+   "w": [
+    "passiv immunitet",
+    "tabiiy passiv immunitet",
+    "sun'iy passiv immunitet"
+   ],
+   "x": "«Faol immunizatsiya yuqori qamrovda jamoaviy immunitet hosil qiladi: sezgir odamlar himoyalanadi, chunki infeksiya tarqalishi pasayadi.»"
+  },
+  {
+   "q": "Qaysi preparatlar qimmat va saqlashda sovuq zanjirni talab qiladi?",
+   "c": "immunoglobulin va monoklonal antitelolar",
+   "w": [
+    "ommaviy qo'llanadigan vaksinalar",
+    "anatoksin kiritish",
+    "revaksinatsiya dozalari"
+   ],
+   "x": "«Immunoglobulin va monoklonal antitelolar qimmat (donor plazma yoki biotexnologiya), cheklangan miqdorda, saqlash va yetkazish murakkab (sovuq zanjir).»"
+  },
+  {
+   "q": "Hayvon zardobida passiv immunizatsiya qaysi kasallik xavfini tug'diradi?",
+   "c": "sarum kasalligi",
+   "w": [
+    "mahalliy reaksiya",
+    "non-responder holati",
+    "immun tanqislik"
+   ],
+   "x": "«Passiv immunizatsiya sarum kasalligi (hayvon zardobida), allergik reaksiyalar, anafilaksiya va kam hollarda donor qon bilan infeksiya yuqish (zamonaviy tozalash bilan juda kam) xavfini tug'diradi.»"
+  },
+  {
+   "q": "Quturishda kontaktdan keyin qaysi preparatlar birga ishlatiladi?",
+   "c": "vaksina va immunoglobulin",
+   "w": [
+    "anatoksin va immunoglobulin",
+    "faqat vaksina",
+    "monoklonal antitelolar va anatoksin"
+   ],
+   "x": "«Quturishda kontaktdan keyin vaksina va immunoglobulin birga, gepatit B ga qarshi chaqaloqlarda (ona HBsAg-musbat) vaksina va immunoglobulin, qoqshol jarohatida anatoksin va immunoglobulin.»"
+  },
+  {
+   "q": "Immunoglobulin olgandan keyin tirik vaksinalar qancha muddatga kechiktiriladi?",
+   "c": "bir necha oy",
+   "w": [
+    "bir necha kun",
+    "bir necha doza",
+    "haftalar-oylar"
+   ],
+   "x": "«Tirik vaksinalar (qizamiq, suvchechak) immunoglobulin olgandan keyin bir necha oy kechiktiriladi.»"
+  },
+  {
+   "q": "Gepatit B ga qarshi emlash samaradorligi qaysi ko'rsatkich bilan baholanadi?",
+   "c": "anti-HBs 10 mIU/ml dan yuqori",
+   "w": [
+    "anti-HBs 0,5 IU/ml dan yuqori",
+    "anti-HBc 10 mIU/ml dan yuqori",
+    "HBsAg 10 mIU/ml dan yuqori"
+   ],
+   "x": "«Faol immunizatsiya samaradorligi antitelolar titri bilan baholanadi: gepatit B uchun anti-HBs (10 mIU/ml dan yuqori), qizamiq, qizilcha IgG, quturish neytrallovchi antitelolari (0,5 IU/ml).»"
+  },
+  {
+   "q": "Onadan platsenta va sut orqali o'tgan himoya qaysi immunitet turiga kiradi?",
+   "c": "tabiiy passiv immunitet",
+   "w": [
+    "tabiiy faol immunitet",
+    "sun'iy faol immunitet",
+    "sun'iy passiv immunitet"
+   ],
+   "x": "«Immunitet tabiiy (infeksiyadan keyin faol, onadan platsenta va sut orqali passiv) va sun'iy (vaksinadan faol, immunoglobulindan passiv) turlariga bo'linadi.»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Odam bokavirusining genomi qanday?",
+   "c": "bir zanjirli chiziqli DNK",
+   "w": [
+    "qobiqli bir zanjirli DNK",
+    "bir zanjirli chiziqli RNK",
+    "bir zanjirli ikosaedral RNK"
+   ],
+   "x": "«Bokavirus qobiqsiz, ikosaedral, diametri taxminan 22–26 nm, bir zanjirli chiziqli DNK (taxminan 5,3 ming nukleotid) saqlaydi.»"
+  },
+  {
+   "q": "Odam bokaviruslarining qaysi turi nafas yo'llari infeksiyasi bilan bog'liq?",
+   "c": "HBoV1",
+   "w": [
+    "HBoV2",
+    "HBoV3",
+    "HBoV4"
+   ],
+   "x": "«Odam bokaviruslarining to'rt turi ajratilgan: HBoV1 (nafas yo'llari infeksiyasi bilan bog'liq), HBoV2, HBoV3 va HBoV4 (asosan ichak infeksiyasi va najasda).»"
+  },
+  {
+   "q": "Bokavirus kapsidi qaysi oqsillardan hosil bo'ladi?",
+   "c": "VP1 va VP2 oqsillaridan",
+   "w": [
+    "NS1 va NP1 oqsillaridan",
+    "NS1 va VP1 oqsillaridan",
+    "NP1 va VP2 oqsillaridan"
+   ],
+   "x": "«Kapsid VP1 va VP2 oqsillaridan hosil bo'ladi. Virus qobiqsiz bo'lgani uchun tashqi muhitda chidamli»"
+  },
+  {
+   "q": "Kattalarda bokavirusga seroprevalentlik qancha?",
+   "c": "90 foizdan yuqori",
+   "w": [
+    "2–20 foizdan yuqori",
+    "5 foizdan yuqori",
+    "22–26 foizdan yuqori"
+   ],
+   "x": "«Bolalarning ko'pchiligi 5 yoshgacha antitelolarga ega bo'ladi, kattalarda seroprevalentlik 90 foizdan yuqori.»"
+  },
+  {
+   "q": "HBoV2–4 uchun qaysi yuqish yo'li muhim bo'lishi mumkin?",
+   "c": "fekal-oral yo'l",
+   "w": [
+    "havo-tomchi yo'li",
+    "platsenta orqali yuqish",
+    "qon orqali yuqish"
+   ],
+   "x": "«Virus nafas yo'llari ajratmalari orqali havo-tomchi yo'li va ifloslangan sirtlar bilan kontaktdan yuqadi. Fekal-oral yo'l HBoV2–4 uchun muhim bo'lishi mumkin.»"
+  },
+  {
+   "q": "Virusning uzoq vaqt ajralishi nimani murakkablashtiradi?",
+   "c": "yuqumlilik muddatini baholashni",
+   "w": [
+    "namunani saqlashni",
+    "gigiena choralarini",
+    "antiviral davo tanloviga"
+   ],
+   "x": "«Virus nafas yo'llarida va najasda uzoq vaqt (haftalar-oylar) ajraladi, bu belgisiz tashuvchilikni va yuqumlilik muddatini baholashni murakkablashtiradi.»"
+  },
+  {
+   "q": "Bokavirus uchun asosiy tashxis usuli qaysi?",
+   "c": "real vaqtli PZR",
+   "w": [
+    "immunoferment tahlili",
+    "virus ajratish",
+    "elektron mikroskopiya"
+   ],
+   "x": "«Asosiy tashxis usuli real vaqtli PZR (NP1 yoki VP1 geni nishon).»"
+  },
+  {
+   "q": "Musbat PZR natijasi nima uchun kasallik sababini isbotlamaydi?",
+   "c": "virus belgisiz ajraladi",
+   "w": [
+    "sezgirligi past",
+    "DNK barqaror emas",
+    "faqat najasda topiladi"
+   ],
+   "x": "«Sezgirlik yuqori, lekin musbat natija sabab bo'lishini isbotlamaydi, chunki virus belgisiz bolalarda va uzoq ajraladi.»"
+  },
+  {
+   "q": "HBoV1 nafas yo'llari kasalligi sababi ekanini qaysi topilma ishonchli qiladi?",
+   "c": "zardobda virus DNK si (viremiya)",
+   "w": [
+    "nafas namunasida past virus yuklamasi",
+    "najasda virus DNK si",
+    "boshqa patogenlar birga topilishi"
+   ],
+   "x": "«HBoV1 ni nafas yo'llari kasalligi sababi deb hisoblash uchun mezonlar: nafas namunasida yuqori virus yuklamasi, boshqa patogenlarning yo'qligi, zardobda virus DNK si (viremiya) yoki IgM/IgG serokonversiyasi.»"
+  },
+  {
+   "q": "Bokavirus infeksiyasida qanday davo qo'llanadi?",
+   "c": "qo'llab-quvvatlovchi davo",
+   "w": [
+    "maxsus antiviral davo",
+    "vaksina bilan emlash",
+    "antibiotiklar bilan davolash"
+   ],
+   "x": "«Bokavirusga maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, bronxodilatatorlar astma yoki xirillash bo'lsa, kerak bo'lsa sun'iy nafas.»"
+  }
+ ],
+ "129": [
+  {
+   "q": "RSV genomi qanday?",
+   "c": "manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "musbat qutbli bir zanjirli RNK",
+    "manfiy qutbli ikki zanjirli RNK",
+    "qobiqli ikki zanjirli RNK"
+   ],
+   "x": "«RSV qobiqli, plevromorf, diametri 100–350 nm, manfiy qutbli bir zanjirli RNK (taxminan 15,2 ming nukleotid) saqlaydi.»"
+  },
+  {
+   "q": "RSV ning qaysi oqsili neytrallovchi antitelolar uchun asosiy nishon?",
+   "c": "F oqsili",
+   "w": [
+    "G oqsili",
+    "M oqsili",
+    "L oqsili"
+   ],
+   "x": "«F oqsili saqlangan va neytrallovchi antitelolar uchun asosiy nishon, G oqsili o'zgaruvchan.»"
+  },
+  {
+   "q": "RSV infeksiyasida inkubatsiya davri qancha?",
+   "c": "4–6 kun",
+   "w": [
+    "1–3 kun",
+    "3–8 kun",
+    "1–2 hafta"
+   ],
+   "x": "«Virus sirtlarda bir necha soat yuqumli. Ko'z va burun shilliq qavatiga tegish yuqishni osonlashtiradi. Inkubatsiya 4–6 kun.»"
+  },
+  {
+   "q": "RSV tashxisi uchun qaysi namuna eng yaxshi hisoblanadi?",
+   "c": "burun-halqum aspirati",
+   "w": [
+    "bronxoalveolyar yuvindi",
+    "balg'am",
+    "pastki yo'l namunalari"
+   ],
+   "x": "«Eng yaxshi namuna burun-halqum aspirati yoki surtmasi, kasallikning dastlabki kunlarida olinadi, chunki virus miqdori yuqori.»"
+  },
+  {
+   "q": "Tezkor antigen testlari RSV antigenini qancha vaqtda aniqlaydi?",
+   "c": "taxminan 15–30 daqiqada",
+   "w": [
+    "taxminan 3–7 kunda",
+    "taxminan 1–2 haftada",
+    "bir necha soatda"
+   ],
+   "x": "«Tezkor antigen testlari (immunoxromatografiya va immunofluoressensiya) burun-halqum namunasida RSV antigenini 15–30 daqiqada aniqlaydi.»"
+  },
+  {
+   "q": "RSV uchun eng sezgir va o'ziga xos usul qaysi?",
+   "c": "real vaqtli RT-PZR",
+   "w": [
+    "tezkor antigen testi",
+    "virus ajratish",
+    "serologiya"
+   ],
+   "x": "«Real vaqtli RT-PZR eng sezgir va o'ziga xos usul, A va B kenja guruhlarini ajratadi.»"
+  },
+  {
+   "q": "Ribavirin qaysi bemorlarda cheklangan qo'llanadi?",
+   "c": "immuniteti susaygan bemorlarda",
+   "w": [
+    "chala tug'ilgan chaqaloqlarda",
+    "65 yoshdan kattalarda",
+    "homilador ayollarda"
+   ],
+   "x": "«Ribavirin immuniteti susaygan bemorlarda cheklangan qo'llanadi, samarasi munozarali.»"
+  },
+  {
+   "q": "Nirsevimab qanday dozada beriladi?",
+   "c": "bir mavsumga bitta doza",
+   "w": [
+    "oylik bitta inyeksiya",
+    "bir mavsumga ikki doza",
+    "oylik ikki inyeksiya"
+   ],
+   "x": "«Palivizumab (xavf ostidagi chaqaloqlar uchun oylik inyeksiya) va uzoq ta'sirli nirsevimab (bir mavsumga bitta doza) RSV ga qarshi passiv himoya beradi.»"
+  },
+  {
+   "q": "Homilador ayollarni RSV ga qarshi emlash chaqaloqlarga qanday himoya beradi?",
+   "c": "tug'ilganda passiv himoya",
+   "w": [
+    "bir mavsumga passiv himoya",
+    "oylik passiv himoya",
+    "umr bo'yi passiv himoya"
+   ],
+   "x": "«RSV ga qarshi vaksinalar 60 yosh va undan kattalar uchun (rekombinant F oqsili asosidagi, mRNK) hamda homilador ayollar uchun (RSVpreF), ular chaqaloqlarni tug'ilganda passiv himoyalaydi, tasdiqlangan.»"
+  },
+  {
+   "q": "Bolalikda og'ir RSV keyinchalik qaysi xavf bilan bog'liq?",
+   "c": "takroriy xirillash va astma xavfi",
+   "w": [
+    "o'rta otit xavfi",
+    "nafas yetishmovchiligi xavfi",
+    "tug'ma yurak nuqsoni xavfi"
+   ],
+   "x": "«Bolalikda og'ir RSV keyinchalik takroriy xirillash va astma xavfi bilan bog'liq.»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Suvchechak qo'zg'atuvchisi qaysi virus?",
+   "c": "Varicella-zoster virusi",
+   "w": [
+    "gerpes simpleks virusi",
+    "maymun chechagi virusi",
+    "Koksaki virusi"
+   ],
+   "x": "«Suvchechak, ya'ni varitsella, o'tkir yuqumli kasallik bo'lib, qo'zg'atuvchisi Varicella-zoster virusi (VZV), gerpesviruslar oilasi.»"
+  },
+  {
+   "q": "Latent virus qayta faollashganda qaysi kasallikni chaqiradi?",
+   "c": "belbog'li temiratki (zoster)",
+   "w": [
+    "tug'ma varitsella sindromi",
+    "Reye sindromi",
+    "miyacha ataksiyasi"
+   ],
+   "x": "«Virus latent holda qoladi va keyinchalik belbog'li temiratki, ya'ni zoster, sifatida qayta faollashadi.»"
+  },
+  {
+   "q": "Suvchechak qaysi yo'llar bilan yuqadi?",
+   "c": "havo-tomchi va kontakt yo'li",
+   "w": [
+    "hasharot chaqishi yo'li",
+    "platsenta yo'li",
+    "zardob yo'li"
+   ],
+   "x": "«Suvchechak havo-tomchi yo'li bilan, ya'ni yo'tal va aksirishda, hamda pufakchalar suyuqligi bilan bevosita kontakt orqali yuqadi.»"
+  },
+  {
+   "q": "Suvchechak bemori qachongacha yuqumli hisoblanadi?",
+   "c": "qo'tirlar quriguncha",
+   "w": [
+    "toshma paydo bo'lguncha",
+    "pufakchalar paydo bo'lguncha",
+    "qo'tirlar paydo bo'lguncha"
+   ],
+   "x": "«Bemor toshma paydo bo'lishidan 1–2 kun oldin va qo'tirlar quriguncha, odatda 5–7 kun, yuqumli.»"
+  },
+  {
+   "q": "Suvchechak inkubatsiya davri qancha?",
+   "c": "10–21 kun",
+   "w": [
+    "7–10 kun",
+    "5–7 kun",
+    "3–5 kun"
+   ],
+   "x": "«Inkubatsiya 10–21 kun. Bolalarda isitma kam yoki yo'q, toshma dastlabki belgi.»"
+  },
+  {
+   "q": "Maymun chechagida toshma elementlarining xususiyati qanday?",
+   "c": "elementlar bir xil bosqichda",
+   "w": [
+    "elementlar turli bosqichda",
+    "elementlar dog'li-papulali",
+    "elementlar bosh terisida"
+   ],
+   "x": "«Maymun chechagi bilan farq: u elementlar bir xil bosqichda, kaft va oyoq tagida, limfa tugunlari kattalashgan.»"
+  },
+  {
+   "q": "Suvchechakda eng sezgir laborator usul qaysi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "Tsank usuli",
+    "immunofluoressensiya",
+    "hujayra kulturasida ajratish"
+   ],
+   "x": "«Eng sezgir usul pufakcha suyuqligi yoki qo'tir qirindisida polimeraza zanjir reaksiyasi (VZV DNK).»"
+  },
+  {
+   "q": "Immunofluoressensiya pufakcha tubidan olingan hujayralarda nimani topadi?",
+   "c": "virus antigenini",
+   "w": [
+    "VZV DNK si",
+    "IgG ko'tarilishi",
+    "gigant hujayralar"
+   ],
+   "x": "«Immunofluoressensiya pufakcha tubidan olingan hujayralarda virus antigenini topadi.»"
+  },
+  {
+   "q": "Suvchechakka qarshi vaksina qaysi yoshdan beriladi?",
+   "c": "12 oylikdan",
+   "w": [
+    "6 oylikdan",
+    "2 yoshdan",
+    "60 yoshdan"
+   ],
+   "x": "«Suvchechakka qarshi tirik susaytirilgan vaksina (Oka shtammi) 12 oylikdan beriladi, odatda ikki doza.»"
+  },
+  {
+   "q": "Xavf ostidagi odamlar kontaktdan keyin immunoglobulinni qancha muddat ichida oladi?",
+   "c": "10 kun ichida",
+   "w": [
+    "3–5 kun ichida",
+    "21 kun ichida",
+    "28 kun ichida"
+   ],
+   "x": "«Sezgir, xavf ostidagi odamlar (homiladorlar, immuniteti susaygan, chaqaloqlar) bemor bilan kontaktdan keyin 10 kun ichida varitsella-zoster immunoglobulinini oladi.»"
+  },
+  {
+   "q": "Homiladorlikning birinchi yarmida suvchechak qaysi sindromni chaqirishi mumkin?",
+   "c": "tug'ma varitsella sindromi",
+   "w": [
+    "Reye sindromi",
+    "suvchechak pnevmoniyasi",
+    "miyacha ataksiyasi"
+   ],
+   "x": "«Homiladorlikning birinchi yarmida suvchechak tug'ma varitsella sindromini, ya'ni teri chandiqlari, ko'z va miya nuqsonlari, oyoq-qo'l rivojlanmasligi, keltirib chiqarishi mumkin (xavf taxminan 1–2 foiz).»"
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "021": [
+  {
+   "q": "Zardob qondan qancha vaqt ichida ajratiladi?",
+   "c": "2–4 soat ichida",
+   "w": [
+    "24–72 soat ichida",
+    "24 soat ichida",
+    "2–3 hafta ichida"
+   ],
+   "x": "«Namuna olingandan keyin tahlilgacha o'tgan vaqt qisqa bo'lishi kerak. Zardob qondan 2–4 soat ichida ajratiladi.»"
+  },
+  {
+   "q": "Namuna 24–72 soat saqlansa, qaysi harorat talab qilinadi?",
+   "c": "qisqa muddatda 2–8 °C",
+   "w": [
+    "uzoq muddatda minus 20 °C",
+    "uzoq muddatda minus 70 °C",
+    "qisqa muddatda minus 20 °C"
+   ],
+   "x": "«Qisqa muddatda (24–72 soat) 2–8 °C da, uzoq muddatda minus 20 yoki minus 70 °C da saqlanadi.»"
+  },
+  {
+   "q": "Surtmalar qaysi muhitga solinadi?",
+   "c": "transport muhiti (VTM)",
+   "w": [
+    "antikoagulyantli probirka",
+    "zardob ajratuvchi probirka",
+    "sizmaydigan steril idish"
+   ],
+   "x": "«Surtmalar virusni saqlovchi transport muhitiga (VTM) solinadi.»"
+  },
+  {
+   "q": "Tomoq va burundan surtma qanday tayoqcha bilan olinadi?",
+   "c": "sintetik uchli tayoqcha",
+   "w": [
+    "paxtali yog'och tayoqcha",
+    "steril yutuvchi tayoqcha",
+    "sizmaydigan uchli tayoqcha"
+   ],
+   "x": "«Surtma sintetik uchli tayoqcha bilan, tomoq va burundan olinadi, paxtali (yog'och) tayoqcha PZRni to'sishi mumkin.»"
+  },
+  {
+   "q": "Uch qatlamli qadoqning eng tashqi qatlami nima?",
+   "c": "tashqi qattiq quti",
+   "w": [
+    "birlamchi sizmaydigan idish",
+    "ikkilamchi yutuvchi idish",
+    "biologik xavf belgisi"
+   ],
+   "x": "«Yuqumli material uch qatlamli tizimda tashiladi: birlamchi sizmaydigan idish, yutuvchi material bilan ikkilamchi idish va tashqi qattiq quti.»"
+  },
+  {
+   "q": "Ebola gumon qilinganda namuna qayerga yuboriladi?",
+   "c": "maxsus laboratoriyaga",
+   "w": [
+    "mahalliy laboratoriyaga",
+    "tegishli bo'limga",
+    "yuboruvchiga"
+   ],
+   "x": "«Qrim-Kongo isitmasi, Ebola, Marburg, chechak kabi xavfli viruslarga shubha bo'lganda namuna maxsus himoyada olinadi va maxsus laboratoriyaga yuboriladi.»"
+  },
+  {
+   "q": "Qaysi namuna nomuvofiq hisoblanadi?",
+   "c": "etiketsiz namuna",
+   "w": [
+    "muzda tashilgan namuna",
+    "transport muhitidagi surtma",
+    "uch qatlamli qadoqdagi namuna"
+   ],
+   "x": "«Sizgan, etiketsiz, yetarli bo'lmagan hajmli, gemolizlangan, noto'g'ri haroratda yetkazilgan yoki muddati o'tgan namunalar nomuvofiq hisoblanadi.»"
+  },
+  {
+   "q": "Laboratoriyada qabul qilingan qadoq qayerda ochiladi?",
+   "c": "biologik xavfsizlik shkafida",
+   "w": [
+    "tashqi qattiq qutida",
+    "ikkilamchi yutuvchi idishda",
+    "qabul qilish jurnalida"
+   ],
+   "x": "«Laboratoriyada qabul qiluvchi qadoq butunligini, haroratni, etiket va yo'llanma mosligini tekshiradi. Qadoq biologik xavfsizlik shkafida ochiladi.»"
+  },
+  {
+   "q": "Najas uchun namuna miqdori qancha bo'ladi?",
+   "c": "najas 5–10 g",
+   "w": [
+    "zardob 2–5 ml",
+    "surtma 1–3 ml",
+    "qon 5–10 ml"
+   ],
+   "x": "«zardob uchun odatda 2–5 ml (qon 5–10 ml), surtma uchun transport muhitining 1–3 ml, najas uchun 5–10 g.»"
+  },
+  {
+   "q": "Namuna kasallikning qaysi kunlarida olinadi?",
+   "c": "birinchi kunlarida",
+   "w": [
+    "o'tkir davr",
+    "2–3 hafta keyin",
+    "olingandan keyin"
+   ],
+   "x": "«Virus ko'payishi erta bosqichda eng ko'p, shu sababli namuna kasallikning birinchi kunlarida olinadi.»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Baltimor tasnifida IV sinf qaysi viruslarni o'z ichiga oladi?",
+   "c": "musbat qutbli bir zanjirli RNK",
+   "w": [
+    "manfiy qutbli bir zanjirli RNK",
+    "ikki zanjirli RNK",
+    "teskari transkripsiyali RNK"
+   ],
+   "x": "«III – ikki zanjirli RNK, IV – musbat qutbli bir zanjirli RNK, V – manfiy qutbli bir zanjirli RNK»"
+  },
+  {
+   "q": "Baltimor tasnifi viruslarni qaysi belgiga qarab ajratadi?",
+   "c": "mRNK hosil qilish usuliga",
+   "w": [
+    "kapsid simmetriyasiga",
+    "xo'jayin diapazoniga",
+    "qobiq mavjudligiga"
+   ],
+   "x": "«Baltimor tasnifi viruslarni mRNK hosil qilish usuliga qarab ettita sinfga ajratadi»"
+  },
+  {
+   "q": "Riboviria sohasi qaysi viruslarni birlashtiradi?",
+   "c": "RNK viruslarini",
+   "w": [
+    "DNK viruslarini",
+    "retroviruslarni",
+    "bakteriofaglarni"
+   ],
+   "x": "«Yuqori darajali birlashmalar ilgari bo'lmagan: ular ba'zi saqlangan oqsillarning, masalan RNK-bog'liq RNK polimeraza va kapsid buklanishining, umumiy kelib chiqishiga asoslanadi. Masalan Riboviria sohasi RNK viruslarini birlashtiradi.»"
+  },
+  {
+   "q": "Hozirgi vaqtda tasnifdagi eng muhim mezon nima?",
+   "c": "genom ketma-ketligi",
+   "w": [
+    "virion shakli",
+    "kapsid simmetriyasi",
+    "xo'jayin diapazoni"
+   ],
+   "x": "«Hozirgi vaqtda genom ketma-ketligi eng muhim mezon, chunki u evolyutsion qarindoshlikni ko'rsatadi.»"
+  },
+  {
+   "q": "Poksviruslar va bakteriofaglar qaysi kapsid shakliga ega?",
+   "c": "murakkab shaklga",
+   "w": [
+    "ikosaedral shaklga",
+    "spiral shaklga",
+    "qobiqsiz shaklga"
+   ],
+   "x": "«Ikosaedral kapsid 20 uchburchak yoqli, spiral kapsid nukleokapsidning o'ralgan tuzilmasi. Poksviruslar va bakteriofaglar murakkab shaklga ega.»"
+  },
+  {
+   "q": "Qobiqsiz viruslar qaysi yo'l bilan yuqadi?",
+   "c": "ichak yo'li",
+   "w": [
+    "havo-tomchi yo'li",
+    "jinsiy yo'llar",
+    "transmissiv yo'llar"
+   ],
+   "x": "«qobiqsiz viruslar (pikorna, adeno, noro) chidamli va ichak yo'li bilan yuqadi»"
+  },
+  {
+   "q": "Viroidlar qanday tuzilishga ega?",
+   "c": "kapsidsiz halqasimon RNK",
+   "w": [
+    "qobiqli ikki zanjirli DNK",
+    "nuklein kislotasiz oqsil",
+    "kapsidli bir zanjirli DNK"
+   ],
+   "x": "«Viroidlar kapsidsiz, halqasimon kichik RNK bo'lib, o'simliklarda kasallik chaqiradi.»"
+  },
+  {
+   "q": "Prionlar nimadan iborat?",
+   "c": "nuklein kislotasiz yuqumli oqsillar",
+   "w": [
+    "kapsidsiz halqasimon kichik RNK",
+    "yordamchi virusga muhtoj RNK",
+    "teskari transkripsiyali DNK"
+   ],
+   "x": "«Prionlar nuklein kislotasiz yuqumli oqsillar bo'lib, viruslar tasnifiga kirmaydi, lekin sekin infeksiyalarda ko'riladi.»"
+  },
+  {
+   "q": "Gepatit D virusi qaysi virus qobig'iga muhtoj?",
+   "c": "gepatit B qobig'iga",
+   "w": [
+    "gripp virusi qobig'iga",
+    "gerpes virusi qobig'iga",
+    "adenovirus qobig'iga"
+   ],
+   "x": "«Hepatit D virusi virusoid kabi gepatit B qobig'iga muhtoj.»"
+  },
+  {
+   "q": "SARS-CoV-2 qaysi atamaga mos keladi?",
+   "c": "virus nomi",
+   "w": [
+    "kasallik nomi",
+    "shtamm nomi",
+    "serotip nomi"
+   ],
+   "x": "«Virus nomi va kasallik nomi farq qiladi: SARS-CoV-2 virus, COVID-19 kasallik.»"
+  },
+  {
+   "q": "Joy va shaxs nomlari qanday maqsadda ishlatilmaydi?",
+   "c": "stigmani oldini olish",
+   "w": [
+    "evolyutsion qarindoshlikni ko'rsatish",
+    "xalqaro axborot almashinuvini yengillashtirish",
+    "genom ketma-ketligini aniqlash"
+   ],
+   "x": "«Hozir joy va shaxs nomlari ishlatilmaydi, stigmani oldini olish uchun.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Eng ko'p xato tahlilning qaysi bosqichida yuz beradi?",
+   "c": "preanalitik bosqichda",
+   "w": [
+    "analitik bosqichda",
+    "postanalitik bosqichda",
+    "inkubatsiya bosqichida"
+   ],
+   "x": "«Xatolar tahlilning uch bosqichiga bo'linadi: namuna olish va tayyorlash (preanalitik), tahlilning o'zi (analitik) va natijani rasmiylashtirish (postanalitik). Eng ko'p xato preanalitik bosqichda.»"
+  },
+  {
+   "q": "Tizimli xato natijaga qanday ta'sir qiladi?",
+   "c": "bir yo'nalishda doimiy siljish",
+   "w": [
+    "natijani o'zgaruvchan qiladi",
+    "signalni kamaytiradi va fonni oshiradi",
+    "natijani boshqa bemorga bog'laydi"
+   ],
+   "x": "«Tizimli xato bir yo'nalishda doimiy siljish beradi (masalan, noto'g'ri kalibrovka), tasodifiy xato natijani o'zgaruvchan qiladi.»"
+  },
+  {
+   "q": "Revmatoid omil va heterofil antitelolar qanday natija berishi mumkin?",
+   "c": "noto'g'ri musbat natija",
+   "w": [
+    "noto'g'ri manfiy natija",
+    "yaroqsiz natija",
+    "kechikkan natija"
+   ],
+   "x": "«Revmatoid omil va heterofil antitelolar noto'g'ri musbat natija berishi mumkin.»"
+  },
+  {
+   "q": "Yetarli yuvilmagan chuqurchalarda nima qoladi?",
+   "c": "bog'lanmagan konyugat",
+   "w": [
+    "yuvish eritmasi qoldig'i",
+    "musbat nazorat namunasi",
+    "yuvgich nasadkasi qoldig'i"
+   ],
+   "x": "«Yetarli yuvilmagan chuqurchalarda bog'lanmagan konyugat qoladi va fon yuqori bo'ladi, bu noto'g'ri musbatga olib keladi.»"
+  },
+  {
+   "q": "Plastinkani yopmaslik qaysi jarayonga sabab bo'ladi?",
+   "c": "bug'lanish",
+   "w": [
+    "havo pufagi",
+    "chetdagi chuqurchalar effekti",
+    "konyugat qoldig'i"
+   ],
+   "x": "«Harorat yoki vaqtning noto'g'ri tanlanishi, plastinkani yopmaslik (bug'lanish), termostatda bir tekis isitilmaslik (chetdagi chuqurchalar effekti) signalni o'zgartiradi.»"
+  },
+  {
+   "q": "Har namuna uchun yangi uch ishlatilmasa nima yuz beradi?",
+   "c": "kross-kontaminatsiya",
+   "w": [
+    "substrat buzilishi",
+    "kalibrovka siljishi",
+    "signalning kamayishi"
+   ],
+   "x": "«Har namuna uchun yangi uch ishlatiladi, aks holda kross-kontaminatsiya yuz beradi.»"
+  },
+  {
+   "q": "Plastinkada nazorat o'tmasa, namuna natijalari qanday hisoblanadi?",
+   "c": "yaroqsiz hisoblanadi",
+   "w": [
+    "noaniq hisoblanadi",
+    "qaytadan tekshiriladi",
+    "musbat hisoblanadi"
+   ],
+   "x": "«Plastinkada nazorat o'tmasa, barcha namuna natijalari yaroqsiz hisoblanadi.»"
+  },
+  {
+   "q": "Qaysi xato postanalitik bosqichga kiradi?",
+   "c": "noto'g'ri bemorga yozish",
+   "w": [
+    "uchning noto'g'ri almashtirilishi",
+    "lampa eskirishi",
+    "yuvgich nasadkalarining tiqilishi"
+   ],
+   "x": "«Natijani noto'g'ri o'qish, noto'g'ri bemorga yozish, noaniq natijani e'tiborsiz qoldirish, o'tish vaqtidagi xato, aloqa va hisobot xatolari postanalitik bosqichga kiradi.»"
+  },
+  {
+   "q": "Noto'g'ri manfiy natija nimaga olib keladi?",
+   "c": "kasallikni o'tkazib yuborishga",
+   "w": [
+    "keraksiz davo va izolyatsiyaga",
+    "ortiqcha qo'rquv va izolyatsiyaga",
+    "ortiqcha qo'rquv va keraksiz davo"
+   ],
+   "x": "«Noto'g'ri musbat natija bemorda ortiqcha qo'rquv, keraksiz davo va izolyatsiyaga, noto'g'ri manfiy natija esa kasallikni o'tkazib yuborish va infeksiyaning tarqalishiga olib keladi.»"
+  },
+  {
+   "q": "Xato gumon qilinganda tahlil bilan nima qilinadi?",
+   "c": "tahlil takrorlanadi",
+   "w": [
+    "natija shifokorga yuboriladi",
+    "nazorat namunalari qo'yilmaydi",
+    "kalibrator qaytadan tayyorlanadi"
+   ],
+   "x": "«kutilmagan ko'p musbat natija, klinik ma'lumotga mos kelmaslik. Bunday hollarda tahlil takrorlanadi.»"
+  },
+  {
+   "q": "Ko'p takrorlanadigan xato nimani bildiradi?",
+   "c": "tizimli muammoni",
+   "w": [
+    "tasodifiy xatoni",
+    "reagent muddatini",
+    "xodim charchog'ini"
+   ],
+   "x": "«Ko'p takrorlanadigan xato tizimli muammoni bildiradi va uni bartaraf etish ustuvor bo'ladi.»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Qaysi zonada biologik xavfsizlik shkafi (II sinf) bo'ladi?",
+   "c": "nuklein kislota ajratish zonasi",
+   "w": [
+    "reagent aralashmasini tayyorlash zonasi",
+    "amplifikatsiya zonasi",
+    "natijani tahlil qilish zonasi"
+   ],
+   "x": "«Bu zonada biologik xavfsizlik shkafi (II sinf), markazdan qochirgich, vorteks, termoblok (inkubator), mikropipetkalar, muzlatgich (2–8 °C va minus 20 °C), nuklein kislota ajratish uchun avtomatik stansiya yoki magnit stend bo'ladi.»"
+  },
+  {
+   "q": "Reagent tayyorlash zonasiga nimalar kiritilmaydi?",
+   "c": "namunalar va amplikonlar",
+   "w": [
+    "mini markazdan qochirgich",
+    "alohida mikropipetkalar",
+    "UV lampa"
+   ],
+   "x": "«Toza zonada PZR boksi (laminar yoki yopiq boks, UV lampa bilan), alohida mikropipetkalar, mini markazdan qochirgich, vorteks, muzlatgich (minus 20 °C) mavjud. Bu yerga namunalar va amplikonlar kiritilmaydi.»"
+  },
+  {
+   "q": "Real vaqtli termosikler nimani o'lchaydi?",
+   "c": "fluoressensiyani",
+   "w": [
+    "elektroforez natijasini",
+    "kalibrovka sanasini",
+    "aerozol ifloslanishini"
+   ],
+   "x": "«Real vaqtli termosikler fluoressensiyani o'lchaydi va miqdoriy natija beradi.»"
+  },
+  {
+   "q": "Filtrli uchlar nimaning oldini oladi?",
+   "c": "aerozol ifloslanishining",
+   "w": [
+    "pipetka kalibrovkasining",
+    "reagent muzlatilishining",
+    "namuna lizisining"
+   ],
+   "x": "«Pipetkalar yillik kalibrovkadan o'tadi. Filtrli uchlar aerozol ifloslanishining oldini oladi.»"
+  },
+  {
+   "q": "Termoblok qaysi jarayon uchun xizmat qiladi?",
+   "c": "qizdirish va lizis",
+   "w": [
+    "namunalarni cho'ktirish",
+    "tomchilarni tushirish",
+    "aralashtirish"
+   ],
+   "x": "«Markazdan qochirgich namunalarni cho'ktirish va tomchilarni tushirish uchun, vorteks aralashtirish uchun, termoblok qizdirish va lizis uchun.»"
+  },
+  {
+   "q": "Zaxira quvvat (UPS) qaysi uskunalar uchun foydali?",
+   "c": "muzlatgich va termosikler",
+   "w": [
+    "pipetka va vorteks",
+    "shkaf va transilluminator",
+    "tarozi va pH-metr"
+   ],
+   "x": "«Zaxira quvvat (UPS) muzlatgich va termosikler uchun foydali.»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkafi qanchalik tez-tez sertifikatlanadi?",
+   "c": "yiliga bir marta",
+   "w": [
+    "yiliga kamida ikki marta",
+    "har kuni",
+    "har ishdan keyin"
+   ],
+   "x": "«Uskunalar muntazam texnik xizmatdan va kalibrovkadan o'tadi: termosikler, pipetkalar, markazdan qochirgich, shkaf (yiliga bir marta sertifikatlash), muzlatgich harorati.»"
+  },
+  {
+   "q": "Nuqsonli partiya bilan qanday ish tutiladi?",
+   "c": "qaytariladi",
+   "w": [
+    "yo'q qilinadi",
+    "ajratiladi",
+    "dezinfeksiya qilinadi"
+   ],
+   "x": "«Nuqsonli partiya qaytariladi va qayd etiladi.»"
+  },
+  {
+   "q": "Chiqindi qaysi usulda zararsizlantiriladi?",
+   "c": "avtoklavlanadi",
+   "w": [
+    "yo'q qilinadi",
+    "alikvotlarga bo'linadi",
+    "kalibrovkadan o'tadi"
+   ],
+   "x": "«Yuqumli namunalar shkafda ishlanadi. Chiqindi avtoklavlanadi yoki dezinfeksiya qilinadi.»"
+  },
+  {
+   "q": "Elektroforez uskunasi va gel hujjatlash tizimi qayerda joylashadi?",
+   "c": "alohida xonada",
+   "w": [
+    "toza zonada",
+    "namuna ajratish zonasida",
+    "reagent tayyorlash zonasida"
+   ],
+   "x": "«Elektroforez uskunasi (oddiy PZR uchun) va gel hujjatlash tizimi alohida xonada.»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Arboviruslar qaysi organizmlar orqali yuqadi?",
+   "c": "bo'g'imoyoqlilar",
+   "w": [
+    "kemiruvchilar",
+    "qushlar",
+    "cho'chqalar"
+   ],
+   "x": "«Arboviruslar bo'g'imoyoqlilar, ya'ni chivin, kana va mayda pashshalar orqali yuqadigan viruslarning ekologik guruhidir.»"
+  },
+  {
+   "q": "Kana ensefalitining tashuvchisi qaysi?",
+   "c": "Ixodes kanalari",
+   "w": [
+    "Hyalomma kanalari",
+    "Aedes chivinlari",
+    "Culex chivinlari"
+   ],
+   "x": "«Kasallik bahor-yoz oylarida ko'p uchraydi, tashuvchi Ixodes kanalari.»"
+  },
+  {
+   "q": "Kana ensefalitida asosiy profilaktika nima?",
+   "c": "inaktivatsiyalangan vaksina",
+   "w": [
+    "tirik attenuatsiyalangan vaksina",
+    "etiotrop davo",
+    "akaritsid ishlov"
+   ],
+   "x": "«Asosiy profilaktika inaktivatsiyalangan vaksina va kanadan himoya choralaridir.»"
+  },
+  {
+   "q": "Sariq isitmada qaysi a'zo zararlanadi?",
+   "c": "jigar zararlanishi",
+   "w": [
+    "asab tizimi zararlanishi",
+    "limfa tugunlari zararlanishi",
+    "kapillyarlar zararlanishi"
+   ],
+   "x": "«Sariq isitma jigar zararlanishi, sariqlik va qon ketish bilan og'ir kechadi.»"
+  },
+  {
+   "q": "Denge qayta zararlanganda qaysi xavf oshadi?",
+   "c": "og'ir gemorragik shakl",
+   "w": [
+    "belgisiz shakl",
+    "yengil isitma shakli",
+    "meningial shakl"
+   ],
+   "x": "«Virusning to'rt serovari mavjud, qayta zararlanishda og'ir gemorragik shakl xavfi oshadi.»"
+  },
+  {
+   "q": "Yapon ensefalitida zahira vazifasini kimlar bajaradi?",
+   "c": "cho'chqalar va qushlar",
+   "w": [
+    "qushlar va kemiruvchilar",
+    "yirik hayvonlar va odam",
+    "kemiruvchilar va chivinlar"
+   ],
+   "x": "«Yapon ensefaliti Osiyoda tarqalgan, cho'chqalar va qushlar zahira, tashuvchi Culex chivinlari.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida zahira vazifasini kimlar bajaradi?",
+   "c": "mol va mayda mollar",
+   "w": [
+    "yirik hayvonlar",
+    "kemiruvchilar",
+    "qushlar"
+   ],
+   "x": "«Hyalomma kanalari tashuvchi, mol va mayda mollar zahira.»"
+  },
+  {
+   "q": "Erta davrda virus RNKsi qaysi usulda aniqlanadi?",
+   "c": "teskari transkripsiya zanjir reaksiyasi",
+   "w": [
+    "IgM va IgG antitelolarini aniqlash",
+    "orqa miya suyuqligini tekshirish",
+    "juft zardoblarda titr o'sishi"
+   ],
+   "x": "«Erta davrda qon va zardobda virus RNKsi teskari transkripsiya polimeraza zanjir reaksiyasi bilan aniqlanadi.»"
+  },
+  {
+   "q": "Antigen kesishuvi sababli qaysi reaksiya zarur?",
+   "c": "neytrallash reaksiyasi",
+   "w": [
+    "immunoferment tahlili",
+    "hujayra kulturasi",
+    "chivinda ajratish"
+   ],
+   "x": "«Arboviruslar orasida antigen kesishuvi bor, shu sababli neytrallash reaksiyasi yoki molekulyar tasdiqlash zarur.»"
+  },
+  {
+   "q": "Zika homiladorlikda nima bilan bog'liq?",
+   "c": "tug'ma nuqsonlar",
+   "w": [
+    "qon ketish",
+    "meningoensefalit",
+    "toshmali isitma"
+   ],
+   "x": "«Ular klinik jihatdan denge bilan o'xshash bo'lgani uchun differensial tashxis muhim. Zika homiladorlikda tug'ma nuqsonlar bilan bog'liq»"
+  },
+  {
+   "q": "Kanalarda virus qanday yo'l bilan saqlanadi?",
+   "c": "transfaza va transovarial yo'l",
+   "w": [
+    "xom sut yoki kontakt",
+    "tashuvchi qon so'rganda",
+    "so'lak bezlariga o'tkazish"
+   ],
+   "x": "«Kanalarda virus transfaza va transovarial yo'l bilan saqlanadi»"
+  }
+ ]
+}

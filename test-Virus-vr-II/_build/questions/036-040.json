@@ -1,0 +1,562 @@
+{
+ "036": [
+  {
+   "q": "Poliovirus genomi qanday tuzilgan?",
+   "c": "Bitta musbat bir zanjirli RNK",
+   "w": [
+    "Bitta manfiy bir zanjirli RNK",
+    "Bitta musbat ikki zanjirli RNK",
+    "Halqasimon bir zanjirli RNK"
+   ],
+   "x": "«Virion qobiqsiz, ikosaedral, diametri taxminan 27 nm, genomi bitta musbat bir zanjirli RNK»"
+  },
+  {
+   "q": "Qaysi serotip epidemiyalarda ko'p uchraydi?",
+   "c": "Birinchi serotip",
+   "w": [
+    "Uchinchi serotip",
+    "Turga xos serotip",
+    "Epidemik serotip"
+   ],
+   "x": "«Uch serotipi mavjud: 1, 2 va 3. Birinchi serotip epidemiyalarda ko'p uchraydi»"
+  },
+  {
+   "q": "Poliovirusni qaysi vositalar faolsizlantiradi?",
+   "c": "Formalin va xlorli dezinfektantlar",
+   "w": [
+    "Efir, kislota va ichak yo'li",
+    "Suv va oziq-ovqat muhiti",
+    "Antizardob va sovuq zanjir"
+   ],
+   "x": "«formalin va xlorli dezinfektantlar uni faolsizlantiradi»"
+  },
+  {
+   "q": "Virus asosan qanday yo'l bilan yuqadi?",
+   "c": "Fekal-oral yo'l orqali",
+   "w": [
+    "Havo-tomchi yo'li orqali",
+    "Qon orqali yo'l",
+    "Aloqada bo'lganlar orqali"
+   ],
+   "x": "«Virus asosan fekal-oral yo'l bilan, kamroq havo-tomchi orqali yuqadi va ichakda ko'payib, axlat bilan ajraladi»"
+  },
+  {
+   "q": "Paralitik shakl qancha holatda rivojlanadi?",
+   "c": "Taxminan bir foiz",
+   "w": [
+    "Taxminan ikki foiz",
+    "Taxminan to'rt foiz",
+    "Taxminan besh foiz"
+   ],
+   "x": "«Paralitik shakl taxminan bir foiz holatda rivojlanadi, kasallikning uchinchi-beshinchi kunlarida falaj paydo bo'ladi»"
+  },
+  {
+   "q": "Bulbar shakl qanday belgi bilan kechadi?",
+   "c": "Nafas va yutish buzilishi",
+   "w": [
+    "Asimmetrik oyoq falaji",
+    "Yuz nervi falaji",
+    "Meningit belgilari"
+   ],
+   "x": "«Spinal shakl asimmetrik oyoq falaji bilan, bulbar shakl nafas va yutish buzilishi bilan, pontin shakl yuz nervi falaji bilan kechadi»"
+  },
+  {
+   "q": "Axlat namunalari falaj boshlangandan keyin qancha muddat ichida olinadi?",
+   "c": "14 kun ichida",
+   "w": [
+    "24 soat ichida",
+    "2–3 hafta ichida",
+    "Besh kun ichida"
+   ],
+   "x": "«ular o'tkir falaj boshlangandan keyin 14 kun ichida, bir-biridan kamida 24 soat farq bilan olinadi»"
+  },
+  {
+   "q": "Virusni ajratish natijasi qancha vaqtda olinadi?",
+   "c": "Bir necha kunda",
+   "w": [
+    "2–3 haftadan keyin",
+    "Kasallik boshida",
+    "Falaj boshlangach"
+   ],
+   "x": "«Virusni ajratish eng sezgir va asosiy usul bo'lib, maxsus polio laboratoriyalarida o'tkaziladi. Natija bir necha kunda olinadi»"
+  },
+  {
+   "q": "Ajratilgan virus serotipi qaysi reaksiya bilan aniqlanadi?",
+   "c": "Neytrallash reaksiyasi",
+   "w": [
+    "Rangli sinama reaksiyasi",
+    "Polimeraza zanjir reaksiyasi",
+    "Teskari transkripsiya reaksiyasi"
+   ],
+   "x": "«Ajratilgan virus neytrallash reaksiyasi bilan serotipi bo'yicha aniqlanadi»"
+  },
+  {
+   "q": "Zardobda antitelo titri qancha oshsa, yaqin infeksiya ko'rsatadi?",
+   "c": "Kamida to'rt marta",
+   "w": [
+    "Kamida ikki marta",
+    "Kamida uch marta",
+    "Kamida besh marta"
+   ],
+   "x": "«Titr kamida to'rt marta oshishi yaqin infeksiyani ko'rsatadi»"
+  },
+  {
+   "q": "Tirik og'iz vaksinasi virus aylanishini qanday to'xtatadi?",
+   "c": "Ichakda immunitet hosil qiladi",
+   "w": [
+    "Zardobda antitelo hosil qiladi",
+    "Halqum limfa to'qimasini himoyalaydi",
+    "Vaksina bilan bog'liq falajni yo'qotadi"
+   ],
+   "x": "«Tirik vaksina ichakda immunitet hosil qilib, aylanishni to'xtatadi, inaktivatsiyalangani vaksina bilan bog'liq falaj xavfini yo'qotadi»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Guruh raqami kichik bo'lsa, xavf qanday bo'ladi?",
+   "c": "Xavf shuncha yuqori",
+   "w": [
+    "Xavf shuncha kam",
+    "Xavf har xil bo'ladi",
+    "Xavf cheklangan bo'ladi"
+   ],
+   "x": "«Guruh raqami qancha kichik bo'lsa, xavf shuncha yuqori»"
+  },
+  {
+   "q": "Mikroorganizmlar xavfiga qarab nechta patogenlik guruhiga bo'linadi?",
+   "c": "To'rtta patogenlik guruhiga",
+   "w": [
+    "Ikkita patogenlik guruhiga",
+    "Ikkita xavf guruhiga",
+    "Uchinchi-to'rtinchi guruhga"
+   ],
+   "x": "«Mikroorganizmlar odam uchun xavfiga qarab to'rtta patogenlik (xavf) guruhiga bo'linadi»"
+  },
+  {
+   "q": "I guruh viruslari uchun himoya darajasi qanday?",
+   "c": "To'rtinchi daraja (maksimal himoya)",
+   "w": [
+    "Uchinchi daraja (klinik namunalar)",
+    "Ikkinchi daraja (kulturalar)",
+    "Birinchi daraja (past himoya)"
+   ],
+   "x": "«I guruh viruslari uchun to'rtinchi daraja (BSL-4, maksimal himoya), II guruh uchun odatda BSL-3 (kulturalar) yoki BSL-2 (klinik namunalar)»"
+  },
+  {
+   "q": "MERS-CoV chaqiradigan o'lim darajasi qancha?",
+   "c": "35 foizgacha",
+   "w": [
+    "30 foizgacha",
+    "40 foizgacha",
+    "90 foizgacha"
+   ],
+   "x": "«SARS-CoV va MERS-CoV og'ir respirator infeksiya va yuqori o'lim (MERS 35 foizgacha) chaqiradi»"
+  },
+  {
+   "q": "Quturishda belgilar boshlangach o'lim darajasi qancha?",
+   "c": "Deyarli 100 foiz",
+   "w": [
+    "Deyarli 90 foiz",
+    "Deyarli 35 foiz",
+    "Deyarli 25 foiz"
+   ],
+   "x": "«Quturish virusi hayvonlar tishlashi bilan yuqadi, belgilar boshlangach deyarli 100 foiz o'limga olib keladi»"
+  },
+  {
+   "q": "Lassa virusi qanday yo'l bilan yuqadi?",
+   "c": "Kemiruvchilar orqali",
+   "w": [
+    "Kana va qon orqali",
+    "Chivin va chorva orqali",
+    "Aerozol orqali"
+   ],
+   "x": "«Lassa virusi kemiruvchilar orqali, Krim-Kongo isitmasi kana va qon orqali yuqadi (o'lim 10–40 foiz)»"
+  },
+  {
+   "q": "Maymun chechagi odatda qaysi guruhga kiritiladi?",
+   "c": "II-III guruhga",
+   "w": [
+    "I guruhga",
+    "III-IV guruhga",
+    "I-II guruhga"
+   ],
+   "x": "«Maymun chechagi esa boshqa virus, odatda II-III guruhga kiritiladi»"
+  },
+  {
+   "q": "SARS-CoV va MERS-CoV kulturasi bilan ishlash qaysi darajada o'tkaziladi?",
+   "c": "BSL-3 darajasida",
+   "w": [
+    "BSL-4 darajasida",
+    "BSL-2 darajasida",
+    "BSL-1 darajasida"
+   ],
+   "x": "«ularning kulturasi bilan ishlash BSL-3 darajasida o'tkaziladi, klinik namunalar esa BSL-2 va qo'shimcha ehtiyot bilan»"
+  },
+  {
+   "q": "I-II guruh viruslari bilan ishlash uchun laboratoriya nima oladi?",
+   "c": "Maxsus ruxsat (litsenziya)",
+   "w": [
+    "Alohida xalqaro ruxsatnoma",
+    "Milliy ro'yxatga olish",
+    "Xalqaro tashish ruxsati"
+   ],
+   "x": "«I-II guruh viruslari bilan ishlash uchun laboratoriya maxsus ruxsat (litsenziya) oladi»"
+  },
+  {
+   "q": "Xodimlar xavfsizligi uchun qaysi ish tartibi taqiqlanadi?",
+   "c": "Yolg'iz ishlash",
+   "w": [
+    "Emlangan xodim ishlashi",
+    "Avariya algoritmlari",
+    "Tashqi yordam rejasi"
+   ],
+   "x": "«Avariya algoritmlari va tashqi yordam rejasi bo'ladi. Yolg'iz ishlash taqiqlanadi»"
+  },
+  {
+   "q": "OIV va gepatit B, C bilan klinik ishda asosiy xavf nima?",
+   "c": "O'tkir buyumlar jarohati",
+   "w": [
+    "Aerozol hosil qilish",
+    "Kultura bilan ishlash",
+    "Past darajada ishlash"
+   ],
+   "x": "«Asosiy xavf o'tkir buyumlar jarohati»"
+  }
+ ],
+ "038": [
+  {
+   "q": "Qaysi jarayon sporalarni ham yo'qotadi?",
+   "c": "Sterilizatsiya jarayoni",
+   "w": [
+    "Dezinfeksiya jarayoni",
+    "Antiseptika jarayoni",
+    "Dekontaminatsiya jarayoni"
+   ],
+   "x": "«Sterilizatsiya barcha mikroorganizmlar, jumladan sporalarni yo'qotadi»"
+  },
+  {
+   "q": "Qaysi viruslar dezinfektantlarga chidamli?",
+   "c": "Qobiqsiz viruslar",
+   "w": [
+    "Qobiqli viruslar",
+    "Gripp viruslari",
+    "Koronaviruslar"
+   ],
+   "x": "«Qobiqsiz viruslar (poliovirus, norovirus, rotavirus, gepatit A, adenovirus) chidamli, ular uchun kuchli oksidlovchilar va yuqori konsentratsiya kerak»"
+  },
+  {
+   "q": "Ish yuzalari uchun natriy gipoxlorit qanday konsentratsiyada ishlatiladi?",
+   "c": "0,1 foizli (1000 ppm)",
+   "w": [
+    "0,5 foizli (5000 ppm)",
+    "1 foizgacha yuqori xavfda",
+    "10 foizli (1000 ppm)"
+   ],
+   "x": "«0,1 foizli (1000 ppm) ish yuzalari uchun, 0,5 foizli (5000 ppm) qon va organik material ko'p bo'lganda, 1 foizgacha yuqori xavfda»"
+  },
+  {
+   "q": "Spirt qon bilan ifloslangan yuzaga nima uchun yaroqsiz?",
+   "c": "Oqsilni qotiradi",
+   "w": [
+    "Metallni korroziyalaydi",
+    "Faolligi organik moddalar bilan pasayadi",
+    "Nafas yo'llarini bezovta qiladi"
+   ],
+   "x": "«qon bilan ifloslangan yuzaga yaroqsiz (oqsilni qotiradi). Boshqa vositalar: vodorod peroksid, perasetat kislota»"
+  },
+  {
+   "q": "Avtoklav bug' bilan qaysi rejimda ishlov beradi?",
+   "c": "121 °C da 15–30 daqiqa",
+   "w": [
+    "160–170 °C da 2 soat",
+    "121 °C da 2 soat",
+    "160–170 °C da 15–30 daqiqa"
+   ],
+   "x": "«Avtoklav bug' bilan 121 °C da 15–30 daqiqa (yoki 134 °C da qisqa) ishlov beradi, bu eng ishonchli usul»"
+  },
+  {
+   "q": "Quruq issiqlik qaysi materiallar uchun ishlatiladi?",
+   "c": "Shisha va metall",
+   "w": [
+    "Qo'lqop va plastik idishlar",
+    "Zardob va kultura muhiti",
+    "Ish yuzalari va telefon"
+   ],
+   "x": "«Quruq issiqlik (160–170 °C, 2 soat) shisha va metall uchun»"
+  },
+  {
+   "q": "UV nurlanishning kamchiligi qaysi?",
+   "c": "Soyali joylarga kirmaydi",
+   "w": [
+    "Har kuni yangi tayyorlanadi",
+    "Havo oqimini to'sib qo'yadi",
+    "Atrof-muhitga zarar beradi"
+   ],
+   "x": "«UV nurlanish havo va yuzalarni qo'shimcha dezinfeksiya qiladi, lekin soyali joylarga kirmaydi va ko'zga xavfli»"
+  },
+  {
+   "q": "Chiqindi qoplari qancha to'ldirilishi kerak?",
+   "c": "3/4 dan oshmasligi kerak",
+   "w": [
+    "1/2 dan oshmasligi kerak",
+    "To'liq to'ldirilishi kerak",
+    "1/4 dan oshmasligi kerak"
+   ],
+   "x": "«Chiqindi qoplari to'ldirilishining 3/4 dan oshmasligi kerak»"
+  },
+  {
+   "q": "To'kilishda yutuvchi material qaysi yo'nalishda yig'iladi?",
+   "c": "Chetidan markazga",
+   "w": [
+    "Markazdan chetiga",
+    "Chiqindidan markazga",
+    "Chetidan chiqindiga"
+   ],
+   "x": "«ta'sir vaqti (15–30 daqiqa) kutiladi, so'ng material chetidan markazga yig'iladi va chiqindiga solinadi»"
+  },
+  {
+   "q": "Turli dezinfektantlarni aralashtirish nima uchun man etiladi?",
+   "c": "Zaharli gaz chiqaradi",
+   "w": [
+    "Ta'sir vaqti qisqaradi",
+    "Organik material ko'p bo'ladi",
+    "Ish eritmasi buziladi"
+   ],
+   "x": "«Turli dezinfektantlarni aralashtirish (masalan, gipoxlorit va kislota) zaharli gaz chiqaradi»"
+  },
+  {
+   "q": "Ish tugagach biologik xavfsizlik shkafi qancha ishlab turadi?",
+   "c": "5–10 daqiqa",
+   "w": [
+    "15–30 daqiqa",
+    "1–30 daqiqa",
+    "2 soat"
+   ],
+   "x": "«Ish tugagach shkaf 5–10 daqiqa ishlab turadi»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Gepatit D virusi qaysi virus mavjudligida ko'payadi?",
+   "c": "Gepatit B virusi",
+   "w": [
+    "Gepatit A virusi",
+    "Gepatit C virusi",
+    "Fulminant gepatit virusi"
+   ],
+   "x": "«faqat gepatit B virusi bilan birga mavjud bo'la oladi»"
+  },
+  {
+   "q": "HDV genomi qanday tuzilgan?",
+   "c": "Halqasimon bir zanjirli manfiy RNK",
+   "w": [
+    "Halqasimon ikki zanjirli manfiy RNK",
+    "Halqasimon bir zanjirli musbat RNK",
+    "Halqasimon bir zanjirli manfiy DNK"
+   ],
+   "x": "«Genomi halqasimon bir zanjirli manfiy qutbli RNK (taxminan 1,7 ming nukleotid)»"
+  },
+  {
+   "q": "Katta delta antigen qaysi jarayonda ishtirok etadi?",
+   "c": "Virion yig'ilishida",
+   "w": [
+    "Virus replikatsiyasida",
+    "Hujayraga kirishda",
+    "Genotip aniqlashda"
+   ],
+   "x": "«Ikkita delta antigen (kichik — replikatsiya, katta — yig'ilish) hosil bo'ladi»"
+  },
+  {
+   "q": "HDV hepatotsitga qaysi retseptor orqali kiradi?",
+   "c": "NTCP retseptori",
+   "w": [
+    "HBsAg retseptori",
+    "HDAg retseptori",
+    "RNK retseptori"
+   ],
+   "x": "«HDV hepatotsitga HBV bilan bir xil retseptor (NTCP) orqali kiradi»"
+  },
+  {
+   "q": "Og'ir kechadigan 3-genotip qaysi hududda uchraydi?",
+   "c": "Janubiy Amerikada",
+   "w": [
+    "Sharqiy Osiyoda",
+    "Yaponiyada",
+    "Afrikada"
+   ],
+   "x": "«Genotip 1 butun dunyoda tarqalgan, 2 Sharqiy Osiyoda, 3 Janubiy Amerikada (og'ir kechadi), 4 Yaponiyada, 5–8 Afrikada uchraydi»"
+  },
+  {
+   "q": "HDV qaysi yo'l bilan yuqmaydi?",
+   "c": "Fekal-oral yo'l",
+   "w": [
+    "Parenteral yo'l",
+    "Jinsiy yo'l",
+    "Vertikal yo'l"
+   ],
+   "x": "«HBsAg tashuvchi shaxslar, ayniqsa HBeAg ijobiy, xavf manbai. Fekal-oral yo'l bilan yuqmaydi»"
+  },
+  {
+   "q": "Superinfeksiyada surunkali D gepatit necha foizda rivojlanadi?",
+   "c": "70–90 foiz",
+   "w": [
+    "12–72 foiz",
+    "36–43 foiz",
+    "1,7 foiz"
+   ],
+   "x": "«Superinfeksiyada HDV HBV surunkali tashuvchisiga yuqadi: ko'pincha (70–90 foiz) surunkali D gepatit rivojlanadi»"
+  },
+  {
+   "q": "Koinfeksiya va superinfeksiyani qaysi marker ajratadi?",
+   "c": "Anti-HBc IgM",
+   "w": [
+    "Anti-HDV IgM",
+    "HDV RNK",
+    "HDAg"
+   ],
+   "x": "«HBsAg, anti-HBc IgM koinfeksiya va superinfeksiyani ajratadi: koinfeksiyada anti-HBc IgM musbat, superinfeksiyada manfiy»"
+  },
+  {
+   "q": "Anti-HDV skrining kimlarda tavsiya etiladi?",
+   "c": "Barcha HBsAg musbat odamlarda",
+   "w": [
+    "HBeAg ijobiy tashuvchilarda",
+    "Gemodializ bemorlarida",
+    "Faqat xavf guruhlarida"
+   ],
+   "x": "«Barcha HBsAg musbat odamlarda anti-HDV skrining tavsiya etiladi, ayniqsa xavf guruhlarida va og'ir kechgan gepatitda»"
+  },
+  {
+   "q": "Bulevirtid qanday ta'sir qiladi?",
+   "c": "Kirish ingibitori",
+   "w": [
+    "Nukleozid analog",
+    "Replikatsiya ingibitori",
+    "Peginterferon-alfa ingibitori"
+   ],
+   "x": "«Bulevirtid (kirish ingibitori, NTCP ni to'sadi) Yevropada tasdiqlangan va jigar kasalligini yaxshilaydi»"
+  },
+  {
+   "q": "D gepatitdan qaysi emlash himoyalaydi?",
+   "c": "Gepatit B ga qarshi emlash",
+   "w": [
+    "Gepatit A ga qarshi emlash",
+    "Gepatit C ga qarshi emlash",
+    "Delta antigen bilan emlash"
+   ],
+   "x": "«HDV faqat HBV bilan bo'lgani uchun gepatit B ga qarshi emlash D gepatitdan ham himoyalaydi»"
+  }
+ ],
+ "040": [
+  {
+   "q": "Sitomegalovirus qanday DNK saqlaydi?",
+   "c": "Chiziqli ikki zanjirli DNK",
+   "w": [
+    "Chiziqli bir zanjirli DNK",
+    "Halqasimon ikki zanjirli DNK",
+    "Chiziqli ikki zanjirli RNK"
+   ],
+   "x": "«Qobiqli, ikosaedral kapsidli, chiziqli ikki zanjirli DNK saqlaydi»"
+  },
+  {
+   "q": "Kulturada qaysi hujayralar ishlatiladi?",
+   "c": "Odam fibroblastlari",
+   "w": [
+    "Buyrak hujayralari",
+    "So'lak bezlari hujayralari",
+    "Immunokompetent hujayralar"
+   ],
+   "x": "«Virus odam hujayralaridagina ko'payadi, shuning uchun kulturada odam fibroblastlari ishlatiladi»"
+  },
+  {
+   "q": "Virus qaysi to'qimalarda latent holda saqlanadi?",
+   "c": "So'lak bezlari, buyrak va monotsitlar",
+   "w": [
+    "Markaziy asab tizimi, ko'z va jigar",
+    "Siydik, ko'krak suti va qon",
+    "Jigar, eshitish va asab tizimi"
+   ],
+   "x": "«U to'qimalarda, ayniqsa so'lak bezlari, buyrak va monotsitlarda latent holda saqlanadi»"
+  },
+  {
+   "q": "Siydik cho'kmasi surtmasida qanday hujayralar topiladi?",
+   "c": "Yadro kiritmali sitomegalik hujayralar",
+   "w": [
+    "Yirik odam fibroblastlari hujayralari",
+    "Yirik latent monotsitlar hujayralari",
+    "Immunokompetent sitomegalik hujayralar"
+   ],
+   "x": "«Siydik cho'kmasi yoki to'qima surtmasida yirik, yadro kiritmali sitomegalik hujayralar topiladi»"
+  },
+  {
+   "q": "Sitopatik ta'sir qancha vaqtda paydo bo'ladi?",
+   "c": "Ba'zan bir necha haftada",
+   "w": [
+    "Hayotning dastlabki haftasida",
+    "Ikki yoshgacha bo'lganda",
+    "Immunitet pasayganda"
+   ],
+   "x": "«Sitopatik ta'sir sekin, ba'zan bir necha haftada paydo bo'ladi»"
+  },
+  {
+   "q": "Shell-vial usuli bilan nima aniqlanadi?",
+   "c": "Antigen aniqlanadi",
+   "w": [
+    "Virus DNKsi aniqlanadi",
+    "Antitelo titri aniqlanadi",
+    "Mutatsiyalar aniqlanadi"
+   ],
+   "x": "«tezlashtirilgan usullar, ya'ni shell-vial usuli bilan antigen aniqlash qo'llanadi»"
+  },
+  {
+   "q": "IgG antitelolari nimani ko'rsatadi?",
+   "c": "Oldingi zararlanishni",
+   "w": [
+    "Yaqinda zararlanishni",
+    "Qayta faollashgan infeksiyani",
+    "Soxta musbat natijani"
+   ],
+   "x": "«IgM antitelolarini aniqlash yaqinda yoki qayta faollashgan infeksiyani ko'rsatadi, IgG esa oldingi zararlanishni»"
+  },
+  {
+   "q": "Qaysi usul eng sezgir va asosiy hisoblanadi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Virusni ajratish usuli",
+    "Serologik tashxis usuli",
+    "Mikroskopiya va gibridizatsiya"
+   ],
+   "x": "«virus DNKsini polimeraza zanjir reaksiyasi bilan aniqlash eng sezgir va asosiy usul»"
+  },
+  {
+   "q": "Gansiklovir qaysi fermentni to'xtatadi?",
+   "c": "DNK polimerazasini",
+   "w": [
+    "Virus kinazasini",
+    "Ichki nazoratni",
+    "Hujayra kinazasini"
+   ],
+   "x": "«Gansiklovir virus kinazasi bilan faollashadi va DNK polimerazasini to'xtatadi»"
+  },
+  {
+   "q": "Davolashga javob bo'lmasa qaysi tekshiruv o'tkaziladi?",
+   "c": "UL97 va UL54 sekvenirlash",
+   "w": [
+    "Fenotipik kultura tekshiruvi",
+    "IgG avidligini aniqlash",
+    "Shell-vial usuli"
+   ],
+   "x": "«Davolashga javob bo'lmasa, UL97 va UL54 genlaridagi mutatsiyalarni aniqlash uchun sekvenirlash o'tkaziladi»"
+  },
+  {
+   "q": "Tug'ma infeksiya chaqaloqda qaysi material bilan tasdiqlanadi?",
+   "c": "Siydik yoki so'lak",
+   "w": [
+    "Orqa miya suyuqligi",
+    "Bronxoalveolyar yuvindi",
+    "Biopsiya materiali"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqda tug'ma infeksiya hayotning dastlabki uch haftasida siydik yoki so'lak bilan tasdiqlanadi»"
+  }
+ ]
+}

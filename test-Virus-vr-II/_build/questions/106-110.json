@@ -1,0 +1,532 @@
+{
+ "106": [
+  {
+   "q": "Namuna qabul qilinganda qadoq qayerda ochiladi?",
+   "c": "Biologik xavfsizlik shkafida",
+   "w": [
+    "Avtoklav zonalari",
+    "Chiqindi zonalari",
+    "Amplifikatsiya zonalari"
+   ],
+   "x": "«Qadoq biologik xavfsizlik shkafida ochiladi. Qabul qilish himoya vositalarida o'tkaziladi.»"
+  },
+  {
+   "q": "Laboratoriya zonalarida harakat qaysi yo'nalishda bo'ladi?",
+   "c": "Toza tomondan iflos tomonga",
+   "w": [
+    "Iflos tomondan toza tomonga",
+    "Mahsulot zonalaridan qaytish orqali",
+    "Ikki yo'nalishda, qaytish orqali"
+   ],
+   "x": "«Harakat bir yo'nalishda: toza tomondan iflos tomonga, mahsulot (amplikon) zonalaridan qaytish yo'q.»"
+  },
+  {
+   "q": "Namunani bemorga bog'lashda qaysi ikki identifikator ishlatiladi?",
+   "c": "Ism va raqam",
+   "w": [
+    "Ism va sana",
+    "Namuna turi va hajmi",
+    "Sana va vaqt"
+   ],
+   "x": "«talab qilingan tahlillar, shoshilinchlik. Ikki identifikator (ism va raqam) ishlatiladi.»"
+  },
+  {
+   "q": "RNK viruslari uchun uzoq muddatli saqlash qaysi haroratda o'tkaziladi?",
+   "c": "Minus 20 °C yoki minus 70 °C",
+   "w": [
+    "2–8 °C (qisqa muddat)",
+    "Minus 20 °C (qisqa muddat)",
+    "2–8 °C yoki minus 20 °C"
+   ],
+   "x": "«2–8 °C (qisqa muddat), minus 20 °C yoki minus 70 °C (uzoq muddat, ayniqsa RNK viruslari).»"
+  },
+  {
+   "q": "Inaktivatsiyaning qaysi jihati tasdiqlangan bo'lishi kerak?",
+   "c": "Samaradorligi",
+   "w": [
+    "Muddati",
+    "Aniqligi",
+    "Harorat holati"
+   ],
+   "x": "«Inaktivatsiya (lizis bufer, qizdirish) keyingi ishlarni xavfsizlashtiradi, lekin uni samaradorligi tasdiqlangan bo'lishi kerak.»"
+  },
+  {
+   "q": "PZR mahsuloti (amplikon) qaysi zonaga qaytarilmaydi?",
+   "c": "Tayyor namunalar zonasiga",
+   "w": [
+    "Chiqindi zonasiga",
+    "Avtoklav zonasiga",
+    "Serologik tahlil zonasiga"
+   ],
+   "x": "«Amplikon (PZR mahsuloti) tayyor namunalar zonasiga qaytarilmaydi.»"
+  },
+  {
+   "q": "Musbat va shoshilinch natijalar kimga darhol xabar qilinadi?",
+   "c": "Shifokor, epidemiolog",
+   "w": [
+    "Qabul qiluvchi xodim",
+    "Mutaxassis, jo'natuvchi",
+    "Tashuvchi xodim"
+   ],
+   "x": "«Musbat va shoshilinch natijalar darhol xabar qilinadi (shifokor, epidemiolog).»"
+  },
+  {
+   "q": "Epidemik va qayta tekshirish uchun namunalar qancha muddat saqlanadi?",
+   "c": "Yillar",
+   "w": [
+    "Haftalar-oylar",
+    "Haftalar",
+    "Oylar"
+   ],
+   "x": "«Tahlildan keyin namunalar belgilangan muddatda (masalan, haftalar-oylar yoki epidemik, qayta tekshirish uchun yillar) saqlanadi»"
+  },
+  {
+   "q": "Chiqindini tashqariga chiqarish qachon amalga oshiriladi?",
+   "c": "Inaktivatsiya tasdiqlangandan keyin",
+   "w": [
+    "Avtoklav ishlagandan keyin",
+    "Qabul qilingandan keyin",
+    "Qabul qilish rad etilgandan keyin"
+   ],
+   "x": "«Namunadan chiqindiga qadar zanjir uzilmasligi kerak. Tashqariga chiqarish faqat inaktivatsiya tasdiqlangandan keyin.»"
+  },
+  {
+   "q": "Ichki tashish qaysi joylar orqali o'tkazilmaydi?",
+   "c": "Ommaviy joylar va toza zonalar",
+   "w": [
+    "Belgilangan yo'llar va zonalar",
+    "Iflos zonalar va chiqindi",
+    "Qulflanadigan saqlash joylari"
+   ],
+   "x": "«Tashish belgilangan yo'llar bo'yicha, ommaviy joylar va toza zonalar orqali emas. Tashuvchi xodim himoya vositalarini kiyadi.»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Sertifikatdan farqli ravishda akkreditatsiya yana nimani tasdiqlaydi?",
+   "c": "Texnik vakolatni",
+   "w": [
+    "Boshqaruv tizimini",
+    "Hujjatlar nusxalarini",
+    "Sifat siyosatini"
+   ],
+   "x": "«U sertifikatlashdan farq qiladi: sertifikat boshqaruv tizimini tasdiqlaydi, akkreditatsiya texnik vakolatni ham.»"
+  },
+  {
+   "q": "Tashqi sifat baholash nimani boshqa laboratoriyalar bilan taqqoslaydi?",
+   "c": "Laboratoriya natijalarini",
+   "w": [
+    "Xodimlar malakasini",
+    "Asbob-uskunalarni",
+    "Hujjatlar nusxalarini"
+   ],
+   "x": "«Tashqi sifat baholash, ya'ni malaka sinovlari, laboratoriya natijalarini boshqa laboratoriyalar bilan taqqoslaydi.»"
+  },
+  {
+   "q": "Ichki sifat nazorati qanday tartibda o'tkaziladi?",
+   "c": "Har ish seriyasida",
+   "w": [
+    "Bir marta o'tkazilganda",
+    "Ariza topshirilganda",
+    "Akkreditatsiya berilganda"
+   ],
+   "x": "«Ichki sifat nazorati har ish seriyasida nazorat namunalari bilan o'tkaziladi. Natijalar nazorat chegarasida bo'lishi kerak.»"
+  },
+  {
+   "q": "Laboratoriya usullari tasdiqlanganda qaysi ko'rsatkich baholanadi?",
+   "c": "Aniqlash chegarasi",
+   "w": [
+    "Rahbariyat tahlili",
+    "Xizmat shartnomalari",
+    "Shikoyatlar"
+   ],
+   "x": "«Laboratoriya qo'llaydigan usullar tasdiqlanadi: sezgirlik, o'ziga xoslik, aniqlik, takrorlanuvchanlik, aniqlash chegarasi.»"
+  },
+  {
+   "q": "Natijaga ishonchlilik darajasini nima ko'rsatadi?",
+   "c": "O'lchash noaniqligi",
+   "w": [
+    "Sifat siyosati",
+    "Ichki audit",
+    "Nazorat chegarasi"
+   ],
+   "x": "«O'lchash noaniqligi natijaga ishonchlilik darajasini ko'rsatadi.»"
+  },
+  {
+   "q": "Akkreditatsiya jarayonida ariza topshirilgandan keyin qaysi bosqich keladi?",
+   "c": "Hujjatlarni ko'rib chiqish",
+   "w": [
+    "Ekspertlar tomonidan baholash",
+    "Akkreditatsiya berish",
+    "Qaror qabul qilish"
+   ],
+   "x": "«Jarayon bosqichlari: ariza topshirish, hujjatlarni ko'rib chiqish, ekspertlar tomonidan joyida baholash, topilmalarni, ya'ni nomuvofiqliklarni, bartaraf etish, qaror qabul qilish, akkreditatsiya berish va muntazam nazorat.»"
+  },
+  {
+   "q": "Sinov laboratoriyalari uchun xalqaro asos qaysi standart?",
+   "c": "ISO/IEC 17025",
+   "w": [
+    "ISO 15189",
+    "Boshqaruv talablari",
+    "Texnik talablar"
+   ],
+   "x": "«Asos xalqaro ISO/IEC 17025, sinov laboratoriyalari uchun, va 15189, tibbiy uchun.»"
+  },
+  {
+   "q": "Kritik natijalar shifokorga qanday xabar qilinadi?",
+   "c": "Zudlik bilan xabar qilinadi",
+   "w": [
+    "Audit paytida xabar qilinadi",
+    "Baholashdan keyin xabar qilinadi",
+    "Muntazam nazoratda xabar qilinadi"
+   ],
+   "x": "«Kritik natijalar shifokorga zudlik bilan xabar qilinadi. Natijalar maxfiyligi saqlanadi.»"
+  },
+  {
+   "q": "Xavfsizlik bo'yicha o'qitishga qaysi mavzu kiradi?",
+   "c": "Avariya paytida harakat",
+   "w": [
+    "Ariza topshirish",
+    "Ichki audit o'tkazish",
+    "Sifat siyosatini belgilash"
+   ],
+   "x": "«Xavfsizlik bo'yicha o'qitish ham muhim: biologik xavfsizlik, avariya paytida harakat, himoya vositalaridan foydalanish.»"
+  },
+  {
+   "q": "Akkreditatsiyaning moliyaviy foydasi nimada?",
+   "c": "Xarajatlarni kamaytiradi",
+   "w": [
+    "Xarajatlarni oshiradi",
+    "Ishonchni kamaytiradi",
+    "Xatolarni oshiradi"
+   ],
+   "x": "«Moliyaviy foyda ham bor: bir marta o'tkazilgan akkreditatsiya sifatsiz natijalar natijasidagi xarajatlarni kamaytiradi.»"
+  },
+  {
+   "q": "Baholashda aniqlangan topilmalar qanday yoziladi?",
+   "c": "Nomuvofiqlik sifatida",
+   "w": [
+    "Xavf sifatida",
+    "Hisobot sifatida",
+    "Sertifikat sifatida"
+   ],
+   "x": "«Topilmalar nomuvofiqlik sifatida yoziladi. Laboratoriya ularni muddatda tuzatadi.»"
+  }
+ ],
+ "108": [
+  {
+   "q": "SARS-CoV-2 uchun qaysi retseptor xizmat qiladi?",
+   "c": "ACE2 retseptorlari",
+   "w": [
+    "CD155 retseptorlari",
+    "CD4 retseptorlari",
+    "Sialik kislotalar"
+   ],
+   "x": "«Poliovirus uchun CD155, OIV uchun CD4 va CCR5 yoki CXCR4, gripp uchun sialik kislotalar, SARS-CoV-2 uchun ACE2 retseptorlari xizmat qiladi.»"
+  },
+  {
+   "q": "Gripp virusi membranalari qayerda qo'shiladi?",
+   "c": "Endosomada",
+   "w": [
+    "Hujayra yuzasida",
+    "Yadro g'ovakchalari yaqinida",
+    "Sitoplazmada"
+   ],
+   "x": "«OIV va paramiksoviruslar hujayra yuzasida, neytral pH da qo'shiladi, gripp virusi esa endosomada.»"
+  },
+  {
+   "q": "OIV da maravirok qaysi retseptorni to'sadi?",
+   "c": "CCR5",
+   "w": [
+    "CD4",
+    "CXCR4",
+    "gp41"
+   ],
+   "x": "«Ba'zi dori preparatlari retseptorni yoki fuziya oqsilini to'sadi: OIV da maravirok CCR5 ni, enfuvirtid gp41 ni.»"
+  },
+  {
+   "q": "Ko'p viruslar hujayraga qaysi endotsitoz orqali kiradi?",
+   "c": "Kletrin vositali endotsitoz",
+   "w": [
+    "Kaveola vositali endotsitoz",
+    "Makropinotsitoz",
+    "Fuziya vositali endotsitoz"
+   ],
+   "x": "«Ko'p qobiqsiz va qobiqli viruslar kletrin vositali endotsitoz orqali kiradi.»"
+  },
+  {
+   "q": "Endosoma ichida pH pasayganda virus oqsili qanday o'zgaradi?",
+   "c": "Konformatsiyasi o'zgaradi",
+   "w": [
+    "Kapsidi buziladi",
+    "Retseptori o'zgaradi",
+    "Genomi buziladi"
+   ],
+   "x": "«Endosoma ichida pH pasayadi va virus oqsili konformatsiyasi o'zgaradi.»"
+  },
+  {
+   "q": "Qobiqsiz viruslar genomni sitoplazmaga qanday o'tkazadi?",
+   "c": "Endosomada teshik hosil qiladi",
+   "w": [
+    "Membranalarni birlashtiradi",
+    "Kapsid tashqarida qoladi",
+    "Yadro g'ovakchalari yaqiniga boradi"
+   ],
+   "x": "«Qobiqsiz viruslar membranani birlashtira olmaydi, shuning uchun ularda kapsid oqsili konformatsiyasi o'zgarib, endosoma membranasida teshik hosil qiladi yoki uni buzadi.»"
+  },
+  {
+   "q": "Hujayradan hujayraga to'g'ridan-to'g'ri o'tish viruslarga nimaga imkon beradi?",
+   "c": "Antitelolar ta'siridan qochishga",
+   "w": [
+    "Retseptor o'zgartirishga",
+    "Genomni yadroga yetkazishga",
+    "Kirishni to'xtatishga"
+   ],
+   "x": "«Ba'zi viruslar hujayralar o'rtasida to'g'ridan-to'g'ri o'tadi, masalan sinsitiy hosil qiladi yoki virologik sinapslar orqali. Bu usul antitelolar ta'siridan qochishga imkon beradi.»"
+  },
+  {
+   "q": "Bakteriofag DNKni kiritgandan keyin kapsid qayerda qoladi?",
+   "c": "Tashqarida",
+   "w": [
+    "Hujayra ichida",
+    "Endosomada",
+    "Sitoplazmada"
+   ],
+   "x": "«Bakteriofag bakteriya devoriga o'z reseptor tolalari orqali bog'lanadi, dum qismi qisqarib, DNKni hujayra ichiga kiritadi. Kapsid tashqarida qoladi.»"
+  },
+  {
+   "q": "Kirishni o'rganishda xavfli virus o'rniga qanday zarrachalar ishlatiladi?",
+   "c": "Pseudotiplangan viruslar",
+   "w": [
+    "Qobiqsiz viruslar",
+    "Monoklonal antitelolar",
+    "Sinsitiy hujayralar"
+   ],
+   "x": "«Kirishni o'rganishda pseudotiplangan viruslar, ya'ni kasallik chaqirmaydigan vektorga boshqa virus oqsili qo'yilgan zarrachalar ishlatiladi.»"
+  },
+  {
+   "q": "CRISPR yordamida qaysi genni o'chirib kirish omillari aniqlanadi?",
+   "c": "Retseptor genini",
+   "w": [
+    "Fuziya oqsili genini",
+    "Kapsid oqsili genini",
+    "Gemagglyutinin genini"
+   ],
+   "x": "«CRISPR bilan retseptor genini o'chirib, virus kirishi uchun zarur omillar aniqlanadi.»"
+  }
+ ],
+ "109": [
+  {
+   "q": "Pipetkalashda qaysi qurilmalar ishlatiladi?",
+   "c": "Mexanik dozatorlar",
+   "w": [
+    "Og'iz bilan pipetkalash",
+    "Kuchli aralashtirgichlar",
+    "Qaytariladigan ignalar"
+   ],
+   "x": "«Pipetkalash og'iz bilan taqiqlanadi, mexanik dozatorlar ishlatiladi.»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkafi ishga tushirilgach, ish boshlashdan oldin qancha kutiladi?",
+   "c": "5 daqiqa kutiladi",
+   "w": [
+    "15–30 daqiqa kutiladi",
+    "15 daqiqa kutiladi",
+    "30 daqiqa kutiladi"
+   ],
+   "x": "«Ish boshlashdan oldin ishga tushirilib, 5 daqiqa kutiladi.»"
+  },
+  {
+   "q": "Avtoklavlash samaradorligi nima bilan nazorat qilinadi?",
+   "c": "Biologik va kimyoviy indikatorlar",
+   "w": [
+    "Xavfsizlik varaqasi (SDS)",
+    "Havo oqimi nazorati",
+    "Konsentratsiya va ta'sir vaqti"
+   ],
+   "x": "«Avtoklav samaradorligi biologik va kimyoviy indikatorlar bilan nazorat qilinadi.»"
+  },
+  {
+   "q": "Qobiqsiz viruslar uchun gipoxlorit bilan birga qaysi dezinfektant tanlanadi?",
+   "c": "Perasetik kislota",
+   "w": [
+    "Fenol va xloroform",
+    "Spirt va akrilamid",
+    "Etidiy bromid"
+   ],
+   "x": "«Dezinfektant virusga mos tanlanadi: qobiqlilar uchun spirt, gipoxlorit, qobiqsizlar uchun gipoxlorit, perasetik kislota.»"
+  },
+  {
+   "q": "Laboratoriyada qaysi harakat taqiqlanadi?",
+   "c": "Kontakt linzalarni kiyish",
+   "w": [
+    "Qo'lqop va xalat kiyish",
+    "Xalat va niqob kiyish",
+    "Niqob va qo'lqop kiyish"
+   ],
+   "x": "«Laboratoriyada ovqatlanish, ichish, chekish, kosmetika ishlatish, kontakt linzalarni kiyish va ovqat saqlash taqiqlanadi.»"
+  },
+  {
+   "q": "Sovutgich va muzlatgichlarda nima saqlanmaydi?",
+   "c": "Yonuvchi suyuqlik",
+   "w": [
+    "Zardob namunalari",
+    "Singan shisha",
+    "Chiqindi paketlari"
+   ],
+   "x": "«Sovutgichlar va muzlatgichlarda yonuvchi suyuqlik saqlanmaydi (portlash xavfi).»"
+  },
+  {
+   "q": "Suyuq azot bilan ishlashda qanday xavf bor?",
+   "c": "Muzlash va bo'g'ilish",
+   "w": [
+    "Portlash va yong'in",
+    "Elektr va shovqin",
+    "Sachrash va jarohat"
+   ],
+   "x": "«Suyuq azot bilan ishlashda muzlash va bo'g'ilish xavfi bor: himoya qo'lqop, yuz qalqoni, yaxshi shamollatish.»"
+  },
+  {
+   "q": "Immuniteti susaygan va homilador xodimlar qanday yo'naltiriladi?",
+   "c": "Xavfni baholash asosida",
+   "w": [
+    "Tibbiy ko'rik asosida",
+    "Ish joyi qoidalari asosida",
+    "Xodim malakasi asosida"
+   ],
+   "x": "«Immuniteti susaygan va homilador xodimlar xavfni baholash asosida yo'naltiriladi.»"
+  },
+  {
+   "q": "Avariya paytida laboratoriyada qaysi vosita bor?",
+   "c": "Shoshilinch dush",
+   "w": [
+    "Gaz ballonlari",
+    "Suyuq azot",
+    "Quruq muz"
+   ],
+   "x": "«Laboratoriyada birinchi yordam to'plami, ko'z yuvish vositasi va shoshilinch dush bor.»"
+  },
+  {
+   "q": "Xavfni baholashda material qaysi ko'rsatkich bilan baholanadi?",
+   "c": "Xavf guruhi",
+   "w": [
+    "Aerozol xavfi",
+    "Malaka darajasi",
+    "Immunitet holati"
+   ],
+   "x": "«qanday material (xavf guruhi), qanday protsedura (aerozol xavfi), kim ishlaydi (malaka, immunitet), qanday jihozlar.»"
+  }
+ ],
+ "110": [
+  {
+   "q": "Rikketsiyalar qaysi muhitda o'smaydi?",
+   "c": "Sun'iy oziq muhitda",
+   "w": [
+    "Hujayra kulturasida",
+    "Tovuq embrionida",
+    "Endotelial hujayralarda"
+   ],
+   "x": "«Ular sun'iy oziq muhitda o'smaydi, hujayra kulturasi yoki tovuq embrionida o'stiriladi.»"
+  },
+  {
+   "q": "Toshmali tif qaysi tashuvchi orqali yuqadi?",
+   "c": "Bit orqali",
+   "w": [
+    "Burga orqali",
+    "Kana orqali",
+    "Chorva orqali"
+   ],
+   "x": "«toshmali tif (Rickettsia prowazekii, bit orqali), qoramol tif (R. typhi, burga)»"
+  },
+  {
+   "q": "Ku isitmasi qaysi mollar orqali yuqadi?",
+   "c": "Chorva mollari",
+   "w": [
+    "Laboratoriya hayvonlari",
+    "Dengiz cho'chqasi",
+    "Tovuq embrioni"
+   ],
+   "x": "«Ku isitmasi ko'pincha aerozol bilan, chorva mollari orqali yuqadi.»"
+  },
+  {
+   "q": "Eshara nima?",
+   "c": "Kana chaqqan joydagi qora yara",
+   "w": [
+    "Bit chaqqan joydagi toshma",
+    "Tomir shikastlanishi",
+    "Burga chaqqan joydagi toshma"
+   ],
+   "x": "«Eshara, ya'ni kana chaqqan joydagi qora yara, tsutsugamushi va boshqa dog'li isitmalarda uchraydi.»"
+  },
+  {
+   "q": "Rikketsiozda serologik gold standart qaysi usul?",
+   "c": "Bilvosita immunofluoressensiya",
+   "w": [
+    "Polimeraza zanjir reaksiyasi",
+    "Veyl-Feliks reaksiyasi",
+    "Immunoferment tahlili"
+   ],
+   "x": "«Eng ko'p ishlatiladigan usul bilvosita immunofluoressensiya, IFA, bu gold standart hisoblanadi. U IgM va IgG antitelolarni aniqlaydi.»"
+  },
+  {
+   "q": "Juft zardoblarda qaysi o'zgarish tashxis uchun asos?",
+   "c": "Titrning to'rt barobar ko'tarilishi",
+   "w": [
+    "Titrning to'rt barobar pasayishi",
+    "Antitelolar manfiy bo'lishi",
+    "Bitta yuqori titr"
+   ],
+   "x": "«Juft zardoblarda titrning to'rt barobar ko'tarilishi tashxis uchun asos.»"
+  },
+  {
+   "q": "Veyl-Feliks reaksiyasi nima sababdan kam ishlatiladi?",
+   "c": "O'ziga xosligi past",
+   "w": [
+    "Sezgirligi yuqori",
+    "Tajriba talab qiladi",
+    "Xavfi yuqori"
+   ],
+   "x": "«Veyl-Feliks reaksiyasi tarixiy usul, Proteus antigenlari bilan o'zaro reaksiyaga asoslangan, hozir o'ziga xosligi pastligi uchun kam ishlatiladi.»"
+  },
+  {
+   "q": "PZR sezgirligi kasallikning qaysi davrida yaxshiroq?",
+   "c": "Dastlabki kunlarda",
+   "w": [
+    "Antibiotik boshlangandan keyin",
+    "Eshara paydo bo'lgandan keyin",
+    "Toshma paydo bo'lgandan keyin"
+   ],
+   "x": "«Qondagi sezgirlik kasallikning dastlabki kunlarida yaxshiroq, antibiotik boshlangandan keyin pasayadi.»"
+  },
+  {
+   "q": "Laboratoriya infeksiyasi xavfi qaysi yo'l orqali yuqori bo'ladi?",
+   "c": "Aerozol orqali",
+   "w": [
+    "Burga orqali",
+    "Bit orqali",
+    "Kana orqali"
+   ],
+   "x": "«Ajratish uchinchi xavfsizlik darajasini talab qiladi, chunki aerozol orqali laboratoriya infeksiyasi xavfi yuqori.»"
+  },
+  {
+   "q": "Rikketsiozda tanlov preparati qaysi?",
+   "c": "Doksitsiklin",
+   "w": [
+    "Penitsillin",
+    "Sefalosporinlar",
+    "Aminoglikozidlar"
+   ],
+   "x": "«Rikketsiozda tetratsiklinlar, ya'ni doksitsiklin, tanlov preparati hisoblanadi va klinik ko'rinishga asoslanib, laboratoriya tasdig'ini kutmasdan boshlanadi.»"
+  },
+  {
+   "q": "Serologiyada antitelolar qancha vaqtdan keyin paydo bo'ladi?",
+   "c": "7–10 kundan keyin",
+   "w": [
+    "2–4 hafta keyin",
+    "1–2 hafta keyin",
+    "4–7 kundan keyin"
+   ],
+   "x": "«Erta kasallikda serologiya manfiy bo'lishi mumkin: antitelolar 7–10 kundan keyin paydo bo'ladi.»"
+  }
+ ]
+}

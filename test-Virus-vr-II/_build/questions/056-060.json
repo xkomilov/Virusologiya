@@ -1,0 +1,522 @@
+{
+ "056": [
+  {
+   "q": "Epidemik jarayon qaysi bo'g'inlardan iborat?",
+   "c": "Infeksiya manbai, yuqish mexanizmi, sezgir aholi",
+   "w": [
+    "Infeksiya manbai, tashuvchi, kirish darvozalari",
+    "Yuqish yo'li, dezinfeksiya, emlash",
+    "Xo'jayin, virus, tashqi muhit"
+   ],
+   "x": "«Epidemik jarayon uchta bo'g'inga ega: infeksiya manbai, yuqish mexanizmi va sezgir aholi.»"
+  },
+  {
+   "q": "Ichakda joylashgan virus qanday mexanizm bilan yuqadi?",
+   "c": "Fekal-oral",
+   "w": [
+    "Havo orqali",
+    "Qon orqali",
+    "Chaqish orqali"
+   ],
+   "x": "«nafas yo'llarida bo'lsa, havo orqali, ichakda bo'lsa, fekal-oral, qonda bo'lsa, qon orqali.»"
+  },
+  {
+   "q": "Aerozol zarrachalari qanday o'lchamdan kichik bo'ladi?",
+   "c": "5 mikrondan kichik",
+   "w": [
+    "1 mikrondan kichik",
+    "2 mikrondan kichik",
+    "12 mikrondan kichik"
+   ],
+   "x": "«Juda mayda zarrachalar (aerozol, 5 mikrondan kichik) havoda uzoq turadi va masofaga tarqaladi.»"
+  },
+  {
+   "q": "Qaysi viruslar xlorlashga ko'proq bardoshli?",
+   "c": "Qobiqsiz viruslar",
+   "w": [
+    "Qobiqli viruslar",
+    "Nafas yo'li viruslari",
+    "Zoonoz viruslar"
+   ],
+   "x": "«Qobiqsiz viruslar tashqi muhitda chidamli, xlorlashga ko'proq bardoshli.»"
+  },
+  {
+   "q": "Parenteral yo'l bilan yuqadigan infeksiyalarda qaysi virusga qarshi emlash himoya qiladi?",
+   "c": "Gepatit B",
+   "w": [
+    "OIV",
+    "Gepatit C",
+    "HTLV"
+   ],
+   "x": "«Himoya: donor qonini skrining qilish, bir martalik asboblar, sterilizatsiya, xavfsiz in'ektsiyalar, emlash (gepatit B)»"
+  },
+  {
+   "q": "Vertikal yuqishning oldini olishda homiladorlikdan oldin qaysi infeksiyaga qarshi emlanadi?",
+   "c": "Qizilcha",
+   "w": [
+    "Zika",
+    "Sitomegalovirus",
+    "Parvovirus B19"
+   ],
+   "x": "«Profilaktika: homiladorlikdan oldin emlash (qizilcha), skrining (OIV, gepatit B), antiretrovirus davo (OIV)»"
+  },
+  {
+   "q": "Arboviruslarni qaysi organizmlar tarqatadi?",
+   "c": "Chivin, kana va boshqa artropodlar",
+   "w": [
+    "It, ko'rshapalak va boshqa hayvonlar",
+    "Najas, siydik va boshqa ajratmalar",
+    "Qon, sperma va boshqa suyuqliklar"
+   ],
+   "x": "«Arboviruslar (denge, Zika, sariq isitma, G'arbiy Nil, kana ensefaliti, Qrim-Kongo gemorragik isitmasi, chikungunya) chivin, kana va boshqa artropodlar chaqishi bilan yuqadi.»"
+  },
+  {
+   "q": "Bitta salomatlik yondashuvi nimalar salomatligini birgalikda ko'radi?",
+   "c": "Odam, hayvon va atrof-muhit",
+   "w": [
+    "Odam, tashuvchi va sezgir aholi",
+    "Manba, hayvon va laboratoriya",
+    "Bemor, xodim va atrof-muhit"
+   ],
+   "x": "«Bitta salomatlik yondashuvi odam, hayvon va atrof-muhit salomatligini birgalikda ko'radi.»"
+  },
+  {
+   "q": "Tibbiy muolajalar orqali yuqish qanday yo'l deyiladi?",
+   "c": "Iatrogen yo'l",
+   "w": [
+    "Transmissiv yo'l",
+    "Vertikal yo'l",
+    "Parenteral yo'l"
+   ],
+   "x": "«Tibbiy muolajalar bilan yuqish (transplantatsiya, organ va to'qima, qon mahsulotlari, sterilizatsiya buzilishi) iatrogen yo'l deyiladi.»"
+  },
+  {
+   "q": "Grippda yuqumlilik davri qachondan boshlanadi?",
+   "c": "Belgilardan 1 kun oldin",
+   "w": [
+    "Toshmadan 4 kun oldin",
+    "Belgilardan 4 kun keyin",
+    "Umr bo'yi"
+   ],
+   "x": "«Yuqumlilik davri turlicha: grippda belgilar boshlanishidan 1 kun oldin, qizamiqda toshmadan 4 kun oldin, OIV da umr bo'yi.»"
+  },
+  {
+   "q": "Qaysi viruslar kam yuqumli hisoblanadi?",
+   "c": "Gepatit B va OIV",
+   "w": [
+    "Qizamiq va suvchechak",
+    "Suvchechak va parotit",
+    "Qizamiq va parotit"
+   ],
+   "x": "«Qizamiq (R0 12–18), suvchechak va parotit juda yuqumli, gepatit B va OIV kam yuqumli (maxsus yo'llar bilan).»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Postanalitik xatolar laboratoriya xatolarining qancha qismini tashkil qiladi?",
+   "c": "Taxminan 15–20 foizini",
+   "w": [
+    "Taxminan 5–10 foizini",
+    "Taxminan 30–40 foizini",
+    "Taxminan 50–60 foizini"
+   ],
+   "x": "«Bu bosqichda xatolar laboratoriya xatolarining taxminan 15–20 foizini tashkil qiladi»"
+  },
+  {
+   "q": "Yuqori xavfli natijalar (OIV musbat) qanday tasdiqlanadi?",
+   "c": "Ikki bosqichli tasdiqlanadi",
+   "w": [
+    "Avtomatik tasdiqlanadi",
+    "Bir bosqichli tasdiqlanadi",
+    "Darhol yuboriladi"
+   ],
+   "x": "«Yuqori xavfli natijalar (OIV musbat) ikki bosqichli tasdiqlanadi.»"
+  },
+  {
+   "q": "Hisoblash xatolari xavfini nima kamaytiradi?",
+   "c": "Avtomatik tizim va qayta tekshiruv",
+   "w": [
+    "Qo'lda hisoblash va ko'chirish",
+    "Mutaxassis izohi va imzo",
+    "Titr va miqdorni ko'chirish"
+   ],
+   "x": "«Qo'lda hisoblash xatoga moyil, avtomatik tizim va qayta tekshiruv xavfni kamaytiradi.»"
+  },
+  {
+   "q": "Natijani kiritishdagi xatolarni nima sezilarli kamaytiradi?",
+   "c": "Avtomatik ko'chirish va shtrix-kod",
+   "w": [
+    "Qo'lda ikki marta yozish",
+    "Natijani jimgina almashtirish",
+    "Telefon orqali yuborish"
+   ],
+   "x": "«Axborot tizimida avtomatik ko'chirish va shtrix-kod bu xatolarni sezilarli kamaytiradi.»"
+  },
+  {
+   "q": "Noaniq (equivocal) natija bilan nima qilinadi?",
+   "c": "Takrorlanadi yoki boshqa usul bilan tasdiqlanadi",
+   "w": [
+    "Aniq musbat sifatida shifokorga beriladi",
+    "Aniq manfiy sifatida shifokorga beriladi",
+    "Tuzatilgan hisobot sifatida arxivlanadi"
+   ],
+   "x": "«Ular takrorlanadi, boshqa usul bilan tasdiqlanadi yoki yangi namuna so'raladi.»"
+  },
+  {
+   "q": "Bemor ma'lumotlari va natijalar kimlarga beriladi?",
+   "c": "Faqat vakolatli shaxslarga",
+   "w": [
+    "Tasodifiy shaxslarga",
+    "Telefon orqali so'ragan shaxslarga",
+    "Ochiq kanal foydalanuvchilariga"
+   ],
+   "x": "«Bemor ma'lumotlari va natijalar faqat vakolatli shaxslarga beriladi.»"
+  },
+  {
+   "q": "Natijada xato aniqlansa, nima beriladi?",
+   "c": "Tuzatilgan hisobot",
+   "w": [
+    "Jimgina almashtirilgan natija",
+    "Yangi namuna",
+    "Mutaxassis izohi"
+   ],
+   "x": "«Natija xato aniqlansa, tuzatilgan hisobot beriladi, avvalgi natija bilan qanday farq qilishi ko'rsatiladi, shifokor xabardor qilinadi.»"
+  },
+  {
+   "q": "Namuna muddatidan oldin tashlab yuborilsa, nima imkonsiz bo'ladi?",
+   "c": "Qayta tekshiruv",
+   "w": [
+    "Natijani tasdiqlash",
+    "Hisobotni rasmiylashtirish",
+    "Natijani yetkazish"
+   ],
+   "x": "«Muddatidan oldin tashlab yuborish yoki saqlash joyida adashish qayta tekshiruvni imkonsiz qiladi.»"
+  },
+  {
+   "q": "Natija kechikishining sabablaridan biri qaysi?",
+   "c": "Reagent yetishmasligi",
+   "w": [
+    "Shtrix-kod ishlatish",
+    "Xodimlar malakasi",
+    "Avtomatik tekshiruvlar"
+   ],
+   "x": "«Kechikish sabablari: reagent yetishmasligi, uskuna nosozligi, ish yuki, axborot tizimi uzilishi.»"
+  },
+  {
+   "q": "Muhim (kritik) natijalar qanday xabar qilinadi?",
+   "c": "Darhol va tasdiqlanib",
+   "w": [
+    "Kechikib va tasodifiy",
+    "Qo'lda va ochiq kanal orqali",
+    "Arxivdan keyin"
+   ],
+   "x": "«Muhim (kritik) natijalar (masalan, xavfli virus, yangi OIV tashxisi) darhol, belgilangan yo'l bilan va tasdiqlanib xabar qilinadi.»"
+  }
+ ],
+ "058": [
+  {
+   "q": "Immunoblotda virus oqsillari qanday ko'rsatkich bo'yicha ajratiladi?",
+   "c": "Molekulyar og'irligi bo'yicha",
+   "w": [
+    "Chiziq joylashuvi bo'yicha",
+    "Zardob inkubatsiyasi bo'yicha",
+    "Nazorat chiziqlari bo'yicha"
+   ],
+   "x": "«Virus oqsillari poliakrilamid gelda elektroforez bilan molekulyar og'irligi bo'yicha ajratiladi, keyin membranaga (nitrotsellyuloza yoki PVDF) ko'chiriladi.»"
+  },
+  {
+   "q": "Oqsillar elektroforezdan keyin qaysi membranaga ko'chiriladi?",
+   "c": "Nitrotsellyuloza yoki PVDF",
+   "w": [
+    "Poliakrilamid yoki PVDF",
+    "Nitrotsellyuloza yoki poliakrilamid",
+    "Konyugat yoki PVDF"
+   ],
+   "x": "«Virus oqsillari poliakrilamid gelda elektroforez bilan molekulyar og'irligi bo'yicha ajratiladi, keyin membranaga (nitrotsellyuloza yoki PVDF) ko'chiriladi.»"
+  },
+  {
+   "q": "Membranani bloklashdan maqsad nima?",
+   "c": "Nospesifik bog'lanishni kamaytirish",
+   "w": [
+    "Nospesifik bog'lanishni oshirish",
+    "Nazorat chiziqlarini kamaytirish",
+    "Zardob inkubatsiyasini kamaytirish"
+   ],
+   "x": "«Membranani bloklash (nospesifik bog'lanishni kamaytirish).»"
+  },
+  {
+   "q": "OIV immunoblotida musbat natija uchun nechta env chizig'i bo'lishi kerak?",
+   "c": "Kamida ikkita env chizig'i",
+   "w": [
+    "Faqat bitta env chizig'i",
+    "Kamida uchta env chizig'i",
+    "Bitta gag chizig'i"
+   ],
+   "x": "«Musbat natija uchun odatda kamida ikkita env chizig'i (yoki env va gag/pol) bo'lishi kerak.»"
+  },
+  {
+   "q": "Noaniq natijada qancha vaqtdan keyin yangi namuna olinadi?",
+   "c": "2–4 haftadan keyin",
+   "w": [
+    "1–2 haftadan keyin",
+    "2–4 haftadan oldin",
+    "4 haftadan oldin"
+   ],
+   "x": "«Noaniq natijada 2–4 haftadan keyin yangi namuna yoki molekulyar test (PZR) o'tkaziladi.»"
+  },
+  {
+   "q": "Nazorat chiziqlari bo'lmasa, natija qanday hisoblanadi?",
+   "c": "Natija yaroqsiz",
+   "w": [
+    "Natija musbat",
+    "Natija manfiy",
+    "Natija noaniq"
+   ],
+   "x": "«Nazorat chiziqlari bo'lmasa, natija yaroqsiz.»"
+  },
+  {
+   "q": "Immunoblot sezgirligi qaysi sharoitda past bo'ladi?",
+   "c": "Erta infeksiyada",
+   "w": [
+    "Serokonversiyadan keyin",
+    "Gemolizsiz zardobda",
+    "Musbat nazoratda"
+   ],
+   "x": "«Sezgirligi erta infeksiyada past, oyna davrida noaniq bo'lishi mumkin.»"
+  },
+  {
+   "q": "PZR nimani aniqlaydi?",
+   "c": "Virusni",
+   "w": [
+    "Antitelolarni",
+    "Oqsil chiziqlarini",
+    "Nazorat chiziqlarini"
+   ],
+   "x": "«Immunoblot antitelolarni aniqlaydi, PZR esa virusni.»"
+  },
+  {
+   "q": "Qaysi oqsillar (gp41, gp120) antitelolari eng barqaror va uzoq saqlanadi?",
+   "c": "Env oqsillari",
+   "w": [
+    "Gag oqsillari",
+    "Pol oqsillari",
+    "Nazorat oqsillari"
+   ],
+   "x": "«Masalan, gag oqsillariga (p24) antitelolar infeksiyaning erta davrida paydo bo'ladi, env oqsillariga (gp41, gp120) antitelolar esa eng barqaror va uzoq saqlanadi.»"
+  },
+  {
+   "q": "Immunoblotda qaysi modda zaharli hisoblanadi?",
+   "c": "Akrilamid",
+   "w": [
+    "Nitrotsellyuloza",
+    "Substrat",
+    "Konyugat"
+   ],
+   "x": "«Akrilamid zaharli, qo'lqop bilan ishlanadi.»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Adsorbsiya bosqichida virus yuza oqsili qaysi tuzilmaga bog'lanadi?",
+   "c": "O'ziga xos retseptor",
+   "w": [
+    "Hujayra ribosomasi",
+    "Endosoma membranasi",
+    "Hujayra yadrosi"
+   ],
+   "x": "«Birinchi bosqichda virus yuza oqsili hujayra yuzasidagi o'ziga xos retseptorga bog'lanadi.»"
+  },
+  {
+   "q": "SARS-CoV-2 qaysi retseptorga birikadi?",
+   "c": "ACE2",
+   "w": [
+    "CD4",
+    "Sialik kislota",
+    "Xemokin retseptori"
+   ],
+   "x": "«OIV CD4 va xemokin retseptorlari, gripp viruslari sialik kislota, SARS-CoV-2 esa ACE2 ga birikadi.»"
+  },
+  {
+   "q": "Amantadin qaysi bosqichni cheklaydi?",
+   "c": "Qobiqni yo'qotish",
+   "w": [
+    "Genom replikatsiyasi",
+    "Biosintez bosqichi",
+    "Chiqish bosqichi"
+   ],
+   "x": "«Amantadin gripp virusining M2 ion kanalini to'sib, qobiqni yo'qotishni cheklaydi.»"
+  },
+  {
+   "q": "Poksviruslar qayerda ko'payadi?",
+   "c": "Sitoplazmada",
+   "w": [
+    "Hujayra yadrosida",
+    "Endosomada",
+    "Hujayra devorida"
+   ],
+   "x": "«Poksviruslar esa sitoplazmada o'z fermentlari bilan ko'payadi.»"
+  },
+  {
+   "q": "Retroviruslar teskari transkripsiya bilan nima hosil qiladi?",
+   "c": "DNK",
+   "w": [
+    "mRNK",
+    "Poliprotein",
+    "Kapsid oqsili"
+   ],
+   "x": "«Retroviruslar teskari transkripsiya bilan DNK hosil qiladi va xromosomaga integratsiyalanadi.»"
+  },
+  {
+   "q": "Yetilmagan zarrachalar qaysi ferment ta'sirida yetiladi?",
+   "c": "Proteaza",
+   "w": [
+    "Polimeraza",
+    "Neyraminidaza",
+    "Transkriptaza"
+   ],
+   "x": "«Yetilmagan zarrachalar proteaza ta'sirida yetiladi.»"
+  },
+  {
+   "q": "Qobiqli viruslar hujayradan qanday chiqadi?",
+   "c": "Kurtaklanib chiqadi",
+   "w": [
+    "Hujayrani parchalab chiqadi",
+    "Endosomada chiqadi",
+    "Integratsiyalanib chiqadi"
+   ],
+   "x": "«Qobiqli viruslar kurtaklanib chiqadi, shunda hujayra ancha vaqt tirik qoladi va virus ishlab chiqarishda davom etadi.»"
+  },
+  {
+   "q": "Oseltamivir qaysi fermentni bloklaydi?",
+   "c": "Neyraminidazani",
+   "w": [
+    "Proteazani",
+    "Integrazani",
+    "Polimerazani"
+   ],
+   "x": "«Oseltamivir va zanamivir neyraminidazani bloklab, yangi virionlarning chiqishini cheklaydi.»"
+  },
+  {
+   "q": "Mo'tadil fagda genomning xromosomaga qo'shilishi qanday deyiladi?",
+   "c": "Lizogeniya",
+   "w": [
+    "Eklips",
+    "Lizis",
+    "Transkripsiya"
+   ],
+   "x": "«Litik fagda hujayra o'ladi, mo'tadil fagda esa genom xromosomaga qo'shilib profagga aylanadi. Bu hodisa lizogeniya deyiladi.»"
+  },
+  {
+   "q": "Virion buzilgach, qaysi davr boshlanadi?",
+   "c": "Eklips davri",
+   "w": [
+    "Plato davri",
+    "Lizis davri",
+    "Adsorbsiya davri"
+   ],
+   "x": "«Reproduksiya davomida virion buziladi, ya'ni eklips davri boshlanadi, keyin yangi zarrachalar paydo bo'ladi.»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Jarrohlik niqobi nimadan himoya qilmaydi?",
+   "c": "Aerozoldan",
+   "w": [
+    "Tomchilardan",
+    "Sachrashdan",
+    "Ifloslanishdan"
+   ],
+   "x": "«Jarrohlik niqobi tomchilardan va sachrashdan himoya qiladi, lekin aerozoldan emas.»"
+  },
+  {
+   "q": "Respirator fit-test qanday muddatda o'tkaziladi?",
+   "c": "Yiliga bir marta",
+   "w": [
+    "Yiliga ikki marta",
+    "Ishdan oldin bir marta",
+    "Ishdan keyin bir marta"
+   ],
+   "x": "«Respirator fit-test yiliga bir marta o'tkaziladi.»"
+  },
+  {
+   "q": "SHHVni yechishda oxirida nima yechiladi?",
+   "c": "Niqob yoki respirator",
+   "w": [
+    "Qo'lqop yoki qalqon",
+    "Xalat yoki bahila",
+    "Ko'zoynak yoki qalqon"
+   ],
+   "x": "«Eng ifloslangan qismlar birinchi: qo'lqop, qalqon yoki ko'zoynak, xalat (tashqi tomoni ichkariga), oxirida niqob yoki respirator.»"
+  },
+  {
+   "q": "Qaysi qo'lqop allergiyani kamaytiradi?",
+   "c": "Nitril",
+   "w": [
+    "Lateks",
+    "Vinil",
+    "Jarrohlik"
+   ],
+   "x": "«Lateks, nitril, vinil turlari bor: nitril allergiyani kamaytiradi va kimyoviy moddalarga chidamli.»"
+  },
+  {
+   "q": "Qaysi vosita himoya vositasi hisoblanmaydi?",
+   "c": "Kontakt linzalar",
+   "w": [
+    "Yuz qalqoni",
+    "Yon himoyali ko'zoynak",
+    "Bahila"
+   ],
+   "x": "«Kontakt linzalar himoya vositasi hisoblanmaydi.»"
+  },
+  {
+   "q": "Laboratoriyada qanday poyabzal taqiqlanadi?",
+   "c": "Ochiq poyabzal",
+   "w": [
+    "Yopiq poyabzal",
+    "Sirpanmaydigan poyabzal",
+    "Suyuqlik o'tkazmaydigan poyabzal"
+   ],
+   "x": "«Ochiq poyabzal laboratoriyada taqiqlanadi.»"
+  },
+  {
+   "q": "Qayta ishlatiladigan SHHV ish tugagach nima qilinadi?",
+   "c": "Dezinfeksiya qilinadi yoki avtoklavlanadi",
+   "w": [
+    "Xavfli chiqindi sifatida tashlanadi",
+    "Ombor qoldig'iga qo'shiladi",
+    "Ish zonasidan tashqariga chiqariladi"
+   ],
+   "x": "«Qayta ishlatiladigan SHHV (xalat, qalqon, ko'zoynak) ish tugagach dezinfeksiya qilinadi yoki avtoklavlanadi, yuviladi va toza joyda saqlanadi.»"
+  },
+  {
+   "q": "Past xavfda qaysi SHHV tanlanadi?",
+   "c": "Xalat va qo'lqop",
+   "w": [
+    "Respirator va qalqon",
+    "Ko'zoynak va kombinezon",
+    "Kombinezon va bahila"
+   ],
+   "x": "«Past xavfda xalat va qo'lqop, o'rtacha xavfda ko'zoynak, yuqori xavfda to'liq himoya (respirator, qalqon, kombinezon).»"
+  },
+  {
+   "q": "SHHV nimani almashtirmaydi?",
+   "c": "Muhandislik nazoratini",
+   "w": [
+    "Xavf baholash natijasini",
+    "Xodimlarni o'qitishni",
+    "Xavf guruhini"
+   ],
+   "x": "«SHHV muhandislik nazoratini almashtirmaydi.»"
+  },
+  {
+   "q": "Avariyada ifloslangan SHHV bilan nima qilinadi?",
+   "c": "Darhol yechiladi",
+   "w": [
+    "Almashtirilmaydi",
+    "Qayta kiyiladi",
+    "Ish oxirida yechiladi"
+   ],
+   "x": "«Avariya bo'lsa, ifloslangan SHHV darhol yechiladi, teri yuviladi, tibbiy yordam ko'rsatiladi.»"
+  }
+ ]
+}

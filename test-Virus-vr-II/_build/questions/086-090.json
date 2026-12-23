@@ -1,0 +1,512 @@
+{
+ "086": [
+  {
+   "q": "Zardob ajratish uchun qon ivigach sentrifuga qanday tezlik va vaqtda ishlatiladi?",
+   "c": "1000–2000 g da 10–15 daqiqa",
+   "w": [
+    "1500–2000 g da 10 daqiqa",
+    "100000 g da 1–2 soat",
+    "14000 g gacha 30 daqiqa"
+   ],
+   "x": "«Zardob uchun qon ivigach, 1000–2000 g da 10–15 daqiqa; plazma uchun antikoagulyantli qon 1500–2000 g da 10 daqiqa.»"
+  },
+  {
+   "q": "Viruslarni cho'ktirish uchun qaysi sentrifuga ishlatiladi?",
+   "c": "ultrasentrifuga",
+   "w": [
+    "mikrosentrifuga",
+    "sovutgichli sentrifuga",
+    "stol usti sentrifuga"
+   ],
+   "x": "«yuqori tezlikli sentrifuga va ultrasentrifuga (viruslarni cho'ktirish, 100000 g va undan yuqori) farqlanadi.»"
+  },
+  {
+   "q": "Qaysi rotor probirkani aylanishda gorizontal holatga keltiradi?",
+   "c": "Gorizontal rotor",
+   "w": [
+    "Burchakli rotor",
+    "Germetik qopqoqli rotor",
+    "Ultrasentrifuga rotori"
+   ],
+   "x": "«Gorizontal (swing-out) rotor probirkani aylanishda gorizontal holatga keltiradi, cho'kma tekis.»"
+  },
+  {
+   "q": "Probirkalar soni toq bo'lsa, rotorni muvozanatlash uchun nima ishlatiladi?",
+   "c": "muvozanat probirkasi",
+   "w": [
+    "germetik stakan",
+    "himoya qopqoqli idish",
+    "yoriqsiz shisha probirka"
+   ],
+   "x": "«Toq sonli probirka bo'lsa, suv bilan to'ldirilgan muvozanat probirkasi ishlatiladi.»"
+  },
+  {
+   "q": "Sentrifuga idishi sinsa yoki namuna to'kilsa, aerozol cho'kishi uchun qancha kutiladi?",
+   "c": "30 daqiqa",
+   "w": [
+    "bir necha daqiqa",
+    "10 daqiqa",
+    "15 daqiqa"
+   ],
+   "x": "«aerozol cho'kishi uchun 30 daqiqa kutiladi, to'liq himoyada qopqoq ochiladi»"
+  },
+  {
+   "q": "Tormoz ishlatilsa, sentrifugada qanday xavf paydo bo'ladi?",
+   "c": "aralashish xavfi",
+   "w": [
+    "titrash xavfi",
+    "korroziya xavfi",
+    "aerozol xavfi"
+   ],
+   "x": "«Sentrifuga o'zi to'xtaydi (tormoz ishlatilsa, aralashish xavfi), rotor to'liq to'xtagandan keyin qopqoq ochiladi.»"
+  },
+  {
+   "q": "Sentrifuga devordan va boshqa jihozlardan qanday masofada turishi kerak?",
+   "c": "kamida 30 sm",
+   "w": [
+    "kamida 10 sm",
+    "kamida 15 sm",
+    "kamida 1,5 sm"
+   ],
+   "x": "«devordan va boshqa jihozlardan kamida 30 sm uzoqlikda, shamollanadigan joyda turadi»"
+  },
+  {
+   "q": "Markazdan qochirma kuch aylanish tezligidan tashqari qaysi kattalikka bog'liq?",
+   "c": "rotor radiusi",
+   "w": [
+    "rotor materiali",
+    "rotor muddati",
+    "namuna og'irligi"
+   ],
+   "x": "«Kuch g (erkin tushish tezlanishi) birligida ifodalanadi va rotor radiusi hamda aylanish tezligiga bog'liq.»"
+  },
+  {
+   "q": "Viruslar saxaroza yoki seziy xlorid gradientida qaysi xususiyat bo'yicha tozalanadi?",
+   "c": "zichlik bo'yicha",
+   "w": [
+    "kattalik bo'yicha",
+    "og'irlik bo'yicha",
+    "tezlik bo'yicha"
+   ],
+   "x": "«Saxaroza yoki seziy xlorid gradientida zichlik bo'yicha tozalanadi.»"
+  },
+  {
+   "q": "Yuqumli namunalarning qopqoqlari qayerda ochiladi?",
+   "c": "biologik xavfsizlik shkafida",
+   "w": [
+    "sovutgichli sentrifugada",
+    "germetik stakanda",
+    "himoya qopqoqli idishda"
+   ],
+   "x": "«Qopqoqlar biologik xavfsizlik shkafida ochiladi.»"
+  }
+ ],
+ "087": [
+  {
+   "q": "Suyuq azot qanday haroratga ega?",
+   "c": "minus 196 °C",
+   "w": [
+    "minus 78,5 °C",
+    "minus 80 °C",
+    "minus 20 °C"
+   ],
+   "x": "«Dyuar suyuq azot (minus 196 °C) yoki quruq muz saqlash uchun mo'ljallangan, vakuum izolyatsiyali idish.»"
+  },
+  {
+   "q": "Dyuar qopqog'i qattiq yopilsa, qanday xavf tug'iladi?",
+   "c": "portlash xavfi",
+   "w": [
+    "sovuq kuyish xavfi",
+    "bo'g'ilish xavfi",
+    "ifloslanish xavfi"
+   ],
+   "x": "«Qopqoq bug' chiqishi uchun bo'sh o'rnatilgan (qattiq yopilmaydi), aks holda bosim ko'tarilib portlash xavfi tug'iladi.»"
+  },
+  {
+   "q": "Suyuq azot qaynaganda qancha barobar gaz hosil qiladi?",
+   "c": "700 barobar",
+   "w": [
+    "196 barobar",
+    "37 barobar",
+    "10 barobar"
+   ],
+   "x": "«qaynash jarayonida 700 barobar gaz hosil qiladi»"
+  },
+  {
+   "q": "Suyuq azot yopiq xonada kislorodni siqib chiqarsa, nimaga olib kelishi mumkin?",
+   "c": "bo'g'ilishga",
+   "w": [
+    "sovuq kuyishga",
+    "portlashga",
+    "sinishga"
+   ],
+   "x": "«Yopiq xonada kislorodni siqib chiqarib, bo'g'ilishga olib kelishi mumkin.»"
+  },
+  {
+   "q": "Namuna azotga tushirilishidan oldin qanday tezlikda sovutiladi?",
+   "c": "1 °C/daqiqa",
+   "w": [
+    "10 °C/daqiqa",
+    "37 °C/daqiqa",
+    "4 °C/daqiqa"
+   ],
+   "x": "«asta-sekin (1 °C/daqiqa) sovutiladi (-80 °C da), keyin azotga tushiriladi.»"
+  },
+  {
+   "q": "Sovuq kuyish bo'lsa, joy qanday suv bilan yuviladi?",
+   "c": "iliq suv",
+   "w": [
+    "issiq suv",
+    "sovuq suv",
+    "37 °C suv"
+   ],
+   "x": "«Sovuq kuyish bo'lsa, joy iliq (issiq emas) suv bilan yuviladi va tibbiy yordam.»"
+  },
+  {
+   "q": "Dyuarda o'zaro ifloslanish xavfi qaysi saqlash sharoitida kam bo'ladi?",
+   "c": "bug' fazasi",
+   "w": [
+    "suyuq faza",
+    "quruq muz",
+    "yopiq idish"
+   ],
+   "x": "«bug' fazasi xavfsizroq, o'zaro ifloslanish xavfi kam»"
+  },
+  {
+   "q": "Quruq muz sublimatsiya qilganda qanday gaz hosil bo'ladi?",
+   "c": "CO2 gazi",
+   "w": [
+    "azot gazi",
+    "kislorod gazi",
+    "bug' gazi"
+   ],
+   "x": "«Quruq muz sublimatsiya qilib, CO2 gazi hosil qiladi, yopiq idishda bosim ko'tarilib portlaydi»"
+  },
+  {
+   "q": "Dyuar tashqi holatida qaysi belgi vakuum buzilishini bildiradi?",
+   "c": "yaltirash, muzlash",
+   "w": [
+    "azot sathi",
+    "qopqoq muhri",
+    "harorat tekshiruvi"
+   ],
+   "x": "«Azot sathi, dyuar tashqi holati (yaltirash, muzlash - vakuum buzilishi belgisi), qopqoq muhri va harorat tekshiriladi.»"
+  },
+  {
+   "q": "Dyuarlarni qayerda odam bilan tashish mumkin emas?",
+   "c": "lift ichida",
+   "w": [
+    "aravachada",
+    "yopiq xonada",
+    "aviatashishda"
+   ],
+   "x": "«Dyuarlarni lift ichida odam bilan tashish mumkin emas.»"
+  }
+ ],
+ "088": [
+  {
+   "q": "Immunoblotingda oqsillar gel elektroforezida qaysi xususiyat bo'yicha ajratiladi?",
+   "c": "molekulyar og'irligi bo'yicha",
+   "w": [
+    "antigen-antitelo bo'yicha",
+    "marker bo'yicha",
+    "gel kontsentratsiyasi bo'yicha"
+   ],
+   "x": "«oqsillarni gel elektroforezida molekulyar og'irligi bo'yicha ajratish»"
+  },
+  {
+   "q": "Oqsillar ko'chiriladigan membranalardan biri qaysi?",
+   "c": "PVDF",
+   "w": [
+    "poliakrilamid",
+    "akrilamid",
+    "tijorat tasmasi"
+   ],
+   "x": "«gel dan membranaga (nitrotsellyuloza yoki PVDF) ko'chirish (blotting)»"
+  },
+  {
+   "q": "Ko'chirish samaradorligi qaysi bo'yoq bilan tekshiriladi?",
+   "c": "Ponso bo'yog'i",
+   "w": [
+    "xromogen substrat",
+    "marker bo'yog'i",
+    "nazorat zardobi"
+   ],
+   "x": "«Ko'chirish samaradorligi Ponso bo'yog'i bilan tekshirilishi mumkin.»"
+  },
+  {
+   "q": "Blokirovka nimaning oldini olish uchun o'tkaziladi?",
+   "c": "nospesifik bog'lanish",
+   "w": [
+    "o'ziga xos bog'lanish",
+    "oqsil denaturatsiyasi",
+    "signal pasayishi"
+   ],
+   "x": "«Membrana bog'lanmagan joylari nospesifik bog'lanishning oldini olish uchun blokirovka qilinadi»"
+  },
+  {
+   "q": "Blokirovka vaqti qancha davom etadi?",
+   "c": "30–60 daqiqa",
+   "w": [
+    "2–4 daqiqa",
+    "60 daqiqa",
+    "30 daqiqa"
+   ],
+   "x": "«Blokirovka vaqti odatda 30–60 daqiqa.»"
+  },
+  {
+   "q": "Birlamchi antitelo sifatida nima ishlatiladi?",
+   "c": "bemor zardobi",
+   "w": [
+    "virus lizati",
+    "ferment substrati",
+    "marker"
+   ],
+   "x": "«Birlamchi antitelo (bemor zardobi yoki tadqiqot antitelosi) membrana bilan inkubatsiya qilinadi va nishon oqsilga bog'lanadi.»"
+  },
+  {
+   "q": "Immunoblotingda qaysi aniqlash usuli sezgirroq?",
+   "c": "xemilyuminessent",
+   "w": [
+    "xromogen",
+    "densitometriya",
+    "elektroforez"
+   ],
+   "x": "«Xromogen usul oddiy, xemilyuminessent sezgirroq.»"
+  },
+  {
+   "q": "OIV immunoblotida musbat natija uchun kamida nechta env chizig'i kerak?",
+   "c": "kamida ikkita env chizig'i",
+   "w": [
+    "kamida bitta env chizig'i",
+    "kamida ikkita p24 chizig'i",
+    "kamida ikkita gag chizig'i"
+   ],
+   "x": "«Musbat natija belgilangan mezonlar bo'yicha (masalan, kamida ikkita env chizig'i: gp160, gp120, gp41 yoki bir gp va p24) beriladi.»"
+  },
+  {
+   "q": "Noaniq natija bo'lsa, qancha vaqtdan keyin qayta tekshiriladi?",
+   "c": "2–4 haftadan keyin",
+   "w": [
+    "30–60 daqiqadan keyin",
+    "2–4 daqiqadan keyin",
+    "60 daqiqadan keyin"
+   ],
+   "x": "«Noaniq natija bo'lsa, 2–4 haftadan keyin qayta tekshiriladi yoki RNK testi o'tkaziladi.»"
+  },
+  {
+   "q": "Immunobloting uchun virus lizatlari qanday bo'lishi kerak?",
+   "c": "inaktivlangan",
+   "w": [
+    "rekombinant",
+    "qirqilgan",
+    "fosforillangan"
+   ],
+   "x": "«Virus lizatlari inaktivlangan bo'lishi kerak.»"
+  }
+ ],
+ "089": [
+  {
+   "q": "Laboratoriya kamida necha kunlik ish zahirasini saqlashi tavsiya etiladi?",
+   "c": "30 kunlik",
+   "w": [
+    "20–30 kunlik",
+    "2–3 kunlik",
+    "5 kunlik"
+   ],
+   "x": "«Odatda laboratoriya kamida 30 kunlik (bir oylik) ish zahirasini, yuqori xavfli yoki chekka muassasalar esa 60–90 kunlik zahirani saqlashi tavsiya etiladi.»"
+  },
+  {
+   "q": "Minimal daraja (buyurtma nuqtasi) qaysi kattaliklarning ko'paytmasidan hisoblanadi?",
+   "c": "yetkazib berish muddati va kunlik sarf",
+   "w": [
+    "ombor hajmi va saqlash muddati",
+    "xodim soni va xona maydoni",
+    "narx va kunlik sarf"
+   ],
+   "x": "«yetkazib berish muddati va kunlik sarfning ko'paytmasi»"
+  },
+  {
+   "q": "Gipoxlorit ish eritmasining yaroqlilik muddati qancha?",
+   "c": "24 soat",
+   "w": [
+    "30 kun",
+    "60–90 kun",
+    "2–3 soat"
+   ],
+   "x": "«ish eritmasi kunlik (gipoxlorit 24 soat)»"
+  },
+  {
+   "q": "Laboratoriya kuniga 5 litr ishchi gipoxlorit eritmasi ishlatsa, bir oylik zahira qancha bo'ladi?",
+   "c": "150 litr",
+   "w": [
+    "5 litr",
+    "30 litr",
+    "24 litr"
+   ],
+   "x": "«Laboratoriya kuniga 5 litr ishchi gipoxlorit eritmasi ishlatsa, bir oylik zahira 150 litr eritmaga, ya'ni tegishli konsentrat miqdoriga to'g'ri keladi.»"
+  },
+  {
+   "q": "Hisobga qancha qo'shimcha xavfsizlik zahirasi qo'shiladi?",
+   "c": "20–30 foiz",
+   "w": [
+    "2–3 foiz",
+    "60–90 foiz",
+    "5 foiz"
+   ],
+   "x": "«Hisobga 20–30 foiz qo'shimcha xavfsizlik zahirasi qo'shiladi.»"
+  },
+  {
+   "q": "Fumigatsiya uchun zahirada qaysi vosita bo'lishi kerak?",
+   "c": "vodorod peroksid",
+   "w": [
+    "gipoxlorit",
+    "kvatner birikma",
+    "spirt"
+   ],
+   "x": "«chiqindi uchun gipoxlorit yoki avtoklavlash, fumigatsiya uchun vodorod peroksid»"
+  },
+  {
+   "q": "Gipoxlorit qaysi modda bilan alohida saqlanadi?",
+   "c": "kislota",
+   "w": [
+    "spirt",
+    "konsentrat",
+    "vodorod peroksid"
+   ],
+   "x": "«Turli kimyoviy moddalar (kislota va gipoxlorit) alohida saqlanadi.»"
+  },
+  {
+   "q": "Biologik to'kilish uchun tayyor dezinfektant qayerda bo'ladi?",
+   "c": "avariya to'plamida",
+   "w": [
+    "asosiy omborda",
+    "ish zahirasida",
+    "dezinfeksiya jadvalida"
+   ],
+   "x": "«Biologik to'kilish uchun tayyor dezinfektant va yutuvchi material avariya to'plamida har ish joyida bo'ladi.»"
+  },
+  {
+   "q": "Zahira minimal darajaga yetganda nima qilinadi?",
+   "c": "buyurtma beriladi",
+   "w": [
+    "ombor qoldig'i sanaladi",
+    "zahira yo'q qilinadi",
+    "konsentratsiya tekshiriladi"
+   ],
+   "x": "«Minimal darajaga yetganda buyurtma beriladi.»"
+  },
+  {
+   "q": "Yangi partiya qabul qilinganda dezinfektantning qaysi ko'rsatkichi tekshiriladi?",
+   "c": "konsentratsiya",
+   "w": [
+    "ombor qoldig'i",
+    "narx",
+    "muddat"
+   ],
+   "x": "«Yangi partiya qabul qilinganda konsentratsiya tekshiriladi (test-chiziqlar).»"
+  }
+ ],
+ "090": [
+  {
+   "q": "Birinchi virus qachon va kim tomonidan aniqlangan?",
+   "c": "1892 yilda Dmitriy Ivanovskiy",
+   "w": [
+    "1898 yilda Beyerink",
+    "1911 yilda Peyton Rous",
+    "1935 yilda Uendell Stenli"
+   ],
+   "x": "«Birinchi virus 1892 yilda Dmitriy Ivanovskiy tomonidan tamaki mozaika kasalligi qo'zg'atuvchisi sifatida aniqlangan»"
+  },
+  {
+   "q": "Beyerink virus tushunchasini ilmiy muomalaga kiritib, agentni qanday atadi?",
+   "c": "tirik suyuq kontagiy",
+   "w": [
+    "filtrlanuvchi agent",
+    "bakteriya toksini",
+    "bakteriya sporasi"
+   ],
+   "x": "«(tirik suyuq kontagiy) deb atab, virus tushunchasini ilmiy muomalaga kiritdi»"
+  },
+  {
+   "q": "Leffler va Frosh qaysi kasallik qo'zg'atuvchisi filtrdan o'tishini ko'rsatdi?",
+   "c": "oyoq-og'iz kasalligi",
+   "w": [
+    "tamaki mozaika kasalligi",
+    "sariq isitma",
+    "tovuq sarkomasi"
+   ],
+   "x": "«1898 yilda Fridrix Leffler va Pol Frosh oyoq-og'iz kasalligi qo'zg'atuvchisi filtrdan o'tishini ko'rsatdi»"
+  },
+  {
+   "q": "Odamda birinchi aniqlangan virus qaysi?",
+   "c": "sariq isitma virusi",
+   "w": [
+    "poliomielit virusi",
+    "gripp virusi",
+    "qizamiq virusi"
+   ],
+   "x": "«Odamda birinchi virus 1901 yilda Uolter Rid boshchiligidagi komissiya tomonidan sariq isitma virusi sifatida aniqlangan.»"
+  },
+  {
+   "q": "Bakteriofaglarni 1915–1917 yillarda kimlar kashf etdi?",
+   "c": "Tuort va d'Erell",
+   "w": [
+    "Leffler va Frosh",
+    "Ruska va Knoll",
+    "Enders, Uoller va Robbins"
+   ],
+   "x": "«1915–1917 yillarda Tuort va d'Erell bakteriyalarda ko'payadigan viruslarni (bakteriofaglar) kashf etdi.»"
+  },
+  {
+   "q": "Uendell Stenli 1935 yilda tamaki mozaika virusini qanday holatda ajratdi?",
+   "c": "kristall holda",
+   "w": [
+    "suyuq holda",
+    "jonsiz holda",
+    "zararlangan holda"
+   ],
+   "x": "«1935 yilda Uendell Stenli tamaki mozaika virusini kristall holda ajratdi»"
+  },
+  {
+   "q": "Ruska va Knoll elektron mikroskopni qaysi yilda yaratdi?",
+   "c": "1931 yilda",
+   "w": [
+    "1939 yilda",
+    "1949 yilda",
+    "1952 yilda"
+   ],
+   "x": "«1931 yilda Ruska va Knoll elektron mikroskopni yaratdi»"
+  },
+  {
+   "q": "Enders, Uoller va Robbins 1949 yilda poliovirusni qayerda o'stirdi?",
+   "c": "hujayra kulturasida",
+   "w": [
+    "tovuq embrionida",
+    "hayvon organizmida",
+    "chinni filtrda"
+   ],
+   "x": "«1949 yilda Enders, Uoller va Robbins poliovirusni hujayra kulturasida o'stirdi»"
+  },
+  {
+   "q": "Xershi-Chase tajribasida faglar yordamida nima isbotlandi?",
+   "c": "genetik material DNK ekanini",
+   "w": [
+    "virus filtrdan o'tishini",
+    "virus kristallanishini",
+    "genetik material oqsil ekanini"
+   ],
+   "x": "«Faglar viruslarni o'rganish uchun qulay model bo'ldi va genetik materialning DNK ekanini isbotlashda (Xershi-Chase, 1952) asosiy rol o'ynadi.»"
+  },
+  {
+   "q": "Chechak qaysi yilda yo'qotildi?",
+   "c": "1980 yilda",
+   "w": [
+    "1901 yilda",
+    "1892 yilda",
+    "1898 yilda"
+   ],
+   "x": "«Chechak 1980 yilda yo'qotildi, poliomielit deyarli tugatildi.»"
+  }
+ ]
+}

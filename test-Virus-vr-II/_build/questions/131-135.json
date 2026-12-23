@@ -1,0 +1,552 @@
+{
+ "131": [
+  {
+   "q": "Maymun chechagi virusi genomida taxminan nechta juft nukleotid bor?",
+   "c": "taxminan 197 ming",
+   "w": [
+    "taxminan 200–250 ming",
+    "taxminan 21 ming",
+    "taxminan 13 ming"
+   ],
+   "x": "«ikki zanjirli DNK (taxminan 197 ming juft nukleotid) saqlaydi»"
+  },
+  {
+   "q": "2022-yilgi global tarqalish qaysi klad bilan bog'liq?",
+   "c": "II b kladi",
+   "w": [
+    "I klad",
+    "II a kladi",
+    "I b kladi"
+   ],
+   "x": "«2022-yilgi global tarqalish II b kladi bilan bog'liq.»"
+  },
+  {
+   "q": "Maymun chechagi virusining tabiiy rezervuari qaysi?",
+   "c": "Afrika kemiruvchilari",
+   "w": [
+    "laboratoriya maymunlari",
+    "kasal hayvonlar",
+    "ifloslangan choyshablar"
+   ],
+   "x": "«Tabiiy rezervuar Afrika kemiruvchilari (arqon sincaplari, qopli kalamushlar).»"
+  },
+  {
+   "q": "Maymun chechagida inkubatsiya davri qancha davom etadi?",
+   "c": "3–21 kun",
+   "w": [
+    "1–3 kun",
+    "2–4 hafta",
+    "2–8 kun"
+   ],
+   "x": "«Inkubatsiya 3–21 kun (odatda 6–13 kun).»"
+  },
+  {
+   "q": "Maymun chechagini suvchechakdan farqlashda qaysi belgi muhim hisoblanadi?",
+   "c": "limfa tugunlarining kattalashishi",
+   "w": [
+    "bosh og'rig'i va isitma",
+    "mushak og'rig'i va holsizlik",
+    "pufakchali toshma va isitma"
+   ],
+   "x": "«holsizlik va limfa tugunlarining kattalashishi (muhim farqlovchi belgi)»"
+  },
+  {
+   "q": "Tashxis uchun eng yaxshi namuna qaysi?",
+   "c": "toshma elementi",
+   "w": [
+    "halqum surtmasi",
+    "siydik",
+    "rektal surtma"
+   ],
+   "x": "«Eng yaxshi namuna toshma elementi: pufakcha, yiringli pufakcha yoki qo'tir.»"
+  },
+  {
+   "q": "Maymun chechagi tashxisida asosiy usul qaysi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "elektron mikroskopiya usuli",
+    "hujayra kulturasi (Vero)",
+    "antigen testlari va serologiya"
+   ],
+   "x": "«Asosiy usul real vaqtli polimeraza zanjir reaksiyasi.»"
+  },
+  {
+   "q": "Elektron mikroskopiya poksvirus haqida nimani ajratmaydi?",
+   "c": "poksvirus turlarini",
+   "w": [
+    "poksvirus zarrachalarini",
+    "sitopatik ta'sirni",
+    "virus kladini"
+   ],
+   "x": "«Elektron mikroskopiya poksvirus zarrachalarini ko'rsatadi, lekin turlarini ajratmaydi.»"
+  },
+  {
+   "q": "Ko'p bemorlarda maymun chechagi qanday davolanadi?",
+   "c": "qo'llab-quvvatlovchi parvarish",
+   "w": [
+    "antiviral dorilar",
+    "tekovirimat va sidofovir",
+    "immunoglobulin va izolyatsiya"
+   ],
+   "x": "«Ko'p bemorlarda davolash qo'llab-quvvatlovchi: og'riq, suyuqlik, teri parvarishi, ikkilamchi infeksiya davosi.»"
+  },
+  {
+   "q": "Gumon qilingan holatning kontaktlari necha kun kuzatiladi?",
+   "c": "21 kun",
+   "w": [
+    "3 kun",
+    "6 kun",
+    "13 kun"
+   ],
+   "x": "«Gumon qilingan holat ajratiladi va laboratoriyaga yuboriladi, kontaktlar 21 kun kuzatiladi.»"
+  },
+  {
+   "q": "Homiladorlikda maymun chechagi virusi qanday yo'l bilan yuqishi mumkin?",
+   "c": "platsenta orqali",
+   "w": [
+    "nafas ajratmalari orqali",
+    "hayvon tishlashi orqali",
+    "ifloslangan choyshablar orqali"
+   ],
+   "x": "«Homiladorlikda platsenta orqali yuqishi mumkin.»"
+  }
+ ],
+ "132": [
+  {
+   "q": "Bakterial zotiljamdan farqli, virusli pnevmoniyada nima kam bo'ladi?",
+   "c": "balg'am",
+   "w": [
+    "quruq yo'tal",
+    "isitma",
+    "nafas qisilishi"
+   ],
+   "x": "«Bakterial zotiljamdan farqli, balg'am kam, leykotsitoz kam.»"
+  },
+  {
+   "q": "Mavsumiy epidemiyalarda virusli zotiljamning asosiy sababi qaysi viruslar?",
+   "c": "gripp A va B viruslari",
+   "w": [
+    "adenoviruslar",
+    "parainfluenza viruslari",
+    "rinovirus"
+   ],
+   "x": "«Gripp A va B viruslari mavsumiy epidemiyalarda va pandemiyalarda virusli zotiljamning asosiy sababi.»"
+  },
+  {
+   "q": "Chaqaloqlar va yosh bolalarda bronxiolit hamda zotiljamning asosiy sababi qaysi virus?",
+   "c": "RSV virusi",
+   "w": [
+    "gripp A virusi",
+    "parainfluenza virusi",
+    "adenovirus infeksiyasi"
+   ],
+   "x": "«RSV chaqaloqlar va yosh bolalarda bronxiolit va zotiljamning asosiy sababi, ayniqsa sovuq mavsumda.»"
+  },
+  {
+   "q": "RSV profilaktikasi uchun qaysi preparatlar mavjud?",
+   "c": "monoklonal antitelolar",
+   "w": [
+    "antiviral dorilar",
+    "kortikosteroidlar",
+    "A vitamini"
+   ],
+   "x": "«Profilaktika uchun monoklonal antitelolar (palivizumab, nirsevimab) va yangi vaksinalar (keksalar va homiladorlar uchun) mavjud.»"
+  },
+  {
+   "q": "COVID-19 pnevmoniyasi bilan qaysi holatlar birga bo'lishi mumkin?",
+   "c": "mikrotrombozlar va sitokin to'foni",
+   "w": [
+    "bronxiolit va krup",
+    "konyunktivit va faringit",
+    "gigant hujayrali pnevmoniya"
+   ],
+   "x": "«COVID-19 pnevmoniyasi tomir shikastlanishi, mikrotrombozlar va sitokin to'foni bilan birga bo'lishi mumkin.»"
+  },
+  {
+   "q": "Adenoviruslar epidemik chiqishlarni qaysi guruhda chaqiradi?",
+   "c": "harbiy yangi chaqirilganlar",
+   "w": [
+    "homiladorlar va keksalar",
+    "immuniteti susaygan odamlar",
+    "transplantatsiya bemorlari"
+   ],
+   "x": "«Adenoviruslar (ayniqsa 3, 7, 14, 21 turlar) bolalarda og'ir pnevmoniya va harbiy yangi chaqirilganlarda epidemik chiqishlar chaqiradi.»"
+  },
+  {
+   "q": "Gerpesvirus pnevmoniyasi davosida qaysi dorilar ishlatiladi?",
+   "c": "gansiklovir, asiklovir",
+   "w": [
+    "oseltamivir, baloksavir",
+    "sidofovir, palivizumab",
+    "nirsevimab, kortikosteroid"
+   ],
+   "x": "«Davolash antiviral dorilar (gansiklovir, asiklovir).»"
+  },
+  {
+   "q": "Qizamiqning eng ko'p uchraydigan asorati qaysi?",
+   "c": "qizamiq pnevmoniyasi",
+   "w": [
+    "suvchechak pnevmoniyasi",
+    "xantavirus sindromi",
+    "gripp pnevmoniyasi"
+   ],
+   "x": "«Qizamiq pnevmoniyasi qizamiqning eng ko'p uchraydigan asorati va bolalarda o'lim sababi.»"
+  },
+  {
+   "q": "Xantavirus o'pka sindromi qaysi yo'l bilan yuqadi?",
+   "c": "kemiruvchilar bilan aloqa orqali",
+   "w": [
+    "bemor bilan aloqa orqali",
+    "qushlar bilan aloqa orqali",
+    "aerozol hosil qiluvchi protseduralar orqali"
+   ],
+   "x": "«Xantavirus o'pka sindromi (Sin Nombre, Andes) o'tkir nafas yetishmovchiligi va shokni chaqiradi, letalligi yuqori. Kemiruvchilar bilan aloqa orqali.»"
+  },
+  {
+   "q": "Virusli zotiljamda eng sezgir tashxis usuli qaysi?",
+   "c": "multipleks real vaqtli RT-PZR",
+   "w": [
+    "antigen testlari va serologiya",
+    "kompyuter tomografiya va rentgen",
+    "qon tahlili va prokalsitonin"
+   ],
+   "x": "«Eng sezgir usul multipleks real vaqtli RT-PZR, ko'p virusni bir vaqtda aniqlaydi.»"
+  },
+  {
+   "q": "A(H5N1) va A(H7N9) qush grippi viruslari qaysi og'ir holatni chaqiradi?",
+   "c": "o'tkir respirator distress sindromi",
+   "w": [
+    "xantavirus o'pka sindromi va shok",
+    "bronxiolit va nafas qisilishi",
+    "krup va ikkilamchi infeksiya"
+   ],
+   "x": "«Qush grippi A(H5N1) va A(H7N9) viruslari og'ir o'pka shikastlanishi, o'tkir respirator distress sindromi va yuqori letallik bilan.»"
+  }
+ ],
+ "133": [
+  {
+   "q": "Metapnevmovirusda hujayra membranasi bilan birlashishni qaysi oqsil ta'minlaydi?",
+   "c": "F oqsili",
+   "w": [
+    "G oqsili",
+    "M oqsili",
+    "L oqsili"
+   ],
+   "x": "«F oqsili hujayra membranasi bilan birlashishni, G va SH esa bog'lanishni ta'minlaydi.»"
+  },
+  {
+   "q": "Metapnevmovirus mo'tadil iqlimda qachon avj oladi?",
+   "c": "qish oxiri va bahorda",
+   "w": [
+    "epidemik mavsumda",
+    "qish oxiridan keyin",
+    "RSV dan oldin"
+   ],
+   "x": "«Metapnevmovirus butun dunyoda uchraydi, mo'tadil iqlimda qish oxiri va bahorda avj oladi, ba'zan RSV dan keyin.»"
+  },
+  {
+   "q": "Metapnevmovirus infeksiyasida inkubatsiya davri qancha?",
+   "c": "3–6 kun",
+   "w": [
+    "5–10 kun",
+    "7–14 kun",
+    "bir-ikki hafta"
+   ],
+   "x": "«Yuqori yuqumlilik oilada va bolalar muassasalarida. Inkubatsiya davri 3–6 kun.»"
+  },
+  {
+   "q": "Qobiqli bo'lgani uchun metapnevmovirus nimalarga sezgir?",
+   "c": "spirtli antiseptiklar va sovun",
+   "w": [
+    "antibiotiklar va bronxodilatatorlar",
+    "ribavirin va immunoglobulin",
+    "monoklonal antitelolar va vaksina"
+   ],
+   "x": "«Qobiqli bo'lgani uchun virus spirtli antiseptiklar va sovunga sezgir.»"
+  },
+  {
+   "q": "Xavf guruhiga kiruvchi kattalar necha yoshdan boshlanadi?",
+   "c": "65 yoshdan kattalar",
+   "w": [
+    "5 yoshgacha bolalar",
+    "10 yoshdan kattalar",
+    "13 yoshgacha bolalar"
+   ],
+   "x": "«Xavf guruhlariga 5 yoshgacha, ayniqsa chala tug'ilgan bolalar, 65 yoshdan kattalar, surunkali o'pka va yurak kasalligi bor odamlar»"
+  },
+  {
+   "q": "Metapnevmovirus tashxisi uchun eng yaxshi namuna qaysi?",
+   "c": "burun-halqum surtmasi yoki aspirati",
+   "w": [
+    "balg'am yoki trakeal aspirat",
+    "bronxoalveolyar yuvindi yoki balg'am",
+    "qon yoki juft zardob"
+   ],
+   "x": "«Eng yaxshi namuna burun-halqum surtmasi yoki aspirati, kasallikning dastlabki kunlarida olinadi.»"
+  },
+  {
+   "q": "RT-PZR qaysi genlarga yo'naltiriladi?",
+   "c": "N, F yoki L genlariga",
+   "w": [
+    "G, SH yoki M2 genlariga",
+    "P, M yoki SH genlariga",
+    "N, G yoki P genlariga"
+   ],
+   "x": "«U N, F yoki L genlariga yo'naltiriladi va guruh A va B ni aniqlaydi.»"
+  },
+  {
+   "q": "Virus ajratishda sitopatik ta'sir necha kunda ko'rinadi?",
+   "c": "7–14 kun",
+   "w": [
+    "3–6 kun",
+    "5–10 kun",
+    "bir-ikki hafta"
+   ],
+   "x": "«Virus ajratish uchun maxsus hujayra kulturasi (LLC-MK2, Vero) va tripsin talab qilinadi, sitopatik ta'sir sekin (7–14 kun).»"
+  },
+  {
+   "q": "Antibiotiklar metapnevmovirus infeksiyasida qachon beriladi?",
+   "c": "bakterial asorat bo'lganda",
+   "w": [
+    "astma xuruji bo'lganda",
+    "gipoksemiya bo'lganda",
+    "immunosupressiya bo'lganda"
+   ],
+   "x": "«Antibiotiklar faqat bakterial asorat bo'lganda.»"
+  },
+  {
+   "q": "Immunitet davomiyligi qisqa bo'lgani uchun nima kerak bo'lishi mumkin?",
+   "c": "takroriy emlash",
+   "w": [
+    "aloqani cheklash",
+    "sirtlarni dezinfeksiya qilish",
+    "sun'iy nafas"
+   ],
+   "x": "«Immunitet davomiyligi qisqa bo'lgani uchun takroriy emlash kerak bo'lishi mumkin.»"
+  },
+  {
+   "q": "Metapnevmovirus namunasi qayerda ochiladi?",
+   "c": "biologik xavfsizlik shkafida",
+   "w": [
+    "sovuq zanjirda",
+    "virus transport muhitida",
+    "PZR zonalarida"
+   ],
+   "x": "«Namuna ochish biologik xavfsizlik shkafida, himoya vositalari bilan bajariladi.»"
+  }
+ ],
+ "134": [
+  {
+   "q": "OIV 1983 yilda qayerda ajratilgan?",
+   "c": "Parijdagi Pasteur institutida",
+   "w": [
+    "Kasalliklarni nazorat qilish markazida",
+    "Gallo guruhi laboratoriyasida",
+    "G'arbiy Afrika institutida"
+   ],
+   "x": "«Odamning immunitet tanqisligi virusi (OIV) 1983 yilda Parijdagi Pasteur institutida Fransua Barre-Sinussi va Lyuk Montanye boshchiligidagi guruh tomonidan limfadenopatiya sindromi bilan kasallangan bemordan ajratilgan.»"
+  },
+  {
+   "q": "OIV kashfiyoti uchun Nobel mukofoti qaysi yilda berilgan?",
+   "c": "2008 yilda",
+   "w": [
+    "1983 yilda",
+    "1986 yilda",
+    "1984 yilda"
+   ],
+   "x": "«Kashfiyot uchun 2008 yilda Nobel mukofoti berilgan.»"
+  },
+  {
+   "q": "Robert Gallo guruhi qaysi retrovirusni ajratgan?",
+   "c": "retrovirus HTLV-III",
+   "w": [
+    "retrovirus HTLV-I",
+    "retrovirus OIV-2",
+    "retrovirus SIVcpz"
+   ],
+   "x": "«1984 yilda AQShda Robert Gallo guruhi OITS bilan kasallangan bemorlardan retrovirusni (HTLV-III) ajratib, uni kasallikning sababi sifatida isbotladi»"
+  },
+  {
+   "q": "1981 yil iyun oyida Los-Anjelesda erkaklar orasida qaysi kasallik holatlari haqida xabar berildi?",
+   "c": "Pneumocystis o'pka yallig'lanishi",
+   "w": [
+    "Kaposhi sarkomasi holatlari",
+    "limfadenopatiya sindromi",
+    "gemofiliya bemorlari holatlari"
+   ],
+   "x": "«1981 yil iyun oyida AQSh Kasalliklarni nazorat qilish markazi Los-Anjelesda erkaklar orasida kam uchraydigan Pneumocystis o'pka yallig'lanishi (pnevmotsistoz) holatlari haqida xabar berdi.»"
+  },
+  {
+   "q": "1985 yilda qondagi OIV antitelolarini aniqlaydigan birinchi sinov qaysi?",
+   "c": "IFT sinovi (ELISA)",
+   "w": [
+    "Western-blot tasdiqlash",
+    "PZR virus yuklamasi",
+    "kombinatsiyalangan testlar"
+   ],
+   "x": "«1985 yilda qondagi OIV antitelolarini aniqlaydigan birinchi IFT sinovi (ELISA) ishlab chiqildi va donor qonini tekshirish boshlandi»"
+  },
+  {
+   "q": "1987 yilda tasdiqlangan birinchi antiretrovirus dori qaysi?",
+   "c": "zidovudin (AZT)",
+   "w": [
+    "uch dori kombinatsiyasi",
+    "integraza ingibitorlari",
+    "bir tabletkali rejimlar"
+   ],
+   "x": "«1987 yilda birinchi dori — zidovudin (AZT) tasdiqlangan.»"
+  },
+  {
+   "q": "OIV-2 asosan qayerda tarqalgan?",
+   "c": "asosan G'arbiy Afrikada",
+   "w": [
+    "asosan Markaziy Afrikada",
+    "asosan Afrikaning janubida",
+    "asosan Kinshasa hududida"
+   ],
+   "x": "«OIV-2 asosan G'arbiy Afrikada.»"
+  },
+  {
+   "q": "Genetik tahlillarga ko'ra OIV-1 qaysi virusdan odamga o'tgan?",
+   "c": "shimpanze virusi (SIVcpz)",
+   "w": [
+    "mangabey virusi (SIVsmm)",
+    "HTLV-I virusi",
+    "LAV virusi"
+   ],
+   "x": "«Genetik tahlillar OIV-1 shimpanze virusi (SIVcpz), OIV-2 esa sutkizuvchi mangabey virusi (SIVsmm) dan odamga o'tganini ko'rsatadi»"
+  },
+  {
+   "q": "OIV kashf etilishi qon bilan ishlashda nimaning joriy etilishiga olib keldi?",
+   "c": "umumiy ehtiyot choralari",
+   "w": [
+    "tibbiy erkaklar sunnati",
+    "zararni kamaytirish dasturlari",
+    "bir martalik shpritslar"
+   ],
+   "x": "«OIV ning kashf etilishi qon bilan ishlashda umumiy ehtiyot choralari (universal ehtiyotkorlik) joriy etilishiga olib keldi»"
+  },
+  {
+   "q": "Virion qobig'idagi gp120 va gp41 glikoproteinlari nimaga bog'lanadi?",
+   "c": "CD4 retseptori va koretseptorlarga",
+   "w": [
+    "teskari transkriptaza va proteazaga",
+    "integraza va kapsidga",
+    "T-limfotsitlar va limfa tugunlariga"
+   ],
+   "x": "«Qobiq glikoproteinlari gp120 va gp41 CD4 retseptori va koretseptorlarga bog'lanadi.»"
+  }
+ ],
+ "135": [
+  {
+   "q": "Denge virusida ikkinchi infeksiya nimani oshiradi?",
+   "c": "og'ir kasallik xavfini",
+   "w": [
+    "inkubatsiya davrini",
+    "viremiya davomini",
+    "chivin chaqishini"
+   ],
+   "x": "«Ikkinchi infeksiya og'ir kasallik xavfini oshiradi (antitelo bog'liq kuchayish).»"
+  },
+  {
+   "q": "Plazma sizib chiqishi va shok xavfi dengening qaysi davrida bo'ladi?",
+   "c": "kritik davri",
+   "w": [
+    "isitma davri",
+    "tiklanish davri",
+    "inkubatsiya davri"
+   ],
+   "x": "«kritik (isitma pasayishida; plazma sizib chiqishi, qon ketishi, shok xavfi)»"
+  },
+  {
+   "q": "Ogohlantiruvchi belgilari bor denge bemorlariga qanday davo kerak?",
+   "c": "kuzatuv va infuzion davo",
+   "w": [
+    "maxsus antiviral davo",
+    "vaksina bilan emlash",
+    "chivin nazorati"
+   ],
+   "x": "«Bunday bemorlar kuzatuv va infuzion davo talab qiladi.»"
+  },
+  {
+   "q": "Virusni aniqlash uchun namuna kasallikning qaysi kunlarida olinadi?",
+   "c": "birinchi 5–7 kunida",
+   "w": [
+    "5-kundan keyin",
+    "2–3 hafta o'tgach",
+    "taxminan 10-kun"
+   ],
+   "x": "«Virus uchun namuna kasallikning birinchi 5–7 kunida, antitelolar uchun 5-kundan keyin olinadi.»"
+  },
+  {
+   "q": "NS1 oqsili qonda qaysi kunlarda topiladi?",
+   "c": "taxminan 1–9-kunlarda",
+   "w": [
+    "taxminan 2–3 oy",
+    "taxminan 4–10 kun",
+    "taxminan 5–7 kun"
+   ],
+   "x": "«NS1 oqsili infeksiya boshida qonda, 1–9-kunlarda, yuqori miqdorda topiladi.»"
+  },
+  {
+   "q": "IgM antitelolar qaysi kundan keyin paydo bo'ladi?",
+   "c": "4–5-kundan keyin",
+   "w": [
+    "taxminan 10-kundan keyin",
+    "2–3 hafta o'tgach",
+    "5–7-kundan keyin"
+   ],
+   "x": "«IgM antitelolar 4–5-kundan keyin paydo bo'ladi, 2–3 oy saqlanadi.»"
+  },
+  {
+   "q": "Flaviviruslar o'zaro reaksiya bergan holatda aniq tur qaysi test bilan aniqlanadi?",
+   "c": "neytralizatsiya testi",
+   "w": [
+    "IgM-capture immunoferment tahlili",
+    "real vaqtli RT-PZR",
+    "immunoxromatografik test"
+   ],
+   "x": "«Aniq tur neytralizatsiya testi bilan, ya'ni blyashka kamayishi (PRNT), aniqlanadi.»"
+  },
+  {
+   "q": "Virus ajratish qaysi maqsadlar uchun foydali?",
+   "c": "serotip va genotipni aniqlash",
+   "w": [
+    "ogohlantiruvchi belgilarni baholash",
+    "gematokritni kuzatish",
+    "rutin tashxis qo'yish"
+   ],
+   "x": "«Ajratish serotip va genotipni aniqlash, epidemiologik tahlil va sekvenirlash uchun foydali.»"
+  },
+  {
+   "q": "Umumiy qon tahlilida denge uchun qaysi o'zgarishlar kuzatiladi?",
+   "c": "trombotsitopeniya va leykopeniya",
+   "w": [
+    "gematokrit pasayishi",
+    "leykotsitoz va gematokrit",
+    "AST va ALT pasayishi"
+   ],
+   "x": "«Umumiy qon tahlilida trombotsitopeniya, leykopeniya, gematokrit oshishi (qon quyuqlashishi), jigar fermentlari (AST, ALT) ko'tarilishi kuzatiladi.»"
+  },
+  {
+   "q": "Denge davolashida nimadan saqlanish kerak?",
+   "c": "aspirin va NSAID lardan",
+   "w": [
+    "paratsetamol va suyuqlik",
+    "isitma tushirish va suyuqlik",
+    "infuzion davo va kuzatuv"
+   ],
+   "x": "«isitma tushirish (paratsetamol; aspirin va NSAID lardan qon ketish xavfi tufayli saqlanish)»"
+  },
+  {
+   "q": "Denge virusi qaysi xavf guruhida?",
+   "c": "ikkinchi xavf guruhida",
+   "w": [
+    "birinchi xavf guruhida",
+    "uchinchi xavf guruhida",
+    "to'rtinchi xavf guruhida"
+   ],
+   "x": "«Denge virusi ikkinchi xavf guruhida.»"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "031": [
+  {
+   "q": "Laborator xatolarning qancha qismi preanalitik bosqichda yuz beradi?",
+   "c": "taxminan 60–70 foiz",
+   "w": [
+    "taxminan 30–40 foiz",
+    "taxminan 80–90 foiz",
+    "taxminan 10–20 foiz"
+   ],
+   "x": "«Laborator xatolarning katta qismi (taxminan 60–70 foiz)»"
+  },
+  {
+   "q": "Turniketni uzoq ushlash nimani keltirib chiqaradi?",
+   "c": "gemokonsentratsiya",
+   "w": [
+    "bilirubin ko'pligi",
+    "interferensiya belgisi",
+    "etiketsiz idish"
+   ],
+   "x": "«turniketni uzoq ushlash (gemokonsentratsiya), infuziya yonidan olish, noto'g'ri tartibda probirkalarni to'ldirish»"
+  },
+  {
+   "q": "PZR uchun geparinli probirka qanday rol o'ynaydi?",
+   "c": "ingibitor hisoblanadi",
+   "w": [
+    "interferensiya belgisi",
+    "fon hosil qiladi",
+    "gemoliz belgisi"
+   ],
+   "x": "«Noto'g'ri turdagi probirka (PZR uchun geparinli probirka ingibitor)»"
+  },
+  {
+   "q": "Noto'g'ri surtma tayoqchasi PZR natijasiga qanday ta'sir qiladi?",
+   "c": "PZRni to'sadi",
+   "w": [
+    "PZRni oshiradi",
+    "PZRni buzadi",
+    "PZRni kamaytiradi"
+   ],
+   "x": "«Surtma uchun noto'g'ri tayoqcha (kalsiy alginatli yoki yog'ochli) PZRni to'sadi.»"
+  },
+  {
+   "q": "Belgilash xatolari xavfini nima kamaytiradi?",
+   "c": "ikki identifikator va shtrix-kod",
+   "w": [
+    "elektron buyurtma tizimi",
+    "standartlashtirilgan idishlar",
+    "ichki audit natijalari"
+   ],
+   "x": "«Ikki identifikator va shtrix-kod xavfni kamaytiradi.»"
+  },
+  {
+   "q": "Saqlash va tashishda viruslarni nima buzadi?",
+   "c": "sovuq zanjirning uzilishi",
+   "w": [
+    "noto'g'ri etiketli idish",
+    "eskirgan probirkalar",
+    "o'qib bo'lmaydigan yozuv"
+   ],
+   "x": "«haroratni nazorat qilmaslik va sovuq zanjirning uzilishi viruslarni buzadi.»"
+  },
+  {
+   "q": "Namuna kasallikning kech bosqichida olinsa, nima bo'ladi?",
+   "c": "virus kam bo'ladi",
+   "w": [
+    "virus ko'p bo'ladi",
+    "gemoliz ko'p bo'ladi",
+    "namuna ifloslanadi"
+   ],
+   "x": "«Namuna kasallikning kech bosqichida olinsa, virus kam bo'ladi.»"
+  },
+  {
+   "q": "Orqa miya suyuqligi va amniotik suyuqlik namunalari nima uchun maxsus yondashuv talab qiladi?",
+   "c": "qayta olib bo'lmaydi",
+   "w": [
+    "xona haroratida saqlanadi",
+    "ko'p tahlil talab qilmaydi",
+    "yetarli bo'lmagan hajm"
+   ],
+   "x": "«Orqa miya suyuqligi, to'qima biopsiyasi, amniotik suyuqlik va bolalardan olingan namuna maxsus yondashuv talab qiladi: ularni qayta olib bo'lmaydi»"
+  },
+  {
+   "q": "Gemolizni qaysi holat oshiradi?",
+   "c": "markazdan qochirishni kechiktirish",
+   "w": [
+    "belgilashni kechiktirish",
+    "namunani bo'laklarga bo'lish",
+    "takroriy tahlil o'tkazish"
+   ],
+   "x": "«Qonni markazdan qochirishni kechiktirish gemolizni oshiradi.»"
+  },
+  {
+   "q": "Biologik xavfsizlikka ko'ra namunalar qanday hisoblanadi?",
+   "c": "yuqumli deb hisoblanadi",
+   "w": [
+    "nomuvofiq deb hisoblanadi",
+    "eskirgan deb hisoblanadi",
+    "shoshilinch deb hisoblanadi"
+   ],
+   "x": "«Barcha namunalar yuqumli deb hisoblanadi, namuna olishda qo'lqop, xalat va o'tkir buyum xavfsizligi saqlanadi.»"
+  }
+ ],
+ "032": [
+  {
+   "q": "Gepatitlarning qaysi tasnifi eng muhim hisoblanadi?",
+   "c": "etiologik tasnif",
+   "w": [
+    "klinik shakl bo'yicha",
+    "kechishi bo'yicha",
+    "yuqish mexanizmi bo'yicha"
+   ],
+   "x": "«Eng muhimi etiologik tasnif, chunki virus turi davo va profilaktikani belgilaydi.»"
+  },
+  {
+   "q": "Gepatit A virusi qaysi oilaga mansub?",
+   "c": "Picornaviridae",
+   "w": [
+    "Hepadnaviridae",
+    "Flaviviridae",
+    "Hepeviridae"
+   ],
+   "x": "«Gepatit A virusi (HAV) Picornaviridae oilasi, Hepatovirus avlodiga mansub qobiqsiz RNK virusi.»"
+  },
+  {
+   "q": "Gepatit B da surunkali infeksiya chaqaloqlarning qancha qismida rivojlanadi?",
+   "c": "90 foizigacha",
+   "w": [
+    "5 foizigacha",
+    "70–80 foizigacha",
+    "0,5 foizigacha"
+   ],
+   "x": "«Surunkali infeksiya katta yoshdagilarning 5 foizida, chaqaloqlarning 90 foizigacha rivojlanadi.»"
+  },
+  {
+   "q": "Gepatit D virusi ko'payishi uchun nimani talab qiladi?",
+   "c": "HBsAg yuza antigeni",
+   "w": [
+    "A virusi qobiqsiz RNK",
+    "C virusi qobiqli RNK",
+    "E virusi qobiqsiz RNK"
+   ],
+   "x": "«ko'payishi uchun gepatit B virusi yuza antigeni (HBsAg) ni talab qiladi.»"
+  },
+  {
+   "q": "Gepatit C da surunkali bo'lib qolish qancha holatda kuzatiladi?",
+   "c": "70–80 foiz holatda",
+   "w": [
+    "5 foiz holatda",
+    "90 foiz holatda",
+    "0,1–0,5 foiz holatda"
+   ],
+   "x": "«Ko'pincha belgisiz o'tadi va 70–80 foiz holatda surunkali bo'lib qoladi.»"
+  },
+  {
+   "q": "A va E gepatitlari qaysi yo'l bilan yuqadi?",
+   "c": "fekal-oral yo'l",
+   "w": [
+    "parenteral yo'l",
+    "vertikal yo'l",
+    "jinsiy yo'l"
+   ],
+   "x": "«Enteral (fekal-oral) yo'l: A va E, ular o'tkir bo'ladi, surunkali shakllanmaydi (E istisno).»"
+  },
+  {
+   "q": "Surunkali gepatit qancha vaqt davom etadi?",
+   "c": "olti oydan ortiq",
+   "w": [
+    "bir necha hafta",
+    "olti hafta",
+    "bir hafta"
+   ],
+   "x": "«Surunkali gepatit olti oydan ortiq davom etadi: B, C, D (va kam hollarda E).»"
+  },
+  {
+   "q": "Gepatit A tashxisi uchun qaysi marker qo'llanadi?",
+   "c": "anti-HAV IgM",
+   "w": [
+    "anti-HCV",
+    "HBsAg",
+    "anti-HEV IgM"
+   ],
+   "x": "«Har bir virus uchun o'ziga xos markerlar: A uchun anti-HAV IgM, B uchun HBsAg, anti-HBc IgM, HBeAg, HBV DNK, C uchun anti-HCV»"
+  },
+  {
+   "q": "JSSTning virusli gepatitlar bo'yicha global maqsadi nima?",
+   "c": "2030 yilgacha gepatitlarni yo'qotish",
+   "w": [
+    "2030 yilgacha skriningni kengaytirish",
+    "2030 yilgacha emlashni kengaytirish",
+    "2030 yilgacha sirrozni kamaytirish"
+   ],
+   "x": "«JSSTning global maqsadi 2030 yilgacha virusli gepatitlarni yo'qotish.»"
+  },
+  {
+   "q": "Gepatit D davosi uchun nima qo'llanadi?",
+   "c": "bulevirtid va peginterferon",
+   "w": [
+    "immunoglobulin va emlash",
+    "emlash va sanitariya",
+    "xavfsiz inyeksiya va skrining"
+   ],
+   "x": "«Davo uchun bulevirtid va peginterferon qo'llanadi.»"
+  },
+  {
+   "q": "Jarohatdan keyin gepatit B uchun nima qilinadi?",
+   "c": "immunoglobulin va emlash",
+   "w": [
+    "kuzatuv va skrining",
+    "xavfsiz inyeksiya",
+    "qon skrining"
+   ],
+   "x": "«Jarohatdan keyin B uchun immunoglobulin va emlash, C uchun kuzatuv.»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Viruslar qayerda ko'payadi?",
+   "c": "faqat tirik hujayrada",
+   "w": [
+    "sun'iy oziq muhitida",
+    "oziq agarida",
+    "tashqi muhitda"
+   ],
+   "x": "«viruslar esa hujayrasiz, faqat tirik hujayrada ko'payadigan zarrachalardir.»"
+  },
+  {
+   "q": "Bakteriyalar qanday ko'payadi?",
+   "c": "ikkiga bo'linish orqali",
+   "w": [
+    "adsorbsiya va yig'ilish orqali",
+    "biosintez va chiqish orqali",
+    "genomni ajratish orqali"
+   ],
+   "x": "«Bakteriyalar ikkiga bo'linish orqali ko'payadi va vegetativ hujayra o'z-o'zidan yangi hujayra hosil qiladi.»"
+  },
+  {
+   "q": "Virus zarrachasi nima deyiladi?",
+   "c": "virion",
+   "w": [
+    "kapsid",
+    "nukleoid",
+    "plazmida"
+   ],
+   "x": "«Virus zarrachasi virion deyiladi va u o'zi oqsil sintezlay olmaydi.»"
+  },
+  {
+   "q": "Viruslarda qanday nuklein kislota bo'ladi?",
+   "c": "bitta turdagi: DNK yoki RNK",
+   "w": [
+    "ham DNK, ham RNK",
+    "bitta xromosoma va plazmidalar",
+    "kapsidga o'ralgan lipid"
+   ],
+   "x": "«Viruslarda esa faqat bitta turdagi nuklein kislota, DNK yoki RNK bo'ladi»"
+  },
+  {
+   "q": "Viruslarni ko'rish uchun qaysi vosita kerak?",
+   "c": "elektron mikroskop",
+   "w": [
+    "yorug'lik mikroskopi",
+    "biokimyoviy sinov",
+    "hujayra kulturasi"
+   ],
+   "x": "«Viruslar nanometr o'lchamida, yorug'lik mikroskopida ko'rinmaydi, ularni elektron mikroskopda ko'rish mumkin.»"
+  },
+  {
+   "q": "Virus ko'payishining birinchi bosqichi qaysi?",
+   "c": "adsorbsiya",
+   "w": [
+    "biosintez",
+    "yig'ilish",
+    "chiqish"
+   ],
+   "x": "«Virus ko'payishi bosqichlari: adsorbsiya, kirish, genomning ajralishi, biosintez, yig'ilish va chiqish.»"
+  },
+  {
+   "q": "Antibiotiklar virusli infeksiyalarda nima uchun samarasiz?",
+   "c": "viruslarda bunday nishonlar yo'q",
+   "w": [
+    "ular ikkiga bo'linadi",
+    "mustaqil metabolizmga ega",
+    "koloniya hosil qiladi"
+   ],
+   "x": "«Viruslarda bunday nishonlar yo'q, shuning uchun antibiotiklar virusli infeksiyalarda samarasiz.»"
+  },
+  {
+   "q": "Bakteriyalarga qarshi immunitet ko'p hollarda nima bilan bog'liq?",
+   "c": "antitelo va fagotsitoz",
+   "w": [
+    "interferon va tabiiy killerlar",
+    "sitotoksik T-limfotsitlar",
+    "toksoid va konyugat vaksinalar"
+   ],
+   "x": "«Bakteriyalarga qarshi immunitet ko'p hollarda antitelo va fagotsitoz bilan bog'liq»"
+  },
+  {
+   "q": "Virusli infeksiyalarda qon tarkibida odatda nima kuzatiladi?",
+   "c": "leykopeniya yoki limfotsitoz",
+   "w": [
+    "leykotsitoz va neytrofiliya",
+    "mahalliy yiringli o'choq",
+    "koloniya hosil bo'lishi"
+   ],
+   "x": "«Virusli infeksiyalarda odatda leykopeniya yoki limfotsitoz kuzatiladi»"
+  },
+  {
+   "q": "Mikoplazma, rikketsiya va xlamidiya qayerda o'sishi mumkin?",
+   "c": "hujayra ichida",
+   "w": [
+    "oziq agarida",
+    "yorug'lik mikroskopida",
+    "bakteriya filtrida"
+   ],
+   "x": "«Mikoplazma va rikketsiya kabi ayrim bakteriyalar, xlamidiya ham hujayra ichida o'sishi mumkin»"
+  },
+  {
+   "q": "Antibiotikdan keraksiz foydalanish nimani oshiradi?",
+   "c": "bakteriya chidamliligini",
+   "w": [
+    "hujayraviy immunitet",
+    "tabiiy killerlar",
+    "virus ko'payishi"
+   ],
+   "x": "«Antibiotikdan keraksiz foydalanish bakteriya chidamliligini oshiradi.»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Gepatit A virusi zarrachasining diametri qancha?",
+   "c": "taxminan 27–32 nm",
+   "w": [
+    "taxminan 20–25 nm",
+    "taxminan 40–50 nm",
+    "taxminan 7,5 nm"
+   ],
+   "x": "«diametri taxminan 27–32 nm, qobiqsiz ikosaedral zarrachadir.»"
+  },
+  {
+   "q": "Gepatit A virusi genomi qanday tuzilgan?",
+   "c": "musbat qutbli bir zanjirli RNK",
+   "w": [
+    "manfiy qutbli bir zanjirli RNK",
+    "musbat qutbli ikki zanjirli RNK",
+    "musbat qutbli qobiqli RNK"
+   ],
+   "x": "«Genomi musbat qutbli bir zanjirli RNK (taxminan 7,5 ming nukleotid), bitta poliprotein kodlaydi.»"
+  },
+  {
+   "q": "Gepatit A virusi 60 °C da qancha vaqtga bardosh beradi?",
+   "c": "bir soatga",
+   "w": [
+    "1–2 haftaga",
+    "bir haftaga",
+    "2 haftaga"
+   ],
+   "x": "«60 °C da bir soatga bardosh beradi.»"
+  },
+  {
+   "q": "Gepatit A da jigar zararlanishi asosan nima bilan bog'liq?",
+   "c": "CD8 hujayralar immun javobi",
+   "w": [
+    "najas orqali ajralishi",
+    "o't yo'llari shikastlanishi",
+    "ichak orqali kirishi"
+   ],
+   "x": "«Virus hujayrani bevosita shikastlamaydi, jigar zararlanishi asosan immun javob (CD8 hujayralar) bilan bog'liq.»"
+  },
+  {
+   "q": "Gepatit A da inkubatsiya davri qancha davom etadi?",
+   "c": "taxminan 15–50 kun",
+   "w": [
+    "taxminan 1–2 hafta",
+    "taxminan 3–6 oy",
+    "taxminan 6–12 oy"
+   ],
+   "x": "«Inkubatsiya 15–50 kun (o'rtacha 28).»"
+  },
+  {
+   "q": "Anti-HAV IgM qancha vaqt saqlanadi?",
+   "c": "3–6 oy saqlanadi",
+   "w": [
+    "umr bo'yi saqlanadi",
+    "2–6 hafta saqlanadi",
+    "6–12 oy saqlanadi"
+   ],
+   "x": "«anti-HAV IgM, infeksiya boshlanganda paydo bo'ladi va 3–6 oy saqlanadi.»"
+  },
+  {
+   "q": "Anti-HAV IgG nimani ko'rsatadi?",
+   "c": "o'tgan infeksiya",
+   "w": [
+    "o'tkir gepatit A",
+    "fulminant gepatit",
+    "surunkali gepatit"
+   ],
+   "x": "«Anti-HAV IgG o'tgan infeksiya yoki emlashdan keyingi immunitetni ko'rsatadi va umr bo'yi saqlanadi.»"
+  },
+  {
+   "q": "Gepatit A davosi qanday?",
+   "c": "qo'llab-quvvatlovchi",
+   "w": [
+    "maxsus antiviral",
+    "intensiv kasalxona",
+    "jigar transplantatsiyasi"
+   ],
+   "x": "«Maxsus antiviral davo yo'q, davolash qo'llab-quvvatlovchi: dam olish, parhez, suyuqlik»"
+  },
+  {
+   "q": "Gepatit A ga qarshi inaktivlangan vaksina qanday sxemada qo'llanadi?",
+   "c": "ikki doza, 6–12 oy oraliqda",
+   "w": [
+    "bir doza, 2 hafta oraliqda",
+    "ikki doza, 1–2 hafta oraliqda",
+    "ikki doza, 3–6 oy oraliqda"
+   ],
+   "x": "«Inaktivlangan vaksina (ikki doza, 6–12 oy oraliqda) uzoq himoya beradi.»"
+  },
+  {
+   "q": "Laboratoriyada yuzalar qaysi dezinfektant bilan ishlanadi?",
+   "c": "0,5 foizli gipoxlorit",
+   "w": [
+    "kislota va spirt",
+    "universal ehtiyot choralari",
+    "60 °C da issiqlik"
+   ],
+   "x": "«yuzalar 0,5 foizli gipoxlorit bilan ishlanadi.»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Sentrifuga avariyasi sezilganda birinchi navbatda nima qilinadi?",
+   "c": "jihoz o'chiriladi, qopqoq ochilmaydi",
+   "w": [
+    "qopqoq ochilib, rotor olinadi",
+    "rotor qo'l bilan tormozlanadi",
+    "kamera dezinfeksiya qilinadi"
+   ],
+   "x": "«Avariya sezilishi bilan sentrifuga o'chiriladi (to'xtatish tugmasi) va qopqoq ochilmaydi.»"
+  },
+  {
+   "q": "Rotor to'xtagandan keyin aerozol cho'kishi uchun qancha kutiladi?",
+   "c": "kamida 30 daqiqa",
+   "w": [
+    "kamida 10 daqiqa",
+    "kamida 60 daqiqa",
+    "kamida 45 daqiqa"
+   ],
+   "x": "«Rotor to'liq to'xtagandan keyin kamida 30 daqiqa kutiladi»"
+  },
+  {
+   "q": "Respiratorning qaysi xususiyati tekshirilishi kerak?",
+   "c": "germetikligi",
+   "w": [
+    "deformatsiya",
+    "korroziya",
+    "muvozanat"
+   ],
+   "x": "«Respirator yuz shakliga mos o'rnatilgan bo'lishi, uning germetikligi tekshirilishi kerak.»"
+  },
+  {
+   "q": "Avariya to'plamidagi gipoxlorit konsentratsiyasi qancha?",
+   "c": "0,5–1 foizli",
+   "w": [
+    "0,1–0,2 foizli",
+    "5–10 foizli",
+    "15–30 foizli"
+   ],
+   "x": "«dezinfektant (0,5–1 foizli gipoxlorit yoki boshqa tasdiqlangan)»"
+  },
+  {
+   "q": "Dezinfektantning ta'sir vaqti qancha kutiladi?",
+   "c": "15–30 daqiqa kutiladi",
+   "w": [
+    "5–10 daqiqa kutiladi",
+    "30–60 daqiqa kutiladi",
+    "3–5 daqiqa kutiladi"
+   ],
+   "x": "«ta'sir vaqti (15–30 daqiqa) kutiladi.»"
+  },
+  {
+   "q": "Shisha bo'laklari nima yordamida olinadi?",
+   "c": "qisqich, pinset yoki cho'tka",
+   "w": [
+    "qalin qo'lqop yordamida",
+    "yutuvchi salfetkalar yordamida",
+    "dezinfektant yordamida"
+   ],
+   "x": "«Shisha bo'laklari qo'l bilan emas, qisqich, pinset yoki cho'tka va tera yordamida olinadi»"
+  },
+  {
+   "q": "Xodimning terisi ifloslansa, sovun va oqar suv bilan qancha yuviladi?",
+   "c": "kamida 15 daqiqa",
+   "w": [
+    "kamida 5 daqiqa",
+    "kamida 20 daqiqa",
+    "kamida 50 daqiqa"
+   ],
+   "x": "«teri sovun va oqar suv bilan kamida 15 daqiqa yuviladi.»"
+  },
+  {
+   "q": "Rotorda yoriq yoki deformatsiya aniqlansa, nima qilinadi?",
+   "c": "ishlatilmaydi, ishlab chiqaruvchiga topshiriladi",
+   "w": [
+    "dezinfeksiya qilinib, qayta ishlatiladi",
+    "muvozanatlanib, qayta ishlatiladi",
+    "avtoklavlanib, qayta ishlatiladi"
+   ],
+   "x": "«yoriq, korroziya, deformatsiya bo'lsa, ishlatilmaydi va ishlab chiqaruvchiga topshiriladi.»"
+  },
+  {
+   "q": "Yuqumli namunalar uchun qanday stakan va rotor tanlanadi?",
+   "c": "aerozol chiqarmaydigan germetik",
+   "w": [
+    "ortiqcha to'ldirilgan idish",
+    "yoriqli idish",
+    "muvozanati buzilgan rotor"
+   ],
+   "x": "«Aerozol chiqarmaydigan germetik stakan va rotorlar yuqumli namunalar uchun tanlanadi.»"
+  },
+  {
+   "q": "Idish sinsa, rotor kamerasida nima sodir bo'ladi?",
+   "c": "suyuqlik aerozolga aylanadi",
+   "w": [
+    "suyuqlik avtoklavlanadi",
+    "dezinfektant sepiladi",
+    "suyuqlik cho'kadi"
+   ],
+   "x": "«Idish sinsa, ichidagi suyuqlik rotor kamerasida sachraydi va aerozolga aylanadi.»"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "121": [
+  {
+   "q": "Sanger usulida o'qiladigan ketma-ketlik uzunligi qancha?",
+   "c": "500–1000 nukleotid",
+   "w": [
+    "10–30 nukleotid",
+    "20–80 nukleotid",
+    "15–50 nukleotid"
+   ],
+   "x": "«Uzunligi 500–1000 nukleotid, yuqori aniqlik.»"
+  },
+  {
+   "q": "Sanger usuli aralash populyatsiyalarni aniqlashda qanday sezgirlikka ega?",
+   "c": "taxminan 20 foiz",
+   "w": [
+    "taxminan 10 foiz",
+    "taxminan 50 foiz",
+    "taxminan 30 foiz"
+   ],
+   "x": "«Aralash populyatsiyalarni (kvazituri) aniqlashda sezgirligi past (taxminan 20 foiz).»"
+  },
+  {
+   "q": "Qaysi texnologiya kichik ko'chma qurilmalar bilan dala sharoitida real vaqtda sekvenslaydi?",
+   "c": "Oxford Nanopore",
+   "w": [
+    "Illumina platformasi",
+    "Sanger usuli",
+    "ion yarim o'tkazgich"
+   ],
+   "x": "«Nanopore kichik ko'chma qurilmalar bilan dala sharoitida real vaqtda sekvenslashga imkon beradi»"
+  },
+  {
+   "q": "Amplikon sekvenslashda primerlar virus variantlariga mos kelmasa nima yuz berishi mumkin?",
+   "c": "hududlar tushib qolishi",
+   "w": [
+    "primer sxemalari yangilanadi",
+    "sifat nazorati o'tkaziladi",
+    "manfiy nazorat o'tkaziladi"
+   ],
+   "x": "«Amplikon sekvenslashda primerlar virus variantlariga mos kelmasa, hududlar tushib qolishi mumkin.»"
+  },
+  {
+   "q": "Qaysi texnologiyalar o'nlab va yuzlab ming nukleotidli uzun o'qishlarni beradi?",
+   "c": "Oxford Nanopore va PacBio",
+   "w": [
+    "Illumina va ion yarim o'tkazgich",
+    "Sanger va kapillyar elektroforez",
+    "ARTIC va gibridizatsion tutish"
+   ],
+   "x": "«Uchinchi avlod texnologiyalari (Oxford Nanopore, PacBio) o'nlab va yuzlab ming nukleotidli uzun o'qishlarni beradi.»"
+  },
+  {
+   "q": "Metagenomik sekvenslash nimani taxminsiz o'qiydi?",
+   "c": "namunadagi barcha nuklein kislotalarni",
+   "w": [
+    "namunadagi virus nuklein kislotasini",
+    "namunadagi barcha referens genomlarni",
+    "namunadagi barcha virus genomlarini"
+   ],
+   "x": "«Metagenomik sekvenslash namunadagi barcha nuklein kislotalarni taxminsiz o'qiydi»"
+  },
+  {
+   "q": "Keyingi avlod sekvenslash (NGS) qanday o'qiydi?",
+   "c": "millionlab qisqa fragmentni parallel",
+   "w": [
+    "bitta uzun zanjirni ketma-ket",
+    "zanjirni tugatib kapillyar elektroforezda",
+    "kichik hajmli genlarni tanlab"
+   ],
+   "x": "«Keyingi avlod sekvenslash (NGS) millionlab qisqa fragmentni parallel o'qiydi.»"
+  },
+  {
+   "q": "NGS qaysi variantlarni aniqlaydi va dori chidamliligi tahlilida muhim?",
+   "c": "aralash variantlarni (minor variantlar)",
+   "w": [
+    "yagona konsensus ketma-ketlikni",
+    "qaytarilishlar va strukturaviy o'zgarishlarni",
+    "xo'jayin nuklein kislotasini"
+   ],
+   "x": "«NGS aralash variantlarni (minor variantlar) aniqlaydi»"
+  },
+  {
+   "q": "Sanger usuli qaysi moddalar yordamida ketma-ketlikni o'qiydi?",
+   "c": "floresent belgilangan dideoksinukleotidlar",
+   "w": [
+    "adapterlar va indekslar (barkodlar)",
+    "amplikon primer sxemalari",
+    "gibridizatsion tutish usuli"
+   ],
+   "x": "«Sanger usuli (zanjirni tugatish) DNK polimeraza va floresent belgilangan dideoksinukleotidlar yordamida kapillyar elektroforezda ketma-ketlikni o'qiydi.»"
+  },
+  {
+   "q": "Nuklein kislota ajratishdan oldin namuna nima bilan inaktivlanadi?",
+   "c": "lizis bufer",
+   "w": [
+    "manfiy nazorat",
+    "gibridizatsion tutish",
+    "teskari transkripsiya"
+   ],
+   "x": "«namuna odatda lizis bufer bilan inaktivlanadi»"
+  },
+  {
+   "q": "Sekvenslash rutin tashxis o'rniga emas, qaysi maqsadlar uchun qo'llanadi?",
+   "c": "kuzatuv, chuqur tahlil va tasdiqlash",
+   "w": [
+    "tezkor tashxis va monitoring",
+    "namuna tayyorlash va boyitish",
+    "adapterlar ulanadi va tozalanadi"
+   ],
+   "x": "«Sekvenslash rutin tashxis o'rniga emas, balki kuzatuv, chuqur tahlil va tasdiqlash uchun.»"
+  }
+ ],
+ "122": [
+  {
+   "q": "Gepatit A virusining inkubatsiya davri qancha?",
+   "c": "15–50 kun",
+   "w": [
+    "6–18 kun",
+    "20–25 kun",
+    "2–4 kun"
+   ],
+   "x": "«Inkubatsiya 15–50 kun.»"
+  },
+  {
+   "q": "Gepatit A ga qarshi asosiy vaksinalar qanday vaksinalar?",
+   "c": "inaktivlangan vaksinalar",
+   "w": [
+    "tirik susaytirilgan vaksinalar",
+    "rekombinant vaksinalar",
+    "subbirlik vaksinalar"
+   ],
+   "x": "«Gepatit A ga qarshi asosiy vaksinalar inaktivlangan (formalin bilan o'ldirilgan, alyuminiy gidroksidga adsorbsiyalangan) hujayra kulturasida o'stirilgan HAV dan tayyorlanadi.»"
+  },
+  {
+   "q": "Bolalarda gepatit A ga qarshi emlash qachondan boshlanadi?",
+   "c": "12 oylikdan",
+   "w": [
+    "6 oylikdan",
+    "2 yoshdan",
+    "18 oylikdan"
+   ],
+   "x": "«Bolalarda emlash 12 oylikdan boshlanadi.»"
+  },
+  {
+   "q": "Inaktivlangan vaksinaning ikkinchi dozasi birinchisidan qancha keyin beriladi?",
+   "c": "6–18 oydan keyin",
+   "w": [
+    "2–4 haftadan keyin",
+    "1–2 oydan keyin",
+    "20–25 oydan keyin"
+   ],
+   "x": "«birinchi doza va 6–18 oydan keyin ikkinchi doza»"
+  },
+  {
+   "q": "Birinchi dozadan keyin himoya qancha vaqtda paydo bo'ladi?",
+   "c": "2–4 haftada",
+   "w": [
+    "15–50 kun ichida",
+    "6–18 oy ichida",
+    "12 oylikdan keyin"
+   ],
+   "x": "«Birinchi dozadan keyin himoya 2–4 haftada paydo bo'ladi.»"
+  },
+  {
+   "q": "Ikki dozadan keyingi himoya kamida qancha davom etadi?",
+   "c": "kamida 20–25 yil",
+   "w": [
+    "kamida 2–4 yil",
+    "kamida 6–18 yil",
+    "kamida 5–10 yil"
+   ],
+   "x": "«Ikki dozadan keyin himoya yuqori (95 foizdan ortiq) va uzoq (kamida 20–25 yil, ehtimol umr bo'yi).»"
+  },
+  {
+   "q": "Gepatit A vaksinasi qanday haroratda saqlanadi?",
+   "c": "2–8 °C, muzlatilmaydi",
+   "w": [
+    "2–8 °C, muzlatiladi",
+    "15–50 °C, muzlatilmaydi",
+    "12–25 °C, muzlatiladi"
+   ],
+   "x": "«Vaksina 2–8 °C da saqlanadi, muzlatilmaydi (muzlatilsa, yaroqsiz).»"
+  },
+  {
+   "q": "Infeksiya bilan kontaktdan keyin vaksina qancha vaqt ichida tavsiya etiladi?",
+   "c": "ikki hafta ichida",
+   "w": [
+    "ikki kun ichida",
+    "ikki oy ichida",
+    "ikki yil ichida"
+   ],
+   "x": "«Infeksiya bilan kontaktdan keyin (ikki hafta ichida) sog'lom, yoshi 1 yosh dan 40 yoshgacha bo'lgan odamlarga vaksina tavsiya etiladi.»"
+  },
+  {
+   "q": "Gepatit A virusi qanday virus hisoblanadi?",
+   "c": "qobiqsiz, chidamli RNK virusi",
+   "w": [
+    "qobiqli, sezgir DNK virusi",
+    "qobiqsiz, chidamli DNK virusi",
+    "qobiqli, chidamli RNK virusi"
+   ],
+   "x": "«Gepatit A virusi qobiqsiz, chidamli RNK virusi, ifloslangan suv, oziq-ovqat va qo'l orqali yuqadi.»"
+  },
+  {
+   "q": "Emlashdan keyin yuborish joyida qizarish qanday chastotada uchraydi?",
+   "c": "taxminan 20–50 foiz",
+   "w": [
+    "taxminan 90 foiz",
+    "taxminan 70–80 foiz",
+    "taxminan 10–30 foiz"
+   ],
+   "x": "«yuborish joyida og'riq, qizarish (taxminan 20–50 foiz), bosh og'rig'i»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Transkripsiya jarayonida nima ko'chiriladi?",
+   "c": "DNK dagi genetik ma'lumotning RNK molekulasiga ko'chirilishi",
+   "w": [
+    "RNK dagi genetik ma'lumotning oqsilga ko'chirilishi",
+    "DNK dagi genetik ma'lumotning oqsilga ko'chirilishi",
+    "mRNK molekulasining DNK ga ko'chirilishi"
+   ],
+   "x": "«Transkripsiya DNK dagi genetik ma'lumotning RNK molekulasiga ko'chirilishi jarayoni.»"
+  },
+  {
+   "q": "Eukariotlarda RNK polimeraza III qaysi RNK larni sintezlaydi?",
+   "c": "tRNK va 5S rRNK",
+   "w": [
+    "mRNK va ko'p kichik RNK",
+    "rRNK va mRNK",
+    "tRNK va ko'p kichik RNK"
+   ],
+   "x": "«II (mRNK va ko'p kichik RNK) va III (tRNK, 5S rRNK).»"
+  },
+  {
+   "q": "Prokariotlarda promotor qaysi bloklardan iborat?",
+   "c": "-10 va -35 bloklar",
+   "w": [
+    "TATA qutisi va kuchaytiruvchi",
+    "TFIID va TFIIB bloklari",
+    "kep va poli(A) bloklari"
+   ],
+   "x": "«Prokariotlarda -10 (Pribnov) va -35 bloklar, eukariotlarda TATA qutisi va boshqa elementlar.»"
+  },
+  {
+   "q": "Cho'zilish bosqichida polimeraza nima qiladi?",
+   "c": "DNK bo'ylab harakatlanib RNK zanjirini uzaytiradi",
+   "w": [
+    "promotorga bog'lanib DNK ni ochadi",
+    "signal bilan to'xtab RNK ni ajratadi",
+    "intronlarni splaysing bilan olib tashlaydi"
+   ],
+   "x": "«polimeraza DNK bo'ylab harakatlanib, RNK zanjirini uzaytiradi»"
+  },
+  {
+   "q": "Eukariotlarda pre-mRNK ning 5' uchida nima hosil bo'ladi?",
+   "c": "kep (7-metilguanozin)",
+   "w": [
+    "poli(A) dumi",
+    "rho-bog'liq shpilka",
+    "TATA qutisi"
+   ],
+   "x": "«Eukariotlarda birlamchi transkript (pre-mRNK) 5' uchida kep (7-metilguanozin) oladi, 3' uchida poli(A) dumi qo'shiladi»"
+  },
+  {
+   "q": "Poksviruslarning transkripsiyadagi o'ziga xosligi nima?",
+   "c": "o'z RNK polimerazasini olib keladi",
+   "w": [
+    "xo'jayin RNK polimerazasi II dan foydalanadi",
+    "teskari transkriptazadan foydalanadi",
+    "hujayra DNK polimerazasidan foydalanadi"
+   ],
+   "x": "«poksviruslar o'z RNK polimerazasini olib keladi»"
+  },
+  {
+   "q": "Teskari transkriptaza nishoni bo'lgan antiviral dorilar qaysilar?",
+   "c": "zidovudin, tenofovir, lamivudin",
+   "w": [
+    "rifampitsin, remdesivir, baloksavir",
+    "remdesivir, favipiravir, baloksavir",
+    "rifampitsin, alfa-amanitin, remdesivir"
+   ],
+   "x": "«Teskari transkriptaza antiviral dorilar (zidovudin, tenofovir, lamivudin) nishoni.»"
+  },
+  {
+   "q": "Rifampitsin qaysi fermentni ingibitorlaydi?",
+   "c": "bakterial RNK polimerazani",
+   "w": [
+    "eukariot polimeraza II ni to'sadi",
+    "virus RNK polimerazani",
+    "teskari transkriptazani"
+   ],
+   "x": "«rifampitsin bakterial RNK polimerazani ingibitorlaydi»"
+  },
+  {
+   "q": "OIV da virus RNK si teskari transkripsiyadan keyin qaysi shaklga o'tadi?",
+   "c": "ikki zanjirli DNK (provirus)",
+   "w": [
+    "bir zanjirli RNK (kep)",
+    "ikki zanjirli RNK (reovirus)",
+    "musbat qutbli mRNK (polimeraza)"
+   ],
+   "x": "«OIV da virus RNK si ikki zanjirli DNK ga aylanadi va hujayra genomiga qo'shiladi (provirus).»"
+  },
+  {
+   "q": "Eukariotlarda transkripsiya tugashini qaysi signal belgilaydi?",
+   "c": "poliadenillanish signali",
+   "w": [
+    "rho-mustaqil shpilka",
+    "rho-bog'liq shpilka",
+    "sigma omili"
+   ],
+   "x": "«eukariotlarda poliadenillanish signali) bilan to'xtaydi va RNK ajraladi»"
+  }
+ ],
+ "124": [
+  {
+   "q": "Baltimor tasnifi viruslarni qaysi xususiyatga ko'ra guruhlaydi?",
+   "c": "genomining turi, mRNK sintez usuli",
+   "w": [
+    "morfologiya va evolyutsion aloqa",
+    "ko'payish joyi va tezligi",
+    "oila, avlod va tur"
+   ],
+   "x": "«virus genomining turi va mRNK sintez usuliga asoslangan»"
+  },
+  {
+   "q": "Baltimor tasnifidan farqli, ICTV taksonomiyasi nimaga asoslanadi?",
+   "c": "genom ketma-ketligi va morfologiya",
+   "w": [
+    "ko'payish strategiyasi va dori nishonlari",
+    "ko'payish joyi va mRNK sintez usuli",
+    "genom turi va replikatsiya joyi"
+   ],
+   "x": "«viruslarni oila, avlod va tur bo'yicha genom ketma-ketligi, morfologiya va evolyutsion aloqa asosida tasniflaydi»"
+  },
+  {
+   "q": "Ikki zanjirli RNK viruslarida virion ichida mRNK sintezlaydigan nima?",
+   "c": "virus polimerazasi",
+   "w": [
+    "hujayra polimerazasi",
+    "teskari transkriptaza",
+    "integraza fermenti"
+   ],
+   "x": "«Virus polimerazasi virion ichida mRNK sintezlaydi, chunki hujayrada ikki zanjirli RNK transkripsiya fermentlari yo'q.»"
+  },
+  {
+   "q": "Musbat bir zanjirli RNK viruslarida genom qanday vazifani bajaradi?",
+   "c": "o'zi mRNK vazifasini bajaradi",
+   "w": [
+    "teskari transkripsiya qilinadi",
+    "avval ikki zanjirli shaklga o'tadi",
+    "virion ichida polimerazani olib yuradi"
+   ],
+   "x": "«Musbat qutbli RNK viruslari (IV guruh) genomi o'zi mRNK vazifasini bajaradi va hujayra ribosomalari tomonidan to'g'ridan-to'g'ri translyatsiya qilinadi.»"
+  },
+  {
+   "q": "Manfiy qutbli RNK viruslari genomi mRNK ga nisbatan qanday?",
+   "c": "mRNK ga komplementar",
+   "w": [
+    "mRNK ga bog'liq",
+    "DNK ga komplementar",
+    "mRNK bilan bir xil"
+   ],
+   "x": "«Manfiy qutbli RNK viruslari (V guruh) genomi mRNK ga komplementar»"
+  },
+  {
+   "q": "Retroviruslar genomi mRNK sifatida emas, nima qilinadi?",
+   "c": "DNK ga teskari transkripsiya qilinadi",
+   "w": [
+    "poliprotein sifatida translyatsiya qilinadi",
+    "virion ichida mRNK sintezlaydi",
+    "avval ikki zanjirli shaklga o'tadi"
+   ],
+   "x": "«VI guruh retroviruslar: genom musbat RNK, lekin u mRNK sifatida emas, DNK ga teskari transkripsiya qilinadi.»"
+  },
+  {
+   "q": "VII guruhga qaysi virus kiradi?",
+   "c": "gepatit B virusi",
+   "w": [
+    "parvovirus B19",
+    "rotaviruslar guruhi",
+    "gerpesviruslar va adenoviruslar"
+   ],
+   "x": "«VII guruhga gepatit B virusi (Hepadnaviridae) va kauliflower mozaikasi virusi kiradi.»"
+  },
+  {
+   "q": "DNK viruslarining ko'pchiligi qayerda ko'payadi?",
+   "c": "yadroda ko'payadi",
+   "w": [
+    "sitoplazmada ko'payadi",
+    "virion ichida ko'payadi",
+    "ribosomada ko'payadi"
+   ],
+   "x": "«DNK viruslarining ko'pchiligi yadroda ko'payadi (istisno poksviruslar)»"
+  },
+  {
+   "q": "RNK viruslari sitoplazmada ko'payadi; qaysi virus istisno?",
+   "c": "gripp virusi",
+   "w": [
+    "qizamiq virusi",
+    "rotavirus",
+    "quturish virusi"
+   ],
+   "x": "«RNK viruslari sitoplazmada (istisno gripp, retroviruslar va gepatit D)»"
+  },
+  {
+   "q": "Baltimor tasnifi nimani ko'rsatmaydi?",
+   "c": "kelib chiqish aloqasi va evolyutsiyasini",
+   "w": [
+    "ko'payish strategiyasini tushunishga imkon",
+    "dori nishonlarini tanlashda yordam",
+    "tashxis usulini belgilashga imkon"
+   ],
+   "x": "«Tasnif viruslarning kelib chiqish aloqasi va evolyutsiyasini ko'rsatmaydi»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Parotit virusi genomi qanday?",
+   "c": "manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "musbat qutbli bir zanjirli RNK",
+    "ikki zanjirli segmentlangan RNK",
+    "musbat qutbli ikki zanjirli RNK"
+   ],
+   "x": "«Parotit virusi qobiqli, plevromorf, diametri 100–600 nm, manfiy qutbli bir zanjirli RNK (taxminan 15,4 ming nukleotid) saqlaydi.»"
+  },
+  {
+   "q": "Parotit virusining genotiplari qaysi gen bo'yicha belgilanadi?",
+   "c": "SH geni bo'yicha",
+   "w": [
+    "NP geni bo'yicha",
+    "HN geni bo'yicha",
+    "L geni bo'yicha"
+   ],
+   "x": "«genotiplar SH geni bo'yicha belgilanadi»"
+  },
+  {
+   "q": "Parotitning inkubatsiya davri qancha?",
+   "c": "12–25 kun",
+   "w": [
+    "5–9 kun",
+    "2–4 kun",
+    "6–18 kun"
+   ],
+   "x": "«Inkubatsiya 12–25 kun (odatda 16–18).»"
+  },
+  {
+   "q": "Bemor kasallik belgilari paydo bo'lishidan qancha oldin yuqumli bo'ladi?",
+   "c": "2 kun oldin",
+   "w": [
+    "5 kun oldin",
+    "12 kun oldin",
+    "16 kun oldin"
+   ],
+   "x": "«Bemor kasallik belgilari paydo bo'lishidan 2 kun oldin va 5 kundan keyin (bez shishgandan) yuqumli.»"
+  },
+  {
+   "q": "Balog'atdan keyin erkaklarda orxit qanday chastotada uchraydi?",
+   "c": "taxminan 20–30 foiz",
+   "w": [
+    "taxminan 70–80 foiz",
+    "taxminan 15–30 foiz",
+    "taxminan 88 foiz"
+   ],
+   "x": "«Orxit (moyak yallig'lanishi) balog'at yoshidan keyin erkaklarda taxminan 20–30 foiz»"
+  },
+  {
+   "q": "Parotitda namuna kasallikning qaysi kuniga qadar olinadi?",
+   "c": "kasallikning 3–5 kuniga qadar",
+   "w": [
+    "kasallikning 7–10 kuniga qadar",
+    "kasallikning 12–25 kuniga qadar",
+    "kasallikning 1–2 kuniga qadar"
+   ],
+   "x": "«Namuna kasallikning 3–5 kuniga qadar olinadi.»"
+  },
+  {
+   "q": "Real vaqtli RT-PZR da nishon sifatida qaysi genlar olinadi?",
+   "c": "SH, N yoki F geni",
+   "w": [
+    "NP, M yoki L geni",
+    "HN, V/P yoki L geni",
+    "NP, HN yoki M geni"
+   ],
+   "x": "«Nishon SH, N yoki F geni.»"
+  },
+  {
+   "q": "Serologiyada juft zardobda nima tasdiqlaydi?",
+   "c": "IgG titri 4 barobar oshishi",
+   "w": [
+    "IgM titri 4 barobar oshishi",
+    "IgG titri 4 barobar kamayishi",
+    "IgM titri 2 barobar oshishi"
+   ],
+   "x": "«Juft zardobda IgG titri 4 barobar oshishi tasdiqlaydi.»"
+  },
+  {
+   "q": "Parotit virusini ajratish usuli qancha vaqt oladi?",
+   "c": "1–2 hafta",
+   "w": [
+    "2–4 hafta",
+    "3–5 kun",
+    "5–9 kun"
+   ],
+   "x": "«Usul sekin (1–2 hafta) va rutin emas.»"
+  },
+  {
+   "q": "Parotitni davolash qanday?",
+   "c": "qo'llab-quvvatlovchi davo",
+   "w": [
+    "maxsus antiviral davo",
+    "antibiotiklar bilan davolash",
+    "ixtisoslashgan antiviral davo"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi: dam olish, og'riq va isitma tushiruvchilar (paratsetamol), suyuqlik, yumshoq ovqat, og'iz gigienasi.»"
+  },
+  {
+   "q": "Ikki dozali parotit vaksinasining himoya samaradorligi qancha?",
+   "c": "taxminan 88 foiz",
+   "w": [
+    "taxminan 95 foiz",
+    "taxminan 70 foiz",
+    "taxminan 20 foiz"
+   ],
+   "x": "«Ikki doza himoya samaradorligi taxminan 88 foiz.»"
+  }
+ ]
+}

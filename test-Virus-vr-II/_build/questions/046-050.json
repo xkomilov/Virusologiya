@@ -1,0 +1,542 @@
+{
+ "046": [
+  {
+   "q": "III patogenlik guruhi patogenlari odamda qanday kasallik chaqiradi?",
+   "c": "o'rtacha og'ir kasallik",
+   "w": [
+    "juda og'ir kasallik",
+    "kasallik chaqirmaydi",
+    "kam xavfli kasallik"
+   ],
+   "x": "«III guruh patogenlari odamda o'rtacha og'ir kasallik chaqiradi, tarqalishi cheklangan, davo va profilaktika mavjud.»"
+  },
+  {
+   "q": "Laboratoriyada IV guruh viruslari bilan ishlash qaysi biologik xavfsizlik darajasida o'tkaziladi?",
+   "c": "BSL-1",
+   "w": [
+    "BSL-2",
+    "BSL-2+",
+    "BSL-3"
+   ],
+   "x": "«III guruh uchun odatda BSL-2 (ba'zan BSL-2+), IV guruh uchun BSL-1.»"
+  },
+  {
+   "q": "Ichak viruslari dezinfektantlarga chidamli bo'lishining sababi nima?",
+   "c": "qobiqsiz bo'lgani",
+   "w": [
+    "latent infeksiya berishi",
+    "aerozol hosil qilishi",
+    "chivin orqali yuqadi"
+   ],
+   "x": "«Qobiqsiz bo'lgani uchun dezinfektantlarga chidamli»"
+  },
+  {
+   "q": "Rotavirus va norovirus qaysi yo'l bilan yuqadi?",
+   "c": "fekal-oral yo'l",
+   "w": [
+    "chivin chaqishi orqali",
+    "havo-tomchi yo'li",
+    "kana chaqishi orqali"
+   ],
+   "x": "«Rotavirus, norovirus, gepatit A, enteroviruslar, adenovirus 40/41 fekal-oral yo'l bilan yuqadi.»"
+  },
+  {
+   "q": "Gerpes viruslari odamda qanday infeksiya beradi?",
+   "c": "latent infeksiya",
+   "w": [
+    "o'tkir infeksiya",
+    "ichak infeksiyasi",
+    "kasalxona infeksiyasi"
+   ],
+   "x": "«odam gerpes viruslari 6–8 hammasi latent infeksiya beradi va ko'pincha o'rtacha xavf guruhiga kiradi.»"
+  },
+  {
+   "q": "IV patogenlik guruhiga qaysi viruslar kiradi?",
+   "c": "o'simlik viruslari",
+   "w": [
+    "gerpes viruslari",
+    "rotavirus va norovirus",
+    "gripp viruslari"
+   ],
+   "x": "«masalan, bakteriofaglar, o'simlik viruslari, hayvon viruslari (odamga o'tmaydigan)»"
+  },
+  {
+   "q": "Yangi paydo bo'lgan viruslar guruhi dastlab qanday belgilanadi?",
+   "c": "yuqori daraja asosida",
+   "w": [
+    "past daraja asosida",
+    "o'rtacha daraja asosida",
+    "mamlakat ro'yxati asosida"
+   ],
+   "x": "«guruh dastlab o'rganilmagani sababli ehtiyotkorlik bilan, yuqori daraja asosida belgilanadi»"
+  },
+  {
+   "q": "Viruslarning aniq ro'yxati nimaga muvofiq belgilanadi?",
+   "c": "mamlakat me'yoriy hujjatlariga",
+   "w": [
+    "laboratoriya rahbari qaroriga",
+    "xalqaro amaliyot tavsifiga",
+    "virus miqdoriga"
+   ],
+   "x": "«Aniq ro'yxat mamlakat me'yoriy hujjatlariga muvofiq.»"
+  },
+  {
+   "q": "BSL-1 darajasida qaysi talab qo'yilmaydi?",
+   "c": "maxsus shkaf",
+   "w": [
+    "qo'l yuvish",
+    "himoya xalati",
+    "chiqindi ishlash"
+   ],
+   "x": "«BSL-1 da asosiy laboratoriya amaliyoti: qo'l yuvish, himoya xalati, ovqatlanmaslik, ishchi yuzalarni dezinfeksiya qilish, chiqindi ishlash. Maxsus shkaf talab qilinmaydi.»"
+  },
+  {
+   "q": "BSL-2 laboratoriyada biologik xavfsizlik shkafi qachon kerak bo'ladi?",
+   "c": "aerozol xavfida",
+   "w": [
+    "avtoklav ishlaganda",
+    "xodim o'qitilganda",
+    "kirish cheklanganda"
+   ],
+   "x": "«kirish cheklangan, qo'l yuvish vositalari, biologik xavfsizlik shkafi (aerozol xavfida), shaxsiy himoya vositalari»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Kana ensefaliti virusi qaysi avlodga mansub?",
+   "c": "Flavivirus",
+   "w": [
+    "Coltivirus",
+    "Bandavirus",
+    "Orthonairovirus"
+   ],
+   "x": "«Kana ensefaliti virusi (Flavivirus) Ixodes ricinus (Yevropa) va I. persulcatus (Osiyo) kanalari orqali yuqadi.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasi virusini asosan qaysi kanalar tashiydi?",
+   "c": "Hyalomma kanalari",
+   "w": [
+    "Argas kanalari",
+    "Ixodes ricinus kanalari",
+    "I. persulcatus kanalari"
+   ],
+   "x": "«Qrim-Kongo isitmasi virusi (Orthonairovirus, Bunyavirales) asosan Hyalomma kanalari orqali yuqadi.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida o'lim darajasi qancha?",
+   "c": "10–40 foiz",
+   "w": [
+    "2–14 foiz",
+    "2–4 foiz",
+    "14–40 foiz"
+   ],
+   "x": "«Odamga kana chaqishi, kasal hayvon qoniga tegish va kasalxonadagi nozokomial yo'l bilan yuqadi. O'lim 10–40 foiz.»"
+  },
+  {
+   "q": "Kana infeksiyalarida inkubatsiya davri qancha davom etadi?",
+   "c": "2–14 kun",
+   "w": [
+    "2–4 kun",
+    "10–40 kun",
+    "4–14 kun"
+   ],
+   "x": "«Kana infeksiyalarida inkubatsiya 2–14 kun.»"
+  },
+  {
+   "q": "Virusning kana tanasida bosqichdan bosqichga saqlanishi nima deb ataladi?",
+   "c": "transstadial o'tish",
+   "w": [
+    "transovarial o'tish",
+    "so'lak orqali o'tish",
+    "tuxumdan o'tish"
+   ],
+   "x": "«tanasida saqlaydi (transstadial: bosqichdan bosqichga), ba'zan avlodiga o'tkazadi (transovarial).»"
+  },
+  {
+   "q": "Kana ensefalitining asosiy rezervuari kim?",
+   "c": "mayda kemiruvchilar",
+   "w": [
+    "qushlar",
+    "chorva hayvonlari",
+    "kana lichinkalari"
+   ],
+   "x": "«Kana ensefaliti virusi (Flavivirus) Ixodes ricinus (Yevropa) va I. persulcatus (Osiyo) kanalari orqali yuqadi. Asosiy rezervuar mayda kemiruvchilar.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasi gumon qilinganda namunalar qaysi sharoitda ishlanadi?",
+   "c": "BSL-3/4",
+   "w": [
+    "BSL-1/2",
+    "BSL-2/3",
+    "BSL-1/3"
+   ],
+   "x": "«Qrim-Kongo isitmasi gumon qilinganda namunalar BSL-3/4 sharoitida ishlanadi yoki inaktivlanadi.»"
+  },
+  {
+   "q": "Kanani terisidan olib tashlashda qaysi vositadan foydalaniladi?",
+   "c": "pinset yoki maxsus asbob",
+   "w": [
+    "moy yoki benzin",
+    "kanani ezish",
+    "yondirib olib tashlash"
+   ],
+   "x": "«pinset yoki maxsus asbob bilan, terining yaqinidan ushlab, to'g'ri tortib olinadi»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasi profilaktikasida qaysi vosita mavjud emas?",
+   "c": "keng qo'llanadigan vaksina",
+   "w": [
+    "kanalardan himoya kiyimi",
+    "chorvani akaritsid bilan ishlash",
+    "kanani to'g'ri olib tashlash"
+   ],
+   "x": "«Qrim-Kongo isitmasi uchun keng qo'llanadigan vaksina yo'q.»"
+  },
+  {
+   "q": "Kana ensefaliti qanday davolanadi?",
+   "c": "qo'llab-quvvatlovchi terapiya",
+   "w": [
+    "ribavirin qo'llanishi",
+    "antibiotik qo'llanishi",
+    "maxsus antiviral davolash"
+   ],
+   "x": "«Kana ensefaliti uchun maxsus davolash yo'q, qo'llab-quvvatlovchi terapiya o'tkaziladi.»"
+  },
+  {
+   "q": "Kana chaqqandan keyin kasallik belgilariga necha hafta e'tibor beriladi?",
+   "c": "2–4 hafta",
+   "w": [
+    "2–14 hafta",
+    "10–40 hafta",
+    "1–2 hafta"
+   ],
+   "x": "«Chaqishdan keyin 2–4 hafta kasallik belgilariga e'tibor beriladi.»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Rabdoviruslar genomi qanday tuzilgan?",
+   "c": "manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "musbat qutbli bir zanjirli RNK",
+    "ikki zanjirli segmentlangan RNK",
+    "bir zanjirli segmentlangan DNK"
+   ],
+   "x": "«Genom bir zanjirli, manfiy qutbli, segmentlanmagan RNK bo'lib, taxminan 11–12 ming nukleotid.»"
+  },
+  {
+   "q": "Matriks oqsili qanday vazifani bajaradi?",
+   "c": "yig'ilishni boshqaradi",
+   "w": [
+    "retseptorga bog'lanishni ta'minlaydi",
+    "neytrallovchi antitelo hosil qiladi",
+    "RNK polimerazasini kodlaydi"
+   ],
+   "x": "«Matriks oqsili qobiq va nukleokapsid o'rtasida joylashgan va yig'ilishni boshqaradi.»"
+  },
+  {
+   "q": "Rabdoviruslarda vaksina antigeni sifatida qaysi oqsil asosiy ahamiyatga ega?",
+   "c": "G glikoprotein",
+   "w": [
+    "M matriks oqsili",
+    "N nukleoprotein",
+    "L polimeraza"
+   ],
+   "x": "«Glikoprotein hujayra retseptoriga bog'lanishni va neytrallovchi antitelo hosil bo'lishini ta'minlaydi, shuning uchun vaksina antigeni sifatida asosiy ahamiyatga ega.»"
+  },
+  {
+   "q": "Rabdoviruslar hujayraning qayerida ko'payadi?",
+   "c": "sitoplazmada",
+   "w": [
+    "hujayra yadrosida",
+    "hujayra membranasida",
+    "endosoma muhitida"
+   ],
+   "x": "«Ko'payish butunlay sitoplazmada, hujayra yadrosiz kechadi.»"
+  },
+  {
+   "q": "Quturish virusi odamga asosan qanday yo'l bilan o'tadi?",
+   "c": "hayvon tishlashi orqali",
+   "w": [
+    "hasharotlar orqali",
+    "odamdan odamga yuqish",
+    "veziqulyar suyuqlik orqali"
+   ],
+   "x": "«Odamdan odamga yuqish juda kam, asosiy yo'l hayvon tishlashi.»"
+  },
+  {
+   "q": "Babesh-Negri tanachalari qaysi hujayralarda hosil bo'ladi?",
+   "c": "neyronlarda",
+   "w": [
+    "pufakcha epiteliysida",
+    "tuyoq epiteliysida",
+    "hujayra yadrosida"
+   ],
+   "x": "«Neyronlarda eozinofil kiritmalar, Babesh-Negri tanachalari hosil bo'ladi.»"
+  },
+  {
+   "q": "Veziqulyar stomatit virusi odamda qanday kasallik beradi?",
+   "c": "grippga o'xshash yengil kasallik",
+   "w": [
+    "og'ir ensefalit",
+    "quturishga o'xshash kasallik",
+    "efemer isitma"
+   ],
+   "x": "«odamda grippga o'xshash yengil kasallik beradi»"
+  },
+  {
+   "q": "G oqsili bilan pseudotiplashgan veziqulyar stomatit vektorlari nimada ishlatiladi?",
+   "c": "gen terapiyasi va tadqiqotda",
+   "w": [
+    "quturishni davolash va emlash",
+    "hayvonlarni emlash va ajratish",
+    "virusni ajratish va tashxis"
+   ],
+   "x": "«veziqulyar stomatit virusi G oqsili bilan pseudotiplashgan vektorlar gen terapiyasi va tadqiqotda keng ishlatiladi.»"
+  },
+  {
+   "q": "Quturishda belgi paydo bo'lgandan keyin samarali davo yo'qligi sababli nimalar qo'llanadi?",
+   "c": "vaksina va immunoglobulin",
+   "w": [
+    "simptomatik davo",
+    "hayvonlarni ajratish",
+    "og'iz orqali vaksina"
+   ],
+   "x": "«jarohatni yuvish, vaksina va immunoglobulin darhol qo'llanadi.»"
+  },
+  {
+   "q": "Lyssavirus avlodiga qaysi virus kiradi?",
+   "c": "quturish virusi",
+   "w": [
+    "efemer isitma virusi",
+    "Chandipura virusi",
+    "veziqulyar stomatit virusi"
+   ],
+   "x": "«Lyssavirus avlodi quturish virusi va unga yaqin viruslarni, Vesiculovirus avlodi veziqulyar stomatit virusi va Chandipura virusini, Ephemerovirus avlodi efemer isitma virusini o'z ichiga oladi.»"
+  },
+  {
+   "q": "Rabdovirus virioni uzunligi qancha?",
+   "c": "130–300 nm",
+   "w": [
+    "70–130 nm",
+    "70–300 nm",
+    "11–300 nm"
+   ],
+   "x": "«uzunligi 130–300 nm, ko'ndalang kesimi taxminan 70 nm.»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Plastinka ridyeri nimani o'lchaydi?",
+   "c": "optik zichlikni",
+   "w": [
+    "inkubatsiya haroratini",
+    "harorat o'zgarishini",
+    "suv o'tkazuvchanligini"
+   ],
+   "x": "«chuqurchalardagi rang zichligini (optik zichlik)»"
+  },
+  {
+   "q": "Muzlatgichda harorat nima bilan nazorat qilinadi?",
+   "c": "datchik va jurnal",
+   "w": [
+    "taymer va pH-metr",
+    "tarozi va plyonka",
+    "distillyator va deionizator"
+   ],
+   "x": "«Harorat datchik va jurnal bilan nazorat qilinadi, signal tizimi bor.»"
+  },
+  {
+   "q": "Pipetkalar qanchada kalibrovka qilinadi?",
+   "c": "yiliga kamida bir marta",
+   "w": [
+    "oyiga kamida bir marta",
+    "kunda kamida bir marta",
+    "haftada kamida bir marta"
+   ],
+   "x": "«Pipetkalar yiliga kamida bir marta kalibrovka qilinadi va kunlik tekshiriladi.»"
+  },
+  {
+   "q": "Yuqumli namuna bilan ishlash qaysi sinf shkafida o'tkaziladi?",
+   "c": "II sinf shkafida",
+   "w": [
+    "I sinf shkafida",
+    "III sinf shkafida",
+    "IV sinf shkafida"
+   ],
+   "x": "«Yuqumli namuna bilan ishlash (suyultirish, zardobni olish) II sinf shkafida o'tkaziladi.»"
+  },
+  {
+   "q": "Markazdan qochirgich nima uchun ishlatiladi?",
+   "c": "zardob yoki plazma ajratish",
+   "w": [
+    "reagentlarni saqlash",
+    "plastinkani yuvish",
+    "optik zichlikni o'lchash"
+   ],
+   "x": "«Qon namunasidan zardob yoki plazma ajratish, cho'kma olish uchun ishlatiladi.»"
+  },
+  {
+   "q": "Xemilyuminessent analizatorlar qanday xususiyatga ega?",
+   "c": "yuqori sezgirlik",
+   "w": [
+    "qo'lda ishlash",
+    "shtrix-kod bilan ishlash",
+    "inson xatosi"
+   ],
+   "x": "«Xemilyuminessent analizatorlar yuqori sezgirlikka ega.»"
+  },
+  {
+   "q": "Avtomatik analizatorlarda inson xatosi nima sababdan kamayadi?",
+   "c": "barcha bosqichlarni o'zi bajarishi",
+   "w": [
+    "qo'lda yuvish ta'minlanishi",
+    "kalibrovka talab qilinmasligi",
+    "xodim immuniteti"
+   ],
+   "x": "«Avtomatik analizatorlar barcha bosqichlarni (pipetkalash, inkubatsiya, yuvish, o'lchash) o'zi bajaradi»"
+  },
+  {
+   "q": "Termostat kalibrovkasida nimadan foydalaniladi?",
+   "c": "referens termometr",
+   "w": [
+    "optik tekshiruv plastinkasi",
+    "gravimetrik tekshiruv",
+    "hajm o'lchash"
+   ],
+   "x": "«ridyer (optik tekshiruv plastinkasi bilan), pipetkalar (gravimetrik), termostat (referens termometr), yuvgich (hajm).»"
+  },
+  {
+   "q": "Uskuna pasportida qaysi ma'lumotlar yoziladi?",
+   "c": "model, seriya, o'rnatilgan sana, mas'ul",
+   "w": [
+    "foydalanish, tozalash, nosozlik",
+    "kalibrovka sanasi va natijasi",
+    "sarflov materiallari muddati"
+   ],
+   "x": "«Har bir uskunaga pasport (model, seriya, o'rnatilgan sana, mas'ul), ekspluatatsiya jurnali (foydalanish, tozalash, nosozlik) va kalibrovka jurnali yuritiladi.»"
+  },
+  {
+   "q": "Yuvgich sifatini nazorat qilishda qaysi ko'rsatkichdan foydalaniladi?",
+   "c": "fon qiymati",
+   "w": [
+    "optik zichlik",
+    "harorat datchigi",
+    "tozalash jurnali"
+   ],
+   "x": "«Yuvgich sifati fon qiymati bilan nazorat qilinadi.»"
+  }
+ ],
+ "050": [
+  {
+   "q": "SOP qanday hujjat hisoblanadi?",
+   "c": "bosqichma-bosqich tasvirlaydigan yozma hujjat",
+   "w": [
+    "xodimlarni baholaydigan yozma hujjat",
+    "xatolarni jazolaydigan yozma hujjat",
+    "xavfni baholaydigan yozma hujjat"
+   ],
+   "x": "«SOP (Standard Operating Procedure, standart ish yo'riqnomasi) laboratoriyada bajariladigan har bir jarayonni bosqichma-bosqich tasvirlaydigan yozma hujjat.»"
+  },
+  {
+   "q": "SOP tarkibida xavfsizlik talablaridan keyin qaysi band keladi?",
+   "c": "bosqichma-bosqich tavsif",
+   "w": [
+    "kerakli jihoz va reagentlar",
+    "javobgar shaxslar",
+    "maqsadi"
+   ],
+   "x": "«kerakli jihoz va reagentlar, xavfsizlik talablari, bosqichma-bosqich tavsif, natijani baholash»"
+  },
+  {
+   "q": "SOP kim tomonidan tuziladi?",
+   "c": "amaliy ishni biladigan xodim",
+   "w": [
+    "laboratoriya rahbari",
+    "sifat mas'uli",
+    "akkreditatsiya baholovchisi"
+   ],
+   "x": "«SOP amaliy ishni biladigan xodim tomonidan tuziladi, boshqa xodimlar bilan muhokama qilinadi va sinovdan o'tkaziladi.»"
+  },
+  {
+   "q": "SOPni kim tasdiqlaydi?",
+   "c": "laboratoriya rahbari",
+   "w": [
+    "biologik xavfsizlik mas'uli",
+    "sifat mas'uli",
+    "akkreditatsiya baholovchilari"
+   ],
+   "x": "«SOP laboratoriya rahbari tomonidan tasdiqlanadi, versiya raqami va kuchga kirish sanasini oladi.»"
+  },
+  {
+   "q": "Ish joyida SOPning qaysi versiyasi bo'ladi?",
+   "c": "faqat joriy versiya",
+   "w": [
+    "eskirgan versiya",
+    "versiya raqami",
+    "barcha versiyalar"
+   ],
+   "x": "«Ish joyida faqat joriy versiya bo'ladi, eskilari arxivga olinadi.»"
+  },
+  {
+   "q": "SOPga amal qilinishini nazorat qilishning maqsadi nima?",
+   "c": "sifatni yaxshilash",
+   "w": [
+    "xodimni jazolash",
+    "eskilarni arxivlash",
+    "hujjatlarni tarqatish"
+   ],
+   "x": "«Nazorat jazolash emas, sifatni yaxshilash uchun.»"
+  },
+  {
+   "q": "SOP qachon qayta ko'rib chiqiladi?",
+   "c": "usul yoki xavf o'zgarganda",
+   "w": [
+    "versiya raqami o'zgarganda",
+    "xodim o'qitilganda",
+    "yozuvlar saqlanganda"
+   ],
+   "x": "«SOP muntazam (odatda yiliga bir marta) va usul, uskuna, reagent yoki xavf o'zgarganda qayta ko'rib chiqiladi.»"
+  },
+  {
+   "q": "Xavfsizlik SOPlari qayerda osiladi?",
+   "c": "ish joyida ko'rinadigan joyda",
+   "w": [
+    "arxivda saqlanadigan joyda",
+    "hujjatlar nazorati tizimida",
+    "xodimlar yozuvlari joyida"
+   ],
+   "x": "«Xavfsizlik SOPlari ish joyida ko'rinadigan joyda osiladi.»"
+  },
+  {
+   "q": "SOP qaysi bosqichlarda xatolarni kamaytiradi?",
+   "c": "preanalitik, analitik va postanalitik",
+   "w": [
+    "namuna, reagent va jihoz",
+    "tasdiqlash, joriy etish va yangilash",
+    "avariya, audit va akkreditatsiya"
+   ],
+   "x": "«SOP preanalitik, analitik va postanalitik bosqichlarda xatolarni kamaytiradi»"
+  },
+  {
+   "q": "Haddan tashqari uzun yoki murakkab SOP qanday oqibatga olib keladi?",
+   "c": "unga amal qilishni qiyinlashtiradi",
+   "w": [
+    "xatolarni kamaytirishni ta'minlaydi",
+    "o'qishni osonlashtiradi",
+    "xodimni himoya qilishni ta'minlaydi"
+   ],
+   "x": "«Haddan tashqari uzun yoki murakkab SOP unga amal qilishni qiyinlashtiradi.»"
+  },
+  {
+   "q": "Elektron hujjatlar nazorati tizimida nima cheklanadi?",
+   "c": "kirish huquqi",
+   "w": [
+    "noyob raqam",
+    "tarqatish jurnali",
+    "ro'yxatga olish"
+   ],
+   "x": "«Elektron tizimda kirish huquqi cheklanadi.»"
+  }
+ ]
+}
