@@ -7,3 +7,4 @@
 - 53: sarlavhadagi «VGV» manbadagi qisqartma saqlandi (virusli gepatit B).
 - 62–69: hayvon modellari, immunobloting (OIV mezonlari), RNK viruslari, arboviruslar rezervuarlari, SBT va xavfsizlik mavzulari umumiy darslik/xalqaro amaliyotga tayanadi; konkret raqamlar (inkubatsiya, ta'sir vaqtlari) milliy ko'rsatmalar bilan solishtirilmagan.
 - 70–75: BMT toifalari (UN 2814/2900/3373), avtoklav va quruq havo rejimlari, chiqindi yoqish harorati, tashxis usullari umumiy xalqaro amaliyotga tayanadi; milliy me'yoriy hujjatlar bilan solishtirilmagan.
+- 77–88: sifat menejeri vazifalari, G'arbiy Nil tashxisi (IgM dinamikasi), hujayraviy immunitet, DNK viruslari va gen mutatsiyalari umumiy darslik va xalqaro amaliyotga tayanadi; mutatsiya tezligi qiymatlari taxminiy tartib sifatida berilgan.
