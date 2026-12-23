@@ -1,0 +1,120 @@
+{
+ "number": 103,
+ "title": "103. Laboratoriya tekshiruvlar sifatini uzluksiz oshirish konsepsiyasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya tekshiruvlari sifatini uzluksiz oshirish konsepsiyasi laboratoriya jarayonlarini muntazam baholab, xatolar va kamchiliklarni aniqlab, ularni tuzatish orqali natijalar ishonchliligini doimiy yaxshilashga asoslanadi. Bu sifat boshqaruv tizimining asosiy tamoyili. [1, 2]",
+    "Ushbu mavzuda sifat tushunchasi, uzluksiz yaxshilash tsikli, ko'rsatkichlar, ichki nazorat, tashqi baholash, audit, nomuvofiqliklarni boshqarish, tuzatuvchi va oldini oluvchi choralar, xodimlar roli, rahbariyat tahlili va virusologik laboratoriyada qo'llanishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sifat tushunchasi",
+   "content": [
+    "Laboratoriya sifati natijalarning to'g'riligi, aniqligi, ishonchliligi va o'z vaqtida berilishini bildiradi. U tekshiruvgacha, tekshiruv va tekshiruvdan keyingi bosqichlarni qamrab oladi. Xatolarning katta qismi tekshiruvgacha va tekshiruvdan keyingi bosqichlarda yuzaga keladi. [1, 2]",
+    "Sifat bemor xavfsizligi bilan bog'liq: noto'g'ri natija noto'g'ri davolashga olib keladi. Shu sababli sifat boshqaruv tizimi laboratoriya faoliyatining asosiy qismi, qo'shimcha emas. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Uzluksiz yaxshilash konsepsiyasi",
+   "content": [
+    "Uzluksiz yaxshilash laboratoriya jarayonlarini muntazam ko'rib chiqish, muammolarni aniqlash va yangilanishlarni kiritish bilan amalga oshadi. Bu bir martalik harakat emas, doimiy jarayon. U tashkilot madaniyatiga aylanishi kerak. [1, 2]",
+    "Konsepsiya xatoni jazolash emas, balki tizimdagi sababni topish va bartaraf etishga qaratilgan. Xodimlar xatolarni ochiq xabar beradi. Bu xatolarning takrorlanishini kamaytiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Deming tsikli",
+   "content": [
+    "Uzluksiz yaxshilash PDCA, ya'ni Plan-Do-Check-Act, tsikli bilan ishlaydi. Rejalashtirish (muammoni aniqlash, maqsad qo'yish), bajarish (o'zgarishni kiritish), tekshirish (natijani baholash) va harakat qilish (o'zgarishni mustahkamlash yoki qayta ko'rib chiqish). [1, 2]",
+    "Tsikl takrorlanadi: har yaxshilanish keyingisiga asos. Misol: namuna rad etish ko'rsatkichi yuqori bo'lsa, sabab tahlil qilinadi, yo'riqnoma yangilanadi, xodimlar o'qitiladi, natija tekshiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sifat ko'rsatkichlari",
+   "content": [
+    "Ko'rsatkichlar, ya'ni sifat indikatorlari, jarayonlarni o'lchaydi: namuna rad etish foizi, natija berish muddati, qayta tekshiruvlar soni, ichki nazoratdan chetga chiqish, shikoyatlar, xodimlar xavfsizligi hodisalari. Ular nishon qiymatlar bilan solishtiriladi. [1, 2]",
+    "Virusologik laboratoriyada qo'shimcha ko'rsatkichlar: noto'g'ri musbat va noto'g'ri manfiy natijalar, kontaminatsiya hodisalari, namuna aylanish vaqti, tashxis uchun sarflangan vaqt. Ma'lumot muntazam yig'iladi va tahlil qilinadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ichki sifat nazorati",
+   "content": [
+    "Har ish seriyasida nazorat namunalari, ya'ni musbat, manfiy va chegaraviy, tekshiriladi. Natijalar nazorat kartalarida kuzatiladi: Levi-Jennings grafigi va Vestgard qoidalari. Chetga chiqish seriyani rad etishga olib keladi. [1, 2]",
+    "Tendensiyalar, ya'ni natijalarning bir yo'nalishda siljishi, tizimli xatoni ko'rsatadi: reagent eskirishi yoki asbob muammosi. Tez aniqlash natijalarga ta'sir qilmasdan oldin tuzatishga imkon beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tashqi sifat baholash",
+   "content": [
+    "Tashqi sifat baholash, ya'ni malaka sinovlari, laboratoriya natijalarini boshqa laboratoriyalar bilan taqqoslaydi. Laboratoriya noma'lum namunalarni tekshirib, natijasini yuboradi, javobni oladi. Mos kelmasa, sabab izlanadi. [1, 5]",
+    "Poliomielit, qizamiq, gripp va OIV laboratoriya tarmoqlarida bunday dasturlar muntazam. Natijalar laboratoriya sifatini ko'rsatadi va xodimlarni o'qitishga yordam beradi. Muvaffaqiyatsizlik tuzatuvchi choralarni talab qiladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Ichki audit",
+   "content": [
+    "Ichki audit sifat tizimi talablarga mos ishlashini tekshiradi. Auditorlar ish joyini kuzatadi, yozuvlarni ko'radi, xodimlar bilan suhbatlashadi. Audit mustaqil xodimlar tomonidan, rejalashtirilgan, jadval bo'yicha o'tkaziladi. [1, 2]",
+    "Topilmalar yoziladi, mas'ullarga yetkaziladi. Audit natijasi aybdorni topish uchun emas, tizimni yaxshilash uchun. Takroriy auditlar tuzatishlar bajarilganini tekshiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nomuvofiqliklarni boshqarish",
+   "content": [
+    "Nomuvofiqlik talabdan chetga chiqish: xato natija, kalibrlash o'tkazilmagani, reagent muddati o'tgani. U qayd etiladi, baholanadi, ta'sirlangan natijalar aniqlanadi, zarur bo'lsa natijalar qaytariladi va shifokorga xabar beriladi. [1, 2]",
+    "Keyin sabab tahlil qilinadi: «nima uchun» savollari ketma-ket beriladi, asosiy sabab topiladi. Sabab bartaraf etilmasa, nomuvofiqlik takrorlanadi. Barcha qadamlar hujjatlashtiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tuzatuvchi va oldini oluvchi choralar",
+   "content": [
+    "Tuzatuvchi chora mavjud nomuvofiqlikning sababini yo'qotadi, oldini oluvchi chora hali sodir bo'lmagan nuqsonni oldindan bartaraf etadi. Choralar ma'sul shaxs va muddat bilan rejalashtiriladi. Samaradorlik keyinroq tekshiriladi. [1, 2]",
+    "Xavf asosida yondashuv jarayonlardagi zaif joylarni oldindan aniqlaydi: xavf baholash, ehtimol va ta'sirni hisoblash. Ustuvor xavflar uchun oldini oluvchi choralar ko'riladi. Bu uzluksiz yaxshilashning ajralmas qismi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xodimlar roli",
+   "content": [
+    "Sifat har bir xodimning ishi. Xodimlar o'qitiladi, ularning malakasi baholanadi va ular muammolarni xabar qilishga rag'batlantiriladi. Muloqot, jamoaviy ish va mas'uliyat madaniyati sifatni oshiradi. [1, 2]",
+    "Rahbariyat resurs, vaqt va qo'llab-quvvatlash ta'minlaydi. Sifat bo'yicha mas'ul shaxs tayinlanadi. Taklif va shikoyatlar qabul qilinadi. Yaxshilash g'oyalari xodimlardan keladi, chunki ular jarayonni yaxshi biladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Rahbariyat tahlili",
+   "content": [
+    "Rahbariyat muntazam, kamida yiliga bir marta, sifat tizimini ko'rib chiqadi: audit natijalari, ko'rsatkichlar, shikoyatlar, tashqi baholash, nomuvofiqliklar, resurslar. Qarorlar qabul qilinadi, maqsadlar yangilanadi. [1, 2]",
+    "Tahlil natijasi yaxshilash rejasiga aylanadi. Maqsadlar o'lchanadigan va muddatli bo'ladi. Keyingi tahlilda bajarilishi tekshiriladi. Bu tizimning yopiq aylanishini ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virusologik laboratoriyada qo'llanishi",
+   "content": [
+    "Virusologik laboratoriyada yaxshilash polimeraza zanjir reaksiyasi sifati, kontaminatsiya nazorati, namuna sifati, xavfsizlik, hujjatlashtirish va xodimlar malakasini qamrab oladi. Nazorat namunalari va tashqi baholash dasturlari asosiy vositalar. [3, 4]",
+    "Epidemiya paytida talab oshadi: tezlik va sifat o'rtasida muvozanat kerak. Avvaldan tayyorlangan jarayonlar va o'qitilgan xodimlar sifatni saqlashga yordam beradi. Tajriba tahlil qilinib, keyingi tayyorgarlikka kiritiladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Texnologiya va avtomatlashtirish",
+   "content": [
+    "Avtomatlashtirish va axborot tizimlari xatolarni kamaytiradi: shtrix kod namuna identifikatsiyasi, avtomatik natija uzatish, ma'lumotlar bazasi. Texnologiya sifatni oshirishga yordam beradi, lekin ularni ham tasdiqlash va nazorat qilish kerak. [1, 2]",
+    "Yangi usullar, ya'ni sekvenirlash va tezkor testlar, kiritilganda, ular tasdiqlanadi, xodimlar o'qitiladi va ishlashi kuzatiladi. Yaxshilash faqat texnologiya emas, jarayon va odamlarni ham qamrab oladi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya tekshiruvlari sifatini uzluksiz oshirish PDCA tsikli, ko'rsatkichlar, ichki va tashqi nazorat, audit, nomuvofiqliklarni boshqarish, tuzatuvchi va oldini oluvchi choralar, xodimlar ishtiroki va rahbariyat tahliliga asoslanadi. Bu konsepsiya natijalar ishonchliligini oshiradi va bemor xavfsizligini ta'minlaydi. [1, 2]"
+   ]
+  }
+ ],
+ "references": [
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021."
+ ]
+}

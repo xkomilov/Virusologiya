@@ -43,3 +43,7 @@
 - 096–100: umumiy laboratoriya amaliyoti va xalqaro asoslarga (WHO Laboratory biosafety manual, ISO 15189) tayanadi; milliy akkreditatsiya tartibi (O'zAkkreditatsiya talablari, muddatlari) o'rganilmadi — akkreditatsiya bosqichlari va muddatlari (taxminan 4 yil) qo'lda tekshirilsin.
 - 097: arbovirus xavfsizlik darajalari umumiy; aniq guruhlanish СП 1.3.1285-03 jadvali bilan solishtirilmagan.
 - 100: rikketsiozlar uchun xavfsizlik darajasi va doksitsiklin tavsiyasi umumiy klinik bilimga tayanadi; milliy protokol bilan solishtirilmagan.
+- 101, 104: biologik xavfsizlik shkaflari/darajalari WHO Laboratory biosafety manual va СП 1.3.2322-08 mantig'iga tayanadi; patogenlarning daraja bo'yicha misollari (SARS-CoV-2, quturish ko'paytirish va b.) milliy ro'yxat bilan solishtirilmagan — qo'lda tekshirilsin.
+- 102: Fraenkel-Conrat va Williams (1955) hamda TMV raqamlari (2130 subbirlik, 6400 nukleotid) darslik ma'lumoti; manba sahifasi ochilmagan.
+- 103: uzluksiz yaxshilash PDCA tamoyili ISO 15189 mantig'ida; muddatlar (yiliga bir marta tahlil) umumiy amaliyot.
+- 105: xantavirus letalligi va klinik raqamlar taxminiy, WHO sahifasi ochilmagan; ribavirin samarasi haqida ehtiyotkor yozilgan.
