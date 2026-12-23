@@ -1,0 +1,562 @@
+{
+  "096": [
+    {
+      "q": "Kesishuvchi kontaminatsiya nimani anglatadi?",
+      "c": "Kultura yoki shtammning boshqasiga tasodifan o'tishi",
+      "w": [
+        "Hujayra liniyasining passaj soni ko'payishi",
+        "Reagent va zardob seriyalarining buzilishi",
+        "Virus shtammining passaj tarixi yo'qolishi"
+      ],
+      "x": "«Kesishuvchi kontaminatsiya hujayra kulturasi yoki virus shtammining boshqasiga tasodifan o'tishi bo'lib»"
+    },
+    {
+      "q": "Qaysi ifloslantiruvchi muhitda ko'rinmasdan hujayra o'sishini buzadi?",
+      "c": "Mikoplazma",
+      "w": [
+        "Bakteriya",
+        "Zamburug'",
+        "HeLa hujayralari"
+      ],
+      "x": "«Mikoplazma ko'rinmaydi, lekin hujayra o'sishi va metabolizmini buzadi.»"
+    },
+    {
+      "q": "Bakteriya va zamburug' bilan ifloslanish qanday belgidan seziladi?",
+      "c": "Muhit loyqalanishi yoki rangi o'zgarishi",
+      "w": [
+        "Hujayra liniyasining STR genotipi o'zgarishi",
+        "Virus shtammining titri va passaji o'zgarishi",
+        "Hujayra liniyasining passaj soni o'zgarishi"
+      ],
+      "x": "«Bakteriya va zamburug' muhitning loyqalanishi yoki rang o'zgarishi bilan seziladi.»"
+    },
+    {
+      "q": "Hujayra kulturasi bilan ish qaysi himoya uskunasida bajariladi?",
+      "c": "II sinf biologik xavfsizlik shkafida",
+      "w": [
+        "Virus bilan ishlaydigan alohida xonada",
+        "Muntazam tozalanadigan suv hammomi yonida",
+        "Ultrabinafsha lampasi ostidagi ish yuzasida"
+      ],
+      "x": "«Ish biologik xavfsizlik shkafida, ya'ni II sinf, bajariladi.»"
+    },
+    {
+      "q": "Shkafda eng toza va zararlangan kulturalar qanday tartibda ishlanadi?",
+      "c": "Toza kulturalar birinchi, zararlanganlar oxirida",
+      "w": [
+        "Zararlanganlar birinchi, toza kulturalar oxirida",
+        "Toza va zararlangan kulturalar bir vaqtda",
+        "Toza va zararlangan kulturalar bir inkubatorda"
+      ],
+      "x": "«Eng toza kulturalar birinchi, zararlanganlari oxirida ishlanadi.»"
+    },
+    {
+      "q": "Nima uchun antibiotiklarni doimiy ishlatish tavsiya etilmaydi?",
+      "c": "Mikoplazma va boshqa mikroblarni yashirishi mumkin",
+      "w": [
+        "Zardob va tripsinning sterilligini buzishi mumkin",
+        "STR genotiplash natijasini buzishi mumkin",
+        "HEPA filtrlar tekshiruviga xalaqit berishi mumkin"
+      ],
+      "x": "«Antibiotiklar bakterial ifloslanishni kamaytiradi, lekin mikoplazma va boshqa mikroorganizmlarni yashirishi mumkin.»"
+    },
+    {
+      "q": "Hujayra liniyalarining haqiqiyligi qaysi usul bilan tasdiqlanadi?",
+      "c": "STR genotiplash",
+      "w": [
+        "DNK bo'yash",
+        "Mikroskop ostida kuzatish",
+        "Polimeraza zanjir reaksiyasi"
+      ],
+      "x": "«Liniyalarning haqiqiyligi STR genotiplash bilan tasdiqlanadi.»"
+    },
+    {
+      "q": "Virus shtammlari flakonlarda qanday haroratda saqlanadi?",
+      "c": "Minus 70 °C",
+      "w": [
+        "Minus 20 °C",
+        "Minus 4 °C",
+        "Minus 40 °C"
+      ],
+      "x": "«Virus shtammlari markirovka qilingan flakonlarda, minus 70 °C da, alohida muzlatgichlarda, ro'yxat bilan saqlanadi.»"
+    },
+    {
+      "q": "Ifloslanishni aniqlash uchun qanday nazorat idishlari qo'shiladi?",
+      "c": "Hujayrasiz muhitli idishlar",
+      "w": [
+        "Nazorat virusi ekilgan idishlar",
+        "Antibiotik qo'shilgan muhitli idishlar",
+        "HeLa hujayrali nazorat idishlari"
+      ],
+      "x": "«Ifloslanishni aniqlash uchun nazorat idishlari, ya'ni hujayrasiz muhit, qo'shiladi.»"
+    },
+    {
+      "q": "Ultrabinafsha lampasi shkafda qanday vazifani bajaradi?",
+      "c": "Qo'shimcha dezinfeksiya, tozalashni almashtirmaydi",
+      "w": [
+        "Shkaf ichida toza havo oqimini saqlash",
+        "HEPA filtrlar holatini muntazam tekshirish",
+        "Mikoplazma ifloslanishiga qarshi asosiy himoya"
+      ],
+      "x": "«Ultrabinafsha lampasi qo'shimcha dezinfeksiya, lekin tozalashni almashtirmaydi.»"
+    },
+    {
+      "q": "Kontaminatsiya aniqlanganda dastlab qanday chora ko'riladi?",
+      "c": "Kultura ajratilib, ish to'xtatiladi",
+      "w": [
+        "Kultura muhiti almashtirilib, ish bajariladi",
+        "Kultura yangi idishga passaj qilinadi",
+        "Kultura asosiy zahira bilan birga saqlanadi"
+      ],
+      "x": "«Kontaminatsiya aniqlansa, kultura ajratiladi, ish to'xtatiladi, mas'ul shaxsga xabar beriladi va manba qidiriladi.»"
+    }
+  ],
+  "097": [
+    {
+      "q": "Arbovirus infeksiyalarining qo'zg'atuvchilari nima orqali yuqadi?",
+      "c": "Artropodlar orqali",
+      "w": [
+        "Aerozol orqali",
+        "Bemor ajratmalari orqali",
+        "O'tkir asboblar orqali"
+      ],
+      "x": "«Arbovirus infeksiyalar artropodlar, ya'ni chivin, kana va pashsha, orqali yuqadigan viruslar keltirib chiqaradigan kasalliklar.»"
+    },
+    {
+      "q": "Qrim-Kongo isitmasi virusi qaysi guruhga mansub?",
+      "c": "Bunyaviruslar",
+      "w": [
+        "Flaviviruslar",
+        "Togaviruslar",
+        "Reoviruslar"
+      ],
+      "x": "«bunyaviruslar (Qrim-Kongo isitmasi, Rift vodiysi) va reoviruslarga mansub»"
+    },
+    {
+      "q": "Arbovirusni ajratishda qaysi chivin hujayralari qo'llanadi?",
+      "c": "C6/36 hujayralari",
+      "w": [
+        "Vero hujayralari",
+        "BHK hujayralari",
+        "Artropod hujayralari"
+      ],
+      "x": "«Virus hujayra kulturasida (Vero, BHK, C6/36 chivin hujayralari), emizikli sichqonchalarda yoki chivinlarda ajratiladi.»"
+    },
+    {
+      "q": "Infeksiyadan keyin IgM antitelolari taxminan qaysi kundan paydo bo'ladi?",
+      "c": "5-kundan",
+      "w": [
+        "1-kundan",
+        "14-kundan",
+        "21-kundan"
+      ],
+      "x": "«IgM yaqinda infeksiyani ko'rsatadi: taxminan 5-kundan paydo bo'ladi.»"
+    },
+    {
+      "q": "Flaviviruslarda serologik musbat natija qaysi reaksiya bilan tasdiqlanadi?",
+      "c": "Neytralizatsiya reaksiyasi",
+      "w": [
+        "Immunoferment tahlili",
+        "Immunofluoressensiya reaksiyasi",
+        "NS1 antigen testi"
+      ],
+      "x": "«musbat natija neytralizatsiya reaksiyasi bilan tasdiqlanadi. Blyashka kamayishi neytralizatsiya testi, ya'ni PRNT, eng o'ziga xos usul.»"
+    },
+    {
+      "q": "Kasallikning birinchi kunlarida qonda qaysi denge antigeni topiladi?",
+      "c": "NS1 antigeni",
+      "w": [
+        "G'arbiy Nil antigeni",
+        "Zika antigeni",
+        "Chikungunya antigeni"
+      ],
+      "x": "«denge NS1 antigeni, kasallikning birinchi kunlarida qonda topiladi»"
+    },
+    {
+      "q": "G'arbiy Nil virusi aylanishining indikatori qaysi?",
+      "c": "O'lgan qushlar",
+      "w": [
+        "Kemiruvchilar",
+        "Sentinel tovuqlar",
+        "Hyalomma kanalari"
+      ],
+      "x": "«O'lgan qushlar G'arbiy Nil uchun indikator.»"
+    },
+    {
+      "q": "Qrim-Kongo gemorragik isitmasining tashuvchisi qaysi?",
+      "c": "Hyalomma kanalari",
+      "w": [
+        "Aedes chivinlari",
+        "C6/36 chivinlari",
+        "Pashsha turlari"
+      ],
+      "x": "«Qrim-Kongo gemorragik isitmasi Hyalomma kanalari orqali yuqadi»"
+    },
+    {
+      "q": "Kana ensefaliti kana chaqishidan qancha vaqt o'tib rivojlanadi?",
+      "c": "7–14 kunda",
+      "w": [
+        "Birinchi hafta ichida",
+        "2–3 hafta oralig'ida",
+        "Taxminan 5-kundan"
+      ],
+      "x": "«Kana ensefaliti kana chaqishidan keyin 7–14 kunda rivojlanadi.»"
+    },
+    {
+      "q": "Homiladorlarda homila nuqsonlariga olib kelishi mumkin bo'lgan virus qaysi?",
+      "c": "Zika virusi",
+      "w": [
+        "Denge virusi",
+        "Chikungunya virusi",
+        "Kana ensefaliti virusi"
+      ],
+      "x": "«Zika homiladorlarda homila nuqsonlariga olib kelishi mumkin»"
+    },
+    {
+      "q": "Qon yoki zardob namunasi virusologik tekshiruvga qaysi davrda olinadi?",
+      "c": "Birinchi haftada, viremiya paytida",
+      "w": [
+        "Uchinchi haftada, sog'ayish davrida",
+        "Kana chaqishidan bir oy keyin",
+        "Antitelolar titri to'rt barobar ko'tarilgach"
+      ],
+      "x": "«Birinchi hafta ichida qon yoki zardob viremiya paytida olinadi.»"
+    }
+  ],
+  "098": [
+    {
+      "q": "Epizootik jarayon nimani bildiradi?",
+      "c": "Infeksiyaning hayvonlar o'rtasida tarqalishi",
+      "w": [
+        "Infeksiyaning odamlar o'rtasida tarqalishi",
+        "Antitelolarning aholi orasida tarqalishi",
+        "Virusning genom o'zgarishlari to'planishi"
+      ],
+      "x": "«Epidemik jarayon infeksiyaning odamlar o'rtasida, epizootik jarayon hayvonlar o'rtasida tarqalishi.»"
+    },
+    {
+      "q": "Kasallanish ko'rsatkichi aholining nechta kishisiga hisoblanadi?",
+      "c": "100 ming kishiga",
+      "w": [
+        "100 bemorga",
+        "100 sezgir hayvonga",
+        "100 ta namunaga"
+      ],
+      "x": "«kasallanish, ya'ni yangi holatlar soni aholining 100 ming kishisiga»"
+    },
+    {
+      "q": "Epidemik chegara sifatida nima qabul qilinadi?",
+      "c": "Ko'p yillik o'rtachadan oshish darajasi",
+      "w": [
+        "Haftalik kasallanish ko'rsatkichining pasayishi",
+        "Emlangan aholi ulushining kamayish darajasi",
+        "Bitta bemor yuqtiradigan odamlar o'rtacha soni"
+      ],
+      "x": "«Epidemik ko'tarilish chegarasi, ya'ni epidemik chegara, ko'p yillik o'rtacha ko'rsatkichdan oshishi bilan aniqlanadi.»"
+    },
+    {
+      "q": "Qizamiqda immun qatlam qaysi darajadan past bo'lsa, epidemik xavf oshadi?",
+      "c": "90–95 foizdan",
+      "w": [
+        "70–75 foizdan",
+        "50–60 foizdan",
+        "30–40 foizdan"
+      ],
+      "x": "«Qizamiq va poliomielitda immun qatlam 90–95 foizdan past bo'lsa, epidemik xavf oshadi.»"
+    },
+    {
+      "q": "Aholida antitelolar tarqalishini qaysi tadqiqotlar aniqlaydi?",
+      "c": "Seroepidemiologik tadqiqotlar",
+      "w": [
+        "Filogenetik tadqiqotlar",
+        "Ekologik kuzatuv tadqiqotlari",
+        "Molekulyar genom tadqiqotlari"
+      ],
+      "x": "«Seroepidemiologik tadqiqotlar aholida antitelolar tarqalishini aniqlaydi»"
+    },
+    {
+      "q": "Laboratoriyaning sentinel kuzatuvi qaysi kasalliklar bo'yicha ma'lumot yig'adi?",
+      "c": "Gripp va gripp o'xshash kasalliklar",
+      "w": [
+        "Quturish va tulyaremiya kasalliklari",
+        "Qizamiq va poliomielit kasalliklari",
+        "Kana ensefaliti va Qrim-Kongo isitmasi"
+      ],
+      "x": "«bir necha markazdan ma'lumot yig'adi: gripp va gripp o'xshash kasalliklar»"
+    },
+    {
+      "q": "Holatlar o'rtasidagi aloqani nima ko'rsatadi?",
+      "c": "Filogenetik daraxt",
+      "w": [
+        "Epidemik chegara",
+        "Seroprevalensiya darajasi",
+        "Kasallanish dinamikasi"
+      ],
+      "x": "«Filogenetik daraxt holatlar o'rtasidagi aloqani ko'rsatadi.»"
+    },
+    {
+      "q": "Sentinel hayvonlarning seropozitivligi nimani anglatadi?",
+      "c": "Kasalliksiz ham virus aylanishi borligini",
+      "w": [
+        "Aholida emlash qamrovi yetarliligini",
+        "Hayvonlarda o'tkir kasallik ko'payganini",
+        "Tabiiy o'choqda virus aylanishi tugaganini"
+      ],
+      "x": "«Seropozitivlik virus aylanishini o'tkir kasallik paydo bo'lmasdan ko'rsatadi.»"
+    },
+    {
+      "q": "R0 ko'rsatkichi nimani ifodalaydi?",
+      "c": "Bitta bemor yuqtiradigan odamlar o'rtacha soni",
+      "w": [
+        "Aholidagi yangi holatlarning yillik soni",
+        "Hayvonlar orasida virus aylanishi intensivligi",
+        "Aholidagi emlangan va himoyalangan odamlar ulushi"
+      ],
+      "x": "«reproduksiya soni R0, ya'ni bitta bemor yuqtiradigan odamlar o'rtacha soni»"
+    },
+    {
+      "q": "Ma'lumotlar tahlili odam bo'yicha qaysi belgilarga qarab o'tkaziladi?",
+      "c": "Yosh va kasb",
+      "w": [
+        "Xarita va hudud",
+        "Dinamika va mavsum",
+        "Genotip va variant"
+      ],
+      "x": "«Tahlil vaqt (dinamika), joy (xarita) va odam (yosh, kasb) bo'yicha o'tkaziladi.»"
+    },
+    {
+      "q": "Kemiruvchilar qaysi virus bo'yicha epidemiya xavfi indikatori hisoblanadi?",
+      "c": "Xantavirus",
+      "w": [
+        "G'arbiy Nil virusi",
+        "Gripp virusi",
+        "Koronavirus"
+      ],
+      "x": "«o'lgan qushlar G'arbiy Nil uchun, kemiruvchilar xantavirus uchun, itlar orasida quturish»"
+    }
+  ],
+  "099": [
+    {
+      "q": "Laboratoriya akkreditatsiyasi nimani anglatadi?",
+      "c": "Texnik vakolatni mustaqil organ rasmiy tan olishi",
+      "w": [
+        "Boshqaruv tizimini rahbariyat ichki tekshirishi",
+        "Test-tizimlarni ishlab chiqaruvchi ro'yxatga olishi",
+        "Xodimlar malakasini laboratoriya o'zi baholashi"
+      ],
+      "x": "«Laboratoriya akkreditatsiyasi laboratoriyaning belgilangan sohada texnik jihatdan vakolatli va natijalari ishonchli ekanligini mustaqil organ tomonidan rasmiy tan olishdir.»"
+    },
+    {
+      "q": "ISO 15189 laboratoriya faoliyatining qaysi bosqichlarini qamrab oladi?",
+      "c": "Tekshiruvgacha, tekshiruv va undan keyingi",
+      "w": [
+        "Faqat tekshiruv va natijani berish",
+        "Ariza topshirish va joyida baholash",
+        "Asbob kalibrlash va reagent nazorati"
+      ],
+      "x": "«U laboratoriya faoliyatining barcha bosqichlarini, ya'ni tekshiruvgacha, tekshiruv va tekshiruvdan keyingi jarayonlarni, qamrab oladi.»"
+    },
+    {
+      "q": "Sertifikatlashdan farqli ravishda akkreditatsiya yana nimani tasdiqlaydi?",
+      "c": "Laboratoriyaning texnik vakolatini",
+      "w": [
+        "Laboratoriyaning moliyaviy foydasini",
+        "Laboratoriyaning xizmat shartnomalarini",
+        "Laboratoriyaning axborot tizimini"
+      ],
+      "x": "«sertifikat boshqaruv tizimini tasdiqlaydi, akkreditatsiya texnik vakolatni ham»"
+    },
+    {
+      "q": "Quyida sanalgan talablardan texnik talablarga mansubi qaysi?",
+      "c": "Asbob-uskunalar va reagentlar",
+      "w": [
+        "Ichki audit va rahbariyat tahlili",
+        "Shikoyatlar va xizmat shartnomalari",
+        "Hujjatlarni boshqarish va yozuvlar"
+      ],
+      "x": "«Texnik talablar: xodimlar malakasi, xonalar va sharoit, asbob-uskunalar, reagentlar»"
+    },
+    {
+      "q": "Tashqi sifat baholash qanday amalga oshiriladi?",
+      "c": "Natijalarni boshqa laboratoriyalar bilan taqqoslab",
+      "w": [
+        "Har seriyada ichki nazorat namunasini tekshirib",
+        "Rahbariyat tomonidan yozuvlarni ko'rib chiqib",
+        "Xodimlar bilan suhbat va kuzatuv o'tkazib"
+      ],
+      "x": "«Tashqi sifat baholash, ya'ni malaka sinovlari, laboratoriya natijalarini boshqa laboratoriyalar bilan taqqoslaydi.»"
+    },
+    {
+      "q": "Akkreditatsiya ko'pincha qancha muddatga beriladi?",
+      "c": "To'rt yilga",
+      "w": [
+        "Bir yilga",
+        "Bir ish seriyasiga",
+        "Doimiy muddatga"
+      ],
+      "x": "«Akkreditatsiya ma'lum muddatga, ko'pincha to'rt yilga, beriladi va oraliq nazorat baholashlari o'tkaziladi.»"
+    },
+    {
+      "q": "Virus yuklamasi kabi miqdoriy testlarda nima baholanadi?",
+      "c": "O'lchash noaniqligi",
+      "w": [
+        "Sifat madaniyati",
+        "Chiqindi yo'q qilish",
+        "Hujjat versiyasi"
+      ],
+      "x": "«Miqdoriy virusologik testlarda, masalan virus yuklamasida, noaniqlik baholanadi.»"
+    },
+    {
+      "q": "Akkreditatsiya jarayonining birinchi bosqichi qaysi?",
+      "c": "Ariza topshirish",
+      "w": [
+        "Joyida baholash",
+        "Qaror qabul qilish",
+        "Nomuvofiqliklarni bartaraf etish"
+      ],
+      "x": "«Jarayon bosqichlari: ariza topshirish, hujjatlarni ko'rib chiqish, ekspertlar tomonidan joyida baholash»"
+    },
+    {
+      "q": "Laboratoriya o'z ishlab chiqqan usullari bilan qanday yo'l tutadi?",
+      "c": "Ularni to'liq tasdiqlaydi",
+      "w": [
+        "Ishlab chiqaruvchi ko'rsatmasiga tayanadi",
+        "Faqat o'ziga xosligini tekshiradi",
+        "Boshqa laboratoriyalar natijasiga tayanadi"
+      ],
+      "x": "«Laboratoriya o'z ishlab chiqqan usullarini to'liq tasdiqlaydi.»"
+    },
+    {
+      "q": "Kritik natijalar aniqlanganda laboratoriya nima qiladi?",
+      "c": "Shifokorga zudlik bilan xabar qiladi",
+      "w": [
+        "Natijani navbatdagi auditgacha saqlaydi",
+        "Natijaning zaxira nusxasini saqlaydi",
+        "Sinov namunasini qayta tekshiradi"
+      ],
+      "x": "«Kritik natijalar shifokorga zudlik bilan xabar qilinadi.»"
+    },
+    {
+      "q": "Baholashda aniqlangan topilmalar qanday rasmiylashtiriladi?",
+      "c": "Nomuvofiqlik sifatida yoziladi",
+      "w": [
+        "Shikoyat sifatida yoziladi",
+        "Xizmat shartnomasi sifatida yoziladi",
+        "Sifat siyosati sifatida yoziladi"
+      ],
+      "x": "«Topilmalar nomuvofiqlik sifatida yoziladi.»"
+    }
+  ],
+  "100": [
+    {
+      "q": "Rikketsiyalar qanday mikroorganizmlar hisoblanadi?",
+      "c": "Gramm-manfiy majburiy hujayra ichi bakteriyalar",
+      "w": [
+        "Gramm-musbat sun'iy muhitda o'suvchi bakteriyalar",
+        "Artropodlar orqali yuqadigan RNK viruslari",
+        "Endotelial hujayralarda ko'payadigan zamburug'lar"
+      ],
+      "x": "«Rikketsiyalar kichik, gramm-manfiy, majburiy hujayra ichi bakteriyalar»"
+    },
+    {
+      "q": "Toshmali tif qo'zg'atuvchisi qaysi?",
+      "c": "Rickettsia prowazekii",
+      "w": [
+        "Rickettsia conorii",
+        "Orientia tsutsugamushi",
+        "Coxiella burnetii"
+      ],
+      "x": "«toshmali tif (Rickettsia prowazekii, bit orqali)»"
+    },
+    {
+      "q": "Qoramol tif (R. typhi) qaysi tashuvchi orqali yuqadi?",
+      "c": "Burga orqali",
+      "w": [
+        "Bit orqali",
+        "Kana lichinkasi orqali",
+        "Aerozol orqali"
+      ],
+      "x": "«qoramol tif (R. typhi, burga)»"
+    },
+    {
+      "q": "Eshara qanday belgi hisoblanadi?",
+      "c": "Kana chaqqan joydagi qora yara",
+      "w": [
+        "Toshma bosqichidagi mayda qon quyilishi",
+        "Bit chaqqan joyda qichishadigan toshma",
+        "Ong buzilishi bilan kechadigan bosh og'rig'i"
+      ],
+      "x": "«Eshara, ya'ni kana chaqqan joydagi qora yara»"
+    },
+    {
+      "q": "Rikketsiozlar serologiyasida gold standart usul qaysi?",
+      "c": "Bilvosita immunofluoressensiya",
+      "w": [
+        "Veyl-Feliks reaksiyasi",
+        "Komplementni bog'lash reaksiyasi",
+        "Immunoferment tahlili"
+      ],
+      "x": "«Eng ko'p ishlatiladigan usul bilvosita immunofluoressensiya, IFA, bu gold standart hisoblanadi.»"
+    },
+    {
+      "q": "Veyl-Feliks reaksiyasi qaysi antigenlar bilan o'zaro reaksiyaga asoslangan?",
+      "c": "Proteus antigenlari",
+      "w": [
+        "Coxiella antigenlari",
+        "Orientia antigenlari",
+        "Anaplazma antigenlari"
+      ],
+      "x": "«Veyl-Feliks reaksiyasi tarixiy usul, Proteus antigenlari bilan o'zaro reaksiyaga asoslangan»"
+    },
+    {
+      "q": "O'tkir Ku isitmasida qaysi antitelolar yuqori bo'ladi?",
+      "c": "II faza IgG va IgM",
+      "w": [
+        "I faza IgG",
+        "Proteus antigeniga antitelolar",
+        "I faza IgM va IgG"
+      ],
+      "x": "«o'tkir kasallikda II faza IgG va IgM, surunkali kasallikda I faza IgG yuqori»"
+    },
+    {
+      "q": "Rikketsiyalar bakterioskopiyasining asosiy kamchiligi nima?",
+      "c": "Sezgirligi past va tajriba talab qiladi",
+      "w": [
+        "Proteus bilan o'zaro reaksiya beradi",
+        "Uchinchi xavfsizlik darajasini talab qiladi",
+        "Natijasi haftalar davomida olinadi"
+      ],
+      "x": "«Usul sezgirligi past, tajriba talab qiladi va rutin tashxisda kam ishlatiladi.»"
+    },
+    {
+      "q": "Rikketsiozlarda tanlov preparati qaysi?",
+      "c": "Doksitsiklin",
+      "w": [
+        "Penitsillin",
+        "Sefalosporinlar",
+        "Aminoglikozidlar"
+      ],
+      "x": "«Rikketsiozda tetratsiklinlar, ya'ni doksitsiklin, tanlov preparati hisoblanadi»"
+    },
+    {
+      "q": "Rikketsiyalarni ajratish qaysi biologik xavfsizlik darajasini talab qiladi?",
+      "c": "Uchinchi xavfsizlik darajasi",
+      "w": [
+        "Ikkinchi xavfsizlik darajasi",
+        "To'rtinchi xavfsizlik darajasi",
+        "Ikkinchi darajadan past"
+      ],
+      "x": "«Ajratish uchinchi xavfsizlik darajasini talab qiladi, chunki aerozol orqali laboratoriya infeksiyasi xavfi yuqori.»"
+    },
+    {
+      "q": "Rikketsiozga qarshi antitelolar qachondan boshlab paydo bo'ladi?",
+      "c": "7–10 kundan keyin",
+      "w": [
+        "1–2 kundan keyin",
+        "2–4 haftadan keyin",
+        "3–5 kundan keyin"
+      ],
+      "x": "«antitelolar 7–10 kundan keyin paydo bo'ladi»"
+    }
+  ]
+}

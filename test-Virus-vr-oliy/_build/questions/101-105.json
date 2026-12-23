@@ -1,0 +1,562 @@
+{
+  "101": [
+    {
+      "q": "Biologik xavfsizlik shkaflari laboratoriyada aerozol xavfiga qarshi qanday to'siq hisoblanadi?",
+      "c": "asosiy birlamchi to'siq",
+      "w": [
+        "yagona himoya to'sig'i",
+        "xona ventilyatsiyasi",
+        "ishchi yuza dezinfeksiyasi"
+      ],
+      "x": "«Ular mikrobiologik va virusologik laboratoriyalarda aerozol bilan bog'liq xavfni cheklashning asosiy birlamchi to'sig'i hisoblanadi.»"
+    },
+    {
+      "q": "HEPA filtri 0,3 mikrometrli zarrachalarning kamida qancha qismini ushlaydi?",
+      "c": "99,97 foizini",
+      "w": [
+        "90,97 foizini",
+        "95,00 foizini",
+        "97,99 foizini"
+      ],
+      "x": "«HEPA filtri 0,3 mikrometrli zarrachalarning kamida 99,97 foizini ushlaydi.»"
+    },
+    {
+      "q": "I sinf shkafi quyidagi himoya turlaridan qaysi birini ta'minlamaydi?",
+      "c": "namuna himoyasini",
+      "w": [
+        "xodim himoyasini",
+        "atrof-muhit himoyasini",
+        "chiqish havosini filtrlashni"
+      ],
+      "x": "«U xodim va atrof-muhitni himoya qiladi, lekin namunani himoya qilmaydi, chunki xonadan kirgan havo namunaga tegadi.»"
+    },
+    {
+      "q": "Uchuvchan kimyoviy moddalar yoki radionuklid bilan ishlash uchun II sinfning qaysi turi mos?",
+      "c": "B2 turlar",
+      "w": [
+        "A1 turlar",
+        "A2 turlar",
+        "B1 turlar"
+      ],
+      "x": "«uchuvchan kimyoviy moddalar yoki radionuklid bilan ishlash uchun B2 kabi tashqariga chiqaruvchi turlar kerak»"
+    },
+    {
+      "q": "III sinf shkafining ichida qanday bosim saqlanadi?",
+      "c": "manfiy bosim",
+      "w": [
+        "yuqori bosim",
+        "tashqi bosim",
+        "oqim turbulentligi"
+      ],
+      "x": "«Havo ham kirish, ham chiqishda filtrlanadi, shkaf ichida manfiy bosim saqlanadi.»"
+    },
+    {
+      "q": "II sinf shkafida ishchi yuza ustidagi vertikal laminar oqim nimani himoya qiladi?",
+      "c": "mahsulotni",
+      "w": [
+        "xodimni",
+        "atrof-muhitni",
+        "filtrlarni"
+      ],
+      "x": "«ishchi yuza ustidagi vertikal laminar oqim (mahsulotni himoya qiladi)»"
+    },
+    {
+      "q": "Shkaf oqimida tezlik haddan yuqori bo'lsa, nima hosil bo'ladi?",
+      "c": "turbulentlik",
+      "w": [
+        "manfiy bosim",
+        "laminar oqim",
+        "himoya to'sig'i"
+      ],
+      "x": "«Past tezlikda himoya zaiflashadi, yuqori tezlikda turbulentlik hosil bo'ladi.»"
+    },
+    {
+      "q": "Biologik xavfsizlik shkafida gaz gorelkasi nima uchun ishlatilmaydi?",
+      "c": "oqimni buzib, filtrni shikastlaydi",
+      "w": [
+        "namunani shikastlab, ishni buzadi",
+        "chiqish havosini tozalab bo'lmaydi",
+        "signalizatsiya va yoritishni buzadi"
+      ],
+      "x": "«Olov, ya'ni gaz gorelkasi, ishlatilmaydi: u oqimni buzadi va filtrlarni shikastlashi mumkin.»"
+    },
+    {
+      "q": "Biologik xavfsizlik shkafini qaysi holatdan keyin qayta sertifikatlash shart?",
+      "c": "filtr almashtirilgandan keyin",
+      "w": [
+        "ish yuzasi dezinfeksiya qilingach",
+        "chiqindi avtoklavlangandan keyin",
+        "ultrabinafsha lampasi ishlatilgach"
+      ],
+      "x": "«Shkaf o'rnatilgandan keyin, ko'chirilgandan va filtr almashtirilgandan keyin hamda har yili sertifikatlanadi.»"
+    },
+    {
+      "q": "Laminar tozalik shkafi yuqumli material uchun nima sababdan ishlatilmaydi?",
+      "c": "xodimni himoya qilmaydi",
+      "w": [
+        "mahsulotni himoya qilmaydi",
+        "havoni HEPA filtrlamaydi",
+        "ishchi yuzani himoya qilmaydi"
+      ],
+      "x": "«U yuqumli material uchun ishlatilmaydi, chunki xodimni himoya qilmaydi.»"
+    },
+    {
+      "q": "To'rtinchi xavfsizlik darajasida himoya kostyumiga muqobil ravishda qaysi shkaf qo'llanadi?",
+      "c": "III sinf shkaf",
+      "w": [
+        "II sinf A2 shkaf",
+        "I sinf shkaf",
+        "laminar tozalik shkafi"
+      ],
+      "x": "«To'rtinchi darajada III sinf shkaf yoki himoya kostyumi qo'llanadi.»"
+    }
+  ],
+  "102": [
+    {
+      "q": "Spiral viruslarning uzunligini nima belgilaydi?",
+      "c": "genom uzunligi",
+      "w": [
+        "kapsid subbirligi",
+        "spiral qadami",
+        "muhit harorati"
+      ],
+      "x": "«Spiral viruslarning uzunligi genom uzunligi bilan belgilanadi»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusining genomi qanday nuklein kislotadan iborat?",
+      "c": "bir zanjirli musbat RNK",
+      "w": [
+        "bir zanjirli manfiy RNK",
+        "ikki zanjirli segmentli RNK",
+        "bir zanjirli halqasimon DNK"
+      ],
+      "x": "«Genomi bir zanjirli musbat RNK, taxminan 6400 nukleotid.»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusi kapsidi nechta bir xil oqsil subbirligidan iborat?",
+      "c": "2130 ta",
+      "w": [
+        "130 ta",
+        "158 ta",
+        "6400 ta"
+      ],
+      "x": "«Kapsid 2130 ta bir xil oqsil subbirligidan iborat»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusining har bir oqsil subbirligi nechta nukleotidga bog'lanadi?",
+      "c": "uchta nukleotidga",
+      "w": [
+        "34 ta nukleotidga",
+        "158 ta nukleotidga",
+        "130 ta nukleotidga"
+      ],
+      "x": "«Har bir oqsil subbirligi uchta nukleotid bilan bog'lanadi.»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusida yig'ilishni boshlovchi joy RNK ning qayerida joylashgan?",
+      "c": "3' uchidan 1000 nukleotid narida",
+      "w": [
+        "5' uchidan 1000 nukleotid narida",
+        "RNK ning 5' uchidagi nukleotidda",
+        "3' uchidan 6400 nukleotid narida"
+      ],
+      "x": "«Bu joy RNK 3' uchidan taxminan 1000 nukleotid masofasida, RNK ning siljigan shpilkasimon tuzilmasida joylashgan.»"
+    },
+    {
+      "q": "1955-yilgi RNK va oqsilni aralashtirish tajribasi virus yig'ilishi haqida nimani ko'rsatdi?",
+      "c": "o'z-o'zidan, energiyasiz ketishini",
+      "w": [
+        "qo'shimcha energiya bilan ketishini",
+        "qo'shimcha fermentlar bilan ketishini",
+        "hujayra ichida polimeraza bilan ketishini"
+      ],
+      "x": "«Bu virus yig'ilishi o'z-o'zidan ketadi va qo'shimcha energiya yoki fermentlar kerak emasligini ko'rsatdi.»"
+    },
+    {
+      "q": "Qobiqli spiral viruslarda RNK ni nukleoprotein o'rashi natijasida nima hosil bo'ladi?",
+      "c": "ribonukleoprotein",
+      "w": [
+        "qobiqli virion",
+        "ikosaedral tuzilma",
+        "bo'sh spiral"
+      ],
+      "x": "«Qobiqli spiral viruslarda nukleoprotein RNK ni o'raydi va ribonukleoprotein hosil qiladi.»"
+    },
+    {
+      "q": "O'simlik viruslari harakat oqsillari yordamida hujayradan hujayraga qaysi yo'l orqali tarqaladi?",
+      "c": "plazmodesma orqali",
+      "w": [
+        "membrana orqali kurtaklanib",
+        "hujayra parchalanishi orqali",
+        "hayvon hujayrasi orqali"
+      ],
+      "x": "«O'simlik viruslari hujayradan hujayraga plazmodesma orqali tarqaladi, harakat oqsillari yordamida.»"
+    },
+    {
+      "q": "RNK bo'lmagan sharoitda kislotali pH da kapsid oqsili subbirliklari nimaga yig'iladi?",
+      "c": "bo'sh spiralga",
+      "w": [
+        "kichik halqalarga",
+        "ikosaedral tuzilmaga",
+        "yuqumli virionga"
+      ],
+      "x": "«Oqsil subbirliklari RNK bo'lmaganda ham, kislotali pH da, bo'sh spiralga yig'iladi.»"
+    },
+    {
+      "q": "Spiralning atom darajasidagi tuzilishi qaysi tadqiqot usuli bilan ochilgan?",
+      "c": "rentgen strukturaviy tahlil",
+      "w": [
+        "elektron mikroskopiya",
+        "ultrasentrifugalash",
+        "molekulyar dinamika"
+      ],
+      "x": "«Rentgen strukturaviy tahlil spiralning atom darajasidagi tuzilishini ochgan.»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusi zarrachalari nanotexnologiyada nima sifatida ishlatiladi?",
+      "c": "nanotayoqchalar",
+      "w": [
+        "harakat oqsillari",
+        "dori nishonlari",
+        "antiviral molekulalar"
+      ],
+      "x": "«tamaki mozaikasi virusi zarrachalari nanotayoqchalar sifatida ishlatiladi»"
+    }
+  ],
+  "103": [
+    {
+      "q": "Laboratoriya xatolarining katta qismi qaysi bosqichlarda yuzaga keladi?",
+      "c": "tekshiruvgacha va keyingi",
+      "w": [
+        "faqat tekshiruv jarayonidagi",
+        "ichki audit o'tkaziladigan",
+        "rahbariyat tahlil qiladigan"
+      ],
+      "x": "«Xatolarning katta qismi tekshiruvgacha va tekshiruvdan keyingi bosqichlarda yuzaga keladi.»"
+    },
+    {
+      "q": "Uzluksiz yaxshilash konsepsiyasi xato yuz berganda nimaga qaratilgan?",
+      "c": "tizimdagi sababni bartaraf etishga",
+      "w": [
+        "xodimlarni xato uchun jazolashga",
+        "natijalarni bir martalik tekshirishga",
+        "laboratoriyaga yangi asbob olishga"
+      ],
+      "x": "«Konsepsiya xatoni jazolash emas, balki tizimdagi sababni topish va bartaraf etishga qaratilgan.»"
+    },
+    {
+      "q": "PDCA tsiklining rejalashtirish bosqichida nima bajariladi?",
+      "c": "muammo aniqlanib, maqsad qo'yiladi",
+      "w": [
+        "o'zgarish ish jarayoniga kiritiladi",
+        "olingan natija baholanadi",
+        "o'zgarish mustahkamlab qo'yiladi"
+      ],
+      "x": "«Rejalashtirish (muammoni aniqlash, maqsad qo'yish), bajarish (o'zgarishni kiritish), tekshirish (natijani baholash)»"
+    },
+    {
+      "q": "Nazorat natijalarining bir yo'nalishda siljishi nimani ko'rsatadi?",
+      "c": "tizimli xatoni",
+      "w": [
+        "xodimlar malakasini",
+        "audit topilmasini",
+        "malaka sinovini"
+      ],
+      "x": "«natijalarning bir yo'nalishda siljishi, tizimli xatoni ko'rsatadi»"
+    },
+    {
+      "q": "Ichki nazoratda natijaning chetga chiqishi qanday oqibatga olib keladi?",
+      "c": "seriyani rad etishga",
+      "w": [
+        "seriyani qabul qilishga",
+        "ko'rsatkichni yangilashga",
+        "auditni rejalashtirishga"
+      ],
+      "x": "«Chetga chiqish seriyani rad etishga olib keladi.»"
+    },
+    {
+      "q": "Malaka sinovlarida laboratoriya natijalari nima bilan taqqoslanadi?",
+      "c": "boshqa laboratoriyalar natijasi",
+      "w": [
+        "o'tgan yilgi shikoyatlar soni",
+        "ichki audit topilmalari",
+        "namuna rad etish foizi"
+      ],
+      "x": "«Tashqi sifat baholash, ya'ni malaka sinovlari, laboratoriya natijalarini boshqa laboratoriyalar bilan taqqoslaydi.»"
+    },
+    {
+      "q": "Ichki audit kimlar tomonidan o'tkazilishi kerak?",
+      "c": "mustaqil xodimlar",
+      "w": [
+        "tekshiriladigan ish xodimlari",
+        "mas'ul rahbariyat xodimlari",
+        "boshqa laboratoriya xodimlari"
+      ],
+      "x": "«Audit mustaqil xodimlar tomonidan, rejalashtirilgan, jadval bo'yicha o'tkaziladi.»"
+    },
+    {
+      "q": "Oldini oluvchi chora nimani bartaraf etishga qaratilgan?",
+      "c": "hali sodir bo'lmagan nuqsonni",
+      "w": [
+        "mavjud nomuvofiqlik sababini",
+        "allaqachon berilgan xato natijani",
+        "o'tgan yilgi audit topilmasini"
+      ],
+      "x": "«oldini oluvchi chora hali sodir bo'lmagan nuqsonni oldindan bartaraf etadi»"
+    },
+    {
+      "q": "Rahbariyat sifat tizimini kamida qanday davriylikda ko'rib chiqadi?",
+      "c": "yiliga bir marta",
+      "w": [
+        "har ish seriyasida",
+        "faqat epidemiya paytida",
+        "har bir nomuvofiqlikda"
+      ],
+      "x": "«Rahbariyat muntazam, kamida yiliga bir marta, sifat tizimini ko'rib chiqadi»"
+    },
+    {
+      "q": "Laboratoriyada namunani identifikatsiya qilishdagi xatolarni qaysi avtomatlashtirish vositasi kamaytiradi?",
+      "c": "shtrix kod",
+      "w": [
+        "nazorat kartasi",
+        "Vestgard qoidasi",
+        "auditor yozuvi"
+      ],
+      "x": "«Avtomatlashtirish va axborot tizimlari xatolarni kamaytiradi: shtrix kod namuna identifikatsiyasi»"
+    },
+    {
+      "q": "Sekvenirlash kabi yangi usul laboratoriyaga kiritilganda avval nima qilinadi?",
+      "c": "tasdiqlanadi va xodimlar o'qitiladi",
+      "w": [
+        "natijasi tasdiqsiz beriladi",
+        "ichki nazorat talab qilinmaydi",
+        "tashqi baholash talab qilinmaydi"
+      ],
+      "x": "«ular tasdiqlanadi, xodimlar o'qitiladi va ishlashi kuzatiladi»"
+    }
+  ],
+  "104": [
+    {
+      "q": "Ebola, Marburg va Lassa viruslari qaysi xavf guruhiga kiritilgan?",
+      "c": "to'rtinchi guruh",
+      "w": [
+        "birinchi guruh",
+        "ikkinchi guruh",
+        "uchinchi guruh"
+      ],
+      "x": "«Ekstremal xavfli patogenlar, ya'ni Ebola, Marburg, Lassa, chechak, to'rtinchi guruhda.»"
+    },
+    {
+      "q": "Yuqori shaxsiy va o'rtacha jamoat xavfi qaysi guruh mikroorganizmlariga xos?",
+      "c": "uchinchi guruhga",
+      "w": [
+        "to'rtinchi guruhga",
+        "ikkinchi guruhga",
+        "birinchi guruhga"
+      ],
+      "x": "«uchinchi guruh yuqori shaxsiy, o'rtacha jamoat xavfi»"
+    },
+    {
+      "q": "BSL-1 darajasida ish qayerda bajariladi?",
+      "c": "ochiq stolda",
+      "w": [
+        "III sinf shkafida",
+        "II sinf shkafida",
+        "manfiy bosim ostida"
+      ],
+      "x": "«Ish ochiq stolda bajariladi, maxsus shkaf kerak emas.»"
+    },
+    {
+      "q": "BSL-2 darajasida biologik xavfsizlik shkafida ishlash qachon talab qilinadi?",
+      "c": "aerozol xavfi bo'lsa",
+      "w": [
+        "ta'lim laboratoriyasi bo'lsa",
+        "xodim emlash olgan bo'lsa",
+        "chiqindi avtoklavlansa"
+      ],
+      "x": "«Ish aerozol xavfi bo'lsa, biologik xavfsizlik shkafida.»"
+    },
+    {
+      "q": "Davolash yoki emlash mavjud, inson kasalligini chaqiradigan patogenlar qaysi darajada o'rganiladi?",
+      "c": "BSL-2",
+      "w": [
+        "BSL-1",
+        "BSL-3",
+        "BSL-4"
+      ],
+      "x": "«Ikkinchi daraja (BSL-2) inson kasalligini chaqirishi mumkin»"
+    },
+    {
+      "q": "BSL-3 laboratoriyasida havo bosimi va eshik tizimi qanday bo'ladi?",
+      "c": "manfiy bosim va ikki eshikli kirish",
+      "w": [
+        "musbat bosim va bir eshikli kirish",
+        "musbat bosim va ikki eshikli kirish",
+        "manfiy bosim va ochiq eshikli kirish"
+      ],
+      "x": "«Talablar: ikki eshikli kirish, manfiy bosim, yo'naltirilgan havo oqimi»"
+    },
+    {
+      "q": "BSL-4 darajasida III sinf shkafiga muqobil himoya vositasi qaysi?",
+      "c": "ijobiy bosimli himoya kostyumi",
+      "w": [
+        "himoya xalati va qo'lqop",
+        "respirator va maxsus xalat",
+        "ko'z yuvish qurilmasi va dush"
+      ],
+      "x": "«Ish III sinf shkafida yoki ijobiy bosimli himoya kostyumida bajariladi.»"
+    },
+    {
+      "q": "Har bir xavfsizlik darajasida pipetka bilan ishlashning qaysi usuli taqiqlanadi?",
+      "c": "og'iz bilan so'rish",
+      "w": [
+        "nazorat ostida ishlatish",
+        "qo'lqop bilan ishlash",
+        "shkaf ichida ishlash"
+      ],
+      "x": "«pipetkani og'iz bilan so'rish taqiqlanadi»"
+    },
+    {
+      "q": "Laboratoriyada ikkilamchi to'siqqa nimalar kiradi?",
+      "c": "bino va ventilyatsiya",
+      "w": [
+        "biologik xavfsizlik shkaflari",
+        "yopiq markazdan qochirma stakanlar",
+        "shaxsiy himoya vositalari"
+      ],
+      "x": "«Ikkilamchi to'siq esa bino va ventilyatsiya: eshiklar, filtrlar, manfiy bosim.»"
+    },
+    {
+      "q": "Bir patogen uchun xavfsizlik darajasining farq qilishi nimaga bog'liq?",
+      "c": "ish turi",
+      "w": [
+        "xodim kiyimi",
+        "bino ventilyatsiyasi",
+        "kirish nazorati"
+      ],
+      "x": "«Bir patogen uchun ish turi bo'yicha daraja farq qilishi mumkin.»"
+    },
+    {
+      "q": "Milliy va xalqaro xavfsizlik talablari mos kelmaganda qaysi talab tanlanadi?",
+      "c": "qat'iy talab",
+      "w": [
+        "milliy guruhlar tasnifi",
+        "xalqaro qoidalar talabi",
+        "qo'shimcha tayanch talab"
+      ],
+      "x": "«Ikkala manba mos kelmaganda, qat'iy talab tanlanadi.»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Xantaviruslarning tabiiy rezervuari qaysi hayvonlar hisoblanadi?",
+      "c": "kemiruvchilar",
+      "w": [
+        "endoteliy hujayralari",
+        "hujayra kulturalari",
+        "o'lgan bemorlar"
+      ],
+      "x": "«Xantaviruslar Hantaviridae oilasiga mansub, kemiruvchilar rezervuariga ega»"
+    },
+    {
+      "q": "Xantaviruslar genomi qanday tuzilgan?",
+      "c": "uch segmentli RNK",
+      "w": [
+        "bir segmentli RNK",
+        "musbat qutbli RNK",
+        "musbat zanjirli RNK"
+      ],
+      "x": "«Xantaviruslar qobiqli, manfiy qutbli, uch segmentli bir zanjirli RNK viruslari (L, M, S).»"
+    },
+    {
+      "q": "Odamdan odamga yuqishi mumkin bo'lib, istisno hisoblanadigan xantavirus qaysi?",
+      "c": "Andes virusi",
+      "w": [
+        "Puumala virusi",
+        "Hantaan virusi",
+        "Seul virusi"
+      ],
+      "x": "«odamdan odamga yuqishi Andes virusi bundan mustasno juda kam»"
+    },
+    {
+      "q": "Sin Nombre virusi keltirib chiqargan infeksiyada letallik qancha atrofida?",
+      "c": "30–40 foiz",
+      "w": [
+        "5–15 foiz",
+        "1 foizdan kam",
+        "70–80 foiz"
+      ],
+      "x": "«Puumala bilan yengil (1 foizdan kam), Hantaan bilan 5–15 foiz, Sin Nombre bilan 30–40 foizga yaqin.»"
+    },
+    {
+      "q": "Xantavirus namunasini uzoq saqlash uchun qanday harorat talab qilinadi?",
+      "c": "minus 70 °C",
+      "w": [
+        "minus 8 °C",
+        "minus 2 °C",
+        "minus 30 °C"
+      ],
+      "x": "«uzoq saqlash uchun minus 70 °C»"
+    },
+    {
+      "q": "Xantavirus turini aniqlaydigan eng o'ziga xos serologik usul qaysi?",
+      "c": "neytralizatsiya reaksiyasi",
+      "w": [
+        "immunoferment tahlili",
+        "immunoblot",
+        "immunofluoressensiya"
+      ],
+      "x": "«Neytralizatsiya turni aniqlaydi va eng o'ziga xos.»"
+    },
+    {
+      "q": "Teskari transkripsiya polimeraza zanjir reaksiyasi kasallikning qaysi davrida ayniqsa foydali?",
+      "c": "antitelo paydo bo'lmasdan oldin",
+      "w": [
+        "IgG uzoq saqlanib turgan davrda",
+        "viremiya davri o'tgan paytda",
+        "tiklangan bemorda immunitet davrida"
+      ],
+      "x": "«U kasallikning erta, antitelo paydo bo'lmasdan oldingi, davrida foydali.»"
+    },
+    {
+      "q": "Xantavirus laboratoriyada ko'paytirilganda qaysi muhitda sekin o'sadi?",
+      "c": "Vero E6 kulturasida",
+      "w": [
+        "endoteliy kulturasida",
+        "buyrak to'qimasida",
+        "o'pka to'qimasida"
+      ],
+      "x": "«Xantavirus hujayra kulturasida (Vero E6) sekin o'sadi va sitopatik ta'sirni ko'rsatmaydi»"
+    },
+    {
+      "q": "Juft zardoblarda antitelo titrining ko'tarilishi nimani bildiradi?",
+      "c": "yaqinda o'tgan infeksiyani",
+      "w": [
+        "uzoq saqlangan immunitetni",
+        "virus yuklamasi og'irligini",
+        "boshqa xantaviruslar bilan o'zaro reaksiyani"
+      ],
+      "x": "«Juft zardoblarda titr ko'tarilishi yaqinda infeksiyani bildiradi.»"
+    },
+    {
+      "q": "Xantavirus o'pka sindromida asosiy davolash qanday xususiyatga ega?",
+      "c": "qo'llab-quvvatlovchi davo",
+      "w": [
+        "maxsus virusga qarshi davo",
+        "ribavirinli asosiy davo",
+        "vaksina bilan davolash"
+      ],
+      "x": "«Asosiy davolash qo'llab-quvvatlovchi: suyuqlik muvozanati, buyrak yetishmovchiligida dializ, nafas yordami.»"
+    },
+    {
+      "q": "Kemiruvchi ajratmalari bo'lgan joylar chang hosil qilmaslik uchun qaysi usulda tozalanadi?",
+      "c": "nam dezinfeksiya",
+      "w": [
+        "quruq tozalash",
+        "binolarni yopiq saqlash",
+        "himoya vositalari"
+      ],
+      "x": "«kemiruvchi ajratmalari nam dezinfeksiya bilan tozalanadi»"
+    }
+  ]
+}

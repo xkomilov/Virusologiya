@@ -1,0 +1,430 @@
+{
+ "146": [
+  {
+   "q": "CCR5-delta 32 mutatsiyasi qanday tarzda meros bo'ladi?",
+   "c": "autosom retsessiv",
+   "w": [
+    "autosom dominant",
+    "geterozigota dominant",
+    "gomozigota dominant"
+   ],
+   "x": "«Mutatsiya Mendel qonuniga muvofiq autosom retsessiv tarzda meros bo'ladi.»"
+  },
+  {
+   "q": "OIV qobig'idagi gp120 oqsili hujayrada avval qaysi retseptorga bog'lanadi?",
+   "c": "CD4 retseptoriga",
+   "w": [
+    "CCR5 ko'retseptoriga",
+    "CXCR4 ko'retseptoriga",
+    "gp41 retseptoriga"
+   ],
+   "x": "«OIV qobig'idagi gp120 oqsili CD4 retseptoriga bog'lanadi, so'ng konformatsiya o'zgarib, xemokin ko'retseptoriga (CCR5 yoki CXCR4) bog'lanadi.»"
+  },
+  {
+   "q": "Delta 32 mutatsiyasi natijasida qanday oqsil hosil bo'ladi?",
+   "c": "qisqargan funksiyasiz oqsil",
+   "w": [
+    "to'liq CCR5 oqsili",
+    "o'zgarmagan CCR5 oqsili",
+    "ko'p miqdorli CCR5 oqsili"
+   ],
+   "x": "«CCR5-delta 32 CCR5 genidagi 32 juft nukleotidning yo'qolishi bo'lib, o'qish ramkasini siljitadi va qisqargan, funksiyasiz oqsil hosil qiladi.»"
+  },
+  {
+   "q": "Delta 32 allelining chastotasi qaysi populyatsiyalarda eng yuqori?",
+   "c": "Yevropa populyatsiyalarida",
+   "w": [
+    "Afrika populyatsiyalarida",
+    "Osiyo populyatsiyalarida",
+    "Amerika populyatsiyalarida"
+   ],
+   "x": "«Delta 32 allelining chastotasi Yevropa populyatsiyalarida eng yuqori (taxminan 10 foiz, shimoliy Yevropada ko'proq)»"
+  },
+  {
+   "q": "Delta 32 gomozigotalarda OIV infeksiyasi nima uchun mutlaq istisno emas?",
+   "c": "CXCR4 orqali kiruvchi X4 viruslar bor",
+   "w": [
+    "CCR5 oqsili qisman saqlanadi",
+    "R5-tropik viruslar CCR5 orqali kiradi",
+    "CD4 retseptori saqlanib qoladi"
+   ],
+   "x": "«lekin mutlaq emas, chunki X4-tropik yoki dual-tropik viruslar CXCR4 orqali kirishi mumkin.»"
+  },
+  {
+   "q": "Geterozigotalarda CCR5 ifodasi qanchaga teng?",
+   "c": "taxminan 50 foiz",
+   "w": [
+    "taxminan 10 foiz",
+    "taxminan 1 foiz",
+    "taxminan 32 foiz"
+   ],
+   "x": "«Geterozigotalar CCR5 ni kamaytirilgan miqdorda ifodalaydi (taxminan 50 foizga yaqin).»"
+  },
+  {
+   "q": "CCR5 antagonisti maravirok qaysi virusga qarshi samarali?",
+   "c": "R5-tropik virusga",
+   "w": [
+    "X4-tropik virusga",
+    "dual-tropik virusga",
+    "CXCR4 ishlatuvchi virusga"
+   ],
+   "x": "«CCR5 antagonisti (maravirok) faqat R5-tropik virusda samarali.»"
+  },
+  {
+   "q": "Delta 32 mutatsiyasi qaysi yilda tavsiflangan?",
+   "c": "1996-yilda",
+   "w": [
+    "2007-yilda",
+    "2014-yilda",
+    "2018-yilda"
+   ],
+   "x": "«Oqsil hujayra yuzasiga chiqmaydi. Mutatsiya 1996-yilda tavsiflangan.»"
+  },
+  {
+   "q": "Delta 32 genotipini PZR dan tashqari qaysi usul aniqlaydi?",
+   "c": "elektroforez",
+   "w": [
+    "tropizm testi",
+    "gen tahriri",
+    "CCR5 antagonisti"
+   ],
+   "x": "«Delta 32 genotipi PZR bilan (delesiyani qamrovchi praymerlar, 32 juft nukleotidga farq beruvchi mahsulot uzunligi), elektroforez yoki real vaqtli PZR bilan aniqlanadi.»"
+  },
+  {
+   "q": "2018-yilda embrionlarda CCR5 tahriri ishi nimaga sabab bo'ldi?",
+   "c": "katta etik tortishuvga",
+   "w": [
+    "klinik sinovlar boshlanishiga",
+    "vaksina yaratilishiga",
+    "tropizm o'zgarishiga"
+   ],
+   "x": "«2018-yilda embrionlarda CCR5 tahriri bo'yicha e'lon qilingan ish katta etik tortishuvga sabab bo'ldi»"
+  }
+ ],
+ "147": [
+  {
+   "q": "Lizis bosqichida nima sodir bo'ladi?",
+   "c": "hujayra va virus qobig'i buziladi",
+   "w": [
+    "nuklein kislota cho'ktiriladi",
+    "oqsil va lipid yuviladi",
+    "nuklein kislota eritiladi"
+   ],
+   "x": "«Lizis hujayra va virus qobig'ini buzadi va nuklein kislotani ajratadi.»"
+  },
+  {
+   "q": "Fenol-xloroform usulida nuklein kislota qaysi fazada qoladi?",
+   "c": "suvli fazada",
+   "w": [
+    "organik fazada",
+    "interfazada",
+    "spirtli fazada"
+   ],
+   "x": "«oqsillar va lipidlar organik faza va interfazaga o'tadi, nuklein kislota suvli fazada qoladi.»"
+  },
+  {
+   "q": "Xaotrop tuzlar nuklein kislotani qanday himoya qiladi?",
+   "c": "RNKazalarni faolsizlantiradi",
+   "w": [
+    "nuklein kislotani cho'ktiradi",
+    "oqsillarni parchalaydi",
+    "nuklein kislotani bog'laydi"
+   ],
+   "x": "«Xaotrop tuzlar oqsillarni denaturatsiya qiladi, RNKaza va DNKazalarni faolsizlantiradi va nuklein kislotani himoya qiladi.»"
+  },
+  {
+   "q": "Proteinaza K lizis jarayonida qanday vazifani bajaradi?",
+   "c": "oqsillarni parchalaydi",
+   "w": [
+    "lipidlarni parchalaydi",
+    "RNK ni cho'ktiradi",
+    "tuzlarni parchalaydi"
+   ],
+   "x": "«Proteinaza K oqsillarni parchalaydi.»"
+  },
+  {
+   "q": "Cho'kma qanday eritma bilan yuviladi?",
+   "c": "70 foizli etanol",
+   "w": [
+    "izopropanol",
+    "natriy atsetat",
+    "guanidin tiotsianat"
+   ],
+   "x": "«Markazdan qochirish cho'kmani to'playdi, 70 foizli etanol bilan yuviladi, quritiladi va suv yoki buferda eritiladi.»"
+  },
+  {
+   "q": "Kolonkali usulda nuklein kislota nimaga bog'lanadi?",
+   "c": "silikaga",
+   "w": [
+    "etanolga",
+    "fenolga",
+    "xloroformga"
+   ],
+   "x": "«Silika membranali kolonkalar xaotrop tuz sharoitida nuklein kislotani silikaga bog'laydi»"
+  },
+  {
+   "q": "Magnit zarrachalar usulining ustunligi nima?",
+   "c": "sentrifugasiz ishlash",
+   "w": [
+    "fenol bilan tozalash",
+    "kolonka tiqilishi",
+    "qo'l mehnati"
+   ],
+   "x": "«Usul sentrifugasiz, avtomatlashtirishga qulay va yuqori o'tkazuvchanlik beradi.»"
+  },
+  {
+   "q": "Toza DNK uchun A260/A280 nisbati qancha bo'ladi?",
+   "c": "taxminan 1,8",
+   "w": [
+    "taxminan 2,0",
+    "taxminan 70",
+    "taxminan 20"
+   ],
+   "x": "«A260/A280 nisbati: DNK taxminan 1,8, RNK taxminan 2,0»"
+  },
+  {
+   "q": "RNK qaysi haroratda saqlanadi?",
+   "c": "minus 70 °C",
+   "w": [
+    "minus 20 °C",
+    "minus 30 °C",
+    "minus 40 °C"
+   ],
+   "x": "«RNK minus 70 °C da saqlanadi, qayta muzlatishdan saqlanadi.»"
+  },
+  {
+   "q": "Qon namunalarida PZR ni to'sgani uchun qaysi modda ishlatilmaydi?",
+   "c": "heparin",
+   "w": [
+    "EDTA",
+    "sitrat",
+    "natriy atsetat"
+   ],
+   "x": "«Qon namunalarida heparin ishlatilmaydi, EDTA yoki sitrat afzal.»"
+  },
+  {
+   "q": "Guanidin tiotsianat-fenol-xloroform usulida DNK va oqsillar qaysi fazaga o'tadi?",
+   "c": "organik fazaga",
+   "w": [
+    "suvli fazaga",
+    "interfazaga",
+    "kislotali fazaga"
+   ],
+   "x": "«kislotali fenol bilan RNK suvli fazaga, DNK va oqsillar organik fazaga o'tadi.»"
+  }
+ ],
+ "148": [
+  {
+   "q": "Ebola viruslari qaysi oilaga kiradi?",
+   "c": "Filoviridae oilasiga",
+   "w": [
+    "Orthoebolavirus oilasiga",
+    "Pteropodidae oilasiga",
+    "Bundibugyo oilasiga"
+   ],
+   "x": "«Ebola viruslari Filoviridae oilasi, Orthoebolavirus avlodiga kiradi.»"
+  },
+  {
+   "q": "Ebola virusi genomi qanday tuzilgan?",
+   "c": "manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "musbat qutbli bir zanjirli RNK",
+    "manfiy qutbli ikki zanjirli RNK",
+    "musbat qutbli ikki zanjirli RNK"
+   ],
+   "x": "«manfiy qutbli bir zanjirli RNK (taxminan 19 ming nukleotid) saqlaydi.»"
+  },
+  {
+   "q": "Ebola virusining GP oqsili qanday vazifani bajaradi?",
+   "c": "hujayraga kirishni ta'minlaydi",
+   "w": [
+    "nukleokapsid hosil qiladi",
+    "RNK polimeraza vazifasini bajaradi",
+    "interferon javobini bostiradi"
+   ],
+   "x": "«Glikoprotein (GP) hujayraga kirishni ta'minlaydi va asosiy neytrallovchi antitelolar nishoni.»"
+  },
+  {
+   "q": "Ebola viruslarining qaysi turi odam uchun patogen emas?",
+   "c": "Reston",
+   "w": [
+    "Zaire",
+    "Sudan",
+    "Bundibugyo"
+   ],
+   "x": "«Reston (odam uchun patogen emas, maymunlar va cho'chqalarda)»"
+  },
+  {
+   "q": "Ebola virusining ehtimoliy tabiiy rezervuari qaysi hayvonlar?",
+   "c": "mevaxo'r ko'rshapalaklar",
+   "w": [
+    "kasal maymunlar",
+    "yovvoyi antilopalar",
+    "o'lik cho'chqalar"
+   ],
+   "x": "«Tabiiy rezervuar ehtimol mevaxo'r ko'rshapalaklar (Pteropodidae), lekin to'liq isbotlanmagan.»"
+  },
+  {
+   "q": "Ebola kasalligining inkubatsiya davri qancha?",
+   "c": "2–21 kun",
+   "w": [
+    "8–10 kun",
+    "6–16 kun",
+    "10–21 kun"
+   ],
+   "x": "«Inkubatsiya 2–21 kun (odatda 8–10).»"
+  },
+  {
+   "q": "Ebolaning eng asosiy tashxis usuli qaysi?",
+   "c": "real vaqtli RT-PZR",
+   "w": [
+    "antigen aniqlash",
+    "serologiya",
+    "elektron mikroskopiya"
+   ],
+   "x": "«Eng asosiy tashxis usuli real vaqtli RT-PZR (NP, GP, L geni).»"
+  },
+  {
+   "q": "Ebola virusini hujayra kulturasida ajratish qaysi laboratoriyalarda mumkin?",
+   "c": "BSL-4 laboratoriyalarida",
+   "w": [
+    "BSL-2 laboratoriyalarida",
+    "BSL-3 laboratoriyalarida",
+    "tezkor kartridj laboratoriyalarida"
+   ],
+   "x": "«Virus ajratish hujayra kulturasida (Vero E6) faqat to'rtinchi darajali biologik xavfsizlik laboratoriyalarida (BSL-4) mumkin.»"
+  },
+  {
+   "q": "Zaire turi uchun tasdiqlangan monoklonal antitelo qaysi?",
+   "c": "ansuvimab",
+   "w": [
+    "remdesivir",
+    "Ervebo",
+    "rVSV-ZEBOV"
+   ],
+   "x": "«Zaire tur uchun monoklonal antitelolar (ansuvimab, atoltivimab-maftivimab-odesivimab) tasdiqlangan va letallikni sezilarli kamaytirgan.»"
+  },
+  {
+   "q": "Nazoratda kontaktlar necha kun kuzatiladi?",
+   "c": "21 kun",
+   "w": [
+    "8 kun",
+    "10 kun",
+    "16 kun"
+   ],
+   "x": "«Nazorat choralari: erta aniqlash, bemorlarni ajratish, kontaktlarni 21 kun kuzatish, xavfsiz dafn»"
+  },
+  {
+   "q": "rVSV-ZEBOV vaksinasi qaysi strategiyada qo'llanadi?",
+   "c": "halqali emlash",
+   "w": [
+    "xavfsiz dafn",
+    "sayohat nazorati",
+    "kontaktlarni kuzatish"
+   ],
+   "x": "«vaksinasi (Ervebo) halqali emlash (kontaktlar va kontaktlarning kontaktlari) strategiyasida»"
+  }
+ ],
+ "149": [
+  {
+   "q": "OIV genomining uzunligi qancha?",
+   "c": "taxminan 9,7 ming nukleotid",
+   "w": [
+    "taxminan 19 ming nukleotid",
+    "taxminan 14 ming nukleotid",
+    "taxminan 27 ming nukleotid"
+   ],
+   "x": "«OIV genomi bir zanjirli musbat qutbli RNK ning ikkita bir xil nusxasidan iborat bo'lib, uzunligi taxminan 9,7 ming nukleotid.»"
+  },
+  {
+   "q": "OIV genomi nechta gen kodlaydi?",
+   "c": "9 gen",
+   "w": [
+    "15 gen",
+    "7 gen",
+    "6 gen"
+   ],
+   "x": "«U 9 gen kodlaydi va 15 ga yaqin oqsil hosil qiladi.»"
+  },
+  {
+   "q": "Gag poliproteinini qaysi ferment kesadi?",
+   "c": "virus proteazasi",
+   "w": [
+    "xo'jayin proteazasi",
+    "integraza",
+    "teskari transkriptaza"
+   ],
+   "x": "«Gag geni Gag poliproteinini (Pr55) kodlaydi, uni virus proteazasi kesib, matriks (MA, p17), kapsid (CA, p24), nukleokapsid (NC, p7), p6 va ikkita kichik peptidga (SP1, SP2) ajratadi.»"
+  },
+  {
+   "q": "Tashxis antigeni p24 qaysi oqsilga to'g'ri keladi?",
+   "c": "kapsid (CA)",
+   "w": [
+    "matriks (MA)",
+    "nukleokapsid (NC)",
+    "p6 oqsili"
+   ],
+   "x": "«CA konussimon kapsidni hosil qiladi va tashxis antigeni (p24) hisoblanadi»"
+  },
+  {
+   "q": "gp160 prekursor glikoproteini qaysi oqsillarga bo'linadi?",
+   "c": "gp120 va gp41",
+   "w": [
+    "p24 va p17",
+    "gp41 va p7",
+    "Tat va Rev"
+   ],
+   "x": "«Env geni gp160 prekursor glikoproteinini kodlaydi, u xo'jayin proteazasi (furin) bilan gp120 (yuzaki, SU) va gp41 (transmembran, TM) ga bo'linadi.»"
+  },
+  {
+   "q": "Fuziya ingibitori enfuvirtid qaysi oqsilni nishon oladi?",
+   "c": "gp41",
+   "w": [
+    "gp120",
+    "kapsid (CA)",
+    "integraza"
+   ],
+   "x": "«Fuziya ingibitorlari (enfuvirtid) gp41 ni nishon oladi.»"
+  },
+  {
+   "q": "Rev oqsili qaysi elementga bog'lanadi?",
+   "c": "RRE elementiga",
+   "w": [
+    "TAR elementiga",
+    "U3 sohasiga",
+    "P-TEFb kompleksiga"
+   ],
+   "x": "«Rev (19 kDa) RRE elementiga bog'lanib, to'liq va bir marta qirqilgan virus RNK larini yadrodan sitoplazmaga eksport qiladi.»"
+  },
+  {
+   "q": "Qaysi yordamchi oqsil hujayra siklini G2 fazasida to'xtatadi?",
+   "c": "Vpr",
+   "w": [
+    "Vif",
+    "Nef",
+    "Vpu"
+   ],
+   "x": "«Vpr hujayra siklini G2 fazasida to'xtatadi va yadroga kirishga yordam beradi.»"
+  },
+  {
+   "q": "OIV-2 da vpu geni o'rnida qaysi gen bor?",
+   "c": "vpx",
+   "w": [
+    "vif",
+    "vpr",
+    "nef"
+   ],
+   "x": "«OIV-2 genomi OIV-1 ga o'xshash, lekin vpu o'rniga vpx genini saqlaydi»"
+  },
+  {
+   "q": "Teskari transkriptazada qaysi faollik yo'qligi mutatsiya tezligini oshiradi?",
+   "c": "korreksiya faolligi",
+   "w": [
+    "RNKaza H faolligi",
+    "proteaza faolligi",
+    "integraza faolligi"
+   ],
+   "x": "«korreksiyaga ega emas va yuqori mutatsiya tezligini beradi.»"
+  }
+ ]
+}

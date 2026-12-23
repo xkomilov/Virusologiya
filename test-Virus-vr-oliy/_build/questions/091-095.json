@@ -1,0 +1,562 @@
+{
+ "091": [
+  {
+   "q": "Virus mRNK si translyatsiyasi hujayraning qaysi tuzilmalarida amalga oshadi?",
+   "c": "hujayra ribosomalarida",
+   "w": [
+    "hujayra yadrosida",
+    "Golji apparatida",
+    "proteasoma ichida"
+   ],
+   "x": "«Virus oqsillari sintezi virus ko'payishining markaziy bosqichi bo'lib, virus genomidan olingan mRNK hujayra ribosomalarida translyatsiya qilinadi.»"
+  },
+  {
+   "q": "Qaysi viruslarda genomning o'zi mRNK vazifasini bajaradi?",
+   "c": "musbat qutbli RNK viruslarida",
+   "w": [
+    "manfiy qutbli RNK viruslarida",
+    "ikki zanjirli RNK viruslarida",
+    "ikki zanjirli DNK viruslarida"
+   ],
+   "x": "«Musbat qutbli RNK viruslarida genom o'zi mRNK vazifasini bajaradi: poliovirus, koronavirus, gepatit C.»"
+  },
+  {
+   "q": "Eukariot hujayrada qalpoqchani taniydigan va ribosomani boshlang'ich kodonga olib boradigan omil qaysi?",
+   "c": "eIF4E",
+   "w": [
+    "eIF4G",
+    "nsp1",
+    "PKR"
+   ],
+   "x": "«Hujayra eIF4E qalpoqchani taniydi va ribosomani boshlang'ich kodonga olib boradi.»"
+  },
+  {
+   "q": "Pikornaviruslarda qalpoqchasiz translyatsiya qaysi tuzilma orqali boshlanadi?",
+   "c": "ichki ribosoma kirish joyi",
+   "w": [
+    "yadro lokalizatsiya signali",
+    "endoplazmatik to'r signal peptidi",
+    "ribosomal ramka siljishi joyi"
+   ],
+   "x": "«Pikornaviruslar, gepatit C va boshqalar qalpoqchasiz, ichki ribosoma kirish joyi, ya'ni IRES, orqali boshlaydi.»"
+  },
+  {
+   "q": "Gripp virusi hujayra oqsil sintezini qaysi yo'l bilan bostiradi?",
+   "c": "hujayra mRNK qalpog'ini o'g'irlab",
+   "w": [
+    "eIF4G oqsilini proteaza bilan parchalab",
+    "nsp1 oqsilini ribosomaga bog'lab",
+    "gag-pol ramkasini ribosomada siljitib"
+   ],
+   "x": "«Gripp virusi hujayra mRNK siga bog'liq qalpoqni o'g'irlaydi va hujayra mRNK sini parchalaydi.»"
+  },
+  {
+   "q": "Bitta mRNK dan sintezlangan uzun poliprotein keyin nima yordamida funksional oqsillarga bo'linadi?",
+   "c": "proteazalar",
+   "w": [
+    "polimerazalar",
+    "chaperonlar",
+    "glikoproteinlar"
+   ],
+   "x": "«Ko'p viruslar bir mRNK dan uzun poliprotein sintezlaydi, u keyin proteazalar bilan funksional oqsillarga bo'linadi.»"
+  },
+  {
+   "q": "Virus gemagglyutinini qaysi hujayra fermenti yordamida ishlovdan o'tadi?",
+   "c": "furin",
+   "w": [
+    "signal peptidaza",
+    "3C proteaza",
+    "RNaza L"
+   ],
+   "x": "«Ishlov hujayra proteazalari bilan ham bajariladi: gemagglyutinin furin bilan, glikoproteinlar signal peptidaza bilan.»"
+  },
+  {
+   "q": "Tunikamitsin virus yig'ilishini qaysi jarayonni to'sish orqali buzadi?",
+   "c": "glikozillanishni",
+   "w": [
+    "transkripsiyani",
+    "splaysingni",
+    "proteolizni"
+   ],
+   "x": "«Glikozillanish ingibitorlari, ya'ni tunikamitsin, virus yig'ilishini buzadi.»"
+  },
+  {
+   "q": "Retroviruslarda gag-pol oqsili qaysi mexanizm natijasida hosil bo'ladi?",
+   "c": "ribosomal ramkaning siljishi",
+   "w": [
+    "polimerazaning RNK editingi",
+    "mRNK ning ko'p marta splaysingi",
+    "ichki ribosoma kirish joyi"
+   ],
+   "x": "«Ayrim viruslar bitta mRNK dan ikki xil oqsil olish uchun ribosomal ramkani siljitadi.»"
+  },
+  {
+   "q": "Paramiksoviruslar va Ebola virusida polimerazaning mRNK ga qo'shimcha nukleotid kiritishi nima deb ataladi?",
+   "c": "RNK editing",
+   "w": [
+    "RNK splaysing",
+    "ramka siljishi",
+    "qalpoq o'g'irlash"
+   ],
+   "x": "«RNK editing, ya'ni polimeraza mRNK ga qo'shimcha nukleotid kiritishi, paramiksoviruslar va Ebola virusida qo'shimcha oqsil, masalan V oqsili, hosil qiladi.»"
+  },
+  {
+   "q": "Transkripsiyani to'xtatish uchun qalpoq o'g'irlashni to'sadigan dori qaysi?",
+   "c": "baloksavir",
+   "w": [
+    "tunikamitsin",
+    "antisens oligonukleotid",
+    "proteaza ingibitori"
+   ],
+   "x": "«Qalpoq o'g'irlashni to'suvchi baloksavir transkripsiyani to'xtatadi.»"
+  }
+ ],
+ "092": [
+  {
+   "q": "Interferonlarning antiviral ta'siri nimaga asoslangan?",
+   "c": "hujayra genlari faollashuviga",
+   "w": [
+    "virusga to'g'ridan-to'g'ri ta'sirga",
+    "interferon virusni bog'lashiga",
+    "antitelolar ishlab chiqarilishiga"
+   ],
+   "x": "«Ularning ta'siri to'g'ridan-to'g'ri virusga emas, hujayra genlari faollashuviga asoslangan.»"
+  },
+  {
+   "q": "Ikkinchi tip interferonga qaysi interferon kiradi?",
+   "c": "gamma",
+   "w": [
+    "alfa",
+    "beta",
+    "lambda"
+   ],
+   "x": "«Hozir uch tur bor: birinchi tip (alfa, beta), ikkinchi tip (gamma) va uchinchi tip (lambda).»"
+  },
+  {
+   "q": "Beta interferonni asosan qaysi hujayralar ishlab chiqaradi?",
+   "c": "fibroblastlar",
+   "w": [
+    "leykotsitlar",
+    "T-hujayralar",
+    "tabiiy killerlar"
+   ],
+   "x": "«Alfa interferon leykotsitlar, beta fibroblastlar, gamma T-hujayralar va tabiiy killerlar tomonidan ishlab chiqariladi.»"
+  },
+  {
+   "q": "Birinchi tip interferon hujayra yuzasidagi qaysi retseptorga bog'lanadi?",
+   "c": "IFNAR",
+   "w": [
+    "IFNGR",
+    "RIG-I",
+    "MDA5"
+   ],
+   "x": "«Interferon hujayra yuzasidagi retseptorga bog'lanadi: birinchi tip IFNAR, ikkinchi tip IFNGR.»"
+  },
+  {
+   "q": "Birinchi tip interferon signalida yadroda qaysi kompleks ishlaydi?",
+   "c": "ISGF3 kompleksi",
+   "w": [
+    "GAF dimeri",
+    "JAK1 kinazasi",
+    "TYK2 kinazasi"
+   ],
+   "x": "«Birinchi tip signalida ISGF3 kompleksi, ikkinchi tipda GAF dimeri ishlaydi.»"
+  },
+  {
+   "q": "Ikki zanjirli RNK bilan faollashgan PKR oqsil sintezini qanday to'xtatadi?",
+   "c": "eIF2-alfa ni fosforlab",
+   "w": [
+    "virus RNK sini parchalab",
+    "STAT oqsillarini parchalab",
+    "STAT oqsillarini fosforlab"
+   ],
+   "x": "«Protein kinaza R, ya'ni PKR, ikki zanjirli RNK bilan faollashib, eIF2-alfa ni fosforlaydi va oqsil sintezini to'xtatadi.»"
+  },
+  {
+   "q": "Gripp va rabdoviruslarda virus nukleokapsidini tutib qoladigan oqsillar qaysilar?",
+   "c": "Mx oqsillari",
+   "w": [
+    "STAT oqsillari",
+    "OAS oqsillari",
+    "tetherin oqsili"
+   ],
+   "x": "«Mx oqsillari virus nukleokapsidini tutib qoladi, ayniqsa gripp va rabdoviruslarda.»"
+  },
+  {
+   "q": "Gripp virusi interferon hosil bo'lishini qaysi oqsili bilan to'sadi?",
+   "c": "NS1",
+   "w": [
+    "nsp1",
+    "ORF6",
+    "NS3/4A"
+   ],
+   "x": "«Ko'p viruslar interferon tizimini bostiradi: gripp NS1 oqsili interferon hosil bo'lishini»"
+  },
+  {
+   "q": "Interferon-gamma qaysi kasallikni davolashda ishlatiladi?",
+   "c": "surunkali granulematoz kasallik",
+   "w": [
+    "ko'p skleroz kasalligi",
+    "surunkali gepatit B kasalligi",
+    "surunkali gepatit D kasalligi"
+   ],
+   "x": "«interferon-beta ko'p skleroz davosida, interferon-gamma surunkali granulematoz kasallikda ishlatiladi.»"
+  },
+  {
+   "q": "Interferon faolligi hujayra kulturasida qaysi ko'rsatkich bo'yicha o'lchanadi?",
+   "c": "virus sitopatik ta'sirining bostirilishi",
+   "w": [
+    "interferon genlari ifodasining darajasi",
+    "gistomoslik molekulalari ifodasining oshishi",
+    "qon hujayralari sonining kamayish darajasi"
+   ],
+   "x": "«Interferon faolligi hujayra kulturasida virusning sitopatik ta'sirini bostirish bilan o'lchanadi.»"
+  },
+  {
+   "q": "Uchinchi tip interferon asosan qayerda himoya beradi?",
+   "c": "epiteliy va shilliq qavatda",
+   "w": [
+    "qon hujayralari va leykotsitlarda",
+    "hujayra yadrosi va promotorida",
+    "B va T limfotsitlar javobida"
+   ],
+   "x": "«Uchinchi tip epiteliy va shilliq qavatda ta'sir qiladi va yallig'lanishsiz himoya beradi.»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Retroviruslarda genetik axborot qaysi ketma-ketlikda uzatiladi?",
+   "c": "RNK, DNK, RNK, oqsil",
+   "w": [
+    "DNK, RNK, DNK, oqsil",
+    "RNK, oqsil, DNK, RNK",
+    "DNK, RNK, oqsil, RNK"
+   ],
+   "x": "«Retroviruslarda genetik axborot RNK dan DNK ga, so'ng yana RNK va oqsilga uzatiladi.»"
+  },
+  {
+   "q": "Retrovirus genomi qanday tuzilgan?",
+   "c": "ikki nusxali musbat qutbli RNK",
+   "w": [
+    "ikki nusxali manfiy qutbli RNK",
+    "bir nusxali ikki zanjirli DNK",
+    "bir nusxali ikki zanjirli RNK"
+   ],
+   "x": "«Retroviruslar genomi ikki bir xil nusxali musbat qutbli bir zanjirli RNK, uzunligi taxminan 7–10 ming nukleotid.»"
+  },
+  {
+   "q": "Retrovirus genomidagi pol geni nimani kodlaydi?",
+   "c": "fermentlarni",
+   "w": [
+    "kapsid oqsilini",
+    "qobiq oqsilini",
+    "regulyator oqsilni"
+   ],
+   "x": "«Genom gag (kapsid), pol (ferment) va env (qobiq) genlarini saqlaydi.»"
+  },
+  {
+   "q": "Teskari transkripsiyada praymer vazifasini nima bajaradi?",
+   "c": "hujayra tRNK si",
+   "w": [
+    "virus mRNK si",
+    "hujayra mRNK si",
+    "DNK manfiy zanjiri"
+   ],
+   "x": "«Praymer hujayra tRNK si.»"
+  },
+  {
+   "q": "Teskari transkriptazaning RNK-DNK gibridida RNK ni parchalaydigan faolligi qaysi?",
+   "c": "RNaza H",
+   "w": [
+    "integraza",
+    "proteaza",
+    "furin"
+   ],
+   "x": "«Ferment RNaza H faolligiga ega bo'lib, RNK-DNK gibridida RNK ni parchalaydi.»"
+  },
+  {
+   "q": "Virus DNK sini hujayra xromosomasiga qaysi ferment qo'shadi?",
+   "c": "integraza",
+   "w": [
+    "proteaza",
+    "polimeraza II",
+    "teskari transkriptaza"
+   ],
+   "x": "«Integraza virus DNKsini hujayra xromosomasiga qo'shadi.»"
+  },
+  {
+   "q": "Provirus uzun terminal takrorlardagi promotordan qaysi ferment bilan transkripsiya qilinadi?",
+   "c": "hujayra RNK polimeraza II",
+   "w": [
+    "virus teskari transkriptazasi",
+    "integraza va proteaza fermenti",
+    "hujayra furin proteazasi"
+   ],
+   "x": "«Provirus uzun terminal takrorlardagi promotordan hujayra RNK polimeraza II bilan transkripsiya qilinadi.»"
+  },
+  {
+   "q": "OIV da to'liq uzunlikdagi RNK ni yadrodan chiqaradigan oqsil qaysi?",
+   "c": "Rev",
+   "w": [
+    "tat",
+    "gag",
+    "env"
+   ],
+   "x": "«Rev oqsili to'liq RNK ni yadrodan chiqaradi.»"
+  },
+  {
+   "q": "Env oqsili furin proteazasi ta'sirida qaysi mahsulotlarga bo'linadi?",
+   "c": "gp120 va gp41",
+   "w": [
+    "gag va gag-pol",
+    "kapsid va matriks",
+    "tat va rev"
+   ],
+   "x": "«Env glikozillanadi va furin proteazasi bilan gp120 va gp41 ga bo'linadi.»"
+  },
+  {
+   "q": "Odam genomining taxminan necha foizini endogen retrovirus ketma-ketliklari tashkil qiladi?",
+   "c": "8 foizini",
+   "w": [
+    "2 foizini",
+    "25 foizini",
+    "50 foizini"
+   ],
+   "x": "«Odam genomining taxminan 8 foizi endogen retrovirus ketma-ketliklaridan iborat.»"
+  },
+  {
+   "q": "Dolutegravir retrovirus axborot oqimining qaysi bosqichiga ta'sir qiladi?",
+   "c": "integratsiya",
+   "w": [
+    "teskari transkripsiya",
+    "hujayraga kirish",
+    "proteolitik yetilish"
+   ],
+   "x": "«integratsiya (dolutegravir), proteaza (darunavir, lopinavir).»"
+  }
+ ],
+ "094": [
+  {
+   "q": "Laboratoriyaning iflos maydonida qaysi turdagi ventilyatsiya qo'yiladi?",
+   "c": "mexanik kirish-chiqish ventilyatsiyasi",
+   "w": [
+    "deraza orqali tabiiy shamollatish",
+    "havoni qayta aylantiruvchi ventilyatsiya",
+    "faqat kirish havosi beruvchi ventilyatsiya"
+   ],
+   "x": "«Uning ventilyatsiyasi mexanik, ya'ni majburiy, kirish-chiqish turida bo'lib»"
+  },
+  {
+   "q": "Iflos zonada manfiy bosim nima hisobiga saqlanadi?",
+   "c": "chiqarish havosi kirishdan ko'pligi",
+   "w": [
+    "kirish havosi chiqarishdan ko'pligi",
+    "kirish va chiqarish havosi tengligi",
+    "xonada havoning qayta aylantirilishi"
+   ],
+   "x": "«Chiqarish havosi kirish havosidan ko'proq bo'lib, xonada siyraklanish, ya'ni manfiy bosim, saqlanadi.»"
+  },
+  {
+   "q": "Laboratoriyada havo oqimi qaysi yo'nalishda harakatlanishi kerak?",
+   "c": "toza zonadan iflos zonaga",
+   "w": [
+    "iflos zonadan toza zonaga",
+    "shkaf xonasidan dam olish xonasiga",
+    "yuqori xavfdan past xavfli joyga"
+   ],
+   "x": "«Havo toza zonadan iflos zonaga, past xavfdan yuqori xavfli joyga qarab harakatlanadi.»"
+  },
+  {
+   "q": "Eng past bosimga qaysi xona ega bo'lishi kerak?",
+   "c": "biologik xavfsizlik shkafi xonasi",
+   "w": [
+    "kiyim almashtirish xonasi",
+    "hujjat bilan ishlash xonasi",
+    "xodimlarning dam olish xonasi"
+   ],
+   "x": "«Eng yuqori xavfli xona, ya'ni biologik xavfsizlik shkafi xonasi, eng past bosimga ega.»"
+  },
+  {
+   "q": "HEPA filtri 0,3 mikrometrli zarrachalarning necha foizini ushlaydi?",
+   "c": "99,97 foizini",
+   "w": [
+    "90,97 foizini",
+    "95,00 foizini",
+    "80,00 foizini"
+   ],
+   "x": "«HEPA filtri 0,3 mikrometrli zarrachalarning 99,97 foizini ushlaydi.»"
+  },
+  {
+   "q": "Xonada soatiga havo almashinuvi nimani kamaytiradi?",
+   "c": "aerozol konsentratsiyasini",
+   "w": [
+    "filtr butunligini",
+    "xonadagi bosim farqini",
+    "ventilyatsiya energiyasini"
+   ],
+   "x": "«Almashinuv aerozol konsentratsiyasini kamaytiradi.»"
+  },
+  {
+   "q": "II sinf biologik xavfsizlik shkafi qaysi muddatda sertifikatlanadi?",
+   "c": "har yili",
+   "w": [
+    "ishga tushirishdan oldin",
+    "filtr almashtirilgandan keyin",
+    "nosozlik bartaraf etilgandan keyin"
+   ],
+   "x": "«Shkaf har yili sertifikatlanadi: oqim tezligi va filtr butunligi tekshiriladi.»"
+  },
+  {
+   "q": "Qaysi xavfsizlik darajasida kirish va chiqarish havosi ikkalasi ham filtrlanadi?",
+   "c": "to'rtinchi darajada",
+   "w": [
+    "birinchi darajada",
+    "ikkinchi darajada",
+    "uchinchi darajada"
+   ],
+   "x": "«To'rtinchi darajada ikkala kirish va chiqarish havosi filtrlanadi»"
+  },
+  {
+   "q": "Elektr o'chganda laboratoriya ventilyatsiyasida nima ta'minlanishi kerak?",
+   "c": "manfiy bosim saqlanishi",
+   "w": [
+    "musbat bosim hosil bo'lishi",
+    "havo qayta aylantirilishi",
+    "eshiklarning ochiq turishi"
+   ],
+   "x": "«Elektr o'chganda manfiy bosim saqlanishi kerak.»"
+  },
+  {
+   "q": "Ventilyatsiya to'xtab, bosim yo'qolganda nima qilinadi?",
+   "c": "ish to'xtatilib, materiallar yopiladi",
+   "w": [
+    "tabiiy shamollatish bilan ish qilinadi",
+    "ish to'xtatilmay, shkafda bajariladi",
+    "eshiklar ochilib, xona shamollatiladi"
+   ],
+   "x": "«Ventilyatsiya to'xtasa yoki bosim yo'qolsa, ish to'xtatiladi, materiallar yopiq idishga solinadi, xonaga kirish cheklanadi.»"
+  },
+  {
+   "q": "Chiqarish havosi atmosferaga qanday chiqarilishi kerak?",
+   "c": "kirish havosi olinadigan joydan uzoqda",
+   "w": [
+    "kirish havosi olinadigan joyga yaqin",
+    "toza zonadagi xonalar ichiga",
+    "kiyim almashtirish xonasi orqali"
+   ],
+   "x": "«Chiqarish havosi atmosferaga xavfsiz balandlikda, kirish havosi olinadigan joydan uzoqda chiqariladi.»"
+  }
+ ],
+ "095": [
+  {
+   "q": "Serologik tekshiruv uchun juft zardobning ikkinchisi qachon olinadi?",
+   "c": "10–21 kundan keyin",
+   "w": [
+    "1–3 kundan keyin",
+    "3–5 kundan keyin",
+    "4–10 kundan keyin"
+   ],
+   "x": "«birinchisi kasallikning dastlabki kunlarida, ikkinchisi 10–21 kundan keyin.»"
+  },
+  {
+   "q": "Yaqinda o'tgan infeksiyani antitelo titrining kamida necha barobar oshishi tasdiqlaydi?",
+   "c": "4 barobar",
+   "w": [
+    "2 barobar",
+    "8 barobar",
+    "10 barobar"
+   ],
+   "x": "«Titrning kamida to'rt barobar oshishi yaqinda infeksiyani tasdiqlaydi.»"
+  },
+  {
+   "q": "Gripp uchun burun-halqum surtmasi kasallikning qaysi davrida olinadi?",
+   "c": "birinchi 3–5 kunida",
+   "w": [
+    "10–14 kunlarida",
+    "2–3 haftasida",
+    "kasallikdan keyingi davrda"
+   ],
+   "x": "«Gripp va boshqa nafas viruslari uchun burun-halqum surtmasi yoki yuvindisi kasallikning birinchi 3–5 kunida olinadi.»"
+  },
+  {
+   "q": "Poliomielitga gumon qilinganda najas namunalari qanday olinadi?",
+   "c": "14 kun ichida ikki marta",
+   "w": [
+    "5 kun ichida bir marta",
+    "28 kundan keyin ikki marta",
+    "72 soat ichida bir marta"
+   ],
+   "x": "«Poliomielitga gumon qilinganda falaj boshlanishidan keyin 14 kun ichida 24–48 soat oraliqda ikki najas namunasi olinadi.»"
+  },
+  {
+   "q": "Qizamiqda zardobdagi IgM antitelolarni aniqlashning optimal vaqti qaysi?",
+   "c": "toshmadan keyingi 4–10 kunlar",
+   "w": [
+    "toshma paydo bo'lishidan oldin",
+    "toshmadan keyingi 1–2 kunlar",
+    "toshmadan keyingi 28–40 kunlar"
+   ],
+   "x": "«Qizamiq va qizilchada zardobda IgM antitelolar toshma paydo bo'lgandan keyin 4-kundan 28-kungacha aniqlanadi, optimal vaqt 4–10 kunlar.»"
+  },
+  {
+   "q": "Gepatit B da HBsAg qaysi davrdan boshlab topiladi?",
+   "c": "inkubatsiya oxiridan",
+   "w": [
+    "birinchi belgilardan keyin",
+    "surunkali infeksiyadan",
+    "davolash monitoringidan"
+   ],
+   "x": "«Gepatit B da HBsAg inkubatsiya oxiridan, anti-HBc IgM o'tkir davrda topiladi.»"
+  },
+  {
+   "q": "OIV ning oyna davrida erta tashxis uchun qaysi tekshiruv qo'llanadi?",
+   "c": "RNK tekshiruvi",
+   "w": [
+    "antitelo skriningi",
+    "zardobda titr aniqlash",
+    "IgM antitelolarni aniqlash"
+   ],
+   "x": "«Yangi zararlanish oynasi davrida antitelolar bo'lmaydi: RNK tekshiruvi erta aniqlaydi.»"
+  },
+  {
+   "q": "Denge va Zika virusi RNK sini aniqlash uchun qon namunasi qachon olinadi?",
+   "c": "kasallikning birinchi 5–7 kunida",
+   "w": [
+    "kasallikning 2–3 haftasida",
+    "kasallikdan 1–2 oy o'tgach",
+    "toshma paydo bo'lgandan keyin"
+   ],
+   "x": "«Denge, Zika va Qrim-Kongo isitmasi uchun zardob yoki qon virus RNK ni aniqlash uchun kasallikning birinchi 5–7 kunida olinadi.»"
+  },
+  {
+   "q": "Surtma olishda paxta o'rniga sintetik uchli cho'p nima sababdan ishlatiladi?",
+   "c": "paxta virus faolligini kamaytiradi",
+   "w": [
+    "paxta titr o'zgarishini buzadi",
+    "paxta namunani qayta muzlatadi",
+    "paxta zardobda antitelolarni kamaytiradi"
+   ],
+   "x": "«Surtma uchun sintetik uchli cho'p ishlatiladi: paxta virus faolligini kamaytirishi mumkin.»"
+  },
+  {
+   "q": "Virus namunalari qanday qadoqlash tizimida tashiladi?",
+   "c": "uch qavatli tizimda",
+   "w": [
+    "bir qavatli tizimda",
+    "ikki qavatli tizimda",
+    "qadoqsiz ochiq idishda"
+   ],
+   "x": "«Tashish uch qavatli qadoqlash tizimida, ya'ni birlamchi idish, ikkilamchi idish va tashqi qadoq, o'tkaziladi.»"
+  },
+  {
+   "q": "Birinchi zardob kech olinsa, qanday muammo yuzaga keladi?",
+   "c": "titr o'zgarishini ko'rib bo'lmaydi",
+   "w": [
+    "zardobni uzoq saqlab bo'lmaydi",
+    "qon namunasini olib bo'lmaydi",
+    "namunani etiketlab bo'lmaydi"
+   ],
+   "x": "«Birinchi zardob kech olinsa, titr o'zgarishini ko'rib bo'lmaydi.»"
+  }
+ ]
+}
