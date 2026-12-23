@@ -1,0 +1,171 @@
+{
+ "number": 37,
+ "title": "37. OIV ning xossalari, chidamliligi, patogenligi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Odamning immunitet tanqisligi virusi (OIV, HIV) orttirilgan immun tanqisligi sindromi (OITS) ni chaqiradi. Virus CD4 T-limfotsitlarni zararlab, immun tizimini asta-sekin yemiradi. Dunyoda 39 million atrofida kishi OIV bilan yashaydi. Virusning xossalari tashxis va davoni belgilaydi. [1, 2]",
+    "Ushbu mavzuda tasnif, tuzilishi, genomi, oqsillari, chidamliligi, ko'payishi, o'zgaruvchanligi, patogenligi, tropizmi va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnifi",
+   "content": [
+    "OIV Retroviridae oilasi, Lentivirus avlodiga mansub. Ikki tur: OIV-1 (butun dunyoda, M, N, O, P guruhlari) va OIV-2 (G'arbiy Afrikada, yengilroq). OIV-1 M guruhi pandemiya sababchisi, unda A-K kichik tiplar mavjud. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virion tuzilishi",
+   "content": [
+    "Virion sharsimon, 100-120 nm, lipid qobig'ida gp120 va gp41 glikoproteinlari. Ichida konussimon kapsid (p24), ikkita bir ipli musbat RNK nusxasi va fermentlar: teskari transkriptaza, integraza, proteaza. Matriks oqsil p17. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genom",
+   "content": [
+    "Genom taxminan 9,7 ming nukleotid, gag, pol, env asosiy genlari va tat, rev, nef, vif, vpr, vpu qo'shimcha genlar bor. Gag - strukturaviy oqsillar, pol - fermentlar, env - qobiq glikoproteinlari. Genom uchlarida LTR bor. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oqsillarning vazifalari",
+   "content": [
+    "gp120 CD4 retseptori bilan bog'lanadi, gp41 qo'shilishni ta'minlaydi. Teskari transkriptaza RNK dan DNK hosil qiladi (xatolik yuqori). Integraza DNK ni xo'jayin genomiga kiritadi. Proteaza poliproteinni kesadi. Nef, Vif va Vpu immun va interferon javobini susaytiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Chidamliligi",
+   "content": [
+    "OIV qobiqli, shu sababli tashqi muhitda chidamsiz: 56 °C da 30 daqiqada, spirt, gipoxlorit, vodorod peroksid va sovun ta'sirida halok bo'ladi. Quruq qon ichida bir necha soat-kun yuqumli qolishi mumkin. Ultrabinafsha nur va quritish kamaytiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Chidamlilikning amaliy ahamiyati",
+   "content": [
+    "Oddiy maishiy kontakt, ovqat, suv, chivin orqali yuqmaydi. Lekin ifloslangan asbob va qon sachramasi xavfli. Laboratoriyada samarali dezinfektantlar va avtoklav ishlatiladi. Spirtli artish uchun ta'sir vaqti saqlanadi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Ko'payishi: kirish",
+   "content": [
+    "gp120 CD4 ga, keyin CCR5 yoki CXCR4 qo'shimcha retseptorlarga bog'lanadi. gp41 orqali qobiq hujayra membranasi bilan qo'shiladi, virus sitoplazmaga kiradi. CCR5 mutatsiyasi (delta32) bor odamlar OIV ga chidamli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'payishi: teskari transkripsiya va integratsiya",
+   "content": [
+    "RNK genomi teskari transkriptaza bilan ikki zanjirli DNK ga ko'chiriladi, DNK yadroga o'tib, integraza yordamida xo'jayin genomiga kiritiladi (provirus). Provirus umrbod saqlanadi va latent holatda yashirinishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'payishi: yig'ilish va chiqish",
+   "content": [
+    "Provirusdan RNK va oqsillar sintezlanadi, gag va env oqsillari membranada yig'iladi, virion kurtaklanib chiqadi. Proteaza poliproteinni kesib virionni yetuk qiladi. Bu bosqichda proteaza ingibitorlari ishlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'zgaruvchanlik",
+   "content": [
+    "Teskari transkriptaza tuzatmaydi, shu sababli har bir ko'payishda mutatsiyalar paydo bo'ladi (taxminan 1 ta 10000 nukleotidda). Bemor ichida virus kvazituralar hosil qiladi. Bu immun javobdan qochish va dori chidamliligi, vaksina yaratishning qiyinligi sababi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Rekombinatsiya",
+   "content": [
+    "Bir hujayra ikki xil virus bilan zararlansa, ular genom segmentlarini almashadi (rekombinatsiya). Aylanuvchi rekombinant shakllar (CRF) paydo bo'ladi. Bu virus xilma-xilligini oshiradi va tashxis hamda davoga ta'sir qiladi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Patogenligi",
+   "content": [
+    "OIV patogenligi CD4 T-limfotsitlar, makrofaglar va dendritik hujayralarni zararlashi bilan bog'liq. CD4 hujayralar nobud bo'ladi (piroptoz, apoptoz), immun faollashuvi surunkali yallig'lanish chaqiradi. Natijada immun tanqisligi yuzaga keladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tropizm",
+   "content": [
+    "CCR5 tropik (R5) viruslar infeksiyaning dastlabki davrida, CXCR4 tropik (X4) viruslar kech davrda ko'proq uchraydi. Tropizm kasallikning rivojlanish tezligiga va davo (CCR5 ingibitorlari) tanloviga ta'sir qiladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Latent rezervuar",
+   "content": [
+    "Dam olayotgan CD4 xotira hujayralarida provirus yashirin holda saqlanadi va antiretrovirus davoga ta'sir qilmaydi. Davo to'xtatilsa, virus qayta ko'payadi. Latent rezervuar infeksiyani to'liq tuzatishning asosiy to'sig'i. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Infeksiya bosqichlari",
+   "content": [
+    "O'tkir infeksiya (2-4 hafta, isitma, toshma, limfa tugunlari), latent klinik davr (yillab belgisiz), OITS (CD4 < 200 hujayra/mkl, opportunistik infeksiyalar va o'smalar). Virus miqdori dastlab yuqori, keyin barqaror darajaga tushadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'llari",
+   "content": [
+    "Qon (in'ektsiya, qon quyish), jinsiy aloqa, onadan bolaga (homiladorlik, tug'ruq, emizish). Tupuk, ter, yosh, hasharot, maishiy aloqa bilan yuqmaydi. Yuqish xavfi virus miqdoriga bog'liq: davo olayotgan, virusi aniqlanmaydigan kishi jinsiy yo'l bilan yuqtirmaydi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Epidemiologiya",
+   "content": [
+    "Dunyoda yiliga 1,3 million yangi holat, 630 ming o'lim qayd etiladi. Eng ko'p Sahroi Afrikada. Sharqiy Yevropa va Markaziy Osiyoda holatlar o'sishda. Antiretrovirus davo o'limni keskin kamaytirgan. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Laborator aniqlash",
+   "content": [
+    "Tashxis antitela va antigen (p24) birga aniqlanadigan 4-avlod testlar, tasdiqlash va OIV RNK si PZR bilan. Bu mavzu alohida ko'rib chiqiladi. Sezgir usullar infeksiyani 2-4 haftada topadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "OIV va boshqa retroviruslar",
+   "content": [
+    "Odamning T-hujayrali leykemiya virusi (HTLV) ham retrovirus, lekin o'sma chaqiradi, OIV esa immun tanqisligi beradi. Ularning ikkalasi teskari transkriptaza va provirus hosil qiladi. Farq tropizm va oqibatlarda. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "OIV bilan ishlash BSL-2 (kultura uchun BSL-3) laboratoriyada: qo'lqop, xalat, himoya ko'zoynagi, shkaf. Nina ukoli bo'lsa, jarohat yuviladi va 2 soat ichida kontaktdan keyingi profilaktika boshlanadi. Chiqindi avtoklavlanadi. [5, 12]"
+   ]
+  },
+  {
+   "heading": "OIV kashf etilishi",
+   "content": [
+    "OIV 1983 yilda Fransiyada Fransuaza Barre-Sinussi va Lyuk Montanye guruhi tomonidan ajratilgan. Virus kelib chiqishi shimpanze va gorilla immunitet tanqisligi viruslariga (SIV) borib taqaladi va XX asr boshida odamga o'tgan. Kashfiyot tashxis va davo yaratishga olib keldi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "OIV oqsillarining laborator ahamiyati",
+   "content": [
+    "p24 antigeni erta tashxisda, gp41 va gp120 antitelolari tasdiqlashda, pol genining sekvenslari dori chidamliligini aniqlashda ishlatiladi. Bu markerlar test tuzishning asosi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "OIV va interferon tizimi",
+   "content": [
+    "Virus Vif oqsili bilan APOBEC3G ni parchalaydi, Vpu bilan tetherinni susaytiradi, Nef bilan MHC-I ni kamaytiradi. Shu tariqa virus xo'jayin himoya omillaridan qochadi. Bu mexanizmlar yangi dori nishonlarini ko'rsatadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "OIV lentivirus bo'lib, qobiqli, teskari transkriptazali RNK virus. U CD4 T-limfotsitlarni zararlab, provirus hosil qiladi va immun tanqisligini chaqiradi. Tashqi muhitda chidamsiz, juda o'zgaruvchan, qon, jinsiy va vertikal yo'l bilan yuqadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Human T-lymphotropic virus type 1: technical report. Geneva: WHO, 2021. https://www.who.int/publications/i/item/9789240020221",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}
