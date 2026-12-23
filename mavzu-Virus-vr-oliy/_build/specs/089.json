@@ -1,0 +1,115 @@
+{
+ "number": 89,
+ "title": "89. DNK-zond haqida gapirib bering.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "DNK-zond ma'lum ketma-ketlikka ega, belgilangan qisqa DNK bo'lagi bo'lib, komplementar nuklein kislotani gibridizatsiya orqali topish uchun ishlatiladi. Zond nishon DNK yoki RNK bilan bog'lanib, belgi, ya'ni radioaktiv, floresent yoki fermentli, orqali aniqlanadi. [1, 2]",
+    "Ushbu mavzuda zond tushunchasi, uning tuzilishi, belgilash usullari, gibridizatsiya tamoyili, formatlari (Sauzern, Nozern, dot-blot, in situ), polimeraza zanjir reaksiyasidagi zondlar, qo'llanish sohalari, afzallik va kamchiliklari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tushuncha va tamoyil",
+   "content": [
+    "DNK-zond bir zanjirli DNK yoki RNK fragmenti bo'lib, uzunligi 20 dan bir necha ming nukleotidgacha. Nishon bilan komplementar asoslar o'rtasida vodorod bog'lanishlar hosil bo'ladi, bu gibridizatsiya deyiladi. Gibridizatsiya ketma-ketlikka juda o'ziga xos. [1, 3]",
+    "Aniqlik haroratga, tuz konsentratsiyasi va formamidga bog'liq: qat'iy sharoitda faqat to'liq komplementar zond bog'lanadi. Shu sababli zond yordamida bitta nukleotid farqini ham aniqlash mumkin. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Zond turlari",
+   "content": [
+    "DNK-zondlar kimyoviy sintez qilingan oligonukleotidlar, klonlangan DNK bo'laklari yoki polimeraza zanjir reaksiyasi mahsulotlari bo'lishi mumkin. RNK-zondlar transkripsiya yo'li bilan olinadi. Peptid-nuklein kislota va qulflangan nuklein kislota zondlari ham mavjud. [3, 4]",
+    "Zondlar spetsifikligi bo'yicha tur, guruh yoki avlod darajasida tanlanadi. Saqlangan joylar guruhga xos zond uchun ishlatiladi, o'zgaruvchan joylar turga xos zond uchun. Zondni loyihalashda dasturiy ta'minot va ketma-ketlik bazalari qo'llanadi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Belgilash usullari",
+   "content": [
+    "Zond radioaktiv izotop, ya'ni fosfor-32, belgilangan bo'lishi mumkin: bu sezgir, lekin xavfsizlik talablari yuqori. Radioaktiv bo'lmagan belgilar: biotin, digoksigenin, floresent bo'yoqlar, ferment, ya'ni ishqoriy fosfataza, qatorda keng qo'llanadi. [3, 6]",
+    "Belgilash nik-translyatsiya, tasodifiy praymer, oxirgi belgilash yoki kimyoviy sintez bilan amalga oshiriladi. Belgilangan zond saqlash muddati cheklangan. Tanlangan belgi sezgirlik, xavfsizlik va asboblarga bog'liq. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Gibridizatsiya tartibi",
+   "content": [
+    "Nishon nuklein kislota denaturatsiya qilinadi, ya'ni zanjirlar ajraladi, membranaga, ya'ni nitrotsellyuloza yoki neylon, o'rnatiladi. Zond qo'shiladi va mos haroratda gibridlanadi. Keyin bog'lanmagan zond yuviladi va signal aniqlanadi. [1, 3]",
+    "Yuvish qat'iyligi spetsifiklikni belgilaydi. Signal radioavtografiya, rangli reaksiya yoki lyuminessensiya bilan aniqlanadi. Natija nazorat bilan taqqoslanadi. Bu bosqichlar ko'p kunni oladi, shuning uchun usul asosan tadqiqotlarda ishlatilgan. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Sauzern va Nozern blot",
+   "content": [
+    "Sauzern blot DNK ni restriktaza bilan kesib, elektroforez bilan ajratib, membranaga ko'chirib, zond bilan aniqlaydi. Bu usul genom tuzilishi va virus DNKning integratsiyasini o'rganishga imkon beradi. Nozern blot RNK uchun ishlatiladi. [1, 3]",
+    "Western blot oqsillar uchun, antitelo bilan. Bu usullar molekulyar virusologiyada gen ifodasi va virus RNK tuzilishini aniqlash uchun muhim bo'lgan. Hozir ular qisman polimeraza zanjir reaksiyasi va sekvenirlash bilan almashtirilgan. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Dot-blot va koloniya gibridizatsiyasi",
+   "content": [
+    "Dot-blot usulida namuna membranaga nuqta shaklida tomiziladi va zond bilan aniqlanadi. Bu tez va sodda, ko'p namuna uchun qulay. Virus nuklein kislotasini klinik namunada topish uchun ishlatilgan. [2, 3]",
+    "Koloniya gibridizatsiyasi bakteriya yoki fag koloniyalarida kerakli genni klonlar orasidan topadi. Bu gen injeneriyasi va klonlashda ishlatiladi. Natija zond belgisi bo'yicha. [3, 4]"
+   ]
+  },
+  {
+   "heading": "In situ gibridizatsiya",
+   "content": [
+    "In situ gibridizatsiya zond yordamida virus nuklein kislotasini to'qima kesmasi yoki hujayrada joyida aniqlaydi. Floresent zond bo'lsa FISH deyiladi. U virus DNK yoki RNK ning hujayra ichidagi joylashuvini ko'rsatadi. [2, 3]",
+    "Usul papilloma, EBV, sitomegalovirus va gepatit B infeksiyalarini to'qimada topishda ishlatiladi. U virusni hujayra bilan bog'lashga imkon beradi, masalan EBV ning o'smada. Mikroskop va tajriba talab qiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Real vaqtli polimeraza zanjir reaksiyasidagi zondlar",
+   "content": [
+    "Real vaqtli PZR da zond, ya'ni gidroliz yoki TaqMan zond, reaksiya mahsulotiga bog'lanadi va flourestsensiya chiqaradi. Zondning bir uchida reporter bo'yoq, ikkinchisida so'ndiruvchi bor. Polimeraza zondni parchalaganda signal paydo bo'ladi. [2, 8]",
+    "Bunday zond PZR spetsifikligini oshiradi va miqdoriy natija beradi. Molekulyar mayoq va gibridizatsiyalovchi zondlar ham ishlatiladi. Bu usul virus yuklamasini aniqlashda keng qo'llanadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Gibrid-ushlash va mikroarraylar",
+   "content": [
+    "Gibrid ushlash usullari virus DNK/RNK ni zond bilan ushlab, signal kuchaytirish bilan aniqlaydi, masalan papilloma virusi DNK testi. Bu usul PZR ga alternativa va klinik amaliyotda qo'llangan. [2, 7]",
+    "Mikroarraylar ming-minglab zondni bir plastinada joylashtirib, ko'p viruslarni bir vaqtda aniqlaydi. Bu viruslarni skrining qilish va genotiplash uchun ishlatilgan. Hozir ular sekvenirlash bilan raqobatlashadi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Qo'llanish sohalari",
+   "content": [
+    "DNK-zondlar virus tashxisi (papilloma, gepatit B, sitomegalovirus, EBV), viruslar genotiplash, genetik kasalliklar, onkologiya, mikrobiologiya, epidemiologik tipirlash va tadqiqotda qo'llanadi. Ular yangi virus topishda ham ishlatilgan. [1, 2]",
+    "Zondlar virus genomini hujayra genomidan ajratish, latent infeksiya va integratsiyani aniqlash uchun muhim. Bu qo'llanish onkogen viruslarni o'rganishda hal qiluvchi bo'lgan. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari va kamchiliklari",
+   "content": [
+    "Afzalliklari: yuqori o'ziga xoslik, kultura talab qilmaslik, hujayra ichida aniqlash, nuklein kislotani bevosita topish. Zond bilan latent va noma'lum viruslarni, o'stirib bo'lmaydigan viruslarni ham aniqlash mumkin. [1, 2]",
+    "Kamchiliklari: sezgirlik polimeraza zanjir reaksiyasiga nisbatan past (kuchaytirishsiz), murakkab va uzoq, radioaktiv zond xavfi, nospesifik bog'lanish. Hozir PZR va sekvenirlash ustun, zondlar esa ularning tarkibiy qismi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Sifat va xavfsizlik",
+   "content": [
+    "Zond sifati ketma-ketlik tekshiruvi, belgilash samaradorligi va saqlash sharoiti bilan nazorat qilinadi. Nazorat namunalari, musbat va manfiy, bo'lishi shart. Kontaminatsiya noto'g'ri musbat natija beradi. [8, 9]",
+    "Radioaktiv izotoplar bilan ishlash maxsus ruxsat va himoya talab qiladi. Boshqa zondlarda ham kimyoviy reagentlar, masalan formamid va etidiy bromid, xavfli. Laboratoriya xavfsizlik qoidalariga amal qiladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "DNK-zond ma'lum ketma-ketlikli belgilangan nuklein kislota bo'lagi bo'lib, nishon DNK yoki RNK bilan komplementar gibridizatsiya orqali bog'lanadi. U Sauzern, Nozern, dot-blot, in situ gibridizatsiya va real vaqtli PZR da ishlatiladi, juda o'ziga xos, lekin sezgirligi kuchaytirishsiz past. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

@@ -35,3 +35,5 @@
 - 084: dezinfeksiya rejimlari (konsentratsiya, ekspozitsiya) milliy hujjatlar bilan solishtirilmagan.
 - 085: oqsim serotiplari, virus o'lchamlari, saqlanish muddatlari umumiy ma'lumot; odamdagi holatlar kam uchraydi — aniq statistika keltirilmagan.
 - 083: preparatlar tasnifi milliy ro'yxatdan o'tish hujjatlariga solishtirilmagan.
+- 090: zardobni 56 °C da 30 daqiqa inaktivatsiya qilish umumiy virusologik amaliyot sifatida yozildi; poliomielit bo'yicha milliy me'yoriy hujjatdagi aniq rejim solishtirilmagan — qo'lda tekshirish tavsiya etiladi.
+- 086–089: usul tavsiflari darslik va umumiy bilimga tayanadi; quturishga qarshi 0,5 IU/ml mezoni WHO umumiy qoidasi bo'yicha, manba sahifasi ochilmagan.
