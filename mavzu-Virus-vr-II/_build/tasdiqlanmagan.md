@@ -6,3 +6,4 @@
 - 49–63: IFT uskunalari, SOP, virusli ichak kasalliklari, HDV genomi, postanalitik xatolar, immunoblot, SHHV, ekspress tashxis; sezgirlik foizlari va texnik parametrlar umumiy manbalarga tayanadi.
 - 64–78: material turlari, HPV, DNK/RNK viruslari, tezkor testlar, shtamm saqlash harorati, virusologiya tarixi (olimlar va yillar umumiy tarix manbalariga tayanadi; mahalliy olimlar nomlari tekshirilmagan).
 - 80–92: faol/passiv profilaktika (dozalar: HBIG 0,06 ml/kg, quturish IG 20 IU/kg), tashish qoidalari, mikroskopiya, boks, sentrifuga, dyuar, dezinfektant zahirasi (aniq kun soni milliy qoidalardan tekshirilishi kerak), birinchi virus kashfiyoti, replikatsiya.
+- 94–112: QKGI bemor tartibi, gepatit C, SPT, titr, UV chiroq resursi (6000–9000 soat — ishlab chiqaruvchiga bog'liq), aptechka tarkibi (milliy ro'yxatdan tekshirilsin), chiqindi (avtoklav 121 °C/30 daq; rang kodlari milliy qoidalarga mos).
