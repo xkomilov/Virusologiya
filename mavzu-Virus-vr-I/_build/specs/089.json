@@ -1,0 +1,136 @@
+{
+ "number": 89,
+ "title": "89. Elektron mikroskopiyaning turlari va xususiyatlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Elektron mikroskopiya yorug'lik o'rniga elektronlar dastasidan foydalanib, obyektlarni nanometr darajasida ko'rishga imkon beruvchi usullar majmuasi. Viruslar o'lchami optik mikroskopning ajrata olish chegarasidan kichik bo'lgani uchun, bu usullar virusologiya va hujayra biologiyasida asosiy hisoblanadi. [1, 2]",
+    "Ushbu mavzuda elektron mikroskopiyaning tamoyili, transmission, skanerlovchi, krio-elektron, tomografiya va skanerlovchi-transmission turlari, ajrata olish, namuna tayyorlash, kontrast, afzallik va cheklovlar, virusologik qo'llanilishi, uskuna, sifat va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fizik tamoyil",
+   "content": [
+    "Elektronlarning de-Broyl to'lqin uzunligi tezlatuvchi kuchlanishga teskari proporsional, shu sababli 100 kV da u yorug'likdan yuz ming marta qisqa. Bu 0,1 nm gacha ajrata olishga imkon beradi (optik mikroskopda taxminan 200 nm). Elektronlar vakuumda harakat qiladi. [1, 3]",
+    "Elektron dastani elektromagnit linzalar fokuslaydi. Namuna bilan o'zaro ta'sir natijasida elektronlar sochiladi, yutiladi yoki ikkilamchi elektronlar chiqariladi. Shu signallar tasvir hosil qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Transmission elektron mikroskop",
+   "content": [
+    "Transmission elektron mikroskop (TEM) ingichka namuna orqali o'tgan elektronlardan tasvir hosil qiladi. Zichligi katta joylar elektronni ko'proq sochadi va qorong'i ko'rinadi. Ajrata olishi 0,1–0,2 nm, viruslarning ichki tuzilishini ko'rsatadi. Namuna 100 nm dan ingichka bo'lishi kerak. [1, 2]",
+    "TEM virusologiyada eng ko'p ishlatiladi: salbiy kontrast bilan virion morfologiyasi, ultratonkli kesmalarda hujayra ichidagi viruslar, immunoelektron mikroskopiyada virus antigenlari aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Skanerlovchi elektron mikroskop",
+   "content": [
+    "Skanerlovchi elektron mikroskop (SEM) elektron dastasi bilan namuna sirtini nuqta-nuqta skanerlaydi va ikkilamchi hamda qaytgan elektronlardan sirt relyefini hosil qiladi. Tasvir uch o'lchamli ko'rinishga ega. Namuna qalinligi cheklanmaydi, lekin sirt elektr o'tkazuvchan (oltin yoki uglerod qoplama) bo'lishi kerak. [1, 3]",
+    "Ajrata olish TEM dan past (1–10 nm). Virusologiyada SEM hujayra yuzasidagi virus zarrachalari, kurtaklanish va hujayra bilan o'zaro ta'sirni o'rganishda ishlatiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Krio-elektron mikroskopiya",
+   "content": [
+    "Krio-elektron mikroskopiya namunani suyuq etanga tez botirib shishasimon muzda (vitrifikatsiya) qotiradi, kristall hosil bo'lmaydi. Namuna tabiiy holatda, fiksatsiya va bo'yoqsiz tekshiriladi. Tasvirlar ko'p zarrachalardan yig'ilib, atom darajasidagi tuzilma hosil qilinadi. [2, 3]",
+    "Bu usul virus kapsidi, spayk oqsili va antitelo bilan kompleks tuzilmalarini aniqlashda inqilob qildi (SARS-CoV-2, gripp, Zika). Uning natijalari vaksina va dori dizaynida ishlatiladi. Usul qimmat va murakkab. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Krio-elektron tomografiya",
+   "content": [
+    "Tomografiyada namuna turli burchaklarda suratga olinib, uch o'lchamli rekonstruksiya hosil qilinadi. Hujayra ichidagi virus yig'ilishi va hujayra bilan o'zaro ta'sirni sharoitiga yaqin holda ko'rsatadi. Usul ingichka namunalar (hujayra qirrasi) yoki kesish (FIB) talab qiladi. [2, 3]",
+    "Subtomogramma o'rtachalash tuzilmaning yuqori ajrata olishini beradi. Usul virus morfogenezini va qobiqli viruslarning membrana qo'shilishini o'rganishda qimmatli. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Skanerlovchi-transmission rejim",
+   "content": [
+    "Skanerlovchi transmission elektron mikroskop (STEM) fokuslangan dastani namuna bo'ylab skanerlaydi va o'tgan elektronlarni qayd qiladi. U element tarkibini (energiya dispersion spektroskopiya) aniqlash va yuqori kontrastli tasvirlar olishga imkon beradi. [2, 3]",
+    "Virusologiyada STEM nanozarrachali markerlar (oltin) va elementar tahlilda ishlatiladi. Bu usullar asosan tadqiqot laboratoriyalarida. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ajrata olish va kuchaytirish",
+   "content": [
+    "Ajrata olish ikki yaqin nuqtani alohida ko'rish qobiliyati: TEM da 0,1–0,2 nm, SEM da 1–10 nm, krio-elektron mikroskopiya 0,2–0,3 nm gacha. Kuchaytirish 50 minglarcha, millionlarcha marta. Virus o'lchami 20–300 nm bo'lgani uchun elektron mikroskopiya zarur. [1, 3]",
+    "Amaliy ajrata olish namuna sifati, kontrast, linza aberratsiyasi va tebranishlarga bog'liq. Elektron dastasining namunaga zarari (radiatsion shikast) ham cheklaydi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "Namuna tayyorlash turi usulga bog'liq: salbiy kontrast (tez, to'rda), fiksatsiya va ultratonkli kesma (glutar aldegid, osmiy, qatronga ko'mish, ultramikrotom), muzlatilgan (vitrifikatsiya), SEM uchun quritish va metall qoplama. Har bir bosqichda artefakt xavfi. [1, 2]",
+    "Namuna sifati natija ishonchliligiga hal qiluvchi ta'sir qiladi. Fiksatsiya virus tuzilmasini saqlashi, lekin yuqumliligini yo'qotishi kerak. Muzlatilgan namuna tabiiy tuzilmani saqlaydi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Kontrast usullari",
+   "content": [
+    "Biologik namunalar yengil atomlardan iborat, elektronni kuchsiz sochadi, shu sababli og'ir metall tuzlari (uranil atsetat, qo'rg'oshin sitrat, fosfovolfram kislota) kontrast uchun ishlatiladi. Salbiy kontrast zarrachani bo'yamasdan atrofini bo'yaydi. [1, 2]",
+    "Krio-elektron mikroskopiyada kontrast namunaning o'zidan va fazaviy plastinkalar yordamida olinadi. Immunooltin belgilar (10–15 nm oltin zarrachalar) antigenlarni aniqlash uchun. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virusologik qo'llanilishi",
+   "content": [
+    "Elektron mikroskopiya viruslarni morfologiyasi bo'yicha guruhlash, yangi viruslarni aniqlash, hujayra ichidagi yig'ilishni o'rganish, virus tozaligini baholash, tashxis (rotavirus, gerpes, poks), vaksina sifat nazorati va tuzilmaviy biologiya uchun ishlatiladi. [1, 2]",
+    "Epidemik vaziyatlarda noma'lum viruslarni tezkor ko'rish imkonini beradi. Krio-EM virus oqsillari tuzilmasini ochib, dori va vaksina yaratishga yordam beradi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari",
+   "content": [
+    "Afzalliklari: yuqori ajrata olish, viruslarni to'g'ridan-to'g'ri ko'rish, taxmin talab qilmaslik, morfologik va tuzilmaviy ma'lumot, hujayra ichi jarayonlarini ko'rsatish, boshqa usullarni tasdiqlash. Krio-EM tabiiy holatdagi tuzilmani beradi. [1, 3]",
+    "Salbiy kontrast juda tez (daqiqalar). SEM sirtning uch o'lchamli ko'rinishini beradi. Elektron mikroskopiya noyob ma'lumot manbai. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Cheklovlari",
+   "content": [
+    "Cheklovlari: qimmat uskuna, maxsus xona (tebranishsiz, barqaror), vakuum, ixtisoslashgan xodim, namuna tayyorlash murakkabligi, artefaktlar, namuna kichik qismini ko'rish, sezgirlik past (kamida 10^5–10^6 zarracha/ml), tirikligini bilib bo'lmasligi. [1, 5]",
+    "Natija sub'ektiv talqinga bog'liq. Shu sababli tashxisda PZR bilan to'ldiriladi. Krio-EM ma'lumotlarni qayta ishlash katta hisoblash resurslarini talab qiladi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Uskuna",
+   "content": [
+    "Elektron mikroskop elektron manbai (volfram, LaB6 yoki maydon emissiyasi), tezlatuvchi kuchlanish (80–300 kV), elektromagnit linzalar, vakuum tizimi, namuna ushlagich va detektor (kamera) dan iborat. Zamonaviy to'g'ridan-to'g'ri elektron detektorlar krio-EM ni yaxshiladi. [2, 3]",
+    "Uskunaga tebranishdan himoya, haroratni va namlikni nazorat, sovutish suvi va maxsus bino kerak. Muntazam texnik xizmat va kalibrovka o'tkaziladi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Kalibrovka ma'lum o'lchamdagi standartlar (lateks sharlar, kristallar) yordamida o'tkaziladi. Namuna sifati, kontrast, fokus va astigmatizm nazorat qilinadi. Natijalar rasmlar bilan hujjatlashtiriladi va mutaxassislar tomonidan tasdiqlanadi. [5, 7]",
+    "Artefaktlar (tuz kristallari, oqsil agregatlari) tajribali xodim tomonidan farqlanadi. Ichki nazorat musbat namunalar. Elektron mikroskopiya xizmati sifat tizimi doirasida ishlaydi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Yuqumli namunalar tayyorlashdan oldin inaktivlanadi (glutar aldegid, formalin, ultrabinafsha) yoki mos xavfsizlik darajasida ishlanadi. Xavfli viruslar (Ebola, chechak) bilan ishlash yuqori darajada yoki inaktivatsiya tasdiqlangandan keyin. Inaktivatsiya samaradorligi tekshiriladi. [8, 9]",
+    "Kimyoviy xavf: osmiy tetroksid, uranil atsetat (zaharli va radioaktiv), qatronlar (allergen), suyuq etan va azot (sovuq). Ular tutatuvchi shkafda va himoya vositalarida, chiqindi alohida yig'ilib ishlanadi. [8, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Elektron mikroskopiya turlari (TEM, SEM, krio-EM, tomografiya, STEM) viruslarni nanometr darajasida ko'rsatadi; TEM ichki tuzilma va morfologiyani, SEM sirt relyefini, krio-EM atom darajasidagi tuzilmani beradi. Usullar qimmat va murakkab bo'lsa-da, ular virus morfologiyasi, tuzilmaviy biologiya va tashxisda noyob ma'lumot beradi, namuna inaktivlanishi va xavfsizlik talablari bilan. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

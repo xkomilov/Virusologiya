@@ -1,0 +1,128 @@
+{
+ "number": 99,
+ "title": "99. Test to'plamlari sifatining asosiy tamoyillari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Diagnostik test to'plamlari laboratoriyada kasalliklarni aniqlash uchun ishlatiladigan reagentlar, nazorat materiallari va ko'rsatmalar majmuasi. Ularning sifati natijaning ishonchliligini, bemor xavfsizligini va epidemik nazorat samaradorligini belgilaydi. Sifat ishlab chiqarish, validatsiya, saqlash va qo'llash bosqichlarida ta'minlanadi. [1, 2]",
+    "Ushbu mavzuda sifatning asosiy tamoyillari: o'ziga xoslik, sezgirlik, takrorlanuvchanlik, barqarorlik, ishlab chiqarish, validatsiya, ro'yxatdan o'tkazish, partiyalar nazorati, saqlash, laboratoriyada tekshirish, farmakonazorat va hujjatlashtirish ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Test to'plami tarkibi",
+   "content": [
+    "Test to'plami odatda reagentlar (antitelolar, antigenlar, primerlar, probalar, fermentlar, buferlar), nazorat va kalibrovka materiallari, qattiq faza (planshet, tasma), ko'rsatma va qadoqdan iborat. Har bir komponent tegishli sifat talabiga javob beradi. [1, 3]",
+    "To'plam ishlatish maqsadi (skrining, tashxis, tasdiqlash, monitoring), namuna turi va usulga mos bo'ladi. Ko'rsatmada usul, kutilayotgan natija, cheklovlar va xavfsizlik aytib o'tiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Analitik sezgirlik va o'ziga xoslik",
+   "content": [
+    "Analitik sezgirlik aniqlash chegarasi (masalan, PZR da nusxa/ml) bilan, analitik o'ziga xoslik o'zaro reaksiya bermaslik va xalaqit beruvchi moddalardan ta'sirlanmaslik bilan baholanadi. Past aniqlash chegarasi erta tashxisga imkon beradi. [1, 4]",
+    "Xalaqit beruvchi omillar: gemoliz, lipemiya, bilirubin, geterofil antitelolar, dorilar, boshqa viruslar bilan o'zaro reaksiya. Test to'plamlari ularga chidamli bo'lishi kerak. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Diagnostik sezgirlik va o'ziga xoslik",
+   "content": [
+    "Diagnostik sezgirlik kasal odamlarni to'g'ri aniqlash ulushi, diagnostik o'ziga xoslik sog'lom odamlarni to'g'ri aniqlash ulushi. Ular klinik namunalarda tasdiqlangan usulga solishtirib baholanadi. Skrining testlari uchun sezgirlik, tasdiqlash uchun o'ziga xoslik muhim. [1, 4]",
+    "Musbat va manfiy bashoratli qiymatlar kasallik tarqalishiga bog'liq. Kam tarqalgan kasallikda yuqori o'ziga xoslik ham noto'g'ri musbat natijalar beradi. Natijalar tasdiqlash algoritmi bilan to'ldiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Takrorlanuvchanlik va aniqlik",
+   "content": [
+    "Takrorlanuvchanlik (bir seriya ichida) va qayta ishlab chiqarilish (turli seriya, kun, xodim, asbob) variatsiya koeffitsienti bilan baholanadi. Past variatsiya ishonchli natija belgisi. Partiyalararo farq ham kichik bo'lishi kerak. [2, 4]",
+    "Miqdoriy testlarda to'g'rilik (haqiqiy qiymatga yaqinlik), chiziqlilik va o'lchash diapazoni baholanadi. Noaniqlik hisoblanadi. Natijalar standart (xalqaro birliklar, masalan IU/ml) bilan bog'lanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Barqarorlik va yaroqlilik muddati",
+   "content": [
+    "Reagent barqarorligi saqlash sharoitida (harorat, yorug'lik) va ishlatish vaqtida (ochilgandan keyin) tekshiriladi. Yaroqlilik muddati tezlashtirilgan va real vaqt sinovlari bilan belgilanadi. Muddat o'tgan to'plam ishlatilmaydi. [2, 3]",
+    "Yetkazib berish va saqlashda sovuq zanjirga rioya qilinadi. Muzlatib qotirish yoki qizdirish sifatni buzishi mumkin. Datchik yozuvlari harorat nazoratini tasdiqlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish sifati",
+   "content": [
+    "Ishlab chiqarish sifat tizimi (ISO 13485 kabi) talablariga mos: toza xonalar, xomashyo nazorati, jarayon nazorati, partiyalar izlanuvchanligi, hujjatlar, xodimlar malakasi. Har bir partiya chiqishdan oldin sifat nazoratidan o'tadi. [2, 3]",
+    "Standart ishlash tartiblari bajarilishi, o'zgarishlar nazorati, nomuvofiqliklarni boshqarish ta'minlanadi. Ishlab chiqaruvchi texnik hujjatlar va xavfsizlik ma'lumotlarini taqdim etadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Validatsiya va klinik baholash",
+   "content": [
+    "Yangi test to'plami analitik va klinik validatsiyadan o'tadi: yetarli sonli musbat va manfiy namunalar, turli genotiplar va populyatsiyalar, tasdiqlangan referens usul bilan solishtirish. Natijalar sezgirlik, o'ziga xoslik va ishonch oralig'i bilan beriladi. [1, 2]",
+    "Yangi tarqalayotgan viruslar uchun tezkor validatsiya zarur, lekin sifat talablari pasaytirilmaydi. Referens panellar (xalqaro standartlar, JSST) baholash uchun qo'llanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Ro'yxatdan o'tkazish",
+   "content": [
+    "Tibbiy diagnostik to'plamlar milliy organ tomonidan ro'yxatdan o'tadi (sertifikatlanadi) va xavfsizlik hamda samaradorlik talablariga mos bo'lishi kerak. Ro'yxatga olingan to'plamlar belgi (masalan, CE yoki milliy) bilan belgilanadi. Xalqaro tashkilotlar oldindan malakalash dasturlari ham bor. [3, 6]",
+    "Ro'yxatdan o'tmagan to'plamlar faqat tadqiqot uchun ishlatiladi. Laboratoriya to'plam hujjatlarini tekshiradi va saqlaydi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Partiyalar nazorati",
+   "content": [
+    "Laboratoriya yangi partiya kelganda uni ishlatishdan oldin tekshiradi: ko'rinish, butunlik, muddat, sertifikat, nazorat namunalari bilan (musbat, manfiy, chegara) sinov va oldingi partiya bilan taqqoslash. Muvofiq bo'lsa, ishga qo'yiladi. [1, 2]",
+    "Partiya raqamlari yozib boriladi, nazorat diagrammalari yangilanadi. Partiya o'zgarganda siljish aniqlanishi mumkin. Nomuvofiq partiya ishlatilmaydi va ishlab chiqaruvchiga xabar qilinadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Saqlash va ishlatish",
+   "content": [
+    "Test to'plamlari ko'rsatma bo'yicha saqlanadi, saqlash joyi harorati nazorat qilinadi (sovutgich, muzlatgich), reagentlar ishlatishdan oldin xona haroratiga keltiriladi. Aralashtirish, pipetkalash, inkubatsiya vaqti va harorati qat'iy saqlanadi. [1, 2]",
+    "Boshqa partiyalar komponentlarini aralashtirish yoki ko'rsatmadan chetga chiqish natijani buzadi. Reagentlar kontaminatsiyasidan saqlanadi. Xodimlar test bilan ishlashga o'qitiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Ichki nazorat va kalibrovka",
+   "content": [
+    "Har bir seriyada nazorat (musbat, manfiy, chegara) ishlatiladi, kalibratorlar kerak bo'lsa yangilanadi. Nazorat natijalari diagrammada kuzatiladi. Chetga chiqish natijalarni berishni to'xtatadi. Test to'plami ichki nazoratlari ham baholanadi. [2, 3]",
+    "Tashqi sifat baholash dasturlarida qatnashish to'plam ishlashini boshqa laboratoriyalar bilan solishtiradi. Qoniqarsiz natija sababi tahlil qilinadi, ehtimol partiya yoki to'plam nuqsoni. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Farmakonazorat va shikoyatlar",
+   "content": [
+    "Test to'plamlari ishlatilganda kutilmagan natijalar, noto'g'ri musbat yoki manfiy ko'payishi ishlab chiqaruvchi va nazorat organiga xabar qilinadi. Shikoyatlar tekshiriladi, partiya chaqirib olinishi mumkin. Laboratoriya voqea yozuvlarini saqlaydi. [2, 6]",
+    "Xavfsizlik ogohlantirishlariga munosabat bildiriladi. Axborot ishlab chiqaruvchilar bilan almashiladi. Bu bemor xavfsizligini oshiradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Sifat bo'yicha hujjatlar: sertifikatlar, ko'rsatmalar, xavfsizlik varaqalari, partiya yozuvlari, nazorat natijalari, validatsiya hisobotlari, shikoyatlar. Hujjatlar tekshiruv va akkreditatsiya uchun saqlanadi. Elektron tizimda ham yuritilishi mumkin. [2, 3]",
+    "Test to'plami ro'yxati va qo'llanilgan versiyalar nazorat qilinadi. O'zgarishlar (yangi versiya) baholanadi. Natija hisobotida usul va to'plam ma'lumoti saqlanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Test to'plami nazorat materiallari (inson zardobi, inaktivlangan virus) yuqumli bo'lishi mumkin, shu sababli ehtiyot choralari qo'llanadi. Reagentlar xavfsizlik varaqasida ko'rsatilgan tartibda ishlanadi (natriy azid, kislotalar). [7, 8]",
+    "Ishlatilgan to'plamlar va chiqindi dezinfeksiya qilinadi yoki avtoklavlanadi. Xodimlar himoya vositalarini kiyadi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Test to'plamlari sifatining asosiy tamoyillari: yuqori analitik va diagnostik sezgirlik va o'ziga xoslik, takrorlanuvchanlik, barqarorlik, sifatli ishlab chiqarish, validatsiya, ro'yxatdan o'tish, partiyalarni kirish nazorati, to'g'ri saqlash va ichki nazorat bilan ta'minlanadi. Farmakonazorat va hujjatlashtirish tizimni to'ldiradi va tashxis natijalariga ishonchni kafolatlaydi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "U.S. Food and Drug Administration. FDA approves first gene therapies to treat patients with sickle cell disease. https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease, 2023.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "number": 88,
+ "title": "88. Gen mutatsiyalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gen mutatsiyalari genetik materialning (DNK yoki RNK) nukleotid ketma-ketligidagi doimiy o'zgarishlari. Ular tabiiy jarayon bo'lib, evolyutsiya, kasalliklar va virus o'zgaruvchanligining asosi. Virusologiyada mutatsiyalar antigen o'zgarish, dori chidamliligi, virulentlik va yangi variantlar paydo bo'lishini belgilaydi. [1, 2]",
+    "Ushbu mavzuda mutatsiya tushunchasi, turlari (nuqtaviy, kiritish, olib tashlash, ramkali siljish), sabablari, tuzatish mexanizmlari, ahamiyati, viruslarda mutatsiya tezligi, rekombinatsiya va reassortatsiya, dori chidamliligi, aniqlash usullari va qo'llanilishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mutatsiya tushunchasi",
+   "content": [
+    "Mutatsiya genom ketma-ketligidagi o'zgarish: bitta nukleotid almashinuvi, qo'shilishi yoki yo'qolishi, yoki katta qismining o'zgarishi. Ular tasodifiy, xo'jayinga yoki virusga zararli, neytral yoki foydali bo'lishi mumkin. Foydali mutatsiyalar tanlov orqali saqlanadi. [1, 2]",
+    "Mutatsiya genotipni, ba'zan fenotipni o'zgartiradi. Genotip DNK ketma-ketligi, fenotip esa namoyon bo'lgan belgi. Ko'p mutatsiyalar jim bo'lib, oqsil tarkibini o'zgartirmaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Nuqtaviy mutatsiyalar",
+   "content": [
+    "Nuqtaviy mutatsiyada bitta nukleotid almashadi. Jim mutatsiya aminokislotani o'zgartirmaydi (kodon sinonimi), missens mutatsiya aminokislotani o'zgartiradi, nonsens mutatsiya to'xtash kodonini hosil qilib oqsilni qisqartiradi. Tranzitsiya (purin-purin) tranzversiyadan ko'p. [1, 2]",
+    "Nuqtaviy mutatsiyalar virus antigenlari (gripp HA, SARS-CoV-2 spayk) va dori chidamliligida (OIV, gepatit B) muhim. Bitta aminokislota o'zgarishi antitelo bog'lanishini yoki dori ta'sirini o'zgartirishi mumkin. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Kiritish va olib tashlash",
+   "content": [
+    "Insersiya (kiritish) va delesiya (olib tashlash) nukleotidlar sonini o'zgartiradi. Agar son 3 ga karrali bo'lmasa, o'qish ramkasi siljiydi (ramkali siljish), oqsil butunlay o'zgaradi yoki to'xtaydi. Karrali bo'lsa, aminokislotalar qo'shiladi yoki yo'qoladi. [1, 2]",
+    "Delesiyalar SARS-CoV-2 va OIV da antigen xususiyatni o'zgartirishi mumkin. Katta delesiyalar susaytirilgan vaksina shtammlarida kuzatiladi (vaksina virusi). Insersiyalar furin kesish joyi kabi muhim joylarni hosil qilishi mumkin. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Mutatsiya sabablari",
+   "content": [
+    "Spontan mutatsiyalar replikatsiya xatolaridan (polimeraza noto'g'ri nukleotid qo'shishi) va tautomer o'zgarishlardan. Induksiyalangan mutatsiyalar mutagenlardan: ultrabinafsha nur, ionlashtiruvchi nurlanish, kimyoviy moddalar (nitrit, analoglar, alkillovchi moddalar). Virus ko'payishida xato asosiy manba. [1, 2]",
+    "Nukleozid analoglari (ribavirin) mutatsiyalarni «letal mutagenez» uchun ishlatadi: virus genomida xatolar to'planib, yuqumsiz zarrachalar hosil bo'ladi. Molnupiravir ham shu mexanizm. [6, 8]"
+   ]
+  },
+  {
+   "heading": "Tuzatish mexanizmlari",
+   "content": [
+    "Hujayra DNK ni tuzatadi: polimeraza korreksiyasi (3'-5' ekzonukleaza), nomuvofiqlikni tuzatish, bazani kesib olib tashlash, nukleotid kesib tashlash. DNK viruslari ko'pincha hujayra fermentlaridan foydalanadi, shuning uchun ularning mutatsiya tezligi past. [1, 2]",
+    "RNK viruslari odatda korreksiyalovchi ekzonukleazaga ega emas, shu sababli mutatsiya tezligi 10 000 barobar yuqori. Koronaviruslar nsp14 ekzonukleazaga ega, shu sababli ularning tezligi boshqa RNK viruslaridan pastroq. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Viruslarda mutatsiya tezligi",
+   "content": [
+    "RNK viruslarida mutatsiya tezligi bir nukleotid va bir replikatsiyaga 10^-3–10^-5, DNK viruslarida 10^-8–10^-11. Yuqori tezlik va ko'p avlod virus populyatsiyasini «kvazituri» (variantlar to'plami) qiladi. Bu tanlov uchun xomashyo. [2, 9]",
+    "Mutatsiya tezligi virusni «xato chegarasi» yaqinida ushlaydi: haddan tashqari ko'p mutatsiya yuqumsizlikka olib keladi. Bu antiviral strategiyaning asosi (letal mutagenez). [2, 8]"
+   ]
+  },
+  {
+   "heading": "Antigen dreyf va shift",
+   "content": [
+    "Antigen dreyf gripp virusida HA va NA genlaridagi mayda mutatsiyalarning to'planishi tufayli antigenning asta o'zgarishi, shu sababli har yili vaksina yangilanadi. Antigen shift segmentlar almashinuvi (reassortatsiya) tufayli keskin o'zgarish, pandemiya sababchisi. [4, 10]",
+    "Reassortatsiya segmentlangan genomli viruslarda (gripp, rotavirus, bunyaviruslar) bir hujayrada ikki xil virus bo'lganda segmentlar aralashishi. Rekombinatsiya esa bir zanjirdan boshqasiga o'tish (koronavirus, pikornavirus, OIV). [2, 4]"
+   ]
+  },
+  {
+   "heading": "Dori chidamliligi",
+   "content": [
+    "Antiviral dorilarga chidamlilik mutatsiyalar tufayli rivojlanadi: OIV (teskari transkriptaza, proteaza, integraza), gepatit B (YMDD), gripp (oseltamivirga H275Y), gerpesviruslar (timidinkinaza), gepatit C (NS5A). Dori bosimi chidamli variantlarni tanlaydi. [5, 8]",
+    "Chidamlilik oldini olish: kombinatsiyalangan davo, dozalarni to'g'ri qabul qilish, monitoring. Genotip va fenotip testlari (sekvenirlash) mos dorilarni tanlashga yordam beradi. [8, 11]"
+   ]
+  },
+  {
+   "heading": "Vaksina va immun qochish",
+   "content": [
+    "Mutatsiyalar virusning immunitetdan qochishiga sabab bo'ladi: SARS-CoV-2 variantlari (spayk mutatsiyalari), gripp antigen dreyfi, OIV env o'zgaruvchanligi. Bu vaksina samaradorligini kamaytiradi va yangilanishni talab qiladi. [4, 6]",
+    "Vaksina yaratishda saqlangan epitoplar (kam mutatsiyaga uchraydigan) va universal vaksinalar maqsad qilinadi. Kuzatuv variantlarni erta aniqlaydi. [7, 12]"
+   ]
+  },
+  {
+   "heading": "Virulentlik va tropizm",
+   "content": [
+    "Mutatsiyalar virulentlikni, xo'jayin diapazonini va tropizmni o'zgartirishi mumkin: qush grippi virusining odam retseptoriga bog'lanishi, SARS-CoV-2 ning yuqori yuqumliligi. Susaytirilgan vaksina shtammlari ham mutatsiyalar tufayli (Sabin) yoki ularni orqaga qaytarish bilan virulentlikni tiklashi mumkin. [4, 7]",
+    "Virulentlik mutatsiyalarni kuzatish yangi xavflarni baholashga yordam beradi. Zoonoz viruslarda xo'jayin o'zgarishi odamga o'tishning muhim bosqichi. [9, 13]"
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Mutatsiyalarni aniqlash: Sanger va keyingi avlod sekvenirlash, PZR asosida (allelga xos PZR, erish egri chizig'i), qirqish fragmentlarining uzunligi polimorfizmi, gibridizatsiya usullari. Sekvenirlash virus genomlari va variantlarni kuzatishda asosiy. [11, 12]",
+    "Ma'lumotlar bioinformatik tahlil qilinib, filogenetik daraxtlar tuziladi. Xalqaro ma'lumotlar bazalari (GISAID, GenBank) variantlar kuzatuvini ta'minlaydi. Aniqlash sifati va ma'lumotlar yaxlitligi nazorat qilinadi. [12, 14]"
+   ]
+  },
+  {
+   "heading": "Molekulyar epidemiologiya",
+   "content": [
+    "Mutatsiyalar tarqalish zanjirlarini kuzatish, epidemik chiqishlar manbalarini aniqlash va yangi variantlarni baholash uchun «molekulyar soat» sifatida ishlatiladi. Genomik kuzatuv jamoat salomatligi qarorlarini asoslaydi. [9, 12]",
+    "Filogenetik tahlil virus kelib chiqishi va tarqalishini ko'rsatadi. Bu COVID-19, Ebola, Zika epidemiyalari davomida samarali bo'lgan. [6, 12]"
+   ]
+  },
+  {
+   "heading": "Mutatsiyalarni o'rganish va qo'llash",
+   "content": [
+    "Mutatsion tahlil gen funksiyasini o'rganishda (nokaut, nuqtaviy mutatsiya), vaksina shtammlarini yaratishda (susaytirilgan viruslar), antiviral nishonlarni aniqlashda ishlatiladi. Teskari genetika virusga o'zgartirishlarni kiritib, ta'sirini baholashga imkon beradi. [2, 7]",
+    "Gen muhandisligi vositalari (CRISPR) mutatsiyalarni aniq kiritadi. Bu usullar xavfsizlik va etik qoidalar bilan cheklangan, ayniqsa funksiyani kuchaytiruvchi tadqiqotlar. [14, 15]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Mutant va rekombinant viruslar bilan ishlash xavf baholashini talab qiladi: o'zgargan virus xususiyatlari noma'lum bo'lishi mumkin. Tadqiqot ruxsat va nazorat ostida, mos xavfsizlik darajasida o'tkaziladi. Funksiyani kuchaytirish tadqiqotlari qat'iy nazoratga ega. [15, 16]",
+    "Namunalar sekvenirlanayotganda ham biologik xavfsizlik saqlanadi. Ma'lumotlar maxfiyligi va mas'uliyatli almashinuvi ta'minlanadi. [15, 17]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gen mutatsiyalari genetik ketma-ketlikdagi nuqtaviy o'zgarishlar, kiritish, olib tashlash va ramkali siljishlardan iborat bo'lib, replikatsiya xatolari yoki mutagenlardan kelib chiqadi. Viruslarda, ayniqsa RNK viruslarida, yuqori tezlik antigen o'zgaruvchanlik, dori chidamliligi va yangi variantlarga olib keladi; ularni aniqlash sekvenirlash bilan amalga oshiriladi va epidemik nazorat uchun muhim. [1, 2, 12]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

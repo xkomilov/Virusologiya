@@ -1,0 +1,145 @@
+{
+ "number": 120,
+ "title": "120. Viruslar rekombinatsiyasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar rekombinatsiyasi turli virus genomlari yoki bir virusning ikki xil genomi orasida nuklein kislota bo'laklarining almashinuvi natijasida yangi genetik kombinatsiyalar hosil bo'lishi. U mutatsiya bilan birga virus evolyutsiyasi, antigen o'zgaruvchanligi va yangi variantlar paydo bo'lishining asosiy mexanizmi. [1, 2]",
+    "Ushbu mavzuda rekombinatsiya turlari, DNK va RNK viruslaridagi mexanizmlari, reassortatsiya, nusxa tanlash, rekombinant viruslar misollari, evolyutsion ahamiyati, vaksina xavfsizligiga ta'siri, aniqlash usullari va amaliy qo'llanilishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tavsif",
+   "content": [
+    "Rekombinatsiya ikkita genom bir hujayrada bo'lganda sodir bo'ladi (aralash infeksiya). Virus avlodi ikkala ota-virus genlarini birlashtiradi. Natija yangi xossalar: antigen o'zgarishi, dori chidamliligi, xo'jayin diapazoni va virulentlik o'zgarishi. [1, 2]",
+    "Rekombinatsiya mutatsiyadan farqli, katta genetik o'zgarishni bir bosqichda hosil qiladi. Foydali xususiyatlar tez birlashtiriladi, zararli mutatsiyalar esa yo'qotiladi. Bu virusning moslashuvchanligini oshiradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Rekombinatsiya turlari",
+   "content": [
+    "Virus rekombinatsiyasining uch asosiy turi: haqiqiy (gomolog va gomolog bo'lmagan) rekombinatsiya (kovalent bog'langan nuklein kislota bo'laklarining almashinuvi), reassortatsiya (segmentlangan genomlarda segmentlar almashinuvi), fenotipik aralashuv (genotip o'zgarmaydi). [1, 2]",
+    "Gomolog rekombinatsiya o'xshash ketma-ketliklar orasida sodir bo'ladi. Gomolog bo'lmagan rekombinatsiya turli ketma-ketliklarni birlashtiradi va kamroq. Rekombinatsiya DNK va RNK viruslarida kuzatiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "DNK viruslarida",
+   "content": [
+    "DNK viruslarida rekombinatsiya hujayra yoki virus fermentlari yordamida amalga oshadi: gerpesviruslar, adenoviruslar, poksviruslar va papilloma viruslarida kuzatiladi. Gerpes simpleks virusida genom izomerlari (L va S segmentlar inversiyasi) rekombinatsiya natijasida paydo bo'ladi. [1, 5]",
+    "Poksviruslarda yuqori rekombinatsiya chastotasi kuzatiladi, bu rekombinant vaksina (vaksinia vektor) yaratishda ishlatiladi. Adenoviruslarning rekombinatsiyasi yangi turlar paydo bo'lishiga olib kelgan. [2, 6]"
+   ]
+  },
+  {
+   "heading": "RNK viruslarida: nusxa tanlash",
+   "content": [
+    "RNK viruslarida rekombinatsiya asosan nusxa tanlash (copy-choice) mexanizmi bilan: RNK polimeraza matritsa RNK dan sintez paytida boshqa matritsaga sakraydi va sintezni davom ettiradi. Natijada gibrid genom hosil bo'ladi. Ikki virus bir hujayrada bo'lishi kerak. [1, 2]",
+    "Bu mexanizm pikornaviruslarda (poliovirus), koronaviruslarda va retroviruslarda (teskari transkriptaza matritsa sakrashi) keng kuzatiladi. Rekombinatsiya chastotasi genom tuzilishi va polimeraza xususiyatiga bog'liq. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Reassortatsiya",
+   "content": [
+    "Reassortatsiya segmentlangan genomli viruslarda (gripp, rotavirus, bunyaviruslar, arenaviruslar) sodir bo'ladi: ikki virus bir hujayrani zararlaganda segmentlar aralashib qadoqlanadi. Natijada yangi kombinatsiyalar hosil bo'ladi. Gripp 8 segmentli, shu sababli 256 kombinatsiya mumkin. [5, 9]",
+    "Gripp virusining antigen shifti reassortatsiya natijasi: qush, cho'chqa va odam gripp segmentlarining aralashuvi pandemik shtammlar (1957, 1968, 2009) hosil qilgan. Cho'chqa «aralashtirish idishi» deb ataladi. [3, 9]"
+   ]
+  },
+  {
+   "heading": "Rekombinatsiya tasnifi: gomolog",
+   "content": [
+    "Gomolog rekombinatsiya bir xil ketma-ketliklar orasida aniq kesishish nuqtasida sodir bo'ladi, genom uzunligi va tuzilishi saqlanadi. Bu koronaviruslar, pikornaviruslar, OIV va boshqa viruslarda uchraydi. U genetik xilma-xillikni oshiradi va viruslar evolyutsiyasida muhim. [1, 2]",
+    "Rekombinant shakllar filogenetik tahlilda ajratiladi: genomning turli qismlari turli daraxt shoxlariga tegishli. Rekombinatsiya nuqtalari bioinformatik usullar bilan aniqlanadi. [4, 10]"
+   ]
+  },
+  {
+   "heading": "Gomolog bo'lmagan rekombinatsiya",
+   "content": [
+    "Gomolog bo'lmagan rekombinatsiya ketma-ketlik o'xshashligi bo'lmagan genom qismlarini birlashtiradi. Bunday hodisalar viruslarga yangi genlar (hujayra yoki boshqa virus genlari) olishga imkon beradi. Defektiv interferensiyalovchi zarrachalar shu yo'l bilan paydo bo'ladi. [1, 2]",
+    "Retroviruslar hujayra onkogenlarini rekombinatsiya orqali o'z genomiga qo'shib, o'tkir transformatsiyalovchi viruslar hosil qiladi. Bu virus onkogenezini tushuntirishda muhim. [2, 11]"
+   ]
+  },
+  {
+   "heading": "OIV rekombinatsiyasi",
+   "content": [
+    "OIV da rekombinatsiya juda keng tarqalgan: virion ikkita RNK nusxasini saqlaydi, teskari transkriptaza ular orasida sakraydi. Bir bemorning ikki xil subtip bilan zararlanishi (superinfeksiya) rekombinant shakllarni (CRF, URF) hosil qiladi. [2, 8]",
+    "Rekombinant shakllar global tarqalgan (CRF01_AE, CRF02_AG). Rekombinatsiya dori chidamliligi mutatsiyalarini birlashtiradi, immun javobdan qochishni tezlashtiradi, vaksina yaratishni qiyinlashtiradi. Filogenetik tahlil subtiplarni va rekombinantlarni ajratadi. [8, 12]"
+   ]
+  },
+  {
+   "heading": "Koronavirus rekombinatsiyasi",
+   "content": [
+    "Koronaviruslar yuqori rekombinatsiya chastotasiga ega, chunki ularning katta RNK genomi va polimerazasi shablon almashinuviga moyil. Ko'rshapalaklar va boshqa hayvonlarda aralash infeksiya yangi virus paydo bo'lishiga olib keladi. [5, 7]",
+    "SARS-CoV-2 ning ayrim variantlari (rekombinant XBB) ikki omikron variantining rekombinatsiyasi natijasida paydo bo'lgan. Rekombinant variantlar kuzatuv va sekvenirlash bilan aniqlanadi. [7, 10]"
+   ]
+  },
+  {
+   "heading": "Poliovirus rekombinatsiyasi",
+   "content": [
+    "Poliovirus tirik vaksina shtammlari (Sabin) rekombinatsiya (boshqa enteroviruslar bilan) va mutatsiya orqali virulentlikni tiklab, aylanuvchi vaksina kelib chiqishli poliovirusga (cVDPV) aylanishi mumkin. Bu poliomielit eradikatsiyasi uchun muammo. [3, 13]",
+    "Bunday holatlarni oldini olish uchun emlash qamrovi yuqori ushlab turiladi, yangi barqaror og'iz vaksina (nOPV2) ishlab chiqildi. Kuzatuv va viruslarni ajratish bu hodisalarni aniqlaydi. [10, 13]"
+   ]
+  },
+  {
+   "heading": "Evolyutsion ahamiyati",
+   "content": [
+    "Rekombinatsiya virus evolyutsiyasining muhim harakatlantiruvchi kuchi: yangi genetik kombinatsiyalar, moslashish, turlararo sakrash. U zararli mutatsiyalarni «tozalaydi» va foydali mutatsiyalarni birlashtiradi. Viruslar kelib chiqishi va xilma-xilligida ahamiyatli. [2, 3]",
+    "Rekombinatsiya yangi viruslarning paydo bo'lishiga olib keladi (koronaviruslar, gripp, noroviruslar). Epidemik tayyorgarlikda rekombinant variantlar xavfi baholanadi. [10, 14]"
+   ]
+  },
+  {
+   "heading": "Vaksina xavfsizligiga ta'siri",
+   "content": [
+    "Tirik vaksina viruslari yovvoyi viruslar bilan rekombinatsiya qilishi mumkin (poliovirus, sariq isitma kam). Bu xavfni baholash vaksina dizaynida inobatga olinadi: genom barqarorlashtiriladi, rekombinatsiya imkoniyati kamaytiriladi. [3, 13]",
+    "Gripp vaksina shtammlari reassortant usulida tayyorlanadi: yangi HA va NA genlarini «ishchi» virusga o'tkazish. Bu vaksina ishlab chiqarishni tezlashtiradi. Teskari genetika yordamida ham reassortantlar olinadi. [9, 13]"
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Rekombinatsiya genom sekvenirlash va bioinformatika (RDP, SimPlot, filogenetik tahlil) bilan aniqlanadi. Turli genom sohalarining filogenetik daraxtlarda mos kelmasligi rekombinatsiya belgisi. Reassortatsiya segmentlar bo'yicha tahlil qilinadi. [4, 10]",
+    "Laboratoriyada rekombinantlarni ajratish uchun aralash infeksiya, blyashka tozalash va genotiplash qo'llanadi. Molekulyar epidemiologiya rekombinantlarning tarqalishini kuzatadi. [10, 15]"
+   ]
+  },
+  {
+   "heading": "Amaliy qo'llanishi",
+   "content": [
+    "Rekombinatsiya texnologiyalari virus vektorlar (adenovirus, vaksinia, lentivirus), rekombinant vaksinalar va onkolitik viruslar yaratishda ishlatiladi. Teskari genetika virus genomini sun'iy o'zgartirib, yangi shtammlar olishga imkon beradi. [6, 13]",
+    "Genom tahrirlash va sintetik biologiya rekombinatsiya tamoyillariga asoslangan. Bunday ishlar xavfsizlik va etika qoidalariga muvofiq, ruxsat asosida bajariladi. [16, 17]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Rekombinant viruslar bilan ishlash xavf baholashni talab qiladi: yangi kombinatsiya virulentlikni oshirishi mumkin. Aralash infeksiya bilan tajribalar maxsus ruxsat va tegishli xavfsizlik darajasida. Dual-use xavfi nazorat qilinadi. [16, 18]",
+    "Klinik laboratoriyalarda aralash infeksiya holatlari ehtiyot bilan ko'riladi. Ma'lumotlarni sekvenirlash va ulashishda etik qoidalar saqlanadi. [10, 19]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslar rekombinatsiyasi turli genomlar orasida nuklein kislota bo'laklarining almashinuvi bo'lib, haqiqiy rekombinatsiya (nusxa tanlash), reassortatsiya va gomolog bo'lmagan turlarga ega. U gripp pandemiyalari, OIV va koronavirus variantlari paydo bo'lishida, vaksina xavfsizligi va virus vektorlar yaratishda muhim. [1, 2, 10]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}

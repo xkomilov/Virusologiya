@@ -1,0 +1,397 @@
+@127 Translyatsiya nima?
+## Kirish
+Translyatsiya mRNK dagi genetik ma'lumot asosida ribosomalarda oqsil sintezlanishi jarayoni. U genetik axborot oqimining ikkinchi bosqichi bo'lib, nukleotid ketma-ketligini aminokislotalar ketma-ketligiga aylantiradi. Viruslar translyatsiya uchun xo'jayin hujayrasi ribosomalaridan foydalanadi. {Z, M}
+Ushbu mavzuda translyatsiya tushunchasi, genetik kod, mRNK, tRNK, ribosoma, bosqichlar (boshlanish, cho'zilish, tugash), prokariot va eukariotlardagi farq, oqsilni o'zgartirish, viruslarda translyatsiya, ingibitorlar, laborator qo'llanilishi va xavfsizlik ketma-ket ko'rib chiqiladi. {Z, M}
+## Tushuncha va ahamiyati
+Translyatsiya (lotincha «ko'chirish») mRNK dagi nukleotid ketma-ketligini oqsildagi aminokislota ketma-ketligiga o'tkazadi. Har bir oqsil hujayra va virus xossalarini belgilaydi, shu sababli translyatsiya hayot jarayonining markaziy bosqichi. {Z, SCH}
+Jarayon energiya talab qiladi (ATF va GTF). Hujayrada oqsil sintezi eng ko'p resurs sarflaydigan jarayonlardan. Uning buzilishi kasalliklarga olib keladi. {Z, SCH}
+## Genetik kod
+Genetik kod mRNK dagi uchlik nukleotidlar (kodonlar) aminokislotalarga mos kelishini belgilaydi. 64 ta kodondan 61 tasi aminokislotalarni, 3 tasi (UAA, UAG, UGA) to'xtash signalini kodlaydi. AUG boshlanish kodoni (metionin). {Z, M}
+Kod universal (deyarli barcha organizmlarda bir xil), degenerativ (bitta aminokislotaga bir necha kodon) va qoplanmaydi. Degeneratsiya mutatsiyalar ta'sirini kamaytiradi. Universalligi gen muhandisligi imkonini beradi. {Z, SIM}
+## mRNK
+mRNK DNK dan transkripsiya qilinadi va oqsil kodini olib boradi. Eukariotlarda 5' kep, kodlovchi qism va 3' poli(A) dumi bor, translyatsiya boshlanishida ribosoma kepga bog'lanadi. Prokariotlarda Shayn-Dalgarno ketma-ketligi ribosomani yo'naltiradi. {Z, M}
+Virus mRNK si ko'pincha o'z maxsus elementlariga ega: ichki ribosoma kirish joyi (IRES) pikornaviruslarda kep-mustaqil translyatsiya boshlaydi. Musbat qutbli virus RNK si bevosita mRNK vazifasini bajaradi. {M, ICTV}
+## tRNK va aminoatsil-tRNK sintetazalar
+tRNK aminokislotani ribosomaga olib keladi. Uning antikodoni mRNK kodoniga komplementar, 3' uchida aminokislota birikadi. Aminoatsil-tRNK sintetazalar aminokislotani to'g'ri tRNK ga biriktiradi va kodning aniqligini ta'minlaydi. {Z, M}
+Har bir aminokislota uchun kamida bitta tRNK bor. Ba'zi tRNK lar bir necha kodonni taniydi (tebranish gipotezasi). tRNK modifikatsiyalari tezlik va aniqlikka ta'sir qiladi. {Z, SCH}
+## Ribosoma
+Ribosoma rRNK va oqsillardan tuzilgan ikki bo'lakli (kichik va katta) kompleks. Prokariotlarda 70S (30S va 50S), eukariotlarda 80S (40S va 60S). Unda uch joy: A (aminoatsil), P (peptidil), E (chiqish). Peptid bog'ni katta bo'lak rRNK (ribozim) hosil qiladi. {Z, M}
+Ribosomalar sitoplazmada erkin yoki endoplazmatik to'rga bog'langan holda. Mitoxondriyalarda ham ribosomalar bor (prokariotga o'xshash). Prokariot va eukariot ribosomalari farqi antibiotiklarni tanlab ta'sir etishga imkon beradi. {Z, DCL}
+## Boshlanish
+Boshlanishda kichik ribosoma bo'lagi mRNK ga bog'lanadi (eukariotlarda kepdan boshlab skanerlaydi) va AUG kodonini topadi, boshlovchi metionil-tRNK birikadi, so'ng katta bo'lak qo'shiladi. Bu boshlanish omillari (eIF) yordamida. {Z, M}
+Boshlanish translyatsiyani boshqarishning asosiy nuqtasi. Viruslar boshlanish omillarini o'zgartirib, hujayra oqsili sintezini to'xtatadi va virus oqsillarini ustuvor qiladi (host shutoff). {M, SCH}
+## Cho'zilish
+Cho'zilishda A joyga mos aminoatsil-tRNK keladi (elongatsiya omillari, GTF energiyasi), peptid bog' hosil bo'ladi, ribosoma bir kodon oldinga siljiydi (translokatsiya), tRNK lar siljiydi. Sikl takrorlanib, peptid zanjiri uzayadi. {Z, M}
+Tezlik prokariotlarda soniyasiga 15–20 aminokislota, eukariotlarda 3–5. Bir mRNK da bir necha ribosoma bir vaqtda ishlaydi (polisoma). Xatolar chastotasi past, 10^-4. {Z, SIM}
+## Tugash
+Ribosoma to'xtash kodoniga yetganda ozod qiluvchi omillar (RF, eRF) bog'lanadi, peptidil-tRNK gidrolizlanadi, tayyor oqsil va mRNK, ribosoma bo'laklari ajraladi. Ribosoma qayta ishlatiladi. {Z, M}
+Ayrim viruslar to'xtash kodonini «o'qib o'tish» (readthrough) yoki ramka siljishi (frameshifting) bilan boshqa oqsillarni ham olishadi (OIV gag-pol, koronavirus ORF1ab). {HIVB, WCOV}
+## Prokariot va eukariotlardagi farqlar
+Prokariotlarda translyatsiya transkripsiya bilan birga (sitoplazmada), mRNK polisistronli, ribosoma 70S. Eukariotlarda translyatsiya sitoplazmada (transkripsiyadan keyin), mRNK monosistronli, ribosoma 80S, boshlanish murakkabroq. {Z, SCH}
+Antibiotiklar (tetratsiklin, makrolidlar, aminoglikozidlar, xloramfenikol) bakterial ribosomani tanlab to'sadi, shu sababli viruslarga ta'sir qilmaydi. Antibiotiklar virusli infeksiyalarda samarasiz. {DCL, M}
+## Oqsillarni o'zgartirish
+Translyatsiyadan keyin oqsillar proteolitik qirqiladi, glikozillanadi, fosforillanadi, buklanadi (shaperonlar yordamida) va maqsad joyiga yo'naltiriladi. Ko'p virus oqsillari katta poliproteindan proteaza bilan qirqiladi (pikorna, flavi, OIV). {M, Z}
+Virus proteazalari antiviral dorilar nishoni (OIV proteaza ingibitorlari, gepatit C NS3, SARS-CoV-2 Mpro: nirmatrelvir). Glikozillanish virus yuza oqsillari immun qochishida rol o'ynaydi. {DCL, WCOV}
+## Viruslarda translyatsiya
+Viruslar o'z ribosomasiga ega emas, shu sababli xo'jayin mexanizmidan foydalanadi va uni o'z foydasiga o'zgartiradi. Musbat qutbli RNK viruslari genomi bevosita translyatsiya qilinadi, manfiy qutbli viruslar avval mRNK sintezlaydi. DNK viruslari xo'jayin yadrosida mRNK oladi. {M, ICTV}
+Strategiyalar: IRES, poliprotein, ramka siljishi, subgenomik mRNK, alternativ boshlanish. Virus xo'jayin oqsil sintezini to'xtatishi mumkin. Bu virus ko'payishini va patogenezni belgilaydi. {M, Z}
+## Translyatsiya ingibitorlari
+Translyatsiyani to'suvchi moddalar: sikloheksimid (eukariot), puromitsin, antibiotiklar (bakterial). Interferon tizimi PKR va OAS/RNaza L orqali virus translyatsiyasini to'xtatadi. Ba'zi antiviral dorilar virus oqsil sintezi yoki qirqilishini to'sadi. {DCL, SCH}
+Difteriya toksini va ritsin kabi toksinlar translyatsiyani buzadi. mRNK vaksinalar hujayrada translyatsiya orqali antigen hosil qiladi. {POL, WCOV}
+## Laborator qo'llanilishi
+Translyatsiyani o'rganish: hujayrasiz tizimlar (retikulotsit lizati, bug'doy kurtagi), radioaktiv aminokislota belgilari, Western blotting (oqsil miqdori), massa-spektrometriya, ribosoma profilaktikasi (ribosome profiling). Natijalar gen ifodasini va virus ta'sirini ko'rsatadi. {HOU, SIM}
+Rekombinant oqsillar bakteriya, xamirturush, hasharot va sutemizuvchi hujayralarida translyatsiya orqali ishlab chiqariladi (diagnostik antigenlar, vaksinalar: gepatit B HBsAg). {POL, WHBV}
+## Biologik xavfsizlik
+Hujayrasiz va rekombinant oqsil tizimlari bilan ishlash xavf baholashini talab qiladi, ayniqsa virus oqsillari yoki toksinlar ishlab chiqarilganda. Xavfli toksinlar (ritsin, difteriya) maxsus ruxsat va ehtiyotni talab qiladi. {WBM, SP1}
+Kimyoviy ingibitorlar (sikloheksimid) zaharli, shu sababli himoya vositalari va tutatuvchi shkafda ishlatiladi. Chiqindi alohida yig'iladi. {WBM, SP2}
+## Xulosa
+Translyatsiya mRNK dagi genetik kod asosida ribosomada oqsil sintezlash jarayoni bo'lib, tRNK, aminoatsil-tRNK sintetazalar va ribosoma ishtirokida boshlanish, cho'zilish va tugash bosqichlaridan o'tadi. Viruslar xo'jayin ribosomasidan foydalanadi va o'z strategiyalari (IRES, poliprotein) bilan boshqaradi; translyatsiya va oqsilni qirqish antiviral dorilar nishoni hisoblanadi. {Z, M, DCL}
+
+@131 PZR variantlari.
+## Kirish
+Polimeraza zanjirli reaksiya (PZR) nishon DNK ketma-ketligini in vitro ko'paytiruvchi usul bo'lib, turli maqsadlar uchun ko'plab variantlari ishlab chiqilgan. Ular sezgirlik, o'ziga xoslik, tezlik, miqdoriy o'lchash va ko'p nishon aniqlash imkoniyatlarini oshiradi. Virusologiyada PZR variantlari tashxisning asosiy vositasi. {HOU, Z}
+Ushbu mavzuda klassik PZR, teskari transkripsiyali PZR (RT-PZR), real vaqtli PZR, miqdoriy PZR, multipleks, ichma-ich (nested), assimmetrik, digital, izotermik usullar (LAMP), PZR-RFLP, PZR-sekvenslash, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. {HOU, MU}
+## Klassik PZR tamoyili
+PZR uch bosqichdan iborat sikllarni takrorlaydi: denaturatsiya (94–95 °C, ikki zanjirning ajralishi), primerlarning birikishi (50–65 °C) va cho'zilish (72 °C, termostabil DNK polimeraza bilan). 25–40 siklda nishon ketma-ketligi million marta ko'payadi. {HOU, Z}
+Reaksiya aralashmasi DNK matritsa, ikki primer, dNTP, polimeraza (Taq), bufer va Mg²⁺ dan iborat. Natija agaroza gel elektroforezida bandlar sifatida ko'rinadi. Usul sifatli (bor-yo'q) javob beradi. {HOU, MU}
+## RT-PZR
+RT-PZR da RNK avval teskari transkriptaza bilan komplementar DNK (cDNK) ga aylantiriladi, so'ng PZR bilan kuchaytiriladi. U RNK viruslarini (gripp, SARS-CoV-2, OIV, gepatit C, enteroviruslar) aniqlash uchun zarur. Bir bosqichli va ikki bosqichli variantlari bor. {HOU, WSEQ}
+Bir bosqichli RT-PZR bitta probirkada o'tadi (tez, kontaminatsiya kam), ikki bosqichli ko'proq moslashuvchan. RNK sifati (RNKaza dan himoya) muhim. {HOU, MU}
+## Real vaqtli PZR
+Real vaqtli PZR (qPZR) kuchaytirish jarayonini har sikl oxirida floresensiya orqali kuzatadi, gel kerak emas va yopiq probirkada o'tadi (kontaminatsiya kamayadi). Floresensiya DNK bilan bog'lanuvchi bo'yoq (SYBR Green) yoki maxsus probalar (TaqMan, molekulyar mayoq) orqali beriladi. {HOU, WSEQ}
+Natija Ct (threshold cycle) qiymati: nishon qancha ko'p bo'lsa, Ct shuncha kam. Erish egri chizig'i (SYBR) mahsulot o'ziga xosligini ko'rsatadi. Usul tezkor (1–2 soat) va keng qo'llanadi. {HOU, MU}
+## Miqdoriy PZR
+Miqdoriy PZR (qPZR) namunadagi nishon nusxalari sonini standart egri chizig'i yoki nisbiy usul yordamida aniqlaydi. Virus yuklamasini o'lchash (OIV RNK, gepatit B DNK, gepatit C RNK, sitomegalovirus) davolash monitoringi uchun muhim. {HOU, HIVB}
+Natija xalqaro birliklarda (IU/ml) beriladi, standartlar (JSST) bilan kalibrovka qilinadi. Aniqlik, chiziqlilik va aniqlash chegarasi baholanadi. Ichki nazorat ingibitorlarni aniqlaydi. {MU, LQ}
+## Multipleks PZR
+Multipleks PZR bitta reaksiyada bir necha nishonni turli primer juftlari va floresent bo'yoqlar bilan aniqlaydi. Nafas yo'llari (gripp A/B, RSV, SARS-CoV-2) va ichak infeksiyalari panellari keng qo'llanadi. Vaqt, namuna va reagent tejaladi. {HOU, WFLU}
+Primerlar raqobati sezgirlikni kamaytirishi mumkin, shu sababli optimallashtirish va validatsiya zarur. Floresent kanallar soni cheklangan. Ichki nazorat odatda qo'shiladi. {HOU, MU}
+## Ichma-ich (nested) PZR
+Nested PZR ikki bosqichli: birinchi PZR tashqi primerlar bilan, ikkinchisi birinchi mahsulot ichidagi ichki primerlar bilan. Bu sezgirlik va o'ziga xoslikni oshiradi. Past miqdordagi nishonlar uchun (masalan, sil, ba'zi viruslar) ishlatilgan. {HOU, Z}
+Asosiy kamchilik: ochiq probirka bilan o'tkazish kontaminatsiyaga katta xavf tug'diradi. Shu sababli rutin tashxisda kamroq, real vaqtli PZR yoki yopiq tizimlar afzal. {HOU, LQ}
+## Digital PZR
+Digital PZR namuna minglab mayda bo'limlarga (tomchi yoki kameralar) bo'linadi, har birida nishon bor yoki yo'q; musbat bo'limlarni sanash orqali mutlaq miqdor aniqlanadi, standart egri chiziq kerak emas. Sezgirlik va aniqlik yuqori, ingibitorlarga chidamli. {HOU, SIM}
+Past virus yuklamasi, noyob variantlar, mutatsiya va standart materiallar kalibrovkasi uchun foydali. Narxi yuqori va ish unumdorligi pastroq. {HOU, MU}
+## Izotermik kuchaytirish (LAMP)
+LAMP (loop-mediated isothermal amplification) 60–65 °C doimiy haroratda ishlaydi, termosikler kerak emas, 4–6 primer va strand siljituvchi polimeraza ishlatiladi. Natija rangi yoki loyqaligi bilan ko'rinadi. Oddiy sharoitda va dala sharoitida qo'llanadi. {HOU, WSEQ}
+Boshqa izotermik usullar: NASBA, RPA, CRISPR-asosli tashxis (SHERLOCK, DETECTR). Ular tezkor va arzon, lekin primerlarni loyihalash murakkab va o'ziga xoslik masalalari bor. {HOU, SIM}
+## Assimmetrik va maxsus variantlar
+Assimmetrik PZR bir primer ko'p bo'lgani uchun bir zanjirli DNK ni hosil qiladi (sekvenslash, probalar uchun). Qayta teskari PZR, allelga xos PZR (mutatsiyalarni aniqlash), LA-PZR (uzun mahsulot), qoplama (touchdown) va issiq start PZR o'ziga xoslikni oshiradi. {Z, WSEQ}
+Inversion PZR noma'lum qo'shni ketma-ketliklarni kuchaytiradi (virus integratsiya joylari). Hot-start polimerazalar nospesifik mahsulotlarni kamaytiradi. {Z, HOU}
+## PZR va keyingi tahlillar
+PZR mahsulotlari keyin tahlil qilinadi: restriksiya fragmentlari uzunligi polimorfizmi (PZR-RFLP) genotiplash uchun, gibridizatsiya (reverse line blot, HPV genotiplash), erish egri chizig'i (HRM), Sanger yoki keyingi avlod sekvenslash (genotip va mutatsiyalar). {WSEQ, HOU}
+Bu kombinatsiyalar tashxis va epidemiologik kuzatuvni chuqurlashtiradi. Tasdiqlash uchun sekvenslash eng ishonchli. {WSEQ, HOU}
+## Primerlar va probalar
+Primerlar nishonga o'ziga xos (18–25 nukleotid), erish harorati yaqin (±2 °C), GC tarkibi 40–60 foiz, 3' uchida o'z-o'zidan juftlashish va dimer hosil qilishsiz loyihalanadi. Saqlangan hududlar tanlanadi, virus o'zgaruvchanligi hisobga olinadi. {Z, MU}
+Primerlarni baholash uchun ma'lumotlar bazalari bilan (BLAST) solishtirish o'tkaziladi. Virus mutatsiyalari primer birikishini buzishi mumkin (noto'g'ri manfiy), shu sababli bir necha nishon ishlatiladi. {WSEQ, WCOV}
+## Sifat nazorati
+Har bir PZR da musbat nazorat, manfiy (suv) nazorat, ichki nazorat (ekstraksiya va ingibitorlarni tekshirish) va ekstraksiya nazorati bo'lishi kerak. Kontaminatsiya amplikonlar bilan eng katta xavf: ish zonalari ajratiladi, uratsil-N-glikozilaza ishlatiladi. {LQ, ISO15}
+Validatsiya (sezgirlik, o'ziga xoslik, takrorlanuvchanlik), tashqi sifat baholash, xodimlar malakasi va hujjatlar talab qilinadi. Natijalar aniqlash chegarasi bilan baholanadi. {LQ, ISO15}
+## Cheklovlar
+Cheklovlar: o'ziga xoslik primer sifatiga bog'liq, kontaminatsiya, ingibitorlar, noto'g'ri manfiy natija mutatsiya tufayli, tirik va o'lik virusni ajratmaslik, musbat natija kasallikni emas faqat nuklein kislota mavjudligini bildirishi. Natija klinika bilan talqin qilinadi. {HOU, MU}
+Qimmat uskunalar va malakali xodim talab qilinadi. Ko'p variantlar mavjud, mos variant maqsadga qarab tanlanadi. {HOU, LQ}
+## Biologik xavfsizlik
+PZR uchun namuna odatda lizis bufer bilan inaktivlanadi, lekin namuna olish va ekstraksiya yuqumli material bilan ishlashni talab qiladi: biologik xavfsizlik shkafi va himoya vositalari. Ish zonalari (namuna, tayyorlash, amplifikatsiya) ajratilgan. {WBM, SP2}
+Amplikon kontaminatsiyasini oldini olish uchun mahsulot probirkalar ochilmaydi, chiqindi dezinfeksiya qilinadi. Etidiy bromid (mutagen) o'rniga xavfsiz bo'yoqlar. {WBM, LQ}
+## Xulosa
+PZR variantlari klassik PZR, RT-PZR, real vaqtli va miqdoriy PZR, multipleks, nested, digital va izotermik (LAMP) usullarni o'z ichiga oladi. Ular sezgirlik, tezlik, miqdoriy o'lchash va ko'p nishon aniqlash imkonini beradi; tanlov maqsad, resurs va sifat nazoratiga bog'liq. {HOU, WSEQ, MU}
+
+@132 Vaksina bilan oldini olish mumkin bo'lgan infeksiyalar.
+## Kirish
+Vaksina bilan oldini olish mumkin bo'lgan infeksiyalar emlash dasturlari orqali kasallanish va o'limni kamaytirish yoki yo'qotish mumkin bo'lgan kasalliklar. Emlash jamoat salomatligining eng samarali choralaridan biri bo'lib, chechakni tugatgan va poliomielitni yo'qotish arafasiga olib kelgan. {POL, SAN}
+Ushbu mavzuda emlash tamoyillari, virusli infeksiyalar (qizamiq, parotit, qizilcha, poliomielit, gepatit A va B, gripp, suvchechak, rotavirus, HPV, COVID-19, quturish, sariq isitma, kana ensefaliti), bakterial infeksiyalar, emlash kalendari, jamoaviy immunitet, qarshi ko'rsatmalar va nazorat ketma-ket ko'rib chiqiladi. {POL, SAN}
+## Emlash tamoyillari
+Emlash organizmda antigen kiritib, immun xotira hosil qiladi, shu sababli haqiqiy infeksiya bilan uchrashganda tez va kuchli javob beradi. Vaksina turlari: tirik susaytirilgan, inaktivlangan, subbirlik, konyugat, anatoksin, vektorli va mRNK. {POL, SCH}
+Emlash individual himoya va jamoaviy immunitet beradi: aholining yetarli qismi emlansa, emlanmaganlar ham himoyalanadi. Chegara kasallik yuqumlilik darajasiga (R0) bog'liq, masalan, qizamiq uchun 95 foizga yaqin. {POL, MEAS}
+## Qizamiq, parotit, qizilcha
+Qizamiq juda yuqumli, pnevmoniya, ensefalit va o'limga olib kelishi mumkin. Parotit (tepki) meningit, orxit va karlik asorati bilan. Qizilcha homiladorlikda tug'ma qizilcha sindromiga sabab bo'ladi. Uch komponentli tirik vaksina (QPQ) ikki dozada beriladi. {MEAS, POL}
+Emlash bu kasalliklarni keskin kamaytirgan. Qizamiq va qizilchani yo'qotish global maqsad, lekin qamrov pasayganda epidemiyalar qayta paydo bo'ladi. {MEAS, SAN}
+## Poliomielit
+Poliomielit poliovirus (enterovirus) qo'zg'atadi, o'tkir falaj chaqiradi. Og'iz (tirik, Sabin) va inyeksion (inaktivlangan, Salk) vaksinalar ishlatiladi. Global dastur vahshiy poliovirusni deyarli yo'qotdi (ikki mamlakat qoldi). {POL, SAN}
+Vaksina kelib chiqishli poliovirus xavfi tufayli og'iz vaksinasidan inaktivlangan vaksinaga o'tilmoqda. Kuzatuv (o'tkir bo'shashgan falaj) va atrof-muhit nazorati muhim. {POL, WSEQ}
+## Gepatit A va B
+Gepatit A inaktivlangan vaksina bilan (2 doza), gepatit B rekombinant HBsAg vaksina bilan (3 doza, yangi tug'ilganlardan boshlanadi) oldi olinadi. Gepatit B ga qarshi emlash jigar saratonini ham kamaytiradi. Kombinatsiyalangan vaksinalar mavjud. {POL, WHBV}
+Gepatit B uchun tug'ruqdagi birinchi doza onadan bolaga yuqishni oldini olishda muhim. Emlangan odamlarda anti-HBs himoya markeri. {WHBV, POL}
+## Gripp
+Gripp kasalligi har yili mavsumiy epidemiyalar chaqiradi. Emlash har yili (shtamm yangilanishi tufayli) inaktivlangan, rekombinant yoki tirik burun vaksinalari bilan o'tkaziladi. Xavf guruhlari (65 yoshdan katta, homilador, bolalar, surunkali kasalliklar, tibbiyot xodimlari) ustuvor. {WFLU, POL}
+Samaradorlik yiliga qarab 40–60 foiz, lekin og'ir kasallik va o'limdan himoya qiladi. Pandemik vaksinalar yangi subtip paydo bo'lganda tayyorlanadi. {WFLU, POL}
+## Suvchechak va belbog'li temiratki
+Suvchechak (varitsella-zoster virusi) tirik vaksina bilan (2 doza) oldi olinadi; kasallanish va asoratlar kamaygan. Belbog'li temiratki uchun alohida vaksina (rekombinant subbirlik) 50 yoshdan katta odamlarga beriladi. {POL, M}
+Vaksina latent infeksiyani qayta faollashishini kamaytiradi. Immuniteti susaygan va homilador ayollarga tirik vaksina beriladi emas. {POL, DCL}
+## Rotavirus, HPV
+Rotavirus vaksinalari (og'iz orqali, tirik) bolalarda og'ir ich ketishi va kasalxonaga yotqizishni kamaytiradi. Birinchi doza erta (15 haftagacha) beriladi. HPV vaksinasi (2, 4, 9 valentli) saraton oldi o'zgarishlar va bachadon bo'yni saratonini oldini oladi, 9–14 yoshda eng samarali. {POL, WCAN}
+Ikkala vaksina xavfsiz va dunyoning ko'p mamlakatlari kalendarlariga kiritilgan. HPV vaksinasi o'g'il bolalarga ham tavsiya etiladi. {POL, SAN}
+## COVID-19 va boshqa viruslar
+COVID-19 ga qarshi vaksinalar (mRNK, vektorli, inaktivlangan, rekombinant oqsil) og'ir kasallik va o'limni sezilarli kamaytirgan. Variantlar tufayli yangilash va booster zarur. Xavf guruhlariga ustuvorlik beriladi. {WCOV, POL}
+Boshqa viruslar: sariq isitma, kana ensefaliti, yapon ensefaliti, quturish (profilaktik va postekspozitsion), Ebola (vektorli vaksina), chechak/maymun chechagi, respirator sinsitial virus (yangi vaksinalar), denge. Ular xavf guruhlari va endemik hududlar uchun. {WRAB, WEBO}
+## Bakterial infeksiyalar
+Vaksina bilan oldini olish mumkin bo'lgan bakterial infeksiyalar: difteriya, qoqshol, ko'k yo'tal, tuberkulyoz (BCG), Haemophilus influenzae b, pnevmokokk, meningokokk, tif, vabo. Anatoksinlar va konyugat vaksinalar ishlatiladi. Ular emlash kalendarida virusli vaksinalar bilan birga. {POL, SAN}
+Kombinatsiyalangan vaksinalar (beshta, oltita komponentli) emlash sonini kamaytiradi. Kalendarga rioya samaradorlikni oshiradi. {POL, SAN}
+## Emlash kalendari
+Milliy emlash kalendari tug'ilgandan boshlab yosh bo'yicha qaysi vaksina, qachon va necha doza berilishini belgilaydi. Kalendar mamlakat epidemiologiyasi va xalqaro tavsiyalarga asoslanadi. Dozalar orasidagi minimal masofalarga rioya qilinadi. {POL, SAN}
+Qoldirilgan dozalar davom ettiriladi (qayta boshlanmaydi). Kattalar, homilador ayollar, sayohatchilar va tibbiyot xodimlari uchun alohida sxema. {POL, SAN}
+## Qarshi ko'rsatmalar va xavfsizlik
+Umumiy qarshi ko'rsatmalar: oldingi dozaga og'ir allergik reaksiya. Tirik vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi. Yengil kasallik qarshi ko'rsatma emas. Nojo'ya hodisalar kuzatiladi va xabar qilinadi. {POL, DCL}
+Vaksinalar xavfsizlik uchun keng sinovdan o'tadi va doimiy kuzatuv ostida. Ommaviy axborotda noto'g'ri ma'lumotlar emlashdan voz kechishga olib kelishi mumkin; aniq ma'lumot berish muhim. {POL, SAN}
+## Jamoaviy immunitet va yo'q qilish
+Yuqori qamrov jamoaviy immunitet hosil qiladi va kasalliklarni yo'q qilish (chechak) yoki yo'qotishga (poliomielit, qizamiq) imkon beradi. Qamrov pasayganda epidemiyalar qaytadi. Yo'q qilish uchun laborator kuzatuv zarur. {POL, SAN}
+Dasturlar sovuq zanjir, aholini xabardor qilish, kuzatuv va ma'lumotlar tizimiga tayanadi. {POL, SAN}
+## Laborator nazorat
+Laboratoriya emlash dasturida kuzatuv (qizamiq, poliomielit, qizilcha tashxisi), immunitetni baholash (serologiya), vaksina shtammlarini nazorat qilish va nojo'ya hodisalarni tekshirishda ishtirok etadi. Jahon sog'liqni saqlash tashkiloti laborator tarmoqlari (qizamiq, polio) standartlashgan. {WSEQ, HOU}
+Seroprevalentlik so'rovlari aholi immuniteti bo'shliqlarini ko'rsatadi. {SAN, HOU}
+## Biologik xavfsizlik
+Vaksina tayyorlash va tirik viruslar bilan ishlash tegishli xavfsizlik darajasini talab qiladi. Emlash punktlarida o'tkir buyumlar xavfsizligi, steril in'ektsiya va chiqindini utilizatsiya qilish saqlanadi. Laboratoriya xodimlari emlanadi. {WBM, POL}
+Tirik vaksina viruslari bilan ishlovchi xodimlar immuniteti susaygan odamlar bilan ehtiyot bo'ladi. Ishlatilmagan vaksinalar yo'q qilinadi. {WBM, SP2}
+## Xulosa
+Vaksina bilan oldini olish mumkin bo'lgan infeksiyalarga qizamiq, parotit, qizilcha, poliomielit, gepatit A va B, gripp, suvchechak, rotavirus, HPV, COVID-19, quturish va ko'plab bakterial kasalliklar kiradi. Emlash kalendari, yuqori qamrov va jamoaviy immunitet, sovuq zanjir va xavfsizlik nazorati ularni kamaytirish va yo'qotish imkonini beradi. {POL, SAN, MEAS}
+
+@133 DNKning tuzilishi.
+## Kirish
+DNK (dezoksiribonuklein kislota) barcha tirik organizmlar va ko'p viruslarda irsiy axborotni saqlovchi molekula. Uning tuzilishi 1953 yilda Uotson va Krik tomonidan ikki zanjirli spiral sifatida taklif etilgan. Tuzilish axborotni saqlash, ko'chirish va ifodalash imkoniyatini belgilaydi. {Z, M}
+Ushbu mavzuda DNK nukleotidlari, birlamchi tuzilma, ikkilamchi tuzilma (qo'sh spiral), komplementarlik, spiral shakllari, o'ta buralish, xromatin, virus DNK si, denaturatsiya, replikatsiya, tahlil usullari va xavfsizlik ketma-ket ko'rib chiqiladi. {Z, M}
+## Nukleotidlar
+DNK dezoksiribonukleotidlardan tuzilgan: har biri dezoksiriboza shakari, fosfat va to'rtta azotli asosdan biri (adenin, guanin, sitozin, timin). Purinlar (A, G) ikki halqali, pirimidinlar (C, T) bir halqali. Nukleotidlar 3'-5' fosfodiefir bog'lari bilan birlashadi. {Z, M}
+Nukleotid ketma-ketligi genetik axborotni kodlaydi. Dezoksiriboza 2' uglerodda gidroksilga ega emas, shu sababli DNK RNK dan kimyoviy barqarorroq. {Z, SCH}
+## Birlamchi tuzilma
+Birlamchi tuzilma bitta polinukleotid zanjirining nukleotid ketma-ketligi. Zanjir yo'nalishga ega: 5' uchi (erkin fosfat) va 3' uchi (erkin gidroksil). Ketma-ketlik odatda 5' dan 3' ga yoziladi. Shakar-fosfat skeleti manfiy zaryadli. {Z, M}
+Genomlar o'lchami turlicha: virus uchun ming nukleotidlar, bakteriya uchun millionlab, odam uchun taxminan 3,2 milliard juft asos. Ketma-ketlik axborotni belgilaydi. {Z, SIM}
+## Ikkilamchi tuzilma
+DNK ikki antiparallel zanjirdan iborat o'ng buramli qo'sh spiral hosil qiladi. Skelet tashqarida, asoslar ichkarida juft-juft joylashadi. Spiral bir burami 10,5 juft asos, uzunligi 3,4 nm, diametri 2 nm. Asoslar orasidagi masofa 0,34 nm. {Z, M}
+Spiral katta va kichik egatlarga ega: katta egat orqali oqsillar ketma-ketlikni o'qiydi. Spiral barqarorligi vodorod bog'lari va asoslar o'rtasidagi stekking o'zaro ta'siri bilan ta'minlanadi. {Z, SCH}
+## Komplementarlik
+Asoslar o'ziga xos juftlashadi: adenin timin bilan (ikki vodorod bog'i), guanin sitozin bilan (uch bog'). Natijada bir zanjir ketma-ketligi ikkinchisini belgilaydi (komplementar). Chargaff qoidasi: A=T, G=C. {Z, M}
+Komplementarlik replikatsiya, transkripsiya, PZR va gibridizatsiya asosi. G-C boy hududlar yuqori erish haroratiga ega. Noto'g'ri juftlashishlar mutatsiyalarga sabab bo'ladi. {Z, HOU}
+## DNK shakllari
+Spiralning asosiy shakli B-DNK (fiziologik sharoitda eng ko'p). A-DNK (qalinroq, quruq sharoit, RNK-DNK gibridlari) va Z-DNK (chap buramli, G-C boy hududlar) ham uchraydi. Shakllar tuz konsentratsiyasi va ketma-ketlikka bog'liq. {Z, SIM}
+Ayrim hududlarda uchlamchi tuzilmalar (uch spiral), G-kvadruplekslar va shpilkalar hosil bo'ladi, gen ifodasini boshqarishda va telomeralarda rol o'ynaydi. {Z, SCH}
+## O'ta buralish va topologiya
+Aylana DNK (bakteriyalar, plazmidlar, ko'p viruslar) o'ta buralgan bo'lishi mumkin, bu DNK ni ixcham qiladi. Topoizomerazalar (I va II tur) buralishni boshqaradi, DNK replikatsiyasi va transkripsiyasi uchun zarur. {Z, M}
+Topoizomeraza ingibitorlari (xinolonlar, ba'zi saraton dorilari) bu fermentlarni nishonga oladi. DNK topologiyasi virus genomi yig'ilishida ham ahamiyatli. {DCL, Z}
+## Xromatin va o'rama
+Eukariotlarda DNK gistonlar bilan o'raladi: nukleosoma (146 juft asos, 8 gistondan iborat o'zak atrofida), keyin 30 nm tola va yuqori darajadagi tuzilmalar, xromosomalar. Bu DNK ni yadroga sig'dirish va gen ifodasini boshqarish imkonini beradi. {Z, SCH}
+Gistonlar kimyoviy o'zgarishi (atsetillanish, metillanish) xromatin holatini, gen faolligini belgilaydi. DNK metillanishi epigenetik boshqaruvning bir qismi. Viruslar xromatin o'zgartirib, ifodani boshqaradi. {SCH, Z}
+## Prokariot va virus DNK si
+Bakteriyalar genomi odatda bitta aylana xromosoma va plazmidlar, gistonsiz. Viruslar DNK si turlicha: ikki zanjirli chiziqli (adeno, gerpes, pokks), aylana (papilloma, polioma, gepatit B qisman), bir zanjirli (parvovirus). Genomlar kapsid ichiga zich o'ralgan. {ICTV, M}
+Virus DNK si hujayra DNK polimerazasi yoki o'z fermentlaridan foydalanadi. Ba'zi viruslar genomi hujayra genomiga qo'shiladi (integratsiya) yoki episoma holida saqlanadi. {M, Z}
+## Denaturatsiya va renaturatsiya
+Qizdirish, ishqoriy muhit yoki denaturantlar vodorod bog'larini uzib, ikki zanjirni ajratadi (denaturatsiya, erish). Erish harorati (Tm) G-C ulushi va tuz konsentratsiyasiga bog'liq. 260 nm da yutilish ortadi (giperxrom effekt). {Z, HOU}
+Sekin sovutilganda zanjirlar qayta birlashadi (renaturatsiya). Bu PZR, gibridizatsiya (Sautern blotting, probalar) va erish egri chizig'i tahlili asosi. {HOU, MU}
+## Replikatsiya
+DNK replikatsiyasi yarim konservativ: har yangi molekulada bitta eski va bitta yangi zanjir. DNK polimeraza dNTP ni qo'shib, 5'→3' yo'nalishda sintezlaydi, praymer talab qiladi. Yetakchi zanjir uzluksiz, ortda qoluvchi Okazaki fragmentlari bilan. {Z, M}
+Helikaza zanjirlarni ajratadi, primaza praymer sintezlaydi, ligaza fragmentlarni birlashtiradi. Polimeraza korreksiyasi xatolarni kamaytiradi. Virus DNK polimerazalari antiviral dorilar nishoni (asiklovir va analoglari). {DCL, Z}
+## Mutatsiya va tuzatish
+DNK zararlanishi (ultrabinafsha, kimyoviy moddalar, replikatsiya xatolari) mutatsiyalarga olib keladi. Hujayrada tuzatish tizimlari ishlaydi: nomuvofiqlikni tuzatish, bazani kesib tashlash, nukleotidni kesib tashlash, ikki zanjirli uzilishlarni tiklash. Nuqson saraton xavfini oshiradi. {Z, WCAN}
+Viruslar tuzatish tizimlariga ta'sir qilishi mumkin (papilloma E6/E7 orqali p53 ni faolsizlantirib). Radiatsiya va kimyoterapiya DNK ni zararlab, o'sma hujayralarni o'ldiradi. {WCAN, DCL}
+## DNK ni tahlil qilish usullari
+DNK ajratiladi (lizis, kolonka), miqdori va sifati spektrofotometr (A260/A280 taxminan 1,8) bilan, elektroforez bilan butunligi tekshiriladi. Keyin PZR, restriksiya tahlili, gibridizatsiya, sekvenslash qo'llanadi. {HOU, MU}
+Sekvenslash ketma-ketlikni aniqlaydi, virus genotipi va mutatsiyalarini ko'rsatadi. Restriksiya endonukleazalari ma'lum ketma-ketliklarni kesadi (klonlash va RFLP uchun). {WSEQ, Z}
+## Amaliy ahamiyati virusologiyada
+DNK tuzilishini bilish PZR primerlari loyihalash, virus genomlarini tasniflash, gen terapiya vektorlari, DNK vaksinalari, antiviral dorilar (nukleozid analoglari) yaratishda zarur. DNK virus genomlari tahlili epidemik kuzatuvni qo'llab-quvvatlaydi. {HOU, POL}
+Qurilma va reagentlar sifati nazorat qilinadi, ishlar kontaminatsiyadan himoyalangan holda o'tkaziladi. {LQ, ISO15}
+## Biologik xavfsizlik
+DNK ajratish uchun lizis va fenol-xloroform yoki guanidin tuzlari (zaharli) ishlatiladi: tutatuvchi shkaf, himoya vositalari. Etidiy bromid mutagen, xavfsizroq bo'yoqlar afzal. Ultrabinafsha nur ko'z va teriga zararli. {WBM, SP2}
+Yuqumli namunalar (virus DNK) biologik xavfsizlik qoidalariga muvofiq ishlanadi, ekstraksiya inaktivlashni ta'minlashi kerak. Chiqindi alohida yig'iladi. {WBM, SP1}
+## Xulosa
+DNK nukleotidlardan tuzilgan ikki antiparallel zanjirli o'ng buramli qo'sh spiral bo'lib, zanjirlar A=T va G≡C komplementar asoslar bilan birlashadi. U xromatinda o'ralgan, replikatsiya yarim konservativ; DNK tuzilishini bilish PZR, sekvenslash, vaksina va antiviral dori yaratishda zarur. {Z, M, HOU}
+
+@136 Quturish virusining laborator tashxisoti uchun qanday biomaterial olinadi?
+## Kirish
+Quturish virusi (Rhabdoviridae, Lyssavirus) markaziy asab tizimini zararlaydigan, simptomlar paydo bo'lgandan keyin deyarli doim o'limga olib keladigan virus. Laborator tashxis uchun biomaterial tanlash va olish tashxis sifatini belgilaydi. Odamda hayotda va o'limdan keyin, hayvonda esa o'lgandan keyin turli namunalar olinadi. {WRAB, ICTV}
+Ushbu mavzuda quturish patogenezi, tashxis turlari, hayotda (so'lak, bo'yin terisi biopsiyasi, orqa miya suyuqligi, ko'z yosh, zardob), o'limdan keyin (miya), hayvon namunalari, namuna olish texnikasi, saqlash, tashish, xavfsizlik va tahlil usullari ketma-ket ko'rib chiqiladi. {WRAB, HOU}
+## Patogenez va namuna tanlash
+Virus teri jarohati orqali kirib, periferik nervlar bo'ylab markaziy asab tizimiga boradi, miyada ko'payadi, keyin so'lak bezlariga va boshqa a'zolarga markazdan chetga tarqaladi. Shu sababli virus miyada eng ko'p, so'lak, teri nervlari va ko'z yoshida ham topiladi. {WRAB, M}
+Virus qonda deyarli aniqlanmaydi (viremiya yo'q), shu sababli qon PZR uchun yaroqsiz, ammo antitelolar kech rivojlanadi. Namuna kasallikning davri va bemor holatiga qarab tanlanadi. {WRAB, HOU}
+## Hayotdagi tashxis uchun namunalar
+Hayotda quturish tashxisi qiyin va bir necha namunani birga tekshirish tavsiya etiladi: so'lak (3–4 marta, turli kunlarda), bo'yin terisi biopsiyasi (soch follikulalari asosida nervlar), ko'z yoshi yoki kornea izi, orqa miya suyuqligi va zardob. Namuna kasallikning birinchi haftasida olinadi. {WRAB, HOU}
+Bitta namuna manfiy bo'lishi infeksiyani istisno qilmaydi. Namuna olish tibbiy xodim tomonidan himoya vositalarida o'tkaziladi. Kombinatsiya sezgirlikni oshiradi. {WRAB, WBM}
+## So'lak
+So'lak virus RNK ni aniqlash (RT-PZR) va virus ajratish uchun namuna. U steril idishga olinadi (o'z-o'zidan yoki bir marta ishlatiladigan nay bilan). Virus ajralishi uzluksiz emas, shu sababli bir necha marta (kamida 3 marta, turli vaqtda) olinadi. {WRAB, HOU}
+Namuna 2–8 °C da tez, uzoq saqlashda minus 20 yoki minus 70 °C da. Natija musbat bo'lsa tashxis tasdiqlanadi, manfiy bo'lsa qayta tekshiriladi. {WRAB, LQ}
+## Bo'yin terisi biopsiyasi
+Ensa va bo'yin chegarasidan taxminan 5–6 mm li teri namunasi (kamida 10 ta soch follikulasi bilan) olinadi. Follikulalar atrofidagi nervlarda virus antigeni immunofluoressensiya bilan, RNK RT-PZR bilan aniqlanadi. Bu hayotda eng ishonchli namunalardan biri. {WRAB, HOU}
+Namuna steril tuzli eritmada namlangan salfetkada yoki maxsus muhitda 2–8 °C da yuboriladi (formalinga solinmaydi, agar immunofluoressensiya kerak bo'lsa). Biopsiya og'riqsiz qilinadi (mahalliy anesteziya). {WRAB, LQ}
+## Orqa miya suyuqligi va zardob
+Orqa miya suyuqligi (lyumbal punksiya) virus RNK si va antitelolar (IgG, IgM) uchun olinadi. Antitelolar kasallikning ikkinchi haftasida paydo bo'ladi, shu sababli erta namunalarda manfiy bo'lishi mumkin. Emlanmagan bemorda orqa miya suyuqligida antitelo topilishi tashxis uchun muhim. {WRAB, HOU}
+Zardob (qon) antitelolar uchun olinadi. Emlangan yoki immunoglobulin olgan odamda antitelolar emlashdan bo'lishi mumkin, shu sababli talqin ehtiyotkorlik bilan. Juft zardob (7–10 kun oralig'ida) antitelo oshishini ko'rsatadi. {WRAB, HOU}
+## Ko'z yoshi va boshqa namunalar
+Ko'z yoshi va kornea izlari (surtma) virus antigenini yoki RNK sini aniqlash uchun ishlatiladi. Kornea izi eskirgan usul, ammo ba'zi laboratoriyalarda qo'llanadi. Qo'shimcha: siydik, nafas yo'llari namunalari kam ahamiyatga ega. {WRAB, HOU}
+Namunalar steril idishlarda, belgilar bilan yuboriladi. Bir necha namuna turini yuborish sezgirlikni oshiradi. {HOU, LQ}
+## O'limdan keyingi namunalar
+O'limdan keyin eng ishonchli namuna bosh miya to'qimasi: ammon shoxi (hippocampus), miyacha, miya poyasi, kam hollarda bosh miya yarim sharlari. Miya to'qimasi immunofluoressensiya (to'g'ridan-to'g'ri antitelo testi), RT-PZR va virus ajratish uchun. Gistologiya Negri tanachalarini ko'rsatadi, lekin sezgirligi past. {WRAB, HOU}
+Autopsiya maxsus xavfsizlik choralari bilan (himoya vositalari, aerozol xavfi) o'tkaziladi. Miya to'qimasi 2–8 °C da yuboriladi, uzoq saqlashda muzlatiladi yoki 50 foizli glitserinda. Formalinda fiksatsiya immunofluoressensiyani qiyinlashtiradi. {WRAB, WBM}
+## Hayvon namunalari
+Quturishga gumon qilingan hayvon (it, mushuk, yovvoyi hayvon, ko'rshapalak) o'lsa yoki evtanaziya qilinsa, bosh yoki butun miya laboratoriyaga yuboriladi. Tishlagan hayvon tirik bo'lsa, 10 kun kuzatiladi: quturish belgilari paydo bo'lmasa, tishlash vaqtida virus ajratmagan. {WRAB, SAN}
+Hayvon bosh miyasi ammon shoxi, miyacha va miya poyasidan namuna uchun. Natija odam uchun postekspozitsion profilaktika qarorini belgilaydi. Namunani xavfsiz olish va tashish zarur. {WRAB, WBM}
+## Namuna olish texnikasi va xavfsizlik
+Barcha namunalar virus bilan ishlash xavfi darajasida: himoya vositalari (qo'lqop, xalat, ko'zoynak, niqob yoki respirator), o'tkir buyumlardan ehtiyot. Xodimlar quturishga qarshi emlangan va antitelo titri tekshirilgan bo'lishi kerak. Aerozol hosil bo'lishi minimallashtiriladi. {WRAB, WBM}
+Jarohat yoki shilliq qavatga tegish holatida darhol yuvish va postekspozitsion profilaktika (vaksina va immunoglobulin) boshlanadi. Avariya haqida xabar beriladi. {WRAB, SP1}
+## Saqlash va tashish
+Namunalar tezda laboratoriyaga yuboriladi, 2–8 °C da (miya, so'lak, biopsiya), uzoq tashishda muzlatilgan holda quruq muz bilan. Namuna uch qatlamli qadoqda, yuqumli modda belgisi bilan (B yoki A toifasi), hujjatlar bilan yuboriladi. Etiketlash aniq. {WRAB, WBM}
+Shubhali holatda qo'shimcha ruxsat bilan referens laboratoriyaga yuboriladi. Klinik ma'lumot (jarohat sanasi, emlash holati, belgilar) hamroh bo'ladi. {HOU, WBM}
+## Tashxis usullari
+Asosiy usullar: to'g'ridan-to'g'ri floresent antitelo testi (miya, teri), RT-PZR (so'lak, teri, miya, orqa miya suyuqligi), virus ajratish (hujayra kulturasi, sichqon), gistologiya (Negri tanachalari), antitelolarni aniqlash (virus neytralizatsiya testi, IFT). {WRAB, HOU}
+Tashxis tasdig'i uchun bir necha usul va namunani birlashtirish. Hayvonlarda tashxis miya to'qimasida. Natija epidemiologik xizmatga xabar qilinadi. {WRAB, SAN}
+## Natijalarni talqin qilish
+Hayotda manfiy natija quturishni istisno qilmaydi, ayniqsa bitta namunada. Musbat RT-PZR yoki antigen quturishni tasdiqlaydi. Emlangan odamlarda zardob antitelolari talqin qilishga ehtiyotkorlik. Miya to'qimasida o'limdan keyingi tashxis ishonchli. {WRAB, HOU}
+Natijalar tezkor yetkaziladi, chunki yaqin kontaktlar uchun postekspozitsion profilaktika va epidemiologik tekshiruv kerak. {WRAB, SAN}
+## Sifat nazorati
+Namuna qabul qilish, saqlash, musbat va manfiy nazorat, validatsiyalangan reagentlar va tashqi sifat baholash laboratoriya sifat tizimining bir qismi. Referens laboratoriyalar tasdiqni ta'minlaydi. Hujjatlar saqlanadi. {LQ, ISO15}
+Namuna yo'qolishi yoki yomon holati qayd etiladi. Natijalar maxfiy beriladi. {LQ, ISO15}
+## Biologik xavfsizlik
+Quturish virusi bilan ishlash xavf guruhiga mos (odatda 2–3 daraja, ko'paytirish uchun yuqoriroq). Namunalar biologik xavfsizlik shkafida, himoya vositalarida ishlanadi. Xodimlar emlangan va antitelo titri nazorat qilinadi (profilaktik emlash). {WRAB, WBM}
+Chiqindi, jumladan hayvon jasadlari, avtoklavlanadi yoki yoqiladi. Dezinfeksiya uchun gipoxlorit, spirt va boshqa mos vositalar (virus qobiqli, nisbatan nozik). {WBM, SP2}
+## Xulosa
+Quturish tashxisi uchun hayotda so'lak (bir necha marta), bo'yin terisi biopsiyasi, orqa miya suyuqligi, ko'z yoshi va zardob, o'limdan keyin esa bosh miya (ammon shoxi, miyacha, poya) olinadi; hayvonda miya to'qimasi. Namunalar xavfsiz olinadi, sovuq zanjirda tashiladi va bir necha usul (antigen, RT-PZR, antitelo) bilan tekshiriladi. {WRAB, HOU, WBM}
+
+@137 Qrim-Kongo gemorragik virusi qanday xususiyatlarga ega?
+## Kirish
+Qrim-Kongo gemorragik isitmasi virusi (QKGIV, Orthonairovirus, Bunyavirales) kanalar orqali yuqadigan og'ir gemorragik isitma chaqiradigan virus. Kasallik Afrika, Yaqin Sharq, Markaziy Osiyo va Janubiy-Sharqiy Yevropada tarqalgan, o'lim ko'rsatkichi 10–40 foiz. Virus xavfli, to'rtinchi xavfsizlik darajasida ishlanadi. {WCHF, ICTV}
+Ushbu mavzuda virusning tasnifi, tuzilishi, genomi, replikatsiyasi, tabiiy o'choq va tashuvchilar, yuqish yo'llari, patogenez, klinik ko'rinish, tashxis, davolash, profilaktika, nozokomial xavf, kuzatuv va biologik xavfsizlik ketma-ket ko'rib chiqiladi. {WCHF, ICTV}
+## Tasnifi va tuzilishi
+Virus Bunyavirales tartibi, Nairoviridae oilasiga mansub qobiqli, sharsimon (taxminan 80–120 nm). Genomi uch segmentli manfiy qutbli bir zanjirli RNK: kichik (S, nukleoprotein), o'rta (M, glikoproteinlar Gn va Gc) va katta (L, polimeraza). Nukleokapsid spiral. {ICTV, WCHF}
+Yuza glikoproteinlari hujayraga kirish va immun javobni belgilaydi. Virus tashqi muhitda va dezinfektantlarga nisbatan nozik (qobiqli), lekin qon va to'qimalarda uzoq saqlanadi. Genetik jihatdan bir necha genogruppa mavjud. {WCHF, M}
+## Replikatsiya
+Virus hujayraga retseptor bilan bog'lanib, endotsitoz orqali kiradi, qobiq endosomada qo'shiladi, nukleokapsidlar sitoplazmaga chiqadi. L polimeraza mRNK sintezlaydi va genomni replikatsiya qiladi. Yangi zarrachalar Golji apparatida qobiq oladi va chiqadi. {WCHF, Z}
+Virus endotel hujayralari, makrofaglar, dendrit hujayralari va jigar hujayralarida ko'payadi. Segmentlar reassortatsiya qilishi mumkin. Virus interferon javobini bostirishi (OTU domen) bilan immun nazoratdan qochadi. {WCHF, SCH}
+## Tabiiy o'choq va tashuvchilar
+Asosiy tashuvchi va rezervuar Hyalomma avlodi kanalari (H. marginatum, H. anatolicum), ular virusni trans-stadial va transovarial saqlaydi. Yovvoyi va uy hayvonlari (qoramol, qo'y, echki, quyonlar, kemiruvchilar) amplifikatsiya qiluvchi xo'jayinlar: ularda belgisiz viremiya bo'ladi. {WCHF, WRAB}
+Qush (qushlar) kanalarni uzoq masofaga olib o'tishi mumkin. O'choqlar issiq, quruq, dasht va yarim cho'l landshaftlarida. Kanalar faolligi bahor-yoz oylarida yuqori. {WCHF, SAN}
+## Yuqish yo'llari
+Odamga virus yuqishi: zararlangan kana chaqishi (asosiy), kana ezilishi (teri jarohati orqali), kasal yoki so'yilgan hayvonlarning qoni va to'qimalari bilan kontakt (chorvadorlar, so'yuvchilar, veterinarlar), kasal odam qoni va sekretlari bilan kontakt (nozokomial, oilaviy). {WCHF, SAN}
+Havo yo'li bilan keng tarqalmaydi. Shifoxonalarda tibbiyot xodimlari ignalar va shaxsiy himoya vositalarisiz kontakt orqali infeksiyalangan. Jinsiy va onadan bolaga yuqish kam tavsiflangan. {WCHF, WBM}
+## Epidemiologiya
+Virus Afrikaning ko'p qismida, Yaqin Sharq, Hindiston yarimorolida, Markaziy Osiyo, Rossiyaning janubi, Turkiya, Bolqon mamlakatlarida uchraydi. Epidemik chiqishlar ko'pincha Qurbon hayiti davrida va chorva so'yish mavsumida. Kasallanish yozda ko'p. {WCHF, SAN}
+Yuqori xavf guruhlari: dehqonlar, chorvadorlar, so'yuvchilar, veterinarlar, tibbiyot xodimlari, kana chaqishiga duch keluvchi odamlar. O'zbekiston va Markaziy Osiyo o'choqlari bor, aniq ma'lumotlar mahalliy kuzatuvdan olinadi. {WCHF, SAN}
+## Patogenez
+Virus kirgan joyda ko'payib, viremiya hosil qiladi, endotelial hujayralarni va makrofaglarni zararlaydi, sitokinlar to'foni, endotel disfunksiyasi, trombotsitopeniya va DVS sindromi (tarqalgan tomir ichi ivish) rivojlanadi. Qon ketishlar va a'zolar yetishmovchiligi kelib chiqadi. {WCHF, SCH}
+Jigar va boshqa a'zolar shikastlanadi. Immun javob kuchli va erta bo'lmasa, o'lim ehtimoli ortadi. Ichki qon ketishlar og'ir holatlarda. {WCHF, DCL}
+## Klinik ko'rinish
+Inkubatsiya davri kana chaqishidan keyin 1–9 kun, kontaktdan keyin 5–13 kun. Boshlanish to'satdan: yuqori isitma, titroq, bosh va mushak og'rig'i, qusish, ich ketishi, qorin og'rig'i. Keyin (3–6 kun) gemorragik davr: petexiyalar, ekximozlar, burun, milk, oshqozon-ichak qon ketishlari. {WCHF, M}
+Tuzalish 10–20 kunda. Og'ir holatlarda jigar va buyrak yetishmovchiligi, shok. Laborator o'zgarishlar: leykopeniya, trombotsitopeniya, ALT/AST, KFK va LDG oshishi, koagulyatsiya buzilishi. {WCHF, HOU}
+## Laborator tashxis
+Tashxis RT-PZR (kasallikning birinchi haftasida virus RNK si qonda), IgM va IgG antitelolarini IFT (kasallikning 5–7 kunidan boshlab), antigenni aniqlash, virus ajratish (faqat 4-daraja laboratoriyasida) bilan. Namuna qon (zardob), to'qima. {WCHF, HOU}
+Namuna olish yuqori xavfsizlik bilan, to'liq himoya vositalarida, uch qatlamli qadoqda A toifasi bo'yicha tashiladi. Tashxis tasdiqlangunga qadar bemor ajratiladi. {WCHF, WBM}
+## Differensial tashxis
+Boshqa gemorragik isitmalar (Ebola, Marburg, Lassa, Rift vodiysi, denge, sariq isitma), meningokokkemiya, bezgak, leptospiroz, tif, sepsis, trombotsitopenik purpura va boshqa sabablar farqlanadi. Epidemiologik anamnez (kana chaqishi, chorva bilan kontakt, hudud) hal qiluvchi. {WCHF, WEBO}
+Tezkor laborator tasdiq izolyatsiya va davolash bo'yicha qarorni belgilaydi. {WCHF, HOU}
+## Davolash
+Maxsus davolash yo'q: qo'llab-quvvatlovchi (suyuqlik, elektrolitlar, qon va trombotsit quyish, DVS davolash, a'zolarni qo'llab-quvvatlash). Ribavirin ba'zi hollarda, ayniqsa erta bosqichda ishlatilgan, ammo samaradorligi aniq isbotlanmagan. Favipiravir tadqiq qilinmoqda. {DCL, WCHF}
+Erta tashxis va intensiv davolash o'limni kamaytiradi. Tuzalganlarda immunitet qoladi. Rekonvalesent plazma va monoklonal antitelolar tadqiqotda. {DCL, WCHF}
+## Profilaktika
+Odam uchun keng qo'llanadigan litsenziyalangan vaksina yo'q (ayrim mamlakatlarda cheklangan). Profilaktika: kanalarga qarshi shaxsiy himoya (repellent, kiyim, tekshirish), kanalarni olib tashlash, chorvani akaritsid bilan ishlash, hayvonlarni so'yishda himoya vositalari, kasal bilan kontaktda ehtiyot. {WCHF, SAN}
+Epidemik chiqishda bemorlarni ajratish, kontaktlarni kuzatish (14 kun), sanitariya-epidemiologik nazorat. Veterinariya xizmati hayvonlar bilan ishlaydi. {WCHF, SAN}
+## Nozokomial xavf va infeksiya nazorati
+Shifoxonada tibbiyot xodimlari kasal qoni, sekretlari bilan kontakt orqali yuqtirishi mumkin. Himoya: alohida xona, to'liq SHHV (xalat, qo'lqop, niqob yoki respirator, yuz qalqoni), igna xavfsizligi, dezinfeksiya, chiqindini avtoklavlash. Autopsiya cheklanadi. {WCHF, WBM}
+Postekspozitsion profilaktika (ribavirin) yuqori xavfli ta'sirdan keyin ko'rib chiqiladi. Xodimlar kuzatuvga olinadi. {DCL, WCHF}
+## Epidemiologik kuzatuv
+Gumon qilingan holatlar milliy va xalqaro kuzatuv tizimiga xabar qilinadi. Hayvon va kana kuzatuvi o'choqlarni aniqlaydi (seroprevalentlik, kana tekshiruvi). Aholi xabardorligi va xavf guruhlari uchun ma'lumot kampaniyalari. {SAN, WCHF}
+Chegaradosh mamlakatlar o'rtasida hamkorlik muhim. Sayohatchilar xavfi haqida ma'lumot beriladi. {WCHF, SAN}
+## Biologik xavfsizlik
+Virus bilan ishlash 4-daraja xavfsizlik laboratoriyasini talab qiladi (yoki inaktivlangan namunalar 3-darajada). Ko'paytirish va tirik virus bilan ishlash faqat maksimal himoya sharoitida (ABSL-4). Namuna inaktivatsiyasi tasdiqlangandan keyin kamroq darajada ishlanadi. {WCHF, WBM}
+Laboratoriya infeksiyalari qayd etilgan. O'tkir buyumlar xavfi yuqori. Avariya rejasi, kuzatuv va tibbiy yordam tayyor bo'lishi kerak. {WBM, SP1}
+## Xulosa
+Qrim-Kongo gemorragik isitmasi virusi qobiqli, uch segmentli manfiy qutbli RNK saqlovchi bunyavirus bo'lib, Hyalomma kanalari orqali, shuningdek kasal hayvon va odam qoni bilan kontakt orqali yuqadi, og'ir gemorragik isitma chaqiradi. Tashxis RT-PZR va serologiya bilan, davolash qo'llab-quvvatlovchi, profilaktika kanalarga qarshi himoya va infeksiya nazoratiga asoslanadi; ish 4-daraja xavfsizlikda. {WCHF, ICTV, WBM}
+
+@139 Oqsil sintezi haqida qisqacha ma'lumot.
+## Kirish
+Oqsil sintezi hujayra irsiy axborotini funksional oqsillarga aylantirish jarayoni bo'lib, transkripsiya va translyatsiya bosqichlaridan iborat. Oqsillar ferment, tuzilma, transport, signal va himoya vazifalarini bajaradi. Viruslar oqsil sintezi uchun xo'jayin hujayrasining mexanizmidan foydalanadi. {Z, M}
+Ushbu mavzuda markaziy dogma, transkripsiya, RNK protsessing, translyatsiya, genetik kod, ribosoma, boshlanish, cho'zilish, tugash, oqsil buklanishi va o'zgarishi, virus oqsil sintezi, boshqarish, ingibitorlar va laborator ahamiyati qisqacha ko'rib chiqiladi. {Z, M}
+## Markaziy dogma
+Genetik axborot oqimi DNK dan RNK ga (transkripsiya) va RNK dan oqsilga (translyatsiya) yo'nalgan. Bu «markaziy dogma» (Krik). Istisnolar: retroviruslarda RNK dan DNK ga teskari transkripsiya va ba'zi viruslarda RNK replikatsiyasi. {Z, SCH}
+Oqsil sintezi gen ifodasi deb ataladi. Har bir hujayra turi genlarning faqat bir qismini ifodalaydi, bu hujayra turlarining farqini belgilaydi. Ifodalanish boshqariladi. {Z, SCH}
+## Transkripsiya
+Transkripsiyada RNK polimeraza DNK matritsasi asosida komplementar mRNK sintezlaydi. Jarayon promotordan boshlanadi, cho'ziladi va tugash signali bilan to'xtaydi. Eukariotlarda hosil bo'lgan pre-mRNK kep, poli(A) dumi oladi va intronlari splaysing bilan olib tashlanadi. {Z, M}
+Yetuk mRNK yadrodan sitoplazmaga chiqadi. Bakteriyalarda transkripsiya va translyatsiya bir vaqtda ketadi. Viruslar xo'jayin polimerazasini yoki o'z polimerazasini ishlatadi. {M, Z}
+## Genetik kod
+mRNK dagi uchlik nukleotidlar (kodonlar) aminokislotalarni belgilaydi. 61 kodon aminokislotalar, 3 kodon to'xtash signali; AUG boshlanish. Kod universal va degenerativ (bir aminokislotaga bir necha kodon). Bu sintez aniqligi va mutatsiyalardan himoyalanishni ta'minlaydi. {Z, M}
+Kodonlar ketma-ketligi oqsil aminokislotalar ketma-ketligini belgilaydi. O'qish ramkasi siljishi butunlay boshqa oqsilga olib keladi. {Z, SIM}
+## Ribosoma va tRNK
+Ribosoma oqsil sintezi joyi: rRNK va oqsillardan iborat kichik va katta bo'laklar. tRNK antikodoni mRNK kodoniga komplementar bo'lib, tegishli aminokislotani olib keladi. Aminoatsil-tRNK sintetazalar tRNK ni to'g'ri aminokislota bilan zaryadlaydi. {Z, M}
+Ribosomada A, P va E joylar bor. Katta bo'lakning peptidiltransferaza markazi (rRNK) peptid bog' hosil qiladi. Ribosomalar eukariotlarda 80S, bakteriyalarda 70S. {Z, SCH}
+## Boshlanish, cho'zilish, tugash
+Boshlanishda ribosoma mRNK ga bog'lanib, AUG kodoni topiladi, boshlovchi metionil-tRNK birikadi. Cho'zilishda aminoatsil-tRNK kirib, peptid bog' hosil bo'ladi, ribosoma siljiydi; tsikl takrorlanadi. To'xtash kodonida ozod qiluvchi omil oqsilni ajratadi. {Z, M}
+Jarayon energiya (GTF) talab qiladi. Tezlik soniyasiga bir necha aminokislota. Bir mRNK da bir necha ribosoma (polisoma) bir vaqtda ishlaydi, shu sababli sintez samarali. {Z, SIM}
+## Oqsil buklanishi va o'zgarishi
+Sintezlangan polipeptid shaperonlar yordamida uch o'lchamli tuzilmaga o'raladi. Noto'g'ri buklangan oqsillar proteasomada parchalanadi. Translyatsiyadan keyin oqsillar qirqiladi, glikozillanadi, fosforillanadi, ulanadi va kerakli joyga yo'naltiriladi. {Z, SCH}
+Buklanish buzilishi kasalliklarga (prion, amiloid) olib keladi. Virus oqsillari ko'pincha poliproteindan proteazalar yordamida qirqilib faollashadi. {M, DCL}
+## Virus oqsil sintezi
+Viruslar o'z ribosomasiga ega emas va xo'jayin ribosomalaridan foydalanadi. Musbat qutbli RNK viruslarining genomi bevosita mRNK sifatida translyatsiya qilinadi. Manfiy qutbli viruslar avval mRNK sintezlaydi. DNK viruslari xo'jayin yadrosida transkripsiya oladi. {M, ICTV}
+Viruslar xo'jayin oqsil sintezini to'xtatib, o'z mRNK larini ustuvor qilishi mumkin. Maxsus strategiyalar: IRES, ramka siljishi, poliprotein, subgenomik mRNK. Virus oqsillari strukturaviy (kapsid, qobiq) va noturktural (polimeraza, proteaza) bo'ladi. {M, Z}
+## Boshqarish
+Oqsil sintezi bir necha darajada boshqariladi: transkripsiya (promotor, transkripsiya omillari), RNK protsessing (alternativ splaysing), mRNK barqarorligi, translyatsiya boshlanishi, oqsil parchalanishi. Hujayra signal yo'llari (mTOR) sintezni muhitga moslashtiradi. {Z, SCH}
+Virus infeksiyasida interferon javobi (PKR) translyatsiyani to'xtatadi, virus esa buni chetlab o'tishga harakat qiladi. {SCH, M}
+## Ingibitorlar va dorilar
+Oqsil sintezini to'suvchi moddalar: antibiotiklar (tetratsiklin, makrolidlar, aminoglikozidlar), sikloheksimid, puromitsin; toksinlar (difteriya, ritsin). Antibiotiklar bakterial ribosomani nishonga oladi va viruslarga ta'sir qilmaydi. {DCL, M}
+Virus oqsillarini qirqish (proteaza ingibitorlari) OIV, gepatit C va COVID-19 davolashda ishlatiladi. Antiviral dorilar virus polimerazasi va proteazasi kabi mexanizmlarni nishonga oladi. {DCL, WCOV}
+## Laborator ahamiyati
+Oqsil ifodasini baholash: Western blot, IFT, immunofluoressensiya, massa-spektrometriya, oqsil miqdori tahlillari. Rekombinant oqsil ishlab chiqarish (E. coli, xamirturush, hasharot va sutemizuvchi hujayralari) diagnostik antigenlar va vaksinalar (HBsAg) yaratadi. {HOU, POL}
+mRNK vaksinalar hujayrada antigen oqsilini sintezlatish uchun mRNK ni yetkazadi. Hujayrasiz sintez tizimlari tadqiqotlarda ishlatiladi. {POL, WCOV}
+## Biologik xavfsizlik
+Oqsil ifodasi va tozalashda ishlatiladigan viruslar (vektorlar) va toksik oqsillar xavf baholashini talab qiladi. Kimyoviy ingibitorlar va reagentlar zaharli bo'lishi mumkin. Tutatuvchi shkaf va himoya vositalari ishlatiladi. {WBM, SP2}
+Rekombinant hujayra kulturalari va transgen organizmlar biologik xavfsizlik darajasiga mos saqlanadi. Chiqindi inaktivlanadi. {WBM, SP1}
+## Oqsil sintezi va hujayra energiyasi
+Oqsil sintezi hujayra energiyasining katta qismini sarflaydi: har bir peptid bog' hosil bo'lishi uchun bir necha yuqori energiyali fosfat bog'i ishlatiladi. Shu sababli hujayra ozuqa yetishmaganda sintez tezligini pasaytiradi. Virus bilan zararlanish hujayra resurslarini virus oqsillariga yo'naltiradi. {Z, SCH}
+Energiya tanqisligi yoki stress translyatsiya boshlanishini to'xtatuvchi signallarni faollashtiradi (integratsiyalangan stress javobi). Viruslar bu mexanizmni chetlab o'tib, o'z oqsillarini sintezlashni davom ettiradi. {SCH, M}
+## Oqsillarning vazifalari
+Sintezlangan oqsillar fermentlar sifatida kimyoviy reaksiyalarni tezlashtiradi, tuzilma oqsillari sifatida hujayra shaklini saqlaydi, antitelolar sifatida himoya qiladi, gormonlar va retseptorlar sifatida signal beradi. Virus oqsillari kapsid, qobiq, polimeraza va regulyator vazifalarini bajaradi. {Z, M}
+Oqsillar vazifasi uch o'lchamli tuzilishiga bog'liq. Bitta aminokislota o'zgarishi vazifani buzishi mumkin (o'roqsimon hujayrali anemiya). Virus oqsillaridagi mutatsiyalar antigenlik va dori sezgirligini o'zgartiradi. {Z, WSEQ}
+## Oqsil sintezining buzilishi
+Genetik mutatsiyalar, ribosoma nuqsonlari, toksinlar va dorilar oqsil sintezini buzadi. Natijada metabolik, genetik va rivojlanish kasalliklari paydo bo'ladi. Ba'zi infeksiyalarda toksinlar (difteriya, shigatoksin) translyatsiyani to'xtatadi va hujayra o'limiga olib keladi. {Z, DCL}
+Viruslar xo'jayin oqsil sintezini tanlab to'sishi (host shutoff) hujayra himoyasini susaytiradi. Bu hodisalarni bilish patogenezni tushunish va davolash nishonlarini topishga yordam beradi. {M, SCH}
+## Xulosa
+Oqsil sintezi DNK dan mRNK ga transkripsiya va mRNK dan oqsilga ribosomada translyatsiya bosqichlaridan iborat; genetik kod uchliklari aminokislotalarni belgilaydi. Viruslar xo'jayin ribosomalaridan foydalanadi va o'z strategiyalari bilan boshqaradi; sintez va buklanishni bilish antiviral dori, vaksina va diagnostika uchun zarur. {Z, M, DCL}
+
+@141 Test to'plamlarining sifati qanday mezonlar bo'yicha baholanadi?
+## Kirish
+Diagnostik test to'plamlarining sifati ularning tashxis natijalari ishonchliligini belgilovchi bir qator o'lchanadigan mezonlar bilan baholanadi. Mezonlar analitik, klinik, ishlab chiqarish va amaliy jihatlarni qamrab oladi. To'g'ri baholash noto'g'ri tashxis xavfini kamaytiradi va laboratoriyaga mos to'plamni tanlashga yordam beradi. {HOU, LQ}
+Ushbu mavzuda analitik sezgirlik, o'ziga xoslik, aniqlash chegarasi, diagnostik sezgirlik va o'ziga xoslik, bashoratli qiymatlar, takrorlanuvchanlik, to'g'rilik, chiziqlilik, xalaqit beruvchi omillar, barqarorlik, partiyalararo farq, amaliy mezonlar va xavfsizlik ketma-ket ko'rib chiqiladi. {HOU, LQ}
+## Analitik sezgirlik
+Analitik sezgirlik testning eng kam miqdordagi nishonni (antigen, nuklein kislota, antitelo) aniqlash qobiliyati. U aniqlash chegarasi (LoD) bilan ifodalanadi: namunalarning 95 foizida musbat natija beradigan eng kam konsentratsiya. PZR da bu nusxa/ml yoki IU/ml. {HOU, MU}
+Sezgirlik xalqaro standartlar (JSST) yordamida kalibrovka qilingan panellar bilan baholanadi. Past aniqlash chegarasi erta bosqich tashxisi va past virus yuklamasini aniqlash uchun muhim. {MU, HOU}
+## Analitik o'ziga xoslik
+Analitik o'ziga xoslik testning faqat nishon moddani aniqlab, boshqa moddalarga (o'xshash viruslar, boshqa mikroorganizmlar, namuna tarkibi) reaksiya bermaslik qobiliyati. Test boshqa viruslar paneli, o'zaro reaksiya beruvchi namunalar bilan sinab ko'riladi. {HOU, MU}
+Genotip va subtiplarni to'liq aniqlash ham o'ziga xoslik doirasiga kiradi (masalan, gepatit B genotiplari, gripp subtiplari). Primer mos kelmasligi noto'g'ri manfiy natija beradi. {HOU, WFLU}
+## Diagnostik sezgirlik
+Diagnostik sezgirlik kasal odamlar orasida test musbat bo'lgan ulush (haqiqiy musbat / barcha kasallar). U klinik namunalarda tasdiqlangan referens usulga nisbatan baholanadi. Skrining testlari uchun yuqori sezgirlik zarur: kasalni o'tkazib yubormaslik. {HOU, MU}
+Sezgirlik kasallik bosqichiga bog'liq: erta bosqichda antitelo testlari past (oyna davri). Baholash tadqiqotida namunalar soni va turlari (turli bosqich, genotip) yetarli bo'lishi kerak. Ishonch oralig'i beriladi. {HOU, HIVB}
+## Diagnostik o'ziga xoslik
+Diagnostik o'ziga xoslik sog'lom (kasal bo'lmagan) odamlar orasida test manfiy bo'lgan ulush. Tasdiqlovchi testlar uchun yuqori o'ziga xoslik muhim: noto'g'ri musbat natija bemorga ruhiy va tibbiy zarar keltiradi. Noto'g'ri musbat sabablari: o'zaro reaksiya, kontaminatsiya, geterofil antitelolar. {HOU, MU}
+Baholashda turli kasalliklar va sharoitlar (homiladorlik, autoimmun kasalliklar, boshqa infeksiyalar) bo'lgan namunalar kiritiladi. Natija bir xil bo'lmagan guruhlarda tekshiriladi. {HOU, LQ}
+## Bashoratli qiymatlar
+Musbat bashoratli qiymat (musbat natijaning haqiqiy kasallikni bildirish ehtimoli) va manfiy bashoratli qiymat (manfiy natijaning sog'lomlikni bildirish ehtimoli) kasallik tarqalishiga bog'liq. Kam tarqalgan kasallikda musbat bashoratli qiymat past, hatto yuqori o'ziga xoslikda ham. {HOU, MU}
+Shu sababli skrining va tasdiqlash testlari birga ishlatiladi. Natijalar populyatsiyaga mos talqin qilinadi. Test to'plami hujjatlarida bashoratli qiymatlar ko'rsatilsa, qaysi tarqalishda hisoblangani aniqlanadi. {HOU, LQ}
+## Takrorlanuvchanlik
+Takrorlanuvchanlik bir xil sharoitda (bir seriya, xodim, asbob) natijalar o'xshashligi. Qayta ishlab chiqarilish (turli kunlar, xodimlar, asboblar, partiyalar) yanada qat'iy. Ular variatsiya koeffitsienti (CV) bilan baholanadi: past CV yaxshi. Miqdoriy testlar uchun CV odatda 10–15 foizdan kam. {MU, LQ}
+Sifat testlarida chegara qiymat yaqinidagi namunalar bilan takrorlanuvchanlik tekshiriladi: past musbat namunalar ko'p marta tekshirilganda doimiy musbat bo'lishi kerak. {MU, HOU}
+## To'g'rilik va chiziqlilik
+To'g'rilik o'lchangan qiymatning haqiqiy (referens) qiymatga yaqinligi, standart materiallar, xalqaro panellar va laboratoriyalararo taqqoslash bilan baholanadi. Chiziqlilik miqdor konsentratsiya diapazonida o'lchash natijasining to'g'ri proportsionalligi, suyultirish seriyasi bilan tekshiriladi. {MU, HOU}
+O'lchash diapazoni (quyi va yuqori chegara) klinik ahamiyatli konsentratsiyalarni qamrab olishi kerak. Diapazondan yuqori namunalar suyultiriladi. Noaniqlik hisoblanadi. {MU, LQ}
+## Xalaqit beruvchi omillar
+Xalaqit beruvchi moddalar natijani buzishi mumkin: gemoliz, lipemiya, sariqlik (bilirubin), geterofil antitelolar, revmatoid omil, dorilar, antikoagulyantlar (EDTA, geparin PZR ingibitori), boshqa mikroorganizmlar. Test to'plami ularga chidamliligi tekshirilgan bo'lishi kerak. {HOU, LQ}
+Ichki nazorat ingibitorlarni aniqlaydi (PZR). Namuna turi va qadoqlash ko'rsatmada belgilangan bo'lishi kerak. {HOU, MU}
+## Barqarorlik va yaroqlilik muddati
+Reagentlar barqarorligi saqlash sharoitida (harorat, namlik, yorug'lik), ochilgandan keyin va tashishda tekshiriladi. Yaroqlilik muddati real vaqt va tezlashtirilgan sinovlar bilan belgilanadi. Muddat o'tgan yoki noto'g'ri saqlangan to'plam ishlatilmaydi. {LQ, ISO15}
+Sovuq zanjir buzilishi sifatni pasaytirishi mumkin. Datchiklar harorat nazoratini ta'minlaydi. {LQ, HOU}
+## Partiyalararo bir xillik
+Ishlab chiqaruvchi har bir partiyani chiqishdan oldin nazorat qiladi. Laboratoriya yangi partiyani musbat, manfiy va chegara nazorat namunalari bilan oldingisi bilan solishtiradi. Partiyalar orasidagi farq ruxsat etilgan chegarada bo'lishi kerak. {LQ, ISO15}
+Siljish aniqlansa, ishlab chiqaruvchiga xabar qilinadi va partiya nazorat qilinadi. Partiya raqamlari yozib boriladi. {LQ, ISO15}
+## Amaliy mezonlar
+Amaliy mezonlar: tezlik (natija vaqti), foydalanish qulayligi (qadamlar soni, texnik murakkablik), avtomatlashtirish imkoniyati, namuna hajmi, uskuna talabi, narx, yetkazib berish va xizmat ko'rsatish, ko'rsatmaning aniqligi, xavfsizlik. Laboratoriya imkoniyatlariga mos bo'lishi kerak. {HOU, LQ}
+Tezkor testlar uchun bemor yonida ishlatish imkoniyati va xodim tayyorgarligi. Hujjatlar va texnik qo'llab-quvvatlash sifat bahosining bir qismi. {LQ, ISO15}
+## Tartibga solish va sertifikatlash
+To'plamlar milliy organ ro'yxatidan o'tgan va xalqaro sifat tizimi (ISO 13485) sertifikatiga ega ishlab chiqaruvchidan bo'lishi kerak. JSST oldindan malakalash va referens panellar tayanch bo'ladi. Sertifikatlar va xavfsizlik hujjatlari tekshiriladi. {FDA, ISO15}
+Ro'yxatdan o'tmagan to'plamlardan tashxis uchun foydalanilmaydi. Yangi to'plamlar laboratoriyada tasdiqdan (verifikatsiya) o'tadi. {FDA, LQ}
+## Laboratoriyada tasdiqlash
+Laboratoriya to'plamni ishga tushirishdan oldin ishlab chiqaruvchi ko'rsatgan ko'rsatkichlarni o'z sharoitida tasdiqlaydi: ma'lum musbat va manfiy namunalar, takrorlanuvchanlik, referens usul bilan taqqoslash. Natija talab qilingan chegaradan o'tsagina ishlatiladi. {LQ, HOU}
+Tasdiqlash natijalari hujjatlashtiriladi. Muntazam ichki nazorat va tashqi sifat baholash sifatni saqlaydi. Chetga chiqishlar tahlil qilinadi. {LQ, ISO15}
+## Statistik baholash
+Natijalar statistik tahlil qilinadi: sezgirlik va o'ziga xoslik ishonch oralig'i bilan, kelishuv (kappa koeffitsienti) referens usul bilan, ROC egri chizig'i chegara tanlash uchun, Bland-Altman tahlili miqdoriy usullarni solishtirish uchun. {MU, SIM}
+Namuna hajmi yetarli bo'lishi, tanlov xatosiga yo'l qo'ymaslik zarur. Natijalar klinik ahamiyat bilan talqin qilinadi. {MU, HOU}
+## Hujjatlashtirish va farmakonazorat
+Baholash natijalari, to'plam ma'lumotlari, partiya raqamlari, xizmat yozuvlari saqlanadi. Ishlatish davomida kutilmagan natijalar, shikoyatlar ishlab chiqaruvchi va nazorat organiga xabar qilinadi. Baholash davriy takrorlanadi. {LQ, ISO15}
+Test to'plamlarini almashtirish yoki yangi versiya kiritish qayta baholashni talab qiladi. {LQ, FDA}
+## Biologik xavfsizlik
+Baholash uchun ishlatiladigan klinik namunalar va nazorat materiallari yuqumli bo'lishi mumkin. Universal ehtiyot choralari, biologik xavfsizlik shkafi va himoya vositalari ishlatiladi. Reagentlar xavfsizlik varaqasiga mos ishlanadi. {WBM, SP2}
+Sintetik va inaktivlangan nazorat materiallari xavfsiz alternativ. Chiqindi dezinfeksiya qilinadi. {WBM, SP1}
+## Xulosa
+Test to'plamlari sifati analitik sezgirlik va o'ziga xoslik, aniqlash chegarasi, diagnostik sezgirlik va o'ziga xoslik, bashoratli qiymatlar, takrorlanuvchanlik, to'g'rilik, chiziqlilik, xalaqit beruvchi omillar, barqarorlik va partiyalar bir xilligi bilan baholanadi. Amaliy mezonlar, sertifikatlash, laboratoriyada tasdiqlash va statistik tahlil tanlovni to'ldiradi. {HOU, LQ, MU}

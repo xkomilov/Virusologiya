@@ -1,0 +1,133 @@
+{
+ "number": 127,
+ "title": "127. Translyatsiya nima?",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Translyatsiya mRNK dagi genetik ma'lumot asosida ribosomalarda oqsil sintezlanishi jarayoni. U genetik axborot oqimining ikkinchi bosqichi bo'lib, nukleotid ketma-ketligini aminokislotalar ketma-ketligiga aylantiradi. Viruslar translyatsiya uchun xo'jayin hujayrasi ribosomalaridan foydalanadi. [1, 2]",
+    "Ushbu mavzuda translyatsiya tushunchasi, genetik kod, mRNK, tRNK, ribosoma, bosqichlar (boshlanish, cho'zilish, tugash), prokariot va eukariotlardagi farq, oqsilni o'zgartirish, viruslarda translyatsiya, ingibitorlar, laborator qo'llanilishi va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tushuncha va ahamiyati",
+   "content": [
+    "Translyatsiya (lotincha «ko'chirish») mRNK dagi nukleotid ketma-ketligini oqsildagi aminokislota ketma-ketligiga o'tkazadi. Har bir oqsil hujayra va virus xossalarini belgilaydi, shu sababli translyatsiya hayot jarayonining markaziy bosqichi. [1, 3]",
+    "Jarayon energiya talab qiladi (ATF va GTF). Hujayrada oqsil sintezi eng ko'p resurs sarflaydigan jarayonlardan. Uning buzilishi kasalliklarga olib keladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Genetik kod",
+   "content": [
+    "Genetik kod mRNK dagi uchlik nukleotidlar (kodonlar) aminokislotalarga mos kelishini belgilaydi. 64 ta kodondan 61 tasi aminokislotalarni, 3 tasi (UAA, UAG, UGA) to'xtash signalini kodlaydi. AUG boshlanish kodoni (metionin). [1, 2]",
+    "Kod universal (deyarli barcha organizmlarda bir xil), degenerativ (bitta aminokislotaga bir necha kodon) va qoplanmaydi. Degeneratsiya mutatsiyalar ta'sirini kamaytiradi. Universalligi gen muhandisligi imkonini beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "mRNK",
+   "content": [
+    "mRNK DNK dan transkripsiya qilinadi va oqsil kodini olib boradi. Eukariotlarda 5' kep, kodlovchi qism va 3' poli(A) dumi bor, translyatsiya boshlanishida ribosoma kepga bog'lanadi. Prokariotlarda Shayn-Dalgarno ketma-ketligi ribosomani yo'naltiradi. [1, 2]",
+    "Virus mRNK si ko'pincha o'z maxsus elementlariga ega: ichki ribosoma kirish joyi (IRES) pikornaviruslarda kep-mustaqil translyatsiya boshlaydi. Musbat qutbli virus RNK si bevosita mRNK vazifasini bajaradi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "tRNK va aminoatsil-tRNK sintetazalar",
+   "content": [
+    "tRNK aminokislotani ribosomaga olib keladi. Uning antikodoni mRNK kodoniga komplementar, 3' uchida aminokislota birikadi. Aminoatsil-tRNK sintetazalar aminokislotani to'g'ri tRNK ga biriktiradi va kodning aniqligini ta'minlaydi. [1, 2]",
+    "Har bir aminokislota uchun kamida bitta tRNK bor. Ba'zi tRNK lar bir necha kodonni taniydi (tebranish gipotezasi). tRNK modifikatsiyalari tezlik va aniqlikka ta'sir qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ribosoma",
+   "content": [
+    "Ribosoma rRNK va oqsillardan tuzilgan ikki bo'lakli (kichik va katta) kompleks. Prokariotlarda 70S (30S va 50S), eukariotlarda 80S (40S va 60S). Unda uch joy: A (aminoatsil), P (peptidil), E (chiqish). Peptid bog'ni katta bo'lak rRNK (ribozim) hosil qiladi. [1, 2]",
+    "Ribosomalar sitoplazmada erkin yoki endoplazmatik to'rga bog'langan holda. Mitoxondriyalarda ham ribosomalar bor (prokariotga o'xshash). Prokariot va eukariot ribosomalari farqi antibiotiklarni tanlab ta'sir etishga imkon beradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Boshlanish",
+   "content": [
+    "Boshlanishda kichik ribosoma bo'lagi mRNK ga bog'lanadi (eukariotlarda kepdan boshlab skanerlaydi) va AUG kodonini topadi, boshlovchi metionil-tRNK birikadi, so'ng katta bo'lak qo'shiladi. Bu boshlanish omillari (eIF) yordamida. [1, 2]",
+    "Boshlanish translyatsiyani boshqarishning asosiy nuqtasi. Viruslar boshlanish omillarini o'zgartirib, hujayra oqsili sintezini to'xtatadi va virus oqsillarini ustuvor qiladi (host shutoff). [2, 3]"
+   ]
+  },
+  {
+   "heading": "Cho'zilish",
+   "content": [
+    "Cho'zilishda A joyga mos aminoatsil-tRNK keladi (elongatsiya omillari, GTF energiyasi), peptid bog' hosil bo'ladi, ribosoma bir kodon oldinga siljiydi (translokatsiya), tRNK lar siljiydi. Sikl takrorlanib, peptid zanjiri uzayadi. [1, 2]",
+    "Tezlik prokariotlarda soniyasiga 15–20 aminokislota, eukariotlarda 3–5. Bir mRNK da bir necha ribosoma bir vaqtda ishlaydi (polisoma). Xatolar chastotasi past, 10^-4. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tugash",
+   "content": [
+    "Ribosoma to'xtash kodoniga yetganda ozod qiluvchi omillar (RF, eRF) bog'lanadi, peptidil-tRNK gidrolizlanadi, tayyor oqsil va mRNK, ribosoma bo'laklari ajraladi. Ribosoma qayta ishlatiladi. [1, 2]",
+    "Ayrim viruslar to'xtash kodonini «o'qib o'tish» (readthrough) yoki ramka siljishi (frameshifting) bilan boshqa oqsillarni ham olishadi (OIV gag-pol, koronavirus ORF1ab). [7, 8]"
+   ]
+  },
+  {
+   "heading": "Prokariot va eukariotlardagi farqlar",
+   "content": [
+    "Prokariotlarda translyatsiya transkripsiya bilan birga (sitoplazmada), mRNK polisistronli, ribosoma 70S. Eukariotlarda translyatsiya sitoplazmada (transkripsiyadan keyin), mRNK monosistronli, ribosoma 80S, boshlanish murakkabroq. [1, 3]",
+    "Antibiotiklar (tetratsiklin, makrolidlar, aminoglikozidlar, xloramfenikol) bakterial ribosomani tanlab to'sadi, shu sababli viruslarga ta'sir qilmaydi. Antibiotiklar virusli infeksiyalarda samarasiz. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Oqsillarni o'zgartirish",
+   "content": [
+    "Translyatsiyadan keyin oqsillar proteolitik qirqiladi, glikozillanadi, fosforillanadi, buklanadi (shaperonlar yordamida) va maqsad joyiga yo'naltiriladi. Ko'p virus oqsillari katta poliproteindan proteaza bilan qirqiladi (pikorna, flavi, OIV). [1, 2]",
+    "Virus proteazalari antiviral dorilar nishoni (OIV proteaza ingibitorlari, gepatit C NS3, SARS-CoV-2 Mpro: nirmatrelvir). Glikozillanish virus yuza oqsillari immun qochishida rol o'ynaydi. [6, 8]"
+   ]
+  },
+  {
+   "heading": "Viruslarda translyatsiya",
+   "content": [
+    "Viruslar o'z ribosomasiga ega emas, shu sababli xo'jayin mexanizmidan foydalanadi va uni o'z foydasiga o'zgartiradi. Musbat qutbli RNK viruslari genomi bevosita translyatsiya qilinadi, manfiy qutbli viruslar avval mRNK sintezlaydi. DNK viruslari xo'jayin yadrosida mRNK oladi. [2, 5]",
+    "Strategiyalar: IRES, poliprotein, ramka siljishi, subgenomik mRNK, alternativ boshlanish. Virus xo'jayin oqsil sintezini to'xtatishi mumkin. Bu virus ko'payishini va patogenezni belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Translyatsiya ingibitorlari",
+   "content": [
+    "Translyatsiyani to'suvchi moddalar: sikloheksimid (eukariot), puromitsin, antibiotiklar (bakterial). Interferon tizimi PKR va OAS/RNaza L orqali virus translyatsiyasini to'xtatadi. Ba'zi antiviral dorilar virus oqsil sintezi yoki qirqilishini to'sadi. [3, 6]",
+    "Difteriya toksini va ritsin kabi toksinlar translyatsiyani buzadi. mRNK vaksinalar hujayrada translyatsiya orqali antigen hosil qiladi. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Laborator qo'llanilishi",
+   "content": [
+    "Translyatsiyani o'rganish: hujayrasiz tizimlar (retikulotsit lizati, bug'doy kurtagi), radioaktiv aminokislota belgilari, Western blotting (oqsil miqdori), massa-spektrometriya, ribosoma profilaktikasi (ribosome profiling). Natijalar gen ifodasini va virus ta'sirini ko'rsatadi. [4, 10]",
+    "Rekombinant oqsillar bakteriya, xamirturush, hasharot va sutemizuvchi hujayralarida translyatsiya orqali ishlab chiqariladi (diagnostik antigenlar, vaksinalar: gepatit B HBsAg). [9, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Hujayrasiz va rekombinant oqsil tizimlari bilan ishlash xavf baholashini talab qiladi, ayniqsa virus oqsillari yoki toksinlar ishlab chiqarilganda. Xavfli toksinlar (ritsin, difteriya) maxsus ruxsat va ehtiyotni talab qiladi. [12, 13]",
+    "Kimyoviy ingibitorlar (sikloheksimid) zaharli, shu sababli himoya vositalari va tutatuvchi shkafda ishlatiladi. Chiqindi alohida yig'iladi. [12, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Translyatsiya mRNK dagi genetik kod asosida ribosomada oqsil sintezlash jarayoni bo'lib, tRNK, aminoatsil-tRNK sintetazalar va ribosoma ishtirokida boshlanish, cho'zilish va tugash bosqichlaridan o'tadi. Viruslar xo'jayin ribosomasidan foydalanadi va o'z strategiyalari (IRES, poliprotein) bilan boshqaradi; translyatsiya va oqsilni qirqish antiviral dorilar nishoni hisoblanadi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

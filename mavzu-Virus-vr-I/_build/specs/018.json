@@ -1,0 +1,132 @@
+{
+ "number": 18,
+ "title": "18. Nospesifik immunitet.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nospesifik, ya'ni tug'ma, immunitet organizmning har qanday patogenga qarshi birinchi va tezkor himoya tizimi bo'lib, oldindan uchrashuvni talab qilmaydi va xotira hosil qilmaydi. U jismoniy to'siqlar, hujayralar, eruvchan omillar va yallig'lanishdan iborat. Virusli infeksiyalarda interferon va NK-hujayralar muhim rol o'ynaydi. [1, 2]",
+    "Ushbu mavzuda tug'ma immunitet tushunchasi, to'siqlar, fagotsitlar, NK-hujayralar, komplement, interferonlar, patogenni tanish retseptorlari, yallig'lanish, ekstrasellyulyar tuzoqlar, virusdan qochish, spesifik immunitet bilan aloqasi va klinik ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tushuncha va xususiyatlari",
+   "content": [
+    "Nospesifik immunitet tug'ilishdan mavjud, patogenning umumiy molekulyar naqshlarini tanib, soatlar ichida ishlaydi. Uning javobi antigenga xos emas va qayta uchrashuvda kuchaymaydi. U adaptiv javobni boshlash va yo'naltirishda ham muhim. [1, 3]",
+    "Asosiy komponentlar: epiteliy to'siqlari, fagotsitar hujayralar (neytrofil, makrofag), dendrit hujayralar, NK-hujayralar, komplement va sitokinlar, shuningdek interferonlar. Virusli infeksiyalarda ular birinchi hafta himoyasini ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Jismoniy va kimyoviy to'siqlar",
+   "content": [
+    "Teri va shilliq qavatlar patogenlarning kirishiga mexanik to'siq bo'ladi. Nafas yo'llarining kipriklari va shilimshiq, oshqozon kislotasi, ko'z yoshi, so'lak (lizotsim), defensinlar kabi kimyoviy omillar virus va bakteriyalarni yo'q qiladi. [1, 2]",
+    "Shilliq qavatdagi normal mikroflora patogenlar bilan raqobatlashadi. To'siqlar shikastlansa (kuyish, jarohat, quruq shilliq qavat, chekish), infeksiya xavfi oshadi. Qobiqsiz viruslar kislotaga chidamli. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Fagotsitlar",
+   "content": [
+    "Neytrofillar va makrofaglar patogenlarni fagotsitoz qiladi, ichida oksidlovchi moddalar va fermentlar bilan parchalaydi. Viruslarga qarshi makrofaglar zararlangan hujayralarni yutib tozalaydi va sitokinlar chiqaradi. Dendrit hujayralar antigenni T-limfotsitlarga taqdim etadi. [1, 2]",
+    "Ba'zi viruslar (OIV, denge, Ebola) makrofaglarni zararlab, ularda ko'payadi. Fagotsitlar etarli bo'lmasa (neytropeniya), infeksiya og'ir kechadi. Fagotsitoz opsonizatsiya (antitelo, komplement) bilan kuchayadi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "NK-hujayralar",
+   "content": [
+    "Tabiiy killer (NK) hujayralar zararlangan va o'sma hujayralarini oldindan sensibilizatsiyasiz o'ldiradi. Ular MHC-I molekulalari kam bo'lgan hujayralarni taniydi («o'zini yo'qotgan») va perforin va granzimlar bilan nobud qiladi. Ular IFN-γ ishlab chiqaradi. [1, 2]",
+    "Ko'p viruslar MHC-I ni kamaytirib, T-hujayralardan qochadi, lekin bu NK-hujayralarni faollashtiradi. Gerpesviruslar (sitomegalovirus) NK-hujayralardan qochish mexanizmlariga ega. NK tanqisligi gerpesvirus infeksiyalarini og'irlashtiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Patogenni tanish retseptorlari",
+   "content": [
+    "Naqshni tanish retseptorlari (PRR) patogenlarning saqlangan tuzilmalarini (PAMP) taniydi. Toll-o'xshash retseptorlar (TLR3 – ikki zanjirli RNK, TLR7/8 – bir zanjirli RNK, TLR9 – DNK), RIG-I o'xshash retseptorlar (sitoplazmatik RNK), cGAS-STING (sitoplazmatik DNK). [1, 3]",
+    "Retseptorlar faollashgach, signal yo'llari (NF-κB, IRF3, IRF7) interferonlar va yallig'lanish sitokinlari ishlab chiqarilishini boshlaydi. Bu virusga qarshi holatni tezkor yaratadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Interferonlar",
+   "content": [
+    "I tur interferonlar (IFN-α, IFN-β) virus infeksiyasiga javob sifatida ishlab chiqariladi. Ular qo'shni hujayralarni virusga qarshi holatga o'tkazadi: virus RNK ni parchalovchi va translyatsiyani to'xtatuvchi fermentlar (OAS-RNaseL, PKR, Mx) induksiya qilinadi. [1, 2]",
+    "Interferon virus tabiatidan qat'i nazar ishlaydi, shu sababli nospesifik. U NK va T-hujayralarni ham faollashtiradi. III tur interferonlar (IFN-λ) shilliq qavatda ishlaydi. Interferon preparatlari gepatit B va C davosida ishlatilgan. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Komplement tizimi",
+   "content": [
+    "Komplement alternativ va lektin yo'llar bilan nospesifik faollashadi: patogen yuzasi komplementni bog'laydi, opsonizatsiya, fagotsitozni kuchaytirish va membrana hujum kompleksi orqali hujayralarni yemirish. Qobiqli viruslar lizis qilinishi mumkin. [1, 2]",
+    "Anafilatoksinlar (C3a, C5a) yallig'lanishni kuchaytiradi. Komplement tanqisligi takroriy infeksiyalarga olib keladi. Ba'zi viruslar komplement inhibitorlarini xo'jayindan «o'g'irlaydi». [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yallig'lanish",
+   "content": [
+    "Yallig'lanish infeksiya o'chog'iga fagotsitlar va eruvchan omillarni jalb qiluvchi reaksiya. Sitokinlar (IL-1, IL-6, TNF-α) qon tomirlari o'tkazuvchanligini oshiradi, isitma va o'tkir faza oqsillarini (S-reaktiv oqsil) chaqiradi. Bu himoya, lekin ortiqcha bo'lsa zararli. [1, 2]",
+    "Og'ir virusli infeksiyalarda (gripp, SARS-CoV-2, Ebola) sitokin «to'foni» to'qima shikastlanishi va ko'p a'zolar yetishmovchiligini keltirib chiqaradi. Shuning uchun immun javob muvozanati muhim. [6, 8]"
+   ]
+  },
+  {
+   "heading": "Isitma va o'tkir faza reaksiyasi",
+   "content": [
+    "Isitma pirogen sitokinlar (IL-1, IL-6, TNF) gipotalamusga ta'siri bilan paydo bo'ladi, virus ko'payishini susaytirishi va immun javobni kuchaytirishi mumkin. O'tkir faza oqsillari (S-reaktiv oqsil, ferritin, fibrinogen) jigarda sintezlanadi. [1, 2]",
+    "Laborator tahlilda bu oqsillar yallig'lanish ko'rsatkichi sifatida o'lchanadi. Viruslarda prokalsitonin odatda past, bakterial infeksiyada yuqori bo'ladi, bu farqlashga yordam beradi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Virusning nospesifik immunitetdan qochishi",
+   "content": [
+    "Viruslar interferon ishlab chiqarilishini yoki signalini to'sadi: gripp NS1, koronavirus nsp1 va ORF6, Ebola VP35 va VP24, gepatit C NS3/4A. Ayrim viruslar PRR signalini buzadi yoki MHC-I ni kamaytiradi. [1, 8]",
+    "Qochish qobiliyati virusning patogenligini belgilaydi. Qochish oqsillari yo'q (o'chirilgan) virus kuchsizlangan vaksina shtamm sifatida ishlatilishi mumkin. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Tug'ma va adaptiv immunitet aloqasi",
+   "content": [
+    "Tug'ma immunitet adaptiv javobni boshlaydi va yo'naltiradi: dendrit hujayralar antigenni T-hujayralarga taqdim etadi, sitokinlar T-hujayra turini belgilaydi. Adjuvantlar vaksinalarda tug'ma retseptorlarni faollashtirib, javobni kuchaytiradi. [1, 10]",
+    "Tug'ma javob tezkor, lekin kam o'ziga xos, adaptiv javob sekin, lekin aniq va xotiraga ega. Birgalikda ular samarali himoya hosil qiladi. Ayrim tug'ma immun hujayralar «o'rgatilgan immunitet» (trained immunity) ko'rsatadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Laborator baholash",
+   "content": [
+    "Tug'ma immunitet baholash: leykotsitlar va neytrofillar soni, fagotsitar faollik, NK-hujayralar (oqimli sitometriya), komplement komponentlari (C3, C4, CH50), interferon va sitokinlar (immunoferment tahlili), S-reaktiv oqsil. Genetik tahlil tug'ma tanqisliklarni aniqlaydi. [1, 9]",
+    "Natijalar yosh normasi va klinik holat bilan talqin qilinadi. Takroriy og'ir infeksiyalar bo'lsa, immunologik tekshiruv tug'ma tanqislikni istisno qilish uchun o'tkaziladi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Klinik ahamiyati",
+   "content": [
+    "Tug'ma immunitet tanqisliklari (komplement, fagotsitlar, TLR yo'li, interferon yo'li) og'ir yoki takroriy infeksiyalar bilan namoyon bo'ladi. Masalan, TLR3 yoki interferon yo'li nuqsonlari gerpes ensefaliti va og'ir COVID-19 bilan bog'langan. [1, 8]",
+    "Davolash: immunoglobulin, interferon, o'zak hujayra transplantatsiyasi yoki gen terapiyasi tanqislik turiga qarab. Tug'ma javobni modulyatsiya qiluvchi dorilar (steroidlar, anti-sitokin) og'ir yallig'lanishda ishlatiladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Immun tanqisligi bo'lgan odamlar virus bilan ishlashda va infeksiya xavfi bo'lgan joyda ehtiyotkorlik talab qiladi. Laboratoriya xodimlari uchun immun holat va emlash tekshiriladi. Interferon va sitokinlarni o'lchashda namunalar xavfsiz ishlanadi. [4, 12]",
+    "Immunologik tadqiqotlarda ishlatiladigan hujayra liniyalari va viruslar xavf guruhiga mos darajada saqlanadi. Chiqindi dezinfeksiya qilinadi. [4, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Nospesifik immunitet to'siqlar, fagotsitlar, NK-hujayralar, komplement, interferonlar va yallig'lanish orqali infeksiyaga tezkor javob beradi, xotira hosil qilmaydi va adaptiv immunitetni boshlaydi. Viruslarga qarshi interferon tizimi asosiy, viruslar esa uni bostirishga moslashgan; tug'ma javob buzilishi og'ir infeksiyalarga olib keladi. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "number": 139,
+ "title": "139. Oqsil sintezi haqida qisqacha ma'lumot.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Oqsil sintezi hujayra irsiy axborotini funksional oqsillarga aylantirish jarayoni bo'lib, transkripsiya va translyatsiya bosqichlaridan iborat. Oqsillar ferment, tuzilma, transport, signal va himoya vazifalarini bajaradi. Viruslar oqsil sintezi uchun xo'jayin hujayrasining mexanizmidan foydalanadi. [1, 2]",
+    "Ushbu mavzuda markaziy dogma, transkripsiya, RNK protsessing, translyatsiya, genetik kod, ribosoma, boshlanish, cho'zilish, tugash, oqsil buklanishi va o'zgarishi, virus oqsil sintezi, boshqarish, ingibitorlar va laborator ahamiyati qisqacha ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Markaziy dogma",
+   "content": [
+    "Genetik axborot oqimi DNK dan RNK ga (transkripsiya) va RNK dan oqsilga (translyatsiya) yo'nalgan. Bu «markaziy dogma» (Krik). Istisnolar: retroviruslarda RNK dan DNK ga teskari transkripsiya va ba'zi viruslarda RNK replikatsiyasi. [1, 3]",
+    "Oqsil sintezi gen ifodasi deb ataladi. Har bir hujayra turi genlarning faqat bir qismini ifodalaydi, bu hujayra turlarining farqini belgilaydi. Ifodalanish boshqariladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Transkripsiya",
+   "content": [
+    "Transkripsiyada RNK polimeraza DNK matritsasi asosida komplementar mRNK sintezlaydi. Jarayon promotordan boshlanadi, cho'ziladi va tugash signali bilan to'xtaydi. Eukariotlarda hosil bo'lgan pre-mRNK kep, poli(A) dumi oladi va intronlari splaysing bilan olib tashlanadi. [1, 2]",
+    "Yetuk mRNK yadrodan sitoplazmaga chiqadi. Bakteriyalarda transkripsiya va translyatsiya bir vaqtda ketadi. Viruslar xo'jayin polimerazasini yoki o'z polimerazasini ishlatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genetik kod",
+   "content": [
+    "mRNK dagi uchlik nukleotidlar (kodonlar) aminokislotalarni belgilaydi. 61 kodon aminokislotalar, 3 kodon to'xtash signali; AUG boshlanish. Kod universal va degenerativ (bir aminokislotaga bir necha kodon). Bu sintez aniqligi va mutatsiyalardan himoyalanishni ta'minlaydi. [1, 2]",
+    "Kodonlar ketma-ketligi oqsil aminokislotalar ketma-ketligini belgilaydi. O'qish ramkasi siljishi butunlay boshqa oqsilga olib keladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ribosoma va tRNK",
+   "content": [
+    "Ribosoma oqsil sintezi joyi: rRNK va oqsillardan iborat kichik va katta bo'laklar. tRNK antikodoni mRNK kodoniga komplementar bo'lib, tegishli aminokislotani olib keladi. Aminoatsil-tRNK sintetazalar tRNK ni to'g'ri aminokislota bilan zaryadlaydi. [1, 2]",
+    "Ribosomada A, P va E joylar bor. Katta bo'lakning peptidiltransferaza markazi (rRNK) peptid bog' hosil qiladi. Ribosomalar eukariotlarda 80S, bakteriyalarda 70S. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Boshlanish, cho'zilish, tugash",
+   "content": [
+    "Boshlanishda ribosoma mRNK ga bog'lanib, AUG kodoni topiladi, boshlovchi metionil-tRNK birikadi. Cho'zilishda aminoatsil-tRNK kirib, peptid bog' hosil bo'ladi, ribosoma siljiydi; tsikl takrorlanadi. To'xtash kodonida ozod qiluvchi omil oqsilni ajratadi. [1, 2]",
+    "Jarayon energiya (GTF) talab qiladi. Tezlik soniyasiga bir necha aminokislota. Bir mRNK da bir necha ribosoma (polisoma) bir vaqtda ishlaydi, shu sababli sintez samarali. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Oqsil buklanishi va o'zgarishi",
+   "content": [
+    "Sintezlangan polipeptid shaperonlar yordamida uch o'lchamli tuzilmaga o'raladi. Noto'g'ri buklangan oqsillar proteasomada parchalanadi. Translyatsiyadan keyin oqsillar qirqiladi, glikozillanadi, fosforillanadi, ulanadi va kerakli joyga yo'naltiriladi. [1, 3]",
+    "Buklanish buzilishi kasalliklarga (prion, amiloid) olib keladi. Virus oqsillari ko'pincha poliproteindan proteazalar yordamida qirqilib faollashadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Virus oqsil sintezi",
+   "content": [
+    "Viruslar o'z ribosomasiga ega emas va xo'jayin ribosomalaridan foydalanadi. Musbat qutbli RNK viruslarining genomi bevosita mRNK sifatida translyatsiya qilinadi. Manfiy qutbli viruslar avval mRNK sintezlaydi. DNK viruslari xo'jayin yadrosida transkripsiya oladi. [2, 6]",
+    "Viruslar xo'jayin oqsil sintezini to'xtatib, o'z mRNK larini ustuvor qilishi mumkin. Maxsus strategiyalar: IRES, ramka siljishi, poliprotein, subgenomik mRNK. Virus oqsillari strukturaviy (kapsid, qobiq) va noturktural (polimeraza, proteaza) bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Boshqarish",
+   "content": [
+    "Oqsil sintezi bir necha darajada boshqariladi: transkripsiya (promotor, transkripsiya omillari), RNK protsessing (alternativ splaysing), mRNK barqarorligi, translyatsiya boshlanishi, oqsil parchalanishi. Hujayra signal yo'llari (mTOR) sintezni muhitga moslashtiradi. [1, 3]",
+    "Virus infeksiyasida interferon javobi (PKR) translyatsiyani to'xtatadi, virus esa buni chetlab o'tishga harakat qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Ingibitorlar va dorilar",
+   "content": [
+    "Oqsil sintezini to'suvchi moddalar: antibiotiklar (tetratsiklin, makrolidlar, aminoglikozidlar), sikloheksimid, puromitsin; toksinlar (difteriya, ritsin). Antibiotiklar bakterial ribosomani nishonga oladi va viruslarga ta'sir qilmaydi. [2, 5]",
+    "Virus oqsillarini qirqish (proteaza ingibitorlari) OIV, gepatit C va COVID-19 davolashda ishlatiladi. Antiviral dorilar virus polimerazasi va proteazasi kabi mexanizmlarni nishonga oladi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Laborator ahamiyati",
+   "content": [
+    "Oqsil ifodasini baholash: Western blot, IFT, immunofluoressensiya, massa-spektrometriya, oqsil miqdori tahlillari. Rekombinant oqsil ishlab chiqarish (E. coli, xamirturush, hasharot va sutemizuvchi hujayralari) diagnostik antigenlar va vaksinalar (HBsAg) yaratadi. [8, 9]",
+    "mRNK vaksinalar hujayrada antigen oqsilini sintezlatish uchun mRNK ni yetkazadi. Hujayrasiz sintez tizimlari tadqiqotlarda ishlatiladi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Oqsil ifodasi va tozalashda ishlatiladigan viruslar (vektorlar) va toksik oqsillar xavf baholashini talab qiladi. Kimyoviy ingibitorlar va reagentlar zaharli bo'lishi mumkin. Tutatuvchi shkaf va himoya vositalari ishlatiladi. [10, 11]",
+    "Rekombinant hujayra kulturalari va transgen organizmlar biologik xavfsizlik darajasiga mos saqlanadi. Chiqindi inaktivlanadi. [10, 12]"
+   ]
+  },
+  {
+   "heading": "Oqsil sintezi va hujayra energiyasi",
+   "content": [
+    "Oqsil sintezi hujayra energiyasining katta qismini sarflaydi: har bir peptid bog' hosil bo'lishi uchun bir necha yuqori energiyali fosfat bog'i ishlatiladi. Shu sababli hujayra ozuqa yetishmaganda sintez tezligini pasaytiradi. Virus bilan zararlanish hujayra resurslarini virus oqsillariga yo'naltiradi. [1, 3]",
+    "Energiya tanqisligi yoki stress translyatsiya boshlanishini to'xtatuvchi signallarni faollashtiradi (integratsiyalangan stress javobi). Viruslar bu mexanizmni chetlab o'tib, o'z oqsillarini sintezlashni davom ettiradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Oqsillarning vazifalari",
+   "content": [
+    "Sintezlangan oqsillar fermentlar sifatida kimyoviy reaksiyalarni tezlashtiradi, tuzilma oqsillari sifatida hujayra shaklini saqlaydi, antitelolar sifatida himoya qiladi, gormonlar va retseptorlar sifatida signal beradi. Virus oqsillari kapsid, qobiq, polimeraza va regulyator vazifalarini bajaradi. [1, 2]",
+    "Oqsillar vazifasi uch o'lchamli tuzilishiga bog'liq. Bitta aminokislota o'zgarishi vazifani buzishi mumkin (o'roqsimon hujayrali anemiya). Virus oqsillaridagi mutatsiyalar antigenlik va dori sezgirligini o'zgartiradi. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Oqsil sintezining buzilishi",
+   "content": [
+    "Genetik mutatsiyalar, ribosoma nuqsonlari, toksinlar va dorilar oqsil sintezini buzadi. Natijada metabolik, genetik va rivojlanish kasalliklari paydo bo'ladi. Ba'zi infeksiyalarda toksinlar (difteriya, shigatoksin) translyatsiyani to'xtatadi va hujayra o'limiga olib keladi. [1, 5]",
+    "Viruslar xo'jayin oqsil sintezini tanlab to'sishi (host shutoff) hujayra himoyasini susaytiradi. Bu hodisalarni bilish patogenezni tushunish va davolash nishonlarini topishga yordam beradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Oqsil sintezi DNK dan mRNK ga transkripsiya va mRNK dan oqsilga ribosomada translyatsiya bosqichlaridan iborat; genetik kod uchliklari aminokislotalarni belgilaydi. Viruslar xo'jayin ribosomalaridan foydalanadi va o'z strategiyalari bilan boshqaradi; sintez va buklanishni bilish antiviral dori, vaksina va diagnostika uchun zarur. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021."
+ ]
+}

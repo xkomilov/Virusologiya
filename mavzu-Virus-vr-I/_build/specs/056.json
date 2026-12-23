@@ -1,0 +1,107 @@
+{
+ "number": 56,
+ "title": "56. Viruslarning murakkab oqsillari, vazifalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusning murakkab oqsillari deb bir necha tarkibiy qismdan iborat yoki qo'shimcha o'zgarishlarga uchragan oqsillarga aytiladi: glikoproteinlar, lipoproteinlar, fosfoproteinlar, nukleoproteinlar va fermentlar. Ular virion tuzilishi, hujayraga kirish, ko'payish va immun javobda asosiy rol o'ynaydi. [1, 2]",
+    "Ushbu mavzuda glikoproteinlar, fermentlar, regulyator oqsillar, transmembrana oqsillar, ion kanallari, fuziya oqsillari, immunitetni boshqaruvchi oqsillar, fosforlanish va proteolitik ishlov, vazifalari va tibbiy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Glikoproteinlar",
+   "content": [
+    "Glikoproteinlar qand zanjirlari birikkan oqsillar bo'lib, qobiqli viruslarning tashqi yuzasida joylashadi. Ular xo'jayin hujayra fermentlari yordamida glikozillanadi: endoplazmatik to'r va Golji apparatida. Qand zanjirlari oqsil buklanishi, barqarorligi va immunitetdan yashirinishida ishtirok etadi. [1, 2]",
+    "Glikoproteinlar retseptorga bog'lanish, membrana birlashishi va neytrallovchi antitelolar nishoni vazifalarini bajaradi. Gripp gemagglyutinini, OIV gp120, koronavirus spayk oqsili misollar. Glikozillanish naqshi antigen o'zgarishi bilan birga o'zgaradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Fuziya oqsillari",
+   "content": [
+    "Fuziya oqsillari virus va hujayra membranalarini birlashtiradi. Ular uch xil sinfga bo'linadi: I sinf (gripp HA, OIV gp41, koronavirus S, paramiksoviruslar F), II sinf (flaviviruslar E, togaviruslar) va III sinf (rabdoviruslar G, gerpesvirus gB). Hamma sinf konformatsion o'zgarishlarga uchraydi. [2, 4]",
+    "Fuziya oqsili boshlang'ich holatda barqaror va tetik bilan faollashadi: retseptor bog'lanishi yoki kislotali pH. Faollashgan oqsil fuziya peptidini hujayra membranasiga kiritib, ikki membranani yaqinlashtiradi. Bu jarayon antitelo va dorilar uchun nishon. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Proteazalar",
+   "content": [
+    "Virus proteazalari poliproteinlarni funksional oqsillarga bo'ladi va virus yetilishida zarur. Pikornaviruslarda 2A va 3C, OIV da proteaza, koronavirusda PLpro va 3CLpro, gepatit C da NS3/4A. Proteaza ingibitorlari OIV, gepatit C va COVID-19 davolashda ishlatiladi. [1, 5]",
+    "Proteazalarning vazifasi yetilmagan zarrachani infeksion qilish. Ular virusga xos va hujayra proteazalaridan farq qiladi, shuning uchun nishon sifatida tanlangan. Proteaza faolligi ingibitor ta'sirida to'xtasa, yuqumsiz zarrachalar hosil bo'ladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Polimerazalar va replikaza oqsillari",
+   "content": [
+    "RNK-bog'liq RNK polimeraza RNK viruslarining genomini ko'paytiradi va mRNK sintezlaydi, teskari transkriptaza retroviruslarda RNK dan DNK sintezlaydi, DNK polimeraza DNK viruslarida replikatsiyani ta'minlaydi. Ular ko'pincha ko'p domenli oqsil majmuasi. [1, 2]",
+    "Polimerazalar xatolarni tuzatmaganligi (ko'p RNK viruslarida) sababli mutatsiya tezligi yuqori. Nukleozid analoglari va boshqa ingibitorlar ularni to'sadi: asiklovir, zidovudin, remdesivir, sofosbuvir. Polimerazalar dori nishonlarining asosiy guruhi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Teskari transkriptaza va integraza",
+   "content": [
+    "Retrovirus teskari transkriptazasi RNK-bog'liq DNK polimeraza, RNaza H va DNK-bog'liq DNK polimeraza faolliklariga ega. U RNK dan ikki zanjirli DNK hosil qiladi. Integraza DNK ni hujayra xromosomasiga qo'shadi. [1, 5]",
+    "Bu fermentlar OIV davolashning asosiy nishonlari: nukleozid va nonnukleozid teskari transkriptaza ingibitorlari hamda integraza ingibitorlari. Ularning yuqori samaradorligi virus ko'payishini deyarli to'liq bostiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Neyraminidaza va boshqa fermentlar",
+   "content": [
+    "Gripp neyraminidazasi sialik kislota bog'lanishlarini parchalab, virusni hujayradan ajratadi va nafas yo'llari shilimshig'ini yengib o'tishga yordam beradi. Neyraminidaza ingibitorlari oseltamivir va zanamivir. [1, 6]",
+    "Boshqa virus fermentlari: gerpesvirus timidinkinazasi, poksvirus kapping fermentlari, adenovirus proteazasi, helikaza va ekzonukleaza. Timidinkinaza asiklovirni faollashtirib, gerpes davolashda selektivlik beradi. Fermentlar virusning noyob nishonlari. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Ion kanallari va viroporinlar",
+   "content": [
+    "M2 gripp oqsili protonli kanal bo'lib, virion ichi pH ni boshqaradi va qobiqni yo'qotishda ishtirok etadi. E oqsili koronavirusda, p7 gepatit C da, Vpu OIV da ion kanali sifatida ishlaydi. Bu viroporinlar deb ataladi. [1, 5]",
+    "Viroporinlar hujayra membranasi o'tkazuvchanligini o'zgartirib, virus chiqishi va yig'ilishiga yordam beradi. Ularning ba'zilari, masalan M2, dori nishoni. Viroporinlarning vazifalari hali to'liq o'rganilmagan. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Regulyator oqsillar",
+   "content": [
+    "Regulyator oqsillar virus gen ifodasi va ko'payishini boshqaradi: OIV tat va rev, HTLV tax va rex, gerpesvirus erta oqsillari. Tat transkripsiyani kuchaytiradi, rev esa to'liq uzunlikdagi RNK ni yadrodan chiqaradi. Ular hujayra faoliyatiga ham ta'sir qiladi. [1, 2]",
+    "Bunday oqsillar virus uchun muhim, lekin virionning asosiy qismi emas. Ular dori va vaksina uchun potensial nishon, masalan OIV tat vaksinasi tadqiqot bosqichida. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Immunitetni boshqaruvchi oqsillar",
+   "content": [
+    "Viruslar immun javobni bostirish uchun oqsillar sintezlaydi: OIV Nef, Vif, Vpu, gripp NS1, koronavirus ORF oqsillari, poksvirus sitokin bog'lovchi oqsillari, gerpesvirus gistomoslik molekulalarini yo'qotuvchi oqsillar. Ular interferon va T-hujayra javobini cheklaydi. [2, 8]",
+    "Bu oqsillar virulentlikning muhim omillari. Ularni o'chirish bilan susaytirilgan, ya'ni attenuatsiyalangan, viruslar olinadi. Shu sababli immunitetdan qochish oqsillari vaksina va davolash strategiyalarida hisobga olinadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Fosforlanish va proteolitik ishlov",
+   "content": [
+    "Virus oqsillari xo'jayin kinazalari ta'sirida fosforlanadi, bu oqsil faolligi va yig'ilishini boshqaradi. Ba'zan oqsillar glikozillanadi, lipidlanadi (miristoillanadi), atsetillanadi va qirqiladi. Bu o'zgarishlar oqsilning vazifasi va joylashuvini belgilaydi. [1, 2]",
+    "Proteolitik ishlov, masalan gemagglyutinin HA0 ning HA1 va HA2 ga ajralishi, glikoproteinni infeksion faol holga o'tkazadi. Ishlov joyidagi mutatsiyalar patogenlikni o'zgartiradi, bu qush grippi patogenligida ko'rinadi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Tashxis va dori nishoni sifatida",
+   "content": [
+    "Murakkab oqsillar tashxis testlarining antigenlari yoki nishonlari: glikoproteinlar antitelo aniqlash uchun, proteaza yoki polimeraza genlari polimeraza zanjir reaksiyasi uchun, nukleoprotein antigen testlari uchun. Oqsillarning saqlangan joylari tashxis usulini ishonchli qiladi. [1, 9]",
+    "Antiviral dorilarning aksariyati murakkab oqsillarga qaratilgan: proteaza, polimeraza, integraza, neyraminidaza, fuziya oqsillari. Ularning tuzilishini bilish yangi dori yaratishda asos bo'ladi, chidamlilik mutatsiyalarini tushuntiradi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslarning murakkab oqsillari glikoproteinlar, fuziya oqsillari, proteazalar, polimerazalar, neyraminidaza, viroporinlar, regulyator va immunitetni boshqaruvchi oqsillardan iborat. Ular hujayraga kirish, ko'payish, yetilish va immunitetdan qochishda hal qiluvchi rol o'ynab, tashxis va antiviral davolash uchun asosiy nishon bo'ladi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "number": 110,
+ "title": "110. Gripp viruslarining antigen dreyfi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Antigen dreyfi gripp viruslarida yuzaki glikoproteinlar, ya'ni gemagglyutinin (HA) va neyraminidaza (NA), genlaridagi nuqtaviy mutatsiyalar to'planishi natijasida antigen xossalarining asta-sekin o'zgarishi. U har yili mavsumiy epidemiyalarning sababi bo'lib, vaksina tarkibini muntazam yangilashni talab qiladi. [1, 2]",
+    "Ushbu mavzuda gripp virusi tuzilishi, antigen dreyfi mexanizmi, antigen shifti bilan farqi, HA va NA o'zgarishi, immun javobdan qochish, epidemiologiya, kuzatuv, vaksina tarkibini tanlash, laborator usullar, ahamiyati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Gripp virusi tuzilishi",
+   "content": [
+    "Gripp viruslari Orthomyxoviridae oilasiga kiradi: A, B, C va D tiplari. A va B odam epidemiyalarini chaqiradi. Virion qobiqli, sharsimon yoki ipsimon, manfiy qutbli bir zanjirli segmentlangan RNK (A va B da 8 segment). Yuzasida HA va NA glikoproteinlari. [1, 3]",
+    "HA hujayra retseptoriga (sialik kislota) bog'lanishni va membrana qo'shilishini ta'minlaydi, NA yangi virionlarni hujayradan ajratadi. Neytrallovchi antitelolar asosan HA ga, ba'zilari NA ga qaratilgan. Gripp A subtiplari HA (H1–H18) va NA (N1–N11) ga qarab. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antigen dreyfi mexanizmi",
+   "content": [
+    "Gripp RNK polimerazasi xatolarni tuzatmaydi, shu sababli replikatsiya paytida HA va NA genlarida nuqtaviy mutatsiyalar to'planadi (taxminan 10^-3–10^-4 nukleotid/tsikl). Mutatsiyalar antigen joylarida antitelolar bog'lanishini susaytiradi. [1, 4]",
+    "Immun bosim tufayli antitelolardan qochgan variantlar tanlanadi va tarqaladi. Bu jarayon yillar davomida to'planadi va yangi antigen variantlar hosil bo'ladi. Dreyf asta, uzluksiz kechadi, shu sababli antigen yaqin variantlar o'zaro qisman immunitet beradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Epitoplar va antigen joylari",
+   "content": [
+    "HA da bir necha antigen joylari bor (H3 da A–E, H1 da Sa, Sb, Ca1, Ca2, Cb), ular retseptor bog'lanish cho'ntagi atrofida joylashgan. Bu joylardagi aminokislota o'zgarishlari antigenlikni eng ko'p o'zgartiradi. Glikozillanish joylari qo'shilishi epitoplarni «yashiradi». [1, 6]",
+    "Bir nechta aminokislota o'zgarishi ham antigen klasterlar o'tishiga olib kelishi mumkin (masalan, H3N2 da). Retseptor bog'lanish joyidagi mutatsiyalar ham antigenlikni va xo'jayin moslashuvini o'zgartiradi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Antigen shifti bilan farqi",
+   "content": [
+    "Antigen shifti reassortatsiya natijasida HA va/yoki NA ning yangi subtipi paydo bo'lishi, bu keskin o'zgarish bo'lib, pandemiyalarni keltirib chiqaradi (1957 H2N2, 1968 H3N2, 2009 H1N1pdm09). Shift faqat gripp A da, dreyf esa A va B da. [1, 4]",
+    "Dreyf mavsumiy epidemiyalar sababi, shift esa pandemiya sababi. Dreyf asta, mutatsiyalar bilan; shift to'satdan, genom segmentlari almashinuvi bilan. Aholida yangi subtipga immunitet bo'lmagani uchun shift keng tarqalishga olib keladi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Immunitetdan qochish",
+   "content": [
+    "Antigen dreyfi tufayli avvalgi infeksiya yoki emlashdan hosil bo'lgan antitelolar yangi variantni yomon neytrallaydi. Shu sababli gripp bilan umr davomida qayta kasallanish mumkin va immunitet avvalgi shtammga qarab shakllanadi (antigenik «imprinting»). [1, 5]",
+    "T-hujayra javobi saqlangan epitoplarga qaratilgan va dreyfga kam sezgir, shu sababli og'ir kasallikdan qisman himoya beradi. Universal gripp vaksinasi saqlangan nishonlarga (HA poyasi, M2e, NP) qaratilgan. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Gripp A: H3N2 va H1N1",
+   "content": [
+    "H3N2 viruslari 1968-yildan beri dreyf qiladi, antigen klasterlar bir necha yilda almashadi (taxminan 3–5 yil). H1N1 (2009-yildagi pandemik) ham dreyf qiladi, lekin sekinroq. Dreyf tezligi subtiplar o'rtasida farq qiladi. [1, 7]",
+    "H3N2 variantlari vaksina samaradorligini ko'proq kamaytiradi. Tuxumda o'stirilgan vaksina shtammlarida moslashish mutatsiyalari antigen farqini oshirishi mumkin, shu sababli hujayra va rekombinant vaksinalar ishlab chiqilgan. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Gripp B",
+   "content": [
+    "Gripp B ikki avlodga (Viktoriya va Yamagata) bo'lingan, ular o'zaro antigen jihatdan farq qiladi va dreyf qiladi, lekin A ga qaraganda sekinroq. Bolalarda og'ir bo'lishi mumkin. Yamagata avlodi 2020-yildan keyin deyarli qayd etilmagan va vaksina tarkibidan chiqarilgan. [1, 3]",
+    "Gripp B epidemiyalari odatda gripp A dan keyin, mavsum oxirida. Gripp B da shift yo'q, chunki hayvon rezervuari asosan yo'q. Shu sababli B da o'zgarish dreyf va avlod almashinuvi bilan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik ahamiyat",
+   "content": [
+    "Antigen dreyfi tufayli har yili gripp epidemiyalari takrorlanadi, dunyo bo'yicha millionlab kasallik va yuz minglab o'lim keltiradi. Eng og'ir kasallik keksalar, kichik bolalar, homiladorlar va surunkali kasalligi borlarda. [1, 8]",
+    "Dreyf kasallik yilidan yilga aholi immunitetidagi farqni va epidemiya kuchini belgilaydi. Yangi antigen klasterning paydo bo'lishi katta epidemiyaga olib kelishi mumkin. Kuzatuv shu sababli doimiy. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Kuzatuv tizimi",
+   "content": [
+    "JSST Global gripp kuzatuv va javob tizimi (GISRS) dunyodagi milliy gripp markazlari tarmog'i orqali viruslarni ajratib, antigen va genetik tahlil qiladi. Ma'lumotlar yangi variantlarni va vaksina uchun nomzod shtammlarni aniqlaydi. [1, 7]",
+    "Milliy laboratoriyalar namunalarni yig'ish, virus ajratish va referens markazlarga yuborish bilan ishtirok etadi. Sekvenirlash HA va NA dagi mutatsiyalarni kuzatadi. Ma'lumot ochiq bazalarga (GISAID) yuboriladi. [7, 10]"
+   ]
+  },
+  {
+   "heading": "Vaksina tarkibini tanlash",
+   "content": [
+    "Jahon sog'liqni saqlash tashkiloti yiliga ikki marta, shimoliy va janubiy yarim shar uchun, yangi vaksina tarkibini aytib o'tadi; qaror kuzatuv va antigen natijalariga suyanadi. Tarkibga odatda H1N1, H3N2 va (ilgari) ikkita B shtamm kiritiladi, hozir uch valentli vaksinalarga o'tilmoqda. [1, 9]",
+    "Tanlov oldindan, ishlab chiqarish uchun 6–8 oy muddat bilan qilinadi, shu sababli vaksina va aylanuvchi shtamm mos kelmasligi ehtimoli bor. Bashorat modellari va mRNK vaksinalar bu muddatni qisqartirishga qaratilgan. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Laborator usullar",
+   "content": [
+    "Antigen dreyfi gemagglyutinatsiyani to'sish reaksiyasi (HI) bilan, ferretlarda hosil qilingan zardob orqali baholanadi: virus zardobga qanchalik reaksiya berishi antigen farqni ko'rsatadi. Neytralizatsiya reaksiyalari ham qo'llanadi. [1, 11]",
+    "Genetik tahlil (HA va NA sekvenirlash) mutatsiyalarni aniqlaydi va filogenetik daraxtlarda kladlarni ajratadi. Antigen kartografiya antigen masofalarini vizualizatsiya qiladi. Natijalar birgalikda baholanadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Antiviral dorilarga ta'siri",
+   "content": [
+    "Dreyf antiviral dorilarga chidamlilikka ham olib kelishi mumkin: neyraminidaza ingibitorlariga chidamlilik NA dagi mutatsiyalar (H275Y) bilan. Kuzatuv antiviral sezgirlikni ham baholaydi. Dori tanlash mahalliy ma'lumotlar bilan yo'naltiriladi. [1, 12]",
+    "Baloksavir PA oqsiliga qaratilgan, antigen dreyfiga bog'liq emas. Shu sababli antiviral dorilar antigen o'zgarishlaridan qat'i nazar, deyarli barcha gripp viruslariga faol. Chidamlilik alohida kuzatiladi. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Universal vaksina izlanishlari",
+   "content": [
+    "Dreyf muammosini hal qilish uchun universal gripp vaksinalari ustida ishlanmoqda: HA poyasi, M2e, NP va NA ga yo'naltirilgan antigenlar, mozaik HA va nanozarrachali vaksinalar. Maqsad keng himoya va ko'p yilli samaradorlik. [6, 9]",
+    "mRNK platformasi vaksina yangilashni tezlashtiradi va ko'p antigenlarni kiritishga imkon beradi. Klinik sinovlar davom etmoqda. Hozircha mavsumiy emlash asosiy chora. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Har yilgi emlash antigen dreyfiga qaramay eng samarali himoya (samaradorlik shtammlar mos kelishiga bog'liq, odatda 30–60 foiz). Emlash xavf guruhlariga ustuvor, shuningdek sog'liqni saqlash xodimlariga. Qo'l gigienasi va niqob qo'shimcha. [1, 9]",
+    "Antiviral dorilar (oseltamivir, baloksavir) xavf ostidagi bemorlarni davolash va profilaktikasida qo'llanadi. Kasalxonada ichki infeksiyani oldini olish choralari. Epidemik mavsum oldidan aholi xabardor qilinadi. [12, 13]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Mavsumiy gripp klinik namunalari bilan ishlash ikkinchi darajada. Yuqori patogen qush grippi (H5N1, H7N9) viruslari bilan ishlash yuqori xavfsizlik darajasini (3–4) talab qiladi. Namunalar biologik xavfsizlik shkafida, himoya vositalari bilan ishlanadi. [13, 14]",
+    "Virus ajratish va reassortant tajribalari qat'iy nazorat ostida. Chiqindi avtoklavlanadi. Xodimlar emlanadi, kerak bo'lsa profilaktik antiviral dori oladilar. [13, 15]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gripp viruslarining antigen dreyfi HA va NA genlaridagi nuqtaviy mutatsiyalarning to'planishi tufayli antigen xossalarining asta-sekin o'zgarishi bo'lib, mavsumiy epidemiyalar va yillik vaksina yangilanishi sababidir. U reassortatsiyaga bog'liq antigen shiftidan farq qiladi; kuzatuv, HI va sekvenirlash bilan baholanadi. [1, 2, 9]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

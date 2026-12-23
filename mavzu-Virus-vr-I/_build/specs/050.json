@@ -1,0 +1,128 @@
+{
+ "number": 50,
+ "title": "50. Gripp virusining reproduksiyasi haqida gapirib bering.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gripp A virusining reproduksiyasi nafas yo'llari epiteliy hujayralarida kechadi va bir necha ketma-ket bosqichdan iborat: bog'lanish, kirish, genomni yadroga yetkazish, transkripsiya va replikatsiya, translyatsiya, yig'ilish va kurtaklanib chiqish. Jarayonni bilish antiviral dorilar va vaksina yaratishning asosi. [1, 2]",
+    "Ushbu mavzuda virus tuzilishi, retseptorlar, kirish, qobiqni yo'qotish, yadroda RNK sintezi, oqsil sintezi, yig'ilish, chiqish, o'zgaruvchanlik, hujayra javobi va dori nishonlari ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virus tuzilishi",
+   "content": [
+    "Gripp virusi qobiqli, sharsimon yoki ipsimon, diametri 80–120 nm. Qobiqda gemagglyutinin, neyraminidaza va M2 ion kanali joylashgan, ichkarida matriks oqsili M1 va sakkiz ribonukleoprotein segmenti bor. Har bir segment nukleoprotein va polimeraza kompleksi bilan bog'langan. [1, 4]",
+    "Genom manfiy qutbli bir zanjirli RNK, sakkiz segmentdan iborat va o'n bir oqsilgacha kodlaydi. Polimeraza kompleksi PB1, PB2 va PA oqsillaridan tuzilgan. Bu tuzilma ko'payishning o'ziga xos xususiyatlarini belgilaydi: transkripsiya va replikatsiya yadroda kechadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Retseptorga bog'lanish",
+   "content": [
+    "Gemagglyutinin hujayra yuzasidagi sialik kislota qoldiqlariga bog'lanadi. Odam gripp viruslari ko'proq alfa-2,6 bog'lanishli sialik kislotani taniydi, qush viruslari esa alfa-2,3 bog'lanishli. Bu farq xo'jayin doirasini va turlararo o'tish qiyinligini belgilaydi. [1, 2]",
+    "Yuqori nafas yo'llarida alfa-2,6 retseptorlari ko'p, shuning uchun odam virusi osongina tarqaladi. Pastki yo'llarda alfa-2,3 retseptorlari ko'proq, qush grippi esa o'pka zararlanishi bilan kechadi. Antitelolar gemagglyutinin bog'lanishini to'sib virusni neytrallaydi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Hujayraga kirish",
+   "content": [
+    "Virus endotsitoz bilan, ko'pincha kletrin vositali yo'l orqali, hujayraga kiradi va endosomaga tushadi. Endosomada pH pasayganda gemagglyutinin konformatsiyasi o'zgaradi, uning fuziya peptidi ochiladi va virus qobig'ini endosoma membranasi bilan birlashtiradi. [1, 3]",
+    "Gemagglyutinin faollashishi uchun hujayra proteazasi bilan HA1 va HA2 bo'laklarga ajralishi kerak. Qirqilish joyi virus patogenligini belgilaydi: qushlarda yuqori patogen viruslarda bu joyda ko'p asosli aminokislotalar bor. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Qobiqni yo'qotish",
+   "content": [
+    "Endosoma ichidagi kislotalilik M2 ion kanali orqali virion ichiga protonlar kirishiga imkon beradi. Bu M1 oqsili va ribonukleoproteinlar o'rtasidagi bog'lanishni susaytiradi va segmentlar sitoplazmaga chiqadi. M2 ni to'suvchi amantadin va rimantadin shu bosqichni bostiradi. [1, 6]",
+    "Hozirgi gripp viruslarining ko'pchiligi bu dorilarga chidamli bo'lgani uchun ular keng qo'llanmaydi. Chidamlilik M2 oqsilidagi mutatsiyalar bilan bog'liq. Laboratoriyada chidamlilik sekvenirlash bilan aniqlanadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Yadroga o'tish",
+   "content": [
+    "Ribonukleoproteinlar nukleoprotein va polimeraza oqsillaridagi yadro lokalizatsiya signallari orqali yadro g'ovakchalaridan o'tadi. Gripp virusi RNK viruslari ichida alohida: u transkripsiya va replikatsiyani hujayra yadrosida bajaradi. Shu sababli virus hujayra splitsing mexanizmidan foydalanadi. [1, 3]",
+    "Yadroga o'tish hujayra transport oqsillariga bog'liq. Bu jarayonni to'suvchi vositalar tadqiqot bosqichida. Yadro ko'payish joyi bo'lgani uchun gripp virus ko'payishi hujayra RNK polimerazasiga bog'liq xususiyatlarga ega. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Transkripsiya",
+   "content": [
+    "Virus polimerazasi manfiy RNKdan mRNK hosil qiladi. Praymer sifatida hujayra mRNKsining 5' uchidagi qalpoqcha ishlatiladi: virus polimerazasi hujayra mRNKsidan 10–13 nukleotidli bo'lakni ajratib oladi, bu hodisa «qalpoq o'g'irlash» deyiladi. Poli-A ketma-ketligi virus RNKsining uzun qismi bilan qo'shiladi. [1, 3]",
+    "Qalpoq o'g'irlash hujayra oqsil sintezini virus oqsili foydasiga bostirishga yordam beradi. Endonukleaza faolligini bostiruvchi baloksavir shu bosqichni to'sadi va gripp davolashda ishlatiladi. Transkripsiya natijasida har bir segmentdan bir yoki bir necha mRNK hosil bo'ladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya",
+   "content": [
+    "Virus genomini ko'paytirish uchun polimeraza avval to'liq uzunlikdagi musbat zanjirli komplementar RNKni, so'ng undan yangi manfiy genomni sintezlaydi. Bu jarayonda nukleoprotein yangi RNKni o'rab, ribonukleoprotein hosil qiladi. Replikatsiya praymersiz boshlanadi. [1, 4]",
+    "Polimeraza xatolarni tuzatmaydi, shuning uchun mutatsiya tezligi yuqori, taxminan har ko'paytirishda bir nuqtali o'zgarish. Bu antigen dreyfi va dori chidamliligini tushuntiradi. Polimeraza kompleksi dori va immunitet uchun nishon. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Oqsil sintezi",
+   "content": [
+    "Virus mRNKlari sitoplazmada ribosomalarda translyatsiya qilinadi. Gemagglyutinin, neyraminidaza va M2 endoplazmatik to'rda sintezlanib, glikozillanadi va hujayra membranasiga o'tadi. Nukleoprotein, matriks va polimeraza oqsillari yadroga qaytib, yig'ilishda qatnashadi. [1, 3]",
+    "Strukturaviy bo'lmagan oqsil NS1 hujayra interferon javobini bostiradi. PB1-F2 va boshqa yordamchi oqsillar hujayra apoptozini boshqaradi. Virus oqsillarining ko'pchiligi ikkita o'qish ramkasi yoki splitsing bilan hosil bo'ladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Yig'ilish",
+   "content": [
+    "Yangi ribonukleoproteinlar yadrodan chiqib, hujayra membranasi ichki yuzasidagi virus oqsillariga yo'naltiriladi. Matriks oqsili M1 nukleokapsid va qobiq oqsillari o'rtasida ko'prik hosil qiladi. Sakkiz segmentning to'g'ri yig'ilishi o'rash signallari yordamida amalga oshadi. [1, 3]",
+    "Har bir virionga sakkiz segmentning bir nusxasi tushishi kerak. Agar segmentlar yetishmasa, virion yuqumsiz bo'ladi. Bu jarayon reassortatsiyaga imkon beradi: ikkita virusdan segmentlar bir virionga tushishi mumkin. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Kurtaklanib chiqish",
+   "content": [
+    "Zarrachalar hujayra membranasidan kurtaklanib chiqadi. Neyraminidaza zarracha va hujayra yuzasidagi sialik kislota bog'lanishlarini qirqib, virusni hujayradan ajratadi va yangi hujayralarni zararlashga imkon beradi. Neyraminidaza bo'lmasa, zarrachalar hujayra yuzasida yopishib qoladi. [1, 2]",
+    "Neyraminidaza ingibitorlari oseltamivir, zanamivir va peramivir shu bosqichni to'sadi va virus tarqalishini cheklaydi. Preparatlar kasallik boshlanganda qo'llanganda samarali. Chidamlilik neyraminidaza genidagi mutatsiyalar bilan bog'liq. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Hujayra javobi",
+   "content": [
+    "Virus infeksiyasi interferon va yallig'lanish sitokinlarini ishga tushiradi. Hujayra virus RNKsini tanuvchi retseptorlar orqali sezadi. NS1 oqsili javobni bostirishga harakat qiladi. Jarayon oxirida hujayra apoptoz yoki nekroz bilan halok bo'ladi. [3, 7]",
+    "Epiteliy hujayralari yo'qolishi kasallik belgilari, ya'ni yo'tal, isitma va mushak og'rig'iga olib keladi. Sitokinlarning ortiqcha ishlab chiqarilishi og'ir kasallikka sabab bo'lishi mumkin. Tiklanish hujayra regeneratsiyasi bilan boradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "O'zgaruvchanlik va reproduksiya",
+   "content": [
+    "Antigen dreyfi, ya'ni nuqtali mutatsiyalar, va antigen shifti, ya'ni segmentlar almashinuvi, virusning ko'payishi bilan bevosita bog'liq. Mutatsiyalar polimeraza xatolaridan, reassortatsiya esa bir hujayrada ikki virus ko'payganda paydo bo'ladi. [1, 5]",
+    "Shu tufayli virus immunitetdan qochadi va vaksina yangilanishi kerak. Reproduksiya tezligi yuqori: bir hujayradan soatlar ichida minglab virion chiqadi. Infeksiya bir necha kunda eng yuqori, keyin kamayadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Antiviral dorilar nishoni",
+   "content": [
+    "Gripp virusining reproduksiya bosqichlari dori nishonlari beradi: M2 kanali (amantadin), neyraminidaza (oseltamivir, zanamivir), polimeraza endonukleazasi (baloksavir) va polimeraza (favipiravir). Monoklonal antitelolar gemagglyutininga qaratilgan. [2, 6]",
+    "Dori tanlash virus turiga va chidamlilikka bog'liq. Kombinatsiyalangan davolash chidamlilikni kamaytirishi mumkin. Dori qo'llash kasallik boshlangandan keyin imkon qadar erta, bir-ikki kun ichida boshlanganda samaralidir. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator ahamiyati",
+   "content": [
+    "Virus ko'payishini tovuq embrionida yoki MDCK hujayra kulturasida o'stirish mumkin. Gemagglyutinatsiya reaksiyasi virus miqdorini, blyashka usuli esa yuqumli birliklarni o'lchaydi. Real vaqtli polimeraza zanjir reaksiyasi RNK miqdorini aniqlaydi. [1, 8]",
+    "Reproduksiyani o'rganish yangi shtammlarni tavsiflash, vaksina virusi ishlab chiqarish va dori chidamliligini baholash uchun zarur. Vaksina shtammlari tovuq embrionlarida o'stiriladi, shuning uchun embrionga moslashish mutatsiyalari kuzatiladi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gripp virusi reproduksiyasi sialik kislotaga bog'lanish, endotsitoz, gemagglyutinin vositasidagi birlashish, yadroda transkripsiya va replikatsiya, translyatsiya, yig'ilish va neyraminidaza bilan chiqishdan iborat. Har bir bosqich dori va vaksina uchun nishon bo'lib, polimeraza xatolari o'zgaruvchanlikni belgilaydi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021."
+ ]
+}
