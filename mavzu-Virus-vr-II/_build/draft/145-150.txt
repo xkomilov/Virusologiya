@@ -1,0 +1,275 @@
+@145 Tadqiqot uchun ishlatiladigan laborator hayvonlar.
+## Kirish
+Laborator hayvonlar virusologiyada virus patogenezi, immun javob, vaksina va antiviral dori samaradorligi, virusni ajratish va titrlashni o'rganishda ishlatiladi. Hujayra kulturasi hamma savollarga javob bermaydi, chunki butun organizmdagi o'zaro ta'sirni faqat tirik hayvonda ko'rish mumkin. Ularni ishlatish axloqiy va xavfsizlik talablariga bo'ysunadi. {Z, WBM}
+Ushbu mavzuda hayvon turlari (sichqon, kalamush, dengiz cho'chqasi, quyon, xomyak, ilkis, primatlar), tovuq embrioni, tanlash mezonlari, genetik toifalar, sharoit, axloq, tajriba usullari, xavfsizlik va chiqindi ketma-ket ko'rib chiqiladi. {Z, WBM}
+## Qo'llanish maqsadlari
+Hayvonlar virus virulentligini baholash (LD50), vaksina immunogenligi va himoya samarasi, antiviral dorilar farmakokinetikasi va ta'siri, antitelo ishlab chiqarish (immun zardob), virus ajratish hamda patogenezni o'rganishda ishlatiladi. Ayrim holda ular yagona mavjud model bo'ladi. {Z, POL}
+## Sichqonlar
+Sichqon eng keng tarqalgan model: kichik, arzon, tez ko'payadi, genetik toifalari ko'p (inbred, transgen, nokaut). Bir kunlik emizikli sichqonlar kokssaki, quturish va arboviruslarni ajratishda sezgir. BALB/c va C57BL/6 toifalari immunologiyada, immuniteti susaytirilgan (SCID) toifalar xenotransplantatsiyada ishlatiladi. {Z, M}
+## Kalamushlar
+Kalamushlar kattaroq, qon olish va jarrohlik muolajalar uchun qulay, ayrim viruslar (gepatit E, Seul xantavirusi, respirator infeksiyalar) uchun model. Paxta kalamushi poliovirus uchun sezgir. Kalamushlar ham inbred toifalarga ega, lekin sichqonga qaraganda qimmatroq. {Z, M}
+## Dengiz cho'chqalari va xomyaklar
+Dengiz cho'chqasi gerpes, tuberkulyoz, kuydirgi va ayrim respirator infeksiyalar modeli, suriya xomyagi SARS-CoV-2, Nipax, Lassa va boshqa viruslar uchun patogenezni yaxshi aks ettiradi. Xomyaklar COVID-19 tadqiqotlarida o'pka shikastlanishini ko'rsatdi. {Z, WCOV}
+## Quyonlar
+Quyonlar antitelo ishlab chiqarish (poliklonal zardob), pirogen sinov, vaksina xavfsizligi tekshiruvi va ayrim viruslar (gerpes keratiti, quyon chechagi) uchun ishlatiladi. Hajmi kattaligi sababli ko'p zardob olinadi. Immunizatsiya sxemasi va qon olish qoidalari qat'iy. {Z, HOU}
+## Ilkislar (xorak)
+Ilkislar gripp virusiga o'xshash respirator belgilar bilan sezgir, shu sababli gripp tadqiqotlari uchun asosiy model. Ular odamga o'xshash retseptorlar va yuqish yo'llariga ega. SARS-CoV-2 ning ilkislarga yuqishi ham o'rganilgan. Ular katta va parvarishi murakkab. {WFLU, WCOV}
+## Primatlar
+Primatlar (makaka, shimpanze) odamga genetik jihatdan yaqin, OIV (SIV modeli), poliomielit, Ebola, sariq isitma, gepatit tadqiqotlarida ishlatiladi. Ular qimmat, axloqiy jihatdan sezgir va xavfsizlik talablari yuqori. Mumkin bo'lsa muqobil modellar tanlanadi. {HIVB, WEBO}
+## Tovuq embrioni
+Urug'langan tovuq tuxumi (9–12 kunlik embrion) gripp, paramiksoviruslar va ayrim vaksina viruslarini ko'paytirish va ajratishda ishlatiladi. Virus allantois yoki amnion bo'shlig'iga yuboriladi. Bu arzon, tez va oddiy model, an'anaviy gripp vaksinasi ishlab chiqarishda asosiy. {WFLU, Z}
+## Genetik toifalar
+Inbred toifalar genetik bir xil, natija takrorlanuvchan. Transgen va nokaut hayvonlar maxsus gen vazifasini o'rganadi, gumanizatsiyalangan sichqonlar odam retseptorlarini ifodalaydi (masalan, ACE2 transgen sichqonlar SARS-CoV-2 uchun). Genetik nazorat va sertifikat zarur. {Z, WCOV}
+## Hayvon tanlash mezonlari
+Model tanlashda virus bilan ta'sirlanish (sezgirlik), kasallik odamga o'xshashligi, hayvon hajmi va narxi, immunologik reagentlar mavjudligi, parvarish qulayligi, axloqiy jihat va xavfsizlik hisobga olinadi. Bir model hammasi uchun mos kelmaydi, shu sababli sinov rejasi oldindan asoslanadi. {Z, LQ}
+## Saqlash sharoitlari
+Hayvonlar vivariy (hayvonxona)da nazorat qilinadigan harorat (20–24 °C), namlik, yorug'lik sikli (12/12 soat), ventilyatsiya va ozuqada saqlanadi. Qafaslar standart, to'shama, suv va ozuqa steril yoki toza. Yuqumli tajribalar uchun maxsus ventilyatsiyalangan qafaslar (IVC). {WBM, LQ}
+## Hayvon salomatligi
+Hayvonlar spesifik patogenlardan xoli (SPF) bo'lishi kerak, aks holda yashirin infeksiyalar natijani buzadi. Muntazam veterinar nazorati, karantin va salomatlik monitoringi o'tkaziladi. Yangi hayvon alohida karantindan keyin joylashtiriladi. {LQ, ISO15}
+## Axloq va 3R tamoyili
+Hayvon bilan tadqiqot axloq qo'mitasi tomonidan ko'rib chiqiladi va tasdiqlanadi. 3R tamoyili: almashtirish (muqobil usullar: hujayra kulturasi, kompyuter modeli), kamaytirish (kerakli minimal soni), takomillashtirish (azob kamaytirish, og'riqsizlantirish, gumanitar yakun). Hayvonga mehr va javobgarlik talab etiladi. {LQ, ISO15}
+## Tajriba usullari
+Virus burun ichi, teri ostiga, tomir ichiga, mushak ichiga, miya ichiga yoki aerozol bilan yuboriladi. Hayvon vazni, harorati, kasallik belgilari kuzatiladi. Qon, to'qima va ajratmalar belgilangan vaqtda olinadi, titrlash va gistologiya o'tkaziladi. Og'ir azob chekayotgan hayvon tajribadan chiqariladi. {Z, HOU}
+## Anesteziya va yakun
+Hayvonlar muolajalar uchun og'riqsizlantiriladi, tajriba oxirida insoniy usul (CO2, anesteziya ortiqcha dozasi) bilan evtanaziya qilinadi. Usul hayvon turiga mos va azobsiz bo'lishi kerak. Evtanaziya o'lim tasdig'i bilan yakunlanadi. {LQ, WBM}
+## Hayvon bilan ishlashda biologik xavfsizlik
+Zararlangan hayvonlar bilan ishlash qo'shimcha daraja (ABSL-2 yoki 3) xavfsizlikni talab qiladi: yuqumli hayvon qafaslari yopiq, ishlov biologik xavfsizlik shkafida, xodim himoya vositalari, aerozol va tishlash/tirnash xavfidan himoya. O'tkir buyum minimal. {WBM, SP1}
+## Hayvon bilan bog'liq xavflar
+Tishlash, tirnash, zoonoz infeksiyalar (kalamush bilan xantavirus, maymun B virusi), allergiya va hayvon chiqindilari xavf manbai. Xodimlar emlanadi, allergiya kuzatiladi, jarohat bo'lsa darhol yuvib, xabar beradi. Primatlar bilan ishlashda B virus profilaktikasi. {WBM, WEBO}
+## Chiqindi va jasadlar
+Zararlangan hayvon jasadlari, to'shama va chiqindi yuqumli hisoblanadi, avtoklavlanadi yoki yoqiladi. Jasadlar muzlatgichda saqlanadi, keyin yoqiladi. Qafaslar dezinfeksiya qilinib yuviladi. Yuqumli bo'lmagan chiqindi alohida. {WBM, SP2}
+## Hujjatlashtirish
+Hayvon kelishi, joylashuvi, tajriba protokoli, kuzatuv, evtanaziya va jasadlarni yo'q qilish yozib boriladi. Axloq qo'mitasi ruxsati, veterinar nazorati hisobotlari saqlanadi. Bu natija ishonchliligi va audit uchun muhim. {LQ, ISO15}
+## Muqobil usullar
+Hujayra kulturasi, organoidlar, kompyuter modellari, in vitro tizimlar hayvon sonini kamaytiradi. Lekin immun javob va patogenezni to'liq aks ettirmaydi. Mumkin bo'lganda dastlabki natijalar muqobil usullar bilan, tasdiqlash esa kichik sondagi hayvonda amalga oshiriladi. {Z, LQ}
+## Xulosa
+Virusologiyada laborator hayvonlar (sichqon, kalamush, dengiz cho'chqasi, xomyak, quyon, ilkis, primatlar va tovuq embrioni) virus patogenezi, vaksina va dori samarasini o'rganishda ishlatiladi. Model sezgirlik va maqsadga qarab tanlanadi, axloq (3R), veterinar nazorat va yuqori biologik xavfsizlik talab qilinadi. {Z, WBM, LQ}
+
+@146 RNKning DNKdan strukturaviy farqi.
+## Kirish
+RNK (ribonuklein kislota) va DNK (dezoksiribonuklein kislota) hujayra va virus genetik materialini tashkil etadi, lekin ular tuzilishi, tarkibi va vazifasi bo'yicha farq qiladi. Bu farqlar virusologiyada muhim: viruslar genomi DNK yoki RNK bo'lishi mumkin va ular o'ziga xos replikatsiya va tashxis usullarini belgilaydi. {M, Z}
+Ushbu mavzuda monomer tarkibi (shakar, azot asoslari), zanjir soni, fazoviy tuzilishi, barqarorlik, vazifalar, turlari, viruslarda genom, replikatsiya, mutatsiya tezligi, tashxisdagi ahamiyati va laboratoriyada ishlash qoidalari ketma-ket ko'rib chiqiladi. {M, Z}
+## Umumiy tuzilish
+Ikkala nuklein kislota ham nukleotidlar polimeri bo'lib, har nukleotid shakar, fosfat guruhi va azot asosidan iborat. Nukleotidlar fosfodiefir bog'lari bilan 5'-3' yo'nalishda bog'lanadi. Asosiy farqlar shakar tarkibi, bir azot asosi va zanjirlar soni. {M, SCH}
+## Shakar komponenti
+RNK da pentoza shakar riboza (2' holatida gidroksil guruhi bor), DNK da dezoksiriboza (2' holatida gidroksil yo'q). Bu bitta kislorod atomi farqi RNK ni kimyoviy faolroq va kamroq barqaror qiladi, chunki 2'-OH gidrolizga olib kelishi mumkin. DNK esa barqaror va genetik ma'lumotni uzoq saqlaydi. {M, SCH}
+## Azot asoslari
+Ikkalasida ham adenin (A), guanin (G) va sitozin (C) bor. DNK da to'rtinchi asos timin (T), RNK da esa uratsil (U). Timin uratsilning metillangan shakli. Bu farq DNK ni tuzatish tizimlariga uratsilni (sitozin dezaminlanishi mahsuloti) xato sifatida aniqlashga imkon beradi. {M, SCH}
+## Zanjir soni va fazoviy shakl
+DNK odatda ikki zanjirli, komplementar (A-T, G-C) zanjirlar qo'sh spiral hosil qiladi. RNK ko'pincha bir zanjirli, lekin o'z ichida komplementar uchastkalar bilan murakkab ikkilamchi tuzilma (soch tolasi, halqa) hosil qiladi. Ayrim viruslarda RNK ikki zanjirli bo'ladi (reoviruslar). {M, SCH}
+## Barqarorlik
+DNK RNK ga qaraganda ancha barqaror: 2'-OH yo'qligi gidrolizga chidamlilikni oshiradi, qo'sh spiral esa asoslarni himoya qiladi. RNK oson parchalanadi va ribonukleazalar (RNKazalar) hamma joyda mavjud. Shu sababli RNK namunalari maxsus ehtiyotkorlik va sovuq saqlashni talab qiladi. {HOU, M}
+## Hajm va uzunlik
+Hujayra DNK si juda uzun (inson genomi taxminan 3 milliard juft asos), RNK esa ancha qisqa (mRNK yuzlab-minglab nukleotid, tRNK ~76, rRNK uzunroq). Virus genomlari turli: DNK viruslari 2 ming nukleotiddan (sirkovirus) yuzlab ming juft asosgacha (poks), RNK viruslari ~7 mingdan 32 minggacha (koronavirus). {ICTV, M}
+## Turlari va vazifalari
+DNK genetik ma'lumotning uzoq muddatli saqlovchisi. RNK turlari: mRNK (oqsil sintezi matritsasi), tRNK (aminokislota tashuvchi), rRNK (ribosoma tarkibi), kichik tartibga soluvchi RNKlar (mikroRNK, siRNK), virus genomi sifatida va ribozim (katalitik RNK). RNK ko'p funksiyali. {M, SCH}
+## Markaziy dogma
+Genetik ma'lumot oqimi odatda DNK → RNK → oqsil. Transkripsiya DNK dan RNK sintezi, translyatsiya RNK dan oqsil sintezi. Retroviruslarda teskari oqim ham bor: RNK → DNK (teskari transkriptaza). Bu viruslar ma'lumot oqimining standart yo'lini kengaytiradi. {M, HIVB}
+## Replikatsiya fermentlari
+DNK replikatsiyasini DNK-polimeraza bajaradi va u xatolarni tuzatadi (korrektura). RNK viruslari RNK-bog'liq RNK-polimeraza (RdRp) ishlatadi, u odatda korrekturaga ega emas (koronaviruslarda ekzonukleaza bor). Natijada RNK viruslarining mutatsiya tezligi ancha yuqori. {M, Z}
+## Mutatsiya tezligi
+RNK viruslarida har bir genom replikatsiyasida 10⁻⁴–10⁻⁶ xato bo'ladi, DNK viruslarida 10⁻⁸–10⁻¹⁰. Shu sababli RNK viruslari (gripp, OIV) tez o'zgaradi, vaksina va dori chidamliligi tez paydo bo'ladi. Bu virus evolyutsiyasi va epidemiologiyasiga katta ta'sir qiladi. {Z, WSEQ}
+## DNK viruslari
+DNK viruslari (gerpes, adenovirus, poks, papilloma, gepatit B (qisman)) genomi DNK. Ko'pi yadroda hujayra fermentlari bilan ko'payadi, nisbatan barqaror, mutatsiya kam. Poks viruslar sitoplazmada o'z fermentlari bilan. Latent infeksiya xos. {M, ICTV}
+## RNK viruslari
+RNK viruslari (gripp, koronavirus, OIV, gepatit C, poliovirus) genomi RNK. Musbat qutbli RNK to'g'ridan-to'g'ri mRNK vazifasini bajaradi, manfiy qutbli avval transkripsiya qilinadi. Retroviruslar RNK ni DNK ga o'giradi. Ko'p RNK viruslari sitoplazmada ko'payadi. {M, ICTV}
+## Genom shakllari
+Virus genomi chiziqli yoki halqasimon, bir bo'lakli yoki segmentlangan (gripp 8 segment) bo'lishi mumkin. Segmentlangan RNK genomlar reassortatsiyaga imkon beradi: ikki gripp virusi aralashib yangi variant (pandemik) hosil qiladi. Bu DNK viruslarida kam. {WFLU, M}
+## Tashxisdagi farqlar
+DNK viruslarini PZR bilan to'g'ridan-to'g'ri aniqlash mumkin. RNK viruslari uchun avval RNK DNK ga o'giriladi (teskari transkripsiya, RT-PZR). RNK namunalari tezda parchalanadi, shu sababli sovuq zanjir va RNKaza bo'lmagan reagentlar zarur. {HOU, LQ}
+## Nuklein kislotani ajratish
+DNK ajratish nisbatan sodda va barqaror. RNK ajratishda RNKazalarni inaktivlovchi guanidin buferi ishlatiladi, namuna tez muzlatiladi yoki stabilizatorga solinadi. RNK ajratilgandan keyin DNKazali ishlov berish mumkin. Sifat spektrofotometriya va elektroforez bilan tekshiriladi. {HOU, LQ}
+## Tekshirish uchun farqlovchi usullar
+RNK va DNK ni farqlash uchun DNKaza va RNKaza fermentlari ishlatiladi: DNKaza DNK ni, RNKaza RNK ni parchalaydi. Orsinol reaksiyasi (riboza), difenilamin (dezoksiriboza) kimyoviy aniqlash. Spektrofotometriyada ikkalasi 260 nm da yutadi. {HOU, M}
+## Antiviral dorilar va nishonlar
+Nukleozid analoglar (asiklovir DNK uchun, sofosbuvir va remdesivir RNK uchun) DNK yoki RNK polimerazalarini nishonga oladi. Farq virus polimerazalarining turi bo'yicha. Mutatsiya tezligi farqi RNK viruslarida dori chidamliligi rivojini tezlashtiradi. {DCL, M}
+## Vaksinalarda qo'llanish
+DNK vaksinalar va mRNK vaksinalar yangi platformalar. mRNK vaksinalar (COVID-19) tez ishlab chiqiladi, lekin saqlash uchun sovuq zanjir talab qilinadi, chunki RNK beqaror. Lipid nanozarrachalar RNK ni himoya qiladi. DNK vaksinalar barqarorroq. {WCOV, POL}
+## Biologik xavfsizlik
+RNKaza bilan ifloslanishning oldini olish uchun qo'lqop, toza reagentlar, filtrli uchlar ishlatiladi, ish joyi RNKaza yo'qotuvchi vosita bilan artiladi. Yuqumli RNK va DNK virus namunalari biologik xavfsizlik shkafida lizis buferi bilan inaktivlanadi. {WBM, HOU}
+## Xulosa
+RNK va DNK shakar (riboza va dezoksiriboza), asos (uratsil va timin), zanjir soni (bir va ikki zanjirli), barqarorlik va vazifa bo'yicha farqlanadi. Bu farqlar virus genomi, replikatsiya fermentlari, mutatsiya tezligi, tashxis (RT-PZR), saqlash va dori nishonlarini belgilaydi. {M, Z, HOU}
+
+@147 Laborator tadqiqotlar bosqichi (preanalitik, analitik, postanalitik).
+## Kirish
+Laborator tadqiqot jarayoni uch bosqichga bo'linadi: preanalitik (tahlildan oldingi), analitik (tahlilning o'zi) va postanalitik (tahlildan keyingi). Natija ishonchliligi uch bosqichning har birida sifat nazoratiga bog'liq: xatolarning ko'pi tahlil oldi bosqichida sodir bo'ladi. Virusologik tashxisda bu bosqichlarning birligi alohida ahamiyatga ega. {LQ, ISO15}
+Ushbu mavzuda har bosqichning tarkibi, xatolari, sifat nazorati, jarayonlarni birlashtirish, virusologik xususiyatlar, hujjatlar, xavfsizlik va doimiy yaxshilash tizimi ketma-ket ko'rib chiqiladi. {LQ, ISO15}
+## Umumiy jarayon (total testing process)
+Tadqiqot shifokor tahlil buyurishidan boshlanadi va natija shifokorga yetib borib, tushunilib, bemor davolanishiga ta'sir qilgunicha davom etadi. Jarayon preanalitik, analitik va postanalitik bosqichlardan iborat, hammasi laboratoriya sifati tizimi ichida nazorat qilinadi. {LQ, ISO15}
+## Preanalitik bosqich: tarkibi
+Bu bosqich tahlil buyurish, bemorni tayyorlash, namuna olish, belgilash, saqlash, tashish, qabul qilish va namunani tayyorlash (markazdan qochirish, alikvotlash) ni o'z ichiga oladi. Bu bosqichda laboratoriya nazorati ko'pincha cheklangan, chunki jarayonning bir qismi laboratoriyadan tashqarida. {LQ, HOU}
+## Preanalitik xatolar
+Xatolarning 60–70 foizi preanalitik bosqichda sodir bo'ladi: noto'g'ri bemor yoki idish belgisi, noto'g'ri idish yoki antikoagulyant, kam hajm, gemoliz, noto'g'ri saqlash harorati va uzoq tashish. Bunday xatolar natijani butunlay buzadi va ko'pincha laboratoriya tomonidan tuzatilmaydi. {LQ, HOU}
+## Virusologik namunalar
+Virus uchun namuna turi infeksiyaga mos: nafas yo'llari uchun burun-halqum surtmasi, qon infeksiyalari uchun zardob yoki plazma, nerv infeksiyalari uchun likvor, ichak uchun najas. Namuna kasallik bosqichiga mos vaqtda olinadi (virus erta, antitelo kech). Transport muhiti va harorat virus barqarorligiga ta'sir qiladi. {HOU, WCOV}
+## Bemorni tayyorlash va ma'lumot
+Bemorga namuna olish qoidalari tushuntiriladi, kerak bo'lsa ovqatlanish va dori talablari aytiladi. Rozilik olinadi, yo'llanma to'liq to'ldiriladi (tashxis, kasallik boshlanishi, emlash). Noto'liq ma'lumot natijani talqin qilishni qiyinlashtiradi. {LQ, HOU}
+## Namuna qabul qilish mezonlari
+Laboratoriya namunani qabul qilishda belgilash, hajm, idish turi, muddat, harorat va yo'llanma mosligini tekshiradi. Nomuvofiq namuna rad qilinadi yoki shartli qabul qilinadi va bu yozib boriladi. Mezonlar yozma ravishda belgilanadi va xodimlarga ma'lum. {LQ, ISO15}
+## Analitik bosqich: tarkibi
+Analitik bosqich haqiqiy tahlilni o'z ichiga oladi: reagent va nazorat tayyorlash, kalibrovka, namuna tahlili (PZR, IFT, kultura), natijani hisoblash va texnik tasdiqlash. Bu bosqich laboratoriya nazorati ostida va eng yaxshi standartlashtirilgan. {HOU, LQ}
+## Analitik xatolar
+Analitik bosqichda xatolar reagent muddati, noto'g'ri kalibrovka, jihoz nosozligi, ifloslanish (PZR da amplikonlar), noto'g'ri pipetkalash, inhibitorlar va xodim xatosi bilan bog'liq. Bu xatolar odatda 10–15 foizni tashkil etadi va ichki nazorat bilan aniqlanadi. {LQ, HOU}
+## Ichki sifat nazorati
+Har bir tahlil seriyasida musbat, manfiy va ichki nazorat namunalari (masalan, PZR da ichki amplifikatsiya nazorati) ishlatiladi. Nazorat natijasi kutilganidan chetlansa, seriya natijalari chiqarilmaydi, sabab aniqlanadi. Levi-Jennings grafiklari trendlarni ko'rsatadi. {LQ, ISO15}
+## Tashqi baholash
+Laboratoriya malaka sinovlarida (tashqi sifat baholash) qatnashadi: nomalum namunalarni tahlil qilib, natijani boshqa laboratoriyalar bilan solishtiradi. Bu analitik aniqlikni mustaqil baholaydi. Chetlanish tahlil qilinadi va tuzatuvchi harakatlar belgilanadi. {LQ, ISO15}
+## Jihozlarni kalibrovkalash va tasdiqlash
+Pipetkalar, haroratni o'lchagichlar, sentrifugalar, PZR amplifikatorlari, inkubatorlar muntazam kalibrovkalanadi, usullar joriy etilishidan oldin tasdiqlanadi (validatsiya: sezgirlik, o'ziga xoslik, aniqlik). Hujjatlar saqlanadi. Bu natija to'g'riligining asosi. {ISO15, LQ}
+## Postanalitik bosqich: tarkibi
+Bu bosqich natijani tekshirish va tasdiqlash, talqin qilish, hisobotga yozish, shifokorga yetkazish, namunani saqlash va yo'q qilishni o'z ichiga oladi. Natija bemorga to'g'ri va o'z vaqtida yetkazilishi, shifokor uni to'g'ri tushunishi muhim. {LQ, ISO15}
+## Postanalitik xatolar
+Xatolar: natijani noto'g'ri bemorga yozish, birliklar yoki ma'lumotlarni noto'g'ri ko'chirish, kechikish, kritik natijani xabar qilmaslik, noto'g'ri talqin, hisobot formati noaniq. Bu xatolar 15–20 foizgacha bo'ladi. Avtomatik tizim (LIS) ularni kamaytiradi. {LQ, ISO15}
+## Natijani talqin qilish
+Virusologik natija klinik holat bilan birga baholanadi: PZR musbat — virus genomi bor, lekin yuqumlilikni kafolatlamaydi; antitelo IgM va IgG bosqichni ko'rsatadi; salbiy natija erta davr yoki namuna sifatsizligi sababli bo'lishi mumkin. Izoh berilsa, shifokorga yordam bo'ladi. {HOU, WCOV}
+## Kritik natijalar
+Hayot yoki jamoat salomatligi uchun muhim natijalar (masalan, xavfli virus musbat, OIV tasdiqlangan) darhol mas'ul shifokor va epidemiologga telefon yoki rasmiy kanal orqali xabar qilinadi, qabul qilish yozib boriladi. Maxfiylik saqlanadi. {LQ, SAN}
+## Namunani saqlash va yo'q qilish
+Namunalar tahlildan keyin belgilangan muddatda (odatda 1–4 hafta, virusologiyada ko'proq) saqlanadi, qayta tekshirish va nizoli holatlar uchun. Keyin avtoklavlanib yoki dezinfeksiya qilinib yo'q qilinadi. Qimmatli namunalar biobankda. {LQ, WBM}
+## Hujjatlashtirish va izlanuvchanlik
+Har bosqichda kim, qachon, nima qilgani yoziladi: namuna kelishi, tahlil, reagent seriyasi, nazorat natijasi, tasdiqlash. Namuna va natija o'rtasida to'liq izlanuvchanlik bo'ladi. Bu auditdan va xatolarni tahlil qilishdan o'tadi. {LQ, ISO15}
+## Biologik xavfsizlik
+Barcha bosqichlarda xavfsizlik saqlanadi: namuna olishda o'tkir buyum jarohatidan ehtiyot, qabulda sizish tekshiruvi, tahlilda biologik xavfsizlik shkafi, postanalitikada chiqindi dezinfeksiyasi. Xodim emlanadi va o'qitiladi. {WBM, SP1}
+## Sifatni doimiy yaxshilash
+Xatolar va nomuvofiqliklar yozib boriladi, sabablar tahlil qilinadi, tuzatuvchi va oldini oluvchi harakatlar belgilanadi. Sifat ko'rsatkichlari (rad etilgan namunalar ulushi, natija vaqti) kuzatiladi. Bu sikl tizimni doimiy yaxshilaydi. {ISO15, LQ}
+## Laboratoriyalararo ma'lumot almashinuvi
+Namuna boshqa laboratoriyaga yuborilganda preanalitik ma'lumotlar (olish vaqti, harorat, yo'llanma) ham uzatiladi. Yuboruvchi va qabul qiluvchi natija bo'yicha kelishadi, noaniqlik bo'lsa so'raladi. Bu ma'lumot yo'qolishi va noto'g'ri talqinni kamaytiradi. {LQ, ISO15}
+## Xulosa
+Laborator tadqiqot uch bosqichdan iborat: preanalitik (namuna olish, tashish, qabul), analitik (tahlil, nazorat) va postanalitik (talqin, hisobot, saqlash). Xatolarning eng ko'pi preanalitik bosqichda bo'lgani uchun uning nazorati muhim, uch bosqichning birgalikdagi sifat tizimi ishonchli natija beradi. {LQ, ISO15, HOU}
+
+@148 Miqdoriy HBsAgning diagnostik ahamiyati.
+## Kirish
+HBsAg (gepatit B virusining sirt antigeni) infeksiyaning asosiy belgisi. Sifat testi uni bor-yo'qligini ko'rsatadi, miqdoriy HBsAg (qHBsAg) esa uning konsentratsiyasini (IU/ml) o'lchaydi. Bu ko'rsatkich infeksiya fazasi, davolash samaradorligi va surunkali gepatit B bilan bog'liq natijalarni baholashda qo'shimcha ma'lumot beradi. {WHBV, HOU}
+Ushbu mavzuda HBsAg tabiati, aniqlash usullari, miqdoriy usul, fazalarni baholash, HBV DNK bilan bog'liqligi, davo monitoringi, funksional tuzalish, skrining, cheklovlar, talqin, namuna olish va xavfsizlik ketma-ket ko'rib chiqiladi. {WHBV, HOU}
+## HBsAg tabiati
+HBsAg gepatit B virusi qobig'idagi oqsil. Infeksiyalangan gepatotsit virionlardan tashqari ko'p miqdorda bo'sh sirt zarrachalarini ham chiqaradi (virionlardan 1000–100000 marta ko'p), shu sababli HBsAg qonda yuqori konsentratsiyada bo'ladi. Uning mavjudligi faol infeksiya belgisi. {WHBV, M}
+## HBsAg manbalari
+Qondagi HBsAg ikki manbadan: yadroli cccDNK dan transkripsiya qilingan mRNK (haqiqiy replikatsiya) va xo'jayin genomiga qo'shilgan HBV DNK (integratsiya) dan. Birinchi manba virus faolligini aks ettiradi, ikkinchisi esa tashxis uchun muhim bo'lmagan «fon» bo'lishi mumkin. {WHBV, M}
+## Sifat HBsAg testi
+Sifat testi (IFT, tezkor test, xemilyuminessent) HBsAg bor yoki yo'qligini bildiradi. Bu skrining va tashxisning asosiy testi. Musbat bo'lsa, tasdiqlash va keyingi markerlar (HBeAg, anti-HBc, HBV DNK) tekshiriladi. Test sezgirligi yuqori, lekin miqdorni ko'rsatmaydi. {WHBV, HOU}
+## Miqdoriy HBsAg usullari
+Miqdoriy aniqlash avtomatlashtirilgan immunoxemilyuminessent (Abbott Architect, Roche Elecsys) yoki immunofluoressent usullar bilan, xalqaro standartga kalibrlangan (IU/ml) o'tkaziladi. Yuqori konsentratsiya uchun namuna suyultiriladi. Natijalar ishlab chiqaruvchilar orasida tahlil qilinganda, bir xil xalqaro birlikda ifodalanadi. {HOU, LQ}
+## Natija birligi va kalibrovka
+Miqdoriy HBsAg xalqaro birliklarda (IU/ml) ifodalanadi, JSST xalqaro standarti bilan kalibrovka qilinadi. Natija logarifmik (log10 IU/ml) berilishi qulay, chunki konsentratsiya keng oraliqda (0,05 dan 100000 IU/ml gacha). Turli usul natijalari bir-biriga mos kelishi uchun standartlashtirish zarur. {WHBV, LQ}
+## Kasallik fazalari
+Surunkali gepatit B bir necha fazadan o'tadi: immun tolerantlik (HBeAg+, HBV DNK yuqori, ALT normal, qHBsAg juda yuqori, >4–5 log10), immun faol (HBeAg+ yoki −, ALT yuqori), noaktiv tashuvchi (HBeAg−, DNK past, qHBsAg past) va HBeAg-manfiy faol gepatit. qHBsAg bu fazalar bo'yicha o'zgaradi. {WHBV, DCL}
+## Noaktiv tashuvchilarni aniqlash
+HBeAg-manfiy bemorlarda qHBsAg <1000 IU/ml va HBV DNK <2000 IU/ml noaktiv tashuvchilarni faol gepatitdan ajratishga yordam beradi. Bu ikki ko'rsatkichning birgalikdagi qo'llanishi aniqlikni oshiradi (ayniqsa D genotipda). Bu bemorlar davolanmaydi, lekin muntazam kuzatiladi. {WHBV, DCL}
+## HBV DNK bilan bog'liqlik
+qHBsAg va HBV DNK o'zaro bog'liq, ammo bir-biriga teng emas. HBeAg-musbat bemorlarda ular ko'proq mos keladi, HBeAg-manfiyda esa DNK ko'p integratsiya tufayli qHBsAg dan mustaqil bo'lishi mumkin. Shu sababli ikkalasi birgalikda baholanadi va bir-birini to'ldiradi. {WHBV, HOU}
+## Davo monitoringi: peginterferon
+Peginterferon davosida qHBsAg kamayishi javobni oldindan aytib beradi: 12-haftada qHBsAg 1500 IU/ml dan yuqori bo'lsa (A/B genotip) yoki kamaymasa, davo to'xtatilishi mumkin. 24-haftada qHBsAg >20000 IU/ml bo'lsa, javob ehtimoli past. Bu qoida davoni individuallashtiradi. {DCL, WHBV}
+## Davo monitoringi: nukleozid analoglar
+Nukleozid analoglar (entekavir, tenofovir) HBV DNK ni bostiradi, lekin qHBsAg sekin kamayadi (yiliga 0,1–0,2 log). Davo to'xtatilishidan oldin qHBsAg past (<100 IU/ml) bo'lsa, relaps xavfi kamroq. qHBsAg bu bemorlarni tanlashda ishlatiladi. {DCL, WHBV}
+## Funksional tuzalish
+HBsAg yo'qolishi (serokonversiya anti-HBs bilan yoki holda) funksional tuzalish deb ataladi, bu surunkali gepatit B davolashning ideal maqsadi. Yo'qolish yilda 1–2 foiz hollarda tabiiy kuzatiladi, qHBsAg past bo'lsa ehtimol yuqori. Funksional tuzalishdan keyin ham HBV DNK jigarda qoladi. {WHBV, DCL}
+## Prognostik ahamiyati
+Past qHBsAg HBsAg yo'qolishi ehtimolini oshiradi, yuqori qHBsAg esa jigar saratoni va sirroz xavfi bilan bog'liq (ayniqsa past DNK da). Shu sababli qHBsAg uzoq muddatli xavfni baholashga yordam beradi. Aniq chegaralar genotip va populyatsiyaga bog'liq. {WHBV, WCAN}
+## Skrining va tasdiqlash
+Miqdoriy HBsAg skrining uchun emas, skrining uchun sifat testi yetarli. Lekin zaif musbat natijalar tasdiqlash (neytralizatsiya) kerak. Miqdoriy test tashxis qo'yilgan bemorlarda fazani va davo javobini baholashda ishlatiladi. {HOU, WHBV}
+## Mutant HBsAg
+HBsAg ning «a» determinantidagi mutatsiyalar (vaksina-escape, immunoglobulinga chidamli) ayrim testlarning sezgirligini kamaytiradi va yolg'on salbiy natija beradi. Shu sababli zamonaviy testlar mutantlarni aniqlashga moslashtirilgan. Gumonli holatlarda HBV DNK tekshiriladi. {WHBV, HOU}
+## Talqin va cheklovlar
+Natijani faqat qHBsAg bo'yicha talqin qilib bo'lmaydi: HBeAg, HBV DNK, ALT, fibroz va klinik holat bilan birga baholanadi. Test usullari farqi, genotip, integratsiya va davolash turi talqinga ta'sir qiladi. Chegara qiymatlar universal emas. {WHBV, DCL}
+## Namuna olish
+Zardob yoki plazma venoz qondan olinadi, markazdan qochiriladi, 2–8 °C da yuboriladi (3–7 kun) yoki muzlatiladi. Gemoliz va lipemiya natijaga ta'sir qilishi mumkin. Yuqori konsentratsiya uchun «kanca» (hook) effekti bo'lishi mumkin, shu sababli suyultirish tekshiriladi. {HOU, LQ}
+## Sifat nazorati
+Miqdoriy tahlilda kalibrovka, ichki nazorat (past, o'rta, yuqori), tashqi baholash va reagent seriyalarini kuzatish zarur. Bir bemor natijalari bir xil usul bilan dinamikada solishtiriladi. Usul o'zgarsa, qiyoslash kerak. {LQ, ISO15}
+## Biologik xavfsizlik
+HBV yuqumli, ayniqsa qon orqali. Namuna bilan qo'lqop, xalat va ko'zoynakda ishlash, o'tkir buyumdan ehtiyot, jarohatda profilaktika. Xodim gepatit B ga emlanadi va anti-HBs titri tekshiriladi. Chiqindi dezinfeksiya qilinadi. {WBM, WHBV}
+## Xulosa
+Miqdoriy HBsAg surunkali gepatit B da kasallik fazasini, noaktiv tashuvchilarni, davo javobini (peginterferon va nukleozid analoglar) va HBsAg yo'qolish ehtimolini baholashda qo'shimcha ma'lumot beradi. U HBV DNK, HBeAg va ALT bilan birga talqin qilinadi, standart birlik va sifat nazorati talab qiladi. {WHBV, HOU, DCL}
+
+@149 MikroRNK. Aniqlash usullari.
+## Kirish
+MikroRNK (miRNK, miR) uzunligi taxminan 21–23 nukleotid bo'lgan qisqa kodlanmaydigan RNK molekulalari bo'lib, gen ifodasini tartibga soladi. Ular mRNK ga bog'lanib, translyatsiyani to'xtatadi yoki mRNK ni parchalaydi. Virusologiyada mikroRNKlar virus infeksiyasi, hujayra javobi va biomarker sifatida o'rganiladi. {M, SCH}
+Ushbu mavzuda miRNK biogenezi, ta'sir mexanizmi, viruslar bilan bog'liqligi, namuna olish, RNK ajratish, aniqlash usullari (RT-qPZR, mikromassiv, sekvenslash, Northern, in situ), normalizatsiya, sifat nazorati, talqin va xavfsizlik ketma-ket ko'rib chiqiladi. {M, HOU}
+## Biogenez
+MikroRNK genlari yadroda transkripsiya qilinib, birlamchi miRNK (pri-miRNK) hosil bo'ladi. Drosha/DGCR8 kompleksi uni prekursor (pre-miRNK, ~70 nt) ga kesadi, Eksportin-5 uni sitoplazmaga chiqaradi, Dicer yetuk ikki zanjirli miRNK ga aylantiradi. Bir zanjir RISC kompleksiga kiradi. {M, SCH}
+## Ta'sir mexanizmi
+Yetuk miRNK RISC kompleksi (Argonaute) bilan mRNK ning 3'-UTR sohasidagi komplementar ketma-ketlikka bog'lanib, translyatsiyani bostiradi yoki mRNK ni parchalaydi. Bitta miRNK yuzlab genni, bir gen ko'p miRNK ni boshqaradi. Bu juda keng tartibga solish tarmog'ini hosil qiladi. {M, SCH}
+## Viruslar va mikroRNK
+Hujayra miRNKlari virus ko'payishiga ta'sir qiladi: miR-122 gepatit C virusi replikatsiyasi uchun zarur (davolash nishoni bo'lgan miravirsen). Ba'zi viruslar (gerpes, EBV, KSHV) o'z miRNK larini kodlaydi, ular hujayra va immun javobni boshqaradi. Virus infeksiyasi hujayra miRNK profilini o'zgartiradi. {M, DCL}
+## Biomarker sifatida
+MikroRNKlar qon, so'lak, siydik va boshqa suyuqliklarda barqaror (ekzosomalarga o'ralgan yoki oqsillarga bog'langan) bo'lib, tashxis, prognoz va davolash monitoringi uchun biomarker sifatida o'rganiladi. Masalan, virusli gepatitlarda miR-122 va miR-21, OIV da va saraton (HPV, HBV bilan bog'liq) da. Hali standart klinik testlar kam. {WHBV, WCAN}
+## Namuna turlari
+Aniqlash uchun zardob, plazma, to'qima (parafin bloklar), hujayralar, so'lak, siydik, ekzosoma ishlatiladi. Plazma uchun EDTA yoki sitrat (geparin PZR ni inhibirlaydi). Namuna olish va saqlash standartlashtiriladi, chunki preanalitik o'zgarishlar miRNK miqdoriga ta'sir qiladi. {HOU, LQ}
+## Namuna saqlash
+Namuna olingandan keyin tez (2 soat ichida) markazdan qochirilib, plazma ajratiladi va −80 °C da saqlanadi. Qayta muzlatish-eritish kamaytiriladi. Gemoliz miRNK miqdorini o'zgartiradi (qizil qon hujayralari ko'p miRNK saqlaydi), shu sababli gemoliz nazorat qilinadi. {HOU, LQ}
+## RNK ajratish
+Kichik RNKlarni samarali ajratish uchun maxsus to'plamlar (fenol-xloroform asosli, kolonkali, magnit zarrachali) ishlatiladi, ular qisqa RNK ni saqlab qoladi. RNKaza yo'qotilishi uchun qo'lqop, RNKaza bo'lmagan reagentlar va plastik. Sifat va miqdor spektrofotometr yoki florimetr bilan. {HOU, LQ}
+## Aniqlash usullari: umumiy ko'rinish
+miRNK ni aniqlash usullari: kvantitativ RT-PZR (qPZR), mikromassiv (microarray), keyingi avlod sekvenslash (NGS), Northern blot, in situ gibridizatsiya, droplet digital PZR (ddPZR), biosensorlar. Tanlov maqsadga (aniqlik, ommaviy skrining, ketma-ketlik) va resursga bog'liq. {HOU, WSEQ}
+## RT-qPZR: stem-loop
+MikroRNK qisqa bo'lgani uchun oddiy primer yetmaydi. Stem-loop (halqa) primer yordamida teskari transkripsiya miRNK ni uzaytiradi, keyin qPZR TaqMan zond yoki SYBR Green bilan o'tkaziladi. Bu usul sezgir, o'ziga xos va keng tarqalgan «oltin standart». {HOU, M}
+## RT-qPZR: poli(A) usuli
+Muqobil usulda miRNK ga poli(A) polimeraza bilan poli(A) dumi qo'shiladi, teskari transkripsiya oligo-dT primer bilan o'tkaziladi, qPZR da miRNK-xos primer ishlatiladi. Bu usul ko'p miRNK ni bitta reaksiyada o'zgartirishga imkon beradi va panel tekshirishda qulay. {HOU, M}
+## Mikromassiv
+Mikromassivda minglab miRNK zondlari chipga biriktirilgan, belgilangan namuna gibridizatsiya qilinib, signal o'lchanadi. Usul ko'p miRNK ni bir vaqtda skrining qiladi, lekin sezgirligi qPZR dan past va yangi miRNK ni topa olmaydi. Natijalar qPZR bilan tasdiqlanadi. {HOU, WSEQ}
+## Keyingi avlod sekvenslash
+Kichik RNK sekvenslash (small RNA-seq) barcha miRNK, shu jumladan yangi va izoformalarni (isomiR) aniqlaydi, miqdorni ham o'lchaydi. Kutubxona tayyorlash adapter ulash va PZR ni o'z ichiga oladi. Bioinformatika tahlili murakkab, ammo bu eng to'liq usul. {WSEQ, HOU}
+## Digital PZR
+Droplet digital PZR namunani minglab tomchilarga bo'lib, mutlaq nusxalar sonini standart egri chiziqsiz aniqlaydi. U kam miqdordagi miRNK uchun sezgir va aniq, normalizatsiyaga ehtiyoj kam. Qimmat va yuqori o'tkazuvchanlik past. {HOU, M}
+## Northern blot va in situ
+Northern blot elektroforezdan keyin membranaga ko'chirilgan RNK ni belgilangan zond bilan aniqlaydi, hajm va miqdorni ko'rsatadi, lekin sezgirligi past, ko'p RNK talab qiladi. In situ gibridizatsiya (LNA zondlar) miRNK ning to'qima va hujayra ichidagi joylashuvini ko'rsatadi. {HOU, M}
+## Biosensorlar va yangi usullar
+Elektrokimyoviy, optik, nanozarrachali biosensorlar, CRISPR asosli aniqlash va izotermik amplifikatsiya (LAMP) tez va portativ aniqlashni maqsad qiladi. Ular hozircha tadqiqot bosqichida, standart klinik amaliyotga kirmagan. {HOU, WSEQ}
+## Normalizatsiya
+Natijani to'g'ri talqin qilish uchun qPZR da normalizatsiya zarur: ichki nazorat miRNK (U6, miR-16, miR-39 spike-in) yoki spike-in sintetik miRNK ishlatiladi. Plazmada ishonchli ichki nazorat topish qiyin, shu sababli spike-in tavsiya etiladi. Nisbiy ifoda ΔΔCt usuli bilan hisoblanadi. {HOU, M}
+## Sifat nazorati
+Nazorat: manfiy (shablonsiz), musbat, teskari transkripsiyasiz nazorat, miRNK samarasi, takrorlanuvchanlik (3 parallel). Gemoliz markerlari (miR-451 va miR-23a nisbati). Natijalar jurnalga to'liq yoziladi. Standartlashtirish yo'qligi klinik qo'llanishni cheklaydi. {LQ, ISO15}
+## Talqin va cheklovlar
+MikroRNK ko'rsatkichlari ko'pincha shaxslararo o'zgaruvchan, kasallik va jarayonga xos emas, bir miRNK ko'p kasallikda o'zgaradi. Natijani klinik ma'lumot va boshqa testlar bilan birga baholash zarur. Tashxis uchun mustaqil test sifatida hali keng qabul qilinmagan. {WCAN, HOU}
+## Terapevtik ahamiyat
+MikroRNK ni nishon sifatida ishlatish (anti-miR, miRNK mimiklari) rivojlanmoqda: miravirsen (anti-miR-122) gepatit C da sinaldi. Bu yondashuv antiviral davoda yangi yo'nalish bo'lishi mumkin, lekin xavfsizlik va yetkazib berish muammolari bor. {DCL, M}
+## Biologik xavfsizlik
+Yuqumli namunalardan miRNK ajratishda virus avval inaktivlanadi (lizis buferi), ish biologik xavfsizlik shkafida. Qo'lqop, xalat, himoya vositalari. Ajratilgan RNK xavfsizroq, lekin ifloslanishdan va parchalanishdan saqlanadi. {WBM, HOU}
+## Xulosa
+MikroRNK gen ifodasini tartibga soluvchi qisqa RNK bo'lib, virus infeksiyasi va biomarker sifatida o'rganiladi. Aniqlash usullari: stem-loop RT-qPZR (asosiy), mikromassiv, NGS, digital PZR, Northern va in situ. Natija uchun to'g'ri namuna, normalizatsiya va sifat nazorati zarur. {M, HOU, WSEQ}
+
+@150 SARS-CoV-2 S1 oqsilining RBD domeniga qarshi IgG antitanalar.
+## Kirish
+SARS-CoV-2 ning spayk (S) oqsili S1 va S2 subbirliklardan iborat. S1 tarkibidagi retseptor-bog'lovchi domen (RBD) hujayra retseptori ACE2 ga bog'lanadi va asosiy neytrallovchi antitelolar nishoni. RBD ga qarshi IgG antitelolar infeksiya yoki emlashdan keyingi immun javobni baholashda eng ko'p ishlatiladigan serologik marker. {WCOV, HOU}
+Ushbu mavzuda S oqsili va RBD tuzilishi, antitelo hosil bo'lishi, neytralizatsiya, aniqlash usullari (IFT, xemilyuminessent, tezkor test), birliklar (BAU/ml), talqin, emlashdan keyin kinetika, variantlar, cheklovlar, namuna olish va xavfsizlik ketma-ket ko'rib chiqiladi. {WCOV, HOU}
+## Spayk oqsili va RBD
+SARS-CoV-2 virioni yuzasida trimer shaklidagi spayk oqsili joylashgan. S1 subbirligi hujayra bilan bog'lanishga, S2 membrana qo'shilishiga javob beradi. RBD (taxminan 220 aminokislota, 319–541 pozitsiyalar) ACE2 retseptorini tanib, virus kirishini belgilaydi. RBD ga qarshi antitelolar kirishni to'sadi. {WCOV, M}
+## Antitelo javobi
+Infeksiyadan 5–14 kun o'tgach IgM, IgA va IgG antitelolar paydo bo'ladi. IgG kech paydo bo'ladi, lekin uzoq saqlanadi (oylar). Emlashdan keyin ham RBD ga qarshi IgG ko'tariladi. Javob darajasi yosh, kasallik og'irligi, immunitet holati va vaksina turiga bog'liq. {WCOV, HOU}
+## RBD IgG va neytralizatsiya
+RBD ga qarshi IgG ning ko'p qismi neytrallovchi, shu sababli uning miqdori virusni neytrallash titri bilan yaxshi bog'liq. Lekin barcha RBD antitelolari neytrallamaydi, shu sababli to'g'ridan-to'g'ri neytralizatsiya testi (PRNT, psevdovirus) oltin standart. Anti-RBD IgG qulay o'rinbosar. {HOU, WCOV}
+## Aniqlash usullari
+Anti-RBD IgG IFT (ELISA), xemilyuminessent (CLIA/ECLIA), fluoressent immunotest, lateral oqim tezkor testlar bilan aniqlanadi. Antigen sifatida rekombinant RBD yoki S1 ishlatiladi. Avtomatlashtirilgan CLIA yuqori o'tkazuvchanlik va yaxshi takrorlanuvchanlikka ega. {HOU, WCOV}
+## Sifat va miqdoriy test
+Sifat testlari antitelo bor-yo'qligini ko'rsatadi, miqdoriy testlar konsentratsiyani o'lchaydi. Miqdoriy natija emlashdan keyingi javobni, antitelo pasayishini va revaksinatsiya zaruratini baholashga yordam beradi. Tezkor testlar sifat, laborator CLIA miqdoriy. {HOU, WCOV}
+## Natija birliklari
+Natijalar ishlab chiqaruvchiga xos birliklarda (AU/ml, U/ml) chiqadi, solishtirish uchun xalqaro standart asosida BAU/ml (bog'lovchi antitelo birliklari) ga o'tkaziladi. Standartlashtirish turli test natijalarini bir-biriga qiyoslash va yo'l qo'yilgan chegara qiymatlarni belgilash uchun zarur. {WCOV, WSEQ}
+## Test xususiyatlari
+Sezgirlik va o'ziga xoslik testga bog'liq, odatda IgG uchun 95–99 foiz. Erta davrda (7 kundan oldin) sezgirlik past. Boshqa koronaviruslar (shamollash) bilan o'zaro reaksiya kam, chunki RBD farqli. Yolg'on musbat natija kam, lekin mumkin. {HOU, WCOV}
+## Infeksiya va emlashni farqlash
+mRNK va vektorli vaksinalar faqat S oqsiliga (RBD ni ham) javob beradi, shu sababli anti-RBD IgG emlangan va kasallangan ikkalasida ham musbat. Infeksiyani emlashdan ajratish uchun nukleokapsid (N) oqsiliga antitelolar aniqlanadi (vaksinada paydo bo'lmaydi). {WCOV, POL}
+## Emlashdan keyingi kinetika
+Vaksinadan keyin anti-RBD IgG 2–4 haftada eng yuqori bo'ladi, keyin 3–6 oy davomida sekin pasayadi. Revaksinatsiya (booster) darajani yana ko'taradi. Antitelo pasayishi himoyaning to'liq yo'qolishini bildirmaydi, chunki hujayra immuniteti saqlanadi. {WCOV, POL}
+## Gibrid immunitet
+Avval kasallangan va keyin emlangan shaxslarda anti-RBD IgG juda yuqori va kengroq neytralizatsiya hosil bo'ladi (gibrid immunitet). Bu odamlar emlanmagan yoki faqat emlangan kishilarga nisbatan yaxshiroq himoyalangan bo'lishi mumkin. {WCOV, HOU}
+## Variantlar va RBD mutatsiyalari
+Delta, Omikron va boshqa variantlarda RBD da mutatsiyalar (N501Y, E484K, K417N va boshqalar) neytrallovchi antitelolardan qochishga imkon beradi. Asl shtamm RBD antigeni bilan o'lchangan anti-RBD IgG variantlarga qarshi himoyani to'liq aks ettirmaydi. Neytralizatsiya variantlar bo'yicha pasayadi. {WCOV, WSEQ}
+## Himoya korrelyati
+Antitelo darajasi va himoya o'rtasida bog'liqlik bor: yuqori neytrallovchi titr og'ir kasallikdan yaxshiroq himoya qiladi. Lekin aniq chegara qiymati (himoya korrelyati) variant va populyatsiyaga bog'liq, bitta shaxs uchun kafolat emas. Hujayra immuniteti ham muhim. {WCOV, POL}
+## Qo'llanilishi
+Anti-RBD IgG epidemiologik tadqiqotlar (seroprevalentlik), vaksina immunogenligini baholash, immuniteti susaygan bemorlarda javobni kuzatish, konvalessent plazma donorlarini tanlashda ishlatiladi. Individual himoya uchun qaror qabul qilishda ehtiyotkorlik bilan. {WCOV, HOU}
+## Cheklovlar
+Test faol infeksiyani aniqlamaydi (PZR kerak). Immun tanqislikda antitelo bo'lmasligi mumkin. Antitelo bo'lishi himoyani kafolatlamaydi. Test ishlab chiqaruvchilar orasida farq qiladi, natijalar solishtirilmaydi. Tashxis qo'yishda klinik ma'lumot bilan birga baholanadi. {HOU, WCOV}
+## Namuna olish
+Zardob yoki plazma venoz qondan olinadi, markazdan qochiriladi, 2–8 °C da yuboriladi (3–7 kun) yoki muzlatiladi. Gemoliz, lipemiya va uzoq saqlash natijaga ta'sir qiladi. Bir bemorda dinamikani kuzatishda bir xil test ishlatiladi. Namuna belgilanishi va yo'llanma to'liq. {HOU, LQ}
+## Sifat nazorati
+Tahlilda musbat, manfiy va kalibrator nazorat namunalari, tashqi sifat baholash va reagent seriyasi kuzatiladi. Chegara qiymat ishlab chiqaruvchi va laboratoriya tomonidan tasdiqlanadi. Natija jurnalga yoziladi va ma'lumotlar izlanuvchanligi saqlanadi. {LQ, ISO15}
+## Biologik xavfsizlik
+Zardob namunalari yuqumli bo'lishi mumkin (viremiya davrida), shu sababli ular bilan qo'lqop, xalat, ko'zoynakda, aerozol xavfini kamaytirib ishlanadi. Ishlov bergandan keyin sirtlar dezinfeksiya qilinadi, chiqindi avtoklavlanadi. {WBM, SP1}
+## Antitelo avidligi va isitma
+Infeksiyadan keyin antitelolar vaqt o'tishi bilan bog'lanish kuchini oshiradi (avidlik yetilishi). Past avidlikli IgG yaqinda bo'lgan infeksiyani ko'rsatishi mumkin. Avidlik testi amaliyotda kam ishlatiladi, lekin immun javobning sifatini baholashga imkon beradi. {HOU, WCOV}
+## Bolalar va keksalarda javob
+Bolalarda anti-RBD IgG ko'pincha yuqori, keksalarda va immuniteti susaygan bemorlarda past bo'lishi mumkin, shu sababli keksalar uchun qo'shimcha dozalar tavsiya etiladi. Javobning yoshga bog'liq farqini bilish natijani to'g'ri talqin qilishga yordam beradi. {WCOV, POL}
+## Konvalessent plazma
+Kasallikdan tuzalgan donorlar plazmasi yuqori titrli anti-RBD IgG saqlaydi va davo uchun sinalgan. Donor tanlashda antitelo titri aniqlanadi. Samaradorligi cheklangan, shu sababli hozir monoklonal antitelolar va antiviral dorilar afzal. Plazma donorligi qat'iy xavfsizlik nazoratida. {WCOV, DCL}
+## Xulosa
+RBD ga qarshi IgG antitelolar SARS-CoV-2 infeksiyasi va emlashdan keyin hosil bo'ladigan, neytrallovchi antitelolarning asosiy qismini aks ettiruvchi serologik marker. U IFT va CLIA bilan aniqlanadi, BAU/ml birligida baholanadi, lekin variantlar, hujayra immuniteti va test farqlari talqinni cheklaydi. {WCOV, HOU, POL}

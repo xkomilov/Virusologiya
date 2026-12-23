@@ -1,0 +1,137 @@
+{
+ "number": 148,
+ "title": "148. Miqdoriy HBsAgning diagnostik ahamiyati.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "HBsAg (gepatit B virusining sirt antigeni) infeksiyaning asosiy belgisi. Sifat testi uni bor-yo'qligini ko'rsatadi, miqdoriy HBsAg (qHBsAg) esa uning konsentratsiyasini (IU/ml) o'lchaydi. Bu ko'rsatkich infeksiya fazasi, davolash samaradorligi va surunkali gepatit B bilan bog'liq natijalarni baholashda qo'shimcha ma'lumot beradi. [1, 2]",
+    "Ushbu mavzuda HBsAg tabiati, aniqlash usullari, miqdoriy usul, fazalarni baholash, HBV DNK bilan bog'liqligi, davo monitoringi, funksional tuzalish, skrining, cheklovlar, talqin, namuna olish va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "HBsAg tabiati",
+   "content": [
+    "HBsAg gepatit B virusi qobig'idagi oqsil. Infeksiyalangan gepatotsit virionlardan tashqari ko'p miqdorda bo'sh sirt zarrachalarini ham chiqaradi (virionlardan 1000–100000 marta ko'p), shu sababli HBsAg qonda yuqori konsentratsiyada bo'ladi. Uning mavjudligi faol infeksiya belgisi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "HBsAg manbalari",
+   "content": [
+    "Qondagi HBsAg ikki manbadan: yadroli cccDNK dan transkripsiya qilingan mRNK (haqiqiy replikatsiya) va xo'jayin genomiga qo'shilgan HBV DNK (integratsiya) dan. Birinchi manba virus faolligini aks ettiradi, ikkinchisi esa tashxis uchun muhim bo'lmagan «fon» bo'lishi mumkin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sifat HBsAg testi",
+   "content": [
+    "Sifat testi (IFT, tezkor test, xemilyuminessent) HBsAg bor yoki yo'qligini bildiradi. Bu skrining va tashxisning asosiy testi. Musbat bo'lsa, tasdiqlash va keyingi markerlar (HBeAg, anti-HBc, HBV DNK) tekshiriladi. Test sezgirligi yuqori, lekin miqdorni ko'rsatmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Miqdoriy HBsAg usullari",
+   "content": [
+    "Miqdoriy aniqlash avtomatlashtirilgan immunoxemilyuminessent (Abbott Architect, Roche Elecsys) yoki immunofluoressent usullar bilan, xalqaro standartga kalibrlangan (IU/ml) o'tkaziladi. Yuqori konsentratsiya uchun namuna suyultiriladi. Natijalar ishlab chiqaruvchilar orasida tahlil qilinganda, bir xil xalqaro birlikda ifodalanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Natija birligi va kalibrovka",
+   "content": [
+    "Miqdoriy HBsAg xalqaro birliklarda (IU/ml) ifodalanadi, JSST xalqaro standarti bilan kalibrovka qilinadi. Natija logarifmik (log10 IU/ml) berilishi qulay, chunki konsentratsiya keng oraliqda (0,05 dan 100000 IU/ml gacha). Turli usul natijalari bir-biriga mos kelishi uchun standartlashtirish zarur. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Kasallik fazalari",
+   "content": [
+    "Surunkali gepatit B bir necha fazadan o'tadi: immun tolerantlik (HBeAg+, HBV DNK yuqori, ALT normal, qHBsAg juda yuqori, >4–5 log10), immun faol (HBeAg+ yoki −, ALT yuqori), noaktiv tashuvchi (HBeAg−, DNK past, qHBsAg past) va HBeAg-manfiy faol gepatit. qHBsAg bu fazalar bo'yicha o'zgaradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Noaktiv tashuvchilarni aniqlash",
+   "content": [
+    "HBeAg-manfiy bemorlarda qHBsAg <1000 IU/ml va HBV DNK <2000 IU/ml noaktiv tashuvchilarni faol gepatitdan ajratishga yordam beradi. Bu ikki ko'rsatkichning birgalikdagi qo'llanishi aniqlikni oshiradi (ayniqsa D genotipda). Bu bemorlar davolanmaydi, lekin muntazam kuzatiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "HBV DNK bilan bog'liqlik",
+   "content": [
+    "qHBsAg va HBV DNK o'zaro bog'liq, ammo bir-biriga teng emas. HBeAg-musbat bemorlarda ular ko'proq mos keladi, HBeAg-manfiyda esa DNK ko'p integratsiya tufayli qHBsAg dan mustaqil bo'lishi mumkin. Shu sababli ikkalasi birgalikda baholanadi va bir-birini to'ldiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Davo monitoringi: peginterferon",
+   "content": [
+    "Peginterferon davosida qHBsAg kamayishi javobni oldindan aytib beradi: 12-haftada qHBsAg 1500 IU/ml dan yuqori bo'lsa (A/B genotip) yoki kamaymasa, davo to'xtatilishi mumkin. 24-haftada qHBsAg >20000 IU/ml bo'lsa, javob ehtimoli past. Bu qoida davoni individuallashtiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Davo monitoringi: nukleozid analoglar",
+   "content": [
+    "Nukleozid analoglar (entekavir, tenofovir) HBV DNK ni bostiradi, lekin qHBsAg sekin kamayadi (yiliga 0,1–0,2 log). Davo to'xtatilishidan oldin qHBsAg past (<100 IU/ml) bo'lsa, relaps xavfi kamroq. qHBsAg bu bemorlarni tanlashda ishlatiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Funksional tuzalish",
+   "content": [
+    "HBsAg yo'qolishi (serokonversiya anti-HBs bilan yoki holda) funksional tuzalish deb ataladi, bu surunkali gepatit B davolashning ideal maqsadi. Yo'qolish yilda 1–2 foiz hollarda tabiiy kuzatiladi, qHBsAg past bo'lsa ehtimol yuqori. Funksional tuzalishdan keyin ham HBV DNK jigarda qoladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Prognostik ahamiyati",
+   "content": [
+    "Past qHBsAg HBsAg yo'qolishi ehtimolini oshiradi, yuqori qHBsAg esa jigar saratoni va sirroz xavfi bilan bog'liq (ayniqsa past DNK da). Shu sababli qHBsAg uzoq muddatli xavfni baholashga yordam beradi. Aniq chegaralar genotip va populyatsiyaga bog'liq. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Skrining va tasdiqlash",
+   "content": [
+    "Miqdoriy HBsAg skrining uchun emas, skrining uchun sifat testi yetarli. Lekin zaif musbat natijalar tasdiqlash (neytralizatsiya) kerak. Miqdoriy test tashxis qo'yilgan bemorlarda fazani va davo javobini baholashda ishlatiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mutant HBsAg",
+   "content": [
+    "HBsAg ning «a» determinantidagi mutatsiyalar (vaksina-escape, immunoglobulinga chidamli) ayrim testlarning sezgirligini kamaytiradi va yolg'on salbiy natija beradi. Shu sababli zamonaviy testlar mutantlarni aniqlashga moslashtirilgan. Gumonli holatlarda HBV DNK tekshiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Talqin va cheklovlar",
+   "content": [
+    "Natijani faqat qHBsAg bo'yicha talqin qilib bo'lmaydi: HBeAg, HBV DNK, ALT, fibroz va klinik holat bilan birga baholanadi. Test usullari farqi, genotip, integratsiya va davolash turi talqinga ta'sir qiladi. Chegara qiymatlar universal emas. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Zardob yoki plazma venoz qondan olinadi, markazdan qochiriladi, 2–8 °C da yuboriladi (3–7 kun) yoki muzlatiladi. Gemoliz va lipemiya natijaga ta'sir qilishi mumkin. Yuqori konsentratsiya uchun «kanca» (hook) effekti bo'lishi mumkin, shu sababli suyultirish tekshiriladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Miqdoriy tahlilda kalibrovka, ichki nazorat (past, o'rta, yuqori), tashqi baholash va reagent seriyalarini kuzatish zarur. Bir bemor natijalari bir xil usul bilan dinamikada solishtiriladi. Usul o'zgarsa, qiyoslash kerak. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "HBV yuqumli, ayniqsa qon orqali. Namuna bilan qo'lqop, xalat va ko'zoynakda ishlash, o'tkir buyumdan ehtiyot, jarohatda profilaktika. Xodim gepatit B ga emlanadi va anti-HBs titri tekshiriladi. Chiqindi dezinfeksiya qilinadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Miqdoriy HBsAg surunkali gepatit B da kasallik fazasini, noaktiv tashuvchilarni, davo javobini (peginterferon va nukleozid analoglar) va HBsAg yo'qolish ehtimolini baholashda qo'shimcha ma'lumot beradi. U HBV DNK, HBeAg va ALT bilan birga talqin qilinadi, standart birlik va sifat nazorati talab qiladi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}
