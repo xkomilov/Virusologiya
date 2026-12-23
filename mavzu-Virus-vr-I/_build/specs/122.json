@@ -1,0 +1,123 @@
+{
+ "number": 122,
+ "title": "122. Kultural usulning asosiy kamchiliklari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Kultural usul (virus ajratish) virusni hujayra kulturasi, tovuq embrioni yoki laboratoriya hayvonlarida o'stirib aniqlashdan iborat. Bu tirik virusni olish va uning xususiyatlarini o'rganishga imkon beruvchi «oltin standart» hisoblangan, lekin zamonaviy tashxisda uning bir qancha kamchiliklari bor. [1, 2]",
+    "Ushbu mavzuda usulning mohiyati, vaqt, sezgirlik, mehnat, narx, xavfsizlik, virus turlarining cheklanishi, namuna sifatiga bog'liqlik, kontaminatsiya, talqin qiyinligi, standartlashtirish, hujayra liniyalari, etik masalalar va zamonaviy alternativlar ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Usulning mohiyati",
+   "content": [
+    "Kultural usulda klinik namuna sezgir hujayra kulturasiga (birlamchi, diploid, doimiy liniya) yuqtiriladi, inkubatsiya qilinadi va virus sitopatik ta'sir (hujayralar shakli o'zgarishi, yo'q bo'lishi), gemadsorbsiya, immunofluoressensiya yoki PZR bilan aniqlanadi. Ba'zan embrion yoki hayvonlar ishlatiladi. [1, 2]",
+    "Usul virusning tirikligini isbotlaydi, ajratilgan virus xususiyatlari (antigenlik, chidamlilik, sekvens) o'rganiladi. Biroq amaliy cheklovlar ko'p. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Uzoq davomiylik",
+   "content": [
+    "Eng katta kamchilik vaqt: virus ko'payishi va sitopatik ta'sir paydo bo'lishi uchun kunlar va haftalar kerak (gerpes 1–5 kun, sitomegalovirus 2–4 hafta, adenovirus va enteroviruslar 3–10 kun). Bu tezkor tashxis va davolash qarori uchun yaroqsiz. [1, 3]",
+    "PZR va antigen testlari bir necha soatda natija beradi. Shoshilinch holatlarda (ensefalit, sepsis, epidemik chiqish) kechikish bemor xavfsizligiga ta'sir qiladi. Tezlashtirilgan usullar (shell-vial) vaqtni qisqartiradi, lekin to'liq hal etmaydi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Past sezgirlik",
+   "content": [
+    "Usulning sezgirligi ko'p viruslar uchun past: virus namunada kam yoki zararlangan bo'lishi, transportda faolsizlanishi, kulturada tegishli hujayra yo'qligi mumkin. Molekulyar usullar ancha sezgir. Noto'g'ri manfiy natijalar tez-tez. [3, 4]",
+    "Kulturada o'smaydigan viruslar bor: norovirus, gepatit B va C, papilloma, ko'p korona va boshqalar. Shu sababli usul universal emas. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namuna sifatiga bog'liqlik",
+   "content": [
+    "Virus tirik qolishi uchun namuna to'g'ri olingan, tez (soatlarda) va sovuq zanjirda (2–8 °C) yuborilgan, transport muhitida bo'lishi shart. Muzlatish va eritish, haroratning oshishi, kurashuvchi antibiotiklar virusni faolsizlantiradi. Namuna sifati talablari qat'iy. [3, 5]",
+    "Antitelolar, dezinfektantlar, toksinlar kulturaga zarar yetkazishi mumkin. Qon va najas namunalari sitotoksik bo'lishi mumkin, ularni oldindan ishlash zarur. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Mehnat va resurs talabi",
+   "content": [
+    "Usul malakali xodim, hujayra liniyalarini doimiy parvarish qilish, steril muhit, CO2 inkubatorlari, mikroskoplar va kulturalarni kundalik kuzatishni talab qiladi. Mehnat sig'imi katta, avtomatlashtirish qiyin. [1, 5]",
+    "Reagentlar (muhit, zardob, antibiotiklar) va hujayra liniyalari qimmat. Kam resursli laboratoriyalar uchun amaliy emas. Natija kuzatuvchi tajribasiga bog'liq (sub'ektiv). [5, 7]"
+   ]
+  },
+  {
+   "heading": "Kontaminatsiya xavfi",
+   "content": [
+    "Hujayra kulturalari bakteriya, zamburug', mikoplazma yoki boshqa virus bilan ifloslanishi mumkin, bu natijani buzadi va uzoq yo'qotishlarga olib keladi. Mikoplazma sezilmasligi mumkin. Aseptik ish va muntazam nazorat zarur. [1, 5]",
+    "Hujayra liniyalarining o'zaro kontaminatsiyasi (noto'g'ri hujayra) ham xavf. Liniyalar autentifikatsiyasi va mikoplazma testlari o'tkaziladi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik xavfi",
+   "content": [
+    "Kultural usul tirik virusni ko'paytiradi, shu sababli laboratoriya infeksiyalari xavfi yuqori. Yuqori xavfli viruslar (Ebola, Qrim-Kongo, SARS-CoV-2, qush grippi) uchun yuqori xavfsizlik darajasi (3–4) kerak. Aerozol, jarohat va chiqindi xavfi. [6, 8]",
+    "Xavfsizlik uskunasi (biologik xavfsizlik shkafi, avtoklav, maxsus bino) va o'qitilgan xodimlar kerak, bu xarajatni oshiradi. Virusni ko'paytirish noma'lum xavf tug'dirishi mumkin. [6, 9]"
+   ]
+  },
+  {
+   "heading": "Virus turlarining cheklanishi",
+   "content": [
+    "Har bir virus uchun maxsus hujayra liniyasi, sharoit va vaqt kerak. Ko'p viruslarga mos universal tizim yo'q, shu sababli bir namuna uchun bir necha liniya ishlatiladi. Yangi yoki noma'lum viruslar uchun mos liniya aniq emas. [1, 2]",
+    "Sitopatik ta'sir ko'rsatmaydigan viruslar (ba'zi korona, rubella) qo'shimcha usullar (gemadsorbsiya, interferensiya, immunofluoressensiya) bilan aniqlanadi, bu usulni murakkablashtiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Talqin qiyinchiliklari",
+   "content": [
+    "Sitopatik ta'sir boshqa sabablardan (toksiklik, kontaminatsiya, hujayralarning qarishi) ham bo'lishi mumkin. Virus turini aniqlash qo'shimcha usullarni (immunofluoressensiya, neytralizatsiya, PZR) talab qiladi. Ajratilgan virus kasallik qo'zg'atuvchisi bo'lmasligi ham mumkin (tashuvchilik, latent virus). [1, 3]",
+    "Natijaning klinik ahamiyati kasallik bilan taqqoslab baholanadi. Aralash infeksiyalarni talqin qilish qiyin. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Standartlashtirish masalasi",
+   "content": [
+    "Usul laboratoriyalar o'rtasida standartlashtirish qiyin: hujayra liniyalari, passaj soni, muhit, sharoitlar, kuzatuvchi farq qiladi. Shu sababli natijalarni solishtirish qiyin. Sifat nazorati va tashqi baholash cheklangan. [5, 7]",
+    "Referens shtammlar va liniyalar ishlatiladi, lekin variatsiya saqlanadi. Hujjatlashtirish va validatsiya talablari yuqori. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Etik va hayvonlar bilan bog'liq cheklovlar",
+   "content": [
+    "Hayvonlarda virus ajratish etik muammolarni tug'diradi, aniqlik va natija vaqti tufayli ham kamdan-kam qo'llanadi. Tovuq embrioni ham ayrim viruslar uchun qo'llanadi, lekin sezgirlik va vaqt cheklovlari bor. Alternativ usullar afzal. [6, 9]",
+    "Hayvon tajribalari «3R» tamoyiliga bo'ysunadi. Hujayra kulturasi hayvon o'rnini bosadi, lekin barcha holatlarda emas. [6, 10]"
+   ]
+  },
+  {
+   "heading": "Zamonaviy alternativlar",
+   "content": [
+    "Kultural usul o'rnini ko'p hollarda PZR (tez, sezgir, o'ziga xos), antigen testlari, serologiya va sekvenslash egalladi. Ular tezroq, xavfsizroq va arzonroq. Biroq kultural usul antiviral sezgirlik, tirik virus olish, yangi viruslar va vaksina uchun saqlanib qoladi. [3, 11]",
+    "Zamonaviy yondashuv: PZR bilan tashxis va kultural usul faqat zarur, ixtisoslashgan holatlarda. Shell-vial va organoidlar kabi takomillashgan tizimlar mavjud. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Kamchiliklarni kamaytirish",
+   "content": [
+    "Kamchiliklarni kamaytirish: shell-vial usuli (santrifugalash bilan tezlashtirilgan, erta antigen aniqlash), aralash hujayra kulturalari, standartlashgan liniyalar, avtomatlashtirish, namuna sifatini nazorat qilish, xodimlarni o'qitish, kontaminatsiyani nazorat qilish. [1, 5]",
+    "Natija PZR yoki immunofluoressensiya bilan tasdiqlanadi. Usulni tanlash maqsad va vaziyatga bog'liq. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Kultural usulning asosiy kamchiliklari: uzoq davomiylik (kunlar-haftalar), past sezgirlik va namuna sifatiga qaramlik, katta mehnat va xarajat, kontaminatsiya va biologik xavfsizlik xavfi, virus turlarining cheklanishi, talqin va standartlashtirish qiyinligi. Shu sababli rutin tashxisda molekulyar usullar ustun, kultural usul esa maxsus holatlar uchun saqlangan. [1, 3, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021."
+ ]
+}

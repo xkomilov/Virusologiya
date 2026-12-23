@@ -1,0 +1,150 @@
+{
+ "number": 117,
+ "title": "117. Virusli infeksiyalarning kechishi. Yuqumli kasalliklarning namoyon bo'lish shakllari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusli infeksiyaning kechishi virus va xo'jayinning o'zaro ta'siriga bog'liq bo'lib, belgisiz tashuvchilikdan og'ir o'lim bilan tugaydigan kasallikkacha turlicha bo'lishi mumkin. Infeksiya jarayoni bosqichlar bilan kechadi, namoyon bo'lish shakllari esa davomiyligi, klinik ko'rinishi va tarqalishi bo'yicha tasniflanadi. [1, 2]",
+    "Ushbu mavzuda infeksiya jarayoni tushunchasi, kasallik davrlari, o'tkir, surunkali, latent va sekin infeksiyalar, belgisiz va yaqqol shakllar, og'irlik, asoratlar, xo'jayin omillari, virus omillari, tuzalish, tashuvchilik, epidemik jarayon va laborator monitoring ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Infeksiya jarayoni tushunchasi",
+   "content": [
+    "Infeksiya jarayoni virus organizmga kirib, ko'payishi va xo'jayin javobi natijasida yuzaga keladigan o'zaro ta'sir. Natija virus dozasi, kirish yo'li, virulentligi va xo'jayin immuniteti, yoshi, ovqatlanishi, genetikasi bilan belgilanadi. Infeksiya har doim ham kasallikka olib kelmaydi. [1, 3]",
+    "Infeksion kasallik klinik belgilar bilan namoyon bo'lgan infeksiya jarayonining shakli. Epidemik jarayon esa infeksiyaning aholida tarqalishi. Bu tushunchalar farqlanadi va mos choralar talab qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kasallik davrlari",
+   "content": [
+    "Yuqumli kasallik odatda to'rt davrdan iborat: inkubatsiya (virus ko'payadi, belgilar yo'q, kunlardan haftalargacha), prodromal (umumiy nospesifik belgilar: holsizlik, isitma), avj olish (xarakterli belgilar) va tuzalish (reconvalescensiya). Davrlar davomiyligi virusga bog'liq. [1, 2]",
+    "Inkubatsiya davri gripp 1–4 kun, qizamiq 10–14 kun, gepatit B 45–180 kun, quturish haftalardan yillargacha. Yuqumlilik ko'pincha inkubatsiya oxiri va avj oldida yuqori. Davrlarni bilish izolyatsiya va kuzatuv uchun muhim. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Virusning ko'payishi va tarqalishi",
+   "content": [
+    "Virus kirish darvozasida ko'payadi, so'ng limfa va qon orqali (viremiya) nishon a'zolarga tarqaladi: birlamchi viremiya, ikkilamchi viremiya. Mahalliy infeksiyalarda (gripp, rinovirus) virus kirgan joyda qoladi, tizimli infeksiyalarda (qizamiq, suvchechak) butun tanaga tarqaladi. [1, 6]",
+    "Neyrotrop viruslar (quturish, poliovirus) asab bo'ylab yoki qon orqali markaziy asab tizimiga o'tadi. Nishon a'zo virus tropizmi bilan belgilanadi. Virus ajralishi turli yo'llar bilan (nafas, najas, siydik, so'lak). [1, 7]"
+   ]
+  },
+  {
+   "heading": "O'tkir infeksiya",
+   "content": [
+    "O'tkir infeksiya tez boshlanadi, qisqa davom etadi (kunlar, haftalar) va tuzalish bilan tugaydi yoki o'lim. Virus ko'payib, immun javob tomonidan yo'qotiladi. Misollar: gripp, qizamiq, suvchechak, rotavirus infeksiyasi, o'tkir gepatit A. Tuzalgandan keyin ko'pincha immunitet qoladi. [1, 5]",
+    "Bu shaklda virus ajralishi inkubatsiya oxiridan tuzalishgacha, immunitet kuchli bo'lsa, qisqa. Ba'zan asoratlar (bakterial infeksiya, pnevmoniya, ensefalit) rivojlanadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Surunkali va persistent infeksiya",
+   "content": [
+    "Surunkali infeksiyada virus organizmda uzoq (oylar, yillar) saqlanadi va doimiy yoki davriy ko'payadi: gepatit B va C, OIV, HTLV, sitomegalovirus. Immun javob virusni yo'q qila olmaydi. Natijada organ shikastlanishi (tsirroz, immun tanqislik) rivojlanadi. [9, 10]",
+    "Persistent infeksiya virus xo'jayinda uzoq yashashini, belgilar bo'lishi yoki bo'lmasligini ko'rsatadi. Immun nazoratdan qochish usullari (mutatsiyalar, latentlik) uni ta'minlaydi. Davolash antiviral dorilar bilan ushlab turish yoki yo'qotish. [3, 10]"
+   ]
+  },
+  {
+   "heading": "Latent infeksiya",
+   "content": [
+    "Latent infeksiyada virus genomi hujayrada belgisiz saqlanadi (ko'payish bo'lmaydi) va stress, immunosupressiya, isitma, UB nur ta'sirida qayta faollashadi. Gerpesviruslar (HSV, VZV, CMV, EBV) shunday: labial gerpes, belbog'li temiratki. [1, 3]",
+    "Latent davrda virus yuqumli emas yoki kam, immun nazoratda. Qayta faollashish immuniteti susaygan odamlarda og'ir bo'ladi. Latent infeksiya tashxisi serologiya va PZR bilan. [3, 11]"
+   ]
+  },
+  {
+   "heading": "Sekin infeksiyalar",
+   "content": [
+    "Sekin virusli infeksiyalar uzoq inkubatsiya davri (yillar) va sekin, progressiv, ko'pincha o'lim bilan tugaydigan kasalliklar. Misollar: subakut sklerozlovchi panensefalit (qizamiq virusi), progressiv multifokal leykoensefalopatiya (JC virus), OIV infeksiyasi, quturish (inkubatsiyasi uzoq). Prionlar ham shu guruhga kiritiladi. [1, 5]",
+    "Sekin infeksiyalarda markaziy asab tizimi zararlanadi, immun javob noto'g'ri bo'lishi mumkin. Davolash cheklangan. Profilaktika emlash (qizamiq) va xavfni kamaytirish. [3, 12]"
+   ]
+  },
+  {
+   "heading": "Belgisiz va yaqqol shakllar",
+   "content": [
+    "Belgisiz (subklinik, asimptomatik) shakl klinik belgisiz kechadi, lekin virus aniqlanadi yoki immun javob rivojlanadi. Ko'p infeksiyalarda (poliomielit 90–95 foiz, gepatit A bolalarda, G'arbiy Nil 80 foiz) belgisiz shakl ko'p. Bunday odamlar tarqatuvchi bo'lishi mumkin. [1, 13]",
+    "Yaqqol (manifest) shakl xarakterli yoki nospesifik belgilar bilan. Bu «aysberg» tamoyili: ko'rinadigan kasallar kam, belgisiz va yengil shakllar ko'p. Shu sababli epidemik nazorat uchun skrining zarur. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Og'irlik darajalari",
+   "content": [
+    "Kasallik yengil, o'rta og'ir va og'ir shaklda kechadi. Og'irlik intoksikatsiya, a'zolar zararlanishi, asoratlar va immun holat bilan baholanadi. Fulminant (chaqmoqdek) shakl tez rivojlanadi va o'limga olib keladi (fulminant gepatit, Ebola). [1, 8]",
+    "Xavf omillari: chaqaloqlik va keksalik, homiladorlik, surunkali kasalliklar, immun tanqislik, semizlik, yetishmovchilik ovqatlanish. Og'ir holatlarda intensiv davolash zarur. [8, 14]"
+   ]
+  },
+  {
+   "heading": "Asoratlar va oqibatlar",
+   "content": [
+    "Asoratlar virus ta'siri (ensefalit, miokardit, pnevmoniya, o'tkir jigar yetishmovchiligi), ikkilamchi bakterial infeksiya va immunologik (autoimmun, Guillain-Barré sindromi, postinfeksion) bo'ladi. Oqibatlar: to'liq tuzalish, nuqsonlar (poliomielitda falaj), surunkalilashish, o'lim. [1, 8]",
+    "Postinfeksion sindromlar (uzoq COVID, postviral charchoq) ham mavjud. Homiladorlikda infeksiya homilaga ta'sir qiladi (qizilcha, Zika). Asoratlarni erta aniqlash prognozni yaxshilaydi. [8, 14]"
+   ]
+  },
+  {
+   "heading": "Xo'jayin omillari",
+   "content": [
+    "Natijaga ta'sir qiluvchi omillar: yosh, jins, genetik moyillik (CCR5 mutatsiyasi OIV da), immun holat, ovqatlanish, hamroh kasalliklar, homiladorlik, emlash tarixi. Yangi tug'ilganlar va keksalarda kasallik og'irroq. Immunitet o'tgan infeksiya yoki vaksinadan. [3, 10]",
+    "Virus omillari: shtamm virulentligi, doza, kirish yo'li, o'zgaruvchanlik. Bir virus bir odamda yengil, boshqasida og'ir kechishi mumkin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Tuzalish va tashuvchilik",
+   "content": [
+    "Tuzalish klinik (belgilar yo'qolishi) va virusologik (virus yo'qolishi) bo'lishi mumkin. Ko'pchilikda immunitet qoladi. Ba'zan virus uzoq ajralib turadi (rekonvalesent tashuvchilik), surunkali tashuvchilik (gepatit B, OIV) epidemik xavf tug'diradi. [2, 9]",
+    "Sog'lom tashuvchilik (virus bor, belgisiz, antitelolar bor yoki yo'q) epidemik jarayonda muhim. Tashuvchilarni aniqlash laborator skrining orqali. [2, 11]"
+   ]
+  },
+  {
+   "heading": "Epidemik jarayon",
+   "content": [
+    "Epidemik jarayon sporadik holatlar, epidemik chiqishlar (outbreak), epidemiya (hududda keng tarqalish) va pandemiya (global) shakllarida. Mavsumiylik, davriylik va endemiklik xos. Infeksiyaning tarqalishi bazaviy reproduksiya soni (R0) bilan baholanadi. [2, 4]",
+    "Epidemik jarayon: manba, yuqish mexanizmi va sezgir aholi uchta bo'g'inidan iborat. Nazorat shu bo'g'inlarga ta'sir qilishga asoslanadi. [2, 12]"
+   ]
+  },
+  {
+   "heading": "Laborator monitoring",
+   "content": [
+    "Infeksiya kechishi laborator ko'rsatkichlar bilan kuzatiladi: virus yuklamasi (PZR), antigen, antitelolar dinamikasi (IgM, IgG), immun holat (CD4), jigar fermentlari, yallig'lanish belgilari. Bu davolash samaradorligini va prognozni baholaydi. [10, 11]",
+    "Qayta tekshirish vaqti kasallik turiga bog'liq. Virus yuklamasining kamayishi tuzalish yoki davolash samarasini ko'rsatadi. Natijalar klinik holat bilan birga talqin qilinadi. [8, 11]"
+   ]
+  },
+  {
+   "heading": "Davolash va profilaktika",
+   "content": [
+    "Davolash etiotrop (antiviral dorilar), patogenetik (suyuqlik, immunomodulyatorlar), simptomatik va qo'llab-quvvatlovchi. Ko'p o'tkir virusli infeksiyalarda davolash simptomatik. Profilaktika emlash, gigiena, ajratish, kontakt nazorati. [8, 12]",
+    "Infeksiya shakliga qarab tanlanadi: surunkali infeksiyada uzoq muddatli davolash va monitoring, latentlikda qayta faollashishni oldini olish. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Barcha kasal va belgisiz tashuvchilar namunalari yuqumli deb ishlanadi (universal ehtiyot choralari). Kasallik davri va shakliga qarab virus miqdori o'zgaradi: avj oldida yuqori. Xavfli infeksiyalar uchun yuqori xavfsizlik darajasi. [15, 16]",
+    "Xodimlar emlanadi, himoya vositalaridan foydalanadi. Chiqindi dezinfeksiya qilinadi. [15, 17]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusli infeksiyalar kechishi inkubatsiya, prodromal, avj olish va tuzalish davrlariga bo'linadi, shakllari o'tkir, surunkali, latent, sekin, belgisiz va yaqqol bo'lishi mumkin. Natija virus va xo'jayin omillariga bog'liq; laborator monitoring, davolash va profilaktika kasallik shakliga mos tanlanadi. [1, 2, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}
