@@ -51,3 +51,7 @@
 - 107, 110: MERS letalligi (~35%), SARS (~10%), tuya rezervuari, inkubatsiya (2–14 kun), 2015 Koreya chiqishi umumiy WHO ma'lumoti; sahifalar ochilmagan, raqamlar taxminiy. Davolash bo'yicha klinik ko'rsatmalar milliy protokol bilan solishtirilmagan.
 - 109: SARS-CoV-2 mutatsiyalari (D614G, N501Y, E484K va b.) va omikron ro'yxati xotira/umumiy bilimga tayanadi, GISAID/WHO variant jadvali bilan solishtirilmagan — qo'lda tekshirilsin.
 - 108: qobiqli viruslar morfogenezi darslik va umumiy molekulyar virusologiya bilimi.
+- 111: IARC bo'yicha 12 ta yuqori xavfli genotip ro'yxati (16, 18, 31, 33, 35, 39, 45, 51, 52, 56, 58, 59) va 68 ehtimoliy; genotiplar ulushi taxminiy (WHO/IARC sahifasi ochilmagan).
+- 113: gripp vaksinasi tarkibi (uch valentli, B/Yamagata qayd etilmagan), samaradorlik oralig'i (40–60%), 1:40 titr himoya mezoni umumiy ma'lumot; milliy emlash kalendari bilan solishtirilmagan.
+- 112: suyuqlik sitologiya texnologiyalari (ThinPrep, SurePath) va Bethesda tizimi umumiy bilim; skrining yoshi va oralig'i milliy dasturga bog'liq, aniq raqam berilmagan.
+- 114–115: Baltimor guruhlari va antigen aniqlash usullari darslik ma'lumoti.
