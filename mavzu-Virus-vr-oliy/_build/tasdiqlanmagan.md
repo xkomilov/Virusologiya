@@ -29,3 +29,9 @@
 - 061 (laminar shkaflar): HEPA samaradorligi (99,97 % / 0,3 mkm), sinflar va A2/B2 havo nisbati WHO biosafety qo'llanmasi (4-nashr) va kutubxonadagi slaydlar asosida umumiy bayon qilingan; ISO 14644/EN 12469 kabi aniq me'yoriy hujjatlar bilan solishtirilmagan.
 - 062, 064: WCAN havolasi WHO HPV ma'lumot varaqasi va IARC Monografiyalari 100B ni birlashtiradi; ikkala manba sahifalari ochib o'qilmagan.
 - 063: parvovirus B19 bo'yicha raqamlar (homila xavfi 5–10 %) umumiy bilimga tayanadi.
+
+## 066–085 (qo'shimcha eslatma)
+- 066–085: ko'pchilik fakt darslik (M, Z) va umumiy ekspert bilimiga tayanadi; WHO/ICTV sahifalari to'liq ochilmagan.
+- 084: dezinfeksiya rejimlari (konsentratsiya, ekspozitsiya) milliy hujjatlar bilan solishtirilmagan.
+- 085: oqsim serotiplari, virus o'lchamlari, saqlanish muddatlari umumiy ma'lumot; odamdagi holatlar kam uchraydi — aniq statistika keltirilmagan.
+- 083: preparatlar tasnifi milliy ro'yxatdan o'tish hujjatlariga solishtirilmagan.
