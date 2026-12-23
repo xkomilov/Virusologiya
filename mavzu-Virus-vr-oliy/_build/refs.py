@@ -42,3 +42,9 @@ REFS.update({
  'SP2': "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; "+KUT+"605, 2008.",
  'MU': "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; "+KUT+"2184, 2004.",
 })
+REFS.update({
+ 'WCHF': "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+ 'WWN': "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+ 'WSMA': "World Health Organization. Smallpox. https://www.who.int/health-topics/smallpox",
+ 'WRAB': "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+})
