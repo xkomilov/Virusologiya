@@ -1,0 +1,226 @@
+@76 Viruslarning strukturaviy oqsillari. Xususiyatlari. Agregatsiya qobiliyati.
+## Kirish
+Virusning strukturaviy oqsillari virion tarkibiga kiradigan, uning shaklini, barqarorligini va infeksion xususiyatini belgilovchi oqsillardir. Ular kapsid, nukleokapsid, matriks, qobiq glikoproteinlari kabi guruhlarga bo'linadi. Agregatsiya, ya'ni o'z-o'zidan birlashish, bu oqsillarning asosiy xususiyati. {M, Z}
+Ushbu mavzuda strukturaviy oqsillar turlari, ularning vazifalari, fizik-kimyoviy xususiyatlari, antigenligi, agregatsiyaga moyilligi, o'z-o'zidan yig'ilish mexanizmi, virus o'xshash zarrachalar, ahamiyati va laborator o'rganish usullari ketma-ket ko'rib chiqiladi. {M, Z}
+## Strukturaviy oqsillar turlari
+Strukturaviy oqsillar to'rt guruhga bo'linadi: kapsid oqsillari, nukleokapsid oqsillari (nukleoproteinlar), matriks oqsillari va qobiq glikoproteinlari. Ba'zi viruslarda tegument oqsillari va virion tarkibidagi fermentlar ham strukturaviy hisoblanadi. {M, ICTV}
+Strukturaviy oqsillar virus genomining katta qismini egallaydi va virionda ko'p nusxada bo'ladi. Ular oddiy virusda bir necha turdan, murakkab virusda o'nlab turdan iborat. Bu oqsillarning aksariyati o'ziga xos antigenlar. {M, Z}
+## Kapsid oqsillari
+Kapsid oqsillari nuklein kislotani o'rab, himoya qiladi va virion shaklini belgilaydi. Ular bir xil subbirliklarning ko'p nusxasidan iborat. Poliovirusda VP1–VP4, adenovirusda geksonlar, gepatit B virusida yadro oqsili kapsidni hosil qiladi. {M, ICTV}
+Bu oqsillar odatda barqaror, issiqlikka, efirga va kislotaga chidamli. Ularda neytrallovchi epitoplar, retseptor bog'lanish joylari mavjud. Kapsid oqsilining o'zgarishi virulentlik va antigenlik o'zgarishiga olib keladi. {M, SAN}
+## Nukleoproteinlar
+Nukleoprotein nuklein kislota bilan bevosita bog'lanib, uni o'raydi va ribonukleoprotein hosil qiladi. U genomni nukleazalardan himoya qiladi va replikatsiya hamda transkripsiya jarayonida ishtirok etadi. Gripp, quturish, qizamiq va koronaviruslarda u spiral tuzilma hosil qiladi. {M, Z}
+Nukleoprotein turga xos antigen bo'lib, tashxis testlarida ishlatiladi. Masalan, gripp A va B ni ajratish, SARS-CoV-2 antigen testlari nukleoproteinga asoslangan. Nukleoprotein ko'p miqdorda sintezlanadi, shu sababli oson aniqlanadi. {HOU, WCOV}
+## Matriks oqsillari
+Matriks oqsili qobiq ichki yuzasida joylashib, nukleokapsid va qobiq o'rtasida bog'lovchi bo'lib xizmat qiladi. U yig'ilish va kurtaklanishni boshqaradi, ko'pincha o'zi ham virus o'xshash zarrachalar hosil qilishga qodir. Gripp M1, OIV p17, Ebola VP40 shunday. {M, Z}
+Matriks oqsili hujayra membranasi bilan o'zaro ta'sirlashadi va lipidlarni bog'laydi. Ayrim matriks oqsillari yadroga o'tib, hujayra funksiyasiga ta'sir qiladi. Bu oqsillar antiviral dorilar uchun potensial nishon. {Z, DCL}
+## Qobiq glikoproteinlari
+Qobiq glikoproteinlari virus yuzasida tikan hosil qiladi. Ular retseptorga bog'lanishni va membranalar birlashishini ta'minlaydi. Gripp gemagglyutinini, OIV gp120/gp41, koronavirus spayk oqsili, qizamiq H va F oqsillari shu guruhda. {M, WCOV}
+Glikoproteinlar eng muhim antigenlar bo'lib, neytrallovchi antitelo hosil bo'lishining asosiy nishoni. Ular qand zanjirlari bilan qoplanib, antitelodan qisman yashiriladi. Ularning o'zgaruvchanligi vaksina samarasiga ta'sir qiladi. {Z, POL}
+## Fizik-kimyoviy xususiyatlari
+Strukturaviy oqsillar yuqori barqarorlikka, aniq uchlamchi va to'rtlamchi tuzilmaga ega. Kapsid oqsillari ko'pincha gidrofil, qobiq glikoproteinlari esa transmembrana qismi bilan gidrofob. Ular pH va ion kuchiga sezgir, buning natijasida virion yig'ilishi va ochilishi boshqariladi. {Z, M}
+Oqsillar issiqlik, formalin, spirt va proteazalar ta'sirida denaturatsiyalanadi. Shu sababli virus inaktivatsiyasi oqsil tuzilishini buzishga asoslangan. Ayrim kapsidlar, masalan pikornaviruslarniki, denaturatsiyaga chidamli. {M, WBM}
+## Antigenlik
+Strukturaviy oqsillar immun javobni hosil qiladi: glikoproteinlar va kapsid yuzasi neytrallovchi antitelolarni, ichki oqsillar esa T-hujayra javobini va guruhga xos antitelolarni uyg'otadi. Antigenlik oqsil konformatsiyasiga bog'liq. {Z, POL}
+Antigen o'zgaruvchanligi, ya'ni mutatsiyalar, glikoproteinlarda ko'proq. Ichki oqsillar saqlangan bo'lgani uchun guruh va tur antigenlari sifatida ishlatiladi. Bu serologik tasnif va tashxis uchun foydali. {M, SAN}
+## Agregatsiya qobiliyati
+Strukturaviy oqsillar o'z-o'zidan birlashib, tartibli tuzilmalar hosil qilish qobiliyatiga ega. Bu xususiyat oqsil subbirliklarining aniq o'zaro ta'sir joylari bilan bog'liq: gidrofob, ion va vodorod bog'lanishlari. Agregatsiya virionni yig'ish uchun zarur. {M, Z}
+Aggregatsiya nuklein kislotasiz ham mumkin: tamaki mozaikasi virusi oqsili in vitro spiral tuzilma hosil qiladi, ba'zi ikosaedral kapsid oqsillari bo'sh kapsid yig'adi. Bu hodisa virus yig'ilishi o'z-o'zidan sodir bo'lishini ko'rsatadi. {Z, SIM}
+## Yig'ilish mexanizmi
+Yig'ilish nukleatsiya va o'sish bosqichlaridan iborat: kichik oraliq tuzilma hosil bo'ladi, unga keyingi subbirliklar qo'shiladi. Nuklein kislota yig'ilishni tezlashtirishi mumkin. Skafold oqsillar to'g'ri shaklga yo'naltirib, keyin chiqib ketadi. {Z, M}
+Noto'g'ri agregatsiya nuqsonli zarrachalarni hosil qiladi. Oqsil yig'ilishiga hujayra chaperonlari yordam beradi. Bu mexanizmlarni buzish antiviral strategiya hisoblanadi: kapsid yig'ilishini to'xtatuvchi dorilar tadqiqot bosqichida. {DCL, Z}
+## Virus o'xshash zarrachalar
+Kapsid yoki qobiq oqsillari genomsiz, o'z-o'zidan yig'ilib, virus o'xshash zarrachalarni hosil qiladi. Ular virionga o'xshaydi, immun javobni kuchli uyg'otadi va infeksion emas. Papilloma, gepatit B va E vaksinalari shu asosda yaratilgan. {POL, BUL}
+Bunday zarrachalar gen injeneriyasi bilan achitqi, hasharot yoki sut emizuvchi hujayrasida ishlab chiqariladi. Ular shuningdek dori yetkazish tizimi sifatida o'rganilmoqda. Zarrachalarning barqarorligi va shakli sifat nazorati bilan tekshiriladi. {BUL, LQ}
+## Agregatsiyaning amaliy jihatlari
+Virus oqsillarining agregatsiyasi tozalash va saqlashda muammo tug'dirishi mumkin: preparatlar cho'kib, faolligi pasayadi. Shu sababli stabilizatorlar, pH va ion tarkibi tanlanadi. Vaksina ishlab chiqarishda agregatlar nazorat qilinadi, chunki ular immunogenlik va xavfsizlikka ta'sir qiladi. {POL, LQ}
+Viruslar suspenziyasida virionlar agregatsiyasi titrlashda xatolarga olib keladi, shu sababli namuna ultratovush yoki detergent bilan ishlanadi. Antitelolar virionlarni agregatsiyalashi, ya'ni neytrallashning bir mexanizmi, mumkin. {Z, M}
+## Laborator o'rganish
+Strukturaviy oqsillar elektroforez, immunoblot, massa-spektrometriya, rentgen kristallografiya va krio-elektron mikroskopiya bilan o'rganiladi. Elektron mikroskopiya agregatlar va virus o'xshash zarrachalarni ko'rsatadi. Dinamik yorug'lik sochilishi zarracha o'lchamini baholaydi. {Z, SIM}
+Oqsillarni aniqlash uchun immunoferment tahlili va immunofluoressensiya ishlatiladi. Tozalangan oqsil diagnostik antigen, immunogen yoki dori nishonini o'rganishda ishlatiladi. Sifat nazorati tozalik va faollikni tasdiqlaydi. {HOU, LQ}
+## Tibbiy ahamiyati
+Strukturaviy oqsillar tashxis markerlari: p24 (OIV), HBsAg va HBcAg (gepatit B), nukleoprotein (gripp, koronavirus). Ular vaksina antigenlari. Ayrim oqsillar, masalan OIV kapsid oqsili, dori nishoni, kapsid ingibitorlari tasdiqlangan. {HOU, DCL}
+Oqsillar tuzilishini bilish virusning tropizmi, patogenligi va immunitetdan qochishini tushuntiradi. Shu sababli strukturaviy oqsillarni o'rganish virusologiyaning asosiy yo'nalishi. {M, Z}
+## Xulosa
+Viruslarning strukturaviy oqsillari kapsid, nukleoprotein, matriks va glikoproteinlardan iborat bo'lib, virion shakli, himoyasi va antigenligini belgilaydi. Ularning o'z-o'zidan agregatsiyalanish qobiliyati virion yig'ilishi, virus o'xshash zarrachalar va vaksina yaratishning asosi. {M, Z, POL}
+
+@77 Prionlar. Tuzilishi. Xususiyatlari. Prionlar keltirib chiqaradigan kasalliklar.
+## Kirish
+Prionlar nuklein kislotasiz, yuqumli, o'zgargan konformatsiyali oqsil zarrachalar bo'lib, odam va hayvonlarda sekin rivojlanadigan, o'limga olib keladigan nerv tizimi kasalliklarini keltirib chiqaradi. Nomi proteinaceous infectious particle, ya'ni yuqumli oqsil zarracha so'zlaridan olingan. {M, Z}
+Ushbu mavzuda prion oqsili tuzilishi, PrPC va PrPSc farqi, xossalari, chidamliligi, patogenezi, odam va hayvon prion kasalliklari, tashxis, zararsizlantirish va profilaktika ketma-ket ko'rib chiqiladi. Prionlar viruslarga kiritilmaydi. {M, Z}
+## Kashf etilishi
+Prion kasalliklari qo'y va echkining skrapi, odamning kuru va Kreytsfeldt-Yakob kasalligi dastlab sekin virusli infeksiya deb qaralgan. Gaydushek kuru kasalligini yuqumli ekanligini isbotladi. S. Pruziner 1980-yillarda qo'zg'atuvchi nuklein kislotasiz oqsil ekanligini aniqladi va prion termini kiritdi. {M, Z}
+Bu kashfiyot biologiyaning markaziy dogmasiga yangi nuqtai nazar berdi, chunki yuqumli agent genom emas, oqsil konformatsiyasi bilan tarqaladi. Pruziner 1997-yilda Nobel mukofotiga sazovor bo'ldi. Bu tadqiqot neyrodegenerativ kasalliklar tushunchasini kengaytirdi. {Z, M}
+## PrPC va PrPSc
+Normal hujayra prion oqsili PrPC hujayra membranasida, ayniqsa neyronlarda, joylashgan va PRNP geni bilan kodlanadi. Uning vazifasi to'liq aniqlanmagan: hujayralararo aloqa, sinapslar va uyqu boshqaruvi. Oqsil asosan alfa-spiral tuzilishiga ega. {M, Z}
+Patologik shakl PrPSc bir xil aminokislotalar ketma-ketligiga ega, lekin uchlamchi tuzilishi o'zgargan: ko'proq beta-qatlam tarkibi. U proteazalarga chidamli, erimaydi va amiloid o'xshash agregatlar hosil qiladi. Konformatsiya farqi yuqumlilik va patogenlikni belgilaydi. {M, Z}
+## Konversiya mexanizmi
+PrPSc normal PrPC bilan o'zaro ta'sirlashib, uni PrPSc shakliga aylantiradi. Bu zanjirli jarayon geometrik progressiya bilan o'sadi. Yangi PrPSc molekulalari yana boshqa PrPC ni o'zgartiradi, natijada patologik oqsil to'planadi. {M, Z}
+Sporadik shaklda konversiya spontan sodir bo'ladi, irsiy shaklda PRNP geni mutatsiyalari PrPC beqarorligini oshiradi, yuqumli shaklda tashqi PrPSc zararlanish boshlaydi. Mexanizmning aniq tafsilotlari hali o'rganilmoqda. {Z, SAN}
+## Prionlarning xususiyatlari
+Prionlar bakteriya filtridan o'tadi, sun'iy oziq muhitida o'smaydi va nuklein kislotasi aniqlanmagan. Interferon ta'sir qilmaydi, antitelo hosil qilmaydi: immun javob prionga qarshi yo'q, chunki PrPSc oqsili xo'jayin oqsilining shakli. {M, Z}
+Yashirin davr uzoq, oylardan o'nlab yillargacha, kasallik sekin rivojlanadi va o'limga olib keladi. Yuqish dozalarga bog'liq, turlararo to'siq mavjud, lekin ba'zi hollarda shtammlar turlar o'rtasida o'tadi. Prion shtammlari mavjud. {M, Z}
+## Prionlarning chidamliligi
+Prionlar fizik va kimyoviy omillarga juda chidamli: ultrabinafsha nuri, ionlashtiruvchi nurlanish, formalin va qaynatish ularni to'liq faolsizlantirmaydi. Ular quritishga, ko'p dezinfektantlarga chidamli. {M, WBM}
+Zararsizlantirish uchun 134 °C da kamida bir soat avtoklavlash yoki kuchli ishqor, ya'ni natriy gidroksid, yoki 90 foizli fenol bilan ishlov berish qo'llanadi. Bu xususiyat tibbiy asboblar orqali yuqish xavfini belgilaydi. {M, WBM}
+## Odam prion kasalliklari
+Odamda beshta asosiy prion kasalligi ma'lum: Kreytsfeldt-Yakob kasalligi (sporadik, irsiy, yatrogen), variant Kreytsfeldt-Yakob (qoramol ensefalopatiyasi bilan bog'liq), kuru, Gerstmann-Streussler-Sheinker sindromi va fatal oilaviy uyqusizlik. {M, Z}
+Eng ko'p uchraydigani sporadik Kreytsfeldt-Yakob kasalligi, millionga taxminan bir holat. Klinik belgilari: tez rivojlanuvchi demensiya, miyoklonus, ataksiya, ko'rish buzilishi. Kasallik odatda yarim yildan bir yilgacha davom etib, o'lim bilan tugaydi. {M, Z}
+## Hayvon prion kasalliklari
+Hayvonlarda qo'y va echkida skrapi, qoramolda spongiform ensefalopatiya («quturgan sigir» kasalligi), bug'u va losda surunkali ozish kasalligi, mushuklarda va norkalarda o'xshash kasalliklar uchraydi. Ularning ba'zilari odamga o'tishi mumkin. {M, Z}
+Qoramol ensefalopatiyasi hayvon qoldiqlari bilan oziqlantirish tufayli tarqalgan va odamda variant Kreytsfeldt-Yakob kasalligini chaqirgan. Oziqa nazorati va xavfli to'qimalarni iste'moldan chiqarish kasallikni kamaytirdi. {M, WBM}
+## Yuqish yo'llari
+Odamda prion yuqishi alimentar (zararlangan go'sht, ritual kannibalizm), yatrogen (shox parda, qattiq miya pardasi, o'sish gormoni transplantatsiyasi, ifloslangan neyroxirurgik asboblar) va kamdan-kam qon quyish orqali bo'ladi. Odamdan odamga oddiy kontaktda yuqmaydi. {M, Z}
+Irsiy shakl PRNP geni mutatsiyasi bilan avloddan avlodga o'tadi. Sporadik shaklda sabab noma'lum. Prion mutatsiyalari va polimorfizmlar, masalan 129-kodondagi, moyillik va kasallik shaklini belgilaydi. {Z, SAN}
+## Patomorfologiya
+Prion kasalliklarida miya to'qimasida neyronlarda vakuolalar hosil bo'ladi, shu sababli kasallik spongiform ensefalopatiya deyiladi. Neyronlar nobud bo'ladi, astrogliya ko'payadi, amiloid pilakchalar topiladi. Yallig'lanish belgilari kuzatilmaydi. {M, Z}
+Zararlanish asosan kulrang moddada, ayniqsa bosh miya po'stlog'i, bazal yadrolar va miyachada. Joylashuviga qarab klinik ko'rinish farqlanadi. Tashxis qo'yishda gistologik tekshiruv va immunogistokimyo muhim. {M, HOU}
+## Tashxis
+Tiriklik davrida tashxis klinik ko'rinish, elektroentsefalografiya, magnit-rezonans tasvir va orqa miya suyuqligidagi 14-3-3 oqsili hamda RT-QuIC usuli bilan qo'yiladi. RT-QuIC prion oqsili agregatsiyasini kuchaytirib aniqlaydi va yuqori sezgirlik hamda o'ziga xoslikka ega. {Z, SIM}
+Aniq tashxis miya to'qimasida PrPSc ni immunoblot yoki immunogistokimyo bilan topishga asoslanadi. Genetik tekshiruv PRNP mutatsiyalarini aniqlaydi. Autopsiya maxsus xavfsizlik choralari bilan o'tkaziladi. {Z, WBM}
+## Davolash
+Prion kasalliklarining davosi yo'q, davolash qo'llab-quvvatlovchi. Bir nechta dori, masalan kuinakrin, pentozan polisulfat, klinik sinovlarda samara bermagan. Immunoterapiya va antisens yondashuvlari tadqiqot bosqichida. Prognoz noqulay. {M, DCL}
+Bemor parvarishi oddiy ehtiyot choralari bilan amalga oshiriladi. Parvarishlovchi xodimlarda yuqish xavfi kam, lekin o'tkir buyumlar va to'qima bilan ishlashda ehtiyotkorlik talab qilinadi. {WBM, M}
+## Biologik xavfsizlik va zararsizlantirish
+Prion bilan ishlash alohida tartibni talab qiladi: bir martalik asbob, alohida ish zonasi, himoya kiyimi, aerozol hosil bo'lishini cheklash. Namunalar yuqori xavfli material sifatida qadoqlanadi. Tibbiy asboblar prion gumon bo'lganda alohida ishlanadi yoki yo'q qilinadi. {WBM, SP2}
+Zararsizlantirish ishqor yoki yuqori haroratli avtoklavlash bilan bajariladi, oddiy sterilizatsiya yetarli emas. Chiqindi yo'q qilish qoidalari qat'iy. Neyroxirurgiya va oftalmologiya asboblari uchun maxsus tartib belgilangan. {WBM, LQ}
+## Profilaktika va nazorat
+Profilaktika oziq-ovqat nazorati (xavfli to'qimalarni iste'moldan chiqarish), hayvon qoldiqlarini oziqaga qo'shishni taqiqlash, donorlarni tanlash, xavfli to'qima transplantatsiyasini cheklash va asboblarni to'g'ri zararsizlantirishga asoslanadi. {WBM, M}
+Epidemiologik kuzatuv tizimi barcha gumon holatlarni qayd etadi, laborator tasdiqlaydi. Veterinariya va tibbiyot hamkorlik qiladi. Bu nazorat qoramol ensefalopatiyasi epidemiyasini to'xtatishga yordam bergan. {M, WBM}
+## Prion o'xshash hodisalar
+Prion kabi mexanizm boshqa neyrodegenerativ kasalliklarda ham taxmin qilinadi: Alsgeymer, Parkinson va Xantington kasalliklarida oqsil agregatlari hujayradan hujayraga tarqaladi. Bu hodisa «prion o'xshash» deb ataladi, lekin ular odamdan odamga yuqumli deb hisoblanmaydi. {Z, M}
+Achitqilarda prion o'xshash oqsillar irsiy xususiyatlarni oqsil orqali o'tkazadi, bu epigenetik meros shakli. Bu tadqiqotlar oqsil konformatsiyasi biologik axborot tashuvchisi bo'lishi mumkinligini ko'rsatdi. {Z, SIM}
+## Xulosa
+Prionlar nuklein kislotasiz yuqumli oqsillar bo'lib, normal PrPC ni patologik PrPSc ga aylantiradi, juda chidamli va nerv to'qimasida spongiform ensefalopatiya chaqiradi. Odamda Kreytsfeldt-Yakob, kuru va boshqa kasalliklar uchraydi, davosi yo'q, profilaktika xavfsizlik va nazoratga tayanadi. {M, Z, WBM}
+
+@78 Ikkinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi.
+## Kirish
+Ikkinchi tip interferon, ya'ni interferon-gamma, immun hujayralar, asosan T-xelperlar, sitotoksik T-limfotsitlar va tabiiy killerlar tomonidan ishlab chiqariladi. U antiviral, immunomodulyator va yallig'lanishga oid vazifalarni bajaradi. Birinchi tip interferondan farqli ravishda u adaptiv immunitet bilan ko'proq bog'liq. {SCH, M}
+Ushbu mavzuda interferon-gamma manbalari, ishlab chiqarilishini boshqarish, retseptori, JAK-STAT yo'li, antiviral mexanizmlar, makrofag faollashuvi, gistomoslik molekulalari, birinchi tip bilan farqi va klinik ahamiyati ketma-ket ko'rib chiqiladi. {SCH, Z}
+## Manbalari
+Interferon-gamma tabiiy killerlar va T-hujayralar tomonidan, antigen yoki sitokinlar, ya'ni interleykin-12 va interleykin-18, ta'sirida ishlab chiqariladi. Virus infeksiyasining dastlabki bosqichida tabiiy killerlar, keyinchalik Th1 va CD8 T-hujayralar asosiy manba. {SCH, Z}
+Ishlab chiqarish regulyatsiya ostida: interleykin-12 va interleykin-18 uni oshiradi, interleykin-4 va interleykin-10 kamaytiradi. Th1 javobi, ya'ni hujayraviy immunitet, interferon-gamma bilan belgilanadi. Bu javob viruslar va hujayra ichi bakteriyalariga qarshi muhim. {SCH, M}
+## Retseptor va signal yo'li
+Interferon-gamma ikki zanjirli retseptor IFNGR1 va IFNGR2 ga bog'lanadi. Retseptor JAK1 va JAK2 kinazalarni faollashtiradi, ular STAT1 ni fosforlaydi. STAT1 gomodimeri yadroga o'tadi va gamma-faollashgan ketma-ketliklarga, ya'ni GAS elementlariga, bog'lanadi. {SCH, Z}
+Natijada yuzlab gen faollashadi. Birinchi tip interferon signalidan farqli o'laroq, bu yo'l STAT1 gomodimeriga tayanadi, birinchi tipda ISGF3 kompleksi ishlaydi. Ikkala yo'l o'zaro ta'sirlashib, antiviral javobni kuchaytiradi. {SCH, Z}
+## Antiviral mexanizmlar
+Interferon-gamma hujayrada antiviral fermentlar, ya'ni PKR, 2'-5'-oligoadenilat sintetaza va guanilat bog'lovchi oqsillar (GBP) sintezini oshiradi. Ular virus RNKsini parchalaydi, oqsil sintezini to'xtatadi va virus yig'ilishini cheklaydi. Indolamin 2,3-dioksigenaza triptofanni parchalab, virus va parazit ko'payishini cheklaydi. {SCH, Z}
+Bu mexanizm interferon-alfa va betadan farq qiladi, lekin ko'plab genlar umumiy. Interferon-gamma ayniqsa gerpesviruslar, sitomegalovirus va poksviruslarga qarshi samarali. Antiviral ta'sir hujayra turi va virus turiga bog'liq. {SCH, M}
+## Makrofaglarni faollashtirish
+Interferon-gamma makrofaglarni klassik faollashtiradi: fagotsitoz va mikrobni o'ldirish qobiliyatini, azot oksidi va reaktiv kislorod hosil qilishni oshiradi. Faollashgan makrofag virus va hujayra ichi bakteriyalarini yo'q qilishda samarali. {SCH, Z}
+Makrofaglar yallig'lanish sitokinlarini, ya'ni interleykin-1, interleykin-6 va o'sma nekrozi omilini, ishlab chiqaradi. Bu virus infeksiyasiga qarshi himoyani kuchaytiradi, lekin haddan tashqari javob to'qima shikastlanishiga olib keladi. {SCH, M}
+## Gistomoslik molekulalari
+Interferon-gamma bosh gistomoslik kompleksining birinchi va ikkinchi sinf molekulalari ifodasini keskin oshiradi. Shu tufayli zararlangan hujayralar virus peptidlarini T-limfotsitlarga yaxshiroq taqdim etadi. Immunoproteasoma hosil bo'lishi ham antigen qayta ishlanishini yaxshilaydi. {SCH, Z}
+Birinchi sinf molekulalari sitotoksik T-hujayralarga, ikkinchi sinf esa T-xelperlarga antigen taqdim etadi. Bu javobni boshlashda muhim. Ko'p viruslar bu molekulalar ifodasini pasaytirib, immun javobdan qochishga harakat qiladi. {SCH, Z}
+## Virus-hujayra va hujayra-hujayra ta'siri
+Interferon-gamma T-limfotsit va B-limfotsit differensiatsiyasiga ta'sir qiladi: antitelo sinfi o'zgarishida, ya'ni IgG2a ishlab chiqarishda, ishtirok etadi. U Th1 hujayralar differensiatsiyasini qo'llab-quvvatlab, Th2 javobini bostiradi. {SCH, M}
+Tabiiy killerlar faolligini kuchaytiradi va endotelial hujayralarda adgeziya molekulalarini oshiradi, bu leykotsitlarning infeksiya o'chog'iga yetib borishini yaxshilaydi. Shu tariqa interferon-gamma javobni ko'p darajada boshqaradi. {SCH, Z}
+## Birinchi tip interferon bilan farqi
+Birinchi tip interferon virusli infeksiyaga javoban deyarli har bir hujayra tomonidan hosil bo'lib, birinchi himoya, ya'ni tug'ma immunitet. Interferon-gamma immun hujayralar tomonidan, adaptiv javobning bir qismi sifatida paydo bo'ladi. U kechroq ishga tushadi. {SCH, M}
+Retseptorlar farqli: IFNAR va IFNGR. Birinchi tip antiviral holatga tezda o'tkazadi, ikkinchi tip esa immun hujayralarni faollashtiradi. Ularning o'zaro sinergiyasi infeksiyani to'xtatishda muhim. {SCH, Z}
+## Virus tomonidan qochish
+Ayrim viruslar interferon-gamma signal yo'lini bloklaydi: sitomegalovirus va gerpes JAK-STAT yo'lini buzadi, poksviruslar interferon-gamma ni bog'lovchi eruvchan retseptor sintezlaydi. Bu virus ko'payishi uchun qulay sharoit yaratadi. {SCH, SAN}
+Poksviruslarning interferon-gamma bog'lovchi oqsili sitokinni zararsizlantiradi. Shu sababli bunday viruslar immun javobdan samarali qochadi. Bu mexanizmlar antiviral davolash uchun ham nishon. {SAN, M}
+## Klinik ahamiyati
+Interferon-gamma tanqisligi yoki retseptori nuqsonlari mikobakteriyalar va viruslar bilan og'ir infeksiyaga moyillik beradi. Rekombinant interferon-gamma surunkali granulematoz kasallik va osteopetrozda ishlatiladi. Viruslarda qo'llanilishi cheklangan. {DCL, SCH}
+Interferon-gamma darajasi infeksiyaga javobni baholash uchun ham ishlatiladi: sil va boshqa infeksiyalarda interferon-gamma ajralish testlari. Virusli infeksiyalarda T-hujayra javobini aniqlash uchun ELISpot va oqim sitometriyasi qo'llanadi. {HOU, LQ}
+## Patologik rol
+Haddan tashqari interferon-gamma ishlab chiqarilishi sitokin to'foni va to'qima shikastlanishiga olib keladi. Bu gemofagotsitar limfogistiotsitoz va og'ir virusli infeksiyalar, masalan gripp va COVID-19, asoratlarida kuzatiladi. {SCH, WCOV}
+Avtoimmun kasalliklarda ham interferon-gamma roli bor. Uni to'suvchi monoklonal antitelolar ayrim holatlarda qo'llanadi. Davolash qarori immun tizim holatini baholashga asoslanadi. {DCL, SCH}
+## Laborator aniqlash
+Interferon-gamma darajasi immunoferment tahlili yoki oqim sitometriya bilan qon yoki hujayra kulturasi supernatantida aniqlanadi. T-hujayralar virus antigeniga javobi interferon-gamma ajralish testlari, ya'ni ELISpot, bilan o'lchanadi. {HOU, Z}
+Antiviral faollik interferon ta'sirida virus ko'payishining bostirilishi bilan baholanadi. Natijalar kalibrovka va nazorat namunalari bilan solishtiriladi. Standartlashtirilgan usul laboratoriyalararo taqqoslash uchun zarur. {LQ, Z}
+## Interferon-gamma va vaksinatsiya
+Vaksinadan keyingi hujayraviy immunitetda interferon-gamma ajralishi himoya bilan bog'liq. Tirik susaytirilgan vaksinalar Th1 javobini kuchli rag'batlantiradi, shuning uchun interferon-gamma ishlab chiqarish vaksina immunogenligi ko'rsatkichi sifatida o'rganiladi. {POL, SCH}
+Adyuvantlar ham interferon-gamma javobini oshirishi mumkin. T-hujayra javobini baholash sinovlarida virus peptidlari bilan rag'batlangan hujayralardan interferon-gamma ajralishi o'lchanadi. Bu usul klinik tadqiqotlarda keng qo'llanadi. {POL, HOU}
+## Immunitet tanqisligida roli
+OIV infeksiyasida CD4 hujayralar kamayishi interferon-gamma ishlab chiqarilishini susaytiradi, bu opportunistik infeksiyalar, ya'ni sitomegalovirus va mikobakteriyalar, rivojlanishiga moyillik beradi. Transplantatsiyadan keyin immunosupressiya ham xuddi shunday ta'sir qiladi. {M, SCH}
+Bunday bemorlarda T-hujayra javobini kuzatish qayta faollashish xavfini baholashga yordam beradi. Sitomegalovirusga xos interferon-gamma javobi transplantatsiya oluvchilarda profilaktik davolashni tanlashda ishlatiladi. {DCL, HOU}
+## Xulosa
+Interferon-gamma immun hujayralar ishlab chiqaradigan ikkinchi tip interferon bo'lib, JAK-STAT1 yo'li orqali antiviral genlarni faollashtiradi, makrofaglarni kuchaytiradi, gistomoslik molekulalarini oshiradi va Th1 javobini qo'llab-quvvatlaydi. U birinchi tipdan keyinroq, adaptiv javobda ishlaydi va ortiqcha bo'lsa to'qima shikastlaydi. {SCH, Z, M}
+
+@79 Mo'tadil bakteriofaglar. Ularning bakteriya hujayralari bilan o'zaro bog'lanishi.
+## Kirish
+Mo'tadil bakteriofaglar bakteriyalarni zararlab, ularni darhol yo'q qilmaydi: genomini xromosomaga qo'shib, profag sifatida saqlaydi. Bu hodisa lizogeniya deyiladi. Mo'tadil fag bilan bakteriya o'rtasidagi bog'liqlik bakteriya genetikasi, patogenligi va evolyutsiyasiga ta'sir qiladi. {M, SAL}
+Ushbu mavzuda mo'tadil faglar turlari, genom shakllari, integratsiya va plazmid holati, regulyatsiya, fag immuniteti, fag konversiyasi, transduksiya, bakteriya himoya tizimlari va amaliy qo'llanishi ketma-ket ko'rib chiqiladi. {M, SAL}
+## Faglar tasnifi
+Bakteriofaglar litik, ya'ni virulent, va mo'tadil guruhlarga bo'linadi. Virulent fag doim hujayrani yo'q qiladi, mo'tadil fag esa ikki yo'l tanlay oladi. Mo'tadil faglarga lambda, P22, Mu, P1, CTX, beta va boshqalar kiradi. {Z, SAL}
+Morfologiya bo'yicha faglar dumli (Caudovirales), ipsimon (M13) va ikosaedral turlarga bo'linadi. Mo'tadil faglarning ko'pi dumli. Ipsimon fag M13 lizogen emas, lekin bakteriyani o'ldirmasdan, chiqib turadi. {SAL, ICTV}
+## Genom shakllari
+Mo'tadil fag genomi odatda chiziqli ikki zanjirli DNK. Hujayrada u halqaga aylanishi mumkin. Profag holatida u bakteriya xromosomasiga qo'shiladi (lambda) yoki plazmid shaklida mustaqil replikatsiyalanadi (P1). Mu fagi xromosomaga tasodifiy joyga ko'chadi. {Z, SAL}
+Genomning bir qismi fagning hayot siklini boshqaradi, boshqa qismi, ya'ni morons, bakteriya uchun foydali bo'lishi mumkin: toksin, chidamlilik, adgeziya genlari. Bu tuzilma fag-xo'jayin evolyutsion aloqasini ko'rsatadi. {SAL, SIM}
+## Integratsiya
+Lambda fagi attP joyi orqali bakteriya xromosomasidagi attB joyiga integraza va hujayra integratsiya omili yordamida qo'shiladi. Bu maxsus rekombinatsiya. Profag atrofida bakteriya genlari bilan birga ko'payadi. {Z, SAL}
+Mu fagi transpozitsiya orqali ko'p joyga qo'shiladi va mutatsiyalar chaqiradi. P1 plazmid sifatida, kam nusxada saqlanadi. Integratsiya turi fag biologiyasiga va bakteriya genomi o'zgarishlariga ta'sir qiladi. {Z, SAL}
+## Lizogeniyani boshqarish
+Lizogeniya repressor oqsili bilan saqlanadi, bu litik genlarni o'chiradi. Hujayra holati o'zgarsa, masalan DNK shikastlansa, repressor parchalanadi va fag litik yo'lga o'tadi. Bu mexanizm genetik kalitga o'xshaydi. {Z, SAL}
+Yo'l tanlashda infeksiya ko'pligi ta'sir qiladi: ko'p fag zarrachasi bir hujayrani zararlaganda lizogeniya ehtimoli oshadi. Oziqa bo'lmaganda hujayra lizogen yo'lni tanlashi mumkin, chunki faglar yangi xo'jayinsiz tarqala olmaydi. {SAL, Z}
+## Fag immuniteti
+Lizogen bakteriya profag repressori bilan bir xil yoki yaqin fagni qayta zararlashga chidamli. Ba'zi profaglar boshqa fag infeksiyasini to'suvchi genlarga ega, bu superinfeksiya istisnosi. Bu bakteriyaga raqobatchi faglardan himoya beradi. {SAL, Z}
+Bakteriya o'z himoya tizimlariga ham ega: restriksiya-modifikatsiya, CRISPR-Cas, abortiv infeksiya. Profaglar ba'zan bunday himoya tizimlarini ham tashiydi. Fag va bakteriya o'rtasidagi bu «qurollanish poygasi» evolyutsiyani harakatlantiradi. {SAL, DUN}
+## Fag konversiyasi
+Mo'tadil fag profagi tarkibidagi genlar bakteriya fenotipini o'zgartiradi, bu fag konversiyasi yoki lizogen konversiya. Toksin hosil qilish, antigen o'zgarishi va virulentlikni oshirish shu mexanizm bilan bo'ladi. {M, SAL}
+Difteriya toksini, kolera toksini, botulizm toksini, Shiga toksini va stafilokokk virulentlik omillari fag tomonidan beriladi. Bu bakterial patogenlikning gorizontal tarqalishiga ahamiyatli ta'sir qiladi. {M, SAL}
+## Transduksiya
+Mo'tadil fag bakteriya genlarini boshqa hujayraga o'tkazishi mumkin. Umumiy transduksiyada fag tasodifiy bakteriya DNKsi bo'lagini kapsidga o'raydi (P1, P22). Maxsus transduksiyada noto'g'ri ajralish natijasida profag yaqinidagi genlar fag bilan birga o'tadi (lambda). {Z, SAL}
+Transduksiya antibiotik chidamlilik genlari tarqalishiga ham olib kelishi mumkin. Shu sababli tabiiy muhitda faglar bakteriyalar o'rtasida genetik almashinuvning muhim vositasi. Bu jarayon ayniqsa oqova suv va ichak mikrobiotasida kuzatiladi. {SAL, SAN}
+## Fag va bakteriya populyatsiyasi
+Mo'tadil faglar bakteriya populyatsiyasi tarkibini boshqaradi. Profag induksiyasi populyatsiyadagi ayrim hujayralarni yo'q qilib, boshqalarga foyda beradi: toksin chiqishi yoki raqobatchi bakteriyalarning yo'q qilinishi. Bu modelda «yig'ilgan o'lim» deb ataladi. {SAL, SIM}
+Ichak mikrobiotasida mo'tadil faglar keng tarqalgan, ularning induksiyasi ovqatlanish, antibiotik va yallig'lanish bilan bog'liq. Mikrobiota faglari sog'liq va kasalliklarda rol o'ynashi tadqiq qilinmoqda. {SAL, SIM}
+## Amaliy qo'llanishi
+Lambda fag gen injeneriyasida vektor sifatida DNK klonlash uchun ishlatilgan. Mo'tadil fag transduksiyasi bakteriya genetikasini o'rganishda qulay vosita. Faglar bakteriya turlarini aniqlash, ya'ni fag tiplash, epidemiologiyada ishlatiladi. {BUL, SAL}
+Fag terapiyasida mo'tadil fag odatda ishlatilmaydi, chunki toksin va chidamlilik genlarini o'tkazishi mumkin. Terapevtik fag xavfsizligi uchun genom ketma-ketligi tekshiriladi. Modifikatsiyalangan faglar lizogeniyadan mahrum etilgan. {SAL, SIM}
+## Laborator aniqlash
+Mo'tadil fag lizogen bakteriyani induksiya qilib aniqlanadi: mitomitsin C yoki ultrabinafsha nurlari ta'sirida fag chiqadi. Fag sezgir bakteriya o'sgan agarda xira pocklar hosil qiladi. Profag genomi sekvenirlash va bioinformatik tahlil bilan topiladi. {Z, WSEQ}
+Polimeraza zanjir reaksiyasi fag genlarini, jumladan toksin geni, aniqlaydi. Klinik laboratoriyada toksigenlik testi, masalan difteriya batsillasida, shu printsipga asoslangan. Natija epidemiologik qarorlar uchun ishlatiladi. {HOU, SAL}
+## Xavfsizlik va sifat
+Fag bilan ishlash kontaminatsiyani oldini olish uchun ajratilgan sharoitda bajariladi, chunki fag bakteriya kulturalarini buzishi mumkin. Mikrobiologik ishlab chiqarishda fag zararlanishi nazorat qilinadi. Laboratoriya fag va ishlatilgan bakteriya shtammlari to'g'risida yozuv yuritadi. {LQ, SAL}
+Fag chiqindilari avtoklavlanadi yoki dezinfeksiya qilinadi. Fag preparatlari terapevtik maqsadda sifat nazoratidan o'tishi shart: toksin va chidamlilik genlari yo'qligi, sterillik va faollik. Standartlashtirilgan usullar kerak. {WBM, LQ}
+## Mo'tadil fag va epidemiologiya
+Kolera, difteriya va Shiga-toksin hosil qiluvchi ichak tayoqchasi epidemiyalarida toksin tarqalishi fag orqali bo'lishi epidemik shtammlarning tez paydo bo'lishini tushuntiradi. Epidemiologik tahlilda profag tarkibi shtammlarni ajratish va tarqalish yo'lini aniqlash vositasi. {M, SAL}
+Genomni sekvenirlash profaglarni aniqlaydi va kasallik chiqishlarini bog'lashga yordam beradi. Bu usul zamonaviy epidemiologik kuzatuvda qo'llanadi va oziq-ovqat bilan bog'liq infeksiyalar manbasini topishda foydali. {WSEQ, SAL}
+## Fag va antibiotiklarga chidamlilik
+Mo'tadil fag antibiotik chidamlilik genlarini bakteriyalar o'rtasida tarqatishi mumkin, ayniqsa stafilokokklar va ichak bakteriyalarida. Antibiotik ta'siri profag induksiyasini kuchaytiradi, bu genlar almashinuvini tezlashtiradi. Bu holat davolashda chidamlilik tarqalishining qo'shimcha yo'li. {SAN, SAL}
+Shu sababli chidamlilik kuzatuvida faglar roli hisobga olinadi. Oqova suv va chorvachilik muhitida faglar bilan bog'liq chidamlilik genlari aniqlangan. Bu bitta salomatlik yondashuvi nuqtai nazaridan ahamiyatli. {SAL, WFLU}
+## Xulosa
+Mo'tadil bakteriofaglar bakteriya xromosomasiga profag sifatida qo'shilib, lizogeniya hosil qiladi, uni repressor boshqaradi, induksiyada esa litik yo'lga o'tadi. Ular fag konversiyasi va transduksiya orqali bakteriya patogenligi va gen tarqalishiga ta'sir qiladi, shuning uchun tibbiyot va mikrobiologiyada alohida ahamiyatga ega. {SAL, M, Z}
+
+@80 Viruslarning murakkab oqsillari, vazifalari.
+## Kirish
+Virusning murakkab oqsillari deb bir necha tarkibiy qismdan iborat yoki qo'shimcha o'zgarishlarga uchragan oqsillarga aytiladi: glikoproteinlar, lipoproteinlar, fosfoproteinlar, nukleoproteinlar va fermentlar. Ular virion tuzilishi, hujayraga kirish, ko'payish va immun javobda asosiy rol o'ynaydi. {M, Z}
+Ushbu mavzuda glikoproteinlar, fermentlar, regulyator oqsillar, transmembrana oqsillar, ion kanallari, fuziya oqsillari, immunitetni boshqaruvchi oqsillar, fosforlanish va proteolitik ishlov, vazifalari va tibbiy ahamiyati ketma-ket ko'rib chiqiladi. {M, Z}
+## Glikoproteinlar
+Glikoproteinlar qand zanjirlari birikkan oqsillar bo'lib, qobiqli viruslarning tashqi yuzasida joylashadi. Ular xo'jayin hujayra fermentlari yordamida glikozillanadi: endoplazmatik to'r va Golji apparatida. Qand zanjirlari oqsil buklanishi, barqarorligi va immunitetdan yashirinishida ishtirok etadi. {M, Z}
+Glikoproteinlar retseptorga bog'lanish, membrana birlashishi va neytrallovchi antitelolar nishoni vazifalarini bajaradi. Gripp gemagglyutinini, OIV gp120, koronavirus spayk oqsili misollar. Glikozillanish naqshi antigen o'zgarishi bilan birga o'zgaradi. {M, WCOV}
+## Fuziya oqsillari
+Fuziya oqsillari virus va hujayra membranalarini birlashtiradi. Ular uch xil sinfga bo'linadi: I sinf (gripp HA, OIV gp41, koronavirus S, paramiksoviruslar F), II sinf (flaviviruslar E, togaviruslar) va III sinf (rabdoviruslar G, gerpesvirus gB). Hamma sinf konformatsion o'zgarishlarga uchraydi. {Z, SAN}
+Fuziya oqsili boshlang'ich holatda barqaror va tetik bilan faollashadi: retseptor bog'lanishi yoki kislotali pH. Faollashgan oqsil fuziya peptidini hujayra membranasiga kiritib, ikki membranani yaqinlashtiradi. Bu jarayon antitelo va dorilar uchun nishon. {Z, DCL}
+## Proteazalar
+Virus proteazalari poliproteinlarni funksional oqsillarga bo'ladi va virus yetilishida zarur. Pikornaviruslarda 2A va 3C, OIV da proteaza, koronavirusda PLpro va 3CLpro, gepatit C da NS3/4A. Proteaza ingibitorlari OIV, gepatit C va COVID-19 davolashda ishlatiladi. {M, DCL}
+Proteazalarning vazifasi yetilmagan zarrachani infeksion qilish. Ular virusga xos va hujayra proteazalaridan farq qiladi, shuning uchun nishon sifatida tanlangan. Proteaza faolligi ingibitor ta'sirida to'xtasa, yuqumsiz zarrachalar hosil bo'ladi. {DCL, Z}
+## Polimerazalar va replikaza oqsillari
+RNK-bog'liq RNK polimeraza RNK viruslarining genomini ko'paytiradi va mRNK sintezlaydi, teskari transkriptaza retroviruslarda RNK dan DNK sintezlaydi, DNK polimeraza DNK viruslarida replikatsiyani ta'minlaydi. Ular ko'pincha ko'p domenli oqsil majmuasi. {M, Z}
+Polimerazalar xatolarni tuzatmaganligi (ko'p RNK viruslarida) sababli mutatsiya tezligi yuqori. Nukleozid analoglari va boshqa ingibitorlar ularni to'sadi: asiklovir, zidovudin, remdesivir, sofosbuvir. Polimerazalar dori nishonlarining asosiy guruhi. {SAN, DCL}
+## Teskari transkriptaza va integraza
+Retrovirus teskari transkriptazasi RNK-bog'liq DNK polimeraza, RNaza H va DNK-bog'liq DNK polimeraza faolliklariga ega. U RNK dan ikki zanjirli DNK hosil qiladi. Integraza DNK ni hujayra xromosomasiga qo'shadi. {M, DCL}
+Bu fermentlar OIV davolashning asosiy nishonlari: nukleozid va nonnukleozid teskari transkriptaza ingibitorlari hamda integraza ingibitorlari. Ularning yuqori samaradorligi virus ko'payishini deyarli to'liq bostiradi. {DCL, M}
+## Neyraminidaza va boshqa fermentlar
+Gripp neyraminidazasi sialik kislota bog'lanishlarini parchalab, virusni hujayradan ajratadi va nafas yo'llari shilimshig'ini yengib o'tishga yordam beradi. Neyraminidaza ingibitorlari oseltamivir va zanamivir. {WFLU, M}
+Boshqa virus fermentlari: gerpesvirus timidinkinazasi, poksvirus kapping fermentlari, adenovirus proteazasi, helikaza va ekzonukleaza. Timidinkinaza asiklovirni faollashtirib, gerpes davolashda selektivlik beradi. Fermentlar virusning noyob nishonlari. {DCL, M}
+## Ion kanallari va viroporinlar
+M2 gripp oqsili protonli kanal bo'lib, virion ichi pH ni boshqaradi va qobiqni yo'qotishda ishtirok etadi. E oqsili koronavirusda, p7 gepatit C da, Vpu OIV da ion kanali sifatida ishlaydi. Bu viroporinlar deb ataladi. {M, DCL}
+Viroporinlar hujayra membranasi o'tkazuvchanligini o'zgartirib, virus chiqishi va yig'ilishiga yordam beradi. Ularning ba'zilari, masalan M2, dori nishoni. Viroporinlarning vazifalari hali to'liq o'rganilmagan. {Z, DCL}
+## Regulyator oqsillar
+Regulyator oqsillar virus gen ifodasi va ko'payishini boshqaradi: OIV tat va rev, HTLV tax va rex, gerpesvirus erta oqsillari. Tat transkripsiyani kuchaytiradi, rev esa to'liq uzunlikdagi RNK ni yadrodan chiqaradi. Ular hujayra faoliyatiga ham ta'sir qiladi. {M, Z}
+Bunday oqsillar virus uchun muhim, lekin virionning asosiy qismi emas. Ular dori va vaksina uchun potensial nishon, masalan OIV tat vaksinasi tadqiqot bosqichida. {DCL, POL}
+## Immunitetni boshqaruvchi oqsillar
+Viruslar immun javobni bostirish uchun oqsillar sintezlaydi: OIV Nef, Vif, Vpu, gripp NS1, koronavirus ORF oqsillari, poksvirus sitokin bog'lovchi oqsillari, gerpesvirus gistomoslik molekulalarini yo'qotuvchi oqsillar. Ular interferon va T-hujayra javobini cheklaydi. {SCH, Z}
+Bu oqsillar virulentlikning muhim omillari. Ularni o'chirish bilan susaytirilgan, ya'ni attenuatsiyalangan, viruslar olinadi. Shu sababli immunitetdan qochish oqsillari vaksina va davolash strategiyalarida hisobga olinadi. {POL, SCH}
+## Fosforlanish va proteolitik ishlov
+Virus oqsillari xo'jayin kinazalari ta'sirida fosforlanadi, bu oqsil faolligi va yig'ilishini boshqaradi. Ba'zan oqsillar glikozillanadi, lipidlanadi (miristoillanadi), atsetillanadi va qirqiladi. Bu o'zgarishlar oqsilning vazifasi va joylashuvini belgilaydi. {Z, M}
+Proteolitik ishlov, masalan gemagglyutinin HA0 ning HA1 va HA2 ga ajralishi, glikoproteinni infeksion faol holga o'tkazadi. Ishlov joyidagi mutatsiyalar patogenlikni o'zgartiradi, bu qush grippi patogenligida ko'rinadi. {SAN, WFLU}
+## Tashxis va dori nishoni sifatida
+Murakkab oqsillar tashxis testlarining antigenlari yoki nishonlari: glikoproteinlar antitelo aniqlash uchun, proteaza yoki polimeraza genlari polimeraza zanjir reaksiyasi uchun, nukleoprotein antigen testlari uchun. Oqsillarning saqlangan joylari tashxis usulini ishonchli qiladi. {HOU, M}
+Antiviral dorilarning aksariyati murakkab oqsillarga qaratilgan: proteaza, polimeraza, integraza, neyraminidaza, fuziya oqsillari. Ularning tuzilishini bilish yangi dori yaratishda asos bo'ladi, chidamlilik mutatsiyalarini tushuntiradi. {DCL, SAN}
+## Xulosa
+Viruslarning murakkab oqsillari glikoproteinlar, fuziya oqsillari, proteazalar, polimerazalar, neyraminidaza, viroporinlar, regulyator va immunitetni boshqaruvchi oqsillardan iborat. Ular hujayraga kirish, ko'payish, yetilish va immunitetdan qochishda hal qiluvchi rol o'ynab, tashxis va antiviral davolash uchun asosiy nishon bo'ladi. {M, Z, DCL}

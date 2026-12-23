@@ -1,0 +1,253 @@
+@136 Immunoxemilyuminissent tahlil usulining tamoyillari.
+## Kirish
+Immunoxemilyuminissent tahlil (IXLT) antigen-antitelo bog'lanishini kimyoviy reaksiya natijasida hosil bo'ladigan yorug'lik nurlanishi orqali o'lchaydigan yuqori sezgir immunologik usul. U immunoferment tahlilining rivojlangan varianti bo'lib, virusli infeksiyalar serologiyasi va antigenlarni aniqlashda avtomatlashtirilgan tizimlarda keng qo'llanadi. {HOU, M}
+Ushbu mavzuda usulning umumiy tamoyili, xemilyuminessensiya mexanizmi, belgilar va substratlar, tahlil formatlari, magnit mikrozarrachalar, avtomatlashtirish, sezgirlik, virusologik qo'llanish, talqin, cheklovlar, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. {HOU, M}
+## Umumiy tamoyil
+Usul immunoferment tahlili kabi immunologik reaksiyaga asoslanadi: antigen va antitelo o'ziga xos bog'lanadi, bog'langan kompleks belgi bilan aniqlanadi. Farqi shundaki, o'lchanadigan signal rang emas, balki xemilyuminessensiya, ya'ni kimyoviy reaksiyada hosil bo'ladigan yorug'lik. {HOU, Z}
+Yorug'lik luminometr yordamida nisbiy yorug'lik birliklarida (RLU) o'lchanadi. Signal namunadagi analit miqdoriga mutanosib yoki teskari mutanosib. Natija kalibrovka egri chizig'i bilan konsentratsiyaga yoki indeksga o'tkaziladi. {HOU, LQ}
+## Xemilyuminessensiya
+Xemilyuminessensiya kimyoviy reaksiya energiyasi yorug'lik sifatida chiqarilishi. Molekula oksidlanganda qo'zg'algan holatga o'tadi, asosiy holatga qaytishda foton chiqaradi. Bu hodisa tashqi yorug'lik manbaini talab qilmaydi, shu sababli fon signal past. {Z, HOU}
+Fon signalning pastligi usul sezgirligini keskin oshiradi. Floresensiyadan farqli, qo'zg'atuvchi nur kerak emas, shuning uchun nur sochilishi va avtofloresensiya xalaqit bermaydi. Signal vaqt bo'yicha yaltirash yoki uzoq davom etuvchi (glow) bo'lishi mumkin. {Z, SIM}
+## Belgilar va substratlar
+Belgi sifatida bevosita xemilyuminessent molekulalar (akridinium efirlari) yoki ferment belgilar (gorchitsa peroksidazasi, ishqoriy fosfataza) ishlatiladi. Akridinium efiri ishqoriy peroksid ta'sirida yorug'lik chiqaradi, bu tez (soniyalar) signal. {HOU, Z}
+Ferment belgilari substrat bilan (masalan, luminol hosilalari, adamantil-dioksetanlar) yorug'lik beradi. Kuchaytiruvchilar signal yorqinligi va davomiyligini oshiradi. Tanlov formatga va asbobga bog'liq. {HOU, MU}
+## Magnit mikrozarrachalar
+Zamonaviy tizimlarda qattiq faza sifatida paramagnit mikrozarrachalar ishlatiladi. Ularga antigen yoki antitelo biriktirilgan. Magnit maydon zarrachalarni ushlab, ortiqcha reagentlarni yuvishga imkon beradi. Reaksiya yuzasi katta, bog'lanish tez. {HOU, Z}
+Mikrozarrachalar tez reaksiya kinetikasini, yaxshi aralashishni va avtomatik yuvishni ta'minlaydi. Bu plastinkali immunoferment tahliliga nisbatan tahlil vaqtini (30–40 daqiqa) qisqartiradi. {HOU, LQ}
+## Tahlil formatlari: sendvich
+Sendvich format antigenni (masalan, p24, HBsAg) aniqlash uchun ishlatiladi. Qattiq faza ustidagi ushlovchi antitelo antigenni bog'laydi, so'ng belgilangan ikkinchi antitelo unga bog'lanadi. Signal antigen miqdoriga to'g'ri mutanosib. {HOU, HIVB}
+Bu format yuqori o'ziga xoslikni beradi, chunki antigen ikki xil antitelo bilan tanilishi kerak. Kombinatsiyalangan testlar (OIV antigen/antitelo) bir vaqtda ikkala markerni aniqlaydi. Yuqori dozali «hook» effekti kam hollarda xato beradi. {HIVB, HOU}
+## Tahlil formatlari: bilvosita va IgM
+Bilvosita format zardobdagi antitelolarni aniqlaydi: antigen qattiq fazada, namunadagi antitelo unga bog'lanadi, so'ng belgilangan anti-immunoglobulin antitelo bilan aniqlanadi. IgG va IgM alohida aniqlanadi. {HOU, M}
+IgM aniqlashda antitelo-ushlash (m-capture) formati ishlatiladi: qattiq fazadagi anti-IgM antitelo namunadagi IgM ni ushlaydi, so'ng belgilangan antigen bilan aniqlanadi. Bu IgG ning xalaqitini kamaytiradi va yaqinda infeksiyani aniqlaydi. {HOU, WWN}
+## Tahlil formatlari: raqobatli
+Raqobatli format kichik molekulalar yoki bitta epitopli analitlar uchun ishlatiladi (masalan, anti-HBc, anti-HBs ba'zi variantlari, gormonlar). Namunadagi analit belgilangan analog bilan antitelo uchun raqobatlashadi. Signal analit miqdoriga teskari mutanosib. {HOU, WHBV}
+Neytrallovchi antitelolarni aniqlovchi raqobatli testlar (surrogate neytralizatsiya) retseptor bilan antitelo bog'lanishini to'sishni o'lchaydi. Ular tirik virus ishlatmaydi va xavfsiz. Natija kuchli korrelyatsiya bilan neytralizatsiya testlariga mos keladi. {WCOV, HOU}
+## Avtomatlashtirish
+IXLT asosan to'liq avtomatlashtirilgan analizatorlarda bajariladi: namuna dozalash, reagent qo'shish, inkubatsiya, magnit yuvish, signal o'lchash, natija hisoblash. Bir soatda yuzlab namuna tahlil qilinadi. Tasodifiy kirish rejimi shoshilinch namunalarga imkon beradi. {HOU, LQ}
+Avtomatlashtirish inson xatosini va kontaminatsiyani kamaytiradi, takrorlanuvchanlikni oshiradi. Reagentlar tayyor kartridjlarda, shtrixkod bilan. Laboratoriya axborot tizimi bilan ulanadi. Texnik xizmat va kalibrovka muntazam o'tkaziladi. {LQ, ISO15}
+## Sezgirlik va diapazon
+Xemilyuminessensiya signali keng dinamik diapazonni (4–6 tartib) beradi. Usul immunoferment tahliliga nisbatan sezgirroq, namunani suyultirmasdan ko'proq konsentratsiyani o'lchaydi. Aniqlash chegarasi past (pikogramm/ml darajasi). {HOU, Z}
+Yuqori sezgirlik OIV, gepatit B va C diagnostikasida «oyna davri»ni qisqartirdi: antigen va antitelolar erta aniqlanadi. Bu qon donorligi skriningi va erta tashxis uchun muhim. {HIVB, WHBV}
+## Virusologiyada qo'llanishi
+IXLT ko'plab viruslarga serologik tashxis uchun ishlatiladi: OIV (antigen/antitelo), gepatit B (HBsAg, anti-HBc, anti-HBs, HBeAg), gepatit C, gepatit A, sitomegalovirus, qizilcha, EBV, gerpes, qizamiq, parotit, SARS-CoV-2 (antigen, antitelolar). {HOU, MEAS}
+U immunitet holatini baholashda (emlashdan keyingi titr), TORCH skriningida va qon donorligi skriningida ishlatiladi. Natijalar miqdoriy (IU/ml, indeks) yoki sifat (musbat/manfiy) shaklda beriladi. {POL, HOU}
+## Natijani talqin qilish
+Natija kesish nuqtasi (cut-off) bilan solishtiriladi: signal/kesish nisbati (indeks) musbat, manfiy yoki chegara zonasi. Chegara natijalar takroriy yoki tasdiqlovchi testlar bilan baholanadi. Tasdiqlash uchun boshqa usul (immunoblot, PZR) ishlatiladi. {HOU, LQ}
+Noto'g'ri musbat natija o'zaro reaksiya, revmatoid omil, geterofil antitelolar va autoantitelolar tufayli bo'lishi mumkin. Noto'g'ri manfiy natija erta infeksiya yoki hook effekti. Klinik holat va boshqa natijalar hisobga olinadi. {HOU, M}
+## Boshqa usullar bilan taqqoslash
+Immunoferment tahlili kolorimetrik, arzon, oddiy, lekin sezgirligi va diapazoni pastroq. Floresent usullar (immunofluoressensiya) subyektiv. Radioimmun tahlil sezgir, lekin radioaktiv. IXLT sezgirlik, tezlik, avtomatlashtirish bo'yicha afzal. {HOU, Z}
+Kamchiligi: asbob va reagentlar qimmat, reagentlar ko'pincha yopiq tizimli (bitta ishlab chiqaruvchi). Kichik laboratoriyalar uchun immunoferment tahlili qulay bo'lishi mumkin. Tanlov ish hajmi va xarajatga bog'liq. {HOU, LQ}
+## Cheklovlar
+Cheklovlar: reagentlar va asbob narxi, platformalar orasidagi natijalarni to'g'ridan-to'g'ri solishtirish qiyin (turli kalibratorlar), xalaqitlar (biotin yuqori dozalari biotin-streptavidin tizimlarida), hook effekti va geterofil antitelolar. {HOU, LQ}
+Biotin qo'shimchalarini qabul qilgan bemorlarda natija buzilishi mumkin. Bunday holatlarda namuna olishdan oldin vaqt o'tishi yoki boshqa usul qo'llanadi. Laboratoriya bunday xalaqitlar haqida ma'lumotga ega bo'lishi kerak. {HOU, SAN}
+## Sifat nazorati
+Har bir seriyada kalibratorlar va ichki nazorat namunalari (past, o'rta, yuqori musbat va manfiy) ishlatiladi. Natijalar Levi-Jennings diagrammalarida kuzatiladi. Tashqi sifat baholash dasturlarida ishtirok etiladi. Reagentlar muddati va saqlash sharoitlari nazorat qilinadi. {LQ, ISO15}
+Asbob kalibrovkasi va profilaktik xizmat jadval bo'yicha. Reagent partiyalari almashganda sifat nazorati o'tkaziladi. Noto'g'ri natijalar tahlil qilinadi va tuzatuvchi harakatlar qayd etiladi. {LQ, ISO15}
+## Biologik xavfsizlik
+Namunalar (zardob, plazma) potentsial yuqumli: OIV, gepatit B va C va boshqa qon orqali yuqadigan viruslar. Barcha namunalar universal ehtiyot choralari bilan ishlanadi: qo'lqop, xalat, himoya vositasi, aerozol hosil bo'lishining oldini olish. {WBM, SP2}
+Chiqindi (naychalar, uchlar, reagentlar) dezinfeksiya qilinadi yoki avtoklavlanadi. Asbob sirtlari muntazam dezinfeksiya qilinadi. Xodimlar gepatit B ga qarshi emlanadi. Jarohat holatida profilaktika choralari. {WBM, SP1}
+## Xulosa
+Immunoxemilyuminissent tahlil antigen-antitelo kompleksini xemilyuminessensiya orqali o'lchaydigan, magnit mikrozarrachalar va avtomatlashtirishga asoslangan yuqori sezgir usul. U sendvich, bilvosita, IgM va raqobatli formatlarda virusli infeksiyalarni serologik aniqlash, immunitetni baholash va skriningda keng qo'llanadi. {HOU, M, LQ}
+
+@137 Faol immunizatsiyaning passiv immunizatsiyadan asosiy ustunliklari.
+## Kirish
+Immunizatsiya organizmda infeksiyaga qarshi himoya hosil qilish yo'li. Faol immunizatsiya vaksina yordamida organizmning o'z immun tizimini antigenga javob berishga undaydi, passiv immunizatsiya esa tayyor antitelolarni (immunoglobulin, zardob) kiritadi. Ikki yondashuv mexanizmi, davomiyligi va qo'llanishi bilan farqlanadi. {POL, SCH}
+Ushbu mavzuda ikkala usulning tavsifi, mexanizmi, himoya boshlanishi va davomiyligi, immun xotira, jamoaviy immunitet, xavfsizlik, iqtisodiy samaradorlik, qo'llanish ko'rsatmalari, cheklovlar va birgalikda qo'llash ketma-ket ko'rib chiqiladi. {POL, SCH}
+## Faol immunizatsiya
+Faol immunizatsiya vaksina (tirik susaytirilgan, inaktivlangan, subbirlik, konyugat, rekombinant, mRNK, vektorli) yoki anatoksin kiritish orqali amalga oshadi. Organizm antigenni taniydi, B va T limfotsitlar faollashadi, antitelolar va xotira hujayralar hosil bo'ladi. {POL, SCH}
+Himoya organizmning o'z immun javobiga asoslanadi va asta-sekin rivojlanadi. Natijada hosil bo'lgan immunitet infeksiya bilan keyingi uchrashuvda tez va kuchli javob beradi. Faol immunizatsiya profilaktikaning asosiy vositasi. {POL, M}
+## Passiv immunizatsiya
+Passiv immunizatsiya tayyor antitelolarni kiritadi: normal yoki spetsifik immunoglobulin, gipermmun zardob, monoklonal antitelolar. Antitelolar donor, hayvon yoki laboratoriya manbasidan olinadi. Organizm immun javob hosil qilmaydi. Platsenta orqali onadan chaqaloqqa o'tish ham passiv immunitet. {POL, SCH}
+Himoya darhol boshlanadi, lekin vaqtinchalik. Antitelolar parchalanadi (IgG yarim yemirilish davri taxminan 21 kun), shu sababli himoya haftalar yoki oylar davom etadi. Qo'llanish ko'rsatmalari kontakt yoki immun tanqislikda. {POL, DCL}
+## Asosiy ustunlik: uzoq muddatli himoya
+Faol immunizatsiyaning birinchi va asosiy ustunligi himoya davomiyligi: yillar, ba'zan umr bo'yi (qizamiq, qizilcha, sariq isitma, gepatit B). Passiv immunizatsiya himoyasi vaqtinchalik (haftalar-oylar) va qayta kiritishni talab qiladi. {POL, M}
+Takroriy dozalar (revaksinatsiya) himoyani mustahkamlaydi. Natijada bir necha doza bilan uzoq muddatli himoya olinadi, passiv usul esa har xavfda yangidan qo'llanishi kerak. Bu aholi darajasida samarali va tejamkor. {POL, SAN}
+## Immun xotira
+Faol immunizatsiya immun xotira hosil qiladi: xotira B va T hujayralar infeksiya bilan uchrashganda tez faollashadi, ikkilamchi javob kuchli va tez. Passiv immunizatsiya xotira hosil qilmaydi, antitelolar yo'qolgach himoya tugaydi. {SCH, POL}
+Xotira bilan tirik vaksinalar tabiiy infeksiyaga o'xshash kuchli hujayraviy va gumoral javob beradi. Booster dozalari xotirani yangilaydi. Immun xotira epidemik vaziyatlarda tez himoya beradi. {SCH, POL}
+## Jamoaviy immunitet
+Faol immunizatsiya yuqori qamrovda jamoaviy immunitet hosil qiladi: sezgir odamlar himoyalanadi, chunki infeksiya tarqalishi pasayadi. Bu chechak yo'q qilinishi va poliomielitning deyarli yo'qolishida asosiy omil bo'ldi. {POL, M}
+Passiv immunizatsiya faqat qabul qilgan odamni himoya qiladi va aholi darajasida infeksiya tarqalishiga ta'sir qilmaydi. Shu sababli epidemiyaga qarshi kurashda faol emlash strategik ahamiyatli. {POL, SAN}
+## Iqtisodiy samaradorlik
+Vaksina nisbatan arzon va ommaviy qo'llash mumkin: bir necha doza uzoq muddatli himoya beradi. Immunoglobulin va monoklonal antitelolar qimmat (donor plazma yoki biotexnologiya), cheklangan miqdorda, saqlash va yetkazish murakkab (sovuq zanjir). {POL, DCL}
+Ommaviy emlash kasallik, asoratlar va kasalxona xarajatlarini keskin kamaytiradi. Iqtisodiy tahlillar emlash xarajat samaradorligi yuqori ekanini ko'rsatadi. Passiv usul tanlangan holatlarda qo'llanadi. {POL, SAN}
+## Xavfsizlik
+Passiv immunizatsiya sarum kasalligi (hayvon zardobida), allergik reaksiyalar, anafilaksiya va kam hollarda donor qon bilan infeksiya yuqish (zamonaviy tozalash bilan juda kam) xavfini tug'diradi. Gipermmun zardobda xavf yuqori. {DCL, POL}
+Faol immunizatsiyada ham nojo'ya ta'sirlar bor (mahalliy reaksiya, isitma, kam hollarda og'ir allergiya), lekin xavfsizlik profili yaxshi o'rganilgan va foydasi xavfdan ancha yuqori. Tirik vaksinalar immuniteti susayganlarga qarshi ko'rsatma. {POL, SCH}
+## Himoya boshlanishi: passiv usulning ustunligi
+Passiv immunizatsiyaning ustunligi darhol himoya: kontaktdan keyin (quturish, gepatit B, suvchechak, qoqshol), immun tanqislikda va emlashga ulgurmagan hollarda. Faol immunizatsiya himoya hosil bo'lishi uchun kunlar-haftalar (bir necha doza) talab qiladi. {POL, DCL}
+Shu sababli ikki usul bir-birini to'ldiradi. Faol usul uzoq muddatli himoya, passiv usul zudlik bilan himoya beradi. Asosiy ustunliklar shu ma'noda taqqoslanadi. {POL, SCH}
+## Birgalikda qo'llash
+Ba'zi holatlarda ikkala usul birga ishlatiladi. Quturishda kontaktdan keyin vaksina va immunoglobulin birga, gepatit B ga qarshi chaqaloqlarda (ona HBsAg-musbat) vaksina va immunoglobulin, qoqshol jarohatida anatoksin va immunoglobulin. {WRAB, WHBV}
+Immunoglobulin vaksina antigenini neytrallamasligi uchun turli joylarga qo'yiladi. Tirik vaksinalar (qizamiq, suvchechak) immunoglobulin olgandan keyin bir necha oy kechiktiriladi. {POL, DCL}
+## Qo'llanish ko'rsatmalari
+Faol immunizatsiya sog'lom aholida profilaktika uchun, emlash kalendari bo'yicha va epidemik ko'rsatmalarga ko'ra. Passiv immunizatsiya immun tanqislik, kontaktdan keyin profilaktika, davolash (zardob toksinga qarshi) va chaqaloqlarda. {POL, SAN}
+Qaror yosh, immun holati, kasallik xavfi va vaqt omillarini hisobga oladi. Shifokor ko'rsatmalarga muvofiq tanlaydi. Dozalar va muddatlar preparat ko'rsatmasiga amal qilinadi. {POL, DCL}
+## Cheklovlar
+Faol immunizatsiya cheklovlari: himoya darhol boshlanmaydi, immuniteti susayganlarda samarasiz, ayrim odamlarda javob past (non-responder), qarshi ko'rsatmalar bor, ba'zi infeksiyalar (OIV, gepatit C) uchun vaksina yo'q. {POL, SCH}
+Passiv usul cheklovlari: vaqtinchalik, qimmat, xavfsizlik muammolari, yetarlicha tayyor preparat yo'qligi. Monoklonal antitelolar virus variantlariga qarshi samarasini yo'qotishi mumkin. {DCL, WCOV}
+## Immunitet turlari tasnifi
+Immunitet tabiiy (infeksiyadan keyin faol, onadan platsenta va sut orqali passiv) va sun'iy (vaksinadan faol, immunoglobulindan passiv) turlariga bo'linadi. Faol immunitet o'z immun javobi bilan, passiv immunitet tayyor antitelolar bilan ta'minlanadi. {SCH, M}
+Ushbu tasnif amaliyotda muhim: faol immunitet uzoq va xotira bilan, passiv immunitet tez, lekin qisqa. Ikkala usul sog'liqni saqlash strategiyasida o'z o'rniga ega. {SCH, POL}
+## Laborator baholash
+Faol immunizatsiya samaradorligi antitelolar titri bilan baholanadi: gepatit B uchun anti-HBs (10 mIU/ml dan yuqori), qizamiq, qizilcha IgG, quturish neytrallovchi antitelolari (0,5 IU/ml). Titr himoya korrelyati bo'lishi mumkin. {POL, WRAB}
+Passiv immunizatsiyadan keyin antitelolar darajasi vaqt o'tishi bilan kamayadi. Serologik tekshiruv emlashdan keyin ham, kontaktdan keyin ham foydali bo'lishi mumkin, lekin passiv antitelolar natijaga xalaqit beradi. {HOU, POL}
+## Kelajak yo'nalishlari
+Monoklonal antitelolar uzoq yarim yemirilish davri bilan (nirsevimab) bir mavsumlik passiv himoya beradi va faol emlash bilan to'ldiradi. mRNK va boshqa yangi vaksinalar tez ishlab chiqiladi. Universal vaksinalar (gripp, koronavirus) tadqiqot qilinmoqda. {POL, WCOV}
+Maqsad faol himoyaning uzoq muddatli ustunligini va passiv himoyaning zudligini birlashtirish. Epidemik tayyorgarlikda ikkala yondashuv ham muhim. {POL, SAN}
+## Xulosa
+Faol immunizatsiyaning passiv immunizatsiyadan asosiy ustunliklari: uzoq muddatli (ba'zan umr bo'yi) himoya, immun xotira hosil qilishi, jamoaviy immunitet yaratishi, arzonligi va ommaviyligi, takroriy dozalar bilan mustahkamlanishi. Passiv usul esa zudlik bilan lekin vaqtinchalik himoya beradi, shu sababli ular bir-birini to'ldiradi. {POL, SCH, SAN}
+
+@138 Viruslar rekombinatsiyasi.
+## Kirish
+Viruslar rekombinatsiyasi turli virus genomlari yoki bir virusning ikki xil genomi orasida nuklein kislota bo'laklarining almashinuvi natijasida yangi genetik kombinatsiyalar hosil bo'lishi. U mutatsiya bilan birga virus evolyutsiyasi, antigen o'zgaruvchanligi va yangi variantlar paydo bo'lishining asosiy mexanizmi. {M, Z}
+Ushbu mavzuda rekombinatsiya turlari, DNK va RNK viruslaridagi mexanizmlari, reassortatsiya, nusxa tanlash, rekombinant viruslar misollari, evolyutsion ahamiyati, vaksina xavfsizligiga ta'siri, aniqlash usullari va amaliy qo'llanilishi ketma-ket ko'rib chiqiladi. {M, Z}
+## Umumiy tavsif
+Rekombinatsiya ikkita genom bir hujayrada bo'lganda sodir bo'ladi (aralash infeksiya). Virus avlodi ikkala ota-virus genlarini birlashtiradi. Natija yangi xossalar: antigen o'zgarishi, dori chidamliligi, xo'jayin diapazoni va virulentlik o'zgarishi. {M, Z}
+Rekombinatsiya mutatsiyadan farqli, katta genetik o'zgarishni bir bosqichda hosil qiladi. Foydali xususiyatlar tez birlashtiriladi, zararli mutatsiyalar esa yo'qotiladi. Bu virusning moslashuvchanligini oshiradi. {Z, SAN}
+## Rekombinatsiya turlari
+Virus rekombinatsiyasining uch asosiy turi: haqiqiy (gomolog va gomolog bo'lmagan) rekombinatsiya (kovalent bog'langan nuklein kislota bo'laklarining almashinuvi), reassortatsiya (segmentlangan genomlarda segmentlar almashinuvi), fenotipik aralashuv (genotip o'zgarmaydi). {M, Z}
+Gomolog rekombinatsiya o'xshash ketma-ketliklar orasida sodir bo'ladi. Gomolog bo'lmagan rekombinatsiya turli ketma-ketliklarni birlashtiradi va kamroq. Rekombinatsiya DNK va RNK viruslarida kuzatiladi. {Z, SIM}
+## DNK viruslarida
+DNK viruslarida rekombinatsiya hujayra yoki virus fermentlari yordamida amalga oshadi: gerpesviruslar, adenoviruslar, poksviruslar va papilloma viruslarida kuzatiladi. Gerpes simpleks virusida genom izomerlari (L va S segmentlar inversiyasi) rekombinatsiya natijasida paydo bo'ladi. {M, ICTV}
+Poksviruslarda yuqori rekombinatsiya chastotasi kuzatiladi, bu rekombinant vaksina (vaksinia vektor) yaratishda ishlatiladi. Adenoviruslarning rekombinatsiyasi yangi turlar paydo bo'lishiga olib kelgan. {Z, BUL}
+## RNK viruslarida: nusxa tanlash
+RNK viruslarida rekombinatsiya asosan nusxa tanlash (copy-choice) mexanizmi bilan: RNK polimeraza matritsa RNK dan sintez paytida boshqa matritsaga sakraydi va sintezni davom ettiradi. Natijada gibrid genom hosil bo'ladi. Ikki virus bir hujayrada bo'lishi kerak. {M, Z}
+Bu mexanizm pikornaviruslarda (poliovirus), koronaviruslarda va retroviruslarda (teskari transkriptaza matritsa sakrashi) keng kuzatiladi. Rekombinatsiya chastotasi genom tuzilishi va polimeraza xususiyatiga bog'liq. {WCOV, HIVB}
+## Reassortatsiya
+Reassortatsiya segmentlangan genomli viruslarda (gripp, rotavirus, bunyaviruslar, arenaviruslar) sodir bo'ladi: ikki virus bir hujayrani zararlaganda segmentlar aralashib qadoqlanadi. Natijada yangi kombinatsiyalar hosil bo'ladi. Gripp 8 segmentli, shu sababli 256 kombinatsiya mumkin. {WFLU, ICTV}
+Gripp virusining antigen shifti reassortatsiya natijasi: qush, cho'chqa va odam gripp segmentlarining aralashuvi pandemik shtammlar (1957, 1968, 2009) hosil qilgan. Cho'chqa «aralashtirish idishi» deb ataladi. {WFLU, SAN}
+## Rekombinatsiya tasnifi: gomolog
+Gomolog rekombinatsiya bir xil ketma-ketliklar orasida aniq kesishish nuqtasida sodir bo'ladi, genom uzunligi va tuzilishi saqlanadi. Bu koronaviruslar, pikornaviruslar, OIV va boshqa viruslarda uchraydi. U genetik xilma-xillikni oshiradi va viruslar evolyutsiyasida muhim. {M, Z}
+Rekombinant shakllar filogenetik tahlilda ajratiladi: genomning turli qismlari turli daraxt shoxlariga tegishli. Rekombinatsiya nuqtalari bioinformatik usullar bilan aniqlanadi. {WSEQ, SIM}
+## Gomolog bo'lmagan rekombinatsiya
+Gomolog bo'lmagan rekombinatsiya ketma-ketlik o'xshashligi bo'lmagan genom qismlarini birlashtiradi. Bunday hodisalar viruslarga yangi genlar (hujayra yoki boshqa virus genlari) olishga imkon beradi. Defektiv interferensiyalovchi zarrachalar shu yo'l bilan paydo bo'ladi. {Z, M}
+Retroviruslar hujayra onkogenlarini rekombinatsiya orqali o'z genomiga qo'shib, o'tkir transformatsiyalovchi viruslar hosil qiladi. Bu virus onkogenezini tushuntirishda muhim. {WCAN, Z}
+## OIV rekombinatsiyasi
+OIV da rekombinatsiya juda keng tarqalgan: virion ikkita RNK nusxasini saqlaydi, teskari transkriptaza ular orasida sakraydi. Bir bemorning ikki xil subtip bilan zararlanishi (superinfeksiya) rekombinant shakllarni (CRF, URF) hosil qiladi. {HIVB, Z}
+Rekombinant shakllar global tarqalgan (CRF01_AE, CRF02_AG). Rekombinatsiya dori chidamliligi mutatsiyalarini birlashtiradi, immun javobdan qochishni tezlashtiradi, vaksina yaratishni qiyinlashtiradi. Filogenetik tahlil subtiplarni va rekombinantlarni ajratadi. {HIVB, DCL}
+## Koronavirus rekombinatsiyasi
+Koronaviruslar yuqori rekombinatsiya chastotasiga ega, chunki ularning katta RNK genomi va polimerazasi shablon almashinuviga moyil. Ko'rshapalaklar va boshqa hayvonlarda aralash infeksiya yangi virus paydo bo'lishiga olib keladi. {WCOV, ICTV}
+SARS-CoV-2 ning ayrim variantlari (rekombinant XBB) ikki omikron variantining rekombinatsiyasi natijasida paydo bo'lgan. Rekombinant variantlar kuzatuv va sekvenirlash bilan aniqlanadi. {WCOV, WSEQ}
+## Poliovirus rekombinatsiyasi
+Poliovirus tirik vaksina shtammlari (Sabin) rekombinatsiya (boshqa enteroviruslar bilan) va mutatsiya orqali virulentlikni tiklab, aylanuvchi vaksina kelib chiqishli poliovirusga (cVDPV) aylanishi mumkin. Bu poliomielit eradikatsiyasi uchun muammo. {POL, SAN}
+Bunday holatlarni oldini olish uchun emlash qamrovi yuqori ushlab turiladi, yangi barqaror og'iz vaksina (nOPV2) ishlab chiqildi. Kuzatuv va viruslarni ajratish bu hodisalarni aniqlaydi. {POL, WSEQ}
+## Evolyutsion ahamiyati
+Rekombinatsiya virus evolyutsiyasining muhim harakatlantiruvchi kuchi: yangi genetik kombinatsiyalar, moslashish, turlararo sakrash. U zararli mutatsiyalarni «tozalaydi» va foydali mutatsiyalarni birlashtiradi. Viruslar kelib chiqishi va xilma-xilligida ahamiyatli. {Z, SAN}
+Rekombinatsiya yangi viruslarning paydo bo'lishiga olib keladi (koronaviruslar, gripp, noroviruslar). Epidemik tayyorgarlikda rekombinant variantlar xavfi baholanadi. {WSEQ, WRAB}
+## Vaksina xavfsizligiga ta'siri
+Tirik vaksina viruslari yovvoyi viruslar bilan rekombinatsiya qilishi mumkin (poliovirus, sariq isitma kam). Bu xavfni baholash vaksina dizaynida inobatga olinadi: genom barqarorlashtiriladi, rekombinatsiya imkoniyati kamaytiriladi. {POL, SAN}
+Gripp vaksina shtammlari reassortant usulida tayyorlanadi: yangi HA va NA genlarini «ishchi» virusga o'tkazish. Bu vaksina ishlab chiqarishni tezlashtiradi. Teskari genetika yordamida ham reassortantlar olinadi. {WFLU, POL}
+## Aniqlash usullari
+Rekombinatsiya genom sekvenirlash va bioinformatika (RDP, SimPlot, filogenetik tahlil) bilan aniqlanadi. Turli genom sohalarining filogenetik daraxtlarda mos kelmasligi rekombinatsiya belgisi. Reassortatsiya segmentlar bo'yicha tahlil qilinadi. {WSEQ, SIM}
+Laboratoriyada rekombinantlarni ajratish uchun aralash infeksiya, blyashka tozalash va genotiplash qo'llanadi. Molekulyar epidemiologiya rekombinantlarning tarqalishini kuzatadi. {HOU, WSEQ}
+## Amaliy qo'llanishi
+Rekombinatsiya texnologiyalari virus vektorlar (adenovirus, vaksinia, lentivirus), rekombinant vaksinalar va onkolitik viruslar yaratishda ishlatiladi. Teskari genetika virus genomini sun'iy o'zgartirib, yangi shtammlar olishga imkon beradi. {BUL, POL}
+Genom tahrirlash va sintetik biologiya rekombinatsiya tamoyillariga asoslangan. Bunday ishlar xavfsizlik va etika qoidalariga muvofiq, ruxsat asosida bajariladi. {WBM, SP1}
+## Biologik xavfsizlik
+Rekombinant viruslar bilan ishlash xavf baholashni talab qiladi: yangi kombinatsiya virulentlikni oshirishi mumkin. Aralash infeksiya bilan tajribalar maxsus ruxsat va tegishli xavfsizlik darajasida. Dual-use xavfi nazorat qilinadi. {WBM, SP2}
+Klinik laboratoriyalarda aralash infeksiya holatlari ehtiyot bilan ko'riladi. Ma'lumotlarni sekvenirlash va ulashishda etik qoidalar saqlanadi. {WSEQ, LQ}
+## Xulosa
+Viruslar rekombinatsiyasi turli genomlar orasida nuklein kislota bo'laklarining almashinuvi bo'lib, haqiqiy rekombinatsiya (nusxa tanlash), reassortatsiya va gomolog bo'lmagan turlarga ega. U gripp pandemiyalari, OIV va koronavirus variantlari paydo bo'lishida, vaksina xavfsizligi va virus vektorlar yaratishda muhim. {M, Z, WSEQ}
+
+@139 SARS-CoV-2 shtammlarini sanab bering.
+## Kirish
+SARS-CoV-2 pandemiya davomida genetik jihatdan o'zgarib, ko'plab shtamm va variantlarni hosil qildi. Jahon sog'liqni saqlash tashkiloti variantlarni xavotir uyg'otuvchi (VOC), qiziqish uyg'otuvchi (VOI) va kuzatuvdagi (VUM) variantlarga ajratdi hamda yunon harflari bilan nomladi. Ularning ayrimi tarqalishi va immunitetdan qochishi bilan ajralib turdi. {WCOV, WSEQ}
+Ushbu mavzuda shtamm va variant tushunchasi, nomlash, dastlabki shtammlar, alfa, beta, gamma, delta, omikron va uning avlodlari, xususiyatlari, aniqlash usullari, vaksina va davolashga ta'siri, kuzatuv va xavfsizlik ketma-ket ko'rib chiqiladi. {WCOV, WSEQ}
+## Shtamm va variant tushunchasi
+Shtamm ma'lum fenotipik xususiyatlarga ega virus tipi, variant esa genetik jihatdan farq qiluvchi virus. SARS-CoV-2 uchun odatda «variant» termini ishlatiladi. Variantlar mutatsiyalar to'plami bilan aniqlanadi va filogenetik chiziqlarga (Pango) ajratiladi. {WCOV, WSEQ}
+Chiziqlar B.1.1.7 kabi nomlanadi, klad tizimlari (Nextstrain, GISAID) ham mavjud. Har bir yangi variant xususiyatlari (yuqumlilik, og'irlik, immunitetdan qochish) o'rganiladi. Barcha mutatsiyalar muhim emas, ko'pchiligi neytral. {WSEQ, WCOV}
+## Nomlash tizimi
+JSST 2021-yilda variantlarni yunon alifbosi harflari bilan nomlashni joriy qildi (alfa, beta, gamma, delta, omikron), chunki ilmiy nomlar murakkab va mamlakat nomi bilan atash stigma keltiradi. Ilmiy nomlar Pango va Nextstrain tizimida saqlanadi. {WCOV, WSEQ}
+Variantlar toifalari: xavotir uyg'otuvchi (VOC), qiziqish uyg'otuvchi (VOI), kuzatuvdagi (VUM). Toifa tarqalish, og'irlik va immunitetdan qochish ma'lumotlariga qarab o'zgarishi mumkin. {WCOV, SAN}
+## Dastlabki shtammlar
+Virusning birinchi ketma-ketligi 2019-yil oxiri va 2020-yil boshida Uxan shtammi (Wuhan-Hu-1) sifatida aniqlandi. Keyin D614G mutatsiyasiga ega variant (B.1) 2020-yil bahoriga kelib dominant bo'ldi: spayk oqsilining barqarorligi va yuqumliligi oshgan. {WCOV, WSEQ}
+2020-yil davomida bir necha chiziqlar tarqaldi (B.1.177 Yevropada, B.1.1.207 va boshqalar). Bu davrdagi variantlar asosan D614G asosida va ularning xususiyatlari birinchi shtammlarga yaqin edi. {WCOV, WSEQ}
+## Alfa varianti
+Alfa (B.1.1.7) 2020-yil sentabrda Buyuk Britaniyada aniqlangan. Spaykda N501Y, 69–70 delesiya va P681H mutatsiyalari bor. U avvalgi variantlardan taxminan 40–70 foiz yuqumliroq bo'lgan, ayrim tadqiqotlarda og'irroq kasallik bilan bog'langan. {WCOV, WSEQ}
+Alfa 2021-yil boshida dominant bo'lib, keyinchalik deltaga o'rnini bo'shatdi. 69–70 delesiya PZR da S-gen nishonining tushishiga olib keldi, bu kuzatuvda ishlatildi. Vaksinalar alfaga qarshi samarali bo'lgan. {WCOV, HOU}
+## Beta varianti
+Beta (B.1.351) 2020-yil o'rtasida Janubiy Afrikada aniqlangan. Spaykda N501Y, E484K va K417N mutatsiyalari mavjud. E484K antitelolarga qarshi immunitetdan qochishni oshirdi, ba'zi vaksinalar va monoklonal antitelolar samarasi pasaydi. {WCOV, WSEQ}
+Beta yuqumliligi alfa ga yaqin, lekin keng global tarqalmadi. U qayta infeksiya va vaksina bo'yicha tadqiqotlar uchun muhim bo'ldi. Vaksinalar og'ir kasallikdan himoyani saqlab qoldi. {WCOV, POL}
+## Gamma va boshqa variantlar
+Gamma (P.1) 2020-yil oxirida Braziliyada (Manaus) aniqlangan, spaykda N501Y, E484K, K417T mutatsiyalari bor, immunitetdan qochish va qayta infeksiya xavfi bilan bog'liq. Lyambda (C.37) va myu (B.1.621) qiziqish uyg'otuvchi variantlar sifatida kuzatilgan. {WCOV, WSEQ}
+Epsilon (B.1.427/B.1.429), zeta (P.2), eta (B.1.525), teta (P.3), yota (B.1.526) va kappa (B.1.617.1) ham ro'yxatga olingan, lekin ularning ko'pi global tarqalmagan va keyin deltaga o'rnini bo'shatgan. {WCOV, WSEQ}
+## Delta varianti
+Delta (B.1.617.2) 2020-yil oxirida Hindistonda aniqlangan va 2021-yil o'rtasida butun dunyoda dominant bo'ldi. Spaykda L452R, T478K, P681R mutatsiyalari, viremiya yuqori, alfaga nisbatan yuqumliroq va og'irroq kasallik (kasalxonaga yotqizish) bilan bog'liq. {WCOV, WSEQ}
+Vaksinalar deltaga qarshi infeksiyadan himoyani ma'lum darajada kamaytirdi, lekin og'ir kasallikdan himoya saqlandi. Delta kenja chiziqlari (AY) ham tarqaldi. Delta 2022-yil boshida omikronga o'rnini berdi. {WCOV, POL}
+## Omikron varianti
+Omikron (B.1.1.529) 2021-yil noyabrda Janubiy Afrika va Botsvanada aniqlangan. Spaykda 30 dan ortiq mutatsiya, jumladan retseptor bog'lanish domenida ko'p o'zgarishlar. U juda yuqumli va immunitetdan kuchli qochadi, ko'pchilik monoklonal antitelolar samarasini yo'qotdi. {WCOV, WSEQ}
+Omikron yuqori nafas yo'llarida yaxshiroq ko'payadi, pastki yo'llarda kamroq, shu sababli kasallik o'rtacha yengilroq (vaksina va oldingi immunitet fonida), lekin juda ko'p holatlar tufayli kasalxona yuki yuqori bo'lgan. {WCOV, WFLU}
+## Omikron avlodlari
+Omikron kenja chiziqlari: BA.1, BA.2, BA.4/BA.5 (immunitetdan qochish kuchaygan), BQ.1, XBB (rekombinant), XBB.1.5, EG.5, BA.2.86 va uning avlodi JN.1, keyinchalik KP.2, KP.3, LP.8.1 va boshqalar. Ular spaykda yangi mutatsiyalar to'plashi bilan ajraladi. {WCOV, WSEQ}
+JN.1 va avlodlari 2023–2024 yillarda dominant bo'ldi. Yangi kenja chiziqlar tez almashinadi, dominant variantlar doimiy o'zgarib turadi. Joriy vaziyat JSST va milliy kuzatuv hisobotlarida yangilanadi. {WCOV, WSEQ}
+## Asosiy mutatsiyalar
+Muhim spayk mutatsiyalari: D614G (yuqumlilik), N501Y (ACE2 bilan bog'lanish), E484K/E484A (immunitetdan qochish), K417N/T, L452R, P681H/R (furin joyi), 69–70 delesiya, N440K, F486P va boshqalar. Ular birgalikda variant xususiyatini belgilaydi. {WCOV, SIM}
+Spaykdan tashqari nuqtalar (nsp, N oqsili) ham variantlar farqiga hissa qo'shadi. N oqsilidagi mutatsiyalar (R203K/G204R) yuqumlilik bilan bog'liq deb o'rganilgan. Mutatsiyalar funksiyasini tajriba bilan tasdiqlash kerak. {WCOV, WSEQ}
+## Aniqlash usullari
+Variantlar to'liq genom sekvenirlash (keyingi avlod yoki nanopor) bilan aniqlanadi. Tezkor skrining: variantga xos PZR (S-gen tushishi, N501Y, L452R nishonlari). Sekvenirlash natijalari GISAID kabi bazalarga yuboriladi. {WSEQ, HOU}
+Bioinformatika (Pango, Nextclade) chiziqni belgilaydi. Namuna tanlashda yuqori viremiya (past Ct) afzal. Sifat nazorati va ketma-ketlik to'liqligi talab qilinadi. Variantlar kuzatuvi epidemik ma'lumot bilan birga tahlil qilinadi. {WSEQ, LQ}
+## Diagnostikaga ta'siri
+Mutatsiyalar PZR nishonlariga ta'sir qilishi mumkin, noto'g'ri manfiy natija chiqadi. Shu sababli bir nechta nishonli testlar ishlatiladi. Antigen testlari ham nukleokapsid mutatsiyalari bilan sezgirligi o'zgarishi mumkin. Testlar ishlab chiqaruvchilari tomonidan yangi variantlarda tekshiriladi. {HOU, WCOV}
+Laboratoriyalar kuzatuv yoki ma'lumotnomalar asosida nishonlarni tekshiradi. Variantlar ichki nazorat va ko'p nishonli dizayn bilan nazorat qilinadi. {HOU, LQ}
+## Vaksina va davolashga ta'siri
+Variantlar immunitetdan qochish tufayli vaksina samaradorligini infeksiya va yengil kasallikka qarshi kamaytirdi, lekin og'ir kasallik va o'limdan himoya asosan saqlanib qoldi. Vaksinalar yangi variantlarga moslashtirilgan formulalar bilan yangilandi (bivalent, monovalent XBB.1.5, JN.1). {POL, WCOV}
+Monoklonal antitelolar ayrim variantlarga (omikron) samarasini yo'qotdi. Antiviral dorilar (nirmatrelvir, remdesivir, molnupiravir) polimeraza va proteazaga qaratilgan, ular ko'pchilik variantlarda faol. Chidamlilik mutatsiyalari kuzatiladi. {DCL, WCOV}
+## Kuzatuv va tayyorgarlik
+Variantlar kuzatuvi sekvenirlash tarmog'i, oqova suvlar tahlili va xalqaro hamkorlik bilan amalga oshiriladi. Yangi xavotirli variant aniqlansa, tezkor baholash, laboratoriya tekshiruvi va aholini xabardor qilish zarur. {WSEQ, WCOV}
+Doimiy kuzatuv yangi pandemik xavfni erta aniqlash uchun muhim. Evolyutsion bashorat va modellashtirish vaksina tarkibini tanlashga yordam beradi. {WSEQ, SAN}
+## Biologik xavfsizlik
+SARS-CoV-2 klinik namunalari bilan ishlash ikkinchi darajada, virusni ko'paytirish uchinchi darajada. Yangi variantlar yuqumliligi yuqori bo'lishi mumkin, shu sababli shaxsiy himoya vositalari va shamollatish mustahkamlanadi. {WBM, SP1}
+Sekvenirlash laboratoriyalarida namuna inaktivatsiyasi o'tkazilib, keyin RNK ajratiladi. Chiqindi avtoklavlanadi. Xodimlar emlanadi va ehtiyot choralariga amal qiladi. {WBM, SP2}
+## Xulosa
+SARS-CoV-2 shtammlari va variantlari: dastlabki Uxan shtammi va D614G (B.1), alfa (B.1.1.7), beta (B.1.351), gamma (P.1), delta (B.1.617.2), omikron (B.1.1.529) va uning kenja chiziqlari (BA.1, BA.2, BA.5, XBB, JN.1 va keyingilari), shuningdek lyambda va myu kabi qiziqish uyg'otuvchi variantlar. Kuzatuv sekvenirlashga asoslanadi, variantlar vaksina va diagnostikaga ta'sir qiladi. {WCOV, WSEQ, POL}
+
+@140 MikroRNK.
+## Kirish
+MikroRNK (miRNK) taxminan 18–25 nukleotid uzunlikdagi, oqsilni kodlamaydigan, gen ifodasini posttranskripsion darajada boshqaradigan kichik RNK molekulalari. Ular mRNK ga komplementar bog'lanib, uning translyatsiyasini to'xtatadi yoki parchalanishiga olib keladi. MikroRNK hujayra rivojlanishi, differensiatsiyasi, immunitet va kasalliklarda muhim. {Z, SCH}
+Ushbu mavzuda mikroRNK kashf etilishi, biogenezi, ta'sir mexanizmi, vazifalari, virus infeksiyalaridagi roli, virus mikroRNK lari, biomarker sifatida qo'llanishi, aniqlash usullari, terapevtik imkoniyatlar va cheklovlar ketma-ket ko'rib chiqiladi. {Z, SCH}
+## Kashf etilishi
+Birinchi mikroRNK (lin-4) 1993-yilda Caenorhabditis elegans nematodasida topilgan. 2000-yilda let-7 mikroRNK si aniqlandi va u evolyutsion saqlangan ekanligi ko'rsatildi. Keyin yuzlab va minglab mikroRNK lar topildi. Kashfiyot gen tartibga solish haqidagi tasavvurni o'zgartirdi. {Z, SIM}
+2024-yilda mikroRNK va uning posttranskripsion gen tartibga solishdagi roli kashf etilgani uchun Nobel mukofoti berilgan. Odamda 2000 dan ortiq mikroRNK ma'lum, ular genlarning katta qismini boshqaradi. {Z, SCH}
+## Biogenez
+MikroRNK genlari yadroda RNK polimeraza II tomonidan birlamchi transkript (pri-miRNK, shpilka tuzilmali) sifatida o'qiladi. Drosha-DGCR8 kompleksi uni qirqib, ~70 nukleotidli pre-miRNK hosil qiladi. Eksportin-5 uni sitoplazmaga o'tkazadi. {Z, SCH}
+Sitoplazmada Dicer fermenti pre-miRNK ni qirqib, ~22 nukleotidli ikki zanjirli miRNK dupleksini hosil qiladi. Bir zanjir (yetuk, guide) Argonaute oqsiliga o'tib, RISC kompleksini hosil qiladi, ikkinchi zanjir (passenger) odatda parchalanadi. {Z, SIM}
+## Ta'sir mexanizmi
+RISC kompleksi mikroRNK yordamida nishon mRNK ning 3' tarjima qilinmaydigan hududidagi komplementar ketma-ketlikni topadi. «Urug'» hududi (2–8 nukleotid) bog'lanishni belgilaydi. To'liq komplementarlikda mRNK parchalanadi, qisman komplementarlikda translyatsiya to'xtatiladi yoki mRNK barqarorligi kamayadi. {Z, SCH}
+Bitta mikroRNK yuzlab mRNK ni boshqaradi, bitta mRNK ko'p mikroRNK bilan boshqariladi. Bu murakkab tartibga solish tarmog'ini hosil qiladi. Ta'sir odatda ifodani biroz kamaytiradi («nozik sozlash»). {SCH, SIM}
+## Biologik vazifalari
+MikroRNK lar rivojlanish, hujayra differensiatsiyasi, proliferatsiya, apoptoz, metabolizm va immun tizimi faoliyatini boshqaradi. Masalan, miR-155 immun javobda, miR-122 jigarda, miR-21 yallig'lanish va o'smalarda ishtirok etadi. {Z, SCH}
+Ular hujayra tipiga xos ifodalanadi, shu sababli to'qima aniqligini belgilaydi. Tartibga solish buzilishi kasalliklarga (saraton, yurak-qon tomir, nevrologik, infeksion) olib kelishi mumkin. {SCH, Z}
+## Virus infeksiyalaridagi roli
+Hujayra mikroRNK lari virus infeksiyasini ham kuchaytirishi, ham to'sishi mumkin. Misol: gepatit C virusi jigar miR-122 siga bog'lanib, RNK barqarorligi va replikatsiyani oshiradi (miR-122 ni bostiruvchi miravirsen dori sifatida o'rganilgan). Boshqa mikroRNK lar virus RNK ni nishonlab ko'payishini kamaytiradi. {Z, WHBV}
+OIV hujayra mikroRNK lari tomonidan nazorat qilinadi: latent infeksiyada ayrim mikroRNK lar virus mRNK sini bostiradi. Infeksiya hujayra mikroRNK ifodasini ham o'zgartiradi. Bu virusning latent yoki faol holatiga ta'sir qiladi. {HIVB, SCH}
+## Virus mikroRNK lari
+Ba'zi viruslar o'z mikroRNK larini kodlaydi, ayniqsa DNK viruslari: gerpesviruslar (EBV, KSHV, HSV, sitomegalovirus), poliomaviruslar, adenoviruslar. Ular xo'jayin va virus genlarini tartibga soladi, immun javobni va apoptozni boshqaradi, latentlikni qo'llab-quvvatlaydi. {M, Z}
+EBV birinchi virus mikroRNK lari topilgan virus bo'lib, o'nlab mikroRNK kodlaydi. RNK viruslarida mikroRNK kam (RNK genomi parchalanishi xavfi tufayli), lekin ayrim retroviruslar va boshqalarda aniqlangan. {WCAN, SIM}
+## Antiviral himoya
+O'simlik va hasharotlarda kichik RNK lar (siRNK) virusga qarshi asosiy himoya, sut emizuvchilarda interferon tizimi birinchi, lekin mikroRNK lar ham virusga qarshi himoyaga ta'sir qiladi. Viruslar mikroRNK tizimiga qarshi oqsillar ishlab chiqaradi. {SCH, Z}
+Hujayra mikroRNK lari tug'ma immun javobni, interferon yo'lini va yallig'lanishni boshqaradi (miR-146a, miR-155). Virus infeksiyasi paytida ularning darajasi o'zgaradi, bu kasallik og'irligi bilan bog'liq bo'lishi mumkin. {SCH, WFLU}
+## Onkogenez va mikroRNK
+MikroRNK lar o'sma bostiruvchi yoki onkogen vazifasini bajarishi mumkin (onkomirlar: miR-21, miR-155; o'sma bostiruvchilari: let-7, miR-34). Virus tomonidan chaqiriladigan o'smalarda (EBV, KSHV, papilloma, gepatit B) mikroRNK ifodasi o'zgargan. {WCAN, Z}
+Nazofaringeal karsinomada EBV mikroRNK lari yuqori. Bu mikroRNK lar o'sma diagnostikasi va prognozida biomarker bo'lishi mumkin. Tadqiqotlar ularni davolash nishoni sifatida baholamoqda. {WCAN, SCH}
+## Biomarker sifatida
+MikroRNK lar qon, siydik, so'lak va boshqa suyuqliklarda barqaror (ekzosomalar ichida yoki oqsillar bilan bog'langan) topiladi. Ularning profili kasalliklarni (saraton, yurak infarkti, infeksiyalar) aniqlashda va kasallik og'irligini baholashda biomarker bo'lishi mumkin. {Z, SCH}
+COVID-19 va boshqa virusli infeksiyalarda plazmadagi mikroRNK profili o'zgaradi. Biroq standartlashtirish, xususiyat va validatsiya muammolari klinik qo'llanishni cheklaydi. Hozircha asosan tadqiqot bosqichida. {WCOV, HOU}
+## Aniqlash usullari
+MikroRNK RT-qPZR (stem-loop praymerlar yoki poli-A usuli), mikromassivlar, keyingi avlod sekvenirlash (kichik RNK sekvenirlash), Northern blot va in situ gibridizatsiya bilan aniqlanadi. Qisqa uzunligi tufayli maxsus usullar kerak. {MU, HOU}
+Ekstraksiya kichik RNK larni saqlovchi kolonkalar yoki fenol-xloroform usuli bilan. Normallashtirish uchun ichki nazorat (masalan, kichik RNK lar yoki spayk-in) ishlatiladi. Natija talqini ehtiyotkorlik talab qiladi. {MU, LQ}
+## Terapevtik imkoniyatlar
+Ikki yondashuv: mikroRNK ni kuchaytirish (mimiklar, o'sma bostiruvchi mikroRNK ni qaytarish) va uni bostirish (antagomirlar, antisens oligonukleotidlar). Miravirsen (miR-122 ingibitori) gepatit C da o'rganilgan. Boshqa mikroRNK terapevtikalari klinik sinovda. {DCL, Z}
+Cheklovlar: yetkazish (lipid nanozarrachalar, viruslar vektorlar), nishondan tashqari ta'sirlar, immun reaksiyalar, toksiklik. Terapiya hali keng qo'llanilmaydi, lekin istiqbolli. {DCL, BUL}
+## Boshqa kichik RNK lar bilan farqi
+Kichik interferensiyalovchi RNK (siRNK) to'liq komplementar bo'lib, bitta mRNK ni parchalaydi, mikroRNK esa qisman komplementar va ko'p mRNK ni boshqaradi. PIWI-o'zaro ta'sirlashuvchi RNK (piRNK) transpozonlarni bostiradi, asosan jinsiy hujayralarda. {Z, SIM}
+Bu RNK lar bir-biriga o'xshash yo'llar bilan ishlaydi (Argonaute oqsillari), lekin kelib chiqishi va vazifasi bilan farq qiladi. RNK-interferensiya laboratoriyada gen ifodasini bostirish uchun keng qo'llanadi. {Z, SCH}
+## Cheklovlar va muammolar
+MikroRNK tadqiqotlari muammolari: mikroRNK nishonlarini bashorat qilish qiyin, funksional tasdiqlash murakkab, ifoda darajasi o'zgarishining sababi va natijasini ajratish qiyin, namuna olish va aniqlash usullari standartlashmagan. {SCH, SIM}
+Biomarker sifatida qo'llash uchun katta guruhlarda validatsiya kerak. Natijalar laboratoriyaga qarab farq qilishi mumkin. Shu sababli mikroRNK testlari tashxisda hali rutin emas. {HOU, LQ}
+## Laborator xavfsizlik va sifat
+MikroRNK bilan ishlashda RNKaza ifloslanishidan himoya, sovuq zanjir, RNKaza-erkin reagentlar kerak. Namuna tayyorlash, saqlash (minus 70 °C) va ekstraksiya natijaga ta'sir qiladi. Ichki nazorat va takrorlash o'tkaziladi. {LQ, MU}
+Klinik namunalar (qon, to'qima) yuqumli bo'lishi mumkin, shu sababli biologik xavfsizlik qoidalari saqlanadi. Virusli mikroRNK tadqiqotlari tegishli xavfsizlik darajasida. {WBM, SP2}
+## Xulosa
+MikroRNK 18–25 nukleotidli, mRNK ga komplementar bog'lanib gen ifodasini bostiradigan kichik RNK bo'lib, Drosha va Dicer yordamida hosil bo'lib, RISC kompleksi orqali ta'sir qiladi. U rivojlanish, immunitet, onkogenez va virus infeksiyalarida muhim, ayrim viruslar o'z mikroRNK sini kodlaydi, mikroRNK biomarker va davolash nishoni sifatida o'rganilmoqda. {Z, SCH, DCL}

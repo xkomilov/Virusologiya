@@ -1,0 +1,123 @@
+{
+ "number": 93,
+ "title": "93. Retroviruslarda genetik axborotning uzatilish yo'lini ko'rsating.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Retroviruslarda genetik axborot RNK dan DNK ga, so'ng yana RNK va oqsilga uzatiladi. Bu an'anaviy yo'nalishdan, ya'ni DNK dan RNK ga, farq qiladi va markaziy dogmaning teskari yo'nalishini ko'rsatadi. Kashf etilishi Temin va Baltimor ishi bilan bog'liq. [1, 2]",
+    "Ushbu mavzuda retrovirus genomi, teskari transkripsiya, provirus hosil bo'lishi, integratsiya, transkripsiya, translyatsiya, yig'ilish, genetik axborot oqimining yo'li, xatolar, rekombinatsiya va dori nishonlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Retrovirus genomi",
+   "content": [
+    "Retroviruslar genomi ikki bir xil nusxali musbat qutbli bir zanjirli RNK, uzunligi taxminan 7–10 ming nukleotid. Genom gag (kapsid), pol (ferment) va env (qobiq) genlarini saqlaydi. Ikki uchida uzun terminal takrorlar bor. [1, 3]",
+    "Virion tarkibida teskari transkriptaza, integraza va proteaza fermentlari bo'ladi. RNK genomi hujayra tRNK si bilan bog'langan, ya'ni praymer sifatida ishlatiladi. Bu tuzilma teskari transkripsiya uchun zarur. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Axborot oqimining yo'li",
+   "content": [
+    "Retroviruslarda axborot yo'li: genom RNK → teskari transkripsiya → ikki zanjirli DNK → integratsiya, ya'ni provirus → hujayra polimerazasi bilan transkripsiya → mRNK va genom RNK → translyatsiya va yig'ilish → yangi virion. Bu yo'l Baltimor tasnifida VI guruh. [1, 3]",
+    "Bu yo'l markaziy dogmaga qarshi emas, uni to'ldiradi: dogma RNK dan DNK ga uzatilishni taqiqlamagan, faqat oqsildan nuklein kislotaga o'tishni inkor qiladi. Kashfiyot 1970-yilda e'lon qilindi va 1975-yilda Nobel mukofotiga loyiq topildi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Teskari transkripsiya",
+   "content": [
+    "Virus teskari transkriptazasi, ya'ni RNK-bog'liq DNK polimeraza, genom RNK dan DNK ning manfiy zanjirini sintezlaydi. Praymer hujayra tRNK si. Ferment RNaza H faolligiga ega bo'lib, RNK-DNK gibridida RNK ni parchalaydi. [1, 2]",
+    "Keyin DNK ning musbat zanjiri sintezlanadi va ikki zanjirli DNK hosil bo'ladi. Jarayon sitoplazmada, hujayra ichida, reverse transkripsiya kompleksida o'tadi. Bu bir necha soat davom etadi va ikki sakrash, ya'ni zanjir almashinuvini o'z ichiga oladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Teskari transkriptaza xatolari",
+   "content": [
+    "Teskari transkriptaza xatolarni tuzatmaydi: har bir sikl da taxminan har 10 ming nukleotidga bitta xato. Shu sababli retroviruslar, ayniqsa OIV, juda o'zgaruvchan. Bu antigen o'zgarishi va dori chidamliligining sababi. [1, 4]",
+    "Ferment shuningdek ikki RNK nusxa orasida o'tib, rekombinatsiya hosil qiladi. Rekombinatsiya OIV genetik xilma-xilligini oshiradi va dori chidamliligini tez tarqatadi. Mutatsiya va rekombinatsiya virus evolyutsiyasini harakatlantiradi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Yadroga o'tish va integratsiya",
+   "content": [
+    "Hosil bo'lgan DNK integraza bilan birga yadroga o'tadi. OIV bo'linmaydigan hujayralar yadrosiga ham kira oladi, boshqa retroviruslar uchun hujayra bo'linishi talab qilinadi. Integraza virus DNKsini hujayra xromosomasiga qo'shadi. [1, 2]",
+    "Integratsiya qaytmas va virus genomi hujayra bilan birga umrbod saqlanadi. Qo'shilgan DNK provirus deyiladi. Integratsiya joyi tasodifiy, ba'zi hollarda hujayra genlari ifodasini o'zgartirib, o'smaga olib kelishi mumkin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Provirus va latentlik",
+   "content": [
+    "Provirus hujayra genomining bir qismi bo'lib, hujayra bo'linganda avlodga o'tadi. Faol bo'lmasa, immun tizim uni sezmaydi: latent rezervuar. OIV davolashda shu rezervuar tuzalishga to'sqinlik qiladi. [1, 5]",
+    "Latent provirus faollashganda virus qayta ko'payadi. Antiretrovirus davolash to'xtatilsa, virus bir necha hafta ichida qaytadi. Rezervuarni yo'qotish bo'yicha tadqiqotlar davom etmoqda. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Transkripsiya",
+   "content": [
+    "Provirus uzun terminal takrorlardagi promotordan hujayra RNK polimeraza II bilan transkripsiya qilinadi. Hosil bo'lgan RNK ham mRNK, ham yangi genom RNK vazifasini bajaradi. OIV da tat oqsili transkripsiyani kuchaytiradi. [1, 2]",
+    "RNK splaysingga uchrab, turli mRNK ni beradi: gag-pol uchun to'liq uzunlikdagi, env va regulyator oqsillar uchun qirqilgan. Rev oqsili to'liq RNK ni yadrodan chiqaradi. Bu mexanizm virus axborot oqimini boshqaradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Translyatsiya va ishlov",
+   "content": [
+    "Gag va gag-pol poliproteinlari sitoplazmada, env oqsili endoplazmatik to'rda sintezlanadi. Gag-pol sintezi ribosomal siljish bilan bo'ladi. Env glikozillanadi va furin proteazasi bilan gp120 va gp41 ga bo'linadi. [1, 2]",
+    "Virus proteazasi gag va gag-pol poliproteinlarini kapsid, matriks, nukleokapsid va fermentlarga qirqadi. Bu virionning yetilishi va yuqumliligini ta'minlaydi. Proteaza ingibitorlari shu bosqichni to'xtatadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Yig'ilish va chiqish",
+   "content": [
+    "Gag oqsili hujayra membranasi ostida genom RNK ning ikki nusxasini, fermentlarni va tRNK ni yig'adi. Env oqsili membranaga o'tadi. Virion hujayradan kurtaklanib chiqadi. Chiqish hujayra ESCRT mexanizmidan foydalanadi. [1, 2]",
+    "Yangi virion dastlab yetilmagan, proteaza ta'sirida yetiladi va yuqumli bo'ladi. Virion ikki RNK nusxasi bilan, ya'ni diploid genom, chiqadi, bu rekombinatsiyaga imkon beradi. Ko'payish hujayrani darhol o'ldirmasligi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Retrovirus turlari",
+   "content": [
+    "Retroviruslar oilasi alfa-, beta-, gamma-, delta-, epsilonretrovirus, lentivirus va spumavirus avlodlariga bo'linadi. Odam uchun muhim: OIV (lentivirus), HTLV-1 (deltaretrovirus). Hayvonlarda o'smalar va immun tanqisligi chaqiruvchi viruslar ma'lum. [1, 3]",
+    "Ba'zi retroviruslar o'sma chaqiradi: onkogen yoki integratsiya orqali. OIV CD4 T-limfotsitlarni o'ldiradi. Axborot oqimining yo'li barcha retroviruslarda bir xil, lekin ta'siri farq qiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Endogen retroviruslar",
+   "content": [
+    "Odam genomining taxminan 8 foizi endogen retrovirus ketma-ketliklaridan iborat. Ular qadimgi infeksiyalar natijasida avloddan avlodga o'tgan. Ko'pi nofaol, ba'zilari hujayra vazifasida, masalan platsentada sintitin oqsili. [2, 8]",
+    "Bu axborot oqimining evolyutsion ahamiyatini ko'rsatadi: retroviruslar xo'jayin genomini o'zgartirib, evolyutsiyaga ta'sir qilgan. Endogen retroviruslar faollashishi ayrim kasalliklar bilan bog'liq deb taxmin qilinadi, lekin isbotlari cheklangan. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Dori nishonlari",
+   "content": [
+    "Retrovirus axborot oqimining har bir bosqichi dori nishoni: kirish (maravirok, enfuvirtid), teskari transkripsiya (zidovudin, tenofovir, efavirenz), integratsiya (dolutegravir), proteaza (darunavir, lopinavir). Kombinatsiyalangan davolash virus yuklamasini bostiradi. [5, 9]",
+    "Teskari transkriptaza inson hujayrasida yo'q, shu sababli ingibitorlar tanlab ta'sir qiladi. Kombinatsiya mutatsiya natijasida chidamlilik rivojlanishini kamaytiradi. Davolash umrbod davom etadi va monitoring talab qiladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Laborator ahamiyati",
+   "content": [
+    "Teskari transkriptaza polimeraza zanjir reaksiyasida RNK ni DNK ga aylantirish uchun ishlatiladi: RT-PZR. Bu usul RNK viruslarini aniqlashning asosi. Retrovirus vektorlari gen terapiyasida qo'llanadi. [10, 11]",
+    "Provirus DNKni aniqlash latent infeksiyani topishga imkon beradi. Virus yuklamasi RNK ni aniqlash bilan, davolash samarasi baholanadi. Chidamlilik genotip tekshiruvi bilan topiladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Retroviruslarda genetik axborot RNK dan teskari transkriptaza yordamida DNK ga ko'chiriladi, integraza bilan hujayra xromosomasiga qo'shilib provirus hosil qiladi, so'ngra hujayra polimerazasi bilan RNK ga transkripsiya qilinib, oqsilga translyatsiya qilinadi. Bu yo'l mutatsiya va rekombinatsiya manbai hamda dori nishonlari. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021."
+ ]
+}

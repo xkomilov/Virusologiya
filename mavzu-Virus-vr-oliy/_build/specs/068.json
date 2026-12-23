@@ -1,0 +1,108 @@
+{
+ "number": 68,
+ "title": "68. SARS-CoV-2 virusining tuzilishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "SARS-CoV-2 Coronaviridae oilasi, Betacoronavirus avlodi, Sarbecovirus kenja avlodiga mansub qobiqli virus bo'lib, COVID-19 kasalligini chaqiradi. Virus musbat qutbli bir zanjirli RNK saqlaydi va koronaviruslar ichida eng katta genomlardan biriga ega. Uning tuzilishi tashxis, vaksina va dori yaratishda asos. [1, 2]",
+    "Ushbu mavzuda virion shakli, genom, to'rtta strukturaviy oqsil, spayk oqsili, retseptor bog'lanishi, strukturaviy bo'lmagan oqsillar, variantlar va tuzilishning tashxis hamda davolashdagi ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virion shakli",
+   "content": [
+    "SARS-CoV-2 virioni sharsimon yoki ellipssimon, diametri taxminan 80–120 nm. Elektron mikroskopda atrofida tikanli o'simtalar toj shaklini hosil qiladi, shu sababli korona nomi berilgan. Lipid qobiq hujayra membranasidan olinadi. [1, 2]",
+    "Qobiq ichida spiral nukleokapsid joylashgan, u RNK va nukleokapsid oqsilidan iborat. Virus lipid qobig'i tufayli efirga, sovun va spirtga sezgir, shu sababli qo'l yuvish va spirtli antiseptiklar samarali. Tashqi muhitda sirtlarda kunlab saqlanishi mumkin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Genom",
+   "content": [
+    "Genom taxminan 30 ming nukleotidli, 5' uchida qalpoqcha, 3' uchida poli-A ketma-ketligi bor musbat bir zanjirli RNK. Uning ikki uchdan bir qismi, ORF1a va ORF1b, replikaza oqsillarini kodlaydi, qolgan qismi strukturaviy va yordamchi oqsillarni. [1, 2]",
+    "Genom boshqa RNK viruslarga qaraganda katta, ammo koronaviruslar nsp14 oqsilidagi tuzatish faolligi tufayli xatolarni kamaytiradi. Shu sababli mutatsiya tezligi gripp virusiga qaraganda past, lekin katta tarqalish tezligi variantlarning paydo bo'lishiga olib keladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Strukturaviy oqsillar",
+   "content": [
+    "Virusning to'rtta asosiy strukturaviy oqsili: spayk (S), qobiq (E), membrana (M) va nukleokapsid (N). S oqsili tikan hosil qilib retseptorga bog'lanadi, M oqsili qobiq shaklini belgilaydi, E oqsili yig'ilishda ishtirok etadi, N oqsili RNK ni o'raydi. [1, 2]",
+    "Bu oqsillar tashxis va vaksina uchun nishon. Nukleokapsid oqsili antigen testlarida, spayk oqsili esa neytrallovchi antitelolar va vaksinalarda ishlatiladi. Membrana va qobiq oqsillari kamroq immunogen. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Spayk oqsili",
+   "content": [
+    "Spayk oqsili uchta zanjirdan iborat trimer bo'lib, S1 va S2 subbirliklarga bo'linadi. S1 retseptor bog'lanish domeni, ya'ni RBD ni saqlaydi va hujayra retseptoriga birikadi. S2 membranalarni birlashtirish vazifasini bajaradi. [1, 2]",
+    "Spayk oqsili sirtida glikanlar ko'p, ular immun tizimdan qisman yashiradi. Furin joyida spayk oldindan qirqilishi infeksiyani yengillashtiradi. Oqsil konformatsiyasi bog'lanish paytida o'zgarib, fuziyani boshlaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Retseptor va kirish",
+   "content": [
+    "Spayk oqsili RBD domeni hujayra yuzasidagi angiotenzinga aylantiruvchi ferment 2, ya'ni ACE2, retseptoriga bog'lanadi. ACE2 nafas yo'llari, ichak, yurak va boshqa to'qimalar hujayralarida bor. Virus TMPRSS2 proteazasi yordamida hujayra yuzasida yoki endosomada faollashadi. [1, 6]",
+    "SARS-CoV-2 ACE2 ga SARS-CoV dan kuchliroq bog'lanadi, bu yuqumlilikni oshiradi. Kirish usuli hujayra turiga bog'liq. Retseptor tanlash virus tropizmini belgilaydi va monoklonal antitelolar uchun nishon. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Strukturaviy bo'lmagan oqsillar",
+   "content": [
+    "ORF1a/ORF1b poliproteinlari proteazalar, ya'ni PLpro va 3CLpro (Mpro) bilan 16 ta strukturaviy bo'lmagan oqsilga bo'linadi. Ular RNK-bog'liq RNK polimeraza (nsp12), helikaza, ekzonukleaza va boshqa fermentlarni o'z ichiga oladi va replikatsiya-transkripsiya kompleksini hosil qiladi. [1, 2]",
+    "Bu fermentlar dori nishoni: remdesivir va molnupiravir polimerazani, nirmatrelvir 3CLpro ni to'sadi. Yordamchi oqsillar interferon javobini bostiradi va virus patogenezida ishtirok etadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Yordamchi oqsillar",
+   "content": [
+    "Genomning strukturaviy genlari orasida yordamchi oqsillar, ORF3a, ORF6, ORF7a, ORF8, ORF9b va boshqalar, joylashgan. Ular virus ko'payishi uchun muhim emas, lekin interferon va immun javobni modulyatsiya qiladi. Ularning ayrimlari apoptoz va yallig'lanishni boshqaradi. [1, 8]",
+    "Yordamchi oqsil genlaridagi o'zgarishlar variantlarning kasallik og'irligi va yuqumlilik darajasiga ta'sir qilishi mumkin. Bu oqsillarning aniq vazifalari hali to'liq o'rganilmagan. Ularni tadqiq qilish yangi nishonlarni topishga imkon beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Nukleokapsid oqsili va RNK o'rash",
+   "content": [
+    "Nukleokapsid oqsili RNK ni o'rab, uni ribonukleoprotein tuzilmasiga o'raydi va yig'ilishni boshqaradi. Bu oqsil virus infeksiyasi paytida eng ko'p ifodalanuvchi oqsil, shuning uchun u tashxis testlarida, antigenni aniqlashda, asosiy nishon. [1, 9]",
+    "Nukleokapsid oqsili immun javobni modulyatsiya qiladi va antitelolar infeksiyadan keyin tez paydo bo'ladi. Vaksinalar, asosan spayk oqsiliga qaratilgani uchun, nukleokapsidga antitelo hosil qilmaydi, bu serologiyada emlanganlar va kasallanganlarni ajratishga imkon beradi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Variantlar",
+   "content": [
+    "Genom o'zgarishlari natijasida variantlar paydo bo'lgan: alfa, beta, delta, omikron va boshqalar. Ular spayk oqsilidagi, ayniqsa RBD dagi mutatsiyalar bilan farqlanadi. Mutatsiyalar yuqumlilik, antitelodan qochish va kasallik og'irligiga ta'sir qiladi. [1, 10]",
+    "Variantlar sekvenirlash bilan aniqlanadi va tasniflanadi. Vaksina tarkibi va monoklonal antitelolar yangi variantlarga moslashtiriladi. Genom kuzatuvi epidemik vaziyatni baholashning asosiy qismi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Tuzilishning tashxisdagi ahamiyati",
+   "content": [
+    "Polimeraza zanjir reaksiyasi nishonlari, ya'ni N, E, RdRp va ORF1ab genlari, virusni aniqlaydi. Bir nechta nishon ishlatish mutatsiya tufayli noto'g'ri manfiy natija xavfini kamaytiradi. Spayk genidagi o'zgarishlar ba'zi testlarda variantni taxmin qilishga imkon beradi. [1, 9]",
+    "Antigen testlari nukleokapsid oqsilini aniqlaydi, serologik testlar spayk va nukleokapsid antitelolarini. Tuzilishni bilish test sezgirligini oshirish va variantlarga moslashishni ta'minlaydi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Tuzilishning davolash va vaksinadagi ahamiyati",
+   "content": [
+    "Spayk oqsili vaksinalarning asosiy antigeni: mRNK, vektorli va subbirlik vaksinalar shu oqsilga qarshi neytrallovchi antitelo hosil qiladi. Monoklonal antitelolar RBD ga bog'lanadi. Yangi variantlarda antitelolar samarasi pasayishi mumkin. [1, 5]",
+    "Mpro va polimeraza ingibitorlari virus fermentlarini to'sadi. Bu fermentlar saqlangan bo'lgani uchun dorilar variantlarga qarshi samarali bo'lib qoladi. Kombinatsiyalangan davolash chidamlilikni kamaytirishi mumkin. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "SARS-CoV-2 virusi qobiqli, 30 ming nukleotidli musbat RNKli virus bo'lib, spayk, qobiq, membrana va nukleokapsid oqsillaridan iborat. Spayk oqsili ACE2 ga bog'lanib kirishni belgilaydi, strukturaviy bo'lmagan fermentlar esa replikatsiya va dori nishonlari. Tuzilishni bilish tashxis, vaksina va davolash uchun asos. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021."
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "number": 72,
+ "title": "72. Virusning hujayra yuzasida adsorbsiyasi. Reseptorlar va antireseptorlar haqida tushuncha.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Adsorbsiya virus ko'payishining birinchi bosqichi bo'lib, virion yuzasidagi tuzilmalar hujayra yuzasidagi o'ziga xos molekulalarga bog'lanadi. Hujayra tomonidagi molekulalar retseptorlar, virus tomonidagi esa antiretseptorlar deyiladi. Bu bog'lanish virusning hujayrani tanlab zararlashini ta'minlaydi. [1, 2]",
+    "Ushbu mavzuda adsorbsiya fazalari, retseptor tushunchasi, antiretseptor, ularning tabiati, o'ziga xoslik, misollar, ikkinchi retseptorlar, tropizm, antitelo bilan to'sish va amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Adsorbsiya fazalari",
+   "content": [
+    "Adsorbsiya ikki bosqichli: birinchi bosqich nospetsifik, qaytar, elektrostatik kuchlar bilan virion hujayra yuzasiga yaqinlashadi. Bu bosqich tuz konsentratsiyasi, pH va haroratga bog'liq. Ikkinchi bosqich o'ziga xos, qaytmas, antiretseptor retseptor bilan bog'lanadi. [1, 2]",
+    "Bog'lanish virusning hujayra yuzasida bo'lgan joyiga qarab turli bo'ladi. Ko'pincha virus hujayra yuzasida harakat qilib, qulay retseptorga yetadi. Bog'lanish soniya va daqiqalarda yuz beradi. Ikkinchi bosqich tugagach, hujayraga kirish boshlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Retseptor tushunchasi",
+   "content": [
+    "Retseptor deb virusning hujayra yuzasida bog'lanishini ta'minlovchi hujayra molekulasiga aytiladi. Odatda bu oqsillar, glikoproteinlar, uglevodlar yoki lipidlar bo'lib, hujayrada o'z vazifasi bor. Virus ularni «ishlatadi», ya'ni ularning asl vazifasi virus uchun emas. [1, 2]",
+    "Retseptor mavjudligi hujayra turi va to'qimani zararlanishga sezgir qiladi. Retseptori bo'lmagan hujayra virus bilan bog'lanmaydi va zararlanmaydi. Retseptor miqdori hujayra yuzasida o'nlab minggacha bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antiretseptor",
+   "content": [
+    "Antiretseptor virion yuzasidagi tuzilma bo'lib, retseptorga o'ziga xos bog'lanadi. Qobiqsiz viruslarda bu kapsid oqsili yoki chuqurcha, tola, qobiqli viruslarda tikan shaklidagi glikoprotein. Antiretseptor virusning xo'jayin doirasi va tropizmini belgilaydi. [1, 2]",
+    "Masalan, gripp virusining gemagglyutinini, OIV ning gp120 si, koronavirus spayk oqsili, adenovirus tolasi antiretseptor vazifasini bajaradi. Antiretseptor antigenlik xossasiga ega, shuning uchun neytrallovchi antitelolar uni bog'lab, adsorbsiyani to'sadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Retseptorlarning tabiati",
+   "content": [
+    "Retseptorlar tabiatiga ko'ra uch guruhga bo'linadi: oqsil retseptorlar (poliovirus uchun CD155, OIV uchun CD4, SARS-CoV-2 uchun ACE2), uglevod retseptorlar (gripp uchun sialik kislota), lipid va glikolipid retseptorlar (ayrim viruslar uchun gangliozidlar). [1, 3]",
+    "Glikozaminoglikanlar, ya'ni geparan sulfat, ko'p viruslar uchun birinchi nospetsifik bog'lanish joyi. Ular virusni hujayra yuzasida to'plab, asosiy retseptorga yetkazadi. Retseptor tanlovi virus evolyutsiyasida muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'ziga xoslik",
+   "content": [
+    "Antiretseptor va retseptor bir-biriga kalit va qulf kabi mos keladi. Bu moslikdagi o'zgarish virusning xo'jayin doirasini o'zgartiradi: masalan, gemagglyutinindagi bitta aminokislota qush virusi odam retseptoriga bog'lanishini yaxshilaydi. [4, 5]",
+    "Retseptorning turlar orasidagi farqi virusning turlararo to'sig'ini belgilaydi. Shu sababli sichqon odam poliovirusiga chidamli, lekin odam retseptorini ifodalovchi transgen sichqon sezgir bo'ladi. Bu modelda virus patogenezi o'rganiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'p retseptorli viruslar",
+   "content": [
+    "Ko'p viruslarga ikkita yoki undan ortiq molekula kerak: asosiy retseptor va yordamchi koretseptor. OIV CD4 retseptoriga bog'lanadi, so'ng CCR5 yoki CXCR4 koretseptorga. Bu ikki bosqichli bog'lanish gp120 konformatsiyasini o'zgartiradi va gp41 faollashadi. [1, 6]",
+    "Koretseptor tanlovi virus tropizmini, ya'ni makrofag-tropik yoki T-hujayra-tropik bo'lishini belgilaydi. CCR5 geni delta 32 mutatsiyasi OIV ga qarshi tabiiy turg'unlik beradi. Koretseptor bloklovchilar dori sifatida qo'llanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Qobiqsiz viruslar misollari",
+   "content": [
+    "Poliovirus CD155 ga, rinoviruslarning katta guruhi ICAM-1 ga, Koksaki B viruslari va adenovirus CAR ga bog'lanadi. Bu bog'lanish kapsid yuzasidagi chuqurchada bo'lib, antitelo yetib bormaydi. Bu virus uchun antitelodan himoya. [1, 7]",
+    "Rotavirus sialik kislota va integrinlarga, reovirus sialik kislota va birikish molekulalariga bog'lanadi. Parvovirus B19 P antigeniga bog'lanadi. Har bir virusning retseptor tanlovi uning kasallik chaqirish xususiyatini tushuntiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qobiqli viruslar misollari",
+   "content": [
+    "Gripp virusi sialik kislotaga, qizamiq virusi CD150 va nektin-4 ga, quturish virusi atsetilxolin retseptori va NCAM ga, gepatit B virusi NTCP ga, SARS-CoV-2 ACE2 ga bog'lanadi. Gerpes viruslari geparan sulfat va nektinlarga. [1, 8]",
+    "Qobiqli viruslarda bog'lanish oqsili va fuziya oqsili bir molekulada yoki alohida bo'lishi mumkin. Bog'lanish fuziya oqsili konformatsiyasini o'zgartirib, kirishni boshlaydi. Shu sababli antiretseptorni to'sish ikki bosqichli kirishni to'xtatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tropizm",
+   "content": [
+    "Retseptor virusning qaysi hujayralar va to'qimalarni zararlashini belgilaydi. Retseptor taqsimoti to'qimada notekis, shu sababli virus ma'lum a'zolarni tanlaydi: poliovirus nerv hujayralarini, gepatit B jigarni, OIV CD4 limfotsitlarni. [1, 2]",
+    "Ammo retseptor mavjudligi zararlanish uchun yetarli emas, hujayra ichki sharoiti ham ta'sir qiladi: proteazalar, ko'payish omillari, interferon javobi. Shuning uchun tropizm ko'p omilli. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Adsorbsiyani to'sish",
+   "content": [
+    "Neytrallovchi antitelolar antiretseptorni bog'lab, adsorbsiyani to'sadi. Bu virusga qarshi immunitetning asosiy mexanizmi. Antitelo kapsid yuzasi yoki glikoprotein epitoplariga yo'naladi. Ko'p virusda retseptor bog'lanish joyi chuqurchada yashiringan. [2, 10]",
+    "Dorilar ham shu bosqichni to'sadi: koretseptor bloklovchisi maravirok, monoklonal antitelolar va yuza oqsil ingibitorlari. Ularni qo'llash virus kirishini boshidan to'xtatadi va kasallik rivojlanishining oldini oladi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator o'rganish",
+   "content": [
+    "Adsorbsiya tajribada radioaktiv yoki floresent belgilangan virus bilan, sovuqda inkubatsiya qilib, bog'langan virus miqdorini o'lchash orqali o'rganiladi. Retseptor bo'lmagan hujayralar nazorat bo'ladi. Retseptor oqsilini ifodalovchi hujayra kulturalari qo'llanadi. [2, 11]",
+    "Retseptorni aniqlash uchun CRISPR bilan genlarni o'chirish, antitelo bilan bloklash va rekombinant oqsillar bilan bog'lanish tajribalari o'tkaziladi. Natijalar tropizmni tushuntiradi va yangi dori nishonlarini topadi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Adsorbsiya mexanizmini bilish vaksina antigenini tanlash, neytrallovchi antitelo yaratish va virus kirishini to'suvchi dorilar ishlab chiqishda qo'llanadi. Bu bosqich infeksiyani boshida to'xtatish imkonini beradi. [6, 10]",
+    "Yangi zoonoz virusning odam retseptoriga bog'lanishini aniqlash pandemiya xavfini baholashga yordam beradi. Retseptor tanlovidagi mutatsiyalar kuzatuvga olinadi. Bu bilim epidemiologik tayyorgarlikda muhim. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus adsorbsiyasi antiretseptorning hujayra retseptoriga bog'lanishidan iborat, bu ikki bosqichli, o'ziga xos jarayon. Retseptor va antiretseptor tabiati, soni va moslik darajasi virus tropizmini, xo'jayin doirasini va kasallik tarqalishini belgilaydi, shuningdek antitelo va dorilar uchun asosiy nishon bo'ladi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018."
+ ]
+}

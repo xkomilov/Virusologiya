@@ -1,0 +1,103 @@
+{
+ "number": 21,
+ "title": "21. Gen injeneriyasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gen injeneriyasi organizmning irsiy materialini maqsadli o'zgartirish, ya'ni genlarni ajratish, kesish, tutashtirish va boshqa hujayraga kiritish usullari majmuasidir. Bu yo'nalish molekulyar biologiya yutuqlariga tayanadi va virusologiyada viruslarning tuzilishi, ko'payishi hamda kasallik chaqirish mexanizmlarini o'rganish, vaksina va davolash vositalarini yaratishda keng qo'llanadi. [1, 2]",
+    "Ushbu mavzuda gen injeneriyasining asosiy fermentlari, vektorlar, rekombinant molekula hosil qilish bosqichlari, klonlash va ifodalash tizimlari, virusologiyadagi qo'llanilishi, genomni tahrirlash texnologiyalari hamda xavfsizlik va axloqiy jihatlari ketma-ket ko'rib chiqiladi. Har bir bosqichning laboratoriya tekshiruvi bilan aloqasi alohida ko'rsatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Asosiy fermentlar",
+   "content": [
+    "Restriktazalar DNKni aniq nukleotid ketma-ketligida kesadigan fermentlardir. Ko'pchiligi qisqa palindrom joyni taniydi va uchlari yopishqoq yoki to'g'ri bo'ladigan bo'laklar hosil qiladi. Bunday uchlar boshqa DNK bo'lagi bilan oson birikadi, shuning uchun restriktazalar gen muhandisligining asosiy vositasi hisoblanadi. [1, 4]",
+    "DNK ligaza kesilgan bo'laklarni fosfodiefir bog'i orqali tutashtiradi, polimerazalar esa DNKni sintezlaydi yoki tugallaydi. Teskari transkriptaza RNK asosida komplementar DNK hosil qiladi. Bu fermentlar birgalikda genni ajratib olish, o'zgartirish va yangi molekula ichiga joylashtirish imkonini beradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Vektorlar",
+   "content": [
+    "Vektor deb begona genni hujayraga yetkazib, unda saqlash va ko'paytirishni ta'minlaydigan molekulaga aytiladi. Eng oddiy vektor plazmida bo'lib, bakteriyada mustaqil replikatsiyalanadigan halqasimon DNKdir. Unda replikatsiya boshlanish joyi, tanlov belgisi, ko'pincha antibiotikka chidamlilik geni va klonlash uchun mos qirqish joylari bo'ladi. [1, 6]",
+    "Katta DNK bo'laklari uchun bakteriofag, kosmida yoki sun'iy xromosomalar, eukariot hujayralar uchun esa virus vektorlari qo'llanadi. Ular o'zgartirilgan adenovirus, adenoassotsiatsiyalangan virus yoki lentivirus asosida qurilgan bo'ladi. Tanlov genning hajmi va maqsadli hujayraga bog'liq. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Rekombinant molekula hosil qilish",
+   "content": [
+    "Jarayon kerakli gen manbasini tanlashdan boshlanadi. Gen genomdan ajratiladi, RNKdan teskari transkripsiya bilan olinadi yoki sun'iy sintezlanadi. Keyin gen va vektor bir xil restriktaza bilan kesiladi, ligaza ularni birlashtirib rekombinant molekula hosil qiladi. [1, 3]",
+    "Molekula hujayraga transformatsiya, transfeksiya, elektroporatsiya yoki virus yordamida kiritiladi. Hujayralarning faqat bir qismi rekombinant DNKni qabul qiladi, shuning uchun tanlov muhitida kerakli hujayralar ajratiladi va klonlanadi. Natijada bir xil molekulalar saqlovchi hujayra koloniyasi paydo bo'ladi. [1]"
+   ]
+  },
+  {
+   "heading": "Klonlash va tanlov",
+   "content": [
+    "Gen klonlash deb bitta rekombinant hujayradan nasl olish va shu orqali genni ko'paytirishga aytiladi. Klonlarni tanlash uchun antibiotik, rang belgisi yoki polimeraza zanjir reaksiyasi qo'llanadi. Aniqlangan klonlarning ketma-ketligi sekvenirlash yordamida tekshirilib, xato mutatsiyalari yo'qligi tasdiqlanadi. [1, 7]",
+    "Bu bosqich virusologiyada ham zarur: virusning genomi yoki bir qismi klonlanib, uni o'rganish yoki diagnostik zond sifatida ishlatish mumkin. Klonlangan gen asosida virus oqsili yoki butun virus zarrachasi sintezlanadi va xavfli virus bilan ishlamasdan tadqiqot o'tkazishga imkon beradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Ifodalash tizimlari",
+   "content": [
+    "Klonlangan genning oqsil mahsulotini olish uchun u ifodalash vektoriga joylanadi. Bunday vektorda gen faol promotor ostida turadi. Bakteriyalar oqsilni tez va arzon ishlab chiqaradi, lekin murakkab oqsillarni to'g'ri o'zgartira olmaydi. [1, 8]",
+    "Achitqi, hasharot va sut emizuvchi hujayralari glikozillanishni amalga oshirib, virus oqsillarini tabiiyga yaqin holda hosil qiladi. Gepatit B vaksinasi uchun yuza antigen achitqida, papilloma virusiga qarshi vaksinada virussimon zarrachalar hasharot yoki achitqi hujayrasida olinadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Virusologiyada qo'llanishi",
+   "content": [
+    "Gen injeneriyasi teskari genetika usulini yaratdi: virus genomining DNK nusxasi hujayraga kiritilib, undan yuqumli virus hosil qilinadi. Kerakli mutatsiya kiritilib, uning virulentlik va antigenlikka ta'siri o'rganiladi. Gripp va koronavirus tadqiqotlarida bu usul keng ishlatiladi. [1, 4]",
+    "Rekombinant oqsillar diagnostik test-tizimlarida antigen sifatida ishlatiladi. Bu antitelolarni aniqlashning sezgirligi va o'ziga xosligini oshiradi, hamda xavfli virusni ko'paytirishga ehtiyojni yo'qotadi. Polimeraza zanjir reaksiyasi uchun praymerlar va zondlar ham gen ketma-ketligi asosida yaratiladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Vaksina va davolash vositalari",
+   "content": [
+    "Rekombinant subbirlik vaksinalar, virussimon zarrachalar, DNK va RNK vaksinalari hamda vektorli vaksinalar gen injeneriyasi mahsulotidir. Ular kasallik chaqirmaydi, antigen tarkibi aniq bo'ladi va yangi variantga tez moslashtiriladi. [6, 8]",
+    "Monoklonal antitelolar, rekombinant interferonlar va sitokinlar ham gen muhandisligi bilan olinadi. Gen terapiyasi preparatlari, jumladan adenoassotsiatsiyalangan virus va lentivirus vektorlari, nasliy kasalliklarni davolashda klinik qo'llanishga kirib kelgan. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Genomni tahrirlash",
+   "content": [
+    "CRISPR-Cas tizimi genomning kerakli joyida aniq uzilish hosil qilib, genni o'chirish yoki o'zgartirishga imkon beradi. Boshqa tahrirlash vositalari, masalan sink-barmoq nukleazalar va TALEN fermentlari ham mavjud, lekin CRISPR soddaligi va arzonligi bilan ajralib turadi. [3, 9]",
+    "Virusologiyada CRISPR hujayra genlarini o'chirib, virus ko'payishi uchun zarur omillarni aniqlashda ishlatiladi. Tashxisda esa nuklein kislotani aniqlovchi sezgir sinovlar yaratishga qo'llanadi. Terapevtik maqsadda uning xavfsizligi va maqsaddan tashqari ta'siri sinchiklab tekshiriladi. [3, 10]"
+   ]
+  },
+  {
+   "heading": "Xavfsizlik va axloq",
+   "content": [
+    "Rekombinant organizmlar bilan ishlash biologik xavfsizlik darajasiga mos sharoitni talab qiladi. Ish xavfi gen manbasi, vektor, uzatiladigan gen va xo'jayin xususiyatiga qarab baholanadi. Atrof-muhitga chiqib ketishning oldini olish uchun yopiq tizim va chiqindilarni zararsizlantirish qo'llanadi. [1, 6]",
+    "Axloqiy jihatdan eng katta masala jinsiy hujayralar va embrion genomini o'zgartirishdir. Ko'pchilik mamlakatlarda bu cheklangan yoki taqiqlangan. Somatik gen terapiyasida esa bemorning ongli roziligi, xavf va foydani baholash hamda uzoq muddatli kuzatuv talab qilinadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Rekombinant mahsulotlarda genning to'g'ri ketma-ketligi sekvenirlash bilan, plazmida barqarorligi restriksion tahlil bilan, oqsil miqdori va faolligi immunoferment tahlili yoki hujayra sinovlari bilan tekshiriladi. Replikatsiyaga qodir virus yo'qligi vektor seriyasi uchun alohida sinovda tasdiqlanadi. [6, 7]",
+    "Laboratoriya jarayoni yozma tartiblar, nazorat namunalari va kuzatuvchanlik bilan boshqariladi. Kontaminatsiya xavfi yuqori bo'lgani sababli ish zonalari ajratiladi, reagentlar nazorat qilinadi. Natijalar tashqi sifat baholash bilan solishtiriladi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gen injeneriyasi fermentlar, vektorlar va ifodalash tizimlari yordamida irsiy materialni boshqarish imkonini beradi. Virusologiyada u teskari genetika, diagnostika, vaksina va gen terapiyasi uchun asos bo'ladi. Uning xavfsiz qo'llanishi biologik xavfsizlik, sifat nazorati va axloqiy me'yorlarga rioya qilishga bog'liq. [1, 3, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Naldini L. Gene therapy returns to centre stage. Nature, 526(7573): 351-360. DOI: 10.1038/nature15818, 2015.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "U.S. Food and Drug Administration. FDA approves first gene therapies to treat patients with sickle cell disease. https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease, 2023.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015."
+ ]
+}

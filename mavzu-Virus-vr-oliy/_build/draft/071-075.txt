@@ -1,0 +1,220 @@
+@71 Mo'tadil faglarning bakteriya hujayrasi bilan o'zaro ta'siri.
+## Kirish
+Mo'tadil bakteriofaglar bakteriya hujayrasini zararlaganda ikki yo'ldan borishi mumkin: litik tsikl, bunda hujayra parchalanadi, yoki lizogen tsikl, bunda fag genomi xromosomaga qo'shilib, hujayra bilan birga ko'payadi. Tanlov fag va hujayra holatiga bog'liq va genetik boshqaruv bilan amalga oshadi. {M, SAL}
+Ushbu mavzuda adsorbsiya, DNK kiritish, litik va lizogen tsikl, repressor, integratsiya, induksiya, immunitet, tibbiy ahamiyat va laboratoriya modeli sifatidagi o'rni ketma-ket ko'rib chiqiladi. Lambda fag asosiy namuna sifatida ko'riladi. {Z, SAL}
+## Adsorbsiya
+Mo'tadil fag bakteriya yuzasidagi o'ziga xos retseptorga dum tolalari bilan bog'lanadi. Retseptor bakteriya tashqi membranasi oqsili yoki lipopolisaxarid, masalan lambda uchun maltoza tashuvchi oqsil. Retseptor bo'lmasa, bakteriya faga chidamli. {Z, SAL}
+Bog'lanish qaytar bo'lib boshlanib, keyin qaytmas bo'ladi. Shundan keyin dum qisqaradi va DNK hujayra ichiga kiritiladi. Kapsid hujayra tashqarisida qoladi. Adsorbsiyaning o'ziga xosligi fagning xo'jayin doirasini belgilaydi. {SAL, Z}
+## DNK kiritish va halqalanish
+Fag DNKsi hujayraga chiziqli holda kiradi va uchlaridagi yopishqoq qismlar tufayli halqaga aylanadi. Halqalangan DNK transkripsiyaga tayyor bo'ladi. Shundan keyin hujayrada ikki ehtimol yuzaga keladi: litik yoki lizogen yo'l. {Z, SAL}
+Yo'l tanlovi hujayra ichidagi regulyator oqsillar nisbatiga bog'liq: C2 oqsili lizogenlikni, Cro oqsili litik yo'lni qo'llab-quvvatlaydi. Hujayra ozuqa holati, infeksiya ko'pligi va harorat ham ta'sir qiladi. {SAL, Z}
+## Litik tsikl
+Litik tsiklda fag genlari ketma-ket faollashadi: erta genlar replikatsiya va transkripsiya omillarini, kech genlar kapsid, dum va lizis oqsillarini kodlaydi. Bakteriya xromosomasi buziladi, yangi faglar yig'iladi. {Z, SAL}
+Endolizin va holin oqsillari hujayra devorini parchalab, yetilgan faglarni chiqaradi. Bir hujayradan o'nlab, ba'zan yuzlab yangi fag chiqadi. Ko'pchilik infeksiyalarda ushbu yo'l ustun bo'ladi, ayniqsa hujayra yaxshi oziqlanganda. {SAL, Z}
+## Lizogen tsikl
+Lizogen tsiklda C2 repressori litik genlar transkripsiyasini bostiradi. Integraza fermenti fag DNKsini bakteriya xromosomasining maxsus joyiga qo'shadi va profag hosil bo'ladi. Profag bakteriya bilan birga ko'payadi. {SAL, Z}
+Profag tarkibidagi ayrim genlar faol bo'lib qoladi: repressor va ba'zan bakteriya xususiyatini o'zgartiruvchi genlar. Lizogen bakteriya fag infeksiyasiga immun bo'ladi, chunki repressor boshqa kirgan fag genlarini ham bostiradi. {SAL, M}
+## Repressor va boshqaruv
+Lambda repressori operator joylarga bog'lanib, litik genlarni o'chiradi va o'zining sintezini ham boshqaradi. Repressor miqdori barqaror bo'lgani uchun lizogeniya yuqori darajada saqlanadi. Bu tizim genetik «kalit» modeli. {Z, SAL}
+Cro oqsili repressor sintezini to'xtatadi va litik tsiklga o'tishni ta'minlaydi. Ikki oqsilning raqobati yo'l tanlovini belgilaydi. Bu mexanizm gen ifodasini boshqarishning klassik namunasi bo'lib, molekulyar biologiyada keng o'rganilgan. {Z, SAL}
+## Integratsiya va ajralish
+Integratsiya fag va bakteriya xromosomasi o'rtasidagi maxsus rekombinatsiya joylari orqali, integraza va hujayra omillari yordamida amalga oshadi. Ajralish, ya'ni eksizi, teskari jarayon bo'lib, integraza va eksizionaza ishtirokida boradi. {Z, SAL}
+Noto'g'ri ajralish natijasida fag o'z genomiga qo'shni bakteriya genlarini olishi mumkin, bu maxsus transduksiyaga olib keladi. Bunday fag boshqa bakteriyaga bakteriya genini o'tkazadi. Bu gorizontal gen o'tkazish yo'li. {SAL, Z}
+## Induksiya
+Lizogen tsikldan litik tsiklga o'tish induksiya deb ataladi. Ultrabinafsha nuri, kimyoviy moddalar, DNK shikastlanishi va ayrim antibiotiklar bakteriya SOS javobini yoqadi, bu repressor parchalanishiga olib keladi. Litik genlar ifodalanadi, fag ko'payib, hujayrani yo'q qiladi. {SAL, Z}
+Spontan induksiya kam, lekin populyatsiyada doimo kuzatiladi. Induksiya qilingan fag boshqa bakteriyalarni zararlab, genlarini yetkazishi mumkin. Shu tariqa profag atrof-muhitda tarqaladi. {SAL, SAN}
+## Immunitet
+Lizogen hujayra bir xil yoki yaqin fag bilan qayta zararlanishga chidamli. Repressor yangi kirgan fag genlarini ham bostirishi tufayli ular litik rivojlana olmaydi. Bu fag immuniteti deb ataladi va bakteriya populyatsiyasini boshqa fag hujumidan himoya qiladi. {SAL, Z}
+Bundan tashqari, bakteriyalar CRISPR-Cas va restriktsiya-modifikatsiya tizimlari bilan faglardan himoyalanadi. Bu tizimlar fag DNKsini kesadi. Fag ham himoyadan qochish usullarini rivojlantiradi. Bu raqobat evolyutsiya harakatlantiruvchisi. {SAL, DUN}
+## Lizogen konversiya
+Profag genlari bakteriya fenotipini o'zgartirishi mumkin: toksin hosil qilish, yuza antigenlar o'zgarishi, adgeziya omillari. Bu xususiyat difteriya toksini, kolera toksini, botulizm va skarlatina eritrogen toksinida namoyon bo'ladi. {M, SAL}
+Lizogen konversiya bakteriya virulentligini oshirib, patogen shtammlarning paydo bo'lishiga olib keladi. Shu sababli bakterial kasalliklarning epidemiologik tahlilida faglar ham hisobga olinadi. {SAL, M}
+## Ekologik va evolyutsion rol
+Faglar bakteriya populyatsiyalarini boshqaradi: litik tsikl bilan sonini kamaytiradi, lizogeniya bilan genlarni tarqatadi. Okean, tuproq va odam mikrobiotasida faglar son jihatidan eng ko'p biologik zarrachalar. Ular tabiatda element aylanishiga ta'sir qiladi. {SAL, SIM}
+Mikrobiota faglari ichak bakteriyalari tarkibini boshqaradi va kasalliklar bilan bog'liq bo'lishi mumkin. Profaglar bakteriya genomining muhim qismini tashkil qiladi, ba'zi shtammlarda 10–20 foizgacha. Ular bakteriya evolyutsiyasining muhim manbai. {SAL, SIM}
+## Tibbiy ahamiyati
+Mo'tadil fag orqali toksin tarqalishi patogen bakteriyalarning epidemik shtammlarini yaratadi. Bu tashxisda toksigenlikni aniqlashni zarur qiladi. Antibiotik terapiyasi paytida profag induksiyasi toksinni oshirishi mumkin, shu sababli davolash tanlovi ehtiyot bilan amalga oshiriladi. {M, SAL}
+Fag terapiyasi uchun faqat litik, toksin va chidamlilik genlarini tashimaydigan fag tanlanadi. Mo'tadil faglar bu maqsadda mos emas, ammo ularning lizogeniyasini o'chirib, genetik o'zgartirilgan shakllari o'rganilmoqda. {SAL, SIM}
+## Laboratoriya modeli sifatida
+Lambda fag molekulyar biologiya tarixida asosiy model. Uning lizogeniya va litik tsikli, gen boshqaruvi va rekombinatsiyasi o'rganildi. Fag vektor sifatida DNK klonlashda ishlatilgan, chunki katta DNK bo'lakni kapsidga o'rash mumkin. {Z, BUL}
+Fag pocklari usuli bilan titr aniqlanadi: bakteriya o'sib turgan agarda fag lizis zonalari hosil qiladi. Mo'tadil fag pocklari xira, chunki lizogen hujayralar o'sib ketadi. Bu farq lizogeniyani tanishda foydali. {Z, SAL}
+## Laborator aniqlash va nazorat
+Lizogeniya induksiya tajribasi bilan, ya'ni mitomitsin C yoki ultrabinafsha nuri ta'sirida lizis kuzatib aniqlanadi. Polimeraza zanjir reaksiyasi profag genlarini topadi, sekvenirlash esa genom ichida profagni ko'rsatadi. Natijalar nazorat namunalari bilan tasdiqlanadi. {HOU, SAL}
+Laboratoriyada faglar bilan ishlash kontaminatsiyani oldini olish uchun alohida zonada o'tkaziladi, chunki fag qolgan kulturani buzishi mumkin. Mikrobiologik ishlab chiqarishda fag zararlanishi nazorat qilinadi. {LQ, SAL}
+## Xulosa
+Mo'tadil fag bakteriyani zararlaganda litik yoki lizogen yo'lni tanlaydi: litik yo'lda hujayra parchalanadi, lizogen yo'lda fag profag sifatida xromosomaga qo'shiladi, repressor bilan boshqariladi va induksiya bilan faollashadi. Bu o'zaro ta'sir bakteriya patogenligi, gen tarqalishi va fag immunitetini belgilaydi. {SAL, M, Z}
+
+@72 Virusning hujayra yuzasida adsorbsiyasi. Reseptorlar va antireseptorlar haqida tushuncha.
+## Kirish
+Adsorbsiya virus ko'payishining birinchi bosqichi bo'lib, virion yuzasidagi tuzilmalar hujayra yuzasidagi o'ziga xos molekulalarga bog'lanadi. Hujayra tomonidagi molekulalar retseptorlar, virus tomonidagi esa antiretseptorlar deyiladi. Bu bog'lanish virusning hujayrani tanlab zararlashini ta'minlaydi. {M, Z}
+Ushbu mavzuda adsorbsiya fazalari, retseptor tushunchasi, antiretseptor, ularning tabiati, o'ziga xoslik, misollar, ikkinchi retseptorlar, tropizm, antitelo bilan to'sish va amaliy ahamiyati ketma-ket ko'rib chiqiladi. {M, Z}
+## Adsorbsiya fazalari
+Adsorbsiya ikki bosqichli: birinchi bosqich nospetsifik, qaytar, elektrostatik kuchlar bilan virion hujayra yuzasiga yaqinlashadi. Bu bosqich tuz konsentratsiyasi, pH va haroratga bog'liq. Ikkinchi bosqich o'ziga xos, qaytmas, antiretseptor retseptor bilan bog'lanadi. {M, Z}
+Bog'lanish virusning hujayra yuzasida bo'lgan joyiga qarab turli bo'ladi. Ko'pincha virus hujayra yuzasida harakat qilib, qulay retseptorga yetadi. Bog'lanish soniya va daqiqalarda yuz beradi. Ikkinchi bosqich tugagach, hujayraga kirish boshlanadi. {Z, M}
+## Retseptor tushunchasi
+Retseptor deb virusning hujayra yuzasida bog'lanishini ta'minlovchi hujayra molekulasiga aytiladi. Odatda bu oqsillar, glikoproteinlar, uglevodlar yoki lipidlar bo'lib, hujayrada o'z vazifasi bor. Virus ularni «ishlatadi», ya'ni ularning asl vazifasi virus uchun emas. {M, Z}
+Retseptor mavjudligi hujayra turi va to'qimani zararlanishga sezgir qiladi. Retseptori bo'lmagan hujayra virus bilan bog'lanmaydi va zararlanmaydi. Retseptor miqdori hujayra yuzasida o'nlab minggacha bo'lishi mumkin. {Z, M}
+## Antiretseptor
+Antiretseptor virion yuzasidagi tuzilma bo'lib, retseptorga o'ziga xos bog'lanadi. Qobiqsiz viruslarda bu kapsid oqsili yoki chuqurcha, tola, qobiqli viruslarda tikan shaklidagi glikoprotein. Antiretseptor virusning xo'jayin doirasi va tropizmini belgilaydi. {M, Z}
+Masalan, gripp virusining gemagglyutinini, OIV ning gp120 si, koronavirus spayk oqsili, adenovirus tolasi antiretseptor vazifasini bajaradi. Antiretseptor antigenlik xossasiga ega, shuning uchun neytrallovchi antitelolar uni bog'lab, adsorbsiyani to'sadi. {M, WCOV}
+## Retseptorlarning tabiati
+Retseptorlar tabiatiga ko'ra uch guruhga bo'linadi: oqsil retseptorlar (poliovirus uchun CD155, OIV uchun CD4, SARS-CoV-2 uchun ACE2), uglevod retseptorlar (gripp uchun sialik kislota), lipid va glikolipid retseptorlar (ayrim viruslar uchun gangliozidlar). {M, WCOV}
+Glikozaminoglikanlar, ya'ni geparan sulfat, ko'p viruslar uchun birinchi nospetsifik bog'lanish joyi. Ular virusni hujayra yuzasida to'plab, asosiy retseptorga yetkazadi. Retseptor tanlovi virus evolyutsiyasida muhim. {Z, M}
+## O'ziga xoslik
+Antiretseptor va retseptor bir-biriga kalit va qulf kabi mos keladi. Bu moslikdagi o'zgarish virusning xo'jayin doirasini o'zgartiradi: masalan, gemagglyutinindagi bitta aminokislota qush virusi odam retseptoriga bog'lanishini yaxshilaydi. {SAN, WFLU}
+Retseptorning turlar orasidagi farqi virusning turlararo to'sig'ini belgilaydi. Shu sababli sichqon odam poliovirusiga chidamli, lekin odam retseptorini ifodalovchi transgen sichqon sezgir bo'ladi. Bu modelda virus patogenezi o'rganiladi. {Z, M}
+## Ko'p retseptorli viruslar
+Ko'p viruslarga ikkita yoki undan ortiq molekula kerak: asosiy retseptor va yordamchi koretseptor. OIV CD4 retseptoriga bog'lanadi, so'ng CCR5 yoki CXCR4 koretseptorga. Bu ikki bosqichli bog'lanish gp120 konformatsiyasini o'zgartiradi va gp41 faollashadi. {M, DCL}
+Koretseptor tanlovi virus tropizmini, ya'ni makrofag-tropik yoki T-hujayra-tropik bo'lishini belgilaydi. CCR5 geni delta 32 mutatsiyasi OIV ga qarshi tabiiy turg'unlik beradi. Koretseptor bloklovchilar dori sifatida qo'llanadi. {M, DCL}
+## Qobiqsiz viruslar misollari
+Poliovirus CD155 ga, rinoviruslarning katta guruhi ICAM-1 ga, Koksaki B viruslari va adenovirus CAR ga bog'lanadi. Bu bog'lanish kapsid yuzasidagi chuqurchada bo'lib, antitelo yetib bormaydi. Bu virus uchun antitelodan himoya. {M, ICTV}
+Rotavirus sialik kislota va integrinlarga, reovirus sialik kislota va birikish molekulalariga bog'lanadi. Parvovirus B19 P antigeniga bog'lanadi. Har bir virusning retseptor tanlovi uning kasallik chaqirish xususiyatini tushuntiradi. {M, Z}
+## Qobiqli viruslar misollari
+Gripp virusi sialik kislotaga, qizamiq virusi CD150 va nektin-4 ga, quturish virusi atsetilxolin retseptori va NCAM ga, gepatit B virusi NTCP ga, SARS-CoV-2 ACE2 ga bog'lanadi. Gerpes viruslari geparan sulfat va nektinlarga. {M, WRAB}
+Qobiqli viruslarda bog'lanish oqsili va fuziya oqsili bir molekulada yoki alohida bo'lishi mumkin. Bog'lanish fuziya oqsili konformatsiyasini o'zgartirib, kirishni boshlaydi. Shu sababli antiretseptorni to'sish ikki bosqichli kirishni to'xtatadi. {Z, M}
+## Tropizm
+Retseptor virusning qaysi hujayralar va to'qimalarni zararlashini belgilaydi. Retseptor taqsimoti to'qimada notekis, shu sababli virus ma'lum a'zolarni tanlaydi: poliovirus nerv hujayralarini, gepatit B jigarni, OIV CD4 limfotsitlarni. {M, Z}
+Ammo retseptor mavjudligi zararlanish uchun yetarli emas, hujayra ichki sharoiti ham ta'sir qiladi: proteazalar, ko'payish omillari, interferon javobi. Shuning uchun tropizm ko'p omilli. {Z, SCH}
+## Adsorbsiyani to'sish
+Neytrallovchi antitelolar antiretseptorni bog'lab, adsorbsiyani to'sadi. Bu virusga qarshi immunitetning asosiy mexanizmi. Antitelo kapsid yuzasi yoki glikoprotein epitoplariga yo'naladi. Ko'p virusda retseptor bog'lanish joyi chuqurchada yashiringan. {Z, POL}
+Dorilar ham shu bosqichni to'sadi: koretseptor bloklovchisi maravirok, monoklonal antitelolar va yuza oqsil ingibitorlari. Ularni qo'llash virus kirishini boshidan to'xtatadi va kasallik rivojlanishining oldini oladi. {DCL, WCOV}
+## Laborator o'rganish
+Adsorbsiya tajribada radioaktiv yoki floresent belgilangan virus bilan, sovuqda inkubatsiya qilib, bog'langan virus miqdorini o'lchash orqali o'rganiladi. Retseptor bo'lmagan hujayralar nazorat bo'ladi. Retseptor oqsilini ifodalovchi hujayra kulturalari qo'llanadi. {Z, BUL}
+Retseptorni aniqlash uchun CRISPR bilan genlarni o'chirish, antitelo bilan bloklash va rekombinant oqsillar bilan bog'lanish tajribalari o'tkaziladi. Natijalar tropizmni tushuntiradi va yangi dori nishonlarini topadi. {DUN, BUL}
+## Amaliy ahamiyati
+Adsorbsiya mexanizmini bilish vaksina antigenini tanlash, neytrallovchi antitelo yaratish va virus kirishini to'suvchi dorilar ishlab chiqishda qo'llanadi. Bu bosqich infeksiyani boshida to'xtatish imkonini beradi. {POL, DCL}
+Yangi zoonoz virusning odam retseptoriga bog'lanishini aniqlash pandemiya xavfini baholashga yordam beradi. Retseptor tanlovidagi mutatsiyalar kuzatuvga olinadi. Bu bilim epidemiologik tayyorgarlikda muhim. {SAN, WCOV}
+## Xulosa
+Virus adsorbsiyasi antiretseptorning hujayra retseptoriga bog'lanishidan iborat, bu ikki bosqichli, o'ziga xos jarayon. Retseptor va antiretseptor tabiati, soni va moslik darajasi virus tropizmini, xo'jayin doirasini va kasallik tarqalishini belgilaydi, shuningdek antitelo va dorilar uchun asosiy nishon bo'ladi. {M, Z, DCL}
+
+@73 Birinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi.
+## Kirish
+Birinchi tip interferonlar, ya'ni interferon-alfa va interferon-beta, virus infeksiyasiga hujayralar tomonidan ishlab chiqariladigan signal oqsillari bo'lib, qo'shni hujayralarni antiviral holatga o'tkazadi. Ular tug'ma immunitetning asosiy vositasi va virusga qarshi birinchi himoya qatlami. {SCH, M}
+Ushbu mavzuda interferon hosil bo'lishi, virus nuklein kislotasini tanish, retseptor va JAK-STAT yo'li, interferon bilan rag'batlangan genlar, antiviral fermentlar, immunmodulyator ta'sir, virusning qochishi va tibbiy qo'llanishi ketma-ket ko'rib chiqiladi. {SCH, Z}
+## Interferon turlari
+Interferonlar uch turga bo'linadi: birinchi tip (alfa, beta va boshqalar), ikkinchi tip (gamma) va uchinchi tip (lambda). Birinchi tip interferonlar deyarli barcha hujayralarda virus ta'sirida sintezlanadi, alfa asosan leykotsitlarda, beta fibroblastlarda. {SCH, M}
+Ular bir xil retseptor, IFNAR bilan bog'lanadi. Uchinchi tip lambda interferonlar epiteliy hujayralarida ishlaydi va shilliq qavat himoyasida muhim. Gamma interferon esa immun hujayralar tomonidan ishlab chiqarilib, immunomodulyator xossaga ega. {SCH, Z}
+## Hosil bo'lishi
+Hujayra virus nuklein kislotasini maxsus retseptorlar orqali taniydi: endosomadagi Toll-o'xshash retseptorlar (TLR3, TLR7, TLR9) va sitoplazmadagi RIG-I va MDA5. Ikki zanjirli RNK va 5'-trifosfatli RNK virus infeksiyasi belgisi. DNK ni cGAS-STING tizimi aniqlaydi. {SCH, Z}
+Retseptorlar signalni IRF3 va IRF7 transkripsiya omillariga uzatadi. Ular yadroga kirib, interferon genlarini faollashtiradi. NF-kB ham yallig'lanish sitokinlari uchun faollashadi. Natijada interferon sintezlanib, hujayradan chiqariladi. {SCH, Z}
+## Retseptor va signal yo'li
+Chiqarilgan interferon-alfa/beta hujayra yuzasidagi IFNAR1 va IFNAR2 retseptoriga bog'lanadi. Bu JAK1 va TYK2 kinazalarni faollashtiradi. Ular STAT1 va STAT2 oqsillarini fosforlaydi. {SCH, Z}
+STAT1, STAT2 va IRF9 kompleksi, ya'ni ISGF3, yadroga o'tib, interferon bilan rag'batlangan genlarning promotori, ISRE ga bog'lanadi. Yuzlab gen faollashadi. Bu signal qo'shni hujayralarda ham qayd etiladi va ular antiviral holatga o'tadi. {SCH, Z}
+## Interferon bilan rag'batlangan genlar
+Interferon yuzlab gen ifodasini oshiradi. Ularning mahsulotlari virus ko'payishining turli bosqichlarini to'sadi. Bu tizim keng spektrli, ya'ni bir nechta viruslarga qarshi ta'sir qiladi. Gen mahsuloti virusga emas, hujayra holatiga ta'sir qiladi. {SCH, Z}
+Antiviral holat interferon ta'siridan bir necha soat o'tgach shakllanadi va kunlar davom etadi. Hujayra interferon sezgirligi virus ko'payishini cheklaydi, immun javob rivojlanishi uchun vaqt beradi. {SCH, M}
+## Antiviral fermentlar
+Protein kinaza R, ya'ni PKR, ikki zanjirli RNK bilan faollashib, eIF2-alfa ni fosforlaydi va oqsil sintezini to'xtatadi. 2'-5'-oligoadenilat sintetaza oligoadenilatlar hosil qiladi, ular RNaza L ni faollashtirib, virus va hujayra RNKsini parchalaydi. {SCH, Z}
+Mx oqsillari virus nukleokapsidini bog'lab, uning yadroga yoki qismlarga o'tishini to'sadi, ayniqsa gripp virusiga qarshi. ISG15, IFIT oqsillari, viperin va tetherin ham virus yig'ilishi yoki chiqishini to'sadi. {SCH, Z}
+## Qo'shimcha antiviral ta'sirlar
+Interferon gistomoslik kompleksi molekulalarining ifodasini oshiradi, bu virus antigenining taqdim etilishini kuchaytiradi. Tabiiy killerlarni faollashtiradi va dendritik hujayralarni yetiltiradi. Shu tariqa adaptiv immun javobni boshlab beradi. {SCH, Z}
+Interferon apoptozga ham ta'sir qilib, zararlangan hujayralarning yo'q bo'lishini tezlashtirishi mumkin. Bu virus tarqalishini cheklaydi. Ammo uzoq davom etgan yuqori interferon javobi yallig'lanishni kuchaytiradi va to'qima shikastlanishiga olib kelishi mumkin. {SCH, M}
+## Virus tomonidan qochish
+Ko'p viruslar interferon tizimiga qarshi oqsillar sintezlaydi: gripp NS1, koronavirus nsp1 va ORF6, gerpesvirus ICP0, hepatit C NS3/4A, qizamiq V oqsili. Ular signal yo'lini bloklaydi, retseptorlarni parchalaydi yoki STAT oqsillarini faolsizlantiradi. {SCH, SAN}
+Qochish darajasi kasallik og'irligini belgilaydi. Interferon sezgirligi viruslar orasida farq qiladi. Interferon javobi kuchsiz bo'lgan, masalan genetik nuqsonli yoki avtoantitelolar bilan, bemorlar viruslar bilan og'ir kasallanadi. {SCH, WCOV}
+## Interferon tibbiyotda
+Rekombinant interferon-alfa surunkali gepatit B va C davolashda, peginterferon shaklida, qo'llangan. Hozir gepatit C da to'g'ridan-to'g'ri antiviral dorilar uni deyarli almashtirgan. Interferon beta ko'p skleroz davosida ishlatiladi. {DCL, M}
+Interferon nojo'ya ta'sirlari: isitma, holsizlik, depressiya, qon hujayralari kamayishi. Shu sababli davolash nazorat ostida. Interferon induktorlari va yangi interferon lambda ham o'rganilmoqda. {DCL, SCH}
+## Laborator aniqlash
+Interferon miqdori hujayra kulturasida virus ko'payishini bostirish orqali yoki immunoferment tahlili bilan aniqlanadi. Interferon bilan rag'batlangan gen ifodasini polimeraza zanjir reaksiyasi bilan o'lchash infeksiyaga javobni ko'rsatadi. {Z, HOU}
+Interferon faolligi birliklar bilan o'lchanadi: virus ta'siriga 50 foiz himoya beruvchi eng yuqori suyultirish. Preparatlar sifati standart namunalar bilan solishtiriladi. Natija reagent va hujayra turiga bog'liq. {Z, LQ}
+## Interferonning tadqiqotdagi ahamiyati
+Interferonning kashf qilinishi viruslar interferensiyasini o'rganishdan boshlangan: bir virus bilan zararlangan hujayra boshqa virusga chidamli bo'lib qoladi. Bu hodisa virusga qarshi himoyaning molekulyar asosini ochdi. {Z, SCH}
+Zamonaviy tadqiqotlar interferon javobining tug'ma immunitet va autoimmun kasalliklardagi rolini o'rganadi. Interferopatiyalar, ya'ni interferon tizimining haddan tashqari faolligi bilan bog'liq kasalliklar, alohida guruh. {SCH, Z}
+## Interferon va koronavirus infeksiyasi
+SARS-CoV-2 infeksiyasida interferon javobining kechikishi yoki kuchsizligi og'ir kasallik bilan bog'liq. Ayrim bemorlarda birinchi tip interferonga qarshi avtoantitelolar yoki interferon yo'li genlaridagi nuqsonlar aniqlangan. Bunday bemorlar virusni nazorat qila olmaydi va og'ir zotiljam rivojlanadi. {WCOV, SCH}
+Interferon bilan davolash COVID-19 da keng tavsiya etilmagan, chunki samara isbotlanmagan. Shunga qaramay, interferon yo'li o'rganilishi virus-xo'jayin o'zaro ta'sirini tushunish va yangi davolash usullarini topishda muhim. {WCOV, DCL}
+## Interferon va tashxis
+Interferon tizimi tashxisda ham foydalaniladi: interferon bilan rag'batlangan genlar ifodasi virusli infeksiyani bakterial infeksiyadan ajratishga yordam beradi. Bu usul biomarker sifatida o'rganilmoqda, lekin hali keng qo'llanmaydi. {SCH, HOU}
+Virus infeksiyasida ajralgan interferon miqdori kasallik bosqichi va virus yuklamasi bilan bog'liq. Immun tanqisligi bor bemorlarda interferon javobini o'lchash davolash qarorlariga ko'maklashadi. Laboratoriya sifati va usul standartlashtirilishi kerak. {Z, LQ}
+## Xulosa
+Birinchi tip interferonlar virus nuklein kislotasini tanigan hujayrada sintezlanib, IFNAR orqali JAK-STAT yo'lini faollashtiradi va antiviral fermentlarni ifodalovchi genlarni yoqadi. Natijada virus oqsil sintezi, RNK va chiqishi to'xtatiladi, immun javob kuchayadi. Viruslar bu tizimdan qochish usullarini rivojlantirgan. {SCH, Z, M}
+
+@74 Virusning organizmda qolish muddatiga qarab uning organizm bilan o'zaro bog'lanish turlari.
+## Kirish
+Virus bilan organizm o'rtasidagi o'zaro ta'sir virusning organizmda qolish muddatiga qarab bir necha turga bo'linadi: o'tkir, persistent, latent, sekin va transformatsiyalovchi infeksiya. Har bir tur virus xususiyati, xo'jayin immuniteti va to'qima sharoitiga bog'liq. {M, Z}
+Ushbu mavzuda o'tkir, surunkali, latent, sekin infeksiyalar, abortiv va belgisiz infeksiya, qayta faollashish, persistensiya mexanizmlari, laborator tashxis va davolash yondashuvi ketma-ket ko'rib chiqiladi. {M, Z}
+## O'tkir infeksiya
+O'tkir infeksiyada virus qisqa vaqtda, kunlar yoki haftalar ichida, ko'payadi va immun javob bilan yo'q qilinadi. Klinik belgilar tez rivojlanadi va tuzalish bilan tugaydi. Gripp, qizamiq, qizilcha, suvchechak, poliomielit va o'tkir gepatit A shular jumlasidan. {M, Z}
+Tuzalgandan keyin ko'p infeksiyalarda ancha davomli immunitet qoladi. Virus organizmdan to'liq chiqadi va yangi zararlanish mumkin emas. O'tkir infeksiya davomida virus qisqa vaqt ko'p miqdorda ajraladi va yuqumlilik yuqori. {M, POL}
+## Persistent infeksiya
+Persistent infeksiyada virus organizmda uzoq, oylar va yillar saqlanadi. Bu surunkali va latent shakllarni o'z ichiga oladi. Immun tizim virusni to'liq yo'q qila olmaydi: virus qochish mexanizmlariga ega, yoki hujayra tozalashga qodir emas. {M, Z}
+Persistensiya turlari: surunkali infeksiya (virus doimo ko'payadi, gepatit B va C), latent infeksiya (virus yashiringan, gerpes), sekin infeksiya (uzoq yashirin davr, so'ng og'ir kasallik) va transformatsiyalovchi infeksiya (o'sma, papilloma, EBV). {M, Z}
+## Surunkali infeksiya
+Surunkali infeksiyada virus doimiy yoki davriy ajraladi va kasallik uzoq kechadi. Gepatit B va C da virus jigar hujayralarida doimo ko'payib, yallig'lanish va fibrozga olib keladi. OIV infeksiyasi ham surunkali, immun hujayralar vaqt o'tishi bilan yo'qoladi. {M, DCL}
+Surunkali infeksiyada virus ajralishi belgisiz tashuvchilarda ham bo'ladi. Shu sababli epidemiologik ahamiyati katta. Davolash virus ko'payishini bostirishga qaratiladi, ba'zan to'liq tuzalishga erishiladi, masalan gepatit C da. {DCL, M}
+## Latent infeksiya
+Latent infeksiyada virus genomi hujayrada saqlanadi, lekin yuqumli zarrachalar hosil qilinmaydi. Gerpesviruslar nerv tugunlari va limfotsitlarda yashirinadi. Immun tizim buni sezmaydi. Stress, isitma, immunosupressiya virusni qayta faollashtiradi. {M, Z}
+Gerpes simpleks virus trigeminal tugunda, suvchechak virusi umurtqa tugunlarida latent bo'ladi: suvchechakdan keyin qayta faollashganda belbog' o'ralgan temiratki, ya'ni zoster, rivojlanadi. Sitomegalovirus monotsitlarda, EBV B-limfotsitlarda. {M, Z}
+## Sekin infeksiya
+Sekin infeksiyada yashirin davr juda uzoq, oylardan o'nlab yillargacha, kasallik asta-sekin rivojlanib, o'limga olib keladi. O'tkir osti sklerozlovchi panensefalit, progressiv multifokal leykoensefalopatiya va prion kasalliklari shu guruhga kiradi. {M, Z}
+Bu infeksiyalar asosan markaziy asab tizimini zararlaydi. Immun javob kuchsiz yoki shikastlovchi. Davolash samarasi cheklangan, shuning uchun oldini olish choralari, ya'ni emlash va xavfsizlik qoidalari, asosiy. {M, WBM}
+## Transformatsiyalovchi infeksiya
+Transformatsiyalovchi infeksiyada virus genomi hujayra genomi bilan o'zaro ta'sirlashib, hujayrani xavfli o'smaga aylantiradi. Papilloma, gepatit B, EBV va HTLV-1 shu turdagi. Infeksiyadan o'smagacha o'n yillar o'tadi. {M, WCAN}
+Transformatsiya virus onkoproteinlari, hujayra gen o'zgarishi va surunkali yallig'lanish bilan bog'liq. Bunday infeksiyalarning profilaktikasi, ya'ni emlash va davolash, saraton xavfini kamaytiradi. {POL, WCAN}
+## Abortiv va belgisiz infeksiya
+Abortiv infeksiyada virus hujayraga kiradi, lekin yangi yuqumli zarrachalar hosil bo'lmaydi. Bu hujayra bilan virusning mos kelmasligidan yoki kuchsiz immunitetdan bo'lishi mumkin. Kasallik rivojlanmaydi. {M, Z}
+Belgisiz infeksiya klinik belgilarsiz o'tadi, lekin virus ko'payadi va ajraladi. Ko'p virusli infeksiyalarda belgisiz holatlar aniq kasalliklardan ko'p, masalan poliomielit va qizilcha. Ular epidemik jarayonni qo'llab-quvvatlaydi. {M, MEAS}
+## Qayta faollashish
+Latent infeksiya immunitet pasayganda yoki boshqa omillar ta'sirida qayta faollashadi. Gerpes labialisi, zoster, sitomegalovirus pnevmoniti va OIV bemorlarida opportunistik infeksiyalar shu mexanizm tufayli. Transplantatsiya va kimyoterapiya xavfni oshiradi. {M, DCL}
+Qayta faollashish bemorni davolashdan oldin skrining va profilaktik antiviral davolash bilan oldini olinadi. Virus yuklamasini kuzatish immun tanqisligi bilan bog'liq asoratlarni erta aniqlaydi. {DCL, HOU}
+## Persistensiya mexanizmlari
+Virus persistensiyasi immun tizimdan qochish, hujayra ichidagi latentlik, antigen o'zgaruvchanligi, immun hujayralarni zararlash va nuqsonli zarrachalar hosil qilish bilan bog'liq. Genomning xromosomaga qo'shilishi retroviruslarda to'liq yo'q qilishga to'sqinlik qiladi. {SCH, M}
+Immun tolerantlik, ya'ni virusni «o'zinikidek» qabul qilish, ham persistensiyaga olib keladi: bolalikda gepatit B bilan zararlanish tolerantlik va surunkali shaklga olib keladi. Bu holat kattalarda kam uchraydi. {Z, M}
+## Laborator tashxis
+Infeksiya turi virus markerlari bilan aniqlanadi. O'tkir infeksiyada IgM, virus antigeni yoki RNK, persistent infeksiyada IgG va virus DNK/RNK miqdori, latent infeksiyada esa serologik izlar va qayta faollashganda virus aniqlanadi. {HOU, M}
+Surunkali infeksiyada virus yuklamasi vaqt davomida kuzatiladi, davolash samarasi baholanadi. Latent virus genomini aniqlash polimeraza zanjir reaksiyasi bilan hujayra yoki to'qimada mumkin. Tashxis klinik va epidemiologik ma'lumot bilan to'ldiriladi. {HOU, LQ}
+## Davolash va profilaktika
+O'tkir infeksiyada davolash ko'pincha simptomatik, ayrim hollarda antiviral dori. Surunkali infeksiyada uzoq muddatli antiviral davolash virus ko'payishini bostiradi: gepatit B, OIV. Latent infeksiya davolanmaydi, faqat qayta faollashish bostiriladi. {DCL, M}
+Profilaktika infeksiya turiga bog'liq: o'tkir infeksiyalarda emlash, persistent infeksiyalarda davolash va tashuvchilarni kuzatish, transformatsiyalovchi infeksiyalarda emlash va skrining. Hamma uchun gigiyena va xavfsiz tibbiy muolajalar zarur. {POL, WBM}
+## Tashuvchilik
+Tashuvchilik, ya'ni virus bilan zararlangan, lekin kasallik belgisi bo'lmagan odam, persistent infeksiyaning muhim shakli. Gepatit B virusi tashuvchilari qonida HBsAg uzoq, olti oydan ortiq, aniqlanadi. Tashuvchilar epidemik jarayonning manbai bo'lishi mumkin. {M, DCL}
+Tashuvchilarni aniqlash skrining testlari bilan amalga oshiriladi: donorlar, homiladorlar, xavfli guruhlar. Aniqlangan odam maslahat oladi, kuzatuvga olinadi va yuqish xavfini kamaytirish choralari tushuntiriladi. Bu tizim jamoat salomatligini himoya qiladi. {HIVB, M}
+## Xo'jayin omillari
+Infeksiya turi nafaqat virusga, balki xo'jayinga ham bog'liq: yosh, immun holat, genetik moyillik va birga kechadigan kasalliklar. Yangi tug'ilgan chaqaloqda gepatit B surunkali bo'ladi, kattalarda esa ko'pincha tuzaladi. Immuniteti susayganlarda latent infeksiyalar qayta faollashadi. {M, Z}
+Genetik omillar, masalan CCR5 geni delta 32 mutatsiyasi OIV ga qarshi turg'unlik beradi, HLA genlari esa infeksiya kechishiga ta'sir qiladi. Bu individual farqlar infeksiya natijasini bashorat qilishda hisobga olinadi. {Z, SAN}
+## Xulosa
+Virus va organizm o'zaro ta'siri o'tkir, persistent (surunkali, latent, sekin), transformatsiyalovchi, abortiv va belgisiz turlarga bo'linadi. Tur virus qochish mexanizmi, immun javob va to'qima sharoitiga bog'liq. Turni aniqlash tashxis, davolash va profilaktika taktikasini belgilaydi. {M, Z, DCL}
+
+@75 Viruslar arxitekturasi. Virionlar arxitekturasini tavsiflash uchun ishlatiladigan atamalar nomenklaturasi.
+## Kirish
+Virus arxitekturasi virionning tuzilishi, ya'ni uning tarkibiy qismlari va ularning joylashuvi. Arxitekturani tavsiflash uchun xalqaro nomenklatura ishlatiladi: virion, nukleokapsid, kapsid, kapsomer, nukleoid, qobiq, tikan va boshqalar. Aniq atamalar viruslarni tasniflash va tavsiflashga imkon beradi. {M, ICTV}
+Ushbu mavzuda asosiy atamalar, oddiy va murakkab virionlar, kapsid simmetriyasi, qobiq, matriks, tegument, o'zak, fermentlar, kapsomer tuzilishi, triangulyatsiya soni va arxitekturani o'rganish usullari ketma-ket ko'rib chiqiladi. {M, Z}
+## Asosiy atamalar
+Virion yetilgan, yuqumli virus zarrachasi, uning tarkibida nuklein kislota va oqsil bo'ladi. Genom virusning nuklein kislotasi. Kapsid genomni o'rab turuvchi oqsil qobiq. Kapsomer kapsidning morfologik birligi, ya'ni elektron mikroskopda ko'rinadigan oqsil klasteri. {M, ICTV}
+Nukleokapsid nuklein kislota va unga bog'langan kapsid oqsillari majmuasi. Qobiq, ya'ni peplos yoki superkapsid, virionni o'rab turuvchi lipoprotein membrana. Peplomer qobiq yuzasidagi o'simta, ya'ni tikan. Bu atamalar virion tuzilishini aniq tasvirlash uchun ishlatiladi. {M, Z}
+## Protomer va strukturaviy birliklar
+Protomer kapsidning strukturaviy birligi, bir yoki bir necha oqsil zanjirdan iborat. Kapsomer bir necha protomerdan iborat. Masalan, pikornavirus protomeri VP1, VP2, VP3 va VP4 oqsillaridan, kapsomer esa bu protomerlarning besh nusxasidan, ya'ni pentamerdan tashkil topadi. {M, ICTV}
+Pentonlar ikosaedr uchlarida, geksonlar qirra va yoqlarida joylashgan kapsomerlar. Adenovirusda 12 penton va 240 geksonni ajratish mumkin. Atamalar tuzilma elementlarini tasvirlashni aniqlashtiradi. {M, ICTV}
+## Oddiy va murakkab virionlar
+Oddiy, ya'ni qobiqsiz, virion faqat nukleokapsiddan iborat. Murakkab, ya'ni qobiqli, virion nukleokapsid va qobiqdan iborat, ba'zan qo'shimcha qatlamlar: matriks va tegument. Bu bo'linish virus xossalari, dezinfeksiyaga chidamliligi va yuqish yo'liga bog'liq. {M, Z}
+Eng murakkab tuzilishga poksviruslar va katta bakteriofaglar ega: ularda o'zak, lateral tanachalar, tashqi qobiq va dum bor. Murakkab arxitektura virusning o'z fermentlarini olib yurishi va mustaqilligini oshiradi. {M, ICTV}
+## Simmetriya
+Kapsid simmetriyasi uch turga bo'linadi: ikosaedral (kubsimon), spiral va murakkab. Ikosaedral kapsid 12 uch, 20 yoq va 30 qirrali. Spiral kapsidda oqsil birliklari nuklein kislota atrofida spiral bo'ylab joylashadi. Murakkab kapsid bu turlarni birlashtiradi. {M, ICTV}
+Simmetriya turi elektron mikroskopiya va rentgen difraksiyasi bilan aniqlanadi. U virusning shakli, barqarorligi va yig'ilish usulini belgilaydi. Ikosaedral viruslarda kapsomerlar soni T-soni bilan ifodalanadi. {M, Z}
+## Triangulyatsiya soni
+Kaspar-Klug nazariyasiga ko'ra, katta ikosaedral kapsidlar bir xil oqsil birliklaridan, kvazi-ekvivalent joylashuv bilan, hosil bo'ladi. Triangulyatsiya soni T bir yoqda nechta kvazi-ekvivalent muhit borligini ko'rsatadi. Subbirliklar soni 60 ga ko'paytirilgan T ga teng. {M, Z}
+T=1 da kapsid 60 subbirlikdan iborat, T=3 da 180, T=7 da 420 va hokazo. Bu nazariya viruslar tuzilishini tasniflashda ishlatiladi va rentgen kristallografiya ma'lumotlari bilan tasdiqlangan. {M, SIM}
+## Spiral nukleokapsid
+Spiral nukleokapsidda nukleoprotein RNK ni o'rab, ipsimon yoki tayoqchasimon tuzilma hosil qiladi. Tamaki mozaikasi virusi qobiqsiz tayoqcha. Ko'pchilik qobiqli RNK viruslarida spiral nukleokapsid qobiq ichida joylashgan: gripp, qizamiq, quturish. {M, ICTV}
+Spiral tuzilma moslashuvchan, kapsid uzunligi genom uzunligiga bog'liq. Bunday virionlar plevromorf yoki ipsimon shaklda bo'lishi mumkin. Elektron mikroskopiyada «baliq suyagi» shakli ko'rinadi. {M, Z}
+## Qobiq va tikanlar
+Qobiq hujayra membranasidan olinadi va virus glikoproteinlarini saqlaydi. Tikanlar, ya'ni peplomerlar, antigenlikni va retseptorga bog'lanishni ta'minlaydi. Gripp virusida ikki turdagi tikan: gemagglyutinin va neyraminidaza. {M, Z}
+Qobiqning tagida matriks oqsili bo'lib, qobiq va nukleokapsidni bog'laydi. Gerpesviruslarda kapsid va qobiq o'rtasida tegument, ya'ni oqsil qatlam bor. Bu qatlamlar virus yig'ilishi va hujayraga kirgandan keyingi faoliyatda ishtirok etadi. {M, ICTV}
+## Genom joylashuvi
+Genom virion ichida kapsid yoki nukleokapsid bilan o'ralgan. Qobiqsiz ikosaedral viruslarda u kapsid ichida zich o'ralgan, spiral viruslarda esa oqsil bilan birga spiral shaklida. Retroviruslarda ikki nusxa RNK bor. {M, ICTV}
+Segmentlangan genomlar, masalan gripp va rotavirus, har bir segment alohida nukleokapsidda joylashadi. Genom ichidagi fermentlar, ya'ni polimeraza va teskari transkriptaza, virion tarkibiga kiradi. Bu tuzilish virus xususiyatlarini belgilaydi. {M, Z}
+## Virion fermentlari
+Ba'zi virionlar fermentlarni olib yuradi. Manfiy RNK viruslarida RNK-bog'liq RNK polimeraza, retroviruslarda teskari transkriptaza, integraza va proteaza, gripp virusida neyraminidaza, poksviruslarda transkripsiya fermentlari. Bu fermentlar virus hayot sikli uchun zarur. {M, Z}
+Fermentlarning mavjudligi virus ko'payishining hujayra tashqarisida boshlanishiga imkon beradi. Ular dori nishonlari va tashxis markerlari bo'lib xizmat qiladi. Virion fermentlari xossalari taksonomiyada ham ishlatiladi. {DCL, ICTV}
+## Arxitekturani o'rganish usullari
+Elektron mikroskopiya, ayniqsa salbiy kontrast va krio-elektron mikroskopiya, virion shakli, o'lchami va simmetriyasini ko'rsatadi. Rentgen kristallografiya atom darajasida kapsid va glikoprotein tuzilishini beradi. Atomik kuch mikroskopiyasi sirtni tasvirlaydi. {Z, SIM}
+Biokimyoviy usullar, ya'ni elektroforez, massa-spektrometriya, virion tarkibini aniqlaydi: oqsillar, lipidlar, uglevodlar. Bu ma'lumot virion arxitekturasining molekulyar tavsifini tuzishga imkon beradi. Ma'lumotlar tuzilma bazalarida saqlanadi. {Z, WSEQ}
+## Nomenklaturaning ahamiyati
+Standart atamalar viruslarni tavsiflashni bir xil qiladi: ICTV oila va avlod tavsifida simmetriya, qobiq, o'lcham va genom tuzilishini ko'rsatadi. Bu xalqaro aloqa uchun muhim, chunki turli tillarda yozilgan ma'lumotlarni bir-biri bilan solishtirish mumkin. {ICTV, M}
+Aniq nomenklatura tashxis va o'qitishda ham ahamiyatli: talabalar va mutaxassislar virion qismlarini ayni terminlar bilan nomlaydi. Noto'g'ri atamalar chalkashlikka, ya'ni virion va virus, kapsid va nukleokapsid kabilarni aralashtirishga olib keladi. {M, Z}
+## Arxitektura va amaliy ahamiyat
+Virion arxitekturasi dezinfeksiya, tashxis va dori tanlashda hisobga olinadi. Qobiqli viruslar lipid eritgichlarga sezgir, qobiqsizlar chidamli. Kapsid oqsili va glikoproteinlar vaksina antigenlari. Fermentlar dori nishonlari. {WBM, DCL}
+Yangi virusni tavsiflashda avval morfologiya, ya'ni o'lcham, qobiq va simmetriya, aniqlanadi, so'ng genom ketma-ketligi. Bu ikki ma'lumot virus oilasini belgilaydi. Tuzilishni bilish biologik xavfsizlik darajasini baholashga ham yordam beradi. {ICTV, WSEQ}
+## Xulosa
+Virus arxitekturasi nuklein kislota, kapsid, kapsomerlar, qobiq, tikanlar, matriks, tegument va fermentlardan iborat bo'lib, ikosaedral, spiral yoki murakkab simmetriyaga ega. Aniq xalqaro atamalar virionlarni bir xil tavsiflash, tasniflash va ularning xususiyatlarini belgilash uchun ishlatiladi. {M, ICTV, Z}

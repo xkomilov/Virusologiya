@@ -1,0 +1,139 @@
+{
+ "number": 149,
+ "title": "149. OIV genomi va kodlovchi oqsillar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "OIV genomi bir zanjirli musbat qutbli RNK ning ikkita bir xil nusxasidan iborat bo'lib, uzunligi taxminan 9,7 ming nukleotid. U 9 gen kodlaydi va 15 ga yaqin oqsil hosil qiladi. Genom strukturaviy (gag, pol, env), regulyator (tat, rev) va yordamchi (nef, vif, vpr, vpu yoki vpx) genlarni o'z ichiga oladi. [1, 2]",
+    "Ushbu mavzuda genom tuzilishi, uzun terminal takrorlar, gag, pol, env genlari, ularning oqsillari, regulyator va yordamchi oqsillar, provirus, ifodasi va qirqilishi, mutatsiya, OIV-2 farqi, dori nishonlari va laborator qo'llanishi ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Genom tuzilishi",
+   "content": [
+    "OIV virioni ikkita bir xil bir zanjirli RNK nusxasini (diploid genom) saqlaydi, ular 5' va 3' uchlarida qalpoqcha va poli-A dumga ega. Genom Lentivirus avlodi tarkibiga kiradi. Virus oqsil qatlami (kapsid) ichida, ya'ni konussimon yadroda, RNK, teskari transkriptaza, integraza va proteaza bilan o'ralgan. [1, 2]",
+    "Genomda uchta asosiy qismli strukturaviy genlar, ikkita regulyator va to'rtta yordamchi gen bor. Genlar bir-biri bilan qisman qoplanadi, bu kichik genomdan ko'p oqsil olishga imkon beradi. Ifoda alternativ splaysing va poliprotein kesilishi bilan boshqariladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Uzun terminal takrorlar",
+   "content": [
+    "Provirus DNK sining ikki uchida uzun terminal takrorlar (LTR) joylashgan, ularning uzunligi taxminan 634 nukleotid va U3, R, U5 sohalaridan iborat. U3 tarkibida promotor va kuchaytirgichlar (NF-κB, Sp1 uchun joylar), R da TAR elementi bor. [1, 3]",
+    "LTR transkripsiyani boshlaydi va regulyator omillar bilan boshqariladi. Tat oqsili TAR elementiga bog'lanib, transkripsiyani sezilarli kuchaytiradi. LTR provirus integratsiyasi va poliadenillanish uchun ham zarur. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Gag geni",
+   "content": [
+    "Gag geni Gag poliproteinini (Pr55) kodlaydi, uni virus proteazasi kesib, matriks (MA, p17), kapsid (CA, p24), nukleokapsid (NC, p7), p6 va ikkita kichik peptidga (SP1, SP2) ajratadi. Bu oqsillar virion yig'ilishi uchun zarur. [1, 4]",
+    "MA qobiq ichki yuzasiga bog'lanadi, CA konussimon kapsidni hosil qiladi va tashxis antigeni (p24) hisoblanadi, NC genom RNK sini bog'lab qadoqlaydi, p6 virion chiqishida ishtirok etadi. Kapsid ingibitorlari (lenakapavir) CA ni nishon oladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Pol geni",
+   "content": [
+    "Pol geni fermentlarni kodlaydi: proteaza (PR, p11), teskari transkriptaza (RT, p66/p51) va integraza (IN, p32). Ular Gag-Pol poliproteinidan ribosomali siljish (taxminan 5 foiz) bilan sintez qilinib, proteaza yordamida kesiladi. [1, 3]",
+    "Teskari transkriptaza RNK dan DNK sintezlaydi (RNK-bog'liq DNK polimeraza, DNK-bog'liq DNK polimeraza va RNKaza H faolligi bilan), korreksiyaga ega emas va yuqori mutatsiya tezligini beradi. Integraza provirus DNK sini xo'jayin xromosomasiga kiritadi. Proteaza poliproteinlarni kesadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Env geni",
+   "content": [
+    "Env geni gp160 prekursor glikoproteinini kodlaydi, u xo'jayin proteazasi (furin) bilan gp120 (yuzaki, SU) va gp41 (transmembran, TM) ga bo'linadi. Ular uchli trimer shaklida virion yuzasida joylashgan. [1, 3]",
+    "gp120 CD4 retseptor va ko'retseptorga (CCR5/CXCR4) bog'lanadi, gp41 membrana qo'shilishini ta'minlaydi. Env eng o'zgaruvchan oqsil, neytrallovchi antitelolar asosiy nishoni, glikozillanish bilan himoyalanadi. Fuziya ingibitorlari (enfuvirtid) gp41 ni nishon oladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Regulyator oqsillar: Tat va Rev",
+   "content": [
+    "Tat (transaktivator, 14 kDa) TAR RNK elementiga va P-TEFb kompleksiga bog'lanib, transkripsiya uzayishini kuchaytiradi, bu virus replikatsiyasi uchun zarur. Tat boshqa hujayra jarayonlariga ham ta'sir qiladi. [1, 6]",
+    "Rev (19 kDa) RRE elementiga bog'lanib, to'liq va bir marta qirqilgan virus RNK larini yadrodan sitoplazmaga eksport qiladi. Rev bo'lmasa, strukturaviy oqsillar sintezlanmaydi. Tat va Rev virus ko'payishining erta va kech bosqichlari o'rtasida o'tishni ta'minlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yordamchi oqsillar",
+   "content": [
+    "Nef (27 kDa) CD4 va MHC-I ni hujayra yuzasidan kamaytiradi, virus yuqumliligini va immunitetdan qochishni oshiradi. Vif APOBEC3G ni parchalab, uning virusga o'tishini oldini oladi. Vpr hujayra siklini G2 fazasida to'xtatadi va yadroga kirishga yordam beradi. [1, 6]",
+    "Vpu (OIV-1) CD4 ni parchalaydi va tetherin ta'sirini bostirib, virus chiqishini osonlashtiradi. OIV-2 da vpu o'rnida vpx bor. Yordamchi oqsillar virus patogenligi va xo'jayin cheklov omillarini bartaraf etish uchun muhim. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Provirus va integratsiya",
+   "content": [
+    "Teskari transkripsiya natijasida RNK dan ikki zanjirli DNK hosil bo'ladi va integraza bilan xo'jayin genomiga qo'shiladi (provirus). Provirus umr bo'yi saqlanadi, ba'zi hujayralarda (xotira CD4 T-hujayralar) latent, shu sababli virusni yo'qotish qiyin. [1, 3]",
+    "Latent rezervuar antiretrovirus davoga ta'sir qilmaydi, davo to'xtatilsa, virus qayta ko'payadi. Latentlikni qaytarish va rezervuarni yo'q qilish strategiyalari («shock and kill») tadqiqotda. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Ifoda va qirqilish",
+   "content": [
+    "Provirus xo'jayin RNK polimeraza II tomonidan transkripsiya qilinadi, bitta uzun RNK dan to'liq uzunlikdagi genom RNK, bir marta qirqilgan (env, vif, vpr, vpu) va ko'p marta qirqilgan (tat, rev, nef) mRNK lar hosil bo'ladi. Alternativ splaysing oqsil xilma-xilligini beradi. [1, 3]",
+    "Oqsillar sintezidan keyin Gag va Gag-Pol hujayra membranasida yig'iladi, virion kurtaklanib chiqadi va proteaza bilan yetiladi. Proteaza ingibitorlari yetilishni to'sadi va noyuqumli zarrachalar hosil bo'ladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Mutatsiya va xilma-xillik",
+   "content": [
+    "Teskari transkriptaza xatolari (taxminan 10^-4–10^-5 nukleotid/tsikl), rekombinatsiya va yuqori virus ishlab chiqarilishi genetik xilma-xillikni hosil qiladi. env geni eng o'zgaruvchan, pol esa nisbatan saqlangan. Bu subtiplar va rekombinant shakllarni hosil qiladi. [1, 7]",
+    "Xilma-xillik immunitetdan qochishga, vaksina yaratishning qiyinligiga va dori chidamliligi paydo bo'lishiga olib keladi. Bemor ichida virus kvazituri sifatida mavjud. Saqlangan hududlar dori va vaksina nishonlari uchun muhim. [5, 8]"
+   ]
+  },
+  {
+   "heading": "OIV-1 va OIV-2 farqi",
+   "content": [
+    "OIV-2 genomi OIV-1 ga o'xshash, lekin vpu o'rniga vpx genini saqlaydi, gen ketma-ketligi 40–60 foiz mos. OIV-2 kam virulent va kam yuqumli, kasallik sekin rivojlanadi. Ayrim dorilarga (nenukleozid teskari transkriptaza ingibitorlari, enfuvirtid) tabiiy chidamli. [1, 5]",
+    "Ikkala tur tashxis testlarida (antigen/antitelo) aniqlanishi kerak. Virus yuklamasi testlari tur uchun maxsus bo'lishi lozim. Genom farqi dori tanlash va laborator tashxis dizaynida hisobga olinadi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Dori nishonlari",
+   "content": [
+    "Genom va oqsillar antiretrovirus dorilar nishonini belgilaydi: teskari transkriptaza (nukleozid va nenukleozid ingibitorlari), proteaza ingibitorlari, integraza ingibitorlari (dolutegravir, raltegravir), kirish ingibitorlari (enfuvirtid, maravirok, fostemsavir), kapsid ingibitori (lenakapavir). [1, 5]",
+    "Dorilar kombinatsiyasi (antiretrovirus davo) virus yuklamasini aniqlanmaydigan darajaga tushiradi. Chidamlilik pol va env genlaridagi mutatsiyalar bilan aniqlanadi. Yangi nishonlar tadqiq qilinmoqda. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Laborator qo'llanishi",
+   "content": [
+    "Genom va oqsillar tashxis nishonlari: p24 antigeni, gp41 va gp120 ga antitelolar (skrining va tasdiqlash), RT-PZR (gag, pol, LTR) virus yuklamasini va provirus DNK sini aniqlaydi. Genotiplash pol genini sekvenirlaydi. [1, 9]",
+    "Subtip env va gag, pol bo'yicha filogenetik tahlil bilan aniqlanadi. Tropizm testi env V3 sohasini tahlil qiladi. Chaqaloqlarda tashxis uchun DNK PZR qo'llanadi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Vaksina yaratishdagi ahamiyati",
+   "content": [
+    "Vaksina antigenlari sifatida Env (gp120, gp140 trimer), Gag va boshqa oqsillar o'rganilgan. Env o'zgaruvchanligi va glikozillanishi keng neytrallovchi antitelolar hosil qilishni qiyinlashtiradi. Mozaik va trimer antigenlar sinovda. [1, 8]",
+    "Hozircha samarali OIV vaksinasi yo'q. Saqlangan hududlar, T-hujayra vaksinalari va keng neytrallovchi antitelolar yo'nalishlari tadqiqotda. Profilaktika pre-ekspozitsion davo va xavfsiz xatti-harakatlarga asoslanadi. [5, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "OIV bilan ishlash xavf guruhi 3 (ko'paytirish uchun), klinik namunalar bilan ishlash ikkinchi darajada. Rekombinant OIV vektorlari (lentivirus) bilan ishlash maxsus xavf baholash va ruxsat talab qiladi. Universal ehtiyot choralari. [11, 12]",
+    "Jarohat holatida postekspozitsion profilaktika. Chiqindi avtoklavlanadi. Virus tashqi muhitda beqaror, dezinfektantlarga sezgir, shuning uchun sirtlar tozalanadi, lekin ehtiyot choralari saqlanadi. [11, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "OIV genomi taxminan 9,7 ming nukleotidli ikkita bir zanjirli RNK nusxasidan iborat bo'lib, gag (MA, CA, NC), pol (proteaza, teskari transkriptaza, integraza) va env (gp120, gp41) strukturaviy genlarini, tat va rev regulyator, hamda nef, vif, vpr, vpu yordamchi genlarini kodlaydi. Bu oqsillar tashxis, dori va vaksina nishonlari bo'lib, genom o'zgaruvchanligi davolash va vaksina yaratishni qiyinlashtiradi. [1, 3, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

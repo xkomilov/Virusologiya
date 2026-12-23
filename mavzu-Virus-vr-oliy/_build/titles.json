@@ -1,0 +1,598 @@
+{
+ "1": {
+  "asl": "Ikki zanjirli DNK saqlovchi viruslar",
+  "yangi": "1. Ikki zanjirli DNK saqlovchi viruslar."
+ },
+ "2": {
+  "asl": "Virus vektorlari.",
+  "yangi": "2. Virus vektorlari."
+ },
+ "3": {
+  "asl": "Gen terapiya.",
+  "yangi": "3. Gen terapiya."
+ },
+ "4": {
+  "asl": "Virulent bakteriofaglar. Ularning bakteriya hujayralari bilan o'zaro bog'lanishi.",
+  "yangi": "4. Virulent bakteriofaglar. Ularning bakteriya hujayralari bilan o'zaro bog'lanishi."
+ },
+ "5": {
+  "asl": "Vaksinalar (tirik, inaktivirlangan, sub'edinik, rekombinant, DNK-vaksinalar).",
+  "yangi": "5. Vaksinalar (tirik, inaktivatsiyalangan, subbirlik, rekombinant, DNK-vaksinalar)."
+ },
+ "6": {
+  "asl": "Asosiy virusga qarshi preparatlar va ularning ta'sir mexanizmi.",
+  "yangi": "6. Asosiy virusga qarshi preparatlar va ularning ta'sir mexanizmi."
+ },
+ "7": {
+  "asl": "Viruslar interferensiyasi.",
+  "yangi": "7. Viruslar interferensiyasi."
+ },
+ "8": {
+  "asl": "Viruslarning o'zgaruvchanlik mexanizmi.",
+  "yangi": "8. Viruslarning o'zgaruvchanlik mexanizmi."
+ },
+ "9": {
+  "asl": "Kana ensefaliti. Tashxisot usuli.",
+  "yangi": "9. Kana ensefaliti. Tashxisot usuli."
+ },
+ "10": {
+  "asl": "Sekvenirlash. Virusologiya sohasida qo'llanilishi.",
+  "yangi": "10. Sekvenirlash. Virusologiya sohasida qo'llanilishi."
+ },
+ "11": {
+  "asl": "Virusning hujayra ichiga reseptor endositoz orqali kirishi.",
+  "yangi": "11. Virusning hujayra ichiga reseptor endositoz orqali kirishi."
+ },
+ "12": {
+  "asl": "Laborator tashxisot sifatini nazorat qilishni ta'minlash tizimining asosiy tarkibiy qismlari.",
+  "yangi": "12. Laborator tashxisot sifatini nazorat qilishni ta'minlash tizimining asosiy tarkibiy qismlari."
+ },
+ "13": {
+  "asl": "Qizamiq. Laborator tashxisoti.",
+  "yangi": "13. Qizamiq. Laborator tashxisoti."
+ },
+ "14": {
+  "asl": "Retroviruslar (OIV/OITS). Laborator tashxisoti.",
+  "yangi": "14. Retroviruslar (OIV/OITS). Laborator tashxisoti."
+ },
+ "15": {
+  "asl": "Test to'plamlari sifatini baholashning asosiy tamoyillari.",
+  "yangi": "15. Test to'plamlari sifatini baholashning asosiy tamoyillari."
+ },
+ "16": {
+  "asl": "Qizilcha. Laborator tashxisoti.",
+  "yangi": "16. Qizilcha. Laborator tashxisoti."
+ },
+ "17": {
+  "asl": "Gerpesning laborator tashxisoti.",
+  "yangi": "17. Gerpesning laborator tashxisoti."
+ },
+ "18": {
+  "asl": "Laboratoriya ichi nazorati. Tashkil etish va amalga oshirish tamoyillari.",
+  "yangi": "18. Laboratoriya ichi nazorati. Tashkil etish va amalga oshirish tamoyillari."
+ },
+ "19": {
+  "asl": "Arbovirus infeksiyalari.",
+  "yangi": "19. Arbovirus infeksiyalari."
+ },
+ "20": {
+  "asl": "Sifatni tashqi baholash usullari.",
+  "yangi": "20. Sifatni tashqi baholash usullari."
+ },
+ "21": {
+  "asl": "Gen injeneriyasi.",
+  "yangi": "21. Gen injeneriyasi."
+ },
+ "22": {
+  "asl": "Quturish. Tashxisot usuli va oldini olish.",
+  "yangi": "22. Quturish. Tashxisot usuli va oldini olish."
+ },
+ "23": {
+  "asl": "Gepadnoviruslar.",
+  "yangi": "23. Gepadnoviruslar."
+ },
+ "24": {
+  "asl": "Viruslarni organizmning himoya omillari ta'siridan uzoqlashtiradigan mexanizmlar.",
+  "yangi": "24. Viruslarni organizmning himoya omillari ta'siridan uzoqlashtiradigan mexanizmlar."
+ },
+ "25": {
+  "asl": "Rotaviruslar. Tashxisot usuli.",
+  "yangi": "25. Rotaviruslar. Tashxisot usuli."
+ },
+ "26": {
+  "asl": "Xavflilik darajasiga ko'ra inson biologik suyuqliklari va OIV infeksiyasida muloqatdan keyingi profilaktika.",
+  "yangi": "26. Xavflilik darajasiga ko'ra inson biologik suyuqliklari va OIV infeksiyasida muloqotdan keyingi profilaktika."
+ },
+ "27": {
+  "asl": "Bakteriyalarning viruslardan farqlari.",
+  "yangi": "27. Bakteriyalarning viruslardan farqlari."
+ },
+ "28": {
+  "asl": "Virusga qarshi immunitet.",
+  "yangi": "28. Virusga qarshi immunitet."
+ },
+ "29": {
+  "asl": "Poliomielit. Etiologiyasi, tashxisoti.",
+  "yangi": "29. Poliomielit. Etiologiyasi, tashxisoti."
+ },
+ "30": {
+  "asl": "Sitomegalovirus infeksiyasining tashxisoti.",
+  "yangi": "30. Sitomegalovirus infeksiyasining tashxisoti."
+ },
+ "31": {
+  "asl": "Qrim Kongo gemorragik isitmasi. Etiologiyasi, tashxisoti.",
+  "yangi": "31. Qrim-Kongo gemorragik isitmasi. Etiologiyasi, tashxisoti."
+ },
+ "32": {
+  "asl": "G'arbiy Nil isitmasi. Etiologiyasi, tashxisoti va epidemiologiyasi.",
+  "yangi": "32. G'arbiy Nil isitmasi. Etiologiyasi, tashxisoti va epidemiologiyasi."
+ },
+ "33": {
+  "asl": "Iksoedral tip simmetriyali viruslar va aralash tip simmetriyali viruslarning morfogenezi.",
+  "yangi": "33. Ikosaedral tip simmetriyali viruslar va aralash tip simmetriyali viruslarning morfogenezi."
+ },
+ "34": {
+  "asl": "CHin chechak. Etiologiyasi, tashxisoti va epidemiologiyasi.",
+  "yangi": "34. Chin chechak. Etiologiyasi, tashxisoti va epidemiologiyasi."
+ },
+ "35": {
+  "asl": "Rabdoviruslar.",
+  "yangi": "35. Rabdoviruslar."
+ },
+ "36": {
+  "asl": "Immunitetning turlari.",
+  "yangi": "36. Immunitetning turlari."
+ },
+ "37": {
+  "asl": "I-patogenlik guruhi gemorragik isitmalari.",
+  "yangi": "37. I-patogenlik guruhi gemorragik isitmalari."
+ },
+ "38": {
+  "asl": "Nuklein kislotalarning turlari.",
+  "yangi": "38. Nuklein kislotalarning turlari."
+ },
+ "39": {
+  "asl": "Parranda grippi. Tashxisot usuli.",
+  "yangi": "39. Parranda grippi. Tashxisot usuli."
+ },
+ "40": {
+  "asl": "Immunoblot.",
+  "yangi": "40. Immunoblot."
+ },
+ "41": {
+  "asl": "Sekin avj oluvchi virusli infeksiyalar.",
+  "yangi": "41. Sekin avj oluvchi virusli infeksiyalar."
+ },
+ "42": {
+  "asl": "OIV infeksiyasining asosiy laborator tekshiruvlari.",
+  "yangi": "42. OIV infeksiyasining asosiy laborator tekshiruvlari."
+ },
+ "43": {
+  "asl": "Viruslarning reproduksiya fazalari.",
+  "yangi": "43. Viruslarning reproduksiya fazalari."
+ },
+ "44": {
+  "asl": "Paragripp viruslari. Tashxisot usuli.",
+  "yangi": "44. Paragripp viruslari. Tashxisot usuli."
+ },
+ "45": {
+  "asl": "Viruslarning hujayra ichiga kirish mexanizmi.",
+  "yangi": "45. Viruslarning hujayra ichiga kirish mexanizmi."
+ },
+ "46": {
+  "asl": "Xantaviruslarning tavsifi.",
+  "yangi": "46. Xantaviruslarning tavsifi."
+ },
+ "47": {
+  "asl": "Vaksinalar turlari.",
+  "yangi": "47. Vaksinalar turlari."
+ },
+ "48": {
+  "asl": "Gemadsorbsiya reaksiyasi.",
+  "yangi": "48. Gemadsorbsiya reaksiyasi."
+ },
+ "49": {
+  "asl": "Efirga chidamli viruslar.",
+  "yangi": "49. Efirga chidamli viruslar."
+ },
+ "50": {
+  "asl": "Viruslarni tasniflash asoslari.",
+  "yangi": "50. Viruslarni tasniflash asoslari."
+ },
+ "51": {
+  "asl": "Murakkab tuzilishga ega viruslar.",
+  "yangi": "51. Murakkab tuzilishga ega viruslar."
+ },
+ "52": {
+  "asl": "Gripp viruslarining antigen shifti.",
+  "yangi": "52. Gripp viruslarining antigen shifti."
+ },
+ "53": {
+  "asl": "Antroponoz virusli infeksiyalar.",
+  "yangi": "53. Antroponoz virusli infeksiyalar."
+ },
+ "54": {
+  "asl": "Adenoviruslar.",
+  "yangi": "54. Adenoviruslar."
+ },
+ "55": {
+  "asl": "Pikornaviruslar.",
+  "yangi": "55. Pikornaviruslar."
+ },
+ "56": {
+  "asl": "Enteroviruslarning turlari.",
+  "yangi": "56. Enteroviruslarning turlari."
+ },
+ "57": {
+  "asl": "Gepatit V virusi genomi.",
+  "yangi": "57. Gepatit B virusi genomi."
+ },
+ "58": {
+  "asl": "Virusli gepatit V vaksinoprofilaktikasi.",
+  "yangi": "58. Virusli gepatit B vaksinoprofilaktikasi."
+ },
+ "59": {
+  "asl": "Quturish virusi tropizmi.",
+  "yangi": "59. Quturish virusi tropizmi."
+ },
+ "60": {
+  "asl": "Odam T-limfotrop virusi.",
+  "yangi": "60. Odam T-limfotrop virusi."
+ },
+ "61": {
+  "asl": "Laminar shkaflar tuzilishi va qo'llanilishi.",
+  "yangi": "61. Laminar shkaflar tuzilishi va qo'llanilishi."
+ },
+ "62": {
+  "asl": "Onkogen viruslar. Tasnifi.",
+  "yangi": "62. Onkogen viruslar. Tasnifi."
+ },
+ "63": {
+  "asl": "Parvovirus V19. Profilaktikasi va laborator tashxisoti.",
+  "yangi": "63. Parvovirus B19. Profilaktikasi va laborator tashxisoti."
+ },
+ "64": {
+  "asl": "Odam papilloma virusining turlari.",
+  "yangi": "64. Odam papilloma virusining turlari."
+ },
+ "65": {
+  "asl": "Virus kapsidi. Kapsidning roli.",
+  "yangi": "65. Virus kapsidi. Kapsidning roli."
+ },
+ "66": {
+  "asl": "Gripp virusining reproduksiyasi haqida gapirib bering.",
+  "yangi": "66. Gripp virusining reproduksiyasi haqida gapirib bering."
+ },
+ "67": {
+  "asl": "Zoonoz virusli infeksiyalar.",
+  "yangi": "67. Zoonoz virusli infeksiyalar."
+ },
+ "68": {
+  "asl": "SARS-CoV-2 virusining tuzilishi.",
+  "yangi": "68. SARS-CoV-2 virusining tuzilishi."
+ },
+ "69": {
+  "asl": "Viroidlar, virusoidlar va virus-satellitlar, ular keltirib chiqaradigan kasalliklar. Tuzilishi. Xususiyatlari.",
+  "yangi": "69. Viroidlar, virusoidlar va virus-satellitlar, ular keltirib chiqaradigan kasalliklar. Tuzilishi. Xususiyatlari."
+ },
+ "70": {
+  "asl": "Lizogen konversiya.",
+  "yangi": "70. Lizogen konversiya."
+ },
+ "71": {
+  "asl": "Mo'tadil faglarning bakteriya hujayrasi bilan o'zaro ta'siri.",
+  "yangi": "71. Mo'tadil faglarning bakteriya hujayrasi bilan o'zaro ta'siri."
+ },
+ "72": {
+  "asl": "Virusning hujayra yuzasida adsorbsiyasi. Reseptorlar va antireseptorlar haqida tushuncha.",
+  "yangi": "72. Virusning hujayra yuzasida adsorbsiyasi. Reseptorlar va antireseptorlar haqida tushuncha."
+ },
+ "73": {
+  "asl": "Birinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi.",
+  "yangi": "73. Birinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi."
+ },
+ "74": {
+  "asl": "Virusning organizmda qolish muddatiga qarab uning organizm bilan o'zaro bog'lanish turlari.",
+  "yangi": "74. Virusning organizmda qolish muddatiga qarab uning organizm bilan o'zaro bog'lanish turlari."
+ },
+ "75": {
+  "asl": "Viruslar arxitekturasi. Virionlar arxitekturasini tavsiflash uchun ishlatiladigan atamalar nomenklaturasi.",
+  "yangi": "75. Viruslar arxitekturasi. Virionlar arxitekturasini tavsiflash uchun ishlatiladigan atamalar nomenklaturasi."
+ },
+ "76": {
+  "asl": "Viruslarning strukturaviy oqsillari. Xususiyatlari. Agregasiya qobiliyati.",
+  "yangi": "76. Viruslarning strukturaviy oqsillari. Xususiyatlari. Agregatsiya qobiliyati."
+ },
+ "77": {
+  "asl": "Prionlar. Tuzilishi. Xususiyatlari. Prionlar keltirib chiqaradigan kasalliklar.",
+  "yangi": "77. Prionlar. Tuzilishi. Xususiyatlari. Prionlar keltirib chiqaradigan kasalliklar."
+ },
+ "78": {
+  "asl": "Ikkinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi.",
+  "yangi": "78. Ikkinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi."
+ },
+ "79": {
+  "asl": "Mo'tadil bakteriofaglar. Ularning bakteriya hujayralari bilan o'zaro bog'lanishi.",
+  "yangi": "79. Mo'tadil bakteriofaglar. Ularning bakteriya hujayralari bilan o'zaro bog'lanishi."
+ },
+ "80": {
+  "asl": "Viruslarning murakkab oqsillari, vazifalari.",
+  "yangi": "80. Viruslarning murakkab oqsillari, vazifalari."
+ },
+ "81": {
+  "asl": "Virusli infeksiyalar patogenezining xususiyatlari va virusli infeksiyalarning rivojlanish bosqichlari.",
+  "yangi": "81. Virusli infeksiyalar patogenezining xususiyatlari va virusli infeksiyalarning rivojlanish bosqichlari."
+ },
+ "82": {
+  "asl": "O'smaga qarshi immunitet.",
+  "yangi": "82. O'smaga qarshi immunitet."
+ },
+ "83": {
+  "asl": "Biologik preparatlarning zamonaviy tasnifi.",
+  "yangi": "83. Biologik preparatlarning zamonaviy tasnifi."
+ },
+ "84": {
+  "asl": "Viruslarning chidamliligi.",
+  "yangi": "84. Viruslarning chidamliligi."
+ },
+ "85": {
+  "asl": "Oqsim (Yashur) virusi.",
+  "yangi": "85. Oqsim (Yashur) virusi."
+ },
+ "86": {
+  "asl": "Immunofluoressensiya usuli.",
+  "yangi": "86. Immunofluorestsensiya usuli."
+ },
+ "87": {
+  "asl": "Viruslar indikasiyasi.",
+  "yangi": "87. Viruslar indikatsiyasi."
+ },
+ "88": {
+  "asl": "Neytralizasiya reaksiyasi.",
+  "yangi": "88. Neytralizatsiya reaksiyasi."
+ },
+ "89": {
+  "asl": "DNK-zond haqida gapirib bering.",
+  "yangi": "89. DNK-zond haqida gapirib bering."
+ },
+ "90": {
+  "asl": "Poliomielitni tekshirishda bemor zardobini inaktivasiya qilish usuli va davomiyligi.",
+  "yangi": "90. Poliomielitni tekshirishda bemor zardobini inaktivatsiya qilish usuli va davomiyligi."
+ },
+ "91": {
+  "asl": "Viruslar oqsilining sintezi.",
+  "yangi": "91. Viruslar oqsilining sintezi."
+ },
+ "92": {
+  "asl": "Interferonning ta'sir qilish mexanizmi.",
+  "yangi": "92. Interferonning ta'sir qilish mexanizmi."
+ },
+ "93": {
+  "asl": "Retroviruslarda genetik axborotning uzatilish yo'lini ko'rsating.",
+  "yangi": "93. Retroviruslarda genetik axborotning uzatilish yo'lini ko'rsating."
+ },
+ "94": {
+  "asl": "Laboratoriyaning \"iflos\" maydonining ventilyasiya turi.",
+  "yangi": "94. Laboratoriyaning iflos maydonining ventilyatsiya turi."
+ },
+ "95": {
+  "asl": "Virusologik va serologik tadqiqotlar uchun material yig'ish muddatlarini ko'rsating.",
+  "yangi": "95. Virusologik va serologik tadqiqotlar uchun material yig'ish muddatlarini ko'rsating."
+ },
+ "96": {
+  "asl": "Hujayra kulturalari bilan ishlashda kesishuvchi kontaminasiyaning oldini olish choralari.",
+  "yangi": "96. Hujayra kulturalari bilan ishlashda kesishuvchi kontaminatsiyaning oldini olish choralari."
+ },
+ "97": {
+  "asl": "Arbovirus infeksiyalarni virusologik tekshirish usullari.",
+  "yangi": "97. Arbovirus infeksiyalarni virusologik tekshirish usullari."
+ },
+ "98": {
+  "asl": "Epizootologik va epidemiologik jarayonlar indikatorlarini aniqlash.",
+  "yangi": "98. Epizootologik va epidemiologik jarayonlar indikatorlarini aniqlash."
+ },
+ "99": {
+  "asl": "Laboratoriyalar akkreditasiyasi.",
+  "yangi": "99. Laboratoriyalar akkreditatsiyasi."
+ },
+ "100": {
+  "asl": "Rikketsiozlarning laborator tashxisoti.",
+  "yangi": "100. Rikketsiozlarning laborator tashxisoti."
+ },
+ "101": {
+  "asl": "Biologik xavsizlik shkaflari.",
+  "yangi": "101. Biologik xavfsizlik shkaflari."
+ },
+ "102": {
+  "asl": "Spiral simmetriya turiga ega bo'lgan qobiqsiz viruslarning yig'ilishi.",
+  "yangi": "102. Spiral simmetriya turiga ega bo'lgan qobiqsiz viruslarning yig'ilishi."
+ },
+ "103": {
+  "asl": "Laboratoriya tekshiruvlar sifatini uzluksiz oshirish konsepsiyasi.",
+  "yangi": "103. Laboratoriya tekshiruvlar sifatini uzluksiz oshirish konsepsiyasi."
+ },
+ "104": {
+  "asl": "Biologik xavfsizlik darajalari.",
+  "yangi": "104. Biologik xavfsizlik darajalari."
+ },
+ "105": {
+  "asl": "Xantavirus infeksiyalarining laborator tashxisoti.",
+  "yangi": "105. Xantavirus infeksiyalarining laborator tashxisoti."
+ },
+ "106": {
+  "asl": "Laboratoriyalarni bioxavfsizlik mezonlari bo'yicha baholash.",
+  "yangi": "106. Laboratoriyalarni bioxavfsizlik mezonlari bo'yicha baholash."
+ },
+ "107": {
+  "asl": "Koronavirus infeksiyalarining turlari.",
+  "yangi": "107. Koronavirus infeksiyalarining turlari."
+ },
+ "108": {
+  "asl": "Qobiqli viruslarning morfogenezi.",
+  "yangi": "108. Qobiqli viruslarning morfogenezi."
+ },
+ "109": {
+  "asl": "SARS-CoV-2 ning eng keng tarqalgan mutasiyalari.",
+  "yangi": "109. SARS-CoV-2 ning eng keng tarqalgan mutatsiyalari."
+ },
+ "110": {
+  "asl": "Yaqin Sharq Respirator Sindromi. Tashxisot usuli.",
+  "yangi": "110. Yaqin Sharq Respirator Sindromi. Tashxisot usuli."
+ },
+ "111": {
+  "asl": "Odam papilloma virusining onkogen shtammlari.",
+  "yangi": "111. Odam papilloma virusining onkogen shtammlari."
+ },
+ "112": {
+  "asl": "Suyuqlik sitologiya usuli.",
+  "yangi": "112. Suyuqlik sitologiya usuli."
+ },
+ "113": {
+  "asl": "Grippga qarshi vaksina turlari.",
+  "yangi": "113. Grippga qarshi vaksina turlari."
+ },
+ "114": {
+  "asl": "Viruslarning Baltimor tasnifi.",
+  "yangi": "114. Viruslarning Baltimor tasnifi."
+ },
+ "115": {
+  "asl": "Virus antigenlarini aniqlash usullari.",
+  "yangi": "115. Virus antigenlarini aniqlash usullari."
+ },
+ "116": {
+  "asl": "Rinovirus infeksiyasi. Tashxisot usuli.",
+  "yangi": "116. Rinovirus infeksiyasi. Tashxisot usuli."
+ },
+ "117": {
+  "asl": "Suvchechak. Yuqish yo'llari. Tashxisot usuli.",
+  "yangi": "117. Suvchechak. Yuqish yo'llari. Tashxisot usuli."
+ },
+ "118": {
+  "asl": "Maymun chechagi virusi. Tashxisot usuli.",
+  "yangi": "118. Maymun chechagi virusi. Tashxisot usuli."
+ },
+ "119": {
+  "asl": "PZRning asosiy bosqichlari.",
+  "yangi": "119. PZRning asosiy bosqichlari."
+ },
+ "120": {
+  "asl": "Virusli pnevmoniyani keltirib chiqaruvchi viruslar.",
+  "yangi": "120. Virusli pnevmoniyani keltirib chiqaruvchi viruslar."
+ },
+ "121": {
+  "asl": "Metapnevmovirus infeksiyasi. Tashxisot usuli.",
+  "yangi": "121. Metapnevmovirus infeksiyasi. Tashxisot usuli."
+ },
+ "122": {
+  "asl": "Denge virusining laborator tashxisoti.",
+  "yangi": "122. Denge virusining laborator tashxisoti."
+ },
+ "123": {
+  "asl": "SARS-CoV virusining SARS-CoV-2 virusidan farqi.",
+  "yangi": "123. SARS-CoV virusining SARS-CoV-2 virusidan farqi."
+ },
+ "124": {
+  "asl": "RNK turlari.",
+  "yangi": "124. RNK turlari."
+ },
+ "125": {
+  "asl": "Viruslarning kelib chiqishi haqidagi gipotezalar. Virusli infeksiyalarga qarshi kurashish strategiyasi va taktikasini ishlab chiqishda ularning ahamiyati.",
+  "yangi": "125. Viruslarning kelib chiqishi haqidagi gipotezalar. Virusli infeksiyalarga qarshi kurashish strategiyasi va taktikasini ishlab chiqishda ularning ahamiyati."
+ },
+ "126": {
+  "asl": "Zika virusi. Laborator tashxisoti.",
+  "yangi": "126. Zika virusi. Laborator tashxisoti."
+ },
+ "127": {
+  "asl": "Elektron mikroskopiya usuli. Qo'llanish sohasi.",
+  "yangi": "127. Elektron mikroskopiya usuli. Qo'llanish sohasi."
+ },
+ "128": {
+  "asl": "Epshteyn-Barr virusining etiologiyasi. Tashxisot usuli.",
+  "yangi": "128. Epshteyn-Barr virusining etiologiyasi. Tashxisot usuli."
+ },
+ "129": {
+  "asl": "Viruslarni izolyasiya qilish. Afzalliklari.",
+  "yangi": "129. Viruslarni izolyatsiya qilish. Afzalliklari."
+ },
+ "130": {
+  "asl": "Immunoglobulinlarning tuzilishi va vazifalari.",
+  "yangi": "130. Immunoglobulinlarning tuzilishi va vazifalari."
+ },
+ "131": {
+  "asl": "Bir zanjirli RNK saqlovchi viruslar.",
+  "yangi": "131. Bir zanjirli RNK saqlovchi viruslar."
+ },
+ "132": {
+  "asl": "Transkripsiya va translyasiya.",
+  "yangi": "132. Transkripsiya va translyatsiya."
+ },
+ "133": {
+  "asl": "Strukturaviy va regulyator oqsillar.",
+  "yangi": "133. Strukturaviy va regulyator oqsillar."
+ },
+ "134": {
+  "asl": "Mutasiyalar tasnifi.",
+  "yangi": "134. Mutatsiyalar tasnifi."
+ },
+ "135": {
+  "asl": "Parotit. Tashxisot usuli.",
+  "yangi": "135. Parotit. Tashxisot usuli."
+ },
+ "136": {
+  "asl": "Immunoxemilyuminissent tahlil usulining tamoyillari.",
+  "yangi": "136. Immunoxemilyuminissent tahlil usulining tamoyillari."
+ },
+ "137": {
+  "asl": "Faol immunizasiyaning passiv immunizasiyadan asosiy ustunliklari.",
+  "yangi": "137. Faol immunizatsiyaning passiv immunizatsiyadan asosiy ustunliklari."
+ },
+ "138": {
+  "asl": "Viruslar rekombinasiyasi.",
+  "yangi": "138. Viruslar rekombinatsiyasi."
+ },
+ "139": {
+  "asl": "SARS-CoV-2 shtammlarini sanab bering.",
+  "yangi": "139. SARS-CoV-2 shtammlarini sanab bering."
+ },
+ "140": {
+  "asl": "MikroRNK",
+  "yangi": "140. MikroRNK."
+ },
+ "141": {
+  "asl": "Bokavirus infeksiyasi. Etiologiyasi va tashxisoti.",
+  "yangi": "141. Bokavirus infeksiyasi. Etiologiyasi va tashxisoti."
+ },
+ "142": {
+  "asl": "OIV tasnifi.",
+  "yangi": "142. OIV tasnifi."
+ },
+ "143": {
+  "asl": "RSV infeksiyasi. Tashxisot usullari.",
+  "yangi": "143. RSV infeksiyasi. Tashxisot usullari."
+ },
+ "144": {
+  "asl": "Virusga qarshi dori vositalariga chidamlilikni aniqlash.",
+  "yangi": "144. Virusga qarshi dori vositalariga chidamlilikni aniqlash."
+ },
+ "145": {
+  "asl": "Gripp viruslarining antigen dreyfi.",
+  "yangi": "145. Gripp viruslarining antigen dreyfi."
+ },
+ "146": {
+  "asl": "OIVga tabiiy turg'unlik (mutasiya SSR5-delta 32)",
+  "yangi": "146. OIVga tabiiy turg'unlik (mutatsiya CCR5-delta 32)."
+ },
+ "147": {
+  "asl": "Nuklein kislotalarni ekstraksiya qilish usullari",
+  "yangi": "147. Nuklein kislotalarni ekstraksiya qilish usullari."
+ },
+ "148": {
+  "asl": "Ebola virusi tomonidan chaqirilgan kasallik. Etiologiya va tashxisoti",
+  "yangi": "148. Ebola virusi tomonidan chaqirilgan kasallik. Etiologiya va tashxisoti."
+ },
+ "149": {
+  "asl": "OIV genomi va kodlovchi oqsillar",
+  "yangi": "149. OIV genomi va kodlovchi oqsillar."
+ }
+}

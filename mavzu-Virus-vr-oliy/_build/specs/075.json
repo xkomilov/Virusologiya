@@ -1,0 +1,112 @@
+{
+ "number": 75,
+ "title": "75. Viruslar arxitekturasi. Virionlar arxitekturasini tavsiflash uchun ishlatiladigan atamalar nomenklaturasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus arxitekturasi virionning tuzilishi, ya'ni uning tarkibiy qismlari va ularning joylashuvi. Arxitekturani tavsiflash uchun xalqaro nomenklatura ishlatiladi: virion, nukleokapsid, kapsid, kapsomer, nukleoid, qobiq, tikan va boshqalar. Aniq atamalar viruslarni tasniflash va tavsiflashga imkon beradi. [1, 2]",
+    "Ushbu mavzuda asosiy atamalar, oddiy va murakkab virionlar, kapsid simmetriyasi, qobiq, matriks, tegument, o'zak, fermentlar, kapsomer tuzilishi, triangulyatsiya soni va arxitekturani o'rganish usullari ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Asosiy atamalar",
+   "content": [
+    "Virion yetilgan, yuqumli virus zarrachasi, uning tarkibida nuklein kislota va oqsil bo'ladi. Genom virusning nuklein kislotasi. Kapsid genomni o'rab turuvchi oqsil qobiq. Kapsomer kapsidning morfologik birligi, ya'ni elektron mikroskopda ko'rinadigan oqsil klasteri. [1, 2]",
+    "Nukleokapsid nuklein kislota va unga bog'langan kapsid oqsillari majmuasi. Qobiq, ya'ni peplos yoki superkapsid, virionni o'rab turuvchi lipoprotein membrana. Peplomer qobiq yuzasidagi o'simta, ya'ni tikan. Bu atamalar virion tuzilishini aniq tasvirlash uchun ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Protomer va strukturaviy birliklar",
+   "content": [
+    "Protomer kapsidning strukturaviy birligi, bir yoki bir necha oqsil zanjirdan iborat. Kapsomer bir necha protomerdan iborat. Masalan, pikornavirus protomeri VP1, VP2, VP3 va VP4 oqsillaridan, kapsomer esa bu protomerlarning besh nusxasidan, ya'ni pentamerdan tashkil topadi. [1, 2]",
+    "Pentonlar ikosaedr uchlarida, geksonlar qirra va yoqlarida joylashgan kapsomerlar. Adenovirusda 12 penton va 240 geksonni ajratish mumkin. Atamalar tuzilma elementlarini tasvirlashni aniqlashtiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oddiy va murakkab virionlar",
+   "content": [
+    "Oddiy, ya'ni qobiqsiz, virion faqat nukleokapsiddan iborat. Murakkab, ya'ni qobiqli, virion nukleokapsid va qobiqdan iborat, ba'zan qo'shimcha qatlamlar: matriks va tegument. Bu bo'linish virus xossalari, dezinfeksiyaga chidamliligi va yuqish yo'liga bog'liq. [1, 3]",
+    "Eng murakkab tuzilishga poksviruslar va katta bakteriofaglar ega: ularda o'zak, lateral tanachalar, tashqi qobiq va dum bor. Murakkab arxitektura virusning o'z fermentlarini olib yurishi va mustaqilligini oshiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Simmetriya",
+   "content": [
+    "Kapsid simmetriyasi uch turga bo'linadi: ikosaedral (kubsimon), spiral va murakkab. Ikosaedral kapsid 12 uch, 20 yoq va 30 qirrali. Spiral kapsidda oqsil birliklari nuklein kislota atrofida spiral bo'ylab joylashadi. Murakkab kapsid bu turlarni birlashtiradi. [1, 2]",
+    "Simmetriya turi elektron mikroskopiya va rentgen difraksiyasi bilan aniqlanadi. U virusning shakli, barqarorligi va yig'ilish usulini belgilaydi. Ikosaedral viruslarda kapsomerlar soni T-soni bilan ifodalanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Triangulyatsiya soni",
+   "content": [
+    "Kaspar-Klug nazariyasiga ko'ra, katta ikosaedral kapsidlar bir xil oqsil birliklaridan, kvazi-ekvivalent joylashuv bilan, hosil bo'ladi. Triangulyatsiya soni T bir yoqda nechta kvazi-ekvivalent muhit borligini ko'rsatadi. Subbirliklar soni 60 ga ko'paytirilgan T ga teng. [1, 3]",
+    "T=1 da kapsid 60 subbirlikdan iborat, T=3 da 180, T=7 da 420 va hokazo. Bu nazariya viruslar tuzilishini tasniflashda ishlatiladi va rentgen kristallografiya ma'lumotlari bilan tasdiqlangan. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Spiral nukleokapsid",
+   "content": [
+    "Spiral nukleokapsidda nukleoprotein RNK ni o'rab, ipsimon yoki tayoqchasimon tuzilma hosil qiladi. Tamaki mozaikasi virusi qobiqsiz tayoqcha. Ko'pchilik qobiqli RNK viruslarida spiral nukleokapsid qobiq ichida joylashgan: gripp, qizamiq, quturish. [1, 2]",
+    "Spiral tuzilma moslashuvchan, kapsid uzunligi genom uzunligiga bog'liq. Bunday virionlar plevromorf yoki ipsimon shaklda bo'lishi mumkin. Elektron mikroskopiyada «baliq suyagi» shakli ko'rinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Qobiq va tikanlar",
+   "content": [
+    "Qobiq hujayra membranasidan olinadi va virus glikoproteinlarini saqlaydi. Tikanlar, ya'ni peplomerlar, antigenlikni va retseptorga bog'lanishni ta'minlaydi. Gripp virusida ikki turdagi tikan: gemagglyutinin va neyraminidaza. [1, 3]",
+    "Qobiqning tagida matriks oqsili bo'lib, qobiq va nukleokapsidni bog'laydi. Gerpesviruslarda kapsid va qobiq o'rtasida tegument, ya'ni oqsil qatlam bor. Bu qatlamlar virus yig'ilishi va hujayraga kirgandan keyingi faoliyatda ishtirok etadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genom joylashuvi",
+   "content": [
+    "Genom virion ichida kapsid yoki nukleokapsid bilan o'ralgan. Qobiqsiz ikosaedral viruslarda u kapsid ichida zich o'ralgan, spiral viruslarda esa oqsil bilan birga spiral shaklida. Retroviruslarda ikki nusxa RNK bor. [1, 2]",
+    "Segmentlangan genomlar, masalan gripp va rotavirus, har bir segment alohida nukleokapsidda joylashadi. Genom ichidagi fermentlar, ya'ni polimeraza va teskari transkriptaza, virion tarkibiga kiradi. Bu tuzilish virus xususiyatlarini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virion fermentlari",
+   "content": [
+    "Ba'zi virionlar fermentlarni olib yuradi. Manfiy RNK viruslarida RNK-bog'liq RNK polimeraza, retroviruslarda teskari transkriptaza, integraza va proteaza, gripp virusida neyraminidaza, poksviruslarda transkripsiya fermentlari. Bu fermentlar virus hayot sikli uchun zarur. [1, 3]",
+    "Fermentlarning mavjudligi virus ko'payishining hujayra tashqarisida boshlanishiga imkon beradi. Ular dori nishonlari va tashxis markerlari bo'lib xizmat qiladi. Virion fermentlari xossalari taksonomiyada ham ishlatiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Arxitekturani o'rganish usullari",
+   "content": [
+    "Elektron mikroskopiya, ayniqsa salbiy kontrast va krio-elektron mikroskopiya, virion shakli, o'lchami va simmetriyasini ko'rsatadi. Rentgen kristallografiya atom darajasida kapsid va glikoprotein tuzilishini beradi. Atomik kuch mikroskopiyasi sirtni tasvirlaydi. [3, 4]",
+    "Biokimyoviy usullar, ya'ni elektroforez, massa-spektrometriya, virion tarkibini aniqlaydi: oqsillar, lipidlar, uglevodlar. Bu ma'lumot virion arxitekturasining molekulyar tavsifini tuzishga imkon beradi. Ma'lumotlar tuzilma bazalarida saqlanadi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Nomenklaturaning ahamiyati",
+   "content": [
+    "Standart atamalar viruslarni tavsiflashni bir xil qiladi: ICTV oila va avlod tavsifida simmetriya, qobiq, o'lcham va genom tuzilishini ko'rsatadi. Bu xalqaro aloqa uchun muhim, chunki turli tillarda yozilgan ma'lumotlarni bir-biri bilan solishtirish mumkin. [1, 2]",
+    "Aniq nomenklatura tashxis va o'qitishda ham ahamiyatli: talabalar va mutaxassislar virion qismlarini ayni terminlar bilan nomlaydi. Noto'g'ri atamalar chalkashlikka, ya'ni virion va virus, kapsid va nukleokapsid kabilarni aralashtirishga olib keladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Arxitektura va amaliy ahamiyat",
+   "content": [
+    "Virion arxitekturasi dezinfeksiya, tashxis va dori tanlashda hisobga olinadi. Qobiqli viruslar lipid eritgichlarga sezgir, qobiqsizlar chidamli. Kapsid oqsili va glikoproteinlar vaksina antigenlari. Fermentlar dori nishonlari. [5, 7]",
+    "Yangi virusni tavsiflashda avval morfologiya, ya'ni o'lcham, qobiq va simmetriya, aniqlanadi, so'ng genom ketma-ketligi. Bu ikki ma'lumot virus oilasini belgilaydi. Tuzilishni bilish biologik xavfsizlik darajasini baholashga ham yordam beradi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus arxitekturasi nuklein kislota, kapsid, kapsomerlar, qobiq, tikanlar, matriks, tegument va fermentlardan iborat bo'lib, ikosaedral, spiral yoki murakkab simmetriyaga ega. Aniq xalqaro atamalar virionlarni bir xil tavsiflash, tasniflash va ularning xususiyatlarini belgilash uchun ishlatiladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

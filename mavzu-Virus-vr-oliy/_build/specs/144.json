@@ -1,0 +1,135 @@
+{
+ "number": 144,
+ "title": "144. Virusga qarshi dori vositalariga chidamlilikni aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusga qarshi dori vositalariga chidamlilik virus populyatsiyasida dori ta'sirida ko'payishni davom ettiruvchi mutant variantlarning tanlanishi natijasida paydo bo'ladi. U davolashning samarasizlanishiga va chidamli virus tarqalishiga olib keladi. Chidamlilikni aniqlash OIV, gepatit B va C, gripp, gerpesviruslar, SARS-CoV-2 uchun muhim. [1, 2]",
+    "Ushbu mavzuda chidamlilik mexanizmlari, genotipik va fenotipik tahlillar, namuna tayyorlash, sekvenirlash usullari, talqin tizimlari, OIV, gepatit, gripp, gerpesviruslar misollari, klinik qo'llanishi, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Chidamlilik mexanizmlari",
+   "content": [
+    "Dori ta'sirida virus nishon oqsilidagi mutatsiyalar tufayli dori bilan bog'lanishi kamayadi yoki dori faolligini oladi. Yuqori mutatsiya tezligi va ko'p virus zarrachalari (OIV, gepatit B va C, gripp) chidamli variantlarning tez tanlanishiga olib keladi. [1, 4]",
+    "Chidamlilik birlamchi (dorini hech qachon olmagan bemorda, chidamli virus yuqishi) va ikkilamchi (davolash paytida) bo'ladi. Dori kombinatsiyalari va yuqori genetik to'siq (bir necha mutatsiya kerak) chidamlilik paydo bo'lishini kamaytiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Genotipik usullar",
+   "content": [
+    "Genotipik tahlil dori nishoni genidagi mutatsiyalarni aniqlaydi: sekvenirlash (Sanger yoki keyingi avlod), maxsus PZR, gibridizatsiya. Natija ma'lum chidamlilik mutatsiyalari ro'yxati bilan solishtiriladi. Usul tez (kunlar) va nisbatan arzon. [3, 6]",
+    "Afzalliklari: tezlik, keng tarqalganlik, kam xavf (tirik virus kerak emas). Cheklovlari: noma'lum mutatsiyalar talqini, aralash populyatsiyada kam chastotali variantlar sezilmasligi (Sanger sezgirligi 15–20 foiz atrofida). [3, 7]"
+   ]
+  },
+  {
+   "heading": "Fenotipik usullar",
+   "content": [
+    "Fenotipik tahlil virus dori sezgirligini to'g'ridan-to'g'ri o'lchaydi: bemor virusining nishon geni (proteaza, teskari transkriptaza, integraza) laboratoriya virusiga kiritiladi (rekombinant virus) yoki virus hujayra kulturasida dori konsentratsiyalari bilan o'stiriladi. Natija IC50 yoki katlama o'zgarishi sifatida beriladi. [3, 4]",
+    "Fenotipik usul murakkab, qimmat va sekin, lekin ko'p mutatsiyalar yig'indisi ta'sirini beradi. Gerpesviruslar, gripp neyraminidaza ingibitorlari va yangi dorilar uchun ishlatiladi. Natijalar genotipik talqinni tasdiqlaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Namuna va saqlash",
+   "content": [
+    "Namuna sifatida plazma (OIV, gepatit C va B), nafas yo'llari surtmasi (gripp, SARS-CoV-2), qon, to'qima ishlatiladi. Virus yuklamasi yetarli bo'lishi kerak (OIV uchun odatda 500–1000 nusxa/ml dan yuqori). Namuna dori qabul qilish davrida olinadi, chunki dori to'xtatilgach, yovvoyi virus qaytadi. [2, 3]",
+    "Namuna sovuq zanjirda tez yuboriladi, plazma ajratiladi va muzlatiladi (minus 70 °C). RNK ajratiladi, RT-PZR bilan kuchaytiriladi. Bemor haqida davolash tarixi ma'lumoti talqin uchun zarur. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Sekvenirlash usullari",
+   "content": [
+    "Sanger sekvenirlash gen sohalarini ketma-ketligini aniqlaydi, aralash tarkibni ko'rsatadi. Keyingi avlod sekvenirlash (NGS) kam chastotali variantlarni (1–5 foiz) aniqlaydi va chuqur tahlil beradi. NGS genomni to'liq tahlil qilish va ko'p namunalarni bir vaqtda ishlashga imkon beradi. [3, 6]",
+    "Bioinformatika mutatsiyalarni aniqlaydi va chidamlilik algoritmlariga yuboradi. Sifat nazorati (qamrov, ketma-ketlik sifati) talab etiladi. Kontaminatsiyaning oldini olish muhim, chunki bir namunadagi mutatsiya boshqa natijaga o'tishi mumkin. [6, 8]"
+   ]
+  },
+  {
+   "heading": "Talqin tizimlari",
+   "content": [
+    "Mutatsiyalar chidamlilikka ta'siriga qarab talqin qilinadi: Stenford HIVdb ma'lumotlar bazasi, IAS-USA mutatsiya ro'yxatlari, ANRS va Rega algoritmlari. Natija «sezgir», «past darajada chidamli», «o'rta», «yuqori darajada chidamli» deb beriladi. [1, 2]",
+    "Algoritmlar yangi ma'lumotlar bilan yangilanadi, shu sababli talqin sanasi va versiyasi ko'rsatiladi. Talqin ixtisoslashgan mutaxassis tomonidan, bemor davolash tarixi bilan birga qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "OIV chidamliligi",
+   "content": [
+    "OIV da chidamlilik tahlili proteaza, teskari transkriptaza va integraza genlarini qamrab oladi. Misol mutatsiyalar: M184V (lamivudin, emtritsitabin), K103N (efavirenz, nevirapin), K65R (tenofovir), integraza: Q148H, N155H. Tropizm testi CCR5 antagonistlari uchun. [1, 2]",
+    "Chidamlilik testi davolashni boshlashdan oldin (birlamchi chidamlilik) va virologik samarasizlikda (viremiya qaytishi) o'tkaziladi. Natija dori rejimini tanlashga yordam beradi. Chidamlilik OIV bilan davolash dasturlarining muhim muammosi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Gepatit B va C chidamliligi",
+   "content": [
+    "Gepatit B da lamivudin va adefovirga chidamlilik YMDD (rtM204V/I) va boshqa polimeraza mutatsiyalari bilan, entekavir va tenofovirga chidamlilik past. Gepatit B ni genotipik tahlil qilish ma'lum mutatsiyalarni aniqlaydi. [1, 9]",
+    "Gepatit C da to'g'ridan-to'g'ri ta'sir qiluvchi dorilarga (NS3/4A, NS5A, NS5B ingibitorlari) chidamlilik resistentlik bilan bog'liq o'rinbosarlar (RAS) orqali, ayniqsa NS5A. Samarasizlikdan keyin genotip va RAS tahlili qayta davolash rejimini tanlashga yordam beradi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Gripp va SARS-CoV-2",
+   "content": [
+    "Gripp virusida neyraminidaza ingibitorlariga (oseltamivir) chidamlilik H275Y (N1) mutatsiyasi bilan, baloksavirga PA I38T o'rinbosari bilan, M2 ingibitorlariga (adamantanlar) S31N bilan bog'liq. Kuzatuv virus sezgirligini genotipik va fenotipik usullar bilan baholaydi. [1, 11]",
+    "SARS-CoV-2 da nirmatrelvir (nsp5 proteaza), remdesivir (nsp12 polimeraza) va monoklonal antitelolarga chidamlilik mutatsiyalari tadqiq qilinadi. Immuniteti susaygan va uzoq infeksiyali bemorlarda chidamli variantlar paydo bo'lishi mumkin. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Gerpesviruslar va boshqalar",
+   "content": [
+    "Sitomegalovirusda gansiklovirga chidamlilik UL97 kinaza va UL54 polimeraza mutatsiyalari bilan. Gerpes simpleks va suvchechak viruslarida asiklovirga chidamlilik timidinkinaza va polimeraza mutatsiyalari bilan, ko'pincha immuniteti susaygan bemorlarda. [1, 10]",
+    "Tashxis fenotipik yoki genotipik tahlil, mutatsiyalar bilan solishtirish orqali. Chidamlilik davolash natijasi yomon bo'lganda gumon qilinadi. Muqobil dorilar (foskarnet, sidofovir) qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Klinik qo'llanishi",
+   "content": [
+    "Chidamlilik tahlili davolash rejasini tanlash, samarasizlik sababini aniqlash, yuqumli chidamli virusni aniqlash va epidemiologik kuzatuv uchun ishlatiladi. U shaxsiylashtirilgan davolashga imkon beradi. [1, 5]",
+    "Natijalar shifokor va laboratoriya mutaxassisi tomonidan birgalikda talqin qilinadi. Davolash samarasi virus yuklamasi bilan kuzatiladi. Chidamlilik aniqlansa, rejim tezda o'zgartiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Kuzatuv va aholi darajasi",
+   "content": [
+    "Chidamlilik aholi darajasida kuzatiladi: JSST OIV chidamliligi kuzatuv dasturlari, gripp virusi antivirus sezgirligi tarmog'i. Ma'lumotlar davolash standartlarini tanlashda (birinchi qator rejimlari) va dorilar tanlashda ishlatiladi. [2, 11]",
+    "Chidamlilikni oldini olish: davolashga rioya qilish (adherentlik), kombinatsiyalangan davo, dorilarni oqilona qo'llash, monitoring, ortiqcha antiviral qo'llashdan saqlanish. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Chidamlilik tahlili laboratoriyalari sifat nazorati dasturlarida, tashqi baholashda ishtirok etadi. Ichki nazorat sifatida ma'lum mutatsiyali namunalar ishlatiladi. Sekvenirlash sifati va bioinformatik talqin tekshiriladi. Natija hujjatlashtiriladi. [8, 13]",
+    "Reagent partiyalari va asbob kalibrovkasi nazorat qilinadi. Xodimlar maxsus tayyorgarlikdan o'tadi. Talqin algoritmlari versiyalari yoziladi. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Chidamlilik tahlili klinik namunalarni ishlatadi: OIV, gepatit B va C qon orqali yuqadi, universal ehtiyot choralari qo'llanadi. Fenotipik tahlil tirik virus yoki rekombinant virus bilan ishlashni talab qiladi, shu sababli yuqori xavfsizlik darajasida. [14, 15]",
+    "Chiqindi avtoklavlanadi. Polimeraza zanjir reaksiyasi laboratoriyasida kontaminatsiyadan himoya zarur. Xodimlar emlanadi va jarohat holatida profilaktika oladi. [14, 16]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusga qarshi dori chidamliligi nishon oqsil mutatsiyalari tufayli paydo bo'ladi va genotipik (sekvenirlash) hamda fenotipik (dori sezgirligini o'lchash) usullar bilan aniqlanadi. Natija ma'lumotlar bazalari asosida talqin qilinadi va OIV, gepatit, gripp, gerpesviruslar va SARS-CoV-2 davolashini tanlash, kuzatuv va chidamlilikni oldini olishda qo'llanadi. [1, 3, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
