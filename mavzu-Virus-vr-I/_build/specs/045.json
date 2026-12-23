@@ -1,0 +1,132 @@
+{
+ "number": 45,
+ "title": "45. Spesifik immunitet.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Spesifik, ya'ni adaptiv, immunitet ma'lum antigenni taniydigan, unga aniq javob beradigan va xotira hosil qiladigan himoya tizimi. U B-limfotsitlar (gumoral) va T-limfotsitlar (hujayraviy) vositasida amalga oshadi. Spesifik immunitet sekin, lekin kuchli va uzoq davom etuvchi himoyani ta'minlaydi, shu sababli emlashning asosi. [1, 2]",
+    "Ushbu mavzuda spesifik immunitet tushunchasi, xususiyatlari, a'zolari va hujayralari, antigenlar, B va T hujayra javobi, MHC molekulalari, antigenni taqdim etish, immun xotira, gumoral va hujayraviy javob, virusga qarshi himoya, tartibga solish va patologiyasi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tushuncha va xususiyatlari",
+   "content": [
+    "Spesifik immunitet nospesifik immunitetdan antigenga o'ziga xoslik, xotira, xilma-xillik, o'zini va begonani ajratish (tolerantlik) bilan farqlanadi. Birlamchi javob 5–10 kunda rivojlanadi, qayta uchrashuvda javob tezroq va kuchliroq bo'ladi. [1, 3]",
+    "Immunitet tabiiy (infeksiyadan keyin) va sun'iy (vaksinadan keyin), faol va passiv bo'lishi mumkin. Virusga qarshi javobda ikkala qanot (gumoral va hujayraviy) ishtirok etadi, tug'ma immunitet esa uni boshlab beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Immun tizim a'zolari",
+   "content": [
+    "Markaziy a'zolar: suyak ko'migi (B-hujayralar yetiladi) va timus (T-hujayralar yetiladi). Periferik a'zolar: limfa tugunlari, taloq, shilliq qavat bilan bog'liq limfoid to'qima (bodomsimon bezlar, Peyer pilakchalari). Antigen limfa tugunlarida taqdim etiladi, javob shu yerda boshlanadi. [1, 2]",
+    "Limfotsitlar qon va limfa orqali sirkulyatsiya qiladi va infeksiya o'chog'iga yo'naladi. Limfa tugunlari kattalashishi infeksiya paytida faol immun javobning belgisi. Immun tizim yoshga qarab o'zgaradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antigenlar",
+   "content": [
+    "Antigen immun javobni chaqiruvchi va unga bog'lanuvchi molekula. Virus antigenlari kapsid oqsillari, qobiq glikoproteinlari va ichki oqsillar. Immunogenlik antigenning kattaligi, murakkabligi, begonaligi va miqdoriga bog'liq. Epitop, ya'ni antigenning antitelo bog'lanadigan qismi. [1, 2]",
+    "Oqsil antigenlar T-bog'liq javob chaqiradi, polisaxaridlar T-mustaqil. Adjuvantlar immun javobni kuchaytiradi. Vaksinalar antigenning immunogen va xavfsiz shaklini beradi. Haptenlar oqsil bilan birikkanda immunogen bo'ladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "MHC molekulalari",
+   "content": [
+    "Asosiy gistomos'moslik kompleksi (MHC, odamda HLA) T-hujayralar uchun antigen peptidlarni taqdim etadi. I sinf molekulalari barcha yadroli hujayralarda, hujayra ichi antigenlarni (virus peptidlari) CD8 T-hujayralarga ko'rsatadi. II sinf molekulalari antigen taqdim etuvchi hujayralarda, tashqi antigenlarni CD4 T-hujayralarga ko'rsatadi. [1, 3]",
+    "HLA polimorfizmi populyatsiyada immun javobning xilma-xilligini ta'minlaydi, ayrim allellar infeksiya kechishiga ta'sir qiladi (OIV da HLA-B*57). Transplantatsiyada HLA mosligi muhim. Viruslar MHC-I ni kamaytirib, T-hujayralardan qochishi mumkin. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Antigenni taqdim etish",
+   "content": [
+    "Dendrit hujayralar va makrofaglar antigenni yutib, peptidlarga parchalaydi va MHC bilan birga yuzada ko'rsatadi. Faollashgan dendrit hujayralar limfa tuguniga ko'chib, naiv T-hujayralarni faollashtiradi. Bu uchun bog'lanish va qo'shimcha signallar (kostimulyatsiya, sitokinlar) zarur. [1, 3]",
+    "B-hujayralar ham antigenni taqdim eta oladi. Taqdim etish sifati javob turini belgilaydi. Vaksina adjuvantlari dendrit hujayralarni faollashtiradi. Viruslar taqdim etish jarayonini buzishi mumkin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "T-limfotsitlar",
+   "content": [
+    "T-hujayralar uch asosiy turga bo'linadi: CD4 T-yordamchilar (Th1, Th2, Th17, Tfh) sitokin ishlab chiqarib, javobni yo'naltiradi; CD8 sitotoksik T-hujayralar zararlangan hujayralarni o'ldiradi; regulyator T-hujayralar javobni cheklaydi. Ularning retseptori (TCR) antigen-MHC kompleksini taniydi. [1, 2]",
+    "Virus infeksiyasida CD8 T-hujayralar zararlangan hujayralarni perforin va granzimlar bilan nobud qilib, infeksiyani nazorat qiladi. CD4 T-hujayralar B-hujayralarga yordam beradi. OIV CD4 T-hujayralarni zararlab, immun tizimni buzadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "B-limfotsitlar va antitelolar",
+   "content": [
+    "B-hujayralar antigenni yuza immunoglobulin bilan taniydi, T-yordamchi bilan faollashadi va plazma hujayrasiga aylanib, antitelolar ishlab chiqaradi. Antitelolar virusni neytrallaydi, opsonizatsiya va komplementni faollashtiradi. Sinflar: IgM, IgG, IgA, IgE, IgD. [1, 2]",
+    "Germinal markazlarda affinitet yetilishi va sinf almashinuvi sodir bo'ladi, xotira B-hujayralar va uzoq yashovchi plazma hujayralari hosil bo'ladi. Natijada uzoq muddatli himoya shakllanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Gumoral va hujayraviy javob",
+   "content": [
+    "Gumoral javob hujayradan tashqaridagi viruslarni (kirishdan oldin), hujayraviy javob zararlangan hujayralarni (ichki virus) yo'q qiladi. Ikkalasi bir-birini to'ldiradi: antitelolar infeksiyani to'xtatadi, T-hujayralar uni tozalaydi. Nuqsonlar turli infeksiyalarga moyillik tug'diradi. [1, 2]",
+    "Gripp, qizamiq, suvchechak kabi infeksiyalarda ikkala qanot zarur. Vaksinalar ularni turlicha rag'batlantiradi: inaktivlangan asosan gumoral, tirik va mRNK vaksinalar hujayraviy javobni ham beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Immun xotira",
+   "content": [
+    "Birlamchi javobdan keyin xotira B va T hujayralar saqlanadi. Qayta uchrashuvda ular tez faollashib, tezkor va kuchli javob beradi (ikkilamchi javob). Xotira davomiyligi antigen turiga bog'liq: qizamiq, sariq isitma uzoq, gripp, koronavirus qisqa. [1, 4]",
+    "Booster dozalar xotirani mustahkamlaydi. Tirik vaksinalar uzoqroq xotira beradi. Immun xotira emlash dasturlarining asosi va infeksiyadan keyingi qayta infeksiyaga qarshi himoyani belgilaydi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Virusga qarshi spesifik himoya",
+   "content": [
+    "Virusga qarshi himoyada antitelolar (ayniqsa shilliq qavat IgA va zardob IgG) virusni neytrallaydi; CD8 T-hujayralar zararlangan hujayralarni o'ldiradi; CD4 T-hujayralar javobni muvofiqlashtiradi. Interferon va NK-hujayralar tug'ma qanot sifatida yordam beradi. [1, 2]",
+    "Ba'zi viruslar spesifik immunitetdan qochadi: antigen o'zgaruvchanlik (gripp, OIV), latentlik (gerpesviruslar), immun hujayralarni zararlash (OIV, EBV), MHC ni kamaytirish. Qochish usullari vaksina yaratishni qiyinlashtiradi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Tolerantlik va tartibga solish",
+   "content": [
+    "Immun tizim o'zini begonadan ajratadi: markaziy tolerantlik (timus va ko'mikda o'ziga reaktiv hujayralar yo'qoladi) va periferik tolerantlik (regulyator T-hujayralar, anergiya). Bu autoimmun kasalliklarni oldini oladi. [1, 3]",
+    "Tartibga solish buzilsa, autoimmunitet yoki ortiqcha yallig'lanish rivojlanadi. Infeksiyadan keyin javob so'nadi, xotira qoladi. Immun javob muvozanati sog'liq uchun muhim, haddan tashqari javob (sitokin to'foni) zararli. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Patologiya",
+   "content": [
+    "Spesifik immunitet buzilishlari: tug'ma va orttirilgan immun tanqisliklari (OITS, kimyoterapiya, transplantatsiyadan keyingi immunosupressiya), allergiya (IgE), autoimmun kasalliklar va immunokompleks kasalliklar. Immun tanqislikda virus infeksiyalari og'ir va uzoq kechadi. [1, 5]",
+    "Immun tanqisligi bor odamlar tirik vaksinalarga qarshi ko'rsatmaga ega. Davolash: immunoglobulin, antiviral dorilar, immunomodulyatorlar. Immunitet holati laborator baholanadi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Laborator baholash",
+   "content": [
+    "Spesifik immunitet antitelolar (serologiya), limfotsitlar subpopulyatsiyalari (oqimli sitometriya: CD3, CD4, CD8, CD19), T-hujayra funksiyasi (interferon-gamma testlari), immunoglobulin darajalari bilan baholanadi. OIV da CD4 soni muhim ko'rsatkich. [5, 10]",
+    "Emlashdan keyingi himoya antitelo titri bilan baholanadi (gepatit B, qizamiq, qizilcha, quturish). Natijalar yosh normasi va klinik ma'lumot bilan talqin qilinadi. [4, 10]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Immunologik tadqiqotlar uchun hujayralar va zardoblar yuqumli bo'lishi mumkin: universal ehtiyot choralari, biologik xavfsizlik shkafi va himoya vositalari qo'llanadi. Oqimli sitometriyada hujayralar fiksatsiya qilinadi. Chiqindi dezinfeksiya qilinadi. [11, 12]",
+    "Immuniteti susaygan xodimlar xavfli namunalar bilan ishlamaydi. Xodimlar emlanadi. Hayvon immunizatsiyasi bo'yicha ish ruxsat va etik nazorat bilan o'tkaziladi. [11, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Spesifik immunitet antigenni aniq taniydigan, xotira hosil qiladigan, B-hujayralar (antitelolar) va T-hujayralar (CD4, CD8) vositasidagi adaptiv himoya tizimi. U MHC orqali antigen taqdim etilishiga, birlamchi va ikkilamchi javobga asoslanadi, virusga qarshi himoya va emlash samaradorligi, shuningdek tashxis uchun serologik ko'rsatkichlarni belgilaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

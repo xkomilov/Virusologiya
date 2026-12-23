@@ -3,3 +3,5 @@
 - 1, 11, 18, 21, 23: yangi yozildi; raqamlar va tasnif umumiy darslik bilimiga tayanadi, sahifalar ochilmagan. 23: IFT inkubatsiya vaqtlari va suyultirish ishlab chiqaruvchi ko'rsatmasiga bog'liq, umumiy tavsif berilgan.
 - 24–39: ichki sifat nazorati (Westgard qoidalari), avariya choralari (dezinfeksiya ta'sir vaqti, postekspozitsion profilaktika muddatlari), yuqish yo'llari (R0 qiymatlari), onkoviruslar va vaksina turlari umumiy darslik va xalqaro amaliyot bilan yozilgan; milliy sanitariya qoidalari va emlash kalendari bilan solishtirilmagan.
 - 29: SHHV kiyish/yechish ketma-ketligi umumiy xalqaro amaliyotga asoslangan; muassasaning ichki ko'rsatmasi bilan moslash kerak.
+- 41–61: gripp tiplari, gepatit B virion va markerlari (genotiplar, o'lchamlar, serologik kombinatsiyalar), spesifik immunitet, virusga qarshi immunitet va elektron mikroskopiya umumiy darslik bilimiga tayanadi; antigen testi sezgirligi va HBV genotiplari tarqalishi taxminiy.
+- 53: sarlavhadagi «VGV» manbadagi qisqartma saqlandi (virusli gepatit B).
