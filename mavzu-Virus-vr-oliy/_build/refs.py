@@ -48,3 +48,6 @@ REFS.update({
  'WSMA': "World Health Organization. Smallpox. https://www.who.int/health-topics/smallpox",
  'WRAB': "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
 })
+REFS.update({
+ 'WEBO': "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+})

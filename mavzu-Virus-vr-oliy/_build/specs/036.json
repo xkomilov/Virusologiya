@@ -1,0 +1,103 @@
+{
+ "number": 36,
+ "title": "36. Immunitetning turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunitet organizmning o'ziga yot agentlar, jumladan viruslar, bakteriyalar va o'zgargan hujayralardan himoyalanish qobiliyatidir. U kelib chiqishi, shakllanish yo'li, yo'nalishi va davomiyligi bo'yicha turlarga bo'linadi. Turlarni bilish infeksiyani tushunish, emlash va davolashni rejalashtirish uchun zarur. [1, 2]",
+    "Ushbu mavzuda tug'ma va orttirilgan, faol va passiv, tabiiy va sun'iy, gumoral va hujayraviy, steril va nosteril, mahalliy va umumiy immunitet turlari hamda ularning amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tug'ma immunitet",
+   "content": [
+    "Tug'ma, ya'ni xususiy yoki konstitutsional immunitet turga xos bo'lib, irsiy beriladi va organizmga infeksiya bilan oldin uchrashmasdan ham ta'sir qiladi. Uni teri, shilliq qavat, lizotsim, komplement, interferon, fagotsitlar va tabiiy killerlar ta'minlaydi. [1, 2]",
+    "Misol uchun, odam itlar vabosi virusiga, hayvonlar esa qizamiqqa sezgir emas. Tug'ma immunitet har doim bir xil kuch bilan ishlaydi va xotira hosil qilmaydi. U infeksiyaning dastlabki soatlarida birinchi himoya chizig'i bo'lib, keyingi javobning yo'nalishini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Orttirilgan immunitet",
+   "content": [
+    "Orttirilgan immunitet hayot davomida infeksiya yoki emlash natijasida shakllanadi. U antigenga xos, limfotsitlar orqali amalga oshadi va xotira hosil qiladi. Qayta uchrashuvda javob tez va kuchli bo'ladi, shu bois qizamiq va suvchechak ko'pincha bir marta o'tadi. [1, 2]",
+    "Orttirilgan immunitet gumoral va hujayraviy qismga bo'linadi. Ikkala yo'nalish T-xelper hujayralar bilan uyg'unlikda ishlaydi. Himoya darajasi antigen turiga, dozasiga, kirish yo'liga va organizm holatiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Faol immunitet",
+   "content": [
+    "Faol immunitetni organizm o'zi hosil qiladi: kasallikdan keyin yoki vaksinadan so'ng. U sekin, odatda bir-ikki haftada rivojlanadi, lekin uzoq, ko'p yillar yoki umrbod saqlanadi. Tabiiy faol immunitet kasallikdan, sun'iy faol immunitet esa emlashdan keyin paydo bo'ladi. [1, 4]",
+    "Faol immunitetning ustunligi immun xotira va uzoq himoyadir. Kamchiligi — tez himoya bera olmasligi va immun tanqisligi bor shaxslarda yetarli bo'lmasligidir. Shuning uchun xavfli kontaktdan keyin faol va passiv usullar birga qo'llanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Passiv immunitet",
+   "content": [
+    "Passiv immunitetda tayyor antitelolar organizmga tashqaridan beriladi. Tabiiy passiv immunitet onadan yo'ldosh orqali yoki ona suti bilan o'tadi va chaqaloqni bir necha oy himoya qiladi. Sun'iy passiv immunitet immun zardob yoki immunoglobulin yuborish orqali yaratiladi. [1, 4]",
+    "U darhol ta'sir qiladi, lekin qisqa muddat, bir necha hafta davom etadi va xotira hosil qilmaydi. Quturish, gepatit B, qizilcha va suvchechak ekspozitsiyasida immunoglobulin qo'llanadi. Zardob preparatlari allergik reaksiya berishi mumkin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Gumoral va hujayraviy immunitet",
+   "content": [
+    "Gumoral immunitet antitelolar orqali amalga oshadi, ular erkin virusni neytrallaydi va fagotsitoz, komplement bilan yo'q qiladi. Hujayraviy immunitet T-limfotsitlar, makrofag va tabiiy killerlar tomonidan, virus joylashgan hujayralarni yo'q qilish orqali amalga oshadi. [1, 2]",
+    "Virusli infeksiyalarda ikkala yo'nalish muhim: antitelolar tarqalishni to'xtatadi, hujayraviy javob esa virusni hujayradan tozalaydi. Ba'zi infeksiyalarda biri ustun bo'ladi, masalan gerpesda hujayraviy, enteroviruslarda gumoral javob asosiy. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Steril va nosteril immunitet",
+   "content": [
+    "Steril immunitetda qo'zg'atuvchi organizmdan butunlay yo'qoladi va qayta zararlanishdan himoya saqlanadi, masalan qizamiq, suvchechak, poliomielitdan keyin. Bunday immunitet uzoq muddatli. [1, 2]",
+    "Nosteril immunitet qo'zg'atuvchi organizmda saqlanib turganda mavjud bo'ladi va uning yo'qolishi bilan susayadi. Gerpes, gepatit B va OIV shu turga kiradi. Bunday holat latentlik va persistensiya bilan bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mahalliy va umumiy immunitet",
+   "content": [
+    "Mahalliy immunitet shilliq qavat va teri darajasida paydo bo'ladi, bunda sekretor IgA asosiy rol o'ynaydi. U nafas va ichak yo'llari orqali kiradigan viruslarga qarshi birinchi to'siq. Tirik og'iz vaksinalari shu immunitetni yaxshi hosil qiladi. [1, 4]",
+    "Umumiy immunitet butun organizmni qamrab olib, qon va to'qimalardagi antitelo va hujayralar bilan bog'liq. Inaktivatsiyalangan inyeksion vaksinalar umumiy IgG javobini hosil qiladi, lekin shilliq qavatda himoya kuchsiz bo'lishi mumkin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Guruh immuniteti",
+   "content": [
+    "Guruh immuniteti aholining katta qismi immunitetga ega bo'lganda, emlanmagan shaxslarning ham himoyalanishidir. Chunki qo'zg'atuvchi tarqala olmaydi. Zarur qamrov infeksiyaning yuqumlilik darajasiga bog'liq: qizamiq uchun juda yuqori, boshqalar uchun pastroq. [1, 4]",
+    "Emlash qamrovining pasayishi guruh immunitetini buzadi va epidemiyalarga olib keladi. Shu sababli emlash faqat shaxsni emas, jamiyatni ham himoya qiladi. Immun tanqisligi bor shaxslar uchun bu yagona himoya bo'lishi mumkin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Maxsus va nomaxsus immunitet",
+   "content": [
+    "Nomaxsus omillar har qanday yot agentga qarshi ishlaydi: to'siqlar, fagotsitoz, interferon, komplement. Maxsus immunitet esa muayyan antigenga yo'naltirilgan: antitelolar va T-hujayralar. Ikkalasi o'zaro bog'liq: nomaxsus javob maxsusni ishga tushiradi. [2, 3]",
+    "Hozirgi qarashga ko'ra, tug'ma tizim ham ma'lum tarzda o'rgatilishi mumkin, ya'ni «o'rgatilgan immunitet». Bu hodisa ayrim vaksinalarning, masalan BCJ ning, tegishli bo'lmagan infeksiyalarga qarshi ham ta'sirini tushuntirishi mumkin. [3]"
+   ]
+  },
+  {
+   "heading": "Immunitetni baholash",
+   "content": [
+    "Immunitet darajasi antitelolarni aniqlash yoki hujayraviy javobni o'lchash bilan baholanadi. Immunoferment tahlili, neytrallash reaksiyasi va boshqa serologik usullar yordamida antitelo titri aniqlanadi. Himoya titri infeksiyaga qarab belgilanadi. [2, 4]",
+    "Hujayraviy immunitet limfotsit subpopulatsiyalari, ya'ni CD4 va CD8 hujayralarini sanash, funksional sinov va sitokinlar bilan tekshiriladi. Natija emlash samarasi, immun tanqisligi va davolash nazorati uchun ishlatiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Immunitetning buzilishlari",
+   "content": [
+    "Immun tizim haddan tashqari javob bersa allergiya va avtoimmun kasalliklar paydo bo'ladi, yetarli bo'lmasa immun tanqisligi rivojlanadi. Tug'ma tanqislik tug'ilishdan, orttirilgani, masalan OIV, o'smalar, dorilar tufayli bo'ladi. [1, 2]",
+    "Immun tanqisligida tirik vaksinalar xavfli bo'lishi mumkin, shuning uchun emlash tavsiyalari individual belgilanadi. Virusli infeksiyalar bunday bemorlarda uzoq davom etadi va og'ir kechadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunitet kelib chiqishi bo'yicha tug'ma va orttirilgan, hosil bo'lish yo'li bo'yicha faol va passiv, mexanizmi bo'yicha gumoral va hujayraviy, xotira bo'yicha steril va nosteril turlarga bo'linadi. Turlarni to'g'ri farqlash emlash, immunoglobulin qo'llash va immun holatni baholash qarorlarini asoslaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016."
+ ]
+}
