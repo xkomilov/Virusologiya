@@ -1,0 +1,411 @@
+@49 IFTni amalga oshirish uchun foydalaniladigan asosiy va yordamchi uskunalar.
+## Kirish
+Immunoferment tahlil (IFT) ishonchli natija berishi uchun maxsus uskunalar majmuasi talab qilinadi. Ular asosiy (tahlil to'g'ridan-to'g'ri bog'liq) va yordamchi (ishni ta'minlovchi) guruhlarga bo'linadi. Har bir uskunaning aniqligi, tozaligi va muntazam kalibrovkasi natija sifatiga bevosita ta'sir qiladi. {HOU, LQ}
+Ushbu mavzuda asosiy uskunalar (ridyer, yuvgich, termostat, pipetkalar), yordamchi jihozlar (markazdan qochirgich, muzlatgich, shkaf), avtomatik tizimlar, kalibrovka, texnik xizmat, hujjatlashtirish va xavfsizlik ketma-ket ko'rib chiqiladi. {HOU, LQ}
+## Uskunalar tasnifi
+Asosiy uskunalar tahlil bosqichlarini bajaradi: pipetkalash, inkubatsiya, yuvish va optik o'lchash. Yordamchi uskunalar namunani tayyorlash, saqlash, xavfsiz ishlash va ma'lumotlarni qayta ishlashni ta'minlaydi. Ikkala guruh ham sifat tizimi nazoratida bo'ladi. {HOU, LQ}
+Uskunalar ro'yxati, pasporti va javobgar shaxsi aniq bo'lishi kerak. {LQ, ISO15}
+## Spektrofotometr (ridyer)
+Plastinka ridyeri chuqurchalardagi rang zichligini (optik zichlik) tegishli to'lqin uzunligida (odatda 450 nm, mos qiymatlar 620–650 nm taqqoslash uchun) o'lchaydi. Qurilma ishga tushishdan oldin tekshiruvdan o'tadi, filtrlari va lampasi muntazam almashtiriladi. Natija kompyuterga uzatiladi va hisoblanadi. {HOU, LQ}
+Qurilma changdan va yorug'likdan himoyalanadi, plastinka tubi toza bo'lishi kerak. {HOU, LQ}
+## Plastinka yuvgich
+Yuvgich chuqurchalardagi bog'lanmagan komponentlarni olib tashlaydi. Qo'lda yuvish noaniq, avtomatik yuvgich bir xil natija beradi. Nasadkalar tiqilib qolmasligi, hajm to'g'ri sozlanishi va qoldiq suyuqlik so'rib olinishi muhim. Har ishdan keyin tizim distillangan suv bilan chayiladi. {HOU, LQ}
+Yuvgich sifati fon qiymati bilan nazorat qilinadi. {HOU, LQ}
+## Termostat va inkubator
+Inkubatsiya aniq haroratda (odatda 37 °C) bir tekis o'tishi kerak. Quruq termostat yoki namlik kamerasi plastinkani bir xil isitadi, bug'lanishni kamaytiradi. Harorat datchigi va muntazam tekshiruv chetdagi chuqurchalar effektini oldini oladi. Plastinkalar plyonka bilan yopiladi. {HOU, LQ}
+Shaker (aralashtirgich) ayrim testlarda reaksiyani tezlashtiradi. {HOU, LQ}
+## Mikropipetkalar
+Bir va ko'p kanalli, o'zgaruvchan hajmli pipetkalar namuna va reagentni aniq o'lchaydi. Ko'p kanalli pipetka vaqtni qisqartiradi, lekin uchlar mahkam o'rnatilishi kerak. Pipetkalar yiliga kamida bir marta kalibrovka qilinadi va kunlik tekshiriladi. Filtrli uchlar aerozol xavfini kamaytiradi. {LQ, ISO15}
+Pipetka tozaligi va to'g'ri saqlanishi aniqlikni ta'minlaydi. {LQ, HOU}
+## Avtomatik IFT tizimlari
+Avtomatik analizatorlar barcha bosqichlarni (pipetkalash, inkubatsiya, yuvish, o'lchash) o'zi bajaradi, shu sababli inson xatosi kamayadi, ish tezligi oshadi. Ular kam xodim bilan ko'p namunani tekshiradi, shtrix-kod bilan ishlaydi. Qimmat, texnik xizmat va reagent ta'minoti talab qiladi. {HOU, LQ}
+Xemilyuminessent analizatorlar yuqori sezgirlikka ega. {HOU, ISO15}
+## Biologik xavfsizlik shkafi
+Yuqumli namuna bilan ishlash (suyultirish, zardobni olish) II sinf shkafida o'tkaziladi. U havo oqimi bilan xodimni, namunani va atrof-muhitni himoyalaydi. Shkaf har yili sertifikatlanadi, filtr almashtiriladi. Ishdan oldin va keyin yuzalar dezinfeksiya qilinadi. {WBM, SP1}
+Shkaf ichiga ortiqcha narsa qo'yilmaydi. {WBM, SP2}
+## Markazdan qochirgich
+Qon namunasidan zardob yoki plazma ajratish, cho'kma olish uchun ishlatiladi. Germetik rotorlar aerozolni ushlaydi. Muvozanat saqlanadi, tezlik va vaqt to'g'ri tanlanadi. Har ishdan keyin tozalanadi, jurnal yuritiladi. {WBM, LQ}
+Avariya (idish sinishi) bo'lsa, maxsus algoritm bajariladi. {WBM, SP2}
+## Muzlatgich va sovutgich
+Reagentlar (2–8 °C), namunalar va kontrollar (minus 20 °C yoki past) saqlanadi. Harorat datchik va jurnal bilan nazorat qilinadi, signal tizimi bor. Reagent va namuna uchun alohida jihozlar yoki javonlar ajratiladi. Elektr uzilishiga qarshi zaxira bo'ladi. {LQ, ISO15}
+Eshikni keraksiz ochish harorat o'zgarishiga olib keladi. {LQ, HOU}
+## Yordamchi jihozlar
+Vorteks (aralashtirish), suv hammomi, analitik tarozi, pH-metr, suv tozalash tizimi (distillyator yoki deionizator), taymer, termometr, mikrosentrifuga, plastinka plyonkalari, tomchi idishlar, ko'rsatkichli paketlar. Ular reagent tayyorlash va ishlov berishda ishlatiladi. {HOU, LQ}
+Suv sifati (tozaligi, o'tkazuvchanligi) reaksiyaga ta'sir qiladi. {HOU, LQ}
+## Sarflov materiallari
+Filtrli uchlar, mikroprobirkalar, polistirol plastinkalar (IFT uchun mo'ljallangan, oldindan qoplangan), reagent idishlari, qo'lqoplar, himoya xalatlari, yutuvchi qog'oz. Plastinkalar tozaligi va muddati tekshiriladi. Sarflov materiallari alohida omborda saqlanadi. {HOU, LQ}
+## Kompyuter va dasturiy ta'minot
+Ridyer dasturi optik zichlikni yozadi, chegara qiymatini hisoblaydi, kalibrovka egri chizig'ini tuzadi va natijani chiqaradi. Axborot tizimi natijalarni bemorlar bilan bog'laydi. Dasturiy sozlamalar o'zgartirilishi nazorat qilinadi, ma'lumotlarning nusxasi saqlanadi. {LQ, ISO15}
+Kirish parol bilan cheklanadi. {LQ, ISO15}
+## Kalibrovka va tekshirish
+Uskunalar muntazam kalibrovka qilinadi: ridyer (optik tekshiruv plastinkasi bilan), pipetkalar (gravimetrik), termostat (referens termometr), yuvgich (hajm). Kalibrovka sanasi va natijasi yoziladi. Muddati o'tgan yoki nosoz uskuna ishlatilmaydi. {LQ, ISO15}
+Kalibrovkani akkreditatsiyalangan tashkilot o'tkazishi mumkin. {LQ, ISO15}
+## Texnik xizmat
+Ishlab chiqaruvchi yo'riqnomasiga mos kunlik, haftalik va yillik xizmat o'tkaziladi: tozalash, nasadkalar tekshiruvi, filtrlarni almashtirish, lampa tekshiruvi. Nosozlik haqida xabar beriladi, ta'mirdan keyin qayta tekshiriladi. Zaxira qismlar mavjud bo'lishi foydali. {LQ, ISO15}
+## Uskuna pasporti va jurnali
+Har bir uskunaga pasport (model, seriya, o'rnatilgan sana, mas'ul), ekspluatatsiya jurnali (foydalanish, tozalash, nosozlik) va kalibrovka jurnali yuritiladi. Bu izlanuvchanlikni ta'minlaydi va audit uchun kerak. Yangi uskuna ishga tushirishdan oldin tekshiruvdan o'tadi. {LQ, ISO15}
+## Biologik xavfsizlik
+Uskunalar bilan ishlashda qo'lqop, xalat va ko'zoynak kiyiladi. Yuzalar muntazam dezinfeksiya qilinadi, ridyerga suyuqlik tushsa, darhol tozalanadi. Yuvgich chiqindisi dezinfektantga tushiriladi. Ta'mirdan oldin uskuna dezinfeksiya qilinadi. {WBM, SP1}
+Xodimlar emlanadi va o'qitiladi. {WBM, SP2}
+## Uskunani tanlash mezonlari
+Uskuna tanlashda sezgirlik, takrorlanuvchanlik, ish unumdorligi, xizmat ko'rsatish imkoniyati, narx va xavfsizlik hisobga olinadi. Kichik laboratoriya uchun qo'lda ishlaydigan jihozlar, yirik markaz uchun avtomatik tizimlar mos. Tanlovdan oldin sinov va validatsiya o'tkaziladi. {LQ, ISO15}
+Ishlab chiqaruvchi yordami va zaxira qismlar mavjudligi ham muhim. {LQ, ISO15}
+## Xulosa
+IFT uchun asosiy uskunalar ridyer, yuvgich, termostat va mikropipetkalar, yordamchi uskunalar biologik xavfsizlik shkafi, markazdan qochirgich, muzlatgich va suv tozalash tizimi hisoblanadi. Ularning kalibrovkasi, texnik xizmati, hujjatlashtirilishi va xavfsizligi natija ishonchliligini ta'minlaydi. {HOU, LQ, WBM}
+
+@50 Laboratoriyada SOP nima uchun kerak?
+## Kirish
+SOP (Standard Operating Procedure, standart ish yo'riqnomasi) laboratoriyada bajariladigan har bir jarayonni bosqichma-bosqich tasvirlaydigan yozma hujjat. U ishni bir xil, xavfsiz va sifatli bajarishga imkon beradi. SOP sifat tizimining asosi hisoblanadi va laboratoriya akkreditatsiyasida majburiy talab. {LQ, ISO15}
+Ushbu mavzuda SOP tushunchasi, uning maqsadlari, tarkibi, turlari, ishlab chiqish, tasdiqlash, joriy etish, nazorat, yangilash, xodimlarni o'qitish va xavfsizlikdagi roli ketma-ket ko'rib chiqiladi. {LQ, ISO15}
+## SOP tushunchasi
+SOP muayyan ishni (namuna olish, PZR, IFT, dezinfeksiya, avariya) qanday bajarish kerakligi haqidagi aniq, qisqa, ketma-ket yo'riqnoma. U barcha xodimlar bir xil usulda ishlashini ta'minlaydi, shaxsiy odatlarga bog'liqlikni kamaytiradi. {LQ, ISO15}
+Yozma SOP tajribasiz xodimni ham ishga o'rgatish imkonini beradi. {LQ, ISO15}
+## SOPning maqsadlari
+Asosiy maqsadlar: natija bir xilligi va ishonchliligini ta'minlash, xatolarni kamaytirish, xodim va atrof-muhit xavfsizligini saqlash, yangi xodimlarni o'qitish, vazifalarni aniq taqsimlash va nazorat qilish imkonini yaratish. SOP laboratoriya bilimini saqlaydi va xodim almashinuvidan keyin ham uzluksizlikni ta'minlaydi. {LQ, ISO15}
+## Sifat tizimidagi o'rni
+Sifat tizimi hujjatlar ierarxiyasiga asoslanadi: sifat qo'llanmasi, siyosat, SOPlar, ish yo'riqnomalari va yozuvlar. SOP bu tizimning ish darajasidagi qismi. Ichki audit va akkreditatsiya baholovchilari SOPning mavjudligi va unga amal qilinishini tekshiradi. {ISO15, LQ}
+SOPsiz sifatni isbotlash mumkin emas. {ISO15, LQ}
+## SOP turlari
+Laboratoriyada texnik SOPlar (namuna olish, tahlil usullari, uskuna bilan ishlash), xavfsizlik SOPlari (dezinfeksiya, to'kilish, chiqindi, avariya), ma'muriy SOPlar (hujjatlar nazorati, shikoyatlar, audit) va sifat SOPlari (ichki nazorat, kalibrovka) bo'ladi. Har bir muhim jarayon uchun alohida SOP yoziladi. {LQ, ISO15}
+## SOP tarkibi
+Odatiy SOP tarkibi: nomi va raqami, maqsadi, qo'llanish sohasi, javobgar shaxslar, atamalar, kerakli jihoz va reagentlar, xavfsizlik talablari, bosqichma-bosqich tavsif, natijani baholash, nazorat, yozuvlar, tarixi va tasdiqlash sanasi. Matn aniq, qisqa va tushunarli bo'lishi kerak. {LQ, ISO15}
+Sxemalar va rasmlar ishni osonlashtiradi. {LQ, ISO15}
+## Ishlab chiqish jarayoni
+SOP amaliy ishni biladigan xodim tomonidan tuziladi, boshqa xodimlar bilan muhokama qilinadi va sinovdan o'tkaziladi. Matn haqiqiy ish usuliga mos bo'lishi shart. Keyin biologik xavfsizlik mas'uli va sifat mas'uli ko'rib chiqadi. {LQ, ISO15}
+Ishlab chiqarishda xalqaro talablarga va usul validatsiyasiga tayaniladi. {ISO15, LQ}
+## Tasdiqlash va nazorat
+SOP laboratoriya rahbari tomonidan tasdiqlanadi, versiya raqami va kuchga kirish sanasini oladi. Hujjatlar nazorati tizimi eskirgan versiyalar ishlatilishini oldini oladi. Ish joyida faqat joriy versiya bo'ladi, eskilari arxivga olinadi. {LQ, ISO15}
+Nusxalar ro'yxatga olinadi. {LQ, ISO15}
+## Joriy etish va o'qitish
+Yangi yoki o'zgargan SOP bilan xodimlar tanishtiriladi, o'qitiladi va imzo qo'yadi. Amaliy o'qitish va malakani baholash SOPni tushunishni ta'minlaydi. Yangi xodim SOP bo'yicha nazorat ostida ishlaydi. {LQ, ISO15}
+O'qitish yozuvlari saqlanadi. {LQ, ISO15}
+## Amalga oshirilishini nazorat qilish
+Rahbar va sifat mas'uli SOPga amal qilinishini kuzatadi: kuzatuv, yozuvlarni ko'rib chiqish, ichki audit. Chetlanish aniqlansa, sabab topiladi: SOP noto'g'ri yoki xodim bajarmagan. Tuzatuvchi harakat belgilanadi. {LQ, ISO15}
+Nazorat jazolash emas, sifatni yaxshilash uchun. {LQ, ISO15}
+## Yangilash
+SOP muntazam (odatda yiliga bir marta) va usul, uskuna, reagent yoki xavf o'zgarganda qayta ko'rib chiqiladi. O'zgarishlar tarixi yoziladi. Xatolar, avariyalar va audit natijalari SOPni takomillashtirishga asos bo'ladi. {LQ, ISO15}
+## Xavfsizlikdagi roli
+Biologik xavfsizlik SOPlari xodimni himoya qiladi: himoya vositalarini kiyish, o'tkir buyumlar, to'kilish, avariya, chiqindi, dezinfeksiya. Aniq yozma yo'riqnoma stress holatida to'g'ri harakat qilishga yordam beradi. Xavfsizlik SOPlari ish joyida ko'rinadigan joyda osiladi. {WBM, SP1}
+## Xatolarni kamaytirishdagi roli
+SOP preanalitik, analitik va postanalitik bosqichlarda xatolarni kamaytiradi: namuna olish, pipetkalash, nazorat, hisoblash va talqin aniq belgilanadi. Standartlashgan ish usuli kross-kontaminatsiya va aralashib ketish xavfini kamaytiradi. {LQ, ISO15}
+## Akkreditatsiya va huquqiy ahamiyati
+Akkreditatsiya baholovchilari SOPlar mavjudligini, yangiligini va xodimlar ularga amal qilishini tekshiradi. Nizoli holatlarda (xato natija, avariya) SOP laboratoriyaning to'g'ri ishlaganini yoki chetga chiqqanini ko'rsatadi. {ISO15, LQ}
+## Yaxshi SOP belgilari
+Yaxshi SOP qisqa, aniq, bir ma'noli, bosqichlarga bo'lingan, amaliy ishga mos, o'qish oson va yangilangan bo'ladi. Uni ishchi joyda ishlatish qulay: kerakli bo'lim tez topiladi. Haddan tashqari uzun yoki murakkab SOP unga amal qilishni qiyinlashtiradi. {LQ, ISO15}
+## SOP va xavf baholash
+Har bir yangi usul yoki uskuna joriy etilishidan oldin xavf baholanadi va natijalari SOPga kiritiladi: qaysi himoya vositasi, qaysi shkaf, qanday chiqindi. Shunday qilib, SOP xodimga nafaqat qanday ishlash, balki qanday xavfsiz ishlashni ham ko'rsatadi. {WBM, LQ}
+## SOP va hujjatlar nazorati
+Hujjatlar nazorati tizimi SOPni ro'yxatga oladi, noyob raqam beradi, tarqatish va yig'ib olish jurnalini yuritadi. Eskirgan versiya ish joyidan olib tashlanadi. Elektron tizimda kirish huquqi cheklanadi. Bu bir vaqtda ikki xil usul bilan ishlashning oldini oladi. {LQ, ISO15}
+Hujjatlar nazorati ichki auditda tekshiriladi. {LQ, ISO15}
+## SOP yozishdagi xatolar
+Keng tarqalgan xatolar: haddan tashqari umumiy yoki haddan tashqari uzun matn, amaldagi ishga mos kelmaslik, xavfsizlik talablarining yo'qligi, javobgarning ko'rsatilmasligi, yangilanmaslik va xodimlar bilan muhokama qilinmaslik. Bunday SOPga amal qilinmaydi. Xodimlarning fikri hisobga olinishi kerak. {LQ, ISO15}
+## SOP va laboratoriya madaniyati
+SOP bor laboratoriyada xodimlar mas'uliyatni aniq biladi, noaniq vaziyatlarda yozma yo'riqnomaga murojaat qiladi, xatolar haqida ochiq gapiradi. Rahbariyat SOPlarni ishlab chiqish va yangilashga vaqt ajratsa, sifat madaniyati mustahkamlanadi. {LQ, ISO15}
+Xodimlarning takliflari SOPni yaxshilashning muhim manbai bo'lib, shu sababli ular ish jarayoniga jalb qilinadi. {LQ, ISO15}
+## Xulosa
+SOP laboratoriyada ishni bir xil, xavfsiz va sifatli bajarish, xodimlarni o'qitish, xatolarni kamaytirish va akkreditatsiya talablarini bajarish uchun kerak. U yozma, tasdiqlangan, nazorat qilinadigan va muntazam yangilanadigan hujjat sifatida sifat tizimining asosini tashkil etadi. {LQ, ISO15, WBM}
+
+@51 O'tkir virusli ichak kasalliklarining qo'zg'atuvchilari.
+## Kirish
+O'tkir ichak infeksiyalari jahonda bolalar kasallanishi va o'limining asosiy sabablaridan, ularning katta qismini viruslar chaqiradi. Virusli diareya qisqa inkubatsiya, qusish, ich ketish va suvsizlanish bilan kechadi. Qo'zg'atuvchini aniqlash davolash, epidemik nazorat va profilaktika uchun muhim. {M, SAN}
+Ushbu mavzuda asosiy qo'zg'atuvchilar (rotavirus, norovirus, adenovirus, astrovirus, sapovirus, enteroviruslar, gepatit A va E), ularning tuzilishi, epidemiologiyasi, klinikasi, tashxis, davolash va profilaktikasi ketma-ket ko'rib chiqiladi. {M, SAN}
+## Umumiy xususiyatlar
+Ichak viruslarining ko'pchiligi qobiqsiz, shu sababli kislota, safro va dezinfektantlarga chidamli. Ular fekal-oral yo'l bilan, ifloslangan suv, oziq-ovqat va qo'l orqali yuqadi, kam miqdorda ham kasallik chaqiradi. Najas bilan ko'p virus ajraladi. {M, SAN}
+Jamoalarda tez tarqaladi. {SAN, M}
+## Rotavirus
+Rotavirus (Reoviridae) ikki qavatli kapsidga ega, genomi 11 segmentli ikki zanjirli RNK. A guruhi bolalarda og'ir diareya chaqiradi. 5 yoshgacha deyarli har bola kasallanadi. Qusish, suvsimon diareya, isitma. Emlash (og'iz vaksinalari) og'ir shakllarni keskin kamaytirdi. {M, POL}
+Tashxis najasda antigen aniqlash (IFT, immunoxromatografiya) va RT-PZR bilan. {HOU, M}
+## Norovirus
+Norovirus (Caliciviridae) musbat qutbli RNK virusi, o'tkir gastroenteritning asosiy sababi katta yoshlilarda va epidemik chiqishlarda (kruiz kemalari, kasalxonalar, maktablar). Inkubatsiya 12–48 soat, qusish va diareya 1–3 kun. Juda yuqumli va tashqi muhitda chidamli. {M, SAN}
+Tashxis RT-PZR bilan, tezkor antigen testlari sezgirligi past. {HOU, SAN}
+## Adenoviruslar
+Enterik adenoviruslar (40, 41 turlari) ikki zanjirli DNK viruslari, bolalarda uzoqroq davom etadigan diareya chaqiradi. Boshqa adenovirus turlari nafas yo'li, konyunktiva va siydik yo'llarini zararlaydi. Tashxis antigen yoki PZR bilan. {M, ICTV}
+Immuniteti susaygan bemorlarda og'ir kechadi. {M, DCL}
+## Astrovirus va sapovirus
+Astroviruslar (Astroviridae) va sapoviruslar (Caliciviridae) bolalarda yengil va o'rtacha diareya chaqiradi, ko'pincha kasalxona va bolalar bog'chalarida. Kasallik 1–4 kun, qusish kamroq. Molekulyar usullar bilan aniqlanadi. {M, SAN}
+Ular rotavirusga nisbatan kam uchraydi, lekin epidemik ahamiyati bor. {M, SAN}
+## Enteroviruslar
+Poliovirus, Koksaki va ECHO viruslari, boshqa enteroviruslar ichakda ko'payadi. Ko'pincha belgisiz, lekin turli a'zolarni zararlashi mumkin (meningit, miokardit, falaj). Diareya ular uchun xos emas. Najasdan virus ajralishi uzoq davom etadi. {M, POL}
+Poliomielit kuzatuvi uchun najas tekshiriladi. {POL, HOU}
+## Gepatit A va E viruslari
+Bu viruslar ham fekal-oral yo'l bilan yuqadi, lekin asosiy zarar jigarga. Ichak belgilari (ko'ngil aynishi, qorin og'rig'i) prodromal davrda bo'lishi mumkin. Gepatit A bolalarda yengil, gepatit E homilador ayollarda og'ir kechadi. {WHBV, SAN}
+Ular alohida laborator tashxis (IgM, PZR) talab qiladi. {WHBV, HOU}
+## Boshqa viruslar
+Koronaviruslar (shu jumladan SARS-CoV-2 ichak belgilari), parvovirus, bokavirus, Aichi virusi, toroviruslar va pikobirnaviruslar ham ichak infeksiyasi bilan bog'liq. Immuniteti susaygan bemorlarda sitomegalovirus ichak kasalligi chaqiradi. {M, WCOV}
+Ularning rolining ayrimi hali to'liq o'rganilmagan. {M, WSEQ}
+## Epidemiologiya
+Rotavirus global miqyosda bolalar diareyasining eng ko'p sababi, rivojlanayotgan mamlakatlarda o'limga olib keladi. Norovirus mavsumiy (qishda ko'p), epidemik chiqishlar bilan. Kasallanish gigiena, sanitariya va emlash qamroviga bog'liq. {M, SAN}
+Mahalliy epidemik ma'lumotlar kuzatuv orqali olinadi. {SAN, M}
+## Patogenez
+Viruslar ichak vorsinkalari epiteliysiga kirib, hujayralarni shikastlaydi: so'rilish buziladi, osmotik diareya rivojlanadi. Rotavirus NSP4 enterotoksin ta'sirida ham sekretor diareya chaqiradi. Natijada suv va elektrolitlar yo'qotiladi, bolalarda suvsizlanish xavfi bor. {M, SCH}
+Ichak shilliq qavati tez tiklanadi. {M, SCH}
+## Klinik ko'rinish
+Qusish, suvsimon ich ketish, qorin og'rig'i, ba'zan isitma. Og'irligi suvsizlanish darajasiga bog'liq. Bolalarda tez rivojlanadi, keksalarda xavfli. Odatda 2–7 kun ichida tuzaladi. Qonli ich ketish virus uchun xos emas, bakterial infeksiyani ko'rsatadi. {M, DCL}
+## Laborator tashxis
+Namuna: najas (o'tkir davrda, suyuq holatda), kam hollarda qusuq massasi. Usullar: antigen aniqlash (IFT, immunoxromatografiya), RT-PZR (multipleks ichak paneli, eng sezgir), elektron mikroskopiya (tadqiqot), kasalxona chiqishlarida genotiplash. Bakterial va parazitar sabablar ham tekshiriladi. {HOU, M}
+Namuna sovuq zanjirda yuboriladi. {HOU, LQ}
+## Differensial tashxis
+Virusli diareya bakterial (salmonella, shigella, kampilobakter, E. coli, xolera), parazitar (lyamblioz, kriptosporidioz) va noinfeksion (zaharlanish, dori) sabablardan farqlanadi. Qonli ich ketish, yuqori isitma bakterial sababni ko'rsatadi. {M, DCL}
+Chiqish bo'lsa, umumiy manba aniqlanadi. {SAN, M}
+## Davolash va profilaktika
+Davolash asosan regidratatsiya (og'iz orqali yoki tomir ichiga), ovqatlanishni davom ettirish; antibiotiklar foydasiz. Profilaktika: rotavirus emlash, qo'l yuvish, toza suv, oziq-ovqat xavfsizligi, bemorlarni ajratish, dezinfeksiya (gipoxlorit, chunki qobiqsiz viruslar spirtga chidamli). {DCL, POL}
+## Biologik xavfsizlik
+Najas namunalari yuqumli, shu sababli qo'lqop, xalat, niqob bilan, ehtiyotkorlik bilan ishlanadi. Dezinfeksiya gipoxlorit bilan. Chiqindi avtoklavlanadi, qo'l gigienasi qat'iy saqlanadi. {WBM, SP1}
+Laboratoriya xodimlari rotavirus, gepatit A ga emlanadi. {WBM, POL}
+## Laboratoriya tashxisida namuna masalalari
+Najas namunasi diareya boshlanishidan keyingi dastlabki kunlarda, yangi, toza idishda, siydik va suv bilan aralashtirmasdan olinadi. Rektal surtma kichik bolalar uchun muqobil. Namuna 2–8 °C da 48 soatgacha, uzoq muddatda muzlatiladi. Transport muhitiga solinsa, virus saqlanadi. {HOU, LQ}
+Qusuq massasi va ovqat namunalari chiqish tekshiruvida tekshiriladi. {SAN, HOU}
+## Epidemik chiqishlarni tekshirish
+Chiqishda kasallar ro'yxati, boshlanish vaqti, umumiy manba (suv, ovqat, tadbir) aniqlanadi. Bir nechta bemordan namuna olinadi, genotiplash umumiy manbani tasdiqlaydi. Sanitariya chora-tadbirlari (dezinfeksiya, ajratish, ovqat manbasini cheklash) darhol boshlanadi. {SAN, HOU}
+Norovirus chiqishlari kasalxona va jamoalarda tez kengayadi. {SAN, M}
+## Xulosa
+O'tkir virusli ichak infeksiyalarini rotavirus, norovirus, enterik adenovirus, astrovirus, sapovirus, enteroviruslar, gepatit A va E viruslari chaqiradi. Tashxis najasda antigen va RT-PZR bilan, davolash regidratatsiya, profilaktika emlash, gigiena va dezinfeksiyaga asoslanadi. {M, HOU, SAN}
+
+@54 Gepatit D virusi tuzilishi va genomi.
+## Kirish
+Gepatit D virusi (HDV, delta virus) odamda ma'lum bo'lgan eng kichik RNK viruslaridan biri bo'lib, ko'payishi uchun gepatit B virusining yuza antigeniga muhtoj. Tuzilishi va genomi o'ziga xos, shu sababli ushbu virus alohida oila (Kolmioviridae) ga ajratilgan. Uni bilish tashxis va davolash yo'llarini tushunishga yordam beradi. {ICTV, WHBV}
+Ushbu mavzuda virion tuzilishi, genom, delta antigenlar, RNK shakli, ribozim, replikatsiya, HBV bilan o'zaro ta'sir, genotiplar, tashxis nishonlari, davolash nishonlari va xavfsizlik ketma-ket ko'rib chiqiladi. {ICTV, WHBV}
+## Taksonomiya
+HDV Kolmioviridae oilasi, Deltavirus avlodiga kiradi. Dastlab alohida virus sifatida o'rganilgan, so'nggi tadqiqotlar uni hayvonlarda topilgan deltaviruslar bilan bog'laydi. Virus viroidlarga o'xshash halqasimon RNK genomiga ega, lekin oqsil kodlaydi. {ICTV, WSEQ}
+Odamning boshqa viruslariga uncha o'xshamaydi. {ICTV, Z}
+## Virion tuzilishi
+Virion sharsimon, diametri taxminan 36–43 nm. Tashqi qobig'i lipid va gepatit B virusining yuza oqsillari (HBsAg: kichik, o'rta, katta) dan iborat. Ichkarida ribonukleoprotein: RNK genomi va delta antigen (HDAg) oqsili. U HBV ning o'z nukleokapsidiga ega emas. {ICTV, WHBV}
+HBsAg virionni hujayralarga kiritishga imkon beradi. {WHBV, M}
+## Genom tuzilishi
+Genom halqasimon, bir zanjirli, manfiy qutbli RNK, uzunligi taxminan 1,7 ming nukleotid, bu hayvonlar viruslari orasida eng kichigi. RNK o'z-o'zidan juftlashib, tayoqsimon (unbranched rod-like) tuzilma hosil qiladi (taxminan 70 foiz asos juftlashgan). {ICTV, WHBV}
+Genomda faqat bitta ochiq o'qish ramkasi (HDAg uchun) bor. {ICTV, Z}
+## Delta antigenlar
+HDAg ikki shaklda: kichik (S-HDAg, 195 aminokislota) replikatsiyani faollashtiradi, katta (L-HDAg, 214 aminokislota) replikatsiyani to'xtatadi va virion yig'ilishini boshqaradi. L-shakl RNK tahrirlash (editing) natijasida ochiq o'qish ramkasidagi stop-kodonning o'zgarishidan hosil bo'ladi. {WHBV, M}
+Ikkala shakl RNK bilan bog'lanadi. {WHBV, M}
+## Ribozim faolligi
+HDV genomi va antigenomi o'z-o'zini qirqadigan ribozim (katalitik RNK) elementini saqlaydi. Bu replikatsiya paytida ko'p birliklik RNK ni birlik uzunlikka bo'lish uchun zarur. Ribozim faol uchun hujayra oqsillari talab qilinmaydi. {WHBV, Z}
+Ribozim biologiyada eng kichik katalitik RNKlardan biri hisoblanadi. {Z, M}
+## Replikatsiya
+HDV hujayraga HBsAg orqali kiradi (NTCP retseptori), RNK yadroga o'tadi. Replikatsiya hujayra RNK-polimerazasi II bilan «dumaloq» (rolling-circle) mexanizmda boradi: genom, antigenom va ko'p birlikli oraliq shakllar hosil bo'ladi. Ribozim ularni birlikka bo'ladi. {M, Z}
+Virus o'zining replikaza fermentini kodlamaydi. {M, Z}
+## HBV bilan o'zaro ta'sir
+HDV ko'payishi uchun HBV genlari faqat HBsAg ni ta'minlashi kerak, HBV replikatsiyasi esa shart emas. Shu sababli HDV zararlangan hujayralarda HBV DNK ko'pincha kam bo'ladi. HDV HBV ni susaytirishi mumkin, lekin jigar zararlanishini kuchaytiradi. {WHBV, M}
+Shu bois HBV yo'q bo'lsa, HDV tarqalmaydi. {WHBV, M}
+## Genotiplar
+HDV sakkizta genotipga (1–8) bo'linadi, nukleotid ketma-ketligi farqi 20–40 foiz. Genotip 1 keng tarqalgan, 3 Janubiy Amerikada va og'ir fulminant gepatit bilan bog'liq, 5–8 Afrikada. Genotip kasallik kechishi va davo javobiga ta'sir qiladi. {WSEQ, ICTV}
+Sekvenslash genotipni aniqlash uchun ishlatiladi. {WSEQ, HOU}
+## Tashxis nishonlari
+Virus komponentlari tashxis nishoni: anti-HDV antitelolari (IFT), HDAg (qonda erta), HDV RNK (RT-PZR). Genomning saqlangan hududlari PZR primerlari uchun tanlanadi. Genotip farqlari testlar sezgirligiga ta'sir qilishi mumkin, shu sababli universal primerlar kerak. {HOU, WHBV}
+Xalqaro standartlar RNK miqdorini solishtirishga imkon beradi. {HOU, WHBV}
+## Davolash nishonlari
+Bulevirtid HBsAg NTCP bilan bog'lanishini to'sib, virus kirishini to'xtatadi. Lonafarnib (prenilatsiya ingibitori) L-HDAg ning HBsAg bilan bog'lanishini buzadi va virion yig'ilishini to'sadi. Peginterferon immun javobni kuchaytiradi. {DCL, WHBV}
+Nukleozid analoglar HDV polimerazasi bo'lmagani uchun ta'sir qilmaydi. {DCL, WHBV}
+## Immunitet va qochish
+HDV hujayra ichida ribonukleoprotein sifatida saqlanadi va innat immunitet sensorlarini chetlab o'tadi. Delta antigenga antitelo va T-hujayra javobi hosil bo'ladi, lekin virusni yo'qotolmaydi, ko'pchilikda infeksiya surunkali bo'ladi. {WHBV, SCH}
+Jigar zararlanishi immun javob bilan bog'liq. {WHBV, SCH}
+## Virion barqarorligi
+HDV virioni HBsAg qobig'i tufayli HBV ga o'xshash chidamlilikka ega: quritish va xona haroratida bir necha hafta yuqumli bo'ladi, issiqlik (60 °C da 30 daqiqa), natriy gipoxlorit va formalin bilan inaktivlanadi. Qonda uzoq saqlanishi xavfni oshiradi. {WBM, WHBV}
+Bu xususiyatlar laboratoriya xavfsizligida muhim. {WBM, SP1}
+## Evolyutsiya va kelib chiqish
+Deltavirus nomi bilan o'xshash viruslar ilon, qush va sutemizuvchilarda topilgan, ular HBV ga muhtoj emas. Bu HDV ning kelib chiqishi viroidlarga yoki hujayra RNKlariga bog'liqligini ko'rsatadi. Tadqiqotlar davom etmoqda. {WSEQ, ICTV}
+## Biologik xavfsizlik
+HDV qon bilan yuqadigan virus: namunalar universal ehtiyot choralari, biologik xavfsizlik shkafi, xavfsiz o'tkir buyumlar bilan ishlanadi. Xodimlar B gepatitga emlanadi. Jarohatdan keyin immunoglobulin va kuzatuv. {WBM, WHBV}
+Chiqindi avtoklavlanadi, yuzalar 0,5 foizli gipoxlorit bilan ishlanadi. {WBM, SP2}
+## Virus oqsillarining vazifalari
+HDAg RNK bilan bog'lanib uni himoya qiladi va yadroga olib boradi, replikatsiyani va transkripsiyani boshqaradi, S va L shakllar nisbati virus ko'payishi va yig'ilish bosqichlarini almashtiradi. HBsAg faqat virion qobig'i vazifasini bajaradi va hujayra tanlovini belgilaydi. {WHBV, M}
+Bu ikki oqsil birgalikda virusning to'liq hayot siklini ta'minlaydi. {WHBV, Z}
+## Genom o'zgaruvchanligi
+HDV genomi yuqori mutatsiya tezligiga ega (hujayra RNK-polimerazasi aniqligi past), shu sababli bir bemorda ham kvazituryalar hosil bo'ladi. Genotiplar orasidagi farq 20–40 foiz, ichki genotipik farq esa 10–15 foiz. Bu tashxis testlari primerlarini tanlashga ta'sir qiladi. {WSEQ, ICTV}
+## Xulosa
+Gepatit D virusi halqasimon manfiy qutbli RNK genomiga (taxminan 1,7 ming nukleotid), ikkita delta antigeniga, ribozim faolligiga va HBsAg qobig'iga ega nuqsonli virus. Tuzilishi uning HBV ga bog'liqligini, tashxis nishonlarini (anti-HDV, HDV RNK) va davolash nishonlarini (bulevirtid, lonafarnib) belgilaydi. {ICTV, WHBV, DCL}
+
+@57 Postanalitik bosqichdagi xatolar.
+## Kirish
+Postanalitik bosqich tahlil tugagandan keyin natijani tekshirish, talqin qilish, rasmiylashtirish, shifokorga yetkazish va namunani saqlash/yo'q qilishni qamrab oladi. Bu bosqichda xatolar laboratoriya xatolarining taxminan 15–20 foizini tashkil qiladi, lekin ular bevosita bemorga zarar yetkazishi mumkin. {LQ, ISO15}
+Ushbu mavzuda bosqich tarkibi, natijani tekshirish, hisoblash, talqin, hisobotni rasmiylashtirish, yetkazish, bemor ma'lumotlari, noaniq natijalar, takroriy tahlil, namuna saqlash, xatolarni oldini olish va xavfsizlik ketma-ket ko'rib chiqiladi. {LQ, ISO15}
+## Bosqich tarkibi
+Postanalitik bosqich natijalarni tekshirish va tasdiqlash, hisoblash, talqin qilish, hisobotni rasmiylashtirish, mutaxassis izohi, shifokorga yetkazish, ma'lumotlarni saqlash, namuna qoldig'ini saqlash va yo'q qilishni o'z ichiga oladi. Ish tugaganday tuyuladi, lekin xato bo'lsa, natija noto'g'ri qaror asosiga aylanadi. {LQ, ISO15}
+## Natijani tekshirish xatolari
+Nazorat namunalarini baholamasdan natija berish, plastinka yoki seriyani noto'g'ri qabul qilish, texnik xatolarni sezmaslik, kutilmagan natijani tekshirmay yuborish eng ko'p xato. Mutaxassis tasdiqlashi shart. Avtomatik tasdiqlash qoidalari validatsiyadan o'tgan bo'lishi kerak. {LQ, ISO15}
+Yuqori xavfli natijalar (OIV musbat) ikki bosqichli tasdiqlanadi. {HIVB, LQ}
+## Hisoblash xatolari
+Chegara qiymatini noto'g'ri hisoblash, titr yoki miqdorni noto'g'ri ko'chirish, o'lchov birliklarini adashtirish, suyultirish koeffitsientini hisobga olmaslik, log-qiymatni xato o'zgartirish. Qo'lda hisoblash xatoga moyil, avtomatik tizim va qayta tekshiruv xavfni kamaytiradi. {LQ, HOU}
+## Natijani ko'chirish va kiritish
+Qo'lda yozishda raqamlarni almashtirish, noto'g'ri bemorga yozish, ustun yoki qatorni adashtirish, noto'g'ri sana kiritish. Axborot tizimida avtomatik ko'chirish va shtrix-kod bu xatolarni sezilarli kamaytiradi. Kiritilgan natijalar ikkinchi marta tekshiriladi. {LQ, ISO15}
+## Talqin xatolari
+Natijani klinika, kasallik bosqichi, emlash tarixi va usul cheklovlarini hisobga olmay izohlash xatoga olib keladi. Masalan, emlashdan keyingi IgG ni infeksiya deb talqin qilish yoki oyna davrida manfiy natijani infeksiya yo'q deb xulosa qilish. Chegara natijalar alohida izohlanadi. {HOU, LQ}
+## Noaniq natijalar
+Chegara yaqinidagi natija (equivocal) aniq musbat yoki manfiy sifatida berilsa, xato yuzaga keladi. Ular takrorlanadi, boshqa usul bilan tasdiqlanadi yoki yangi namuna so'raladi. Hisobotda «noaniq» natija aniq ko'rsatiladi va shifokorga qanday davom etish tushuntiriladi. {HOU, LQ}
+## Hisobotni rasmiylashtirish
+Hisobotda bemor identifikatori, namuna turi va olingan sana, usul, natija, o'lchov birligi, mos oraliq, izoh, mutaxassis nomi va sanasi bo'lishi kerak. Noto'liq yoki o'qib bo'lmaydigan hisobot xatoga sabab. Imzo va tasdiq majburiy. {LQ, ISO15}
+Shablonlar standartlashtiriladi. {LQ, ISO15}
+## Natijani yetkazish xatolari
+Natijaning noto'g'ri shifokorga yoki bemorga yuborilishi, kechikishi, yo'qolishi, maxfiylikning buzilishi. Muhim (kritik) natijalar (masalan, xavfli virus, yangi OIV tashxisi) darhol, belgilangan yo'l bilan va tasdiqlanib xabar qilinadi. Yetkazish vaqti kuzatiladi. {LQ, ISO15}
+## Maxfiylik
+Bemor ma'lumotlari va natijalar faqat vakolatli shaxslarga beriladi. OIV, gepatit va boshqa sezgir tashxislar uchun alohida e'tibor. Telefon orqali, tasodifiy shaxsga yoki ochiq kanal orqali yuborish maxfiylikni buzadi. Axborot tizimida kirish nazorati bo'lishi kerak. {LQ, HIVB}
+## Takroriy tahlil va tuzatishlar
+Natija xato aniqlansa, tuzatilgan hisobot beriladi, avvalgi natija bilan qanday farq qilishi ko'rsatiladi, shifokor xabardor qilinadi. Tuzatish sababi yoziladi va tahlil qilinadi. Natijani jimgina almashtirish yo'l qo'yilmaydi. {LQ, ISO15}
+## Namuna va ma'lumotlarni saqlash
+Tahlildan keyin namuna belgilangan muddat (qayta tekshiruv uchun) saqlanadi, keyin xavfsiz yo'q qilinadi. Muddatidan oldin tashlab yuborish yoki saqlash joyida adashish qayta tekshiruvni imkonsiz qiladi. Natijalar arxivi ham belgilangan muddat saqlanadi. {LQ, ISO15}
+## Statistik tahlil va hisobotlar
+Laboratoriya natijalar statistikasini tahlil qiladi: musbat natijalar ulushi, o'rtacha javob vaqti, nazorat ko'rsatkichlari. Noto'g'ri statistik hisob yoki xato ma'lumotlar epidemik kuzatuvda noto'g'ri xulosaga olib keladi. Hisobotlar tekshiriladi. {SAN, LQ}
+## Xatolarni aniqlash
+Xatolar ichki audit, shikoyatlar, klinik nomuvofiqlik, takroriy tahlil va natijalarni tasodifiy tekshirish bilan aniqlanadi. Ko'rsatkichlar (natija kechikish, tuzatilgan hisobotlar soni) monitoring qilinadi. {LQ, ISO15}
+## Xatolarni oldini olish
+Profilaktika: natijalarni tasdiqlash tizimi, axborot tizimini ishlatish, shtrix-kod, avtomatik tekshiruvlar, xodimlar malakasi, yozma yo'riqnomalar (SOP), shifokor bilan aloqa, tuzatuvchi harakatlar va muntazam audit. {LQ, ISO15}
+## Biologik xavfsizlik
+Namunalarni saqlash va yo'q qilish biologik xavfsizlik qoidalariga mos o'tkaziladi. Arxivdagi namunalar ham yuqumli, shu sababli avtoklavlash yoki dezinfeksiya bilan yo'q qilinadi. Xodim qo'lqop va xalat kiyadi. {WBM, SP2}
+## Natija berish muddati va kechikishlar
+Natija belgilangan muddatda berilmasa, klinik qaror kechikadi. Kechikish sabablari: reagent yetishmasligi, uskuna nosozligi, ish yuki, axborot tizimi uzilishi. Natija berish vaqti (turnaround time) ko'rsatkichi sifatida kuzatiladi va ustuvor namunalar (shoshilinch, epidemik) tezlashtiriladi. {LQ, ISO15}
+## Klinik hamkorlik va fikr-mulohaza
+Laboratoriya shifokorlar bilan natijalarni muhokama qiladi, noaniq holatlarni tushuntiradi va maslahat beradi. Shifokorlardan kelgan shikoyat yoki so'rov xatolarni aniqlashga yordam beradi. Natija izohlari shifokorga tushunarli tilda yoziladi. {LQ, HOU}
+Doimiy aloqa bemor xavfsizligini oshiradi. {LQ, ISO15}
+## Natijalarni umumlashtirish va arxivlash
+Seriya tugagach natijalar jamlanadi: plastinka yoki sikl fayllari, nazorat yozuvlari, hisob-kitob va mutaxassis xulosasi birga saqlanadi. Bunday to'liq to'plam keyinchalik natijani qayta tekshirish yoki nizoni hal qilishga imkon beradi. Fayllarning nusxasi saqlanadi va himoyalanadi. {LQ, ISO15}
+Elektron ma'lumotlarni o'chirish yoki o'zgartirish izsiz bo'lmasligi kerak: har bir o'zgarish yoziladi. Zaxira nusxalar muntazam yaratiladi. {LQ, ISO15}
+## Natijalarning klinik va epidemiologik qo'llanilishi
+Tasdiqlangan natija shifokorga davolash va izolyatsiya qarorini qabul qilishga, epidemiologga esa kontaktlarni aniqlash va chiqishni cheklashga yordam beradi. Musbat natija haqida xabar berish aniq yo'l bilan amalga oshiriladi, bemorning maxfiyligi saqlanadi. Natijaning o'z vaqtida va to'g'ri yetkazilishi laboratoriya ishining yakuniy maqsadi. {SAN, LQ}
+## Xulosa
+Postanalitik bosqich xatolari natijani tekshirish, hisoblash, ko'chirish, talqin, hisobotni rasmiylashtirish, yetkazish va saqlashdagi kamchiliklar bilan bog'liq. Ularni oldini olish uchun tasdiqlash tizimi, avtomatlashtirish, maxfiylikni saqlash, muhim natijalarni tezkor yetkazish va muntazam audit zarur. {LQ, ISO15, HIVB}
+
+@58 Immunoblot usuli.
+## Kirish
+Immunoblot (Western blot, immunoblotting) oqsillarni elektroforez bilan ajratib, ularga qarshi maxsus antitelolar yordamida aniqlaydigan yuqori o'ziga xoslikka ega usul. Virusologiyada u skrining testi musbat bo'lgan holatlarda antitelolarni tasdiqlash uchun ishlatiladi (masalan, OIV). {HOU, HIVB}
+Ushbu mavzuda usul tamoyili, bosqichlari, tayyor strip variantlari, talqin qilish, qo'llanilishi, afzalliklari va cheklovlari, xatolar, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. {HOU, HIVB}
+## Usul tamoyili
+Virus oqsillari poliakrilamid gelda elektroforez bilan molekulyar og'irligi bo'yicha ajratiladi, keyin membranaga (nitrotsellyuloza yoki PVDF) ko'chiriladi. Bemor zardobi bilan inkubatsiya qilinadi, oqsilga xos antitelolar bog'lanadi, ikkilamchi ferment-belgilangan antitelo va substrat bilan ko'rinadigan chiziq hosil bo'ladi. {HOU, Z}
+Chiziqning joylashuvi oqsil turini ko'rsatadi. {HOU, Z}
+## Bosqichlar
+Tayyorgarlik: virus lizati yoki rekombinant oqsillar. Elektroforez (SDS-PAGE). Ko'chirish (blotting). Membranani bloklash (nospesifik bog'lanishni kamaytirish). Zardob inkubatsiyasi. Yuvish. Konyugat. Substrat. Chiziqlarni baholash. Har bosqichda vaqt, harorat va bufer sifati nazorat qilinadi. {HOU, LQ}
+## Tayyor strip testlar
+Amaliyotda oqsillari oldindan ko'chirilgan tayyor strip (membrana tasmasi) ishlatiladi. Ular tez va standartlashtirilgan, har strip nazorat chiziqlariga ega. Zardob stripga qo'yiladi va avtomatik yoki qo'lda ishlov beriladi. Liniya immunoblot (rekombinant oqsillar bilan) o'ziga xosligi yuqori. {HOU, LQ}
+## OIV uchun immunoblot
+OIV immunoblotida gp160, gp120, gp41 (env), p66, p51, p31 (pol), p55, p24, p17 (gag) chiziqlari baholanadi. Musbat natija uchun odatda kamida ikkita env chizig'i (yoki env va gag/pol) bo'lishi kerak. Faqat bitta chiziq noaniq natija. Chiziqlar kombinatsiyasi qat'iy qoidalarga mos talqin qilinadi. {HIVB, HOU}
+Hozir ko'p mamlakatlarda tasdiqlash uchun tezkor testlar va PZR kombinatsiyasi ishlatiladi. {HIVB, HOU}
+## Boshqa virus infeksiyalarida
+Immunoblot gepatit C (rekombinant immunoblot), HTLV-1/2, Epshteyn-Barr, Borrelia, SARS-CoV-2 antitelolari va boshqa tashxislarda tasdiqlovchi test sifatida ishlatiladi. Usul antitelolar qaysi virus oqsillariga qarshiligini ko'rsatadi. {HTLV, HOU}
+Serologik tasdiqlash boshqa usullar bilan to'ldiriladi. {HOU, LQ}
+## Talqin qilish
+Natija musbat (mezonga mos chiziqlar), manfiy (chiziq yo'q) yoki noaniq (qisman chiziqlar) bo'ladi. Noaniq natijada 2–4 haftadan keyin yangi namuna yoki molekulyar test (PZR) o'tkaziladi. Talqin yozma mezonlarga mos amalga oshiriladi, ikki mutaxassis tomonidan tekshiriladi. {HOU, LQ}
+Nazorat chiziqlari bo'lmasa, natija yaroqsiz. {HOU, LQ}
+## Afzalliklari
+Usul yuqori o'ziga xoslik beradi, aniq antitelo qaysi oqsilga qarshiligini ko'rsatadi, yolg'on musbat IFT natijalarini tasdiqlashda foydali. Bir namunada ko'p oqsilga javobni baholaydi. Ko'pchilik uchun tasdiqlovchi usul hisoblanadi. {HOU, SCH}
+## Cheklovlari
+Usul ko'p mehnat, vaqt va tajriba talab qiladi, IFT dan qimmat. Sezgirligi erta infeksiyada past, oyna davrida noaniq bo'lishi mumkin. Noaniq natijalar ko'p. Tasdiqlashda zamonaviy algoritmlar PZRga o'tmoqda. {HOU, HIVB}
+## Namuna va reagentlar
+Zardob yoki plazma gemolizsiz bo'lishi, suyultirish aniq bajarilishi kerak. Reagentlar (bufer, konyugat, substrat) muddati va saqlashi nazorat qilinadi. Strip tayyor holda sovuq saqlanadi. Har seriyada musbat va manfiy nazorat qo'yiladi. {LQ, HOU}
+## Xatolar va fon
+Noto'g'ri bloklash, yetarli yuvmaslik, yuqori konyugat konsentratsiyasi, ifloslangan idishlar, qurib qolgan membrana fon va yolg'on chiziqlar beradi. Qisqa inkubatsiya sezgirlikni pasaytiradi. Strip tegishli idishda to'liq suv ostida bo'lishi kerak. {HOU, LQ}
+## Sifat nazorati
+Nazorat namunalari, strip ichidagi nazorat chiziqlari, jurnallar, malakali xodim va tashqi baholash qo'llanadi. Natijalar ikki mutaxassis bilan tekshiriladi. Chiziq tasvirlari fotosurat yoki skaner bilan arxivlanadi. {LQ, ISO15}
+## Boshqa blot usullari
+Southern blot (DNK), Northern blot (RNK) va Western blot (oqsil) hujayra va virus tadqiqotlarida ishlatiladi. Dot-blot soddalashtirilgan variant. Usullar genomik va oqsil tahlilida mos qo'llanadi, bugun PZR va sekvenslash ular o'rnini bosmoqda. {Z, SNG}
+## Tashxis algoritmidagi o'rni
+Zamonaviy algoritmda skrining (IFT) musbat bo'lsa, tasdiqlash uchun ikkinchi test (tezkor test, immunoblot yoki molekulyar usul) o'tkaziladi. Immunoblot ayniqsa antitelolar profili kerak bo'lganda ishlatiladi. Qaror kasallik bosqichi va mahalliy imkoniyatga bog'liq. {HIVB, HOU}
+## Biologik xavfsizlik
+Usul zardobni ishlatadi, shu sababli universal ehtiyot choralari qo'llanadi. Akrilamid zaharli, qo'lqop bilan ishlanadi. Chiqindi gel va membranalar xavfli chiqindi sifatida utilizatsiya qilinadi. Shkaf va himoya vositalari ishlatiladi. {WBM, SP1}
+## Usul validatsiyasi va verifikatsiyasi
+Yangi immunoblot to'plami ishlatishdan oldin musbat va manfiy panellar bilan sinab ko'riladi: sezgirlik, o'ziga xoslik, takrorlanuvchanlik. Seriya o'zgarganda tekshiruv takrorlanadi. Natijalar jurnalga yoziladi. Validatsiya o'tmagan test tashxis uchun ishlatilmaydi. {LQ, ISO15}
+## Immunoblot va PZR taqqoslash
+Immunoblot antitelolarni aniqlaydi, PZR esa virusni. Erta infeksiyada PZR sezgirroq, kechroq davrda immunoblot ma'lumot beradi. Ikkala usul bir-birini to'ldiradi, shu sababli noaniq natijada ikkinchisi tanlanadi. Qaror kasallik bosqichiga qarab qabul qilinadi. {HOU, HIVB}
+## Immunoblot natijalarini hujjatlashtirish
+Har bir stripning surati yoki skaneri saqlanadi, chiziqlar tavsifi yoziladi, kerakli mezonlar bilan baholanadi va natija ikki mutaxassis tomonidan tasdiqlanadi. Nazorat chiziqlari, reagent seriyasi, sana va ijrochi qayd etiladi. Bu keyingi audit va tekshiruv uchun zarur. {LQ, ISO15}
+Noaniq natija ro'yxatga alohida belgilanadi va qayta tekshiruv rejalashtiriladi. Bemorga maslahat beriladi. {HIVB, LQ}
+## Immunoblotda chiziqlarning ma'nosi
+Har bir chiziq ma'lum virus oqsiliga qarshi antitelo borligini bildiradi. Masalan, gag oqsillariga (p24) antitelolar infeksiyaning erta davrida paydo bo'ladi, env oqsillariga (gp41, gp120) antitelolar esa eng barqaror va uzoq saqlanadi. Shu sababli env chiziqlari tasdiqlash uchun muhim. Chiziqlar ketma-ketligi serokonversiya bosqichini ko'rsatishi mumkin. {HIVB, HOU}
+## Xulosa
+Immunoblot virus oqsillariga qarshi antitelolarni elektroforez va ko'chirish asosida yuqori o'ziga xoslik bilan aniqlaydigan usul bo'lib, OIV va boshqa infeksiyalarda tasdiqlash uchun ishlatiladi. Natijasi chiziqlar kombinatsiyasi bilan talqin qilinadi, usul mehnat talab qiladi va zamonaviy algoritmlarda PZR bilan to'ldiriladi. {HOU, HIVB, LQ}
+
+@60 Shaxsiy himoya vositalari (SHHV).
+## Kirish
+Shaxsiy himoya vositalari (SHHV) xodimni biologik, kimyoviy va fizik xavflardan himoya qiladigan kiyim va asboblar. Virusologiya laboratoriyasida ular infeksiya manbasi bilan xodim orasidagi so'nggi to'siq. SHHV muhandislik himoyasi (shkaf, ventilyatsiya) va yo'riqnomalarning o'rnini bosmaydi, ularni to'ldiradi. {WBM, SP1}
+Ushbu mavzuda SHHV turlari (xalat, qo'lqop, niqob, respirator, ko'zoynak, poyabzal), tanlash, kiyish va yechish, ishlatish, saqlash, yaroqsizlik, dezinfeksiya, o'qitish va biologik xavfsizlik jihatlari ketma-ket ko'rib chiqiladi. {WBM, SP2}
+## SHHV vazifasi
+SHHV xodimning terisi, shilliq qavatlari, nafas yo'llari va kiyimini yuqumli material tomchilari, sachrashi va aerozolidan himoya qiladi. U shuningdek namunani xodimdan ifloslanishdan saqlaydi. Tanlash xavf baholash natijasiga bog'liq. {WBM, SP1}
+SHHV har doim to'g'ri kiyilgandagina samarali. {WBM, SP2}
+## Himoya xalati
+Laboratoriya xalati (uzun yengli, kiyim ustidan, orqa tomondan yopiladigan) kiyimni ifloslanishdan saqlaydi. Yuqori xavfli ishlarda suv o'tkazmaydigan, bir martalik xalat yoki tomoq-qo'l uchlari yopiq kombinezon ishlatiladi. Xalat ish zonasidan tashqariga olib chiqilmaydi. {WBM, SP2}
+Ifloslangan xalat dezinfeksiya yoki avtoklavlanadi. {WBM, SP1}
+## Qo'lqoplar
+Qo'lqop teri bilan yuqumli materialning kontaktini to'sadi. Lateks, nitril, vinil turlari bor: nitril allergiyani kamaytiradi va kimyoviy moddalarga chidamli. Yuqori xavfda ikki juft qo'lqop kiyiladi. Qo'lqop shikastlansa, darhol almashtiriladi. {WBM, SP2}
+Qo'lqop kiyilgan qo'l bilan yuz, telefon va eshik tutqichiga tegilmaydi. {WBM, SP1}
+## Niqob va respirator
+Jarrohlik niqobi tomchilardan va sachrashdan himoya qiladi, lekin aerozoldan emas. Respirator (N95/FFP2, FFP3) mayda aerozol zarrachalaridan himoya qiladi, lekin yuzga zich yopishishi (fit-test) kerak. Havo yo'li bilan yuqadigan infeksiyalarda (qizamiq, sil, yuqori xavfli viruslar) respirator zarur. {WBM, SP1}
+Yuqori darajada elektr bilan ishlovchi havo tozalovchi respirator (PAPR) ishlatiladi. {WBM, SP2}
+## Ko'zoynak va yuz qalqoni
+Ko'zoynak (yon himoyali) yoki yuz qalqoni ko'z va yuzni sachrashdan himoya qiladi. Kontakt linzalar himoya vositasi hisoblanmaydi. Yuz qalqoni niqob bilan birga ishlatilishi mumkin. Yuqori xavfda ham ko'zoynak, ham qalqon. {WBM, SP2}
+Ular ishdan keyin dezinfeksiya qilinadi. {WBM, SP1}
+## Poyabzal va bosh kiyimi
+Yopiq, sirpanmaydigan, suyuqlik o'tkazmaydigan poyabzal, kerak bo'lsa bahila va bosh kiyimi (shapka) yuqori xavfli joylarda ishlatiladi. Ochiq poyabzal laboratoriyada taqiqlanadi. Bahila zonadan chiqishda yechiladi. {WBM, SP2}
+## SHHV tanlash
+Tanlash xavf baholashga asoslanadi: virus xavf guruhi, ish turi (aerozol hosil qilish), material hajmi va xodim holati. Past xavfda xalat va qo'lqop, o'rtacha xavfda ko'zoynak, yuqori xavfda to'liq himoya (respirator, qalqon, kombinezon). Tanlov yozma ko'rsatmada ifodalanadi. {WBM, SP1}
+## SHHV sifati va o'lcham
+SHHV tasdiqlangan sifat sertifikatiga ega, xodimga mos o'lchamda bo'lishi kerak. Katta yoki kichik kiyim himoyani pasaytiradi. Muddati o'tgan yoki shikastlangan SHHV ishlatilmaydi. Allergik xodimlar uchun muqobil materiallar. {WBM, LQ}
+## Kiyish tartibi
+Odatda: qo'lni yuvish, xalat, niqob yoki respirator, ko'zoynak yoki qalqon, qo'lqop (xalat yengi ustidan). Respirator zichligi tekshiriladi. Ketma-ketlik yozma va ko'rinadigan joyda osiladi. Shoshilinch kiyish xato beradi. {WBM, SP1}
+## Yechish tartibi
+Eng ifloslangan qismlar birinchi: qo'lqop, qalqon yoki ko'zoynak, xalat (tashqi tomoni ichkariga), oxirida niqob yoki respirator. Har qadamdan keyin qo'l dezinfeksiya qilinadi yoki yuviladi. Yechishda ifloslanish ko'p yuz beradi, shu sababli ehtiyotkorlik kerak. {WBM, SP2}
+Yuz va ko'zga tegilmaydi. {WBM, SP1}
+## Ishlatish qoidalari
+SHHV faqat ish zonasida kiyiladi, ofis, kutubxona, ovqatlanish xonasi va ommaviy joylarga olib chiqilmaydi. Qo'lqopda telefon, qalam, eshik tutqichi ishlatilmaydi. SHHV shikastlansa yoki ifloslansa, darhol almashtiriladi. {WBM, SP1}
+## Saqlash va qayta ishlash
+Qayta ishlatiladigan SHHV (xalat, qalqon, ko'zoynak) ish tugagach dezinfeksiya qilinadi yoki avtoklavlanadi, yuviladi va toza joyda saqlanadi. Bir martalik vositalar xavfli chiqindi sifatida utilizatsiya qilinadi. Toza va ifloslangan SHHV alohida saqlanadi. {WBM, SP2}
+## O'qitish va nazorat
+Xodimlar SHHV turlari, tanlash va to'g'ri kiyish-yechishga o'qitiladi, amaliy mashq qiladi. Respirator fit-test yiliga bir marta o'tkaziladi. Rahbar SHHV ishlatilishini kuzatadi. Yangi xodim nazorat ostida ishlaydi. {WBM, LQ}
+## Cheklovlar
+SHHV to'liq himoya bermaydi, qo'shimcha to'siq. Ular noqulay, issiq, ish ko'rish va harakatni qiyinlashtiradi. Shu sababli xavfsiz ish usuli va muhandislik choralari birinchi o'rinda. SHHV muhandislik nazoratini almashtirmaydi. {WBM, SP1}
+## Biologik xavfsizlik va avariya
+Avariya bo'lsa, ifloslangan SHHV darhol yechiladi, teri yuviladi, tibbiy yordam ko'rsatiladi. Zaxira SHHV doim mavjud bo'ladi, avariya to'plamiga kiradi. Kasalxonada SHHV zahirasi va ta'minot uzluksizligi rejalashtiriladi. {WBM, SP2}
+## SHHV va kasalxona sharoiti
+Kasalxonada bemor parvarishi uchun ham SHHV talab qilinadi: kontakt, tomchi va havo orqali ehtiyot choralari turli SHHV majmuasini talab qiladi. Namuna oluvchi hamshira, laborant va tashuvchi ham himoya vositalaridan foydalanadi. Ish davomida SHHV butunligi nazorat qilinadi. {WBM, SAN}
+## SHHV zaxirasi va ta'minot
+Laboratoriya SHHV zaxirasini rejalashtiradi: epidemik sharoitda ehtiyoj ortishi hisobga olinadi. Ombor qoldig'i kuzatiladi, muddati o'tgan vositalar almashtiriladi. Ta'minot uzilishi himoya darajasini pasaytirmasligi kerak. {WBM, LQ}
+## SHHV va stress sharoitida ishlash
+Avariya yoki shoshilinch vaziyatda xodim SHHVni shoshilib kiyadi, bu xatoga olib keladi. Shu sababli kiyish va yechish bosqichlari mashq qilinadi, ish joyida chizma osiladi. Juft ishlash tizimida bir xodim ikkinchisining kiyimini kuzatadi va ifloslanishni payqaydi. {WBM, SP1}
+Yuqori xavfli joylarda kiyish va yechish maxsus xonalarda, kuzatuvchi nazoratida o'tadi. {WBM, SP2}
+## SHHV va madaniy odatlar
+Xodimlar orasida SHHVdan voz kechish yoki uni noto'g'ri ishlatish odati (masalan, qo'lqopda telefon ishlatish) xavfni oshiradi. Rahbar o'z namunasi bilan to'g'ri odatni ko'rsatadi, xatoni tinch tarzda tuzatadi va muntazam eslatadi. {WBM, SP1}
+## Xulosa
+SHHV xalat, qo'lqop, niqob yoki respirator, ko'zoynak yoki yuz qalqoni va poyabzaldan iborat. Ular xavf baholash asosida tanlanadi, to'g'ri o'lchamda, tegishli ketma-ketlikda kiyiladi va yechiladi, ishdan keyin qayta ishlanadi yoki utilizatsiya qilinadi. SHHV xavfsizlikning so'nggi, lekin muhim to'sig'i. {WBM, SP1, SP2}
+
+@63 Virusli infeksiyalarning ekspress tashxisoti.
+## Kirish
+Ekspress (tezkor) tashxis virusli infeksiyani bir necha daqiqadan soatgacha vaqt ichida aniqlaydigan usullar majmuasi. Tez natija bemor yonida davolash, izolyatsiya, kontaktlarni kuzatish va epidemik nazorat qarorlarini tezlashtiradi. Ekspress usullar sezgirligi va o'ziga xosligi jihatidan turlicha. {HOU, LQ}
+Ushbu mavzuda ekspress usullar turlari, immunoxromatografik testlar, tezkor molekulyar tizimlar, nuqtaviy tashxis, afzallik va cheklovlar, talqin, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. {HOU, LQ}
+## Ekspress tashxis tushunchasi
+Ekspress usul laboratoriyaga yuborishni kutmay yoki laboratoriyada tezda, odatda 1–2 soat ichida natija beradi. Bunday testlar bemor yonida (point-of-care) yoki kichik laboratoriyada qo'llanadi. Ular murakkab jihozsiz ishlashi mumkin. {HOU, LQ}
+## Immunoxromatografik testlar
+Eng ko'p tarqalgan tezkor antigen yoki antitelo testlari. Namuna test kassetasiga tomiziladi, kapillyar oqim orqali oltin nanozarrachalar bilan belgilangan antitelolarni o'tkazadi, natija chiziqlar sifatida 10–30 daqiqada ko'rinadi. Gripp, RSV, SARS-CoV-2, rotavirus, OIV, HBsAg va boshqalar uchun mavjud. {HOU, WFLU}
+## Tezkor molekulyar testlar
+Kartridjli real vaqtli PZR tizimlari (laboratoriya tashqarisida ham) 15–60 daqiqada nuklein kislotani aniqlaydi, sezgirligi oddiy antigen testlaridan ancha yuqori. Izotermik usullar (LAMP) oddiy uskuna bilan ishlaydi. Bunday tizimlar yopiq kartridjda kontaminatsiya xavfini kamaytiradi. {HOU, WSEQ}
+## Immunofluoressensiya
+To'g'ridan-to'g'ri immunofluoressensiya (TIF) nafas yo'li surtmasidagi hujayralarda virus antigenini 1–2 soat ichida aniqlaydi (gripp, RSV, adenovirus, paragripp). Floressent mikroskop va tajribali xodim kerak. Hozir PZR bilan almashmoqda, lekin hanuzgacha ishlatiladi. {HOU, M}
+## Elektron mikroskopiya
+Najas yoki pufakcha suyuqligidagi viruslarni darhol ko'rishga imkon beradi (rotavirus, norovirus, herpes, poks viruslar). Tezkor, lekin qimmat uskuna talab qiladi va faqat ixtisoslashgan markazlarda. Sezgirligi virus miqdoriga bog'liq (taxminan 10^6/ml). {M, HOU}
+## Tezkor antigen testlarning afzalligi
+Oddiy, arzon, jihozsiz, kam o'qitilgan xodim bilan ishlaydi, bemor yonida tezkor qaror beradi, aholi skrining qilishga qulay. Epidemik chiqishlarda ko'p odamni tekshirish va izolyatsiya qarorini tezlashtirishga imkon beradi. {HOU, WCOV}
+## Cheklovlari
+Antigen testlari PZRga nisbatan sezgirligi past, ayniqsa virus miqdori kam bo'lganda va kechroq davrda. Manfiy natija infeksiyani inkor etmaydi, tasdiqlash kerak bo'lishi mumkin. O'zaro reaksiya, subjektiv talqin va shtamm o'zgarishi xato natija berishi mumkin. {HOU, MU}
+## Antitelolarni tezkor aniqlash
+Tezkor antitelo testlari (OIV, gepatit B va C, dengi, qizamiq) IgM va IgG ni aniqlaydi. Ular skrining va epidemiologik so'rovlar uchun qulay, lekin oyna davrida natija manfiy bo'lishi mumkin. Musbat natija tasdiqlovchi test bilan tekshiriladi. {HOU, HIVB}
+## Ekspress testlarni tanlash
+Tanlov infeksiya turi, kasallik bosqichi, kerakli sezgirlik, narx, sharoit va natija vaqtiga bog'liq. Epidemiya oldidan test sifati baholanadi, mahalliy validatsiyadan o'tadi. Sertifikatlangan, ishonchli testlar ishlatiladi. {HOU, LQ}
+## Namuna olish
+Tezkor testlar sifati namuna sifatiga bog'liq: burun-halqum surtmasi to'g'ri, yetarli chuqurlikda olinadi, to'g'ri ekstraksion buferga solinadi. Kech olingan yoki kam virusli namunada natija noto'g'ri manfiy bo'ladi. Namuna yo'riqnomaga mos ishlatiladi. {HOU, LQ}
+## Natijani talqin qilish
+Nazorat chizig'i ko'rinishi shart, aks holda test yaroqsiz. Musbat natija test chizig'i ko'rinsa (juda xira chiziq ham musbat). Natija belgilangan vaqt ichida o'qiladi, kechroq o'qish noto'g'ri bo'lishi mumkin. Klinika va epidemiologiya hisobga olinadi. {HOU, LQ}
+## Tasdiqlash algoritmlari
+Ekspress natija muhim qaror uchun laborator usul (PZR, IFT) bilan tasdiqlanishi mumkin: musbat tezkor test bilan manfiy PZR yoki aksincha. OIV uchun alohida tasdiqlash algoritmi mavjud. Shoshilinch holatda bemor tasdiqlanguncha ehtiyot choralari bilan boshqariladi. {HIVB, HOU}
+## Sifat nazorati
+Test to'plamlari saqlash harorati va muddati, yangi partiya tekshiruvi, tashqi nazorat namunalari, ishlatuvchi malakasi va natijalarni yozib borish sifatni ta'minlaydi. Nuqtaviy tashxisda sifat tizimi laboratoriya bilan bog'lanadi. {LQ, ISO15}
+## Epidemik nazoratdagi roli
+Chiqish vaqtida ekspress testlar ko'p odamni tez skrining qilish, kontaktlarni aniqlash, izolyatsiya qarorlarini tezlashtirishga yordam beradi. Bunday ma'lumotlar epidemiolog tomonidan jamlanadi va laborator tasdiq bilan to'ldiriladi. {SAN, HOU}
+## Biologik xavfsizlik
+Tezkor testlar bilan ishlaganda ham namuna yuqumli deb hisoblanadi: qo'lqop, niqob, ko'zoynak, xalat ishlatiladi. Ishlatilgan kassetalar, surtmalar va ekstraksion bufer xavfli chiqindi sifatida utilizatsiya qilinadi. Ish joyi dezinfeksiya qilinadi. {WBM, SP1}
+## Ekspress testlarning iqtisodiy jihati
+Tezkor testlar kerakli xodim va jihoz xarajatini kamaytiradi, lekin yirik hajmda reagent xarajati oshadi. Ularning foydasi tezlikda, kamchiligi esa tasdiqlash xarajatlarida. Qaror epidemik holat va resurslarga qarab qabul qilinadi. {HOU, SAN}
+## Ekspress testlarni nazorat qilish tizimi
+Nuqtaviy tashxis qilinayotgan joylarda ham xodim o'qitiladi, test jurnali yuritiladi, nazorat namunalari ishlatiladi va natijalar laboratoriya axborot tizimiga kiritiladi. Bu ekspress natijalar ishonchliligi va epidemik kuzatuv uchun zarur. {LQ, ISO15}
+Muntazam audit va tashqi baholash o'tkaziladi. {LQ, ISO15}
+## Ekspress testlarda xatolar
+Namuna noto'g'ri olinishi, ekstraksion bufer hajmining buzilishi, o'qish vaqtining o'tkazib yuborilishi, eskirgan test, noto'g'ri saqlash, juda yuqori virus miqdorida «huk effekti» va nazorat chizig'ini e'tiborsiz qoldirish tez-tez uchraydigan xatolar. Ularning oldi yo'riqnomaga amal qilish va o'qitish bilan olinadi. {HOU, LQ}
+Shubhali natijalar takrorlanadi yoki laboratoriya usuli bilan tekshiriladi. Natija jurnalga yoziladi. {HOU, LQ}
+## Ekspress tashxisning kelajak yo'nalishlari
+Kelajakda ekspress tashxis uyda o'zini o'zi tekshirish, smartfon bilan natijani o'qish, multipleks tezkor molekulyar panellar va CRISPR asosidagi testlar bilan rivojlanishi kutiladi. Bu testlar sezgirlikni oshirib, laboratoriya tashqarisida ishlatiladi. Shunga qaramay, sifat nazorati, tasdiqlash va ma'lumotlarni epidemik kuzatuv tizimiga yuborish zarur bo'lib qoladi. {HOU, WSEQ}
+## Xulosa
+Virusli infeksiyalarning ekspress tashxisi immunoxromatografik testlar, tezkor molekulyar tizimlar, immunofluoressensiya va elektron mikroskopiyani o'z ichiga oladi. Ular tez natija beradi, lekin sezgirligi cheklangan, shu sababli to'g'ri namuna, talqin, sifat nazorati va tasdiqlash algoritmlari zarur. {HOU, LQ, WBM}
