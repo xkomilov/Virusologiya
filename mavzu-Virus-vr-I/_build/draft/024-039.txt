@@ -1,0 +1,290 @@
+@24 Laboratoriya ichi sifat nazorati nima?
+## Kirish
+Laboratoriya ichi sifat nazorati laboratoriyaning o'zi tomonidan muntazam o'tkaziladigan, tahlil natijalarining to'g'riligi va takrorlanuvchanligini kundalik kuzatishga qaratilgan chora-tadbirlar tizimi. U tahlil jarayonidagi tasodifiy va muntazam xatolarni o'z vaqtida aniqlab, noto'g'ri natija bemorga yetib borishidan oldin tuzatishga imkon beradi. {LQ, ISO15}
+Ushbu mavzuda ichki nazoratning ta'rifi, maqsadi, nazorat materiallari, diagrammalari, Westgard mezonlari, sifatli va miqdoriy usullar, virusologik laboratoriyalardagi o'ziga xosligi, tuzatuvchi harakatlar, tashqi baholash bilan aloqasi va xodimlarning roli ketma-ket ko'rib chiqiladi. {LQ, ISO15}
+## Ta'rif va maqsad
+Ichki sifat nazorati tahlil tizimining, ya'ni reagent, asbob, xodim va usulning, belgilangan talablarga mos ishlashini har seriyada tekshirishdir. Uning maqsadi natijaga ishonch hosil qilish, xatoni erta topish va tahlil ishlarining izchilligini saqlash. {LQ, ISO15}
+Ichki nazorat tahlil serisini qabul qilish yoki rad etish qarorini beradi. Agar nazorat natijasi qabul qilinadigan oraliqdan chiqsa, shu seriyadagi bemor natijalari berilmaydi va sabab topilgunicha tahlil to'xtatiladi. {LQ, HOU}
+## Nazorat materiallari
+Nazorat materiali tarkibi va xossalari bemor namunasiga yaqin, miqdori ma'lum yoki barqaror bo'lgan namunadir. Virusologiyada musbat nazorat (past musbat va yuqori musbat), manfiy nazorat va ichki nazorat (har namunaga qo'shiladigan) ishlatiladi. {LQ, HOU}
+Nazorat materiallari tijorat yoki laboratoriyada tayyorlangan bo'lishi mumkin. Ular katta hajmda tayyorlanib, kichik porsiyalarga bo'linib, muzlatiladi va uzoq muddat bir xil sharoitda ishlatiladi. Ularning tarkibi sertifikatlangan yoki laboratoriyada sinab ko'rilgan bo'ladi. {LQ, ISO15}
+## Nazorat diagrammalari
+Nazorat natijalari Levi-Jennings diagrammasida vaqt bo'yicha qayd etiladi. Diagrammada o'rtacha qiymat va ±1, ±2, ±3 standart og'ish chiziqlari ko'rsatiladi. Nuqtalar tasodifiy tarqalishi kerak. Siljish va tendensiya muntazam xatoni bildiradi. {LQ, SIM}
+O'rtacha va og'ish laboratoriyaning o'z ma'lumotlari asosida, kamida 20 o'lchashdan keyin hisoblanadi. Yangi partiya reagent yoki nazorat materiali kiritilganda chegaralar qayta aniqlanadi. Diagramma kuzatuv, tahlil va baholash uchun saqlanadi. {LQ, MU}
+## Westgard qoidalari
+Nazorat natijalarini baholash uchun ko'p qoidali tizim (Westgard) ishlatiladi: 1-2s (ogohlantirish), 1-3s (rad etish), 2-2s, R-4s (tasodifiy xato), 4-1s va 10x (muntazam xato) qoidalari. Qoida buzilsa, qaror qabul qilinadi. {LQ, SIM}
+Qoidalar noto'g'ri rad etish va noto'g'ri qabul qilish ehtimolini muvozanatlaydi. Laboratoriya o'z usuliga mos qoidalarni tanlaydi. Ular aniq yozilgan, xodimlarga ma'lum bo'lishi kerak. {LQ, ISO15}
+## Tasodifiy va muntazam xato
+Tasodifiy xato natijalar tarqoqligini oshiradi (pipetka xatosi, aralashtirish, ifloslanish). Muntazam xato natijalarni bir tomonga siljitadi (reagent buzilishi, kalibrovka, harorat). Ikkalasi nazorat diagrammasida turlicha ko'rinadi. {LQ, SIM}
+Xatolar turini aniqlash sababni topishni osonlashtiradi. Tasodifiy xato ko'pincha xodim yoki texnika bilan, muntazam xato reagent, asbob yoki kalibrovka bilan bog'liq. Tuzatish shunga mos amalga oshiriladi. {LQ, HOU}
+## Sifatli (sifat) usullar uchun nazorat
+Virusologik tashxis usullari ko'pincha sifat usullar (musbat/manfiy), shuning uchun nazoratda har seriyada musbat va manfiy nazorat va ichki nazorat bo'lishi shart. Immunoferment tahlilida kesish nuqtasi nazorati va past musbat nazorat qo'shiladi. {HOU, LQ}
+PZR da manfiy nazorat kontaminatsiyani, musbat nazorat reaksiya ishlashini, ichki nazorat esa ekstraksiya va ingibitorlarni ko'rsatadi. Nazorat natijalari kutilganiday bo'lmasa, bemor natijalari berilmaydi. {HOU, MU}
+## Miqdoriy usullar uchun nazorat
+Miqdoriy usullarda (virus yuklamasi, antitelo titri) nazorat bir necha daraja konsentratsiyada bo'ladi va natijalar raqamli, shu sababli Levi-Jennings diagrammasi va Westgard qoidalari to'liq qo'llanadi. Kalibratorlar va standartlar muntazam tekshiriladi. {HOU, LQ}
+Aniqlik (takrorlanuvchanlik) va to'g'rilik (haqiqiy qiymatga yaqinlik) baholanadi. Ko'rsatkichlar vaqt davomida kuzatiladi. Chegaralar klinik ahamiyatga mos belgilanadi. {LQ, SIM}
+## Virusologik laboratoriyadagi xususiyatlar
+Virusologiyada nazorat materiallari kam barqaror va yuqumli bo'lishi mumkin, shu sababli inaktivlangan yoki sintetik materiallar ishlatiladi. Nazorat har partiya reagent, har yangi kalibrovka va har ishchi smenada qo'llanadi. {LQ, WBM}
+Hujayra kulturasida o'zgarmas nazorat hujayralar (zararlanmagan) va musbat nazorat virus tekshiriladi. Molekulyar tahlilda amplikon kontaminatsiyasi alohida nazorat qilinadi. Serologiyada nazorat zardoblari titri kuzatiladi. {HOU, LQ}
+## Tuzatuvchi harakatlar
+Nazorat qabul qilinmasa, seriya to'xtatiladi va sabab izlanadi: reagent muddati va saqlash, kalibrovka, harorat, pipetkalar, xodim ishi, ifloslanish. Muammo bartaraf etilgach, nazorat qaytadan o'tkaziladi va seriya takrorlanadi. {LQ, HOU}
+Oxirgi qabul qilingan nazoratdan keyingi bemor natijalari xavf ostida bo'lishi mumkin, shu sababli ular qaytadan tekshiriladi. Voqea, sabab va tuzatish yozib boriladi. Takrorlanuvchi muammo profilaktik chora talab qiladi. {LQ, ISO15}
+## Tashqi baholash bilan aloqasi
+Ichki nazorat har kuni natijalarning izchilligini, tashqi sifat baholash esa laboratoriya natijalarini boshqa laboratoriyalar bilan solishtirishni ta'minlaydi. Ikkalasi bir-birini to'ldiradi: ichki nazorat tezkor, tashqi baholash esa mustaqil. {LQ, ISO15}
+Tashqi baholash natijalari ichki nazoratda sezilmagan muntazam xatolarni ochishi mumkin. Shu sababli laboratoriya ikkala tizimda ham qatnashadi va natijalarni solishtiradi. {LQ, ISO15}
+## Xodimlarning roli
+Nazoratni o'tkazish va natijani baholash xodimning mas'uliyati. Xodimlar nazorat qoidalarini biladi, diagrammalar bilan ishlaydi va muammoni xabar qiladi. Sifat menejeri nazoratni tashkil etadi va tahlil qiladi. {LQ, ISO15}
+Xodimlarning malakasi muntazam baholanadi. Nazoratni «qoidaga amal qilish uchun» o'tkazish xavfli: natijani qalbakilashtirish yoki nazoratsiz tahlil qilish qabul qilinmaydi. Halollik va ochiqlik sifat madaniyatining asosi. {LQ, SAN}
+## Hujjatlashtirish
+Nazorat natijalari, diagrammalar, tuzatuvchi harakatlar, reagent partiyalari va xodimlar ishi yoziladi va saqlanadi. Hujjatlar tekshiruv va akkreditatsiya uchun dalil. Axborot tizimi nazorat ma'lumotlarini avtomatik yig'ishi mumkin. {LQ, ISO15}
+Ichki nazorat bo'yicha ishlash tartibi sifat tizimining yozma hujjatida bayon qilinadi. Hujjatlar nazorat qilinadi, yangilanadi va xodimlarga tanishtiriladi. {LQ, ISO15}
+## Ichki nazorat uchun reja
+Laboratoriya har bir usul uchun nazorat rejasini tuzadi: qaysi material, qancha, qaysi tezlikda va qaysi qoidalar bilan. Reja klinik xavf, usul barqarorligi va ish hajmini hisobga oladi. Natijalar muntazam tahlil qilinadi. {LQ, ISO15}
+Davriy ko'rib chiqish (oyma-oy yoki choraklik) nazoratning umumiy ko'rsatkichlarini, ya'ni noaniqlik va rad etish chastotasini, baholaydi. Zarur bo'lsa, reja yangilanadi. {LQ, SIM}
+## Biologik xavfsizlik
+Nazorat materiallari yuqumli (inson zardobi, inaktivlanmagan virus) bo'lishi mumkin, shu sababli ular bemor namunasi kabi ehtiyot bilan ishlanadi. Himoya vositalari, biologik xavfsizlik shkafi va dezinfeksiya qo'llanadi. {WBM, SP2}
+Musbat nazoratlar alohida saqlanadi va kontaminatsiyaga yo'l qo'ymaslik uchun ishlash tartibi belgilanadi. Chiqindi avtoklavlanadi. {WBM, LQ}
+## Xulosa
+Laboratoriya ichi sifat nazorati tahlil natijalarining to'g'riligini har seriyada nazorat materiallari, Levi-Jennings diagrammalari va Westgard qoidalari bilan tekshirish tizimidir. U tasodifiy va muntazam xatolarni erta ochadi, tuzatuvchi harakatlarni belgilaydi va tashqi baholash bilan birga laboratoriya natijalariga ishonchni ta'minlaydi. {LQ, ISO15, HOU}
+
+@26 Laboratoriyada avariya vaziyati va uni bartaraf etish choralari.
+## Kirish
+Laboratoriyadagi avariya vaziyati yuqumli material bilan ishlash vaqtida xodim yoki atrof-muhit xavf ostida qolishi mumkin bo'lgan kutilmagan hodisa. Bunday vaziyatlarga biomaterial sachrashi, idish sinishi, o'tkir buyum bilan jarohat, aerozol chiqishi, yong'in va uskuna buzilishi kiradi. Avariyani bartaraf etish tartibi oldindan belgilangan va mashq qilingan bo'lishi kerak. {WBM, SP1}
+Ushbu mavzuda avariya turlari, umumiy harakat tamoyillari, sachrash, jarohat, aerozol, idish sinishi, shaxsiy himoya vositalarini zararlash, markazdan qochirma avariyasi, yong'in va elektr, evakuatsiya, xabar berish, tibbiy yordam, hujjatlashtirish va profilaktika ketma-ket ko'rib chiqiladi. {WBM, SP2}
+## Avariya turlari
+Virusologik laboratoriyada eng ko'p uchraydigan avariyalar: namuna yoki kultura sachrashi yoki to'kilishi, ignalar yoki shisha bilan jarohat, markazdan qochirma idishi sinishi, aerozol hosil bo'lishi, teri va shilliq qavatga tegishi, shuningdek suv, gaz yoki elektr nosozligi, yong'in. {WBM, SP1}
+Har bir avariya xavf guruhiga va material turiga qarab baholanadi. Xavfi yuqori (3–4 daraja) laboratoriyalarda choralar qat'iyroq va murakkab. Laboratoriya har bir turga alohida harakat rejasiga ega bo'lishi kerak. {WBM, SP2}
+## Umumiy harakat tamoyillari
+Avariyada birinchi qadam xodimning o'zi va boshqalarning xavfsizligi: jabrlanuvchiga yordam, xavfli zonadan chiqish, boshqalarni ogohlantirish. Sachragan materialga tegmaslik, aerozol tarqalishining oldini olish uchun xonani yopib, shamollatishni cheklash va xabar berish zarur. {WBM, SP1}
+Keyin joyni ajratish, himoya vositalarini kiyish, dezinfeksiya qilish va tozalash amalga oshiriladi. Voqea rahbariyatga va mas'ul shaxsga xabar qilinadi. Shoshilmaslik va aniq ketma-ketlikda ishlash xatolarni kamaytiradi. {WBM, LQ}
+## Biomaterial sachrashi
+Sachragan biomaterialni tozalashda himoya vositalari (xalat, qo'lqop, ko'zoynak, niqob) kiyiladi. Sachragan joy dezinfektantga namlangan yutuvchi material (qog'oz salfetka) bilan yopiladi, tegishli ta'sir vaqti (odatda 15–30 daqiqa) kutiladi. {WBM, SP2}
+Keyin material chetidan markazga qarab yig'ib olinadi va xavfli chiqindi idishiga solinadi. Joy yana dezinfektant bilan artiladi. O'tkir parchalar cho'tka va qisqich bilan yig'iladi, qo'l bilan emas. Ishlatilgan materiallar avtoklavlanadi. {WBM, LQ}
+## Teri va shilliq qavatga tegish
+Biomaterial teriga tegsa, joy darhol sovun va oqar suv bilan yaxshilab yuviladi (taxminan 15 daqiqa), antiseptik qo'llanadi. Ko'zga tegsa, ko'z oqar suv yoki fiziologik eritma bilan ko'p miqdorda (15 daqiqa) yuviladi. Og'izga tushsa, chayiladi. {WBM, HIVB}
+Kiyim ifloslansa, darhol yechilib, dezinfeksiya qilinadi. Hodisa haqida xabar beriladi, tibbiy ko'rik o'tkaziladi. Manbaning OIV va gepatit holati ma'lum bo'lsa, postekspozitsion profilaktika masalasi hal qilinadi. {HIVB, WHBV}
+## O'tkir buyum bilan jarohat
+Igna yoki shisha bilan jarohatda jarohat joyi oqar suv va sovun bilan yuviladi, qon bosilmaydi va siqilmaydi, antiseptik qo'llanadi. Hodisa darhol rahbariyatga xabar qilinadi va hujjatlashtiriladi. {WBM, HIVB}
+OIV bo'yicha postekspozitsion profilaktika imkon qadar tezroq, ideal holda 2 soat, lekin 72 soat ichida boshlanishi kerak. Gepatit B ga qarshi emlash holati tekshiriladi, kerak bo'lsa, immunoglobulin va vaksina beriladi. Kuzatuv serologik tekshiruvlar bilan davom etadi. {HIVB, WHBV}
+## Aerozol chiqishi
+Aerozol hosil qiluvchi hodisa (probirka sinishi, markazdan qochirma idishi, biologik xavfsizlik shkafi tashqarisida ochish) ro'y bersa, xodimlar nafasni tutib xonadan chiqadi, eshikni yopadi va boshqalarni ogohlantiradi. Aerozolning cho'kishi uchun xona kamida 30 daqiqa yopiq qoladi. {WBM, SP1}
+So'ng tozalash uchun to'liq himoya vositalari (respirator ham) bilan kiriladi. Joy dezinfeksiya qilinadi, shamollatish qayta yoqiladi. Xavfli viruslar (3–4 daraja) bilan voqea maxsus rejaga muvofiq bartaraf etiladi. {WBM, SP2}
+## Markazdan qochirma avariyasi
+Markazdan qochirma ishlayotganda idish yoki rotor sinsa, uskuna to'xtatiladi, qopqoq yopiq saqlanadi va aerozol cho'kishi kutiladi (30 daqiqa). So'ng himoya vositalarida qopqoq ochiladi, parchalar qisqich bilan olinadi, idish va rotor dezinfeksiya qilinadi. {WBM, SP2}
+Zararlangan idishlar, rotor va stakanlar dezinfeksiya qilinadi yoki avtoklavlanadi. Markazdan qochirmada germetik stakanlar va yopiq rotorlar ishlatilsa, xavf kamayadi. Voqea jurnalga yoziladi. {WBM, LQ}
+## Biologik xavfsizlik shkafidagi to'kilish
+Shkaf ichida to'kilish bo'lsa, shkaf ishlashda qoladi (havo oqimi aerozolni ushlaydi), to'kilgan joy dezinfektant bilan yopiladi va tozalanadi. Shkaf ichidagi barcha buyumlar dezinfeksiya qilinadi. Qo'lqoplar almashtiriladi. {WBM, SP1}
+Shkaf ichki yuzalari dezinfeksiya qilinadi, ish tugagach shkaf bir muddat ishlatiladi. Tozalash tugagach, xodim qo'lini yuvadi. Agar shkafning panjara yoki filtri ifloslangan bo'lsa, mutaxassis tekshiradi. {WBM, LQ}
+## Dezinfeksiya
+Dezinfektant tanlovi virusga bog'liq: qobiqli viruslar uchun spirt, kvartar ammoniy birikmalari, gipoxlorit; qobiqsizlar uchun gipoxlorit (0,1–0,5 foiz), perasetik kislota. Konsentratsiya va ta'sir vaqti saqlanadi. {WBM, SP2}
+Dezinfektant eritmalari ko'rsatilgan muddatda tayyorlanadi, organik moddalar mavjudligi samarani kamaytiradi. Metall sirtlar gipoxloritdan keyin yuviladi. Samaradorlik muntazam tekshiriladi. {WBM, LQ}
+## Yong'in va elektr avariyalari
+Yong'in bo'lsa, odamlar evakuatsiya qilinadi, signal beriladi, mumkin bo'lsa, yong'in o'chirgich ishlatiladi. Alanga ustida yonuvchi suyuqliklar, gaz ballonlari ehtiyotkorlik bilan chetga olinadi. Biologik material bor joyda evakuatsiyadan oldin eshiklar yopiladi. {WBM, SP1}
+Elektr nosozligida uskuna o'chiriladi, tok uziladi. Elektr asboblari nam qo'l bilan ishlatilmaydi. Biologik xavfsizlik shkafi o'chsa, material yopiladi va ish to'xtatiladi. Xodimlar yong'in xavfsizligidan o'tgan bo'ladi. {WBM, LQ}
+## Xabar berish va ro'yxatga olish
+Har qanday avariya, hatto jarohat yetkazmagan bo'lsa ham, darhol mas'ul shaxsga xabar qilinadi va yozma hisobot tuziladi: vaqt, joy, sabab, ishtirokchilar, qilingan harakatlar. Hisobot tahlil qilinadi va takrorlanmasligi uchun choralar ko'riladi. {WBM, ISO15}
+Xavfli yuqumli kasalliklar bo'yicha epidemiologik xizmatga xabar beriladi. Xodimlar jazodan qo'rqmasdan xabar berishi kerak. Ochiq madaniyat xavfsizlikni oshiradi. {SAN, WBM}
+## Tibbiy kuzatuv
+Avariyada ta'sirga uchragan xodim tibbiy ko'rikdan o'tadi va kuzatuv ostida bo'ladi. Namunalar boshlang'ich (hodisa vaqtida) va keyin muntazam (masalan, 6 hafta, 3 va 6 oyda) olinadi: OIV, gepatit B va C. Mikroorganizm turiga qarab, profilaktika qo'llanadi. {HIVB, WHBV}
+Xodim ma'lumotlari maxfiy saqlanadi. Hodisa mehnat va ish xavfsizligi tizimida qayd qilinadi. Ruhiy yordam ham zarur bo'lishi mumkin. {WBM, SAN}
+## Avariya to'plami va mashqlar
+Har bir laboratoriyada avariya to'plami bo'lishi kerak: himoya vositalari, dezinfektant, yutuvchi material, qisqich, chiqindi qoplari, ko'zni yuvish vositasi, birinchi yordam to'plami, ogohlantirish belgilari. To'plam to'liq va oson topiladigan joyda. {WBM, SP2}
+Xodimlar muntazam mashqlar bilan tayyorlanadi: sachrash, jarohat va evakuatsiya mashqlari. Mashq natijalari tahlil qilinadi va reja yangilanadi. Yangi xodim ishga kirishda tanishtiriladi. {WBM, LQ}
+## Profilaktika
+Avariyalarning oldini olish: to'g'ri ish texnikasi, o'tkir buyumlardan kamroq foydalanish (xavfsiz ignalar), germetik idishlar, biologik xavfsizlik shkafidan foydalanish, tartibli ish joyi, xodimlar tayyorgarligi, ish hajmini me'yorida ushlash. {WBM, SP2}
+Avariyalar tahlili tizimdagi nuqsonlarni topishga yordam beradi. Xavfni baholash muntazam o'tkaziladi. Ishlash tartiblari yozma, aniq va xodimlarga tushunarli. {WBM, ISO15}
+## Xulosa
+Laboratoriyada avariya vaziyati yuzaga kelganda xodimning xavfsizligi birinchi o'rinda: jabrlanuvchiga yordam, zonani ajratish, xabar berish, to'g'ri dezinfeksiya va tibbiy kuzatuv ketma-ketligi saqlanadi. Tayyor avariya to'plami, mashqlar, voqealarni yozish va profilaktika choralari xavfni kamaytiradi. {WBM, SP1, HIVB}
+
+@27 Virusli infeksiyalarning asosiy yuqish yo'llari.
+## Kirish
+Virusli infeksiyalarning yuqish yo'li virusning bir xo'jayindan boshqasiga o'tish usuli. U virusning biologiyasi, tashqi muhitdagi chidamliligi va xo'jayinda lokalizatsiyasi bilan belgilanadi. Yuqish yo'llarini bilish profilaktika, dezinfeksiya, tashxis va epidemiologik nazorat choralarini to'g'ri tanlash uchun zarur. {M, SAN}
+Ushbu mavzuda yuqish tushunchasi, havo-tomchi va havo-chang yo'llari, fekal-oral, kontakt, parenteral, jinsiy, vertikal, transmissiv, zoonoz yo'llar, yuqumlilik omillari, kirish darvozalari, yuqumlilik davri, laborator xavf va nazorat choralari ketma-ket ko'rib chiqiladi. {M, SAN}
+## Yuqish tushunchasi
+Yuqish uch bosqichdan iborat: virusning manbadan ajralishi, tashqi muhitda yoki vositada bo'lishi va yangi xo'jayinga kirishi. Epidemik jarayon uchta bo'g'inga ega: infeksiya manbai, yuqish mexanizmi va sezgir aholi. {SAN, M}
+Yuqish mexanizmi qo'zg'atuvchining xo'jayindagi joylashuviga mos: nafas yo'llarida bo'lsa, havo orqali, ichakda bo'lsa, fekal-oral, qonda bo'lsa, qon orqali. Shu sababli klinik kasallik tizimi va yuqish yo'li o'zaro bog'liq. {SAN, M}
+## Havo-tomchi yo'li
+Nafas yo'llari viruslari (gripp, RSV, koronaviruslar, rinovirus, adenovirus, parotit, qizilcha, suvchechak) yo'talda, aksirishda va gapirishda ajraladigan tomchilar bilan tarqaladi. Tomchilar 1–2 metrga yetadi va tezda cho'kadi. Kontakt yaqin bo'lishi kerak. {M, WFLU}
+Tomchilar shilliq qavatga (burun, og'iz, ko'z) tushganda yoki ifloslangan qo'l orqali infeksiya yuqadi. Niqob, masofa va qo'l gigienasi himoya choralari. Qobiqli viruslar tashqi muhitda tez nobud bo'ladi. {WBM, SAN}
+## Havo-chang (aerozol) yo'li
+Juda mayda zarrachalar (aerozol, 5 mikrondan kichik) havoda uzoq turadi va masofaga tarqaladi. Qizamiq, suvchechak, sil, ayrim vaziyatlarda SARS-CoV-2 (yopiq, shamollatilmaydigan joy) shu yo'l bilan yuqadi. Qizamiq eng yuqumli viruslardan. {MEAS, WCOV}
+Aerozol yo'liga qarshi himoya: shamollatish, havo filtrlash, respiratorlar (N95), salbiy bosimli xonalar. Kasalxonalarda aerozol hosil qiluvchi protseduralarda alohida ehtiyot. Laboratoriyada ham aerozol xavfi bor. {WBM, SP1}
+## Fekal-oral yo'l
+Ichak viruslari (rotavirus, norovirus, adenovirus, enteroviruslar, poliovirus, gepatit A va E) najas bilan ajraladi va ifloslangan suv, oziq-ovqat, qo'l, buyumlar orqali yuqadi. Sanitariya va gigiena buzilishi tarqalishni oshiradi. {M, SAN}
+Qobiqsiz viruslar tashqi muhitda chidamli, xlorlashga ko'proq bardoshli. Profilaktika: toza suv, qo'l yuvish, oziq-ovqat gigienasi, kanalizatsiya, emlash (gepatit A, rotavirus, poliomielit). Norovirus kasalxona va kemalarda tez tarqaladi. {SAN, POL}
+## Kontakt yo'li
+To'g'ridan-to'g'ri kontakt (teri-teri, so'lak) yoki bilvosita (ifloslangan buyum) yo'li bilan gerpes simpleks, Epshteyn-Barr, sitomegalovirus, papilloma, molluskum, suvchechak, maymun chechagi, rinovirus yuqadi. Teri va shilliq qavat shikastlari xavfni oshiradi. {M, MPOX}
+Kontakt yo'lining oldini olish: qo'l gigienasi, sirtlarni dezinfeksiya qilish, shaxsiy buyumlarni ajratish, bemorni ajratish. Sog'liqni saqlash muassasalarida kontakt ehtiyot choralari qo'llanadi. {WBM, SAN}
+## Parenteral (qon orqali) yo'l
+Qon bilan yuqadigan viruslar (OIV, gepatit B, C, D, HTLV, sitomegalovirus) qon quyish, ifloslangan igna va asboblar, ukol, tibbiy muolajalar, tatuirovka va ifloslangan o'tkir buyumlar orqali yuqadi. Tibbiyot xodimlari xavf ostida. {HIVB, WHBV}
+Himoya: donor qonini skrining qilish, bir martalik asboblar, sterilizatsiya, xavfsiz in'ektsiyalar, emlash (gepatit B), profilaktika (zararni kamaytirish dasturlari). Namuna bilan ishlashda universal ehtiyot choralari. {HIVB, WBM}
+## Jinsiy yo'l
+Jinsiy aloqa orqali OIV, gepatit B, papilloma, gerpes simpleks (genital), sitomegalovirus, maymun chechagi, Zika, Ebola (tuzalganlar spermasi) va boshqa viruslar yuqadi. Xavf omillari: himoyasiz aloqa, ko'p sheriklar, boshqa jinsiy infeksiyalar. {HIVB, WWN}
+Profilaktika: prezervativ, emlash (gepatit B, papilloma), pre-ekspozitsion va postekspozitsion profilaktika (OIV), sheriklarni tekshirish va davolash, ma'lumot berish. Jinsiy infeksiyalarning skriningi va maxfiy maslahat muhim. {HIVB, POL}
+## Vertikal yo'l
+Onadan bolaga homiladorlikda (platsenta orqali: qizilcha, sitomegalovirus, Zika, parvovirus B19, OIV), tug'ruqda (gerpes simpleks, gepatit B, OIV) va emizish davrida (OIV, sitomegalovirus) yuqadi. Natijada tug'ma nuqsonlar yoki yangi tug'ilganlar infeksiyasi. {M, WHBV}
+Profilaktika: homiladorlikdan oldin emlash (qizilcha), skrining (OIV, gepatit B), antiretrovirus davo (OIV), tug'ruqdagi chora (kesarcha kesish, immunoglobulin), yangi tug'ilganlarni emlash. Vertikal yuqish oldini olish dasturi samarali. {HIVB, POL}
+## Transmissiv yo'l
+Arboviruslar (denge, Zika, sariq isitma, G'arbiy Nil, kana ensefaliti, Qrim-Kongo gemorragik isitmasi, chikungunya) chivin, kana va boshqa artropodlar chaqishi bilan yuqadi. Tashuvchining tarqalishi va mavsumi kasallik epidemiologiyasini belgilaydi. {WWN, WCHF}
+Himoya: tashuvchilar bilan kurash (insektitsid, to'r, repellent), yopiq kiyim, urchish joylarini yo'qotish, emlash (sariq isitma, kana ensefaliti). Artropod tashuvchi bo'lmagan hududlarda yuqish kam. {WWN, SAN}
+## Zoonoz yo'l
+Zoonoz viruslar hayvondan odamga o'tadi: quturish (it, ko'rshapalak), Ebola, Lassa, Qrim-Kongo, parranda grippi, SARS-CoV-2 kelib chiqishi, Nipah, maymun chechagi, xantavirus. Hayvon bilan kontakt, tishlash, go'sht bilan ishlash, siydik va najas orqali. {WRAB, WCHF}
+Bitta salomatlik yondashuvi odam, hayvon va atrof-muhit salomatligini birgalikda ko'radi. Hayvonlar kuzatuvi, emlash (itlar quturishga qarshi), xavfsiz ishlov va aholi ma'lumoti zoonoz xavfini kamaytiradi. {WRAB, SAN}
+## Iatrogen va boshqa yo'llar
+Tibbiy muolajalar bilan yuqish (transplantatsiya, organ va to'qima, qon mahsulotlari, sterilizatsiya buzilishi) iatrogen yo'l deyiladi. Gepatit C va B, sitomegalovirus, quturish (kornea transplantatsiyasi) shu yo'l bilan yuqqan. {HIVB, WRAB}
+Boshqa yo'llar: suv bilan (adenovirus, enteroviruslar basseyn), laboratoriya infeksiyalari, sperma va ko'z yoshi orqali. Donorlarni tekshirish va asboblar steriliziatsiyasi bu xavfni kamaytiradi. {WBM, SAN}
+## Yuqumlilik va omillar
+Yuqumlilik virusning ajralish miqdori, yuqumli doza, tashqi muhitdagi chidamliligi, kontakt turi va xo'jayinning sezgirligiga bog'liq. Qizamiq (R0 12–18), suvchechak va parotit juda yuqumli, gepatit B va OIV kam yuqumli (maxsus yo'llar bilan). {MEAS, SAN}
+Bazaviy reproduksiya soni R0 bir bemor sezgir aholida yuqtiradigan odamlar o'rtacha soni. Yuqumlilik davri turlicha: grippda belgilar boshlanishidan 1 kun oldin, qizamiqda toshmadan 4 kun oldin, OIV da umr bo'yi. {WFLU, MEAS}
+## Kirish darvozalari
+Virus kirish darvozalari: nafas yo'llari shilliq qavati, ichak shilliq qavati, teri jarohati, konyunktiva, jinsiy shilliq qavat, platsenta, qon. Virus kirgan joydan keyin mahalliy yoki tizimli tarqaladi. Kirish joyi klinik ko'rinishga ta'sir qiladi. {M, Z}
+Ayrim viruslar bir necha yo'l bilan yuqadi (OIV, gepatit B, Ebola, SARS-CoV-2). Yo'llar nisbati vaziyatga bog'liq. Profilaktika barcha mumkin yo'llarni hisobga olishi kerak. {SAN, M}
+## Laboratoriya va tashxis ahamiyati
+Yuqish yo'li tashxis uchun namunani tanlashni belgilaydi: nafas yo'llari uchun surtma, ichak uchun najas, qon bilan yuqadiganlar uchun zardob, arboviruslar uchun qon. Shuningdek bemor namunalarini ishlashda ehtiyot choralari yuqish yo'liga mos. {HOU, WBM}
+Laboratoriyada eng xavfli yo'llar: aerozol, o'tkir asboblar, shilliq qavat sachrashi. Namuna bilan ishlashda shunga mos himoya vositalari va jihozlar (shkaf, respirator) tanlanadi. {WBM, SP2}
+## Nazorat choralari
+Nazorat uch yo'nalishda: manba (bemorni aniqlash, ajratish, davolash), yuqish mexanizmi (gigiena, dezinfeksiya, shamollatish, tashuvchilarga qarshi kurash), sezgir aholi (emlash, immunoprofilaktika). Choralar yuqish yo'liga moslashtiriladi. {SAN, POL}
+Epidemik nazoratda kasallikni erta aniqlash, laboratoriya tasdig'i, kontaktlarni kuzatish va aholini xabardor qilish muhim. Samaradorlik kasallanish ko'rsatkichlari bilan baholanadi. {SAN, WFLU}
+## Xulosa
+Virusli infeksiyalarning asosiy yuqish yo'llari: havo-tomchi va aerozol, fekal-oral, kontakt, parenteral, jinsiy, vertikal, transmissiv va zoonoz. Yo'l virusning xo'jayindagi joylashuvi va tashqi muhitdagi chidamliligi bilan bog'liq; uni bilish tashxis, profilaktika, laboratoriya xavfsizligi va epidemiologik nazorat choralarini to'g'ri tanlashga imkon beradi. {M, SAN, WBM}
+
+@28 Onkoviruslar.
+## Kirish
+Onkoviruslar odam va hayvonlarda o'sma hosil qilishga qodir viruslar. Ularning ayrimi DNK (papilloma, gepatit B, Epshteyn-Barr, Kaposhi sarkomasi bilan bog'liq gerpesvirus, Merkel hujayrali poliomavirus), ayrimi RNK (HTLV-1, gepatit C) genomiga ega. Xalqaro saraton tadqiqotlari agentligi bir necha virusni odamda kanserogen deb tan olgan. {WCAN, M}
+Ushbu mavzuda onkogenez tushunchasi, o'sma hosil qilish mexanizmlari, DNK va RNK onkoviruslari, retrovirus onkogenlari, odamning onkogen viruslari, hujayra transformatsiyasi, kofaktorlar, laborator tashxis, profilaktika (emlash) va davolash yondashuvlari ketma-ket ko'rib chiqiladi. {WCAN, M}
+## Onkogenez tushunchasi
+Onkogenez normal hujayraning o'sma hujayrasiga aylanishi, uning nazoratsiz bo'linishi, apoptozdan qochishi va invaziv o'sishi. Bu ko'p bosqichli jarayon bo'lib, genetik o'zgarishlar to'planishi bilan boradi. Viruslar bu jarayonda dastlabki yoki rag'batlantiruvchi omil bo'lishi mumkin. {SCH, WCAN}
+O'sma bostiruvchi genlar (p53, Rb) va onkogenlar (myc, ras) hujayra sikli va apoptozni nazorat qiladi. Onkoviruslar bu yo'llarni buzadi: o'sma bostiruvchilarni faolsizlantiradi yoki onkogenlarni faollashtiradi. {SCH, Z}
+## Transformatsiya
+Virus bilan transformatsiya hujayra xususiyatlarining o'zgarishi: kontakt ingibitsiyasi yo'qolishi, o'lmaslik, yuqori o'sish tezligi, yumshoq agarda koloniyalar hosil qilish. Hujayra kulturasida transformatsiya virus onkogenligini sinash uchun ishlatiladi. {M, Z}
+Transformatsiya virus genomi hujayra genomiga qo'shilishi yoki episomal saqlanishi bilan bog'liq. Odatda virus ko'payishi (litik sikl) transformatsiyadan keyin to'xtaydi: transformatsiya ko'pincha «tugallanmagan» infeksiya natijasi. {Z, SCH}
+## DNK onkoviruslari
+DNK onkoviruslari o'z onkooqsillari bilan hujayra siklini boshqaradi. Papilloma virusi E6 (p53 ni parchalaydi) va E7 (Rb ni faolsizlantiradi), adenovirus E1A va E1B, SV40 va poliomavirus katta T-antigeni. Bu oqsillar hujayrani doimiy bo'linishga majburlaydi. {WCAN, Z}
+DNK onkoviruslari transformatsiya uchun virus genomini hujayra DNK siga qo'shishi shart emas (EBV episoma), lekin papilloma va gepatit B da integratsiya ahamiyatli. Onkogen virus ko'payishi uchun zarur oqsillarni ishlab chiqaradi, o'sma shu orqali vujudga keladi. {WCAN, M}
+## RNK onkoviruslari (retroviruslar)
+Retroviruslar onkogenlikni ikki asosiy mexanizm bilan ko'rsatadi. O'tkir transformatsiyalovchi viruslar hujayra onkogenini (v-onc) o'z genomiga olgan (masalan, Rous sarkomasi virusi, v-src). Sekin transformatsiyalovchi viruslar onkogen yaqiniga integratsiyalanib (insersion mutagenez) uni faollashtiradi. {M, Z}
+HTLV-1 ni o'z transaktivator oqsili Tax orqali T-hujayra leykemiyasini chaqiradi. Retrovirus proto-onkogenlari (c-onc) normal hujayra genlari, hujayra tadqiqotlari uchun muhim. Rous kashfiyoti (1911) birinchi onkovirus bo'ldi. {HTLV, SIM}
+## Odamning onkogen viruslari
+Odamda xalqaro agentlik kanserogen deb tan olgan viruslar: odam papilloma virusi (bachadon bo'yni, anus, halqum saratoni), gepatit B va C viruslari (jigar hujayrali karsinoma), Epshteyn-Barr virusi (Burkitt limfomasi, nazofaringeal karsinoma, Hodgkin), Kaposhi sarkomasi bilan bog'liq gerpesvirus (KSHV), HTLV-1 va Merkel hujayrali poliomavirus. {WCAN, WHBV}
+Odamning immun tanqisligi virusi (OIV) bevosita onkogen emas, lekin immun tanqislik natijasida onkoviruslar bilan bog'liq o'smalar (Kaposhi sarkomasi, limfomalar, bachadon bo'yni saratoni) ko'payadi. Barcha virus bilan zararlanganlarda o'sma rivojlanmaydi. {WCAN, HIVB}
+## Papilloma virusi
+Yuqori xavfli turlar (HPV 16, 18 va boshqalar) bachadon bo'yni saratonining deyarli barcha holatlarida topiladi. Virus epiteliy bazal hujayralarini zararlaydi, E6 va E7 oqsillari p53 va Rb ni bostiradi, hujayra sikli nazoratdan chiqadi. Infeksiya ko'pincha o'z-o'zidan o'tadi. {WCAN, SCH}
+Profilaktika: HPV vaksinasi (2, 4, 9 valentli) va skrining (sitologiya, HPV testi). Vaksina o'smirlar va yoshlar uchun samarali. Saraton oldi o'zgarishlarning erta aniqlanishi saratonning oldini oladi. {POL, HOU}
+## Gepatit B va C viruslari
+Surunkali gepatit B va C jigar tsirrozi va gepatotsellyulyar karsinomaga olib keladi. Gepatit B virusi DNK sini hujayra genomiga qo'shib, HBx oqsili bilan transformatsiya qilishi mumkin; gepatit C esa surunkali yallig'lanish va fibroz orqali. {WHBV, WCAN}
+Profilaktika: gepatit B vaksinasi, qon xavfsizligi, antiviral davo. Gepatit C da to'g'ridan-to'g'ri ta'sir qiluvchi dorilar virusni yo'qotib, saraton xavfini kamaytiradi. Jigar saratoni skrining: ultratovush va alfa-fetoprotein. {WHBV, DCL}
+## Epshteyn-Barr virusi va KSHV
+EBV Burkitt limfomasi (Afrikada endemik, bezgak bilan birga), Hodgkin limfomasi, nazofaringeal karsinoma va immunosupressiv bemorlarda limfoproliferativ kasalliklarni chaqiradi. Virus B-hujayralarda latent va LMP1, EBNA2 oqsillari bilan transformatsiya qiladi. {WCAN, SCH}
+KSHV (HHV-8) Kaposhi sarkomasi, birlamchi efuziya limfomasi va Kastleman kasalligini chaqiradi, asosan OIV bilan zararlangan va immuniteti susaygan odamlarda. Virus sitokin va hujayra sikli oqsillariga o'xshash genlarni ifodalaydi. {WCAN, HIVB}
+## HTLV-1 va Merkel hujayrali poliomavirus
+HTLV-1 yetuk T-hujayra leykemiyasi/limfomasini (taxminan 2–5 foiz tashuvchilarda) va tropik spastik paraparezni chaqiradi, uzoq latentlik davridan keyin. Jinsiy, qon va emizish orqali yuqadi. Tax oqsili hujayra nazoratini buzadi. {HTLV, WCAN}
+Merkel hujayrali poliomavirus Merkel hujayrali karsinomaning ko'p holatlarida topiladi, virus genomi o'smaga integratsiyalangan va katta T-antigen qisqargan. Kasallik keksa va immuniteti susaygan odamlarda uchraydi. {WCAN, M}
+## Kofaktorlar va xavf omillari
+Virus infeksiyasi o'sma hosil qilishda yagona sabab emas: immun tanqisligi, surunkali yallig'lanish, kanserogenlar (chekish, aflatoksin, alkogol), genetik moyillik va boshqa infeksiyalar (bezgak, OIV) rol o'ynaydi. O'sma uzoq latentlik davridan keyin (yillar) rivojlanadi. {WCAN, SCH}
+Ko'p viruslarda o'sma tasodifiy, hatto virus uchun foydasiz hodisa. Viruslar o'sma hosil qilmasdan ham keng tarqalgan (EBV, HPV, HBV). Shuning uchun kanserogenlik qo'shimcha omillar bilan bog'liq. {WCAN, SAN}
+## Laborator tashxis
+Onkovirus infeksiyasi tashxisi serologiya (HBsAg, anti-HCV, EBV VCA/EBNA, HTLV antitelolari), PZR (HPV DNK, EBV DNK, KSHV DNK, gepatit virus yuklamasi) va to'qimada in situ gibridizatsiya (EBER) bilan o'tkaziladi. Genotiplash xavfni baholaydi. {HOU, WCAN}
+Sitologiya (Papanikolau) va HPV testi bachadon bo'yni skriningi, ultratovush va alfa-fetoprotein jigar skriningi uchun ishlatiladi. Natijalar onkolog va patolog bilan talqin qilinadi. {HOU, WHBV}
+## Davolash va profilaktika
+Onkovirus bilan bog'liq o'smalar davolash: jarrohlik, nur terapiyasi, kimyoterapiya, maqsadli va immunoterapiya, shuningdek antiviral davo (gepatit B va C). Immuniteti susaygan bemorlarda immunosupressiyani kamaytirish yordam beradi. {DCL, WCAN}
+Eng samarali profilaktika emlash (HPV, gepatit B), xavfsiz qon va jinsiy xulq, skrining va erta davolash. Virusga qarshi vaksinalar «saratonga qarshi vaksinalar» sifatida alohida ahamiyatga ega. {POL, WHBV}
+## Onkolitik viruslar
+Teskari yo'nalishda onkoviruslardan farqli, onkolitik viruslar o'sma hujayralarida tanlab ko'payib, ularni yo'qotadi. Gerpes simpleks virusi asosidagi talimogen laxerparepvek melanomada ishlatiladi. Adenovirus, reovirus va boshqalar klinik sinovda. {DCL, BUL}
+Viruslar gen terapiya vektorlari sifatida ham ishlatiladi. Ular xavfsizlik uchun genetik o'zgartirilgan va qat'iy nazorat ostida. Bu soha virusologiya va onkologiya chegarasida rivojlanmoqda. {BUL, DCL}
+## Biologik xavfsizlik
+Onkogen viruslar bilan ishlashda xavf guruhiga mos daraja saqlanadi. Hujayra liniyalari (EBV bilan immortallangan, HPV, HTLV) va transformatsiyalovchi vektorlar bilan ishlash ehtiyot talab qiladi. Namunalar universal ehtiyot choralari bilan. {WBM, SP2}
+Retrovirus vektorlari insersion mutagenez xavfi tufayli maxsus baholanadi. Chiqindi inaktivatsiya qilinadi. Xodimlar emlanadi (gepatit B, HPV tavsiya qilinadi). {WBM, POL}
+## Xulosa
+Onkoviruslar hujayra o'sishi va apoptoz nazoratini buzib o'sma chaqiradigan viruslar bo'lib, ularga HPV, gepatit B va C, EBV, KSHV, HTLV-1 va Merkel hujayrali poliomavirus kiradi. O'sma rivojlanishi kofaktorlarga bog'liq; emlash (HPV, gepatit B), skrining, antiviral davo va erta tashxis ularga qarshi asosiy choralar. {WCAN, POL, HOU}
+
+@29 Shaxsiy himoya vositasini kiyish va echish tartibi.
+## Kirish
+Shaxsiy himoya vositalari (SHHV) laboratoriya va klinik xodimni yuqumli material ta'sirdan himoya qiladigan to'siq. Ularning samaradorligi nafaqat to'g'ri tanlanishiga, balki kiyish va yechish ketma-ketligiga bog'liq: noto'g'ri yechish xodimning o'zini ifloslantirishi mumkin. Shu sababli ketma-ketlikni bilish va mashq qilish zarur. {WBM, SP2}
+Ushbu mavzuda SHHV turlari, tanlash tamoyillari, kiyish ketma-ketligi, yechish ketma-ketligi, xavf darajalariga mosligi, respirator tekshiruvi, qo'l gigienasi, xatolar, ikki juft qo'lqop, chiqindi, o'qitish va nazorat ketma-ket ko'rib chiqiladi. {WBM, SP1}
+## SHHV turlari
+Asosiy turlar: xalat yoki kombinezon, qo'lqop, niqob (tibbiy) yoki respirator (N95/FFP2, FFP3), ko'z himoyasi (ko'zoynak, himoya qalqoni), bosh qopqog'i, oyoq kiyim yoki bahila. Xavfi yuqori laboratoriyalarda to'liq berk kostyum va avtonom nafas olish tizimi. {WBM, SP1}
+Vosita turi namuna xavfi, bajariladigan protsedura va yuqish yo'liga mos bo'ladi: aerozol xavfi bo'lsa respirator, sachrash xavfi bo'lsa ko'z va yuz himoyasi, kontakt bo'lsa xalat va qo'lqop. {WBM, SP2}
+## Tanlash tamoyillari
+Tanlov xavfni baholashga asoslanadi: material turi, xavf guruhi, protsedura (aerozol hosil bo'lishi), konsentratsiya, yuqish yo'li. Vositalar sertifikatlangan, o'lchamga mos, qulay va yaroqlilik muddati o'tmagan bo'lishi kerak. {WBM, SP2}
+Himoya vositasi bir martalik yoki qayta ishlatiladigan bo'lishi mumkin. Qayta ishlatiladigan vositalar dezinfeksiya va sterilizatsiyadan o'tkaziladi. Allergik reaksiya (lateks) bo'lsa, muqobil materiallar (nitril) ishlatiladi. {WBM, LQ}
+## Kiyish ketma-ketligi
+Umumiy tavsiya etilgan kiyish tartibi: 1) qo'l gigienasi; 2) xalat yoki kombinezon; 3) niqob yoki respirator; 4) ko'zoynak yoki yuz qalqoni; 5) qo'lqop (xalat yenglari ustidan). Har bosqichdan oldin vosita butunligi tekshiriladi. {WBM, SP2}
+Ish xavfi yuqori bo'lsa, qo'shimcha vositalar (bosh qopqog'i, bahila) birinchi navbatda kiyiladi. Kiyish toza zonada, ifloslanmagan joyda bajariladi. Kiyim tuzilishi qulay, harakatni cheklamasligi kerak. {WBM, SP1}
+## Respiratorni kiyish va tekshirish
+Respirator burun va og'izni to'liq yopishi, kontur bo'yicha zich bo'lishi kerak. Kiyilgach, havo oqishi tekshiriladi: «musbat bosim» (nafas chiqarib) va «manfiy bosim» (nafas olib) sinovlari. Soqol va sochlar zichlikka xalaqit beradi. {WBM, SP1}
+Har bir xodim o'ziga mos o'lchamni topish uchun moslik testidan (fit-test) o'tadi. Respiratorning muddati va almashtirish vaqti belgilangan. Qo'l bilan niqob yuzasiga tegmaslik kerak. {WBM, LQ}
+## Qo'lqopni kiyish
+Qo'lqop quruq, toza qo'lga kiyiladi, o'lchami mos bo'lishi kerak. Qo'lqop xalat yenglarining ustidan kiyiladi, bilak ochiq qolmaydi. Qo'lqop shikastlansa yoki yirtilsa, darhol almashtiriladi. {WBM, SP2}
+Yuqori xavfli ishlarda ikki juft qo'lqop ishlatiladi: tashqi qo'lqop ifloslanganda yechilib, ichki qo'lqop himoya qiladi. Qo'lqop bilan umumiy buyumlarga (eshik, telefon) tegilmaydi. {WBM, LQ}
+## Yechish ketma-ketligi
+Yechish eng xavfli bosqich, chunki ifloslangan yuza teriga tegishi mumkin. Odatiy tartib: 1) qo'lqop (tashqi tomoni ushlanmasdan); 2) qo'l gigienasi; 3) ko'zoynak yoki qalqon (boshning orqasidan, qulf tomonidan); 4) xalat (ichki tomoni tashqariga o'girib, o'rab); 5) niqob yoki respirator (rezinkadan ushlab, oldiga tegmasdan); 6) qo'l gigienasi. {WBM, SP2}
+Yuqori xavfli sharoitlarda ketma-ketlik o'zgarishi mumkin (masalan, xalat va qo'lqop birga yechiladi). Yechish maxsus zonada, ifloslangan va toza zonalar chegarasida, ko'zgu va yordamchi nazorati bilan bajariladi. {WBM, SP1}
+## Qo'lqopni yechish texnikasi
+Qo'lqop yechishda bir qo'lqopning tashqi yuzasi (bilak yaqinida) boshqa qo'lqoplangan qo'l bilan ushlanib, ichki tomoni tashqariga qarab tortiladi. Yechilgan qo'lqop ikkinchi qo'lda ushlanadi. Keyin yechilgan qo'l barmoqlari ikkinchi qo'lqop ichidan kirib, uni ichkaridan o'girib yechadi. {WBM, LQ}
+Natijada ikkala qo'lqop ichkariga o'ralib, tashqi ifloslangan yuza ichkarida qoladi. Qo'lqop darhol chiqindi idishiga tashlanadi. Terining tashqi yuzaga tegmasligi nazorat qilinadi. {WBM, LQ}
+## Qo'l gigienasi
+Qo'l gigienasi kiyishdan oldin, qo'lqop yechilgandan keyin va butun SHHV yechilgach o'tkaziladi. Sovun va suv bilan yuvish (40–60 soniya) yoki spirtli antiseptik (20–30 soniya) ishlatiladi. Aniq ko'rinadigan ifloslanishda sovun bilan yuvish shart. {WBM, SAN}
+Qo'lqop qo'l gigienasini almashtirmaydi. Tirnoqlar kalta, zargarlik buyumlari yechilgan bo'lishi kerak. Qo'l terisi shikastlansa, himoya qoplanadi. Qo'l yuvish texnikasi mashq qilinadi. {WBM, LQ}
+## Keng tarqalgan xatolar
+Xatolar: noto'g'ri ketma-ketlik, ifloslangan yuzaga tegish, niqobni yuz ustida ushlash, yirtilgan qo'lqopdan foydalanish, niqobni bo'yin ostiga tushirish, qo'l gigienasini unutish, ifloslangan vositada toza zonaga o'tish, respiratorni noto'g'ri o'rnatish. {WBM, LQ}
+Xatolarni kamaytirish: ko'rinadigan ketma-ketlik plakatlari, ikki kishi tomonidan nazorat («buddy»), muntazam mashq, simulyatsiya (floresent bo'yoq bilan), rahbariyat nazorati. Xatolar tahlil qilinib, tuzatiladi. {WBM, ISO15}
+## Xavf darajalariga mosligi
+Past xavfli ishda (ikkinchi daraja) xalat, qo'lqop, ko'z himoyasi va kerak bo'lsa niqob. Aerozol xavfi yoki yuqori xavf guruhli viruslarda respirator qo'shiladi. To'rtinchi darajali laboratoriyada to'liq berk kostyum bosimli, dushdan o'tish bilan. {WBM, SP1}
+Sachrash xavfi (qon, ajratmalar) bo'lsa, suv o'tkazmaydigan xalat va fartuk. Ebola va boshqa xavfli infeksiyalarda ko'p qatlamli SHHV, qat'iy ketma-ketlik, yordamchi nazorati bilan. {WEBO, WBM}
+## Chiqindi va dezinfeksiya
+Ishlatilgan bir martalik SHHV xavfli tibbiy chiqindi sifatida maxsus idish (sariq paket) ga tashlanadi, avtoklavlanadi yoki yoqiladi. Qayta ishlatiladigan vositalar (ko'zoynak, qalqon) dezinfeksiya qilinadi, yuviladi va qurutiladi. {WBM, SP2}
+Zararlangan SHHV bilan toza zonaga o'tilmaydi. Chiqindi paketi to'ldirilganda yopiladi va belgilanadi. Chiqindi tashishda ham himoya vositalari kiyiladi. {WBM, LQ}
+## SHHV o'qitish va nazorat
+Xodimlar SHHV ni kiyish va yechishga amaliy o'qitiladi, malakasi baholanadi. Yangi xodimlar ishga kirishida mashq o'tadi. Yuqori xavfli infeksiyalar uchun maxsus mashqlar va takrorlash. Yozma ko'rsatma va tasvirli plakatlar ishlatiladi. {WBM, ISO15}
+SHHV zaxirasi doimiy mavjud, muddati nazorat qilinadi, o'lchamlari turli. Rahbariyat kiyish va yechishni kuzatadi va xodimlarga fikr beradi. Sifat tizimi buni hujjatlashtiradi. {LQ, ISO15}
+## Biologik xavfsizlik
+SHHV xavfsizlikning oxirgi to'sig'i: birinchi navbatda muhandislik choralari (biologik xavfsizlik shkafi, ventilyatsiya) va to'g'ri ish texnikasi, shundan keyin SHHV. Faqat SHHV ga tayanish xavfli. {WBM, SP1}
+Laboratoriyadan chiqishdan oldin SHHV yechiladi, qo'l yuviladi. Laboratoriya kiyimi umumiy joylarga (oshxona, kutubxona) kiyib chiqilmaydi. Ifloslangan SHHV uyga olib ketilmaydi. {WBM, SP2}
+## Xulosa
+Shaxsiy himoya vositalarini kiyish tartibi qo'l gigienasi, xalat, niqob yoki respirator, ko'z himoyasi va qo'lqopdan, yechish tartibi esa qo'lqop, qo'l gigienasi, ko'z himoyasi, xalat, niqob va yana qo'l gigienasidan iborat. Tartibga rioya, o'qitish, xatolarni kuzatish va to'g'ri chiqindi muomalasi xodimning o'zini ifloslantirishdan saqlaydi. {WBM, SP2, SP1}
+
+@39 Tirik va inaktivlangan vaksinalar.
+## Kirish
+Tirik va inaktivlangan vaksinalar vaksinalarning ikki klassik turi bo'lib, ular antigen manbai, immun javob xususiyati, xavfsizlik, saqlash va qo'llanishi bilan farqlanadi. Tirik vaksinalarda susaytirilgan virus ko'payadi, inaktivlangan vaksinalarda esa o'ldirilgan yoki tozalangan antigen ishlatiladi. Tanlov kasallikka va aholiga bog'liq. {POL, SCH}
+Ushbu mavzuda har bir turning tavsifi, ishlab chiqarilishi, immunologik mexanizmi, afzalliklari va kamchiliklari, qarshi ko'rsatmalar, saqlash, namunalar, boshqa vaksina turlari bilan taqqoslash, nazorat va biologik xavfsizlik ketma-ket ko'rib chiqiladi. {POL, SCH}
+## Tirik vaksinalar
+Tirik susaytirilgan vaksinalar virulentligi kamaytirilgan, lekin ko'payish va immunogenlikni saqlagan virus yoki bakteriya shtammlaridan tayyorlanadi. Susaytirish hujayra kulturasida ketma-ket passaj (past haroratda, begona hujayrada) yoki genetik usul bilan amalga oshiriladi. {POL, M}
+Vaksina virusi xo'jayinda cheklangan ko'payadi va yengil yoki belgisiz infeksiya hosil qiladi. Misollar: qizamiq, parotit, qizilcha, suvchechak, sariq isitma, Sabin poliomielit (og'iz), rotavirus, BCG, gripp (burun orqali). {POL, MEAS}
+## Inaktivlangan vaksinalar
+Inaktivlangan vaksinalar virus ko'paytirilib, kimyoviy (formalin, beta-propiolakton) yoki fizik usulda ko'payish qobiliyati yo'qotilgan, lekin antigenligi saqlangan zarrachalardan iborat. Ular butun virionli, parchalangan (split) yoki subbirlikli bo'lishi mumkin. {POL, M}
+Inaktivlash antigen tuzilishini saqlashi va to'liq bo'lishi kerak. Misollar: Salk poliomielit (inyeksion), quturish, gepatit A, gripp (inaktivlangan), kana ensefaliti, yapon ensefaliti, COVID-19 (inaktivlangan). {POL, WRAB}
+## Immunologik mexanizm
+Tirik vaksina tabiiy infeksiyaga yaqin immun javob beradi: gumoral (antitelolar) va hujayraviy (CD8 T-hujayralar) javob, ko'pincha shilliq qavat immuniteti ham (og'iz vaksinasi). Bir-ikki doza uzoq muddatli himoyani beradi. {SCH, POL}
+Inaktivlangan vaksina asosan gumoral javobni, CD8 javobini kamroq chaqiradi. Immunitetni uzoq saqlash uchun bir necha doza va adjuvant (alyuminiy tuzlari) kerak. Ular shilliq qavat IgA javobini kam chaqiradi. {SCH, POL}
+## Tirik vaksinalar afzalliklari
+Afzalliklari: kuchli va uzoq muddatli immunitet (ko'pincha umr bo'yi), kam doza, tabiiy yo'l bilan kiritish imkoniyati, hujayraviy va shilliq qavat immuniteti, ba'zan atrofdagilarga vaksina virusi tarqalib, jamoaviy himoya (og'iz poliomielit vaksinasi). {POL, M}
+Ular arzonroq va ommaviy qo'llash qulay. Himoya tezroq boshlanadi. Shu sababli qizamiq, parotit va qizilcha vaksinalari bir doza bilan yuqori samaradorlikka erishadi. Jamoaviy immunitet shakllanishiga yordam beradi. {MEAS, POL}
+## Tirik vaksinalar kamchiliklari
+Kamchiliklari: virulentlikni qayta tiklash xavfi (og'iz poliomielit vaksinasi, aylanuvchi vaksina kelib chiqishli virus), immuniteti susaygan odamlarda og'ir kasallik, homiladorlikda qarshi ko'rsatma, sovuq zanjirga sezgirlik, immunoglobulin va boshqa tirik vaksinalar bilan o'zaro ta'sir. {POL, SAN}
+Kam hollarda vaksina bilan bog'liq kasallik (suvchechak vaksinasidan toshma, sariq isitma vaksinasi bilan bog'liq asoratlar) kuzatiladi. Xavfsizlik uchun skrining va qarshi ko'rsatmalar tekshiriladi. {POL, DCL}
+## Inaktivlangan vaksinalar afzalliklari
+Afzalliklari: ko'payish qobiliyati yo'q, shu sababli kasallik chaqirmaydi va virulentlik tiklanmaydi; immuniteti susaygan va homilador ayollarga ko'proq xavfsiz; barqaror, saqlash osonroq; boshqa vaksinalar bilan kombinatsiya qilish mumkin. {POL, SCH}
+Inaktivlangan poliomielit vaksinasi vaksina kelib chiqishli poliomielit xavfini yo'qotadi, shu sababli poliomielitni yo'q qilish bosqichida ishlatiladi. Quturish, gepatit A va gripp vaksinalari inaktivlangan holda xavfsiz. {POL, WRAB}
+## Inaktivlangan vaksinalar kamchiliklari
+Kamchiliklari: immunitet qisqaroq va past, bir necha doza va revaksinatsiya talab qilinadi, adjuvant kerak bo'ladi, hujayraviy javob kuchsiz, ishlab chiqarish qimmat va katta virus miqdori (biologik xavfsizlik talablari), inaktivlash to'liq bo'lmasa xavf. {POL, SCH}
+Tarixda inaktivlash to'liq bo'lmagan vaksinalar (Cutter hodisasi, 1955) kasallik chaqirgan, shu sababli ishlab chiqarishda qat'iy nazorat. Nojo'ya ta'sirlar asosan mahalliy reaksiya va isitma. {POL, SAN}
+## Qarshi ko'rsatmalar
+Tirik vaksinalar quyidagi hollarda berilmaydi: homiladorlik, og'ir immun tanqislik (OIV da CD4 past, kimyoterapiya, yuqori dozali steroidlar), tarkibiga og'ir allergiya, yaqinda immunoglobulin olganlik (qizamiq, suvchechak), o'tkir og'ir kasallik. {POL, DCL}
+Inaktivlangan vaksinalarga qarshi ko'rsatmalar kamroq: oldingi dozaga og'ir allergik reaksiya, o'tkir og'ir kasallik. Immuniteti susaygan odamlarga ularni berish mumkin, lekin javob past bo'lishi mumkin. {POL, SAN}
+## Saqlash va sovuq zanjir
+Ko'p tirik vaksinalar (qizamiq, suvchechak, sariq isitma) harorat va yorug'likka sezgir, 2–8 °C da yoki muzlatilgan holda saqlanadi, eritilgach qisqa muddat ichida ishlatiladi. Sovuq zanjir buzilishi vaksinani faolsizlantiradi. {POL, SAN}
+Inaktivlangan vaksinalar 2–8 °C da saqlanadi, muzlatilmaydi (adjuvantli vaksinalar muzlatilganda buziladi). Har ikki turda harorat nazorat qilinadi, muddat va partiya yoziladi. {POL, LQ}
+## Boshqa vaksina turlari bilan taqqoslash
+Zamonaviy vaksinalar subbirlik (rekombinant oqsil: gepatit B, papilloma), konyugat (pnevmokokk), vektorli (Ebola, COVID-19), mRNK va DNK vaksinalar. Ular tirik vaksinaning kuchli javobi va inaktivlangan vaksinaning xavfsizligini birlashtirishga intiladi. {POL, BUL}
+Tanlov kasallik biologiyasiga bog'liq: antigeni barqaror viruslar (qizamiq) uchun tirik vaksina juda samarali, o'zgaruvchan viruslar (gripp) uchun yangilanuvchi vaksinalar, xavfli patogenlar uchun inaktivlangan yoki subbirlik. {POL, WFLU}
+## Amaliy qo'llanish
+Emlash kalendarida ikkala tur ham ishlatiladi: bolalikda tirik (qizamiq-parotit-qizilcha, suvchechak, rotavirus, BCG) va inaktivlangan (poliomielit, gepatit A, difteriya-qoqshol-ko'k yo'tal) vaksinalar. Gripp vaksinasi har yili yangilanadi. {POL, MEAS}
+Bir vaqtda ikki tirik vaksina bir kunda beriladi yoki kamida 4 hafta oraliq saqlanadi. Inaktivlangan vaksinalar boshqa vaksinalar bilan bir vaqtda berilishi mumkin. Emlash kalendari milliy ko'rsatmaga mos. {POL, SAN}
+## Nazorat va xavfsizlik monitoringi
+Vaksinalar ishlab chiqarish va chiqarishdan oldin sifat nazorati (steril, faol, antigenlik, xavfsizlik) dan o'tadi. Emlashdan keyingi nojo'ya hodisalar kuzatiladi va xabar qilinadi. Nodir hodisalar xalqaro kuzatuv tizimlarida baholanadi. {POL, SAN}
+Vaksinaning samaradorligi serologik (antitelo titri) va epidemiologik (kasallanish pasayishi) usullarda baholanadi. Aholi qamrovi nazorat qilinadi. Xavfsizlik ma'lumotlari ochiq ma'lum qilinadi. {POL, WFLU}
+## Biologik xavfsizlik
+Tirik vaksina viruslari ishlab chiqarishda yuqori sifat va xavfsizlik nazoratida ko'paytiriladi. Inaktivlangan vaksinalar uchun yuqori konsentrasiyadagi virus bilan ishlash tegishli xavfsizlik darajasini talab qiladi. Inaktivatsiya to'liqligi tekshiriladi. {WBM, SP1}
+Vaksinalarni yuborishda sterillik, o'tkir buyumlar xavfsizligi va chiqindi utilizatsiyasi saqlanadi. Tirik vaksina kiritgan xodim immuniteti susaygan odamlar bilan ehtiyot bo'ladi. Ishlatilmagan vaksinalar tegishli tarzda yo'q qilinadi. {WBM, LQ}
+## Xulosa
+Tirik vaksinalar kuchli va uzoq immunitet beradi, lekin immuniteti susayganlarga xavfli va sovuq zanjirga sezgir; inaktivlangan vaksinalar xavfsizroq va barqaror, lekin immuniteti qisqaroq, adjuvant va qayta dozalarni talab qiladi. Ularni tanlash kasallik, aholi va xavfsizlik omillariga bog'liq, ikkalasi ham emlash kalendarida qo'llanadi. {POL, SCH, SAN}
