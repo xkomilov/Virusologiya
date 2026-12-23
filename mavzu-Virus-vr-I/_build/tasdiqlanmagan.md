@@ -6,3 +6,4 @@
 - 41–61: gripp tiplari, gepatit B virion va markerlari (genotiplar, o'lchamlar, serologik kombinatsiyalar), spesifik immunitet, virusga qarshi immunitet va elektron mikroskopiya umumiy darslik bilimiga tayanadi; antigen testi sezgirligi va HBV genotiplari tarqalishi taxminiy.
 - 53: sarlavhadagi «VGV» manbadagi qisqartma saqlandi (virusli gepatit B).
 - 62–69: hayvon modellari, immunobloting (OIV mezonlari), RNK viruslari, arboviruslar rezervuarlari, SBT va xavfsizlik mavzulari umumiy darslik/xalqaro amaliyotga tayanadi; konkret raqamlar (inkubatsiya, ta'sir vaqtlari) milliy ko'rsatmalar bilan solishtirilmagan.
+- 70–75: BMT toifalari (UN 2814/2900/3373), avtoklav va quruq havo rejimlari, chiqindi yoqish harorati, tashxis usullari umumiy xalqaro amaliyotga tayanadi; milliy me'yoriy hujjatlar bilan solishtirilmagan.

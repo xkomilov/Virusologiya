@@ -1,0 +1,125 @@
+{
+ "number": 74,
+ "title": "74. Quruq havo sterilizatori va avtoklavning ishlashini nazorat qilish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sterilizatsiya uskunalari (quruq havo sterilizatori va avtoklav) laboratoriyada asboblar, idishlar, muhitlar va chiqindini mikroblardan tozalash uchun ishlatiladi. Ularning samarali ishlashi nazorat qilinmasa, sterilizatsiya ishonchsiz bo'ladi va namunalar yoki xodimlar xavf ostida qoladi. [1, 2]",
+    "Ushbu mavzuda sterilizatsiya tamoyillari, quruq havo sterilizatori va avtoklav tuzilishi, rejimlar, fizik, kimyoviy va biologik nazorat, kalibrovka, texnik xizmat, validatsiya, jurnal, xatolar, xavfsizlik va xodimlar vazifalari ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sterilizatsiya tamoyillari",
+   "content": [
+    "Sterilizatsiya barcha mikroorganizmlar, jumladan sporalarni, yo'q qilish jarayoni. Samaradorlik harorat, vaqt, namlik (bug') va yuklash usuliga bog'liq. Sterilizatsiya qilinadigan yuk haroratga chidamli bo'lishi kerak. Ishonchlilik ko'p darajali nazorat bilan tasdiqlanadi. [1, 3]",
+    "Virusologiyada sterilizatsiya shisha asboblar, metal asboblar, pipetka uchlari, muhitlar va yuqumli chiqindi uchun muhim. Usul tanlovi material xossalariga mos. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Quruq havo sterilizatori",
+   "content": [
+    "Quruq havo sterilizatori (Paster pechi) issiq havo bilan ishlaydi. Tipik rejimlar: 160 °C da 150 daqiqa, 170 °C da 60 daqiqa, 180 °C da 30 daqiqa (yuklanmaning o'rtasiga yetgandan keyin). Issiq havo oksidlanish orqali oqsillarni buzadi. [1, 3]",
+    "Usul shisha, metal asbob, upa va yog'li moddalarga mos, plastik, rezina, suyuqliklarga mos emas. Afzalligi: zanglamaydi, korroziya yo'q. Kamchiligi: sekin, harorat notekis tarqalishi mumkin. Havo aylanuvchi (majburiy) modellar tekisroq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Avtoklav",
+   "content": [
+    "Avtoklav bosim ostidagi to'yingan bug' bilan 121 °C (15 daqiqadan 30 daqiqagacha, 1 atm ortiqcha bosimda) yoki 134 °C (3–10 daqiqa) da sterilizatsiya qiladi. Bug' nam issiqlik hisobiga tez va chuqur kirib boradi, sporalarni ham o'ldiradi. [1, 4]",
+    "Avtoklavlar turlari: gravitatsion (havo bug' bilan siqib chiqariladi), vakuumli (oldindan havo so'riladi) va sinflari. Muhitlar, suyuqliklar, chiqindi, tekstil va asboblar uchun mos. Havo to'liq chiqmasa, sterilizatsiya samarasiz bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yuklash qoidalari",
+   "content": [
+    "Yuklama bug' (yoki issiq havo) erkin aylanishi uchun juda zich qilinmaydi. Idishlar qopqog'i bo'sh yopiladi yoki gaz o'tkazuvchi tiqinlar ishlatiladi. Quruq havo sterilizatorida yuklama devorga tegmaydi, asboblar o'ralgan (alyuminiy folga, qog'oz). [1, 3]",
+    "Avtoklavda suyuqlik idishi 2/3 hajmdan ko'p to'ldirilmaydi, yopiq germetik idishlar portlashi mumkin. Chiqindi qoplari ochiq yoki teshilgan bo'ladi. Yuklash hajmi va tarkibi sterilizatsiya vaqtini belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fizik nazorat",
+   "content": [
+    "Har siklda uskuna ko'rsatkichlari (harorat, bosim, vaqt) yozib olinadi: o'rnatilgan datchiklar, termograf yoki raqamli registrator. Harorat belgilangan darajaga yetib, belgilangan muddat saqlanishi kerak. Chetga chiqish sikl muvaffaqiyatsiz deb hisoblanadi. [2, 5]",
+    "Mustaqil termometr yoki termojuftlik kamerada yuklama ichidagi haroratni ko'rsatadi, chunki kamera datchigi yuklama ichki haroratini aks ettirmasligi mumkin. Fizik ma'lumotlar jurnal yoki chiqarilgan hisobotda saqlanadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy indikatorlar",
+   "content": [
+    "Kimyoviy indikatorlar (rangi o'zgaruvchi chiziqlar, lenta, kartalar) ma'lum harorat va vaqt sharoitiga yetilganda o'zgaradi. Ular har paket yoki yuklamada ishlatiladi va jarayon bajarilganini tez ko'rsatadi. Indikator rangi sinov oldidan (yo'q) va keyin (o'zgargan) taqqoslanadi. [1, 2]",
+    "Kimyoviy indikatorlar sporalarning o'lganini isbotlamaydi, faqat jarayon sharoitiga yetilganini ko'rsatadi. Sinflar bo'yicha (jarayon indikatori, Bowie-Dick testi — havo chiqarilishini tekshiradi vakuumli avtoklavlarda) turlicha. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Biologik indikatorlar",
+   "content": [
+    "Biologik indikatorlar eng ishonchli nazorat: ular chidamli sporalarni (avtoklav uchun Geobacillus stearothermophilus, quruq issiqlik uchun Bacillus atrophaeus) o'z ichiga oladi. Sinovdan keyin inkubatsiya qilinadi: o'sish yo'q bo'lsa, sterilizatsiya samarali. [1, 2]",
+    "Biologik nazorat odatda haftada bir marta, yangi uskuna o'rnatilganda, ta'mirdan keyin va implantlar kabi muhim yuklarda har siklda o'tkaziladi. Indikator yuklamaning eng qiyin joyiga qo'yiladi. Nazorat sinovi (sterilizatsiya qilinmagan indikator) ham inkubatsiya qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kalibrovka va texnik xizmat",
+   "content": [
+    "Uskunaning harorat va bosim o'lchagichlari muntazam kalibrovka qilinadi (odatda yiliga bir marta) va sertifikatlanadi. Texnik xizmat ishlab chiqaruvchi ko'rsatmasi bo'yicha: prokladka, klapan, suv sistemasi, kamera tozaligi, xavfsizlik klapanlari tekshiruvi. [2, 5]",
+    "Ta'mir yoki jiddiy o'zgarishdan keyin uskuna qayta sinovdan o'tadi. Xizmat yozuvlari saqlanadi. Bosim ostidagi uskunalar xavfsizlik talablariga (texnik nazorat) bo'ysunadi. Ishlamaydigan uskuna belgilanib, ishlatilmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Validatsiya",
+   "content": [
+    "Yangi uskuna foydalanishdan oldin o'rnatish, ishlash va samaradorlik (IQ/OQ/PQ) validatsiyasidan o'tadi: kamerada harorat taqsimoti, yuklamaning issiqlik oqimi, biologik indikatorlar bilan sinov. Validatsiya yuk turlari uchun alohida o'tkaziladi. [2, 5]",
+    "Yuklama turi yoki rejim o'zgarsa, qayta validatsiya. Natijalar hujjatlashtiriladi. Muntazam davriy qayta validatsiya (odatda yiliga bir marta) samaradorlikni tasdiqlaydi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Jurnal va hujjatlar",
+   "content": [
+    "Har bir sikl uchun sana, vaqt, rejim, yuklama tarkibi, harorat va bosim, indikatorlar natijasi, operator imzosi jurnalga yoziladi. Qoniqarsiz sikllar va tuzatuvchi harakatlar qayd qilinadi. Jurnal muddati bo'yicha saqlanadi. [2, 5]",
+    "Sterilizatsiya qilingan buyumlar partiya raqami, sana va muddati bilan belgilanadi. Hujjatlar tekshiruv va akkreditatsiya uchun dalil. Ma'lumotlar elektron tizimda ham saqlanishi mumkin. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Tez-tez uchraydigan xatolar",
+   "content": [
+    "Xatolar: yuklama haddan tashqari zich, havo chiqmagan, sikl muddatidan oldin to'xtatilgan, indikatorlar ishlatilmagan, kalibrovka o'tkazilmagan, suv sifati yomon, qopqoq noto'g'ri yopilgan, noto'g'ri harorat tanlangan. Bular sterilizatsiyani samarasiz qiladi. [1, 2]",
+    "Oldini olish: ko'rsatma bo'yicha ishlash, xodimlarni o'qitish, har siklda nazorat, tuzatuvchi harakat. Natijaga ishonchsizlik bo'lsa, buyumlar qayta sterilizatsiya qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Avtoklav bosim, bug' va yuqori harorat tufayli xavfli: kuyish, portlash. Qopqoq bosim tushmaguncha ochilmaydi, issiqqa chidamli qo'lqop va yuz himoyasi kiyiladi. Xavfsizlik klapani ishlashi tekshiriladi. [1, 3]",
+    "Quruq havo sterilizatorida kuyish va yong'in xavfi bor. Sovigandan keyin ochiladi. Xodimlar o'qitiladi, ishlash ko'rsatmasi uskuna yonida osilgan. Yuqumli chiqindi avtoklavlanganda dezinfeksiya natijasi tasdiqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xodimlar vazifalari",
+   "content": [
+    "Xodimlar uskuna bilan ishlashga o'qitilgan, javobgar shaxslar tayinlangan. Ular yuklaydi, rejimni tanlaydi, indikatorlarni baholaydi, jurnalni to'ldiradi, nosozlikni xabar qiladi. Mas'ul shaxs nazoratni, kalibrovkani va xizmat jadvalini tashkil qiladi. [2, 5]",
+    "Sifat menejeri nazorat ma'lumotlarini ko'rib chiqadi. Natija qoniqarsiz bo'lsa, tahlil qilinadi, buyumlar ajratib qo'yiladi. Xodim halollik va diqqat bilan ishlaydi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Qoniqarsiz natijalar bilan ishlash",
+   "content": [
+    "Biologik indikatorda o'sish bo'lsa, uskuna ishlatilmay to'xtatiladi, oxirgi muvaffaqiyatli nazoratdan keyingi yuklar xavf ostida deb ko'riladi va qayta sterilizatsiya qilinadi, sabab qidiriladi (rejim, yuklash, uskuna), tuzatilgach qayta nazorat. [1, 2]",
+    "Kimyoviy indikator o'zgarmasa yoki fizik ko'rsatkich chetga chiqsa, sikl takrorlanadi. Natijalar hujjatlashtiriladi. Takrorlanuvchi nosozliklar uskunani almashtirish yoki ta'mirlashni talab qiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Quruq havo sterilizatori (160–180 °C) va avtoklav (121–134 °C, bug') ishlashi fizik, kimyoviy va biologik indikatorlar, kalibrovka, texnik xizmat, validatsiya va jurnal orqali nazorat qilinadi. To'g'ri yuklash, xodimlarni o'qitish, xavfsizlik choralari va qoniqarsiz natijalarga o'z vaqtida munosabat sterilizatsiyaning ishonchliligini ta'minlaydi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004."
+ ]
+}
