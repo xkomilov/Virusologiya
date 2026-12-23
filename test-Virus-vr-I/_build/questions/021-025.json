@@ -1,0 +1,562 @@
+{
+ "021": [
+  {
+   "q": "Virion nima?",
+   "c": "Hujayradan tashqaridagi yuqumli zarracha",
+   "w": [
+    "Hujayra ichidagi replikatsiya shakli",
+    "Taksonomik birlik sifatidagi tur",
+    "Genom va kapsid birgalikda"
+   ],
+   "x": "«Virion virusning hujayradan tashqaridagi to'liq shakllangan, yuqumli zarrachasi bo'lib, nuklein kislota va uni o'rovchi oqsil qavatidan iborat.»"
+  },
+  {
+   "q": "Provirus qanday shaklda mavjud bo'ladi?",
+   "c": "Xo'jayin DNK siga qo'shilgan",
+   "w": [
+    "Genomsiz bo'sh kapsid",
+    "Virus o'xshash zarracha",
+    "Lipid qavatli nukleokapsid"
+   ],
+   "x": "«masalan, provirus xo'jayin DNK siga qo'shilgan.»"
+  },
+  {
+   "q": "Gigant viruslarda virion o'lchami qancha bo'lishi mumkin?",
+   "c": "1 mikrometrdan katta",
+   "w": [
+    "20–30 nm gacha",
+    "200–400 nm gacha",
+    "20–400 nm gacha"
+   ],
+   "x": "«O'lchami 20–30 nm (parvovirus) dan 200–400 nm gacha, ba'zi gigant viruslarda 1 mikrometrdan katta.»"
+  },
+  {
+   "q": "Eclipse fazasida nima sodir bo'ladi?",
+   "c": "Kapsid ajraladi va genom replikatsiya qiladi",
+   "w": [
+    "Yangi virionlar kurtaklanish bilan chiqadi",
+    "Lipid qavat xo'jayin membranasidan olinadi",
+    "Virion antitelo bilan neytralizatsiya qilinadi"
+   ],
+   "x": "«Hujayrada virion ko'rinishi yo'qoladi (eclipse fazasi): kapsid ajraladi va genom replikatsiya qiladi.»"
+  },
+  {
+   "q": "Qaysi viruslar tashqi muhitda chidamli bo'ladi?",
+   "c": "Qobiqsiz viruslar (pikorna, adeno)",
+   "w": [
+    "Qobiqli viruslar (gripp, gerpes)",
+    "Defektiv interferensiyalovchi zarrachalar",
+    "Satellit viruslar"
+   ],
+   "x": "«qobiqsiz viruslar (pikorna, adeno) chidamli, qobiqli viruslar (gripp, gerpes) quritish, issiqlik va dezinfektantlarga sezgir.»"
+  },
+  {
+   "q": "Papilloma va gepatit B vaksinalari uchun qaysi zarrachalar ishlatiladi?",
+   "c": "Virus o'xshash zarrachalar (VLP)",
+   "w": [
+    "Defektiv interferensiyalovchi zarrachalar",
+    "Qobiqli viruslar",
+    "Satellit viruslar"
+   ],
+   "x": "«va virus o'xshash zarrachalar (VLP) ham bo'ladi. VLP vaksinalar (papilloma, gepatit B) uchun ishlatiladi»"
+  },
+  {
+   "q": "Yuqumli virion qaysi usul bilan aniqlanadi?",
+   "c": "Hujayra kulturasida aniqlanadi",
+   "w": [
+    "PZR bilan aniqlanadi",
+    "Antigen testlarida aniqlanadi",
+    "Elektron mikroskopiyada aniqlanadi"
+   ],
+   "x": "«Yuqumli virion faqat hujayra kulturasida aniqlanadi, PZR esa nuklein kislotani (virion yoki hujayra ichidagi genomni) ko'rsatadi.»"
+  },
+  {
+   "q": "Yuqumli virus miqdori qaysi usul bilan aniqlanadi?",
+   "c": "Blyashka yoki TCID50 orqali",
+   "w": [
+    "Elektron mikroskopiya orqali",
+    "Krio-EM orqali",
+    "Sekvenirlash orqali"
+   ],
+   "x": "«Zarracha soni elektron mikroskopiya bilan, yuqumli virus miqdori blyashka yoki TCID50 bilan aniqlanadi.»"
+  },
+  {
+   "q": "Viroid qanday tuzilishga ega?",
+   "c": "Yalang'och halqasimon RNK",
+   "w": [
+    "Nuklein kislotasiz oqsil",
+    "Kapsid bilan o'ralgan DNK",
+    "Lipid qobiqli RNK"
+   ],
+   "x": "«viroid yalang'och halqasimon RNK, prion — nuklein kislotasiz oqsil»"
+  },
+  {
+   "q": "Qobiqsiz viruslar uchun qanday dezinfeksiya vositalari kerak?",
+   "c": "Gipoxlorit yoki perasetik kislota",
+   "w": [
+    "Spirt va oddiy dezinfektantlar",
+    "Yopiq rotorlar va avtoklav",
+    "Quritish va issiqlik"
+   ],
+   "x": "«Qobiqli viruslar uchun spirt va oddiy dezinfektantlar, qobiqsizlar uchun gipoxlorit yoki perasetik kislota kabi kuchli vositalar kerak.»"
+  },
+  {
+   "q": "Virion hujayradan qaysi xususiyati bilan farq qiladi?",
+   "c": "O'z metabolizmi va ribosomasi yo'q",
+   "w": [
+    "Ikki turdagi nuklein kislota saqlaydi",
+    "Bo'linish bilan ko'payadi",
+    "O'sishga qodir"
+   ],
+   "x": "«o'z metabolizmi va ribosomasi yo'q, bo'linish bilan ko'paymaydi, o'sishga qodir emas»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Deraza davrida qaysi tekshiruv manfiy chiqishi mumkin?",
+   "c": "Antitelo testi",
+   "w": [
+    "Virus RNKsi tekshiruvi",
+    "Antigen tekshiruvi",
+    "Molekulyar tekshiruv"
+   ],
+   "x": "«Bu davrda antitelo testi manfiy bo'lishi mumkin, virus RNKsi yoki antigen esa aniqlanadi.»"
+  },
+  {
+   "q": "Zararlanishdan keyin qaysi ko'rsatkich birinchi aniqlanadi?",
+   "c": "Virus RNKsi",
+   "w": [
+    "p24 antigeni",
+    "Antitelolar",
+    "Immunoblot chiziqlari"
+   ],
+   "x": "«Zararlanishdan keyin avval virus RNKsi, keyin p24 antigeni, undan keyin antitelolar aniqlanadi.»"
+  },
+  {
+   "q": "Onasi OIV bilan zararlangan bolada tashxis qanday qo'yiladi?",
+   "c": "Molekulyar usul qo'llanadi",
+   "w": [
+    "Antitelo testi qo'llanadi",
+    "Immunoblot usuli qo'llanadi",
+    "Tezkor test qo'llanadi"
+   ],
+   "x": "«Onasi OIV bilan zararlangan bolalarda tashxis virusni to'g'ridan-to'g'ri aniqlovchi molekulyar usul bilan qo'yiladi.»"
+  },
+  {
+   "q": "Donor qonida bitta lunkada musbat natija olinsa, nima qilinadi?",
+   "c": "Qon yaroqsiz deb chiqariladi",
+   "w": [
+    "Tasdiqlash uchun qayta tekshiriladi",
+    "Immunoblot usuli qo'llanadi",
+    "Qon yaroqli deb baholanadi"
+   ],
+   "x": "«Bitta lunkada musbat natija olinganda tasdiqlash uchun qayta tekshiruv o'tkazilmaydi, balki qon belgilangan tartibda yaroqsiz deb chiqariladi.»"
+  },
+  {
+   "q": "Birlamchi tekshiruvda manfiy natija berilsa, nima qilinadi?",
+   "c": "Tekshiruv to'xtatiladi",
+   "w": [
+    "Takroriy tekshiriladi",
+    "Tasdiqlash markaziga yuboriladi",
+    "Immunoblot qo'llanadi"
+   ],
+   "x": "«Birlamchi tekshiruvda manfiy natija berilsa, tekshiruv to'xtatiladi.»"
+  },
+  {
+   "q": "Immunoblotda bitta zaif chiziq bo'lsa, natija qanday baholanadi?",
+   "c": "Gumonli deb",
+   "w": [
+    "Musbat deb",
+    "Manfiy deb",
+    "Tasdiqlangan deb"
+   ],
+   "x": "«Faqat bitta zaif chiziq bo'lsa, natija gumonli deb baholanadi va qayta tekshiruv rejalashtiriladi.»"
+  },
+  {
+   "q": "Ikki marta gumonli natija olinganda qon qanday usul bilan tekshiriladi?",
+   "c": "Polimeraza zanjir reaksiyasi qo'llanadi",
+   "w": [
+    "Immunoferment tahlili qo'llanadi",
+    "Miqdoriy usul qo'llanadi",
+    "Sekvenirlash qo'llanadi"
+   ],
+   "x": "«Ikki marta gumonli natija olinganda qon polimeraza zanjir reaksiyasi bilan tekshiriladi.»"
+  },
+  {
+   "q": "Chidamlilik mutatsiyalari qanday aniqlanadi?",
+   "c": "Virus genomini sekvenirlash orqali",
+   "w": [
+    "Immunoblot usuli orqali",
+    "Antitelo testi orqali",
+    "Virus yuklamasini o'lchash orqali"
+   ],
+   "x": "«Chidamlilik mutatsiyalari virus genomini sekvenirlash orqali aniqlanadi.»"
+  },
+  {
+   "q": "Zardoblar yakuniy natija chiqquncha qaysi haroratda saqlanadi?",
+   "c": "Minus 20 darajada",
+   "w": [
+    "Minus 70 darajada",
+    "Minus 18 darajada",
+    "Minus 10 darajada"
+   ],
+   "x": "«Zardoblar yakuniy natija chiqquncha minus 20 darajada saqlanadi.»"
+  },
+  {
+   "q": "Soxta musbat natija qaysi holatda kuzatilishi mumkin?",
+   "c": "Autoimmun kasallikda",
+   "w": [
+    "Deraza davrida",
+    "Surunkali bosqichda",
+    "Antitelolar barqaror bo'lganda"
+   ],
+   "x": "«Soxta musbat natija autoimmun kasallik, homiladorlik, qayta emlashdan keyin yoki test tizimi xususiyatidan kelib chiqishi mumkin.»"
+  },
+  {
+   "q": "Afrikaning g'arbiy hududlarida qaysi virus uchraydi?",
+   "c": "OIV-2 virusi",
+   "w": [
+    "OIV-1 virusi",
+    "Provirus DNKsi",
+    "Retrovirus RNKsi"
+   ],
+   "x": "«OIV-1 asosiy qo'zg'atuvchi, OIV-2 esa Afrikaning g'arbiy hududlarida uchraydi va engilroq kechadi.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "To'plam kelganda nimalar tekshiriladi?",
+   "c": "Qadoq butunligi va partiya raqami",
+   "w": [
+    "Dozator kalibrovkasi va uchlari",
+    "Yuvish eritmasi nisbati",
+    "Namuna etiketkasi va raqami"
+   ],
+   "x": "«To'plam kelganda qadoq butunligi, haroratlar, yaroqlilik muddati, partiya raqami va tarkib tekshiriladi.»"
+  },
+  {
+   "q": "Plastinka ishlatishdan oldin qaysi haroratga keltiriladi?",
+   "c": "Xona haroratiga (18–25 °C)",
+   "w": [
+    "Inkubator haroratiga (37 °C)",
+    "Muzlatgich haroratiga (2–8 °C)",
+    "Saqlash haroratiga (minus 20 °C)"
+   ],
+   "x": "«ishlatishdan oldin xona haroratiga (18–25 °C) keltiriladi, namlik kondensatsiyasidan saqlanadi.»"
+  },
+  {
+   "q": "Substrat qo'shilgach inkubatsiya qanday o'tkaziladi?",
+   "c": "Yorug'siz inkubatsiya qilinadi",
+   "w": [
+    "Yorug' joyda inkubatsiya qilinadi",
+    "Muzlatilgan holda inkubatsiya qilinadi",
+    "Quruq muhitda inkubatsiya qilinadi"
+   ],
+   "x": "«substrat qo'shiladi (yorug'siz inkubatsiya, odatda 10–30 daqiqa)»"
+  },
+  {
+   "q": "Yetarli yuvilmasa, IFT da nima kuzatiladi?",
+   "c": "Fon yuqori",
+   "w": [
+    "Signal pasayadi",
+    "Lunkalar quruqligi",
+    "Konyugat bog'lanmaydi"
+   ],
+   "x": "«Yetarli yuvilmasa, fon yuqori; ortiqcha yuvilsa, signal pasayadi.»"
+  },
+  {
+   "q": "Sifatli IFT natijasi nima bilan baholanadi?",
+   "c": "Kesish nuqtasiga nisbati",
+   "w": [
+    "Manfiy nazoratga nisbati",
+    "Namuna hajmiga nisbati",
+    "Nazorat diagrammasiga nisbati"
+   ],
+   "x": "«namuna optik zichligi kesish nuqtasiga nisbati (indeks) bilan baholanadi»"
+  },
+  {
+   "q": "Miqdoriy testlarda nima ishlatiladi?",
+   "c": "Kalibrovka egri chizig'i",
+   "w": [
+    "Kesish nuqtasi nazorati",
+    "Ichki nazorat namunasi",
+    "Musbat nazorat"
+   ],
+   "x": "«Miqdoriy testlarda kalibrovka egri chizig'i ishlatiladi.»"
+  },
+  {
+   "q": "Natriy azid metall quvurlar bilan nima hosil qilishi mumkin?",
+   "c": "Portlovchi birikma",
+   "w": [
+    "Kimyoviy cho'kma",
+    "Kristall birikma",
+    "Kislotali eritma"
+   ],
+   "x": "«natriy azid metall quvurlar bilan portlovchi birikma hosil qilishi mumkin.»"
+  },
+  {
+   "q": "Kontaminatsiyadan saqlanish uchun har namuna uchun nima ishlatiladi?",
+   "c": "Alohida uch ishlatiladi",
+   "w": [
+    "Plyonka bir martalik ishlatiladi",
+    "Konyugat har safar tayyorlanadi",
+    "Substrat qayta ishlatiladi"
+   ],
+   "x": "«har namuna uchun alohida uch ishlatiladi, plastinka yopiladi, sachramaslikka e'tibor beriladi.»"
+  },
+  {
+   "q": "Reagentlarning qolgan qismi nima qilinadi?",
+   "c": "Asosiy idishga qaytarilmaydi",
+   "w": [
+    "Asosiy idishga qaytariladi",
+    "Boshqa partiya bilan aralashtiriladi",
+    "Muzlatilib saqlanadi"
+   ],
+   "x": "«Reagentlar qolgan qismi asosiy idishga qaytarilmaydi.»"
+  },
+  {
+   "q": "Antitelolar uchun IFT ning qaysi varianti ishlatiladi?",
+   "c": "Bilvosita variant",
+   "w": [
+    "Sendvich variant",
+    "Raqobatli variant",
+    "Antitelo-ushlash varianti"
+   ],
+   "x": "«Variantlar: bilvosita (antitelolar uchun), sendvich (antigen uchun), raqobatli va antitelo-ushlash (IgM).»"
+  },
+  {
+   "q": "Qaysi namunalar IFT natijasini buzishi mumkin?",
+   "c": "Gemolizlangan namunalar",
+   "w": [
+    "Etiketlangan namunalar",
+    "Markazdan qochirilgan namunalar",
+    "Aralashtirilgan namunalar"
+   ],
+   "x": "«gemolizlangan, lipemik, bakterial ifloslangan yoki ko'p marta muzlatilgan namunalar natijani buzishi mumkin.»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Nazorat natijalari qaysi diagrammada qayd etiladi?",
+   "c": "Levi-Jennings diagrammasida",
+   "w": [
+    "Westgard diagrammasida",
+    "Hujayra kulturasida",
+    "Axborot tizimida"
+   ],
+   "x": "«Nazorat natijalari Levi-Jennings diagrammasida vaqt bo'yicha qayd etiladi.»"
+  },
+  {
+   "q": "Nazorat chegaralari qachon qayta aniqlanadi?",
+   "c": "Yangi reagent kiritilganda",
+   "w": [
+    "Har seriya rad etilganda",
+    "Tashqi baholashdan keyin",
+    "Xodimlar baholanganda"
+   ],
+   "x": "«Yangi partiya reagent yoki nazorat materiali kiritilganda chegaralar qayta aniqlanadi.»"
+  },
+  {
+   "q": "Westgard tizimida 1-3s qoidasi nimani bildiradi?",
+   "c": "Rad etish qoidasi",
+   "w": [
+    "Ogohlantirish qoidasi",
+    "Tasodifiy xato qoidasi",
+    "Muntazam xato qoidasi"
+   ],
+   "x": "«1-2s (ogohlantirish), 1-3s (rad etish), 2-2s, R-4s (tasodifiy xato), 4-1s va 10x (muntazam xato) qoidalari.»"
+  },
+  {
+   "q": "Qaysi holat tasodifiy xatoga sabab bo'ladi?",
+   "c": "Pipetka xatosi",
+   "w": [
+    "Reagent buzilishi",
+    "Kalibrovka xatosi",
+    "Harorat siljishi"
+   ],
+   "x": "«Tasodifiy xato natijalar tarqoqligini oshiradi (pipetka xatosi, aralashtirish, ifloslanish).»"
+  },
+  {
+   "q": "Muntazam xato natijalarni qanday o'zgartiradi?",
+   "c": "Bir tomonga siljitadi",
+   "w": [
+    "Tarqoqligini oshiradi",
+    "Tasodifiy tarqatadi",
+    "Chegaralarni qayta aniqlaydi"
+   ],
+   "x": "«Muntazam xato natijalarni bir tomonga siljitadi (reagent buzilishi, kalibrovka, harorat).»"
+  },
+  {
+   "q": "PZR da ichki nazorat nimani ko'rsatadi?",
+   "c": "Ekstraksiya va ingibitorlarni",
+   "w": [
+    "Amplikon kontaminatsiyasini",
+    "Reaksiyaning ishlashini",
+    "Kalibrovka sifatini va titrini"
+   ],
+   "x": "«PZR da manfiy nazorat kontaminatsiyani, musbat nazorat reaksiya ishlashini, ichki nazorat esa ekstraksiya va ingibitorlarni ko'rsatadi.»"
+  },
+  {
+   "q": "Muammo bartaraf etilgach, nima qilinadi?",
+   "c": "Nazorat qaytadan o'tkaziladi",
+   "w": [
+    "Seriya rad etiladi",
+    "Chegaralar qayta aniqlanadi",
+    "Tashqi baholash o'tkaziladi"
+   ],
+   "x": "«Muammo bartaraf etilgach, nazorat qaytadan o'tkaziladi va seriya takrorlanadi.»"
+  },
+  {
+   "q": "Tashqi sifat baholash nimani ta'minlaydi?",
+   "c": "Boshqa laboratoriyalar bilan solishtirishni",
+   "w": [
+    "Natijalar izchilligini har kuni kuzatishni",
+    "Reagent muddatini tekshirishni",
+    "Xodimlar malakasini baholashni"
+   ],
+   "x": "«Ichki nazorat har kuni natijalarning izchilligini, tashqi sifat baholash esa laboratoriya natijalarini boshqa laboratoriyalar bilan solishtirishni ta'minlaydi.»"
+  },
+  {
+   "q": "Virusologiyada nazorat materiallari qanday xususiyatga ega bo'lishi mumkin?",
+   "c": "Kam barqaror va yuqumli",
+   "w": [
+    "Barqaror va sertifikatlangan",
+    "Inaktivlangan va barqaror",
+    "Barqaror va xavfsiz"
+   ],
+   "x": "«Virusologiyada nazorat materiallari kam barqaror va yuqumli bo'lishi mumkin»"
+  },
+  {
+   "q": "Hujayra kulturasida qaysi nazorat tekshiriladi?",
+   "c": "Zararlanmagan nazorat hujayralar",
+   "w": [
+    "Musbat nazorat zardob",
+    "Inaktivlangan nazorat virus",
+    "Titri kuzatiladigan zardob"
+   ],
+   "x": "«Hujayra kulturasida o'zgarmas nazorat hujayralar (zararlanmagan) va musbat nazorat virus tekshiriladi.»"
+  },
+  {
+   "q": "Nazoratni kim tashkil etadi va tahlil qiladi?",
+   "c": "Sifat menejeri",
+   "w": [
+    "Laboratoriya xodimi",
+    "Tashqi baholovchi",
+    "Axborot tizimi"
+   ],
+   "x": "«Sifat menejeri nazoratni tashkil etadi va tahlil qiladi.»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Qizilcha virusi qaysi oilaga kiradi?",
+   "c": "Togaviridae oilasiga",
+   "w": [
+    "Rubivirus oilasiga",
+    "Parvovirus oilasiga",
+    "Adenovirus oilasiga"
+   ],
+   "x": "«Qizilcha virusi Togaviridae oilasiga kiradi, sharsimon shaklga ega, genomi segmentlanmagan bir zanjirli RNKdan iborat.»"
+  },
+  {
+   "q": "Qaysi glikoprotein tovuq eritrositlarini agglyutinatsiyalaydi?",
+   "c": "E1 glikoproteini",
+   "w": [
+    "E2 glikoproteini",
+    "Teskari transkriptaza",
+    "Bitta serovari"
+   ],
+   "x": "«Lipid qobiqda E1 va E2 glikoproteinlari joylashgan: E1 tovuq eritrositlarini agglyutinatsiyalaydi, E2 hujayra bilan aloqada retseptor vazifasini bajaradi.»"
+  },
+  {
+   "q": "Qizilchaning yashirin davri qancha davom etadi?",
+   "c": "11–23 kun",
+   "w": [
+    "28 kun",
+    "1–2 kun",
+    "6–9 kun"
+   ],
+   "x": "«Yashirin davr 11–23 kun, prodromal davr bir necha soatdan bir-ikki kungacha davom etadi.»"
+  },
+  {
+   "q": "Tug'ma qizilcha shubhasida qaysi namunalar olinishi mumkin?",
+   "c": "To'qima yoki orqa miya suyuqligi",
+   "w": [
+    "Qizamiq namunasi kabi zardob",
+    "Amnion hujayralari kulturasi",
+    "Quyon buyragi kulturasi"
+   ],
+   "x": "«Virusni ajratish yoki molekulyar tekshiruv uchun burun-halqum surtmasi, siydik va tug'ma qizilcha shubhasida to'qima yoki orqa miya suyuqligi ham olinishi mumkin.»"
+  },
+  {
+   "q": "Tug'ma qizilcha sindromining klassik belgisi qaysi?",
+   "c": "Katarakta yoki glaukoma",
+   "w": [
+    "Otit yoki bronxit",
+    "Zotiljam yoki polinevrit",
+    "Artrit yoki ensefalit"
+   ],
+   "x": "«Klassik belgilar: katarakta yoki glaukoma, tug'ma yurak nuqsoni, karlik.»"
+  },
+  {
+   "q": "Qizilchaga qarshi asosiy profilaktika chorasi qaysi?",
+   "c": "Tirik vaksina bilan emlash",
+   "w": [
+    "Immunoglobulin yuborish",
+    "Karantin va ajratish",
+    "Antitelolarni aniqlash"
+   ],
+   "x": "«Asosiy chora tirik attenuatsiyalangan vaksina bilan emlash.»"
+  },
+  {
+   "q": "Antitelolar topilmasa, homilador ayol qachon qayta tekshiriladi?",
+   "c": "Taxminan 28 kundan keyin",
+   "w": [
+    "Taxminan 11 kundan keyin",
+    "Taxminan 23 kundan keyin",
+    "Taxminan 18 kundan keyin"
+   ],
+   "x": "«Antitelolar topilmasa, taxminan 28 kundan keyin qayta tekshiriladi»"
+  },
+  {
+   "q": "IgM antitelolarini aniqlash nimani ko'rsatadi?",
+   "c": "Yaqinda yoki hozirgi infeksiyani",
+   "w": [
+    "Oldingi infeksiya yoki emlashni",
+    "Turg'un immunitet shakllanishini",
+    "Emlash tarixi va antitelolarni"
+   ],
+   "x": "«Immunoferment tahlilida IgM antitelolarini aniqlash yaqinda yoki hozirgi infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Ko'p kulturalarda qizilcha virusi nimani yuzaga keltiradi?",
+   "c": "Interferensiya holatini",
+   "w": [
+    "Sitopatik ta'sirni",
+    "Agglyutinatsiyani",
+    "Teratogen ta'sirni"
+   ],
+   "x": "«Ko'p kulturalarda virus sitopatik ta'sir bermaydi, lekin sitopatogen virusga qarshi interferensiya holatini yuzaga keltiradi.»"
+  },
+  {
+   "q": "Immunoglobulin qachondan keyin foyda bermaydi?",
+   "c": "Homila zararlanishidan keyin",
+   "w": [
+    "Yashirin davr tugagandan keyin",
+    "Toshma boshlanishidan oldin",
+    "Antitelolar paydo bo'lgach"
+   ],
+   "x": "«Immunoglobulin virusemiya va homila zararlanishidan keyin foyda bermaydi»"
+  },
+  {
+   "q": "Muzlatib eritishni takrorlash namunaga qanday ta'sir qiladi?",
+   "c": "Antitelolarni parchalaydi",
+   "w": [
+    "Antitelolarni saqlaydi",
+    "Virus antigenini saqlaydi",
+    "Virusni ajratadi"
+   ],
+   "x": "«Muzlatib eritishni takrorlash antitelolarni parchalaydi.»"
+  }
+ ]
+}

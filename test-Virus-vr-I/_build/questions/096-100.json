@@ -1,0 +1,552 @@
+{
+ "096": [
+  {
+   "q": "Sitomegalovirus latent holda qaysi to'qimalarda saqlanadi?",
+   "c": "so'lak bezlari, buyrak, monotsitlar",
+   "w": [
+    "orqa miya suyuqligi, biopsiya, plazma",
+    "ko'krak suti, siydik, jinsiy suyuqliklar",
+    "fibroblastlar, diploid hujayralar, yo'ldosh"
+   ],
+   "x": "«U to'qimalarda, ayniqsa so'lak bezlari, buyrak va monotsitlarda latent holda saqlanadi.»"
+  },
+  {
+   "q": "Chaqaloqda tug'ma infeksiya hayotning qaysi davrida siydik yoki so'lak bilan tasdiqlanadi?",
+   "c": "dastlabki uch haftasida",
+   "w": [
+    "dastlabki ikki haftasida",
+    "dastlabki to'rt haftasida",
+    "dastlabki bir haftasida"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqda tug'ma infeksiya hayotning dastlabki uch haftasida siydik yoki so'lak bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "IgM antitelolarini aniqlash qanday infeksiyani ko'rsatadi?",
+   "c": "yaqinda yoki qayta faollashgan",
+   "w": [
+    "oldingi zararlanishdan keyingi",
+    "tug'ma infeksiya",
+    "immun tanqisligida latent holdagi"
+   ],
+   "x": "«IgM antitelolarini aniqlash yaqinda yoki qayta faollashgan infeksiyani ko'rsatadi, IgG esa oldingi zararlanishni.»"
+  },
+  {
+   "q": "Virus DNKsini aniqlashda eng sezgir va asosiy usul qaysi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "shell-vial usuli bilan antigen aniqlash",
+    "juft zardoblarda IgG titrini aniqlash",
+    "siydik cho'kmasi mikroskopiyasi"
+   ],
+   "x": "«virus DNKsini polimeraza zanjir reaksiyasi bilan aniqlash eng sezgir va asosiy usul.»"
+  },
+  {
+   "q": "Gansiklovir faollashishida nima ishtirok etadi?",
+   "c": "virus kinazasi",
+   "w": [
+    "DNK polimerazasi",
+    "foskarnet",
+    "sidofovir"
+   ],
+   "x": "«Gansiklovir virus kinazasi bilan faollashadi va DNK polimerazasini to'xtatadi.»"
+  },
+  {
+   "q": "Davolashga javob bo'lmasa, mutatsiyalarni aniqlash uchun nima o'tkaziladi?",
+   "c": "sekvenirlash",
+   "w": [
+    "shell-vial usuli",
+    "IgG avidligini aniqlash",
+    "immunogistokimyo"
+   ],
+   "x": "«Davolashga javob bo'lmasa, UL97 va UL54 genlaridagi mutatsiyalarni aniqlash uchun sekvenirlash o'tkaziladi.»"
+  },
+  {
+   "q": "Immun tanqisligida serologiya yetarli bo'lmasligining sababi nima?",
+   "c": "antitelo javobi kechikadi",
+   "w": [
+    "antitelolar titri to'rt marta oshadi",
+    "IgG avidligi sekin pasayadi",
+    "virus yuklamasi belgilanmaydi"
+   ],
+   "x": "«Immun tanqisligida antitelo javobi kechikadi, shuning uchun serologiya yetarli emas.»"
+  },
+  {
+   "q": "Ingibitorlar qanday natijaga olib keladi?",
+   "c": "soxta manfiy natijaga",
+   "w": [
+    "soxta musbat natijaga",
+    "kechikkan natijaga",
+    "belgisiz natijaga"
+   ],
+   "x": "«Kontaminatsiya soxta musbat, ingibitorlar esa soxta manfiy natijaga olib keladi»"
+  },
+  {
+   "q": "Qaysi holatda sitomegalovirus infeksiyasidan homilaga xavf pastroq bo'ladi?",
+   "c": "qayta faollashgan",
+   "w": [
+    "birlamchi infeksiya",
+    "latent infeksiya",
+    "sitomegalik infeksiya"
+   ],
+   "x": "«jigar zararlanishiga sabab bo'ladi. Qayta faollashgan infeksiyada xavf pastroq.»"
+  },
+  {
+   "q": "Transplantatsiyada profilaktik davolash qachon boshlanadi?",
+   "c": "belgilangan darajaga yetganda",
+   "w": [
+    "IgG titri to'rt marta oshganda",
+    "sitopatik ta'sir paydo bo'lganda",
+    "yangi antitelolar aniqlanganda"
+   ],
+   "x": "«Transplantatsiyada virus yuklamasi muntazam kuzatilib, belgilangan darajaga yetganda profilaktik davolash boshlanadi.»"
+  }
+ ],
+ "097": [
+  {
+   "q": "Qrim-Kongo virusi genomining kichik segmenti qaysi oqsilni kodlaydi?",
+   "c": "nukleoproteinni",
+   "w": [
+    "polimerazani",
+    "glikoproteinni",
+    "gemagglyutininni"
+   ],
+   "x": "«Genomi uch segmentdan iborat: katta, o'rta va kichik, ular polimeraza, glikoprotein va nukleoproteinni kodlaydi.»"
+  },
+  {
+   "q": "Kanalar qo'zg'atuvchini avlodga qaysi yo'l orqali o'tkazadi?",
+   "c": "transovarial yo'l",
+   "w": [
+    "kontakt yo'l",
+    "jarohat orqali",
+    "kana chaqishi orqali"
+   ],
+   "x": "«ular qo'zg'atuvchini avlodga, ya'ni transovarial yo'l bilan ham o'tkazadi.»"
+  },
+  {
+   "q": "Bahor-yoz oylarida mavsumiylik qaysi omil bilan bog'liq?",
+   "c": "kana faolligi",
+   "w": [
+    "hayvonlar virusemiyasi",
+    "qon ketish davri",
+    "qassoblik ishlari"
+   ],
+   "x": "«Mavsumiylik bahor-yoz oylarida kana faolligi bilan bog'liq.»"
+  },
+  {
+   "q": "Kana chaqqanda yashirin davr qancha davom etadi?",
+   "c": "bir-uch kun",
+   "w": [
+    "besh-oltita kun",
+    "yetti-to'qqiz kun",
+    "uch-besh kun"
+   ],
+   "x": "«Yashirin davr kana chaqqanda bir-uch kun, kontakt orqali yuqqanda besh-oltita kungacha.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida o'lim ko'rsatkichi taxminan qancha?",
+   "c": "o'ndan o'ttiz foizgacha",
+   "w": [
+    "bir-uch foizgacha",
+    "besh-oltita foizgacha",
+    "yetti-to'qqiz foizgacha"
+   ],
+   "x": "«O'lim ko'rsatkichi sezilarli, taxminan o'ndan o'ttiz foizgacha, ayrim hollarda undan yuqori.»"
+  },
+  {
+   "q": "O'limning asosiy sababi nima?",
+   "c": "shok va ko'p a'zolar yetishmovchiligi",
+   "w": [
+    "tomir ichida qon ivish buzilishi",
+    "jigar, buyrak va yurak zararlanishi",
+    "sitokinlar haddan tashqari ishlab chiqarilishi"
+   ],
+   "x": "«O'limning asosiy sababi shok va ko'p a'zolar yetishmovchiligidir.»"
+  },
+  {
+   "q": "Yosh sichqonga virus yuqtirilganda nima rivojlanadi?",
+   "c": "o'limga olib keladigan falaj",
+   "w": [
+    "gemagglyutinatsiya reaksiyasi",
+    "gemorragik sindrom",
+    "uzoq muddatli latent holat"
+   ],
+   "x": "«Yosh sichqonda o'limga olib keladigan falaj rivojlanadi.»"
+  },
+  {
+   "q": "IgM antitelolari kasallikning qaysi kunlaridan topiladi?",
+   "c": "yetti-to'qqizinchi kunlaridan",
+   "w": [
+    "bir-uch kunlaridan",
+    "besh-oltita kunlaridan",
+    "kasallikning birinchi kunlaridan"
+   ],
+   "x": "«Immunoferment tahlili bilan IgM antitelolari kasallikning yetti-to'qqizinchi kunlaridan topiladi, IgG undan keyin paydo bo'ladi.»"
+  },
+  {
+   "q": "O'lim bilan tugagan holatlarda qaysi usul birlamchi hisoblanadi?",
+   "c": "molekulyar usul",
+   "w": [
+    "serologik usul",
+    "virusni ajratish",
+    "immunofluoressensiya"
+   ],
+   "x": "«Antigenni aniqlash va molekulyar usul bunday hollarda birlamchi hisoblanadi.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida qaysi davo ishlatiladi?",
+   "c": "simptomatik va intensiv davo",
+   "w": [
+    "maxsus etiotrop davo",
+    "ribavirin va immunoglobulin",
+    "vaksina va immun zardoblar"
+   ],
+   "x": "«Maxsus etiotrop davo yo'q, davolash simptomatik va intensiv, suyuqlik, qon ivish buzilishini tuzatish, trombotsit va qon mahsulotlarini quyish.»"
+  },
+  {
+   "q": "Virus kapillyarlar o'tkazuvchanligini oshirib, nimani keltirib chiqaradi?",
+   "c": "gemorragik sindromni",
+   "w": [
+    "umumiy zaharlanishni",
+    "trombotsitopeniyani",
+    "virusemiyani"
+   ],
+   "x": "«Virus kapillyarlar o'tkazuvchanligini oshirib, gemorragik sindrom keltirib chiqaradi.»"
+  }
+ ],
+ "098": [
+  {
+   "q": "Chin chechak qaysi yilda jahon bo'yicha tugatilgan deb e'lon qilingan?",
+   "c": "1980-yilda",
+   "w": [
+    "1977-yilda",
+    "1796-yilda",
+    "1980-yildan keyin"
+   ],
+   "x": "«Kasallik 1980-yilda jahon bo'yicha tugatilgan deb e'lon qilingan va bu insoniyat tarixidagi birinchi yo'q qilingan infeksiya hisoblanadi.»"
+  },
+  {
+   "q": "Variola virusining genomi qanday?",
+   "c": "chiziqli ikki zanjirli DNK",
+   "w": [
+    "chiziqli bir zanjirli RNK",
+    "halqali ikki zanjirli DNK",
+    "chiziqli ikki zanjirli RNK"
+   ],
+   "x": "«Genomi chiziqli ikki zanjirli DNK, ko'payishi butunlay sitoplazmada kechadi.»"
+  },
+  {
+   "q": "Jenner birinchi vaksinani qaysi materialdan yaratgan?",
+   "c": "sigir chechagi materialidan",
+   "w": [
+    "maymun chechagi materialidan",
+    "suvchechak materialidan",
+    "pufakcha suyuqligidan"
+   ],
+   "x": "«1796-yilda Jenner sigir chechagi materialini ishlatib, birinchi vaksinani yaratgan.»"
+  },
+  {
+   "q": "Chin chechakda infeksiya manbai kim bo'lgan?",
+   "c": "kasal odam",
+   "w": [
+    "kasal hayvon",
+    "hayvon rezervuari",
+    "maymun chechagi"
+   ],
+   "x": "«Manba faqat kasal odam bo'lgan, hayvon rezervuari yo'q.»"
+  },
+  {
+   "q": "Chin chechakda toshma elementlari qanday bosqichda bo'lgan?",
+   "c": "bir vaqtda bir xil bosqichda",
+   "w": [
+    "bir vaqtda turli bosqichda",
+    "turli vaqtda bir xil bosqichda",
+    "turli vaqtda turli bosqichda"
+   ],
+   "x": "«Barcha elementlar bir vaqtda bir xil bosqichda bo'lgan.»"
+  },
+  {
+   "q": "Guarnieri tanachalari qayerda topilgan?",
+   "c": "hujayra sitoplazmasida",
+   "w": [
+    "limfa tugunlarida",
+    "qo'tir elementlarida",
+    "yuqori nafas yo'llarida"
+   ],
+   "x": "«Hujayra ichi kiritmalari, ya'ni Guarnieri tanachalari hujayra sitoplazmasida topilgan.»"
+  },
+  {
+   "q": "Variola major o'lim ko'rsatkichi qancha bo'lgan?",
+   "c": "o'ttiz foizdan yuqori",
+   "w": [
+    "bir foizdan kam",
+    "o'ttiz foizdan kam",
+    "o'n ikki foizdan yuqori"
+   ],
+   "x": "«Variola major o'lim ko'rsatkichi o'ttiz foizdan yuqori, variola minor (alastrim) bir foizdan kam bo'lgan.»"
+  },
+  {
+   "q": "Chin chechakda yashirin davr qancha bo'lgan?",
+   "c": "taxminan o'n ikki kun",
+   "w": [
+    "taxminan to'rt kun",
+    "taxminan o'ttiz kun",
+    "taxminan bir kun"
+   ],
+   "x": "«Yashirin davr taxminan o'n ikki kun bo'lgan, so'ng isitma, bosh og'rig'i va bel og'rig'i bilan prodromal davr, keyin toshma boshlangan.»"
+  },
+  {
+   "q": "Chechak vaksinasi aloqadan keyin necha kun ichida kasallanishning oldini olishi mumkin?",
+   "c": "to'rt kun ichida",
+   "w": [
+    "o'n ikki kun ichida",
+    "o'ttiz kun ichida",
+    "bir kun ichida"
+   ],
+   "x": "«U aloqadan keyin ham, to'rt kun ichida, kasallanishning oldini olishi mumkin.»"
+  },
+  {
+   "q": "Tovuq embrioni xorionallantois pardasida virus ajratilganda nima hosil bo'ladi?",
+   "c": "o'ziga xos oq pocklar",
+   "w": [
+    "yiringli pustulalar",
+    "Pashen tanachalari",
+    "sitopatik ta'sir"
+   ],
+   "x": "«Virusni tovuq embrioni xorionallantois pardasida yoki hujayra kulturasida ajratish mumkin, pardada o'ziga xos oq pocklar hosil bo'ladi.»"
+  },
+  {
+   "q": "Chin chechakda toshma qaysi joylarda ko'proq bo'ladi?",
+   "c": "yuz va qo'llarda",
+   "w": [
+    "tanada",
+    "yuqori nafas yo'llarida",
+    "shilliq qavatda"
+   ],
+   "x": "«chin chechakda esa bir xil bosqichda va yuz, qo'llarda ko'proq.»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Analitik sezgirlik qaysi ko'rsatkich orqali baholanadi?",
+   "c": "aniqlash chegarasi",
+   "w": [
+    "o'lchash diapazoni",
+    "yaroqlilik muddati",
+    "nazorat diagrammasi"
+   ],
+   "x": "«Analitik sezgirlik aniqlash chegarasi (masalan, PZR da nusxa/ml) bilan»"
+  },
+  {
+   "q": "Skrining testlari uchun qaysi ko'rsatkich muhim?",
+   "c": "sezgirlik",
+   "w": [
+    "o'ziga xoslik",
+    "takrorlanuvchanlik",
+    "barqarorlik"
+   ],
+   "x": "«Skrining testlari uchun sezgirlik, tasdiqlash uchun o'ziga xoslik muhim.»"
+  },
+  {
+   "q": "Kam tarqalgan kasallikda yuqori o'ziga xoslik ham nima beradi?",
+   "c": "noto'g'ri musbat natijalar",
+   "w": [
+    "noto'g'ri manfiy natijalar",
+    "past aniqlash chegarasi",
+    "yuqori sezgirlik"
+   ],
+   "x": "«Kam tarqalgan kasallikda yuqori o'ziga xoslik ham noto'g'ri musbat natijalar beradi.»"
+  },
+  {
+   "q": "Takrorlanuvchanlik qaysi ko'rsatkich orqali baholanadi?",
+   "c": "variatsiya koeffitsienti",
+   "w": [
+    "kalibrovka materiali",
+    "partiyalar izlanuvchanligi",
+    "xalqaro birliklar"
+   ],
+   "x": "«(turli seriya, kun, xodim, asbob) variatsiya koeffitsienti bilan baholanadi.»"
+  },
+  {
+   "q": "Yetkazib berish va saqlashda nimaga rioya qilinadi?",
+   "c": "sovuq zanjirga",
+   "w": [
+    "toza xonalarga",
+    "standart ishlash tartibiga",
+    "nazorat diagrammalariga"
+   ],
+   "x": "«Yetkazib berish va saqlashda sovuq zanjirga rioya qilinadi.»"
+  },
+  {
+   "q": "Yaroqlilik muddati qanday sinovlar asosida belgilanadi?",
+   "c": "tezlashtirilgan va real vaqt sinovlari",
+   "w": [
+    "ichki nazorat va kalibrovka sinovlari",
+    "tashqi sifat baholash dasturlari",
+    "partiyalar nazorati va taqqoslash"
+   ],
+   "x": "«Yaroqlilik muddati tezlashtirilgan va real vaqt sinovlari bilan belgilanadi.»"
+  },
+  {
+   "q": "Har bir partiya chiqishdan oldin nimadan o'tadi?",
+   "c": "sifat nazoratidan",
+   "w": [
+    "validatsiyadan",
+    "farmakonazoratdan",
+    "akkreditatsiyadan"
+   ],
+   "x": "«Har bir partiya chiqishdan oldin sifat nazoratidan o'tadi.»"
+  },
+  {
+   "q": "Ro'yxatdan o'tmagan to'plamlar faqat qaysi maqsadda ishlatiladi?",
+   "c": "tadqiqot",
+   "w": [
+    "skrining",
+    "monitoring",
+    "tashxis"
+   ],
+   "x": "«Ro'yxatdan o'tmagan to'plamlar faqat tadqiqot uchun ishlatiladi.»"
+  },
+  {
+   "q": "Nomuvofiq partiya bilan nima qilinadi?",
+   "c": "ishlab chiqaruvchiga xabar qilinadi",
+   "w": [
+    "qayta kalibrovka qilinadi",
+    "boshqa partiya bilan aralashtiriladi",
+    "nazorat namunalari bilan ishga qo'yiladi"
+   ],
+   "x": "«Nomuvofiq partiya ishlatilmaydi va ishlab chiqaruvchiga xabar qilinadi.»"
+  },
+  {
+   "q": "Nazoratda chetga chiqish bo'lsa, nima to'xtatiladi?",
+   "c": "natijalarni berish",
+   "w": [
+    "kalibratorlarni yangilash",
+    "nazorat o'tkazish",
+    "reagentlarni aralashtirish"
+   ],
+   "x": "«Chetga chiqish natijalarni berishni to'xtatadi.»"
+  },
+  {
+   "q": "Ishlatilgan to'plamlar va chiqindi bilan nima qilinadi?",
+   "c": "dezinfeksiya qilinadi yoki avtoklavlanadi",
+   "w": [
+    "muzlatib qotiriladi",
+    "sovutgichda saqlanadi",
+    "ishlab chiqaruvchiga qaytariladi"
+   ],
+   "x": "«Ishlatilgan to'plamlar va chiqindi dezinfeksiya qilinadi yoki avtoklavlanadi.»"
+  }
+ ],
+ "100": [
+  {
+   "q": "Notog'ri olingan va saqlangan namuna nimaning sababi bo'ladi?",
+   "c": "noto'g'ri manfiy natija",
+   "w": [
+    "noto'g'ri musbat natija",
+    "yangi infeksiya natijasi",
+    "oyna davri natijasi"
+   ],
+   "x": "«olish va saqlash noto'g'ri manfiy natija sababi.»"
+  },
+  {
+   "q": "Namuna kasallikning qaysi davrida olinadi?",
+   "c": "erta davrida",
+   "w": [
+    "kech bosqichida",
+    "epidemik davrida",
+    "emlashdan keyingi davrida"
+   ],
+   "x": "«Kasallikning erta davrida olinadi (virus ajralishi ko'p).»"
+  },
+  {
+   "q": "Elektron mikroskopiya nimani ko'radi?",
+   "c": "virus zarrachalarini",
+   "w": [
+    "hujayra o'zgarishlarini",
+    "Negri tanachalarini",
+    "antitelo dinamikasini"
+   ],
+   "x": "«Elektron mikroskopiya virus zarrachalarini ko'radi (rotavirus, gerpes, poks).»"
+  },
+  {
+   "q": "Antigen aniqlash usullarining afzalligi nimada?",
+   "c": "tezkorlik va qulaylik",
+   "w": [
+    "yuqori sezgirlik",
+    "virus yuklamasini o'lchash",
+    "dori chidamliligini aniqlash"
+   ],
+   "x": "«Sezgirlik PZR dan past, lekin tezkorlik va qulaylik afzalligi.»"
+  },
+  {
+   "q": "Virus DNK yoki RNK ni juda sezgir aniqlaydigan usul qaysi?",
+   "c": "PZR",
+   "w": [
+    "serologiya",
+    "virus ajratish",
+    "elektron mikroskopiya"
+   ],
+   "x": "«PZR (RT-PZR, real vaqtli PZR) virus DNK yoki RNK ni juda sezgir va o'ziga xos aniqlaydi, miqdorini (virus yuklamasi) o'lchaydi.»"
+  },
+  {
+   "q": "Qaysi usul virus tirik ekanligini ko'rsatadi?",
+   "c": "virus ajratish",
+   "w": [
+    "antigen aniqlash",
+    "sekvenslash",
+    "serologiya"
+   ],
+   "x": "«Virus tirik ekanligini ko'rsatadi, antiviral sezgirlikni o'rganishga imkon beradi.»"
+  },
+  {
+   "q": "IgM antitelolari nimani bildiradi?",
+   "c": "yangi infeksiyani",
+   "w": [
+    "o'tgan infeksiyani",
+    "immunitetni",
+    "tashuvchilikni"
+   ],
+   "x": "«IgM yangi infeksiyani, IgG o'tgan infeksiyani yoki immunitetni bildiradi.»"
+  },
+  {
+   "q": "IgG avidligi nimani baholaydi?",
+   "c": "infeksiya muddatini",
+   "w": [
+    "virus yuklamasini",
+    "virus genotipini",
+    "tashxis sifatini"
+   ],
+   "x": "«IgG avidligi infeksiya muddatini baholaydi.»"
+  },
+  {
+   "q": "Tezkor testlar laboratoriya usullaridan nimasi bilan farq qiladi?",
+   "c": "sezgirligi past",
+   "w": [
+    "xavfsizlik darajasi yuqori",
+    "o'ziga xosligi yuqori",
+    "virus yuklamasini o'lchaydi"
+   ],
+   "x": "«Oddiy, qulay, lekin sezgirligi laboratoriya usullaridan past.»"
+  },
+  {
+   "q": "Qaysi yondashuv noma'lum viruslarni topadi?",
+   "c": "metagenomik yondashuv",
+   "w": [
+    "multipleks panellar",
+    "izotermik usullar",
+    "immunobloting"
+   ],
+   "x": "«Metagenomik yondashuv noma'lum viruslarni topadi.»"
+  },
+  {
+   "q": "Usul tanlashda kech bosqichda nima aniqlanadi?",
+   "c": "antitelolar",
+   "w": [
+    "virus",
+    "antigen",
+    "nuklein kislota"
+   ],
+   "x": "«erta bosqichda virus, antigen yoki nuklein kislota, kech bosqichda antitelolar.»"
+  }
+ ]
+}

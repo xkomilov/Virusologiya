@@ -1,0 +1,522 @@
+{
+ "006": [
+  {
+   "q": "Gepatit B virusining to'liq virioni, ya'ni Deyn zarrachasi, diametri qancha?",
+   "c": "taxminan 42 nm",
+   "w": [
+    "taxminan 40 nm",
+    "taxminan 180 nm",
+    "taxminan 3200 nm"
+   ],
+   "x": "«Gepatit B virusi to'liq virioni, ya'ni Deyn zarrachasi, diametri taxminan 42 nm.»"
+  },
+  {
+   "q": "HBeAg musbat bo'lishi nimani bildiradi?",
+   "c": "ko'payishning faolligini",
+   "w": [
+    "emlashdan keyingi himoyani",
+    "surunkali tashuvchilikni",
+    "virus yo'qolganini"
+   ],
+   "x": "«HBeAg musbat bo'lishi ko'payishning faolligini, HBeAg dan anti-HBe ga o'tish esa odatda virus faolligining pasayishini ko'rsatadi.»"
+  },
+  {
+   "q": "Vaksinadan keyin qonda qaysi marker aniqlanadi?",
+   "c": "yuza antigeniga antitelolar",
+   "w": [
+    "yadro antigeniga IgM antitelolar",
+    "yadro antigeniga IgG antitelolar",
+    "erkin HBcAg yadro antigeni"
+   ],
+   "x": "«Vaksinadan keyin faqat yuza antigeniga antitelolar aniqlanadi.»"
+  },
+  {
+   "q": "Surunkali gepatit B da virus polimerazasini to'xtatuvchi preparatlar qaysilar?",
+   "c": "entekavir va tenofovir",
+   "w": [
+    "peginterferon va immunoglobulin",
+    "peginterferon va rekombinant vaksina",
+    "HBsAg va peginterferon"
+   ],
+   "x": "«Surunkali gepatit B da nukleozid va nukleotid analoglari, masalan entekavir va tenofovir, virus polimerazasini to'xtatadi.»"
+  },
+  {
+   "q": "Nukleokapsid yadroga o'tgach, qisman ikki zanjirli DNK nimaga aylanadi?",
+   "c": "kovalent yopiq halqasimon DNKga",
+   "w": [
+    "pregenom RNK molekulasiga",
+    "yadro oqsilli nukleokapsidga",
+    "qobiqli Deyn zarrachasiga"
+   ],
+   "x": "«Nukleokapsid yadroga o'tib, qisman ikki zanjirli DNK kovalent yopiq halqasimon DNKga aylanadi.»"
+  },
+  {
+   "q": "Bolalikda zararlanganlarda kattalarga nisbatan nima yuqori?",
+   "c": "surunkali shaklga o'tish ehtimoli",
+   "w": [
+    "emlashga javob berish ehtimoli",
+    "jigar fermentlari oshish ehtimoli",
+    "tashqi muhitda saqlanish ehtimoli"
+   ],
+   "x": "«Bolalikda zararlanganlarda surunkali shaklga o'tish ehtimoli kattalarga nisbatan ancha yuqori.»"
+  },
+  {
+   "q": "Jigar hujayralari shikastlanishi asosan nima tufayli rivojlanadi?",
+   "c": "immun javob tufayli",
+   "w": [
+    "virusning to'g'ridan-to'g'ri ta'siri",
+    "DNK polimeraza ta'siri",
+    "HBxAg ta'siri"
+   ],
+   "x": "«Hujayra shikastlanishi virusning to'g'ridan-to'g'ri ta'siridan ko'ra immun javob tufayli rivojlanadi: T-limfotsitlar hujayra yuzasidagi virus antigenini taniydi.»"
+  },
+  {
+   "q": "HBsAg musbat onadan tug'ilgan chaqaloqqa nima yuboriladi?",
+   "c": "vaksina va maxsus immunoglobulin",
+   "w": [
+    "peginterferon va vaksina",
+    "peginterferon va entekavir",
+    "faqat rekombinant vaksina"
+   ],
+   "x": "«HBsAg musbat onadan tug'ilgan chaqaloqqa vaksinadan tashqari maxsus immunoglobulin yuboriladi.»"
+  },
+  {
+   "q": "Davolashni to'xtatish nimaga olib kelishi mumkin?",
+   "c": "qayta faollashishga",
+   "w": [
+    "virusning yo'qolishiga",
+    "deraza davrining qisqarishiga",
+    "immun javobning kuchayishiga"
+   ],
+   "x": "«Davolashni to'xtatish qayta faollashishga olib kelishi mumkin, shu bois bemor muntazam laborator nazoratda bo'ladi.»"
+  },
+  {
+   "q": "HBxAg jigar hujayralarida qaysi jarayonda ishtirok etishi mumkin?",
+   "c": "xavfli transformatsiyada",
+   "w": [
+    "virus subtiplarini belgilashda",
+    "yuqumlilik darajasini ko'rsatishda",
+    "nukleokapsid hosil bo'lishida"
+   ],
+   "x": "«HBxAg kam o'rganilgan bo'lib, jigar hujayralarining xavfli transformatsiyasida ishtirok etishi mumkin.»"
+  }
+ ],
+ "007": [
+  {
+   "q": "Genotiplash va neytrallovchi antitelolar uchun asosiy nishon qaysi oqsillar?",
+   "c": "tashqi kapsid oqsillari",
+   "w": [
+    "NSP4 enterotoksin oqsili",
+    "disaxaridaza fermentlari",
+    "segmentlangan RNK oqsillari"
+   ],
+   "x": "«Tashqi kapsid oqsillari VP7 va VP4 genotiplash va neytrallovchi antitelolar uchun asosiy nishon.»"
+  },
+  {
+   "q": "Osmotik diareya rivojlanishiga nima sabab bo'ladi?",
+   "c": "oziq moddalarni so'rish buzilishi",
+   "w": [
+    "qonli axlat paydo bo'lishi",
+    "ikkilamchi bakterial infeksiya",
+    "virus yuklamasi oshishi"
+   ],
+   "x": "«Natijada oziq moddalarni so'rish buziladi, disaxaridazalar yetishmaydi va osmotik diareya rivojlanadi.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasining yashirin davri qancha?",
+   "c": "bir-to'rt kun",
+   "w": [
+    "bir-ikki kun",
+    "24–48 soat",
+    "taxminan bir hafta"
+   ],
+   "x": "«Yashirin davr bir-to'rt kun.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasida asosiy davo chorasi qaysi?",
+   "c": "suyuqlik va elektrolitlarni qaytarish",
+   "w": [
+    "antibiotiklar bilan davolash",
+    "etiotrop davo bilan davolash",
+    "rektal surtma bilan tekshirish"
+   ],
+   "x": "«Asosiy chora og'iz orqali yoki vena ichiga suyuqlik va elektrolitlarni qaytarish, ya'ni degidratatsiyaning oldini olish.»"
+  },
+  {
+   "q": "Axlatda virus antigenini qaysi usullar aniqlaydi?",
+   "c": "immunoferment tahlili yoki immunoxromatografik test",
+   "w": [
+    "elektron va immuno-elektron mikroskopiya",
+    "hujayra kulturasida ajratish va neytrallash",
+    "polyakrilamid gel elektroforezi"
+   ],
+   "x": "«Immunoferment tahlili yoki immunoxromatografik tezkor test axlatda virus antigenini aniqlaydi.»"
+  },
+  {
+   "q": "Emlangan bolalarda antigen testi nima sababdan soxta musbat bo'lishi mumkin?",
+   "c": "vaksina virusi ajralishi",
+   "w": [
+    "virus miqdori kamayishi",
+    "genom segmentlari almashinuvi",
+    "nozokomial tarqalish"
+   ],
+   "x": "«Emlangan bolalarda vaksina virusi qisqa muddat ajralib, soxta musbat natijani chalkashtirishi mumkin, shuning uchun emlash sanasi hisobga olinadi.»"
+  },
+  {
+   "q": "Real vaqtli variantda virus yuklamasini miqdoriy baholaydigan usul qaysi?",
+   "c": "teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "polyakrilamid gel elektroforezi usuli",
+    "immuno-elektron mikroskopiya usuli",
+    "kompleksni bog'lash yoki immunofluoressensiya"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir usul bo'lib, virus RNKsini aniqlaydi va genotipni belgilaydi. Real vaqtli variant virus yuklamasini miqdoriy baholaydi.»"
+  },
+  {
+   "q": "Qonli axlat qanday sababni ko'rsatadi?",
+   "c": "bakterial sababni",
+   "w": [
+    "virusli sababni",
+    "kimyoviy sababni",
+    "toksin sababini"
+   ],
+   "x": "«Suvli diareya, qusish va qon aralashmasiz axlat virusli sababni ko'rsatadi, qonli axlat bakterial sababni.»"
+  },
+  {
+   "q": "Serologiya nima sababdan amaliy tashxisda kam ishlatiladi?",
+   "c": "aholida antitelolar keng tarqalgani",
+   "w": [
+    "virus hujayra kulturasida o'smasligi",
+    "epidemiologik tadqiqotda ishlatilishi",
+    "antitelolar faqat axlatda topilishi"
+   ],
+   "x": "«Juft zardoblarda titrning oshishi yaqin zararlanishni ko'rsatadi, ammo aholida antitelolar keng tarqalgani uchun u amaliy tashxisda kam ishlatiladi.»"
+  },
+  {
+   "q": "Elektron mikroskopiya qaysi holatda ahamiyatini saqlab qolgan?",
+   "c": "yangi yoki kutilmagan virusni aniqlash",
+   "w": [
+    "vaksina samaradorligini kuzatish",
+    "rutin tashxisda skrining o'tkazish",
+    "virus yuklamasini miqdoriy baholash"
+   ],
+   "x": "«Uning ahamiyati yangi yoki kutilmagan virusni aniqlash va epidemik o'choqlarda ko'p qo'zg'atuvchini farqlashda saqlanib qolgan.»"
+  }
+ ],
+ "008": [
+  {
+   "q": "Qaysi suyuqlikda OIV yuqish xavfi yuqori hisoblanadi?",
+   "c": "qin ajralmasi",
+   "w": [
+    "ter",
+    "balg'am",
+    "ko'z yoshi"
+   ],
+   "x": "«Qon, qon aralashgan suyuqliklar, sperma, qin ajralmasi, orqa miya, plevra, qorin pardasi, perikard, bo'g'im va amnion suyuqliklari OIV yuqish xavfi yuqori hisoblanadi.»"
+  },
+  {
+   "q": "Profilaktik davolash ideal tarzda qancha vaqt ichida boshlanadi?",
+   "c": "24 soat ichida",
+   "w": [
+    "28 kun ichida",
+    "72 soat ichida",
+    "bir necha hafta ichida"
+   ],
+   "x": "«Antiretrovirus profilaktika ekspozitsiyadan keyin iloji boricha tezroq, ideal tarzda 24 soat ichida, lekin 72 soatdan kechiktirmay boshlanadi.»"
+  },
+  {
+   "q": "Profilaktik davolash necha kun davom etadi?",
+   "c": "28 kun",
+   "w": [
+    "24 kun",
+    "72 kun",
+    "40 kun"
+   ],
+   "x": "«Davolash 28 kun davom etadi.»"
+  },
+  {
+   "q": "Shilliq qavat va ko'z nima bilan chayiladi?",
+   "c": "ko'p suv yoki fiziologik eritma",
+   "w": [
+    "oqayotgan suv va sovun",
+    "mahalliy antiseptik ishlov",
+    "qon bosib chiqarish"
+   ],
+   "x": "«Shilliq qavat va ko'z ko'p suv yoki fiziologik eritma bilan chayiladi.»"
+  },
+  {
+   "q": "Qon aralashmagan bo'lsa, qaysi suyuqlikda OIV yuqish xavfi past?",
+   "c": "so'lak",
+   "w": [
+    "perikard suyuqligi",
+    "amnion suyuqligi",
+    "bo'g'im suyuqligi"
+   ],
+   "x": "«Siydik, axlat, so'lak, ter, ko'z yoshi va balg'am, agar qon aralashmagan bo'lsa, odatda yuqish xavfi past yoki yo'q deb baholanadi.»"
+  },
+  {
+   "q": "Qaysi ekspozitsiya turi eng xavfli hisoblanadi?",
+   "c": "igna bilan chuqur jarohat",
+   "w": [
+    "butun teri bilan kontakt",
+    "shilliq qavat bilan kontakt",
+    "shikastlangan teri bilan kontakt"
+   ],
+   "x": "«Xavf ekspozitsiya turiga bog'liq: igna bilan chuqur jarohat, ichi bo'sh igna, ko'rinadigan qonli asbob, katta hajmli qon va bevosita tomirga tushishi eng xavfli.»"
+  },
+  {
+   "q": "Xodimda gripp o'xshash kasallik paydo bo'lsa, qonda nima tekshiriladi?",
+   "c": "virus RNKsi",
+   "w": [
+    "OIV antitelolari va antigeni",
+    "gepatit B antitelolari",
+    "oldingi natijalar"
+   ],
+   "x": "«Xodimda bir necha haftada gripp o'xshash kasallik paydo bo'lsa, qonda virus RNKsi tekshiriladi.»"
+  },
+  {
+   "q": "Gepatit C da asosiy chora nima?",
+   "c": "kuzatuv va erta davolash",
+   "w": [
+    "profilaktik emlash",
+    "immunoglobulin yuborish",
+    "vaksina va immunoglobulin"
+   ],
+   "x": "«Gepatit C uchun profilaktik emlash yo'q, shuning uchun kuzatuv va erta davolash asosiy chora.»"
+  },
+  {
+   "q": "Ekspozitsiyadan eng samarali himoya nima?",
+   "c": "umumiy ehtiyot choralariga rioya qilish",
+   "w": [
+    "ekspozitsiyadan keyingi profilaktika",
+    "birinchi yordam va maslahat",
+    "laborator kuzatuv o'tkazish"
+   ],
+   "x": "«Eng samarali himoya umumiy ehtiyot choralariga rioya qilish: o'tkir buyumlarni xavfsiz yig'ish, igna qopqog'ini qayta kiydirmaslik, qo'lqop va himoya ko'zoynagi ishlatish, xavfsiz konteynerlar.»"
+  },
+  {
+   "q": "Ixtiyoriy tekshiruv va davolash uchun nima olinadi?",
+   "c": "yozma rozilik",
+   "w": [
+    "rahbarga xabar",
+    "maxfiy ma'lumot",
+    "laborator natija"
+   ],
+   "x": "«Ixtiyoriy tekshiruv va davolash uchun yozma rozilik olinadi.»"
+  },
+  {
+   "q": "Ta'sirlangan xodimning OIV holati keyingi kuzatuv uchun nimani beradi?",
+   "c": "bazaviy natijani",
+   "w": [
+    "uch preparatli sxemani",
+    "manba virus yuklamasini",
+    "birinchi yordam tezligini"
+   ],
+   "x": "«Ta'sirlangan xodimning OIV holati ham tekshiriladi, bu keyingi kuzatuv uchun bazaviy natijani beradi.»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Tug'ma immunitetda virusga qarshi birinchi to'siqni nimalar tashkil etadi?",
+   "c": "kirpikli epiteliy, shilimshiq va lizotsim",
+   "w": [
+    "sitotoksik T-limfotsitlar va antitelolar",
+    "interferonlar va yallig'lanish sitokinlari",
+    "tabiiy killerlar va makrofaglar"
+   ],
+   "x": "«Virus kirganda terining va shilliq qavatning to'siq vazifasi, kirpikli epiteliy, shilimshiq, lizotsim va past pH birinchi to'siqni tashkil etadi.»"
+  },
+  {
+   "q": "Alfa va beta interferonlar qaysi hujayralarda ishlab chiqariladi?",
+   "c": "deyarli barcha hujayralarda",
+   "w": [
+    "T-limfotsit va tabiiy killerlarda",
+    "makrofaglar va B-limfotsitlarda",
+    "faqat sitotoksik T-limfotsitlarda"
+   ],
+   "x": "«Birinchi tip, alfa va beta, deyarli barcha hujayralarda virus ta'sirida ishlab chiqariladi, ikkinchi tip, gamma, T-limfotsit va tabiiy killerlar tomonidan hosil bo'ladi.»"
+  },
+  {
+   "q": "Tabiiy killerlar zararlangan hujayralarni nimalar yordamida parchalaydi?",
+   "c": "sitotoksik granulalar",
+   "w": [
+    "komplement oqsillari",
+    "sekretor IgA",
+    "interferon gamma"
+   ],
+   "x": "«Tabiiy killerlar virusga zararlangan yoki gistomoslik molekulasini yo'qotgan hujayralarni taniydi va ularni sitotoksik granulalar bilan parchalaydi.»"
+  },
+  {
+   "q": "Neytrallovchi antitelolar virusga qanday ta'sir qiladi?",
+   "c": "hujayra retseptoriga birikishini to'sadi",
+   "w": [
+    "hujayra ichidagi virusni yo'qotadi",
+    "zararlangan hujayrani parchalaydi",
+    "interferon genlarini faollashtiradi"
+   ],
+   "x": "«Virusga qarshi antitelolar virus yuza oqsiliga bog'lanib, uning hujayra retseptoriga birikishini to'sadi, ya'ni neytrallaydi.»"
+  },
+  {
+   "q": "Shilliq qavatni qaysi antitelo himoya qiladi?",
+   "c": "sekretor IgA",
+   "w": [
+    "IgM",
+    "IgG",
+    "interferon gamma"
+   ],
+   "x": "«Eng muhimi sekretor IgA shilliq qavatni himoya qiladi.»"
+  },
+  {
+   "q": "Hujayra ichidagi virus qaysi javob orqali yo'q qilinadi?",
+   "c": "hujayraviy javob",
+   "w": [
+    "neytrallovchi antitelolar",
+    "komplement va fagotsitoz",
+    "sekretor antitelolar"
+   ],
+   "x": "«Antitelo faqat hujayra tashqarisidagi virusga ta'sir qiladi, hujayra ichidagi virus esa hujayraviy javob bilan yo'q qilinadi.»"
+  },
+  {
+   "q": "Qaysi infeksiyalarda immunitet umrbod saqlanadi?",
+   "c": "qizamiq va suvchechak",
+   "w": [
+    "gripp va respirator sinsitial virus",
+    "gerpes va OIV infeksiyasi",
+    "quturish va gepatit B"
+   ],
+   "x": "«Ba'zi infeksiyalarda, masalan qizamiq, suvchechak, immunitet umrbod saqlanadi.»"
+  },
+  {
+   "q": "Gepatit B da jigar hujayralari nima sababdan shikastlanadi?",
+   "c": "T-hujayra javobi sababli",
+   "w": [
+    "virusning o'zi tufayli",
+    "sitokin to'foni sababli",
+    "antitelo bilan bog'liq kuchayish"
+   ],
+   "x": "«Gepatit B da jigar hujayralari virus tufayli emas, T-hujayra javobi sabab shikastlanadi.»"
+  },
+  {
+   "q": "Quturish va gepatit B ekspozitsiyasida vaksina qanday himoya hosil qiladi?",
+   "c": "uzoq muddatli immunitet",
+   "w": [
+    "darhol himoya",
+    "qisqa muddatli passiv himoya",
+    "onadan o'tgan himoya"
+   ],
+   "x": "«Quturish va gepatit B ekspozitsiyasida faol va passiv immunizatsiya birga qo'llanadi: immunoglobulin darhol himoya beradi, vaksina esa uzoq muddatli immunitetni shakllantiradi.»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloq qaysi omillar hisobiga himoyalanadi?",
+   "c": "onadan o'tgan IgG va ona sutidagi sekretor IgA",
+   "w": [
+    "xotira B va T hujayralari orqali",
+    "tabiiy killerlar va interferonlar",
+    "sitotoksik T-limfotsitlar va makrofaglar"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqda immunitet onadan o'tgan IgG va ona sutidagi sekretor IgA hisobiga himoyalanadi, o'zining javobi esa hali to'liq emas.»"
+  }
+ ],
+ "010": [
+  {
+   "q": "Poliovirus virioni diametri qancha?",
+   "c": "taxminan 27 nm",
+   "w": [
+    "taxminan 14 nm",
+    "taxminan 24 nm",
+    "taxminan 3 nm"
+   ],
+   "x": "«Virion qobiqsiz, ikosaedral, diametri taxminan 27 nm, genomi bitta musbat bir zanjirli RNK.»"
+  },
+  {
+   "q": "Paralitik shakl taxminan qancha holatda rivojlanadi?",
+   "c": "bir foiz holatda",
+   "w": [
+    "uch foiz holatda",
+    "besh foiz holatda",
+    "ikki foiz holatda"
+   ],
+   "x": "«Paralitik shakl taxminan bir foiz holatda rivojlanadi, kasallikning uchinchi-beshinchi kunlarida falaj paydo bo'ladi.»"
+  },
+  {
+   "q": "Axlat namunalari o'tkir falaj boshlangandan keyin qancha muddat ichida olinadi?",
+   "c": "14 kun ichida",
+   "w": [
+    "27 kun ichida",
+    "24 soat ichida",
+    "uch kun ichida"
+   ],
+   "x": "«Tashxis uchun ikki axlat namunasi olinadi, ular o'tkir falaj boshlangandan keyin 14 kun ichida, bir-biridan kamida 24 soat farq bilan olinadi.»"
+  },
+  {
+   "q": "Virusni ajratishdan oldin axlat suspenziyasiga qaysi modda ta'sir ettiriladi?",
+   "c": "xlorofom",
+   "w": [
+    "formalin",
+    "xlorli dezinfektant",
+    "suv"
+   ],
+   "x": "«Virusni ajratish uchun axlat suspenziyasi, xlorofom bilan ishlanib, bir necha hujayra kulturalarida o'stiriladi.»"
+  },
+  {
+   "q": "Poliomielit tashxisida eng sezgir va asosiy usul qaysi?",
+   "c": "virusni ajratish",
+   "w": [
+    "serologik tashxis",
+    "halqum surtmasi olish",
+    "juft zardobni tekshirish"
+   ],
+   "x": "«Virusni ajratish eng sezgir va asosiy usul bo'lib, maxsus polio laboratoriyalarida o'tkaziladi.»"
+  },
+  {
+   "q": "Ajratilgan virus serotipini qaysi reaksiya aniqlaydi?",
+   "c": "neytrallash reaksiyasi",
+   "w": [
+    "sekvenirlash usuli",
+    "juft zardoblar titri",
+    "rangli sinama usuli"
+   ],
+   "x": "«Ajratilgan virus neytrallash reaksiyasi bilan serotipi bo'yicha aniqlanadi.»"
+  },
+  {
+   "q": "Poliovirus shtammlarini yovvoyi yoki vaksina turiga qarab qaysi usullar farqlaydi?",
+   "c": "molekulyar usullar",
+   "w": [
+    "serologik usullar",
+    "klinik usullar",
+    "epidemiologik usullar"
+   ],
+   "x": "«Molekulyar usullar, teskari transkripsiya polimeraza zanjir reaksiyasi va sekvenirlash, virusni yovvoyi, vaksina yoki vaksinadan kelib chiqqan shtammlar sifatida farqlashga imkon beradi.»"
+  },
+  {
+   "q": "Zardobda neytrallovchi antitelo titri necha marta oshsa, yaqin infeksiya ko'rsatiladi?",
+   "c": "kamida to'rt marta",
+   "w": [
+    "kamida ikki marta",
+    "kamida uch marta",
+    "kamida besh marta"
+   ],
+   "x": "«Titr kamida to'rt marta oshishi yaqin infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksina qaysi xavfni yo'qotadi?",
+   "c": "vaksina bilan bog'liq falaj xavfini",
+   "w": [
+    "ichakda immunitet hosil qilishni",
+    "sust falaj kuzatuvini",
+    "belgisiz aylanish xavfini"
+   ],
+   "x": "«Tirik vaksina ichakda immunitet hosil qilib, aylanishni to'xtatadi, inaktivatsiyalangani vaksina bilan bog'liq falaj xavfini yo'qotadi.»"
+  },
+  {
+   "q": "Poliodan keyingi sindrom qanday belgilar bilan namoyon bo'ladi?",
+   "c": "yangi zaiflik va charchoq",
+   "w": [
+    "isitma va ichak buzilishi",
+    "nafas va yutish buzilishi",
+    "yuz nervi falaji"
+   ],
+   "x": "«Tuzalgan bemorlarda yillar o'tgach, poliodan keyingi sindrom, ya'ni yangi zaiflik va charchoq rivojlanishi mumkin.»"
+  }
+ ]
+}

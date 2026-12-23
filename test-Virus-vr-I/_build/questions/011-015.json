@@ -1,0 +1,562 @@
+{
+ "011": [
+  {
+   "q": "Gumoral immunitet qaysi omillar vositasida amalga oshadi?",
+   "c": "Antitelolar va boshqa eruvchan omillar",
+   "w": [
+    "T-yordamchi hujayralar va sitokinlar",
+    "Komplement va fagotsitlar",
+    "Interferonlar va sitotoksik hujayralar"
+   ],
+   "x": "«Gumoral immunitet antitelolar va boshqa eruvchan omillar vositasida amalga oshadigan immun javob bo'lib, B-limfotsitlar bilan bog'liq.»"
+  },
+  {
+   "q": "B-limfotsitlar qayerda hosil bo'ladi va yetiladi?",
+   "c": "Suyak ko'migida",
+   "w": [
+    "Germinal markazlarda",
+    "Qon zardobida",
+    "To'qima suyuqliklarida"
+   ],
+   "x": "«B-limfotsitlar suyak ko'migida hosil bo'ladi va yetiladi.»"
+  },
+  {
+   "q": "Antigen bilan uchrashganda birinchi bo'lib qaysi antitelo sinfi paydo bo'ladi?",
+   "c": "IgM antitelosi",
+   "w": [
+    "IgG antitelosi",
+    "IgA antitelosi",
+    "IgE antitelosi"
+   ],
+   "x": "«IgM birinchi paydo bo'ladi, IgG ikkilamchi javobda ustun va platsentadan o'tadi»"
+  },
+  {
+   "q": "Birlamchi javob birinchi antigen uchrashuvida qancha vaqtda rivojlanadi?",
+   "c": "5–10 kun",
+   "w": [
+    "1–3 kun",
+    "10–14 kun",
+    "15–20 kun"
+   ],
+   "x": "«Birlamchi javob birinchi antigen uchrashuvida sekin (5–10 kun), kam miqdorda va asosan IgM bilan.»"
+  },
+  {
+   "q": "Konyugat vaksinalar polisaxarid antigenga nisbatan qanday ishlaydi?",
+   "c": "Polisaxaridni oqsil bilan birlashtiradi",
+   "w": [
+    "Polisaxaridni T-mustaqil qiladi",
+    "Antigenni plazmida bilan birlashtiradi",
+    "Polisaxaridni IgM ga aylantiradi"
+   ],
+   "x": "«Konyugat vaksinalar polisaxaridni oqsil bilan birlashtirib, T-bog'liq javobga aylantiradi (pnevmokokk, meningokokk).»"
+  },
+  {
+   "q": "Neytrallovchi antitelolar virus yuzasi oqsillariga bog'lanib, qanday ta'sir qiladi?",
+   "c": "Retseptorga bog'lanishni to'sadi",
+   "w": [
+    "Virus qobig'ini yemiradi",
+    "Hujayra ichida virusni yo'q qiladi",
+    "Hujayraga kirishni kuchaytiradi"
+   ],
+   "x": "«Neytrallovchi antitelolar virus yuzasi oqsillariga bog'lanib, retseptorga bog'lanishni yoki membrana qo'shilishini to'sadi.»"
+  },
+  {
+   "q": "Denge viruslarida antitelolar bilan bog'liq qaysi hodisa kuzatiladi?",
+   "c": "Antitelo bog'liq kuchayish",
+   "w": [
+    "Antitelo bog'liq sitotoksiklik",
+    "Komplementni bog'lash",
+    "Sinf almashinuvi"
+   ],
+   "x": "«Ba'zi hollarda antitelolar infeksiyani kuchaytirishi mumkin (denge viruslarida antitelo bog'liq kuchayish).»"
+  },
+  {
+   "q": "Onadan platsenta orqali o'tgan IgG chaqaloqni qancha muddat himoyalaydi?",
+   "c": "3–6 oy himoyalaydi",
+   "w": [
+    "1–3 oy himoyalaydi",
+    "6–12 oy himoyalaydi",
+    "1–3 kun himoyalaydi"
+   ],
+   "x": "«Onadan platsenta orqali o'tgan IgG chaqaloqni 3–6 oy himoyalaydi.»"
+  },
+  {
+   "q": "Juft zardobda titrning qanday o'zgarishi infeksiyani tasdiqlaydi?",
+   "c": "To'rt barobar ko'tarilishi",
+   "w": [
+    "To'rt barobar pasayishi",
+    "Titr pasayishi",
+    "Titr ko'tarilmasligi"
+   ],
+   "x": "«Juft zardobda titr to'rt barobar ko'tarilishi infeksiyani tasdiqlaydi.»"
+  },
+  {
+   "q": "Nafas yo'llari, ichak va jinsiy yo'llarda birinchi to'siq vazifasini qaysi antitelo bajaradi?",
+   "c": "Sekretor IgA",
+   "w": [
+    "Sekretor IgM",
+    "IgE antitelosi",
+    "IgG antitelosi"
+   ],
+   "x": "«Sekretor IgA nafas yo'llari, ichak va jinsiy yo'llarda birinchi to'siq.»"
+  },
+  {
+   "q": "Suyak ko'migida antitelolar ishlab chiqarishni davom ettiruvchi hujayralar qaysilar?",
+   "c": "Uzoq yashovchi plazma hujayralari",
+   "w": [
+    "Uzoq yashovchi T-hujayralar",
+    "Faollashgan T-yordamchi hujayralar",
+    "Xotira T-hujayralar"
+   ],
+   "x": "«Uzoq yashovchi plazma hujayralari suyak ko'migida antitelolar ishlab chiqarishni davom ettiradi»"
+  }
+ ],
+ "012": [
+  {
+   "q": "Vektor yaratishda virusning qaysi xususiyati olib tashlanadi?",
+   "c": "Kasallik chaqirish xususiyati",
+   "w": [
+    "Hujayraga kirish qobiliyati",
+    "Genomni yetkazish qobiliyati",
+    "Kapsidga joylash qobiliyati"
+   ],
+   "x": "«kasallik chaqirish hamda nazoratsiz ko'payish xususiyatlari esa olib tashlanadi»"
+  },
+  {
+   "q": "Vektor genomida albatta saqlanadigan qism qaysi?",
+   "c": "Kapsidga joylash uchun signal qismlari",
+   "w": [
+    "Replikatsiya uchun zarur genlar",
+    "Virulentlik uchun zarur genlar",
+    "Hujayra liniyasi plazmidalari"
+   ],
+   "x": "«Genomni kapsidga joylash uchun zarur signal qismlari esa albatta saqlanadi.»"
+  },
+  {
+   "q": "Adenovirus vektorining genomi hujayrada qanday holatda bo'ladi?",
+   "c": "Yadroda alohida molekula holida",
+   "w": [
+    "Xromosomaga qo'shilgan holida",
+    "Sitoplazmada ko'payadigan holida",
+    "Avlodlarga o'tadigan holida"
+   ],
+   "x": "«Genom hujayra xromosomasiga qo'shilmaydi, yadroda alohida molekula holida qoladi, shuning uchun gen ifodasi vaqtinchalik bo'ladi.»"
+  },
+  {
+   "q": "Adenoassotsiatsiyalangan virus vektoriga qancha hajmdagi gen sig'adi?",
+   "c": "Taxminan 4,7 ming nukleotiddan kichik",
+   "w": [
+    "Taxminan 10 ming nukleotiddan kichik",
+    "Taxminan 2 ming nukleotiddan kichik",
+    "Taxminan 47 ming nukleotiddan kichik"
+   ],
+   "x": "«Asosiy cheklovi sig'imning kichikligi, ya'ni taxminan 4,7 ming nukleotiddan katta genlar bir vektorga joylashmaydi.»"
+  },
+  {
+   "q": "Gammaretrovirus vektorlari qaysi hujayralarga gen kirita oladi?",
+   "c": "Bo'linayotgan hujayralarga",
+   "w": [
+    "Bo'linmayotgan hujayralarga",
+    "Nerv hujayralariga",
+    "Jigar hujayralariga"
+   ],
+   "x": "«Gammaretrovirus vektorlari faqat bo'linayotgan hujayralarga, lentivirus vektorlari esa bo'linmayotgan hujayralarga ham gen kirita oladi.»"
+  },
+  {
+   "q": "Retrovirus vektori geni noqulay joyga qo'shilsa, qanday xavf tug'iladi?",
+   "c": "Onkogen faollashishi",
+   "w": [
+    "Genom episoma holida saqlanishi",
+    "Gen ifodasi vaqtinchalik bo'lishi",
+    "Jigarga toksik ta'sir"
+   ],
+   "x": "«Integratsiya uzoq muddatli davolash imkonini beradi, ammo gen noqulay joyga qo'shilsa, onkogen faollashishi mumkin.»"
+  },
+  {
+   "q": "Vezikulyar stomatit virusi asosida qaysi infeksiyaga qarshi vaksina yaratilgan?",
+   "c": "Ebola virusiga qarshi",
+   "w": [
+    "Koronavirus infeksiyasiga qarshi",
+    "Gerpes virusiga qarshi",
+    "Poksvirus infeksiyasiga qarshi"
+   ],
+   "x": "«Vezikulyar stomatit virusi asosida Ebola virusiga qarshi vaksina yaratilgan.»"
+  },
+  {
+   "q": "Gerpes virusi asosidagi talimogen laherparepvek qaysi kasallikni davolashda qo'llaniladi?",
+   "c": "Melanomani davolashda",
+   "w": [
+    "Leykozni davolashda",
+    "Nasliy kasallikni davolashda",
+    "Ebolani davolashda"
+   ],
+   "x": "«Gerpes virusi asosidagi talimogen laherparepvek melanomani davolashda qo'llaniladi.»"
+  },
+  {
+   "q": "Vektorlar ko'pincha qaysi hujayralarda ishlab chiqariladi?",
+   "c": "Inson embrional buyragi hujayralarida",
+   "w": [
+    "Inson jigari to'qimasi hujayralarida",
+    "Gematopoetik ildiz hujayralarida",
+    "Nerv to'qimasi hujayralarida"
+   ],
+   "x": "«ko'pincha inson embrional buyragi hujayralarida ishlab chiqariladi»"
+  },
+  {
+   "q": "Katta genlar uchun qaysi vektorlar maqsadga muvofiq?",
+   "c": "Adenovirus yoki gerpes vektorlari",
+   "w": [
+    "Lentivirus vektorlari",
+    "Adenoassotsiatsiyalangan virus vektorlari",
+    "Gammaretrovirus vektorlari"
+   ],
+   "x": "«Katta genlar uchun adenovirus yoki gerpes vektorlari»"
+  },
+  {
+   "q": "Replikatsiyaga qodir virusning yo'qligi qanday tasdiqlanadi?",
+   "c": "Alohida sinov orqali",
+   "w": [
+    "Elektron mikroskopiya orqali",
+    "Genom sekvenirlash orqali",
+    "Immunoferment tahlili orqali"
+   ],
+   "x": "«Replikatsiyaga qodir virusning yo'qligi alohida sinov bilan tasdiqlanadi.»"
+  }
+ ],
+ "013": [
+  {
+   "q": "Tirik attenuatsiyalangan vaksinalar qanday shtammlardan tayyorlanadi?",
+   "c": "Ko'payishini saqlagan susaytirilgan shtammlardan",
+   "w": [
+    "Ko'payishdan mahrum qilingan shtammlardan",
+    "Toksini zararsizlantirilgan shtammlardan",
+    "Tozalangan antigenlardan"
+   ],
+   "x": "«Tirik attenuatsiyalangan vaksinalar kasallik qo'zg'atish qobiliyati susaytirilgan, lekin ko'payishini saqlagan shtammlardan tayyorlanadi.»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksinalar immun tanqisligi bor shaxslar uchun nega xavfsizroq?",
+   "c": "Virus ko'paytirmaydi",
+   "w": [
+    "Kam doza talab qiladi",
+    "Sovuq zanjirga sezgir",
+    "Virulentligi tiklanishi mumkin"
+   ],
+   "x": "«Bu preparatlar virus ko'paytirmaydi, shuning uchun immun tanqisligi bor shaxslar uchun ham xavfsizroq.»"
+  },
+  {
+   "q": "Gripp vaksinasining subbirlik turida qaysi antigenlar ajratib olinadi?",
+   "c": "Gemagglyutinin va neyraminidaza",
+   "w": [
+    "Yuza antigeni va neyraminidaza",
+    "L1 oqsili va gemagglyutinin",
+    "S oqsili va neyraminidaza"
+   ],
+   "x": "«Gripp vaksinasining subbirlik turida gemagglyutinin va neyraminidaza ajratib olinadi.»"
+  },
+  {
+   "q": "Papilloma virusiga qarshi vaksina qaysi oqsildan yig'iladigan zarrachalarga asoslanadi?",
+   "c": "L1 oqsilidan",
+   "w": [
+    "S oqsilidan",
+    "Yuza antigenidan",
+    "Gemagglyutinindan"
+   ],
+   "x": "«Papilloma virusiga qarshi vaksina L1 oqsilidan o'z-o'zidan yig'iladigan virussimon zarrachalarga asoslanadi.»"
+  },
+  {
+   "q": "DNK vaksinada immunogenlik past bo'lgani uchun qaysi usul talab etiladi?",
+   "c": "Elektroporatsiya kabi maxsus usullar",
+   "w": [
+    "Adyuvant bilan yuborish",
+    "Lipid nanozarrachalarda yuborish",
+    "Og'iz orqali yuborish"
+   ],
+   "x": "«Biroq odamda immunogenligi ko'pincha past bo'lib, elektroporatsiya kabi maxsus yuborish usullari talab etiladi.»"
+  },
+  {
+   "q": "Matritsa RNK vaksinalari qanday zarrachalar ichida yuboriladi?",
+   "c": "Lipid nanozarrachalar ichida",
+   "w": [
+    "Virussimon zarrachalar ichida",
+    "Plazmida ichida",
+    "Adenovirus ichida"
+   ],
+   "x": "«Matritsa RNK vaksinalari lipid nanozarrachalar ichida yuboriladi, sitoplazmada antigen oqsiliga translyatsiya qilinadi va genomga qo'shilmaydi.»"
+  },
+  {
+   "q": "Ko'pchilik vaksinalar qaysi haroratda saqlanadi?",
+   "c": "Ikki darajadan sakkiz darajagacha",
+   "w": [
+    "Nol darajadan ikki darajagacha",
+    "Sakkiz darajadan yuqori",
+    "Ikki darajadan past"
+   ],
+   "x": "«Ko'pchilik vaksinalar ikki darajadan sakkiz darajagacha saqlanadi.»"
+  },
+  {
+   "q": "Aholining yetarli qismida immunitet bo'lsa, emlanmaydiganlar ham bilvosita himoyalanishi qanday ataladi?",
+   "c": "Jamoa immuniteti",
+   "w": [
+    "Hujayraviy immunitet",
+    "Tug'ma immunitet",
+    "Faol immunitet"
+   ],
+   "x": "«Bu holat jamoa immuniteti deb ataladi.»"
+  },
+  {
+   "q": "Adyuvantlar kuchsiz immunogen preparatlarda javobni qanday kuchaytiradi?",
+   "c": "Tug'ma immunitetni faollashtirib",
+   "w": [
+    "Antigenni yutib",
+    "Xotira hujayralarini yo'qotib",
+    "Antitelolar ishlab chiqarib"
+   ],
+   "x": "«Kuchsiz immunogen preparatlarga adyuvantlar qo'shiladi, ular tug'ma immunitetni faollashtirib, javobni kuchaytiradi.»"
+  },
+  {
+   "q": "Vektorli vaksinalarda gen yetkazilishi qaysi holatda susayishi mumkin?",
+   "c": "Vektorga qarshi antitelo mavjud bo'lsa",
+   "w": [
+    "Aholida immunitet yetarli bo'lsa",
+    "Plazmida barqaror bo'lsa",
+    "Adyuvant qo'shilgan bo'lsa"
+   ],
+   "x": "«Aholida vektorga qarshi oldindan antitelo mavjud bo'lsa, gen yetkazilishi susayishi mumkin.»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksinalarda seriya nazoratida nima tekshiriladi?",
+   "c": "Tirik virusning yo'qligi",
+   "w": [
+    "Virus titri",
+    "Plazmida barqarorligi",
+    "Adyuvant miqdori"
+   ],
+   "x": "«inaktivatsiyalangan vaksinalarda esa tirik virusning yo'qligi nazorat qilinadi»"
+  }
+ ],
+ "014": [
+  {
+   "q": "Maravirok hujayraning qaysi tuzilmasini band qiladi?",
+   "c": "CCR5 koretseptorini",
+   "w": [
+    "gp41 oqsilini",
+    "M2 ion kanalini",
+    "NS5A oqsilini"
+   ],
+   "x": "«maravirok hujayraning CCR5 koretseptorini band qiladi»"
+  },
+  {
+   "q": "Enfuvirtid virus va hujayra membranalari qo'shilishini qaysi oqsil darajasida to'xtatadi?",
+   "c": "gp41 oqsili",
+   "w": [
+    "NS5A oqsili",
+    "M2 oqsili",
+    "CCR5 oqsili"
+   ],
+   "x": "«Enfuvirtid virus va hujayra membranalarining qo'shilishini gp41 oqsili darajasida to'xtatadi.»"
+  },
+  {
+   "q": "Amantadin va rimantadin A grippi virusining qaysi tuzilmasini yopadi?",
+   "c": "M2 ion kanalini",
+   "w": [
+    "Neyraminidaza fermenti",
+    "CCR5 koretseptori",
+    "Endonukleaza fermenti"
+   ],
+   "x": "«Amantadin va rimantadin A grippi virusining M2 ion kanalini yopadi.»"
+  },
+  {
+   "q": "Atsiklovir birinchi fosfat guruhini qaysi ferment yordamida oladi?",
+   "c": "Virus timidinkinazasi",
+   "w": [
+    "Teskari transkriptaza",
+    "Virus proteazasi",
+    "Neyraminidaza"
+   ],
+   "x": "«Atsiklovir virus timidinkinazasi yordamida birinchi fosfat guruhini oladi, keyin hujayra fermentlari uni trifosfatga aylantiradi.»"
+  },
+  {
+   "q": "Sofosbuvir gepatit C virusining qaysi fermentini bloklaydi?",
+   "c": "RNKga bog'liq RNK-polimerazasini",
+   "w": [
+    "Teskari transkriptazasini",
+    "Timidinkinazasini",
+    "Asosiy proteazasini"
+   ],
+   "x": "«Sofosbuvir gepatit C virusining RNKga bog'liq RNK-polimerazasini bloklaydi.»"
+  },
+  {
+   "q": "Efavirenz kabi nonnukleozid ingibitorlar teskari transkriptazaga qanday ta'sir qiladi?",
+   "c": "Fermentning alohida cho'ntagiga bog'lanadi",
+   "w": [
+    "Zanjirni tugatadi",
+    "Poliprotein kesilishini to'xtatadi",
+    "Neyraminidazani bloklaydi"
+   ],
+   "x": "«Efavirenz kabi nonnukleozid ingibitorlar fermentning alohida cho'ntagiga bog'lanib, uning shaklini o'zgartiradi.»"
+  },
+  {
+   "q": "Oseltamivir va zanamivir virusning qaysi fermentini bloklaydi?",
+   "c": "Neyraminidaza fermentini",
+   "w": [
+    "Endonukleaza fermentini",
+    "Integraza fermentini",
+    "Teskari transkriptaza fermentini"
+   ],
+   "x": "«Oseltamivir va zanamivir neyraminidaza fermentini bloklaydi, natijada yangi virionlar hujayra yuzasidan ajrala olmaydi.»"
+  },
+  {
+   "q": "Neyraminidaza ingibitorlari va baloksavir kasallikning qaysi davrida boshlanganda eng yaxshi natija beradi?",
+   "c": "Dastlabki ikki sutkasida",
+   "w": [
+    "Dastlabki ikki hafta ichida",
+    "Davolash tugatilgandan keyin",
+    "Kasallikning keyingi bosqichida"
+   ],
+   "x": "«Har ikki guruh kasallikning dastlabki ikki sutkasida boshlanganda eng yaxshi natija beradi.»"
+  },
+  {
+   "q": "Ritonavir nirmatrelvir bilan birga qanday vazifani bajaradi?",
+   "c": "Jigarda parchalanishini sekinlashtiradi",
+   "w": [
+    "Virus proteazasini bloklaydi",
+    "Genomda xatolar to'playdi",
+    "Zanjirga qo'shilib sintezni buzadi"
+   ],
+   "x": "«ritonavir esa uning jigarda parchalanishini sekinlashtirib, konsentratsiyasini ushlab turadi»"
+  },
+  {
+   "q": "Interferonlar virusga qaysi yo'l bilan ta'sir qiladi?",
+   "c": "Hujayra retseptorlari orqali",
+   "w": [
+    "Virusga bevosita bog'lanish orqali",
+    "Virus polimerazasini bloklash orqali",
+    "Neyraminidazani bloklash orqali"
+   ],
+   "x": "«Interferonlar virusga bevosita emas, hujayra retseptorlari orqali ta'sir qiladi.»"
+  },
+  {
+   "q": "Chidamli virus variantlari paydo bo'lishini nima tezlashtiradi?",
+   "c": "Yagona dori bilan uzoq davolash",
+   "w": [
+    "Kombinatsiyalangan davolash",
+    "Erta boshlangan davolash",
+    "Qabul tartibiga rioya qilish"
+   ],
+   "x": "«Dozaning yetarli bo'lmasligi, qabul tartibining buzilishi va yagona dori bilan uzoq davolash bu jarayonni tezlashtiradi.»"
+  }
+ ],
+ "015": [
+  {
+   "q": "Bir turning turli shtammlari o'rtasida yuzaga keladigan interferensiya qanday ataladi?",
+   "c": "Gomologik interferensiya",
+   "w": [
+    "Geterologik interferensiya",
+    "Bir tomonlama interferensiya",
+    "O'zaro interferensiya"
+   ],
+   "x": "«Gomologik interferensiya bir turning turli shtammlari yoki yaqin qarindosh viruslar o'rtasida yuzaga keladi.»"
+  },
+  {
+   "q": "Geterologik interferensiyada ko'pincha qaysi umumiy omil asosiy rol o'ynaydi?",
+   "c": "Interferon tizimi",
+   "w": [
+    "Retseptorlar band bo'lishi",
+    "Nuqsonli zarrachalar",
+    "Replikatsiya joylari raqobati"
+   ],
+   "x": "«Ikkinchi holatda ko'pincha interferon singari umumiy himoya omillari asosiy rol o'ynaydi.»"
+  },
+  {
+   "q": "Ortomiksovirus va paramiksoviruslarning neyraminidaza fermenti qayta zararlanishni qanday cheklaydi?",
+   "c": "Sial kislotali retseptorlarni parchalaydi",
+   "w": [
+    "Hujayra RNKsini parchalaydi",
+    "Replikatsiya komplekslarini to'playdi",
+    "Interferon signalini bloklaydi"
+   ],
+   "x": "«Ortomiksovirus va paramiksoviruslarning neyraminidaza fermenti sial kislotali retseptorlarni parchalab, qayta zararlanishni cheklaydi.»"
+  },
+  {
+   "q": "Replikatsiya darajasidagi raqobatda ikkinchi virus qaysi resurslar uchun kurashadi?",
+   "c": "Ribosoma, nukleotid, energiya",
+   "w": [
+    "Retseptor, sial kislota, membrana",
+    "Interferon, kultura, nazorat",
+    "Genom, nuklein kislota, titr"
+   ],
+   "x": "«ribosoma, nukleotid, energiya va replikatsiya joylari uchun raqobatga duch keladi»"
+  },
+  {
+   "q": "Hujayra virus nuklein kislotasini tug'ma retseptorlar orqali tanib, qaysi moddani ishlab chiqaradi?",
+   "c": "Birinchi tip interferon",
+   "w": [
+    "Ikkinchi tip interferon",
+    "Nuqsonli virus zarrachasi",
+    "Sitopatik indikator virus"
+   ],
+   "x": "«Hujayra virus RNKsi yoki DNKsini tug'ma retseptorlar orqali taniydi va birinchi tip interferon ishlab chiqaradi.»"
+  },
+  {
+   "q": "Nuqsonli interferensiyalovchi zarrachalar qanday xususiyatga ega?",
+   "c": "Genomining bir qismi yo'qolgan",
+   "w": [
+    "Mustaqil ko'payadi",
+    "Tabiiy retseptorlarni band qiladi",
+    "Interferon hosil qiladi"
+   ],
+   "x": "«Replikatsiya xatolari tufayli genomining bir qismi yo'qolgan virus zarrachalari paydo bo'ladi.»"
+  },
+  {
+   "q": "Respirator viruslar o'rtasida vaqtinchalik interferensiyaga qaysi misol keltiriladi?",
+   "c": "Rinovirus grippning yoyilishini kechiktiradi",
+   "w": [
+    "Gripp rinovirusning yoyilishini kechiktiradi",
+    "Rinovirus grippning yoyilishini kuchaytiradi",
+    "Gripp rinovirusni to'liq yo'qotadi"
+   ],
+   "x": "«Masalan, rinovirus tarqalishi grippning keng yoyilishini vaqtincha kechiktirishi mumkin.»"
+  },
+  {
+   "q": "Aralash infeksiyasi bor bemorda bir qo'zg'atuvchiga qarshi davolash boshlanganda nima nazorat qilinadi?",
+   "c": "Boshqa virusning faolligi",
+   "w": [
+    "Sitopatik ta'sir kuchi",
+    "Interferon hosil bo'lishi",
+    "Retseptorlar miqdori"
+   ],
+   "x": "«aralash infeksiyasi bor bemorda bir qo'zg'atuvchiga qarshi davolash boshlanganda boshqasining faolligi ham nazorat qilinadi»"
+  },
+  {
+   "q": "Interferensiya reaksiyasida namunada interferensiyalovchi virus bor deb qachon xulosa qilinadi?",
+   "c": "Indikator virus ta'siri namoyon bo'lmasa",
+   "w": [
+    "Indikator virus sitopatik ta'sir bersa",
+    "Kultura eskirib qolsa",
+    "Namuna toksik bo'lsa"
+   ],
+   "x": "«Agar indikator virus ta'siri namoyon bo'lmasa, namunada interferensiyalovchi virus mavjud deb xulosa qilinadi.»"
+  },
+  {
+   "q": "Interferon hissasini aniqlash uchun qaysi hujayralar ishlatiladi?",
+   "c": "Interferon hosil qila olmaydigan hujayralar",
+   "w": [
+    "Interferonga sezgir virus hujayralari",
+    "Qayta zararlangan kultura hujayralari",
+    "Retseptorlari band qilingan hujayralar"
+   ],
+   "x": "«Interferon hissasini aniqlash uchun interferon hosil qila olmaydigan hujayralar yoki signal yo'lini bloklovchi moddalar ishlatiladi.»"
+  },
+  {
+   "q": "Retseptor darajasidagi to'siq qaysi viruslarga ko'proq ta'sir qiladi?",
+   "c": "Bir xil retseptordan foydalanuvchi viruslarga",
+   "w": [
+    "Interferonga sezgir bo'lgan viruslarga",
+    "Nuqsonli zarrachalar hosil qiluvchi viruslarga",
+    "Tasnifi jihatidan uzoq bo'lgan viruslarga"
+   ],
+   "x": "«Retseptor darajasidagi to'siq ko'proq bir xil retseptordan foydalanuvchi viruslarga ta'sir qiladi»"
+  }
+ ]
+}

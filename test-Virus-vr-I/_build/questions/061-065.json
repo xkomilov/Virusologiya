@@ -1,0 +1,562 @@
+{
+ "061": [
+  {
+   "q": "Elektron mikroskopda ajrata olish qanchagacha yetadi?",
+   "c": "0,1–1 nm gacha",
+   "w": [
+    "20–300 nm gacha",
+    "50–100 nm gacha",
+    "200 nm gacha"
+   ],
+   "x": "«ajrata olish 0,1–1 nm gacha yetadi (optik mikroskopda taxminan 200 nm)»"
+  },
+  {
+   "q": "Ultratonkli kesmalar ultramikrotomda qanday qalinlikda kesiladi?",
+   "c": "50–100 nm qalinlikda",
+   "w": [
+    "20–300 nm qalinlikda",
+    "0,1–1 nm qalinlikda",
+    "200 nm qalinlikda"
+   ],
+   "x": "«qatronga ko'miladi va ultramikrotomda 50–100 nm qalinlikda kesiladi»"
+  },
+  {
+   "q": "Salbiy kontrastda virion nima sababdan yorug' ko'rinadi?",
+   "c": "Tuz virus atrofida to'planadi",
+   "w": [
+    "Tuz hujayra ichida to'planadi",
+    "Virion oltin bilan belgilanadi",
+    "Virion qatronga ko'miladi"
+   ],
+   "x": "«Tuz virus atrofida to'planadi va virion yorug' ko'rinadi»"
+  },
+  {
+   "q": "Virusning sirt relyefini uch o'lchamli ko'rsatadigan mikroskop qaysi?",
+   "c": "Skanerlovchi elektron mikroskop",
+   "w": [
+    "Transmission elektron mikroskop",
+    "Krio-elektron mikroskopiya",
+    "Immunoelektron mikroskopiya"
+   ],
+   "x": "«Skanerlovchi elektron mikroskop (SEM) sirt relyefini uch o'lchamli ko'rsatadi»"
+  },
+  {
+   "q": "Muzlatilgan namunalarda virion tuzilmasini atom darajasida qaysi usul o'rganadi?",
+   "c": "Krio-elektron mikroskopiya",
+   "w": [
+    "Skanerlovchi elektron mikroskop",
+    "Transmission elektron mikroskop",
+    "Immunoelektron mikroskopiya"
+   ],
+   "x": "«Krio-elektron mikroskopiya muzlatilgan namunalarda virion tuzilmasini atom darajasida o'rganadi.»"
+  },
+  {
+   "q": "Elektron mikroskopda poksvirus qanday shaklga ega?",
+   "c": "G'ishtsimon shaklida",
+   "w": [
+    "O'q shaklida",
+    "Ipsimon shaklida",
+    "Plevromorf shaklida"
+   ],
+   "x": "«ipsimon (Ebola, Marburg), g'ishtsimon (poksvirus)»"
+  },
+  {
+   "q": "Elektron mikroskopiyaning universalligi nimada?",
+   "c": "Oldindan taxmin kerak emas",
+   "w": [
+    "Viruslarni turi bo'yicha ajratadi",
+    "Virus tirikligini ko'rsatadi",
+    "Sezgirligi PZR dan yuqori"
+   ],
+   "x": "«oldindan taxmin kerak emas, kutilmagan viruslarni ham ko'rsatadi»"
+  },
+  {
+   "q": "Namuna tayyorlashda virusga o'xshab ko'rinishi mumkin bo'lgan artefakt qaysi?",
+   "c": "Oqsil agregatlari",
+   "w": [
+    "Virus zavodlari",
+    "Qo'shilma tanachalari",
+    "Kapsid diametri"
+   ],
+   "x": "«tuz kristallari, hujayra qoldiqlari, ribosomalar, oqsil agregatlari, lipid tomchilari, mikroblar va ularning tuzilmalari virusga o'xshab ko'rinadi»"
+  },
+  {
+   "q": "Qaysi fiksator viruslarni inaktivlaydi?",
+   "c": "Glutar aldegid",
+   "w": [
+    "Uranil atsetat",
+    "Fosfovolfram kislota",
+    "Tutatuvchi shkaf"
+   ],
+   "x": "«Fiksatsiya (glutar aldegid) viruslarni inaktivlaydi»"
+  },
+  {
+   "q": "Immunoelektron mikroskopiyada antitelolar qanday zarrachalar bilan belgilanadi?",
+   "c": "Oltin zarrachalar",
+   "w": [
+    "Uran zarrachalari",
+    "Osmiy zarrachalari",
+    "Qo'rg'oshin zarrachalari"
+   ],
+   "x": "«oltin zarrachalar bilan belgilangan antitelolar bilan belgilanadi»"
+  },
+  {
+   "q": "Koronavirus yig'ilishi qaysi membranalarda o'rganilgan?",
+   "c": "ERGIC membranalarida",
+   "w": [
+    "Yadro membranalarida",
+    "Hujayra membranalarida",
+    "Virus membranalarida"
+   ],
+   "x": "«Koronavirus yig'ilishi ERGIC membranalarida o'rganilgan.»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Intraserebral zararlashda qanday hajm kiritiladi?",
+   "c": "Kichik hajm 0,02–0,03 ml",
+   "w": [
+    "Inokulyum hajmi 0,1–0,5 ml",
+    "Embrion hajmi 9–12 ml",
+    "Hayvon hajmi 2–3 ml"
+   ],
+   "x": "«Kichik hajm (0,02–0,03 ml) steril ignada kiritiladi.»"
+  },
+  {
+   "q": "Zararlash uchun tovuq embrioni qanday yoshda ishlatiladi?",
+   "c": "9–12 kunlik",
+   "w": [
+    "2–3 kunlik",
+    "33–37 kunlik",
+    "50 kunlik"
+   ],
+   "x": "«Tovuq embrioni (9–12 kunlik) gripp, parotit, Nyukasl kasalligi va boshqa viruslar uchun ishlatiladi.»"
+  },
+  {
+   "q": "Xlamidiya va rikketsiya tovuq embrionining qaysi joyida ko'paytiriladi?",
+   "c": "Sariq xalta",
+   "w": [
+    "Allantois bo'shlig'i",
+    "Amnion bo'shlig'i",
+    "Xorioallantois qobig'i"
+   ],
+   "x": "«sariq xalta (xlamidiya, rikketsiya)»"
+  },
+  {
+   "q": "«3R» tamoyilidagi takomillashtirish nimani anglatadi?",
+   "c": "Azobni kamaytirish",
+   "w": [
+    "Minimal hayvon soni",
+    "Hujayra kulturasi bilan almashtirish",
+    "Etik qo'mita ruxsati"
+   ],
+   "x": "«almashtirish (iloji bo'lsa, hujayra kulturasi), kamaytirish (minimal hayvon soni), takomillashtirish (azobni kamaytirish)»"
+  },
+  {
+   "q": "Intranazal usul qaysi viruslar uchun ishlatiladi?",
+   "c": "Nafas viruslari",
+   "w": [
+    "Neyrotrop viruslar",
+    "Teri viruslari",
+    "Koksaki viruslari"
+   ],
+   "x": "«Intranazal usul nafas viruslari (gripp, RSV, SARS-CoV-2, paramikso) uchun ishlatiladi.»"
+  },
+  {
+   "q": "Neyrotrop viruslar uchun inokulyum qayerga kiritiladi?",
+   "c": "Miya ichiga",
+   "w": [
+    "Burun teshigiga",
+    "Dum venasiga",
+    "Qorin bo'shlig'iga"
+   ],
+   "x": "«Neyrotrop viruslar (quturish, arboviruslar, kana ensefaliti, gerpes, yapon ensefaliti) uchun miya ichiga inokulyum kiritiladi»"
+  },
+  {
+   "q": "Odam retseptorlari (ACE2) bilan tadqiqotni qaysi hayvonlar kengaytiradi?",
+   "c": "Transgen sichqonlar",
+   "w": [
+    "Emizikli sichqonlar",
+    "Katta yoshli sichqonlar",
+    "Dengiz cho'chqalari"
+   ],
+   "x": "«Transgen sichqonlar odam retseptorlari bilan (ACE2) tadqiqotlarni kengaytiradi.»"
+  },
+  {
+   "q": "LD50 ko'rsatkichi nimani bildiradi?",
+   "c": "50 foiz o'limga olib keluvchi doza",
+   "w": [
+    "50 foiz zararlovchi doza",
+    "Hujayra kulturasidagi TCID50 dozasi",
+    "50 foiz virus titri"
+   ],
+   "x": "«LD50 (50 foiz o'limga olib keluvchi doza)»"
+  },
+  {
+   "q": "Hayvon jasadlari va chiqindisi qanday yo'q qilinadi?",
+   "c": "Avtoklavlanadi yoki yoqiladi",
+   "w": [
+    "Faqat dezinfeksiya qilinadi",
+    "Qafaslarda saqlanadi",
+    "Atrof-muhitga chiqariladi"
+   ],
+   "x": "«Hayvon jasadlari, to'shama va chiqindi avtoklavlanadi yoki yoqiladi, shaxsiy himoya vositalari bilan.»"
+  },
+  {
+   "q": "SPF hayvonlari qanday bo'ladi?",
+   "c": "Patogenlardan tozalangan",
+   "w": [
+    "Yengil narkoz qilingan",
+    "Virus bilan zararlangan",
+    "Nazorat guruhisiz"
+   ],
+   "x": "«sog'lom, bir xil yoshdagi va og'irlikdagi, patogenlardan tozalangan (SPF) bo'ladi»"
+  },
+  {
+   "q": "Hayvonlarda virus titri qaysi usul bilan hisoblanadi?",
+   "c": "Rid-Myunx usuli",
+   "w": [
+    "Blyashka usuli",
+    "TCID50 usuli",
+    "Gemagglyutinatsiya usuli"
+   ],
+   "x": "«Virus suyultmalari guruh hayvonlarga kiritilib, natija Rid-Myunx usuli bilan hisoblanadi.»"
+  }
+ ],
+ "063": [
+  {
+   "q": "DNK-zond nishon nuklein kislotani qanday jarayon orqali topadi?",
+   "c": "Gibridizatsiya orqali",
+   "w": [
+    "Transkripsiya orqali",
+    "Denaturatsiya orqali",
+    "Klonlash orqali"
+   ],
+   "x": "«komplementar nuklein kislotani gibridizatsiya orqali topish»"
+  },
+  {
+   "q": "Zondning radioaktiv bo'lmagan belgisi qaysi?",
+   "c": "Ishqoriy fosfataza",
+   "w": [
+    "Fosfor-32 izotopi",
+    "Etidiy bromid",
+    "Reporter bo'yoq"
+   ],
+   "x": "«ferment, ya'ni ishqoriy fosfataza, qatorda keng qo'llanadi»"
+  },
+  {
+   "q": "Sauzern blotda DNK qaysi ferment yordamida kesiladi?",
+   "c": "Restriktaza yordamida",
+   "w": [
+    "Polimeraza yordamida",
+    "Fosfataza yordamida",
+    "Zond yordamida"
+   ],
+   "x": "«Sauzern blot DNK ni restriktaza bilan kesib, elektroforez bilan ajratib, membranaga ko'chirib, zond bilan aniqlaydi.»"
+  },
+  {
+   "q": "Floresent zond ishlatiladigan in situ gibridizatsiya nima deyiladi?",
+   "c": "FISH usuli",
+   "w": [
+    "Dot-blot usuli",
+    "Sauzern usuli",
+    "Nozern usuli"
+   ],
+   "x": "«Floresent zond bo'lsa FISH deyiladi.»"
+  },
+  {
+   "q": "Real vaqtli PZR da zond signali qachon paydo bo'ladi?",
+   "c": "Polimeraza zondni parchalaganda",
+   "w": [
+    "Zond nishonga bog'lanmaganda",
+    "Nishon denaturatsiya bo'lganda",
+    "Membranaga o'rnatilganda"
+   ],
+   "x": "«Polimeraza zondni parchalaganda signal paydo bo'ladi.»"
+  },
+  {
+   "q": "Dot-blot usulida namuna membranaga qanday tomiziladi?",
+   "c": "Nuqta shaklida",
+   "w": [
+    "Koloniya shaklida",
+    "Zond shaklida",
+    "Membrana shaklida"
+   ],
+   "x": "«Dot-blot usulida namuna membranaga nuqta shaklida tomiziladi va zond bilan aniqlanadi.»"
+  },
+  {
+   "q": "Koloniya gibridizatsiyasi nimani topadi?",
+   "c": "Klonlar orasidan kerakli genni",
+   "w": [
+    "Virus nuklein kislotasini hujayrada",
+    "Zond belgisini membranada",
+    "Virus DNK integratsiyasini"
+   ],
+   "x": "«Koloniya gibridizatsiyasi bakteriya yoki fag koloniyalarida kerakli genni klonlar orasidan topadi.»"
+  },
+  {
+   "q": "Mikroarraylar bir plastinada nimani aniqlaydi?",
+   "c": "Ko'p viruslarni bir vaqtda",
+   "w": [
+    "Bitta virusni kuchaytirib",
+    "Genom tuzilishini elektroforezda",
+    "Hujayra ichidagi joylashuvni"
+   ],
+   "x": "«Mikroarraylar ming-minglab zondni bir plastinada joylashtirib, ko'p viruslarni bir vaqtda aniqlaydi.»"
+  },
+  {
+   "q": "DNK-zondlarning asosiy afzalligi qaysi?",
+   "c": "Yuqori o'ziga xoslik",
+   "w": [
+    "Yuqori sezgirlik",
+    "Radioaktiv xavfsizlik",
+    "Hujayra kulturasi talabi"
+   ],
+   "x": "«Afzalliklari: yuqori o'ziga xoslik, kultura talab qilmaslik, hujayra ichida aniqlash»"
+  },
+  {
+   "q": "Qat'iy sharoitda qaysi zond bog'lanadi?",
+   "c": "To'liq komplementar zond",
+   "w": [
+    "Qisman komplementar zond",
+    "Radioaktiv belgilangan zond",
+    "Guruhga xos zond"
+   ],
+   "x": "«qat'iy sharoitda faqat to'liq komplementar zond bog'lanadi»"
+  },
+  {
+   "q": "Guruhga xos zond uchun qaysi joylar ishlatiladi?",
+   "c": "Saqlangan joylar",
+   "w": [
+    "O'zgaruvchan joylar",
+    "Belgilangan joylar",
+    "Gibridlangan joylar"
+   ],
+   "x": "«Saqlangan joylar guruhga xos zond uchun ishlatiladi, o'zgaruvchan joylar turga xos zond uchun.»"
+  }
+ ],
+ "064": [
+  {
+   "q": "Immunobloting oqsillarni gel elektroforezida qaysi xususiyat bo'yicha ajratadi?",
+   "c": "Molekulyar og'irligi bo'yicha",
+   "w": [
+    "Antigen o'ziga xosligi bo'yicha",
+    "Gel kontsentratsiyasi bo'yicha",
+    "Chiziqlar intensivligi bo'yicha"
+   ],
+   "x": "«oqsillarni gel elektroforezida molekulyar og'irligi bo'yicha ajratish»"
+  },
+  {
+   "q": "Immunobloting jarayonida oqsillar qaysi membranaga ko'chiriladi?",
+   "c": "Nitrotsellyuloza membrana",
+   "w": [
+    "Poliakrilamid gel tasmasi",
+    "Tijorat test to'plami",
+    "Ponso bo'yog'i tasmasi"
+   ],
+   "x": "«gel dan membranaga (nitrotsellyuloza yoki PVDF) ko'chirish (blotting)»"
+  },
+  {
+   "q": "Ko'chirish samaradorligini tekshirishda qaysi bo'yoq ishlatiladi?",
+   "c": "Ponso bo'yog'i",
+   "w": [
+    "Albumin yoki sut oqsili",
+    "Floresent belgilar",
+    "Rentgen plyonkasi"
+   ],
+   "x": "«Ko'chirish samaradorligi Ponso bo'yog'i bilan tekshirilishi mumkin.»"
+  },
+  {
+   "q": "Membrana blokirovka qilinishi nima uchun kerak?",
+   "c": "Nospesifik bog'lanishning oldini olish",
+   "w": [
+    "Ko'chirish samaradorligini tekshirish",
+    "Antigenni denaturatsiya qilish",
+    "Oqsil o'lchamini aniqlash"
+   ],
+   "x": "«Membrana bog'lanmagan joylari nospesifik bog'lanishning oldini olish uchun blokirovka qilinadi»"
+  },
+  {
+   "q": "Ikkilamchi antitelo qanday belgilangan anti-immunoglobulin hisoblanadi?",
+   "c": "Ferment bilan belgilangan",
+   "w": [
+    "Antigen bilan belgilangan",
+    "Marker bilan belgilangan",
+    "Plyonka bilan belgilangan"
+   ],
+   "x": "«ikkilamchi antitelo (ferment bilan belgilangan anti-immunoglobulin) qo'shiladi»"
+  },
+  {
+   "q": "Qaysi aniqlash substrati xromogenga qaraganda sezgirroq?",
+   "c": "Xemilyuminessent substrat",
+   "w": [
+    "Xromogen substrat",
+    "Floresent belgi substrati",
+    "Tijorat tasma substrati"
+   ],
+   "x": "«Xromogen usul oddiy, xemilyuminessent sezgirroq.»"
+  },
+  {
+   "q": "OIV immunoblotida musbat natija uchun qaysi chiziqlar kombinatsiyasi yetarli?",
+   "c": "Ikkita env chizig'i",
+   "w": [
+    "Bir gp va p17",
+    "p31 va p51 chiziqlari",
+    "p66 va p17 chiziqlari"
+   ],
+   "x": "«kamida ikkita env chizig'i: gp160, gp120, gp41 yoki bir gp va p24»"
+  },
+  {
+   "q": "Immunoblotda noaniq natija bo'lsa nima qilinadi?",
+   "c": "Takroriy tekshiruv va RNK PZR",
+   "w": [
+    "Musbat natija beriladi",
+    "Manfiy natija beriladi",
+    "Takroriy tekshiruv o'tkazilmaydi"
+   ],
+   "x": "«bunday holatda takroriy tekshiruv va OIV RNK PZR kerak.»"
+  },
+  {
+   "q": "Gepatit C uchun avval qaysi usul tasdiqlovchi bo'lgan?",
+   "c": "Rekombinant immunoblot (RIBA)",
+   "w": [
+    "Virus RNK PZR tekshiruvi",
+    "Xemilyuminessent testlar usuli",
+    "Tezkor test tasmalari"
+   ],
+   "x": "«Gepatit C uchun rekombinant immunoblot (RIBA) avval tasdiqlovchi usul sifatida ishlatilgan.»"
+  },
+  {
+   "q": "Noaniq natijada necha vaqtdan keyin qayta tekshiriladi?",
+   "c": "2–4 haftadan keyin",
+   "w": [
+    "30–60 daqiqadan keyin",
+    "2–4 haftadan oldin",
+    "2–4 daqiqadan keyin"
+   ],
+   "x": "«Noaniq natija bo'lsa, 2–4 haftadan keyin qayta tekshiriladi yoki RNK testi o'tkaziladi.»"
+  },
+  {
+   "q": "Blokirovka vaqti qancha davom etadi?",
+   "c": "30–60 daqiqa",
+   "w": [
+    "2–4 daqiqa",
+    "2–4 kun",
+    "30–60 kun"
+   ],
+   "x": "«Blokirovka vaqti odatda 30–60 daqiqa.»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Baltimor tasnifida reoviruslar va rotaviruslar qaysi guruhga kiradi?",
+   "c": "III – ikki zanjirli RNK",
+   "w": [
+    "IV – musbat qutbli RNK",
+    "V – manfiy qutbli RNK",
+    "VI – retroviruslar"
+   ],
+   "x": "«III – ikki zanjirli RNK (reoviruslar, rotaviruslar), IV – musbat qutbli bir zanjirli RNK»"
+  },
+  {
+   "q": "Manfiy qutbli viruslar virion bilan nimani olib keladi?",
+   "c": "RNK-bog'liq RNK polimerazani",
+   "w": [
+    "Teskari transkriptazani",
+    "Proteazani",
+    "Integrazani"
+   ],
+   "x": "«Manfiy qutbli viruslar genomi mRNK ga komplementar, shuning uchun virion RNK-bog'liq RNK polimerazani olib keladi.»"
+  },
+  {
+   "q": "Musbat qutbli viruslarda genom qanday vazifani bajaradi?",
+   "c": "mRNK vazifasini",
+   "w": [
+    "Provirus vazifasini",
+    "Kapsid vazifasini",
+    "Polimeraza vazifasini"
+   ],
+   "x": "«genom mRNK vazifasini bajaradi va hujayra ribosomalari bilan translyatsiya qilinadi»"
+  },
+  {
+   "q": "Gripp virusi genomi nechta segmentdan iborat?",
+   "c": "8 segment",
+   "w": [
+    "11 segment",
+    "32 segment",
+    "7 segment"
+   ],
+   "x": "«Gripp (segmentlangan, 8 segment), qizamiq, parotit, RSV, quturish, Ebola va Marburg»"
+  },
+  {
+   "q": "Reoviridae oilasi viruslari qanday kapsidga ega?",
+   "c": "Ikki qavatli kapsidga",
+   "w": [
+    "Bir qavatli kapsidga",
+    "Qobiqli spiral kapsidga",
+    "Segmentlangan kapsidga"
+   ],
+   "x": "«segmentlangan genomga (rotavirusda 11 segment) va ikki qavatli kapsidga ega»"
+  },
+  {
+   "q": "Qaysi viruslar retroviruslarga kiradi?",
+   "c": "OIV va HTLV-1",
+   "w": [
+    "Rotavirus va reovirus",
+    "Gripp va qizamiq",
+    "Ebola va Marburg"
+   ],
+   "x": "«uni hujayra genomiga qo'shadi (provirus). Ularga OIV, HTLV-1 kiradi»"
+  },
+  {
+   "q": "Koronaviruslarda mutatsiya tezligini nima kamaytiradi?",
+   "c": "Korreksiyalovchi ekzonukleaza",
+   "w": [
+    "Teskari transkriptaza",
+    "Neyraminidaza ingibitori",
+    "Interferon javobi"
+   ],
+   "x": "«Koronaviruslarda korreksiyalovchi ekzonukleaza mutatsiya tezligini kamaytiradi.»"
+  },
+  {
+   "q": "RNK viruslari populyatsiyasi qanday shaklda mavjud?",
+   "c": "Kvazituri sifatida",
+   "w": [
+    "Provirus sifatida",
+    "Segment sifatida",
+    "Reassortant sifatida"
+   ],
+   "x": "«RNK viruslari kvazituri, ya'ni yaqin variantlar to'plami sifatida mavjud»"
+  },
+  {
+   "q": "RNK viruslarini aniqlashning asosiy usuli qaysi?",
+   "c": "Real vaqtli RT-PZR",
+   "w": [
+    "Virus ajratish",
+    "Elektron mikroskopiya",
+    "Antigen testlari"
+   ],
+   "x": "«RNK viruslarini aniqlashning asosiy usuli RT-PZR (real vaqtli).»"
+  },
+  {
+   "q": "Oseltamivir qaysi guruh dorilariga kiradi?",
+   "c": "Neyraminidaza ingibitorlariga",
+   "w": [
+    "Polimeraza ingibitorlariga",
+    "Proteaza ingibitorlariga",
+    "Integraza ingibitorlariga"
+   ],
+   "x": "«neyraminidaza ingibitorlari (oseltamivir)»"
+  },
+  {
+   "q": "Qaysi viruslar dezinfektantlarga chidamli?",
+   "c": "Qobiqsiz viruslar",
+   "w": [
+    "Qobiqli viruslar",
+    "Manfiy qutbli viruslar",
+    "Segmentlangan viruslar"
+   ],
+   "x": "«Qobiqli viruslar dezinfektantlarga sezgir, qobiqsiz (pikorna, kalici, rotavirus) chidamli.»"
+  }
+ ]
+}

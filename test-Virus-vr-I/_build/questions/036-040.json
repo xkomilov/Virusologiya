@@ -1,0 +1,562 @@
+{
+ "036": [
+  {
+   "q": "Antroponoz infeksiyalarda qo'zg'atuvchining manbai va rezervuari kim?",
+   "c": "odamning o'zi",
+   "w": [
+    "kasal hayvonlar",
+    "hayvon rezervuari",
+    "tashqi muhit"
+   ],
+   "x": "«qo'zg'atuvchining manbai va rezervuari odamning o'zi»"
+  },
+  {
+   "q": "Chin chechak qaysi xususiyati sababli yo'q qilindi?",
+   "c": "antroponoz bo'lgani",
+   "w": [
+    "zoonoz bo'lgani",
+    "belgisiz tashuvchilik",
+    "vaksina qamrovi pastligi"
+   ],
+   "x": "«Chin chechak antroponoz bo'lgani uchun yo'q qilindi»"
+  },
+  {
+   "q": "Qizamiq nazoratida emlash qamrovi necha foizdan oshishi kerak?",
+   "c": "95 foizdan oshishi",
+   "w": [
+    "85 foizdan oshishi",
+    "90 foizdan oshishi",
+    "75 foizdan oshishi"
+   ],
+   "x": "«emlash qamrovi 95 foizdan oshishi kerak»"
+  },
+  {
+   "q": "Poliomielit va gepatit A qaysi yuqish mexanizmiga kiradi?",
+   "c": "fekal-oral yo'l",
+   "w": [
+    "aerogen yo'l",
+    "kontakt-maishiy yo'l",
+    "vertikal yo'l"
+   ],
+   "x": "«fekal-oral (poliomielit, gepatit A, rotavirus)»"
+  },
+  {
+   "q": "Parenteral yo'l bilan yuqadigan infeksiyalarda qaysi nazorat choralari qo'llanadi?",
+   "c": "xavfsiz injeksiya",
+   "w": [
+    "emlash va ajratish",
+    "gigiyena va suv sifati",
+    "ventilyatsiya va niqob"
+   ],
+   "x": "«parenteralda xavfsiz injeksiya va qon nazorati»"
+  },
+  {
+   "q": "Fekal-oral viruslar tashqi muhitda uzoq saqlanishining sababi nima?",
+   "c": "qobiqsiz bo'lgani",
+   "w": [
+    "qizdirishga sezgirligi",
+    "sezgir odamlar soni",
+    "mavsumiylik"
+   ],
+   "x": "«Qobiqsiz bo'lgani uchun viruslar tashqi muhitda uzoq saqlanadi»"
+  },
+  {
+   "q": "Qaysi infeksiyalardan keyin immunitet umrbod saqlanadi?",
+   "c": "qizamiq va suvchechak",
+   "w": [
+    "gripp va rinovirus",
+    "gerpes va gepatit B",
+    "poliomielit va qizilcha"
+   ],
+   "x": "«qizamiq, suvchechak va parotitdan keyin umrbod»"
+  },
+  {
+   "q": "Poliomielit laborator tashxisida qaysi usul ishlatiladi?",
+   "c": "axlatdan virusni ajratish",
+   "w": [
+    "IgM antitelolarni aniqlash",
+    "serologik va molekulyar markerlar",
+    "polimeraza zanjir reaksiyasi"
+   ],
+   "x": "«poliomielitda axlatdan virusni ajratish»"
+  },
+  {
+   "q": "Chiqindi suvlarni tekshirish nimani ko'rsatadi?",
+   "c": "virus aylanishini",
+   "w": [
+    "emlash qamrovini",
+    "kasallar sonini",
+    "qo'l gigiyenasini"
+   ],
+   "x": "«Chiqindi suvlarni tekshirish virus aylanishini ko'rsatadi»"
+  },
+  {
+   "q": "Surunkali infeksiyalarda virus qaysi holatda qayta faollashadi?",
+   "c": "immun pasayganda",
+   "w": [
+    "immunitet davomiyligi qisqa",
+    "virus yuqumliligi yuqori",
+    "sezgir odamlar ko'p"
+   ],
+   "x": "«virus immun tizim nazorati ostida saqlanadi va immun pasayganda qayta faollashadi»"
+  },
+  {
+   "q": "Antroponozlarni yo'q qilishga qaysi to'siq xalaqit beradi?",
+   "c": "belgisiz tashuvchilik",
+   "w": [
+    "samarali vaksina bo'lishi",
+    "belgilar aniq bo'lishi",
+    "tashxis oson bo'lishi"
+   ],
+   "x": "«To'siqlar: belgisiz tashuvchilik, vaksina qamrovining pastligi»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Adenovirus kapsidi nechta kapsomerdan iborat?",
+   "c": "252 ta kapsomer",
+   "w": [
+    "240 ta kapsomer",
+    "12 ta kapsomer",
+    "90 ta kapsomer"
+   ],
+   "x": "«Kapsid 252 kapsomerdan iborat»"
+  },
+  {
+   "q": "Adenovirus kapsidida uchlarni qaysi tarkibiy qism hosil qiladi?",
+   "c": "pentonlar",
+   "w": [
+    "geksonlar",
+    "tolalar",
+    "qirralar"
+   ],
+   "x": "«12 ta pentonlar uchlarni hosil qiladi»"
+  },
+  {
+   "q": "Odam adenoviruslari nechta turga bo'linadi?",
+   "c": "yetti turga",
+   "w": [
+    "ikki turga",
+    "A dan C gacha",
+    "ellik turga"
+   ],
+   "x": "«A dan G gacha yetti turga bo'linadi»"
+  },
+  {
+   "q": "Adenovirus replikatsiyasi hujayraning qayerida kechadi?",
+   "c": "yadroda",
+   "w": [
+    "endosomada",
+    "kapsidda",
+    "pentonda"
+   ],
+   "x": "«Replikatsiya va yig'ilish yadroda kechadi»"
+  },
+  {
+   "q": "Adenoviruslar hujayra kulturasida qanday shaklda ko'payadi?",
+   "c": "uzumsimon to'plamlari shaklida",
+   "w": [
+    "geksonlar shaklida",
+    "ikosaedral zarrachalar shaklida",
+    "chiziqli tola shaklida"
+   ],
+   "x": "«hujayralarning uzumsimon to'plamlari shaklida ko'payadi»"
+  },
+  {
+   "q": "Latent adenovirus infeksiyasi qayerda saqlanishi mumkin?",
+   "c": "bodomcha bezi va limfa to'qimasida",
+   "w": [
+    "ko'z va siydik yo'llarida",
+    "nafas yo'llari epiteliysida",
+    "qon va siydikda"
+   ],
+   "x": "«Latent infeksiya bodomcha bezi va limfa to'qimasida saqlanishi mumkin»"
+  },
+  {
+   "q": "Immun tanqisligida og'ir adenovirus infeksiyasida qaysi dori qo'llanadi?",
+   "c": "sidofovir yoki brinsidofovir",
+   "w": [
+    "antibiotiklar va sovuq kompress",
+    "simptomatik davolash",
+    "antiviral ko'z tomchilari"
+   ],
+   "x": "«Immun tanqisligida og'ir infeksiyalarda sidofovir yoki brinsidofovir qo'llanadi»"
+  },
+  {
+   "q": "Harbiy xizmatchilarda tirik og'iz vaksinasi adenovirusning qaysi turlariga qarshi qo'llanadi?",
+   "c": "4 va 7 turlarga",
+   "w": [
+    "3 va 7 turlarga",
+    "4 va 14 turlarga",
+    "7 va 14 turlarga"
+   ],
+   "x": "«harbiy xizmatchilarda 4 va 7 turlarga qarshi tirik og'iz vaksinasi qo'llanadi»"
+  },
+  {
+   "q": "Adenovirus DNKsini aniqlashda eng sezgir usul qaysi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "immunofluoressensiya",
+    "elektron mikroskopiya",
+    "gemagglyutinatsiyani to'xtatish"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi virus DNKsini aniqlaydi va eng sezgir usul»"
+  },
+  {
+   "q": "Elektron mikroskopiyada adenovirusning nimasi topiladi?",
+   "c": "ikosaedral zarrachalar",
+   "w": [
+    "antitelo titri o'sishi",
+    "virus yuklamasi",
+    "aniq tur va serotip"
+   ],
+   "x": "«Elektron mikroskopiyada ikosaedral qobiqsiz zarrachalar topiladi»"
+  },
+  {
+   "q": "Adenovirus vektorlari samarasini nima pasaytiradi?",
+   "c": "oldindan mavjud antitelolar",
+   "w": [
+    "replikatsiyaga layoqatli virus",
+    "kapsid va tola oqsillari",
+    "katta DNK bo'lak sig'dirish"
+   ],
+   "x": "«oldindan mavjud antitelolar samarani pasaytiradi»"
+  }
+ ],
+ "038": [
+  {
+   "q": "Lentiviruslar qanday infeksiya chaqiradi?",
+   "c": "sekin rivojlanuvchi infeksiya",
+   "w": [
+    "o'tkir serokonversiya infeksiyasi",
+    "klinik latent infeksiya",
+    "simptomatik bosqich infeksiyasi"
+   ],
+   "x": "«Lentiviruslar sekin rivojlanuvchi infeksiya chaqiradi»"
+  },
+  {
+   "q": "OIV-1 qaysi hayvon virusidan kelib chiqqan?",
+   "c": "shimpanze virusi",
+   "w": [
+    "qorakuya maymun virusi",
+    "mushuk lentivirusi",
+    "echki lentivirusi"
+   ],
+   "x": "«OIV-1 shimpanze (SIVcpz), OIV-2 qorakuya maymun (SIVsmm) virusidan kelib chiqqan»"
+  },
+  {
+   "q": "M guruhi pandemiyaning qancha qismini keltirib chiqaradi?",
+   "c": "90 foizdan ortiq",
+   "w": [
+    "50 foizdan ortiq",
+    "taxminan 40 foiz",
+    "25 foizdan ortiq"
+   ],
+   "x": "«M guruhi pandemiyaning 90 foizdan ortiq qismini keltirib chiqaradi»"
+  },
+  {
+   "q": "OIV-1 da nechta guruh bor?",
+   "c": "to'rt guruh",
+   "w": [
+    "ikki guruh",
+    "uch guruh",
+    "bir guruh"
+   ],
+   "x": "«OIV-1 ning to'rt guruhi bor»"
+  },
+  {
+   "q": "Subtip B qaysi hududlarda eng ko'p uchraydi?",
+   "c": "Shimoliy Amerika va Yevropada",
+   "w": [
+    "Janubiy Afrika va Hindistonda",
+    "Sharqiy Afrikada",
+    "G'arbiy Afrikada"
+   ],
+   "x": "«Subtip B Shimoliy Amerika va Yevropada»"
+  },
+  {
+   "q": "CRF aniqlanishi uchun kamida nechta bog'liq bo'lmagan holat kerak?",
+   "c": "kamida uch holat",
+   "w": [
+    "kamida ikki holat",
+    "kamida bir holat",
+    "kamida to'rt holat"
+   ],
+   "x": "«CRF kamida uch bog'liq bo'lmagan holatda aniqlanishi kerak»"
+  },
+  {
+   "q": "CRF01_AE qaysi hududda eng keng tarqalgan?",
+   "c": "Janubi-Sharqiy Osiyo",
+   "w": [
+    "Janubiy Afrika, Hindiston",
+    "G'arbiy Afrika",
+    "Markaziy Afrika"
+   ],
+   "x": "«CRF01_AE (Janubi-Sharqiy Osiyo)»"
+  },
+  {
+   "q": "R5-tropik OIV qaysi ko-retseptordan foydalanadi?",
+   "c": "CCR5 ko-retseptori",
+   "w": [
+    "CXCR4 ko-retseptori",
+    "CD4 retseptori",
+    "V3 sohasi"
+   ],
+   "x": "«R5-tropik (CCR5 ishlatadi, infeksiyaning dastlabki bosqichida ustun)»"
+  },
+  {
+   "q": "OITS bosqichida CD4 limfotsitlar soni qancha bo'ladi?",
+   "c": "200 hujayra/mkl dan past",
+   "w": [
+    "500 hujayra/mkl dan yuqori",
+    "200-499 hujayra/mkl",
+    "500 hujayra/mkl dan past"
+   ],
+   "x": "«CD4 limfotsitlar soni 200 hujayra/mkl dan past»"
+  },
+  {
+   "q": "O'tkir bosqichda mononukleozga o'xshash kasallik qancha davom etadi?",
+   "c": "2–4 hafta davom etadi",
+   "w": [
+    "2–4 oy davom etadi",
+    "1–2 hafta davom etadi",
+    "yillar davom etadi"
+   ],
+   "x": "«mononukleozga o'xshash kasallik 2–4 hafta davom etadi»"
+  },
+  {
+   "q": "Tropizm testi qaysi guruh dorilarini tayinlashdan oldin o'tkaziladi?",
+   "c": "CCR5 antagonistlari",
+   "w": [
+    "proteaza ingibitorlari",
+    "integraza ingibitorlari",
+    "teskari transkriptaza ingibitorlari"
+   ],
+   "x": "«Tropizm testi CCR5 antagonistlari (maravirok) tayinlashdan oldin o'tkaziladi»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Tirik vaksinalarda virus qanday usul bilan susaytiriladi?",
+   "c": "ketma-ket passaj",
+   "w": [
+    "formalin",
+    "beta-propiolakton",
+    "adjuvant"
+   ],
+   "x": "«Susaytirish hujayra kulturasida ketma-ket passaj (past haroratda, begona hujayrada) yoki genetik usul bilan amalga oshiriladi»"
+  },
+  {
+   "q": "Inaktivlangan vaksinalarda ko'payish qobiliyati qaysi vositalar bilan yo'qotiladi?",
+   "c": "formalin yoki beta-propiolakton",
+   "w": [
+    "ketma-ket passaj yoki past harorat",
+    "alyuminiy tuzlari yoki adjuvant",
+    "genetik usul yoki passaj"
+   ],
+   "x": "«kimyoviy (formalin, beta-propiolakton) yoki fizik usulda ko'payish qobiliyati yo'qotilgan»"
+  },
+  {
+   "q": "Qaysi vaksina vaksina kelib chiqishli poliomielit xavfini yo'qotadi?",
+   "c": "inaktivlangan poliomielit vaksinasi",
+   "w": [
+    "tirik poliomielit vaksinasi",
+    "subbirlik poliomielit vaksinasi",
+    "aylanuvchi poliomielit vaksinasi"
+   ],
+   "x": "«Inaktivlangan poliomielit vaksinasi vaksina kelib chiqishli poliomielit xavfini yo'qotadi»"
+  },
+  {
+   "q": "Inaktivlangan vaksina asosan qanday immun javob chaqiradi?",
+   "c": "gumoral javobni",
+   "w": [
+    "hujayraviy javobni",
+    "shilliq qavat javobini",
+    "CD8 javobini"
+   ],
+   "x": "«Inaktivlangan vaksina asosan gumoral javobni, CD8 javobini kamroq chaqiradi»"
+  },
+  {
+   "q": "Cutter hodisasi qaysi vaksinalar bilan bog'liq?",
+   "c": "inaktivlash to'liq bo'lmagan vaksinalar",
+   "w": [
+    "tirik susaytirilgan vaksinalar",
+    "adjuvantli vaksinalar",
+    "sovuq zanjir buzilgan vaksinalar"
+   ],
+   "x": "«inaktivlash to'liq bo'lmagan vaksinalar (Cutter hodisasi, 1955) kasallik chaqirgan»"
+  },
+  {
+   "q": "Ikki tirik vaksina bir kunda berilmasa, ular orasida qanday oraliq saqlanadi?",
+   "c": "kamida 4 hafta",
+   "w": [
+    "kamida 2 hafta",
+    "kamida 8 hafta",
+    "kamida bir hafta"
+   ],
+   "x": "«yoki kamida 4 hafta oraliq saqlanadi»"
+  },
+  {
+   "q": "Qaysi tirik vaksina atrofdagilarga tarqalib jamoaviy himoya berishi mumkin?",
+   "c": "og'iz poliomielit vaksinasi",
+   "w": [
+    "Salk poliomielit vaksinasi",
+    "gepatit A vaksinasi",
+    "inaktivlangan gripp vaksinasi"
+   ],
+   "x": "«jamoaviy himoya (og'iz poliomielit vaksinasi)»"
+  },
+  {
+   "q": "Tirik vaksinalarning asosiy kamchiligi qaysi?",
+   "c": "virulentlikni qayta tiklash xavfi",
+   "w": [
+    "bir necha doza talab qilinishi",
+    "adjuvant kerak bo'lishi",
+    "hujayraviy javob kuchsizligi"
+   ],
+   "x": "«virulentlikni qayta tiklash xavfi»"
+  },
+  {
+   "q": "Inaktivlangan vaksinalarda adjuvant sifatida nima ishlatiladi?",
+   "c": "alyuminiy tuzlari",
+   "w": [
+    "formalin",
+    "beta-propiolakton",
+    "immunoglobulin"
+   ],
+   "x": "«adjuvant (alyuminiy tuzlari) kerak»"
+  },
+  {
+   "q": "Qizamiq, parotit va qizilcha tirik vaksinalari qancha doza bilan yuqori samaradorlikka erishadi?",
+   "c": "bir doza",
+   "w": [
+    "ikki doza",
+    "bir necha doza",
+    "kam doza"
+   ],
+   "x": "«qizamiq, parotit va qizilcha vaksinalari bir doza bilan yuqori samaradorlikka erishadi»"
+  },
+  {
+   "q": "O'zgaruvchan viruslar uchun qanday vaksinalar tanlanadi?",
+   "c": "yangilanuvchi vaksinalar",
+   "w": [
+    "tirik vaksinalar",
+    "konyugat vaksinalar",
+    "DNK vaksinalar"
+   ],
+   "x": "«o'zgaruvchan viruslar (gripp) uchun yangilanuvchi vaksinalar»"
+  }
+ ],
+ "040": [
+  {
+   "q": "RSV genomi nechta oqsil hosil qiladi?",
+   "c": "11 ta oqsil",
+   "w": [
+    "10 ta oqsil",
+    "15 ta oqsil",
+    "2 ta oqsil"
+   ],
+   "x": "«Genom 10 gen kodlab, 11 oqsil hosil qiladi»"
+  },
+  {
+   "q": "RSV yuzasida qaysi oqsillar joylashgan?",
+   "c": "F va G oqsillari",
+   "w": [
+    "N va P oqsillari",
+    "M va L oqsillari",
+    "NS1 va NS2 oqsillari"
+   ],
+   "x": "«F (fuziya) va G (bog'lanish) oqsillari yuzada joylashgan»"
+  },
+  {
+   "q": "RSVda neytrallovchi antitelolar uchun asosiy nishon qaysi oqsil?",
+   "c": "F oqsili",
+   "w": [
+    "G oqsili",
+    "N oqsili",
+    "L oqsili"
+   ],
+   "x": "«F oqsili saqlangan va neytrallovchi antitelolar uchun asosiy nishon»"
+  },
+  {
+   "q": "RSV inkubatsiya davri qancha davom etadi?",
+   "c": "4–6 kun",
+   "w": [
+    "1–3 kun",
+    "3–8 kun",
+    "1–2 hafta"
+   ],
+   "x": "«Ko'z va burun shilliq qavatiga tegish yuqishni osonlashtiradi. Inkubatsiya 4–6 kun»"
+  },
+  {
+   "q": "RSV tashxisi uchun eng yaxshi namuna qaysi?",
+   "c": "burun-halqum aspirati",
+   "w": [
+    "balg'am",
+    "bronxoalveolyar yuvindi",
+    "juft zardob"
+   ],
+   "x": "«Eng yaxshi namuna burun-halqum aspirati yoki surtmasi»"
+  },
+  {
+   "q": "Tezkor antigen testlari RSV antigenini qancha vaqtda aniqlaydi?",
+   "c": "15–30 daqiqada",
+   "w": [
+    "bir necha soatda",
+    "1–3 kunda",
+    "3–8 kunda"
+   ],
+   "x": "«RSV antigenini 15–30 daqiqada aniqlaydi»"
+  },
+  {
+   "q": "RSV tashxisida eng sezgir va o'ziga xos usul qaysi?",
+   "c": "real vaqtli RT-PZR",
+   "w": [
+    "tezkor antigen testi",
+    "virusni ajratish",
+    "serologiya"
+   ],
+   "x": "«Real vaqtli RT-PZR eng sezgir va o'ziga xos usul»"
+  },
+  {
+   "q": "RSV hujayra kulturasida sitopatik ta'sir qancha vaqtda ko'rinadi?",
+   "c": "3–7 kunda",
+   "w": [
+    "15–30 daqiqada",
+    "1–2 haftada",
+    "4–6 kunda"
+   ],
+   "x": "«sitopatik ta'sir (sinsitiy) 3–7 kunda ko'rinadi»"
+  },
+  {
+   "q": "RSV infeksiyasini davolash qanday xarakterga ega?",
+   "c": "qo'llab-quvvatlovchi davo",
+   "w": [
+    "maxsus antiviral davo",
+    "antibiotik bilan davo",
+    "kortikosteroidlar bilan davo"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi»"
+  },
+  {
+   "q": "Nirsevimab RSV ga qarshi qanday dozada beriladi?",
+   "c": "bir mavsumga bitta doza",
+   "w": [
+    "oylik inyeksiya",
+    "ikki mavsumga bitta doza",
+    "bir mavsumga ikki doza"
+   ],
+   "x": "«nirsevimab (bir mavsumga bitta doza)»"
+  },
+  {
+   "q": "RSV ga qarshi vaksinalar qaysi yoshdagilar uchun qo'llanadi?",
+   "c": "60 yosh va undan kattalar",
+   "w": [
+    "65 yosh va undan kattalar",
+    "ikki yoshgacha bolalar",
+    "chala tug'ilgan bolalar"
+   ],
+   "x": "«RSV ga qarshi vaksinalar 60 yosh va undan kattalar uchun»"
+  }
+ ]
+}

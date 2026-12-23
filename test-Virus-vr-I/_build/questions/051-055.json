@@ -1,0 +1,562 @@
+{
+ "051": [
+  {
+   "q": "Zoonoz infeksiyalarda odam ko'pincha qanday xo'jayin hisoblanadi?",
+   "c": "Tasodifiy xo'jayin",
+   "w": [
+    "Asosiy xo'jayin",
+    "Doimiy rezervuar",
+    "Tashuvchi xo'jayin"
+   ],
+   "x": "«Hayvon manba va rezervuar bo'ladi, odam ko'pincha tasodifiy xo'jayin, ya'ni boshi berk zanjir.»"
+  },
+  {
+   "q": "Xantavirus va Lassa viruslarining asosiy rezervuari qaysi hayvonlar?",
+   "c": "Kemiruvchilar",
+   "w": [
+    "Ko'rshapalaklar",
+    "Primatlar",
+    "Chorva hayvonlari"
+   ],
+   "x": "«kemiruvchilar (xantavirus, Lassa), ko'rshapalaklar (quturish, Ebola, Marburg, Nipah, koronaviruslar)»"
+  },
+  {
+   "q": "Cho'chqa odam va hayvon viruslari uchun qanday xo'jayin bo'ladi?",
+   "c": "Oraliq xo'jayin",
+   "w": [
+    "Asosiy rezervuar",
+    "Belgisiz tashuvchi",
+    "Kasb xavfi guruhi"
+   ],
+   "x": "«Uy hayvonlari, masalan cho'chqa, odam va hayvon viruslari uchun oraliq xo'jayin bo'ladi.»"
+  },
+  {
+   "q": "Quturish kasal hayvonning nimasi orqali tishlash vaqtida yuqadi?",
+   "c": "Kasal hayvon so'lagi",
+   "w": [
+    "Kasal hayvon aerozoli",
+    "Kasal hayvon miyasi",
+    "Kasal hayvon chiqindisi"
+   ],
+   "x": "«kasal hayvon so'lagi bilan tishlash orqali yuqadi, o'lim deyarli doimiy.»"
+  },
+  {
+   "q": "Quturishga qarshi eng samarali nazorat chorasi qaysi?",
+   "c": "Hayvonlarni emlash",
+   "w": [
+    "Tashuvchilar sonini kamaytirish",
+    "Bemorni ajratish",
+    "Repellentlar va yopiq kiyim"
+   ],
+   "x": "«Hayvonlarni emlash eng samarali nazorat chorasi.»"
+  },
+  {
+   "q": "Xantavirus odamga qaysi yo'l bilan yuqadi?",
+   "c": "Kemiruvchi chiqindisi aerozoli",
+   "w": [
+    "Zararlangan oziq-ovqat va suv",
+    "Artropod chaqishi orqali",
+    "Hayvon tishlashi orqali"
+   ],
+   "x": "«kemiruvchi chiqindisi aerozoli (xantavirus)»"
+  },
+  {
+   "q": "Arbovirus infeksiyalari qaysi tashuvchilar orqali tarqaladi?",
+   "c": "Chivin va kana",
+   "w": [
+    "Kemiruvchi va primat",
+    "Chorva va kemiruvchi",
+    "Ko'rshapalak va primat"
+   ],
+   "x": "«chivin va kana orqali tarqaladi»"
+  },
+  {
+   "q": "Maymun chechagi tashxisi qaysi usul bilan qo'yiladi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Virusni ajratish",
+    "Serologiya va sekvenirlash",
+    "Genom sekvenirlash"
+   ],
+   "x": "«Tashxis polimeraza zanjir reaksiyasi bilan.»"
+  },
+  {
+   "q": "Sigir chechagi va psevdochechak sut sog'uvchilarda qanday kasallik chaqiradi?",
+   "c": "Mahalliy toshma",
+   "w": [
+    "Og'ir gemorragik isitma",
+    "Limfa tugunlari kattalashishi",
+    "Havo-tomchi infeksiyasi"
+   ],
+   "x": "«sut sog'uvchilar va chorvadorlarda mahalliy toshma chaqiradi.»"
+  },
+  {
+   "q": "Virus moslashishi, masalan retseptorga bog'lanish mutatsiyalari, nimani belgilaydi?",
+   "c": "Turlararo o'tish qobiliyatini",
+   "w": [
+    "Kasb xavfi darajasini",
+    "Laborator tashxis usulini",
+    "Yuqish yo'lini"
+   ],
+   "x": "«Virus moslashishi, masalan retseptorga bog'lanishni yaxshilovchi mutatsiyalar, turlararo o'tish qobiliyatini belgilaydi.»"
+  },
+  {
+   "q": "Bitta salomatlik yondashuvi qaysi uchta sohaning salomatligini birga ko'radi?",
+   "c": "Odam, hayvon va atrof-muhit",
+   "w": [
+    "Odam, hayvon va iqlim",
+    "Hayvon, laboratoriya va ekologiya",
+    "Veterinariya, tibbiyot va savdo"
+   ],
+   "x": "«Bitta salomatlik yondashuvi odam, hayvon va atrof-muhit salomatligini birga ko'radi.»"
+  }
+ ],
+ "052": [
+  {
+   "q": "SARS-CoV-2 virioni diametri qancha?",
+   "c": "taxminan 80–120 nm",
+   "w": [
+    "taxminan 30–80 nm",
+    "taxminan 16–120 nm",
+    "taxminan 30–120 nm"
+   ],
+   "x": "«SARS-CoV-2 virioni sharsimon yoki ellipssimon, diametri taxminan 80–120 nm.»"
+  },
+  {
+   "q": "SARS-CoV-2 genomi necha nukleotidli?",
+   "c": "taxminan 30 ming",
+   "w": [
+    "taxminan 16 ming",
+    "taxminan 80 ming",
+    "taxminan 120 ming"
+   ],
+   "x": "«Genom taxminan 30 ming nukleotidli, 5' uchida qalpoqcha, 3' uchida poli-A ketma-ketligi bor musbat bir zanjirli RNK.»"
+  },
+  {
+   "q": "SARS-CoV-2 genomi qanday RNK hisoblanadi?",
+   "c": "Musbat qutbli bir zanjirli",
+   "w": [
+    "Manfiy qutbli bir zanjirli",
+    "Musbat qutbli ikki zanjirli",
+    "Manfiy qutbli ikki zanjirli"
+   ],
+   "x": "«Virus musbat qutbli bir zanjirli RNK saqlaydi»"
+  },
+  {
+   "q": "Virus qobig'ining shaklini qaysi oqsil belgilaydi?",
+   "c": "Membrana oqsili (M)",
+   "w": [
+    "Nukleokapsid oqsili (N)",
+    "Qobiq oqsili (E)",
+    "Spayk oqsili (S)"
+   ],
+   "x": "«M oqsili qobiq shaklini belgilaydi, E oqsili yig'ilishda ishtirok etadi, N oqsili RNK ni o'raydi.»"
+  },
+  {
+   "q": "Spayk oqsilining qaysi qismi retseptor bog'lanish domenini saqlaydi?",
+   "c": "S1 subbirligi",
+   "w": [
+    "S2 subbirligi",
+    "Membrana domeni",
+    "Nukleokapsid domeni"
+   ],
+   "x": "«Spayk oqsili uchta zanjirdan iborat trimer bo'lib, S1 va S2 subbirliklarga bo'linadi. S1 retseptor bog'lanish domeni, ya'ni RBD ni saqlaydi»"
+  },
+  {
+   "q": "Spayk oqsilining S2 subbirligi qanday vazifani bajaradi?",
+   "c": "Membranalarni birlashtirish",
+   "w": [
+    "Retseptorga birikish",
+    "RNK ni o'rash",
+    "Interferonni bostirish"
+   ],
+   "x": "«S2 membranalarni birlashtirish vazifasini bajaradi.»"
+  },
+  {
+   "q": "Spayk oqsili hujayra yuzasidagi qaysi retseptorga bog'lanadi?",
+   "c": "ACE2 retseptori",
+   "w": [
+    "TMPRSS2 proteazasi",
+    "Interferon retseptori",
+    "Membrana retseptori"
+   ],
+   "x": "«Spayk oqsili RBD domeni hujayra yuzasidagi angiotenzinga aylantiruvchi ferment 2, ya'ni ACE2, retseptoriga bog'lanadi.»"
+  },
+  {
+   "q": "Koronaviruslarda mutatsiya xatolarini qaysi oqsil kamaytiradi?",
+   "c": "nsp14 oqsili",
+   "w": [
+    "nsp12 oqsili",
+    "ORF8 oqsili",
+    "PLpro proteazasi"
+   ],
+   "x": "«koronaviruslar nsp14 oqsilidagi tuzatish faolligi tufayli xatolarni kamaytiradi»"
+  },
+  {
+   "q": "Nirmatrelvir qaysi virus fermentini to'sadi?",
+   "c": "3CLpro (Mpro)",
+   "w": [
+    "Polimeraza (nsp12)",
+    "Helikaza",
+    "Ekzonukleaza"
+   ],
+   "x": "«remdesivir va molnupiravir polimerazani, nirmatrelvir 3CLpro ni to'sadi.»"
+  },
+  {
+   "q": "Yordamchi oqsillar qanday jarayonni modulyatsiya qiladi?",
+   "c": "Interferon va immun javobni",
+   "w": [
+    "Qobiq shakllanishini",
+    "RNK replikatsiyasini",
+    "Retseptorga bog'lanishni"
+   ],
+   "x": "«Ular virus ko'payishi uchun muhim emas, lekin interferon va immun javobni modulyatsiya qiladi.»"
+  },
+  {
+   "q": "Serologiyada emlanganlar va kasallanganlarni qaysi oqsilga antitelo ajratadi?",
+   "c": "Nukleokapsid oqsiliga",
+   "w": [
+    "Spayk oqsiliga",
+    "Membrana oqsiliga",
+    "Qobiq oqsiliga"
+   ],
+   "x": "«nukleokapsidga antitelo hosil qilmaydi, bu serologiyada emlanganlar va kasallanganlarni ajratishga imkon beradi.»"
+  }
+ ],
+ "053": [
+  {
+   "q": "O'tkir infeksiyada HBsAg qancha muddatda yo'qoladi?",
+   "c": "4–6 oyda",
+   "w": [
+    "1–6 oyda",
+    "4–10 oyda",
+    "1–10 oyda"
+   ],
+   "x": "«o'tkir infeksiyada 4–6 oyda yo'qoladi.»"
+  },
+  {
+   "q": "HBsAg qancha muddatdan ortiq saqlansa, infeksiya surunkali hisoblanadi?",
+   "c": "6 oydan ortiq",
+   "w": [
+    "4 oydan ortiq",
+    "10 haftadan ortiq",
+    "1 oydan ortiq"
+   ],
+   "x": "«6 oydan ortiq saqlansa, surunkali infeksiya hisoblanadi.»"
+  },
+  {
+   "q": "Anti-HBs bo'yicha himoya darajasi qancha?",
+   "c": "10 mIU/ml dan yuqori",
+   "w": [
+    "6 mIU/ml dan yuqori",
+    "4 mIU/ml dan yuqori",
+    "1 mIU/ml dan yuqori"
+   ],
+   "x": "«Himoya darajasi odatda 10 mIU/ml dan yuqori.»"
+  },
+  {
+   "q": "Anti-HBc qaysi antigenga qarshi antitelo hisoblanadi?",
+   "c": "Core antigenga",
+   "w": [
+    "Yuza antigenga",
+    "HBe antigenga",
+    "Neytrallovchi antigenga"
+   ],
+   "x": "«Anti-HBc (core antigenga qarshi) antitelolar infeksiyaning muhim markeri»"
+  },
+  {
+   "q": "O'tkir infeksiyani qaysi marker ko'rsatadi?",
+   "c": "IgM anti-HBc",
+   "w": [
+    "IgG anti-HBc",
+    "HBV DNK",
+    "Anti-HBs"
+   ],
+   "x": "«IgM anti-HBc o'tkir infeksiyani ko'rsatadi»"
+  },
+  {
+   "q": "Qaysi marker virusning faol ko'payishi va yuqori yuqumliligini bildiradi?",
+   "c": "HBeAg",
+   "w": [
+    "HBsAg",
+    "Anti-HBe",
+    "Anti-HBc"
+   ],
+   "x": "«HBeAg virusning faol ko'payishi va yuqori yuqumlilik markeri.»"
+  },
+  {
+   "q": "HBV DNK qaysi usul bilan o'lchanadi?",
+   "c": "Real vaqtli PZR",
+   "w": [
+    "Immunoferment tahlil",
+    "Neytralizatsiya",
+    "Xemilyuminessent tahlil"
+   ],
+   "x": "«HBV DNK (virus yuklamasi) real vaqtli PZR bilan o'lchanadi.»"
+  },
+  {
+   "q": "HBsAg va anti-HBc IgM musbat bo'lsa, qaysi holat bor?",
+   "c": "O'tkir infeksiya",
+   "w": [
+    "Surunkali infeksiya",
+    "O'tgan infeksiya",
+    "Yashirin infeksiya"
+   ],
+   "x": "«HBsAg+, anti-HBc IgM+: o'tkir infeksiya.»"
+  },
+  {
+   "q": "Yashirin gepatit B qanday ta'riflanadi?",
+   "c": "HBsAg manfiy, HBV DNK musbat",
+   "w": [
+    "HBsAg musbat, HBV DNK manfiy",
+    "HBsAg va anti-HBs musbat",
+    "Faqat anti-HBs musbat"
+   ],
+   "x": "«Yashirin infeksiya: HBsAg manfiy, lekin jigar yoki qonda HBV DNK aniqlanadi»"
+  },
+  {
+   "q": "Qanday foizli natriy gipoxlorit bilan sirtlar dezinfeksiya qilinadi?",
+   "c": "0,5 foizli",
+   "w": [
+    "4 foizli",
+    "6 foizli",
+    "10 foizli"
+   ],
+   "x": "«Sirtlarni 0,5 foizli natriy gipoxlorit bilan dezinfeksiya qilish HBV ni inaktivlaydi.»"
+  },
+  {
+   "q": "Emlashdan keyin anti-HBs titri qancha bo'lsa, qo'shimcha doza beriladi?",
+   "c": "10 mIU/ml dan past",
+   "w": [
+    "6 mIU/ml dan past",
+    "4 mIU/ml dan past",
+    "1 mIU/ml dan past"
+   ],
+   "x": "«Titr 10 mIU/ml dan past bo'lsa, qo'shimcha doza beriladi.»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Viroidlar necha nukleotid uzunlikda bo'ladi?",
+   "c": "246–401 nukleotid",
+   "w": [
+    "401–1700 nukleotid",
+    "246–390 nukleotid",
+    "1700 nukleotid"
+   ],
+   "x": "«Viroidlar kichik, 246–401 nukleotid uzunlikdagi bir zanjirli halqasimon RNK molekulalari.»"
+  },
+  {
+   "q": "Virusoidlar qaysi tuzilmaga o'raladi?",
+   "c": "Yordamchi virus kapsidiga",
+   "w": [
+    "O'z kapsidiga",
+    "Xloroplast qobig'iga",
+    "Gepatit B yuza antigeniga"
+   ],
+   "x": "«ular mustaqil ko'paya olmaydi, yordamchi virus kerak, va o'z kapsidiga ega emas, balki yordamchi viruslarning kapsidiga o'raladi»"
+  },
+  {
+   "q": "Pospiviroidae oilasi viroidlari hujayraning qayerida ko'payadi?",
+   "c": "Yadroda",
+   "w": [
+    "Xloroplastda",
+    "Urug' to'qimasida",
+    "Kapsid ichida"
+   ],
+   "x": "«Pospiviroidae (yadroda ko'payadi) va Avsunviroidae (xloroplastda ko'payadi, o'zini kesuvchi ribozim xossasiga ega)»"
+  },
+  {
+   "q": "Viroidlar ko'payishida qaysi fermentdan foydalanadi?",
+   "c": "RNK polimeraza II",
+   "w": [
+    "Hujayra RNK polimeraza",
+    "RNK polimeraza I",
+    "Replikaza fermenti"
+   ],
+   "x": "«Viroidlar o'simlik hujayrasi fermentlari, birinchi navbatda RNK polimeraza II dan foydalanib, aylanma mexanizm bilan ko'payadi.»"
+  },
+  {
+   "q": "Viroidlar qaysi yo'llar bilan tarqaladi?",
+   "c": "Urug', jarohat va changlanish orqali",
+   "w": [
+    "Yordamchi virus kapsidi orqali",
+    "Nukleaza va qizdirish orqali",
+    "Urug' va kapsid orqali"
+   ],
+   "x": "«Viroidlar urug', mexanik jarohat va changlanish orqali tarqaladi.»"
+  },
+  {
+   "q": "Viroid kasalliklarining profilaktikasi nimadan iborat?",
+   "c": "Sog'lom urug'dan foydalanish",
+   "w": [
+    "Peginterferon qo'llash",
+    "Nukleozid analoglarini qo'llash",
+    "Elektron mikroskopiya"
+   ],
+   "x": "«profilaktika sog'lom urug'dan foydalanish va zararlangan o'simliklarni yo'q qilishdir»"
+  },
+  {
+   "q": "Adenoassotsiatsiyalangan virus nima sababdan gen terapiyasi vektori bo'ladi?",
+   "c": "Kasallik chaqirmaydi",
+   "w": [
+    "Mustaqil ko'payadi",
+    "Kapsidga ega emas",
+    "Yordamchi virusni bostirmaydi"
+   ],
+   "x": "«Adenoassotsiatsiyalangan virus kasallik chaqirmaydi, shuning uchun gen terapiyasi vektori sifatida keng qo'llanadi.»"
+  },
+  {
+   "q": "Gepatit D virusi genomi qanday tuzilgan?",
+   "c": "Halqasimon bir zanjirli RNK",
+   "w": [
+    "Chiziqli bir zanjirli RNK",
+    "Halqasimon bir zanjirli DNK",
+    "Chiziqli ikki zanjirli RNK"
+   ],
+   "x": "«Uning genomi taxminan 1700 nukleotidli halqasimon bir zanjirli RNK, bitta oqsil, delta antigenini kodlaydi.»"
+  },
+  {
+   "q": "Gepatit D virusi qobiq sifatida qaysi virusning yuza antigenini ishlatadi?",
+   "c": "Gepatit B virusi",
+   "w": [
+    "Adenovirus",
+    "Parvovirus",
+    "Sobemovirus avlodi"
+   ],
+   "x": "«U gepatit B virusi yuza antigenini qobiq sifatida ishlatadi va faqat gepatit B ishtirokida ko'payadi.»"
+  },
+  {
+   "q": "Bulevirtid qanday dori hisoblanadi?",
+   "c": "Kirish ingibitori",
+   "w": [
+    "Nukleozid analogi",
+    "Polimeraza ingibitori",
+    "Peginterferon"
+   ],
+   "x": "«yangi dori bulevirtid, ya'ni kirish ingibitori, qo'llanadi»"
+  },
+  {
+   "q": "Viroidlardan farqli, prionlar nimadan iborat?",
+   "c": "Nuklein kislotasiz yuqumli oqsil",
+   "w": [
+    "Halqasimon bir zanjirli RNK",
+    "Kapsidli satellit virus",
+    "Yordamchi virus RNKsi"
+   ],
+   "x": "«Viroidlar va virusoidlar nuklein kislotadan iborat, prionlar esa nuklein kislotasiz yuqumli oqsildir.»"
+  }
+ ],
+ "055": [
+  {
+   "q": "Prion nomi qaysi so'zlardan olingan?",
+   "c": "Yuqumli oqsil zarracha",
+   "w": [
+    "Yuqumli virus zarracha",
+    "Sekin yuqumli infeksiya",
+    "Nuklein kislota zarrasi"
+   ],
+   "x": "«Nomi proteinaceous infectious particle, ya'ni yuqumli oqsil zarracha so'zlaridan olingan.»"
+  },
+  {
+   "q": "Gaydushek qaysi kasallikning yuqumli ekanligini isbotladi?",
+   "c": "Kuru kasalligi",
+   "w": [
+    "Skrapi kasalligi",
+    "Kreytsfeldt-Yakob kasalligi",
+    "Qoramol ensefalopatiyasi"
+   ],
+   "x": "«Gaydushek kuru kasalligini yuqumli ekanligini isbotladi.»"
+  },
+  {
+   "q": "Normal PrPC oqsili asosan qanday tuzilishga ega?",
+   "c": "Alfa-spiral",
+   "w": [
+    "Beta-qatlam",
+    "Amiloid agregat",
+    "Proteazaga chidamli tuzilma"
+   ],
+   "x": "«Oqsil asosan alfa-spiral tuzilishiga ega.»"
+  },
+  {
+   "q": "PrPSc shakli PrPC dan nimasi bilan farqlanadi?",
+   "c": "Uchlamchi tuzilishi o'zgargan",
+   "w": [
+    "Aminokislotalar ketma-ketligi o'zgargan",
+    "Alfa-spiral tuzilishi ko'proq",
+    "Membranada joylashgan"
+   ],
+   "x": "«Patologik shakl PrPSc bir xil aminokislotalar ketma-ketligiga ega, lekin uchlamchi tuzilishi o'zgargan»"
+  },
+  {
+   "q": "Yuqumli shaklda prion konversiyasini nima boshlaydi?",
+   "c": "Tashqi PrPSc bilan zararlanish",
+   "w": [
+    "PRNP geni mutatsiyalari",
+    "Spontan konversiya sodir bo'lishi",
+    "PrPC beqarorligi"
+   ],
+   "x": "«yuqumli shaklda tashqi PrPSc zararlanish boshlaydi»"
+  },
+  {
+   "q": "Prionga qarshi immun javob nima sababdan yo'q?",
+   "c": "PrPSc xo'jayin oqsilining shakli",
+   "w": [
+    "PrPSc bakteriya filtridan o'tadi",
+    "Prion nuklein kislotaga ega",
+    "PrPSc proteazalarga chidamli"
+   ],
+   "x": "«immun javob prionga qarshi yo'q, chunki PrPSc oqsili xo'jayin oqsilining shakli.»"
+  },
+  {
+   "q": "Prionlarni zararsizlantirish uchun avtoklavlash qanday haroratda o'tkaziladi?",
+   "c": "134 °C da kamida bir soat",
+   "w": [
+    "90 °C da kamida bir soat",
+    "100 °C da kamida bir soat",
+    "129 °C da kamida bir soat"
+   ],
+   "x": "«Zararsizlantirish uchun 134 °C da kamida bir soat avtoklavlash»"
+  },
+  {
+   "q": "Odamda eng ko'p uchraydigan prion kasalligi qaysi?",
+   "c": "Sporadik Kreytsfeldt-Yakob kasalligi",
+   "w": [
+    "Kuru",
+    "Fatal oilaviy uyqusizlik",
+    "Gerstmann-Streussler-Sheinker sindromi"
+   ],
+   "x": "«Eng ko'p uchraydigani sporadik Kreytsfeldt-Yakob kasalligi, millionga taxminan bir holat.»"
+  },
+  {
+   "q": "Prion kasalliklarida miya to'qimasida qanday o'zgarish hosil bo'ladi?",
+   "c": "Neyronlarda vakuolalar",
+   "w": [
+    "Yallig'lanish belgilari",
+    "Miyachada vakuolalar yo'q",
+    "Neyronlar ko'payishi"
+   ],
+   "x": "«Prion kasalliklarida miya to'qimasida neyronlarda vakuolalar hosil bo'ladi»"
+  },
+  {
+   "q": "RT-QuIC usuli nimani kuchaytirib aniqlaydi?",
+   "c": "Prion oqsili agregatsiyasini",
+   "w": [
+    "Virus nuklein kislotasini",
+    "14-3-3 oqsilini",
+    "Miya to'qimasi agregatsiyasini"
+   ],
+   "x": "«RT-QuIC prion oqsili agregatsiyasini kuchaytirib aniqlaydi va yuqori sezgirlik hamda o'ziga xoslikka ega.»"
+  },
+  {
+   "q": "Qoramol ensefalopatiyasi odamda qaysi kasallikni chaqirgan?",
+   "c": "Variant Kreytsfeldt-Yakob kasalligi",
+   "w": [
+    "Irsiy Kreytsfeldt-Yakob kasalligi",
+    "Yatrogen Kreytsfeldt-Yakob kasalligi",
+    "Surunkali ozish kasalligi"
+   ],
+   "x": "«Qoramol ensefalopatiyasi hayvon qoldiqlari bilan oziqlantirish tufayli tarqalgan va odamda variant Kreytsfeldt-Yakob kasalligini chaqirgan.»"
+  }
+ ]
+}

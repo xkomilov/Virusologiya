@@ -1,0 +1,562 @@
+{
+ "106": [
+  {
+   "q": "Transkripsiya jarayonida DNK dagi genetik ma'lumot nimaga ko'chiriladi?",
+   "c": "RNK molekulasiga",
+   "w": [
+    "oqsil molekulasiga",
+    "DNK molekulasiga",
+    "provirus genomiga"
+   ],
+   "x": "«Transkripsiya DNK dagi genetik ma'lumotning RNK molekulasiga ko'chirilishi jarayoni.»"
+  },
+  {
+   "q": "Eukariotlarda RNK polimeraza II qaysi RNK larni sintezlaydi?",
+   "c": "mRNK va ko'p kichik RNK",
+   "w": [
+    "tRNK va 5S rRNK",
+    "rRNK va boshqa RNK lar",
+    "tRNK va boshqa RNK lar"
+   ],
+   "x": "«RNK polimeraza I (rRNK), II (mRNK va ko'p kichik RNK) va III (tRNK, 5S rRNK)»"
+  },
+  {
+   "q": "RNK polimeraza DNK polimerazadan qaysi jihati bilan farq qiladi?",
+   "c": "praymerga muhtoj emas",
+   "w": [
+    "praymerga muhtoj",
+    "matritsaga muhtoj emas",
+    "nukleotidlarni 3' dan 5' ga qo'shadi"
+   ],
+   "x": "«RNK polimeraza DNK polimerazadan farqli, praymerga muhtoj emas va tuzatish funksiyasi kuchsiz (xatolar chastotasi yuqoriroq).»"
+  },
+  {
+   "q": "Prokariotlar promotorida qaysi bloklar bo'ladi?",
+   "c": "-10 va -35 bloklar",
+   "w": [
+    "TATA qutisi va enhancer",
+    "TFIID va TFIIB omillari",
+    "kuchaytiruvchi va bostiruvchi bloklar"
+   ],
+   "x": "«Prokariotlarda -10 (Pribnov) va -35 bloklar, eukariotlarda TATA qutisi va boshqa elementlar.»"
+  },
+  {
+   "q": "Cho'zilish bosqichida RNK zanjiri har soniyada qancha nukleotidga uzayadi?",
+   "c": "har soniyada 20–80 nukleotid",
+   "w": [
+    "har soniyada 30–60 nukleotid",
+    "har soniyada 10–40 nukleotid",
+    "har soniyada 80–100 nukleotid"
+   ],
+   "x": "«Cho'zilish bosqichida polimeraza DNK bo'ylab harakatlanib, RNK zanjirini uzaytiradi (har soniyada 20–80 nukleotid).»"
+  },
+  {
+   "q": "Eukariotlarda transkripsiya tugashi qaysi signal bilan bog'liq?",
+   "c": "poliadenillanish signali",
+   "w": [
+    "rho-bog'liq shpilka",
+    "rho-mustaqil shpilka",
+    "7-metilguanozin signali"
+   ],
+   "x": "«prokariotlarda rho-bog'liq yoki rho-mustaqil shpilka, eukariotlarda poliadenillanish signali»"
+  },
+  {
+   "q": "Rifampitsin ta'sir qiladigan nishon qaysi?",
+   "c": "bakterial RNK polimeraza",
+   "w": [
+    "virus RNK polimeraza",
+    "teskari transkriptaza",
+    "eukariot polimeraza II"
+   ],
+   "x": "«Bu farqlar antibiotiklar nishoni (rifampitsin bakterial RNK polimerazani ingibitorlaydi) va viruslar uchun ahamiyatli.»"
+  },
+  {
+   "q": "Eukariotlarda pre-mRNK ning 3' uchiga nima qo'shiladi?",
+   "c": "poli(A) dumi",
+   "w": [
+    "kep (7-metilguanozin)",
+    "sigma omili",
+    "TATA qutisi"
+   ],
+   "x": "«Eukariotlarda birlamchi transkript (pre-mRNK) 5' uchida kep (7-metilguanozin) oladi, 3' uchida poli(A) dumi qo'shiladi»"
+  },
+  {
+   "q": "Qaysi DNK viruslari o'z RNK polimerazasini olib keladi?",
+   "c": "poksviruslar",
+   "w": [
+    "gerpes viruslari",
+    "adeno viruslari",
+    "polioma viruslari"
+   ],
+   "x": "«poksviruslar o'z RNK polimerazasini olib keladi.»"
+  },
+  {
+   "q": "OIV da teskari transkripsiya natijasida virus RNK si qanday DNK hosil qiladi?",
+   "c": "ikki zanjirli DNK",
+   "w": [
+    "matritsa DNK",
+    "komplementar DNK",
+    "bir zanjirli DNK"
+   ],
+   "x": "«OIV da virus RNK si ikki zanjirli DNK ga aylanadi va hujayra genomiga qo'shiladi (provirus).»"
+  },
+  {
+   "q": "RT-PZR da teskari transkriptaza RNK dan qanday molekula hosil qiladi?",
+   "c": "cDNK molekulasi",
+   "w": [
+    "mRNK molekulasi",
+    "tRNK molekulasi",
+    "provirus molekulasi"
+   ],
+   "x": "«RT-PZR da RNK avval teskari transkriptaza bilan cDNK ga aylantiriladi, so'ng PZR bilan kuchaytiriladi.»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Hozirgi grippga qarshi vaksinalar B viruslarining qaysi liniyasini saqlaydi?",
+   "c": "Viktoriya liniyasini",
+   "w": [
+    "Yamagata liniyasini",
+    "A(H1N1) liniyasini",
+    "A(H3N2) liniyasini"
+   ],
+   "x": "«B viruslarining ikki liniyasidan (Viktoriya va Yamagata) hozirgi vaksinalar bittasini, ya'ni Viktoriya, saqlaydi»"
+  },
+  {
+   "q": "Inaktivlangan vaksina uchun virus qanday moddalar bilan o'ldiriladi?",
+   "c": "formalin yoki beta-propiolakton",
+   "w": [
+    "detergent yoki MF59",
+    "tovuq embrioni yoki MDCK",
+    "gemagglyutinin yoki neyraminidaza"
+   ],
+   "x": "«Inaktivlangan vaksinalar tovuq embrionida o'stirilgan virusni formalin yoki beta-propiolakton bilan o'ldirib tayyorlanadi.»"
+  },
+  {
+   "q": "Split vaksinada virion qobig'i qanday parchalangan?",
+   "c": "detergent bilan parchalangan",
+   "w": [
+    "formalin bilan parchalangan",
+    "MF59 bilan parchalangan",
+    "beta-propiolakton bilan parchalangan"
+   ],
+   "x": "«Ular butun virionli, split (virion qobig'i detergent bilan parchalangan) va subbirlik (tozalangan gemagglyutinin va neyraminidaza) turlarida.»"
+  },
+  {
+   "q": "Keksalar uchun yuqori dozali vaksinada gemagglyutinin necha barobar ko'p?",
+   "c": "4 barobar",
+   "w": [
+    "2 barobar",
+    "6 barobar",
+    "8 barobar"
+   ],
+   "x": "«ularga yuqori dozali (4 barobar gemagglyutinin) yoki adyuvantli (MF59) vaksinalar beriladi.»"
+  },
+  {
+   "q": "Keksalarga beriladigan adyuvantli vaksinada qaysi adyuvant ishlatiladi?",
+   "c": "MF59",
+   "w": [
+    "MDCK",
+    "formalin",
+    "detergent"
+   ],
+   "x": "«ularga yuqori dozali (4 barobar gemagglyutinin) yoki adyuvantli (MF59) vaksinalar beriladi.»"
+  },
+  {
+   "q": "Tirik susaytirilgan vaksina virusi qayerda ko'payadi?",
+   "c": "burun-halqumda",
+   "w": [
+    "pastki nafas yo'llarida",
+    "mushak ichida",
+    "tovuq embrionida"
+   ],
+   "x": "«u burun-halqumda ko'payadi, lekin pastki nafas yo'llarida emas.»"
+  },
+  {
+   "q": "Rekombinant vaksinada gemagglyutinin oqsili qaysi hujayralarda sintezlanadi?",
+   "c": "hasharot hujayralarida",
+   "w": [
+    "sutemizuvchilar hujayralarida",
+    "tovuq embrionida",
+    "hujayra kulturasida"
+   ],
+   "x": "«Rekombinant vaksina gemagglyutinin oqsilini hasharot hujayralarida baculovirus tizimi bilan sintezlab olinadi.»"
+  },
+  {
+   "q": "Hujayra kulturasida o'stirilgan vaksinada nima kam uchraydi?",
+   "c": "tuxum moslashishi mutatsiyalari",
+   "w": [
+    "nojo'ya ta'sirlar miqdori",
+    "gemagglyutinin miqdori",
+    "vaksina samaradorligi"
+   ],
+   "x": "«Tovuq embrioniga kerak emas, tuxum moslashishi mutatsiyalari kam, ishlab chiqarish embrion tanqisligiga bog'liq emas.»"
+  },
+  {
+   "q": "Grippga qarshi vaksina samaradorligi qancha foiz atrofida o'zgaradi?",
+   "c": "40–60 foiz atrofida",
+   "w": [
+    "70–80 foiz atrofida",
+    "10–20 foiz atrofida",
+    "90–95 foiz atrofida"
+   ],
+   "x": "«Vaksina samaradorligi yilga, yoshga va vaksina shtammining dala virusiga mosligiga bog'liq: 40–60 foiz atrofida o'zgarib turadi.»"
+  },
+  {
+   "q": "Grippga qarshi vaksina qaysi sharoitda saqlanadi?",
+   "c": "2–8 °C sovuq zanjirda",
+   "w": [
+    "–20 °C sovuq zanjirda",
+    "0–2 °C sovuq zanjirda",
+    "15–25 °C sovuq zanjirda"
+   ],
+   "x": "«Saqlash 2–8 °C sovuq zanjirda. Muzlatilgan vaksina yaroqsiz.»"
+  },
+  {
+   "q": "Gemagglyutinatsiyani to'xtatish reaksiyasida qaysi titr himoya bilan bog'liq?",
+   "c": "1:40 titr",
+   "w": [
+    "1:10 titr",
+    "1:80 titr",
+    "1:20 titr"
+   ],
+   "x": "«Antitelo darajasi gemagglyutinatsiyani to'xtatish reaksiyasi bilan o'lchanadi: 1:40 titr himoya bilan bog'liq deb qabul qilingan.»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Baltimor tasnifi qaysi yilda taklif qilingan?",
+   "c": "1971-yilda",
+   "w": [
+    "2004-yilda",
+    "2011-yilda",
+    "2012-yilda"
+   ],
+   "x": "«U 1971-yilda Devid Baltimor tomonidan taklif qilingan.»"
+  },
+  {
+   "q": "Baltimor tasnifi nimaga asoslangan?",
+   "c": "genom turi va mRNK sintez usuliga",
+   "w": [
+    "morfologiya va evolyutsion aloqaga",
+    "kelib chiqish aloqasiga",
+    "genom ketma-ketligiga"
+   ],
+   "x": "«Viruslarning Baltimor tasnifi virus genomining turi va mRNK sintez usuliga asoslangan, yetti guruhdan iborat tizim.»"
+  },
+  {
+   "q": "Poksviruslar I guruhdagi boshqa viruslardan nimasi bilan farq qiladi?",
+   "c": "sitoplazmada ko'payadi",
+   "w": [
+    "yadroda ko'payadi",
+    "hujayra polimerazasidan foydalanadi",
+    "genomi segmentlangan"
+   ],
+   "x": "«Ko'p viruslar yadroda ko'payadi va hujayra fermentlaridan foydalanadi, poksviruslar esa sitoplazmada va o'z fermentlariga ega.»"
+  },
+  {
+   "q": "II guruh viruslari mRNK hosil qilishdan oldin qanday shaklga o'tadi?",
+   "c": "ikki zanjirli shaklga",
+   "w": [
+    "segmentlangan shaklga",
+    "musbat qutbli shaklga",
+    "kovalent yopiq shaklga"
+   ],
+   "x": "«Bir zanjirli DNK viruslari (II guruh) avval ikki zanjirli shaklga o'tadi, so'ng mRNK hosil qilinadi.»"
+  },
+  {
+   "q": "III guruh viruslarida reassortatsiyaga nima imkon beradi?",
+   "c": "segmentlangan genom",
+   "w": [
+    "bir bo'lakli genom",
+    "yuqumli genom",
+    "musbat qutbli genom"
+   ],
+   "x": "«Segmentlangan genom reassortatsiyaga imkon beradi. Rotavirus bolalarda og'ir ich ketishini chaqiradi, uning vaksinalari bor.»"
+  },
+  {
+   "q": "IV guruh viruslarida genomning o'zi qanday vazifani bajaradi?",
+   "c": "mRNK vazifasini",
+   "w": [
+    "polimeraza vazifasini",
+    "proteaza vazifasini",
+    "provirus vazifasini"
+   ],
+   "x": "«Musbat qutbli RNK viruslari (IV guruh) genomi o'zi mRNK vazifasini bajaradi va hujayra ribosomalari tomonidan to'g'ridan-to'g'ri translyatsiya qilinadi.»"
+  },
+  {
+   "q": "V guruhda qaysi viruslarning genomi bir bo'lakli?",
+   "c": "paramiksovirus va rabdovirus",
+   "w": [
+    "gripp virusi va bunyavirus",
+    "reovirus va rotavirus",
+    "OIV va HTLV viruslari"
+   ],
+   "x": "«Genom bir bo'lakli (paramiksovirus, rabdovirus) yoki segmentlangan (gripp, bunyavirus).»"
+  },
+  {
+   "q": "VI guruh retroviruslarida genom DNK ga qanday jarayon bilan aylanadi?",
+   "c": "teskari transkripsiya",
+   "w": [
+    "oqsil translyatsiyasi",
+    "genom reassortatsiyasi",
+    "DNK replikatsiyasi"
+   ],
+   "x": "«VI guruh retroviruslar: genom musbat RNK, lekin u mRNK sifatida emas, DNK ga teskari transkripsiya qilinadi.»"
+  },
+  {
+   "q": "VII guruhga qaysi virus kiradi?",
+   "c": "gepatit B virusi",
+   "w": [
+    "gripp virusi",
+    "OIV retroviruslari",
+    "rotavirus ich ketishi"
+   ],
+   "x": "«VII guruhga gepatit B virusi (Hepadnaviridae) va kauliflower mozaikasi virusi kiradi.»"
+  },
+  {
+   "q": "Gepatit B virusini davolash qiyinligi qaysi tuzilma bilan bog'liq?",
+   "c": "kovalent yopiq DNK",
+   "w": [
+    "segmentlangan genom",
+    "musbat qutbli RNK",
+    "manfiy qutbli RNK"
+   ],
+   "x": "«Bu virusning davolash qiyinligi kovalent yopiq DNK bilan bog'liq.»"
+  },
+  {
+   "q": "DNK viruslarining ko'pchiligi qayerda ko'payadi?",
+   "c": "yadroda",
+   "w": [
+    "sitoplazmada",
+    "ribosomada",
+    "membrana pufakchalarida"
+   ],
+   "x": "«DNK viruslarining ko'pchiligi yadroda ko'payadi (istisno poksviruslar), RNK viruslari sitoplazmada (istisno gripp, retroviruslar va gepatit D).»"
+  }
+ ],
+ "109": [
+  {
+   "q": "Parotit virusining genomi qanday tuzilgan?",
+   "c": "manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "musbat qutbli bir zanjirli RNK",
+    "ikki zanjirli segmentlangan RNK",
+    "manfiy qutbli ikki zanjirli RNK"
+   ],
+   "x": "«Parotit virusi qobiqli, plevromorf, diametri 100–600 nm, manfiy qutbli bir zanjirli RNK (taxminan 15,4 ming nukleotid) saqlaydi.»"
+  },
+  {
+   "q": "Parotit virusi genotiplari qaysi gen bo'yicha belgilanadi?",
+   "c": "SH geni",
+   "w": [
+    "HN geni",
+    "F geni",
+    "L geni"
+   ],
+   "x": "«Virusning bitta serotipi bor, 12 ta genotipi (A–N) ajratiladi, genotiplar SH geni bo'yicha belgilanadi.»"
+  },
+  {
+   "q": "Parotitda inkubatsiya davri necha kun davom etadi?",
+   "c": "taxminan 12–25 kun",
+   "w": [
+    "taxminan 2–5 kun",
+    "taxminan 7–10 kun",
+    "taxminan 30–40 kun"
+   ],
+   "x": "«Inkubatsiya 12–25 kun (odatda 16–18).»"
+  },
+  {
+   "q": "Parotitning moyak yallig'lanishi bilan kechadigan asorati qanday ataladi?",
+   "c": "orxit",
+   "w": [
+    "ooforit",
+    "pankreatit",
+    "meningit"
+   ],
+   "x": "«Orxit (moyak yallig'lanishi) balog'at yoshidan keyin erkaklarda taxminan 20–30 foiz, odatda bir tomonlama, bepushtlik kam.»"
+  },
+  {
+   "q": "Parotitda ma'qul namuna qaysi?",
+   "c": "bukkal surtmasi",
+   "w": [
+    "siydik",
+    "zardob",
+    "orqa miya suyuqligi"
+   ],
+   "x": "«Ma'qul namuna: bukkal (yonoq) yoki og'iz-halqum surtmasi, shuningdek Stenon yo'li (parotid bezi yo'li) yaqinidan massaj bilan olingan so'lak.»"
+  },
+  {
+   "q": "Parotitda namuna kasallikning qaysi kuniga qadar olinadi?",
+   "c": "3–5 kuniga qadar",
+   "w": [
+    "7–10 kuniga qadar",
+    "12–25 kuniga qadar",
+    "16–18 kuniga qadar"
+   ],
+   "x": "«Namuna kasallikning 3–5 kuniga qadar olinadi.»"
+  },
+  {
+   "q": "Serologiyada qaysi o'zgarish parotit tashxisini tasdiqlaydi?",
+   "c": "IgG titri 4 barobar oshishi",
+   "w": [
+    "IgM titri 4 barobar kamayishi",
+    "IgG titri 2 barobar oshishi",
+    "IgM bilan IgG yo'qolishi"
+   ],
+   "x": "«IgM birinchi kunlarda paydo bo'ladi (5-kunga qadar), lekin emlanganlarda IgM kam yoki yo'q bo'lishi mumkin. Juft zardobda IgG titri 4 barobar oshishi tasdiqlaydi.»"
+  },
+  {
+   "q": "Parotitga qanday davo o'tkaziladi?",
+   "c": "qo'llab-quvvatlovchi davo",
+   "w": [
+    "maxsus antiviral davo",
+    "antibiotiklar bilan davo",
+    "tirik vaksina bilan davo"
+   ],
+   "x": "«Parotitga maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi: dam olish, og'riq va isitma tushiruvchilar (paratsetamol), suyuqlik, yumshoq ovqat, og'iz gigienasi.»"
+  },
+  {
+   "q": "Parotitga qarshi vaksina qaysi yoshlarda beriladi?",
+   "c": "12–15 oylikda va 4–6 yoshda",
+   "w": [
+    "4–6 oylikda va 5–9 yoshda",
+    "2–5 oylikda va 12–15 yoshda",
+    "12–15 yoshda va 4–6 oylikda"
+   ],
+   "x": "«Parotitga qarshi tirik susaytirilgan vaksina (Jeril Lin, Urabe, RIT 4385 va boshqa shtammlar) odatda qizamiq va qizilcha bilan birga (KPK/MMR) 12–15 oylikda va yana 4–6 yoshda beriladi.»"
+  },
+  {
+   "q": "Parotit bemori kasallik boshlanishidan necha kungacha ajratiladi?",
+   "c": "5 kungacha",
+   "w": [
+    "2 kungacha",
+    "12 kungacha",
+    "25 kungacha"
+   ],
+   "x": "«Bemor kasallik boshlanishidan 5 kungacha ajratiladi (maktabdan chetlashtiriladi).»"
+  },
+  {
+   "q": "Parotit virusi qaysi xavf guruhida?",
+   "c": "ikkinchi xavf guruhida",
+   "w": [
+    "birinchi xavf guruhida",
+    "uchinchi xavf guruhida",
+    "biologik xavfsizlik guruhida"
+   ],
+   "x": "«Parotit virusi ikkinchi xavf guruhida, klinik namunalar bilan ishlash ikkinchi daraja, biologik xavfsizlik shkafida.»"
+  }
+ ],
+ "110": [
+  {
+   "q": "Antigen dreyfi qaysi o'zgarishlar to'planishi natijasida yuzaga keladi?",
+   "c": "nuqtaviy mutatsiyalar",
+   "w": [
+    "genom segmentlari almashinuvi",
+    "yangi subtip paydo bo'lishi",
+    "keskin o'zgarish"
+   ],
+   "x": "«Antigen dreyfi gripp viruslarida yuzaki glikoproteinlar, ya'ni gemagglyutinin (HA) va neyraminidaza (NA), genlaridagi nuqtaviy mutatsiyalar to'planishi natijasida antigen xossalarining asta-sekin o'zgarishi.»"
+  },
+  {
+   "q": "Antigen shifti nimaning sababi bo'ladi?",
+   "c": "pandemiya",
+   "w": [
+    "mavsumiy epidemiya",
+    "antigen dreyfi",
+    "dori chidamliligi"
+   ],
+   "x": "«Dreyf mavsumiy epidemiyalar sababi, shift esa pandemiya sababi.»"
+  },
+  {
+   "q": "Antigen shifti qaysi gripp tipida kuzatiladi?",
+   "c": "gripp A viruslarida",
+   "w": [
+    "gripp B viruslarida",
+    "gripp C viruslarida",
+    "gripp D viruslarida"
+   ],
+   "x": "«Shift faqat gripp A da, dreyf esa A va B da.»"
+  },
+  {
+   "q": "Gripp virusida HA oqsili qanday vazifani bajaradi?",
+   "c": "retseptorga bog'lanishni ta'minlaydi",
+   "w": [
+    "yangi virionlarni hujayradan ajratadi",
+    "genomni virion ichida replikatsiya qiladi",
+    "retseptorga bog'lanishni to'sadi"
+   ],
+   "x": "«HA hujayra retseptoriga (sialik kislota) bog'lanishni va membrana qo'shilishini ta'minlaydi, NA yangi virionlarni hujayradan ajratadi.»"
+  },
+  {
+   "q": "Antigen dreyfida immun bosim tufayli qaysi variantlar tanlanadi?",
+   "c": "antitelolardan qochgan variantlar",
+   "w": [
+    "antitelolar bilan bog'langan variantlar",
+    "antiviral dorilarga sezgir variantlar",
+    "tuxumga moslashgan variantlar"
+   ],
+   "x": "«Immun bosim tufayli antitelolardan qochgan variantlar tanlanadi va tarqaladi.»"
+  },
+  {
+   "q": "HA ning antigen joylari qaysi hududda joylashgan?",
+   "c": "retseptor bog'lanish cho'ntagi atrofida",
+   "w": [
+    "neyraminidaza faol markazi atrofida",
+    "membrana qo'shilish peptidi atrofida",
+    "HA ning membranaga yaqin qismida"
+   ],
+   "x": "«HA da bir necha antigen joylari bor (H3 da A–E, H1 da Sa, Sb, Ca1, Ca2, Cb), ular retseptor bog'lanish cho'ntagi atrofida joylashgan.»"
+  },
+  {
+   "q": "2009-yildagi pandemiyani qaysi subtip keltirib chiqargan?",
+   "c": "H1N1pdm09 subtipi",
+   "w": [
+    "H2N2 virus subtipi",
+    "H3N2 virus subtipi",
+    "H5N1 virus subtipi"
+   ],
+   "x": "«Antigen shifti reassortatsiya natijasida HA va/yoki NA ning yangi subtipi paydo bo'lishi, bu keskin o'zgarish bo'lib, pandemiyalarni keltirib chiqaradi (1957 H2N2, 1968 H3N2, 2009 H1N1pdm09).»"
+  },
+  {
+   "q": "H3N2 antigen klasterlari taxminan necha yilda almashadi?",
+   "c": "3–5 yilda",
+   "w": [
+    "10–15 yilda",
+    "1–2 yilda",
+    "20–30 yilda"
+   ],
+   "x": "«H3N2 viruslari 1968-yildan beri dreyf qiladi, antigen klasterlar bir necha yilda almashadi (taxminan 3–5 yil).»"
+  },
+  {
+   "q": "Gripp B da antigen shifti nima uchun yo'q?",
+   "c": "hayvon rezervuari yo'q",
+   "w": [
+    "genomi segmentlanmagan",
+    "HA o'zgarmaydi",
+    "NA bo'lmaydi"
+   ],
+   "x": "«Gripp B da shift yo'q, chunki hayvon rezervuari asosan yo'q.»"
+  },
+  {
+   "q": "Neyraminidaza ingibitorlariga chidamlilik qaysi mutatsiya bilan bog'liq?",
+   "c": "NA dagi mutatsiyalar (H275Y)",
+   "w": [
+    "HA dagi mutatsiyalar",
+    "PA oqsili mutatsiyalari",
+    "M2e dagi mutatsiyalar"
+   ],
+   "x": "«neyraminidaza ingibitorlariga chidamlilik NA dagi mutatsiyalar (H275Y) bilan»"
+  },
+  {
+   "q": "Vaksina shtammini tanlash ishlab chiqarish uchun qancha muddat bilan qilinadi?",
+   "c": "6–8 oy muddat",
+   "w": [
+    "1–2 oy muddat",
+    "3–4 oy muddat",
+    "12–18 oy muddat"
+   ],
+   "x": "«Tanlov oldindan, ishlab chiqarish uchun 6–8 oy muddat bilan qilinadi»"
+  }
+ ]
+}
