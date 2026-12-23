@@ -1,0 +1,139 @@
+{
+ "number": 145,
+ "title": "145. Enteroviruslar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Enteroviruslar Picornaviridae oilasining Enterovirus avlodiga mansub kichik qobiqsiz, musbat qutbli bir zanjirli RNK viruslari. Ularga poliovirus, Koksaki A va B, ECHO viruslari, yangi enteroviruslar (EV-A71, EV-D68) va rinoviruslar kiradi. Ular ichakda ko'payadi, lekin turli a'zolarni zararlab, yengil kasallikdan og'ir falaj va miokardit kabi holatlargacha chaqiradi. [1, 2]",
+    "Ushbu mavzuda tuzilishi, genomi, tasnifi, replikatsiyasi, epidemiologiyasi, yuqishi, kasalliklari, patogenezi, immunitet, tashxis, davolash, profilaktika (vaksina), poliomielitni yo'qotish va biologik xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tuzilishi va genomi",
+   "content": [
+    "Enteroviruslar qobiqsiz ikosaedral kapsid (diametri 27–30 nm), 60 nusxa VP1–VP4 oqsillaridan iborat. Genomi taxminan 7,4 ming nukleotidli musbat qutbli RNK, 5' uchida VPg oqsili, 3' uchida poli(A) dumi bor. Bitta ochiq o'qish ramkasi poliprotein kodlaydi. [1, 2]",
+    "Poliprotein virus proteazalari (2A, 3C) bilan qirqilib, kapsid va noturktural oqsillarni (polimeraza 3D) hosil qiladi. Genomning 5' uchida IRES translyatsiyani boshlaydi. Qobiqsizlik ularni kislota, ichak sharoiti va dezinfektantlarga chidamli qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Tasnifi",
+   "content": [
+    "Enteroviruslar yetti turga (Enterovirus A–D, Rhinovirus A–C) bo'linadi. A turi: Koksaki A, EV-A71; B turi: Koksaki B, ECHO; C turi: poliovirus, ayrim Koksaki A; D turi: EV-D68, EV-D70. Serotiplar 100 dan ortiq. Tasnif genom ketma-ketligi bo'yicha. [1, 2]",
+    "Eski tasnif (poliovirus, Koksaki A va B, ECHO) kasallik xususiyatiga asoslangan. Rinoviruslar nafas yo'llarida ko'payadi, kislotaga sezgir, ichak viruslaridan farq qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya",
+   "content": [
+    "Virus hujayra retseptoriga (masalan, poliovirus uchun CD155) bog'lanadi, endotsitoz orqali kiradi, RNK sitoplazmaga chiqadi. Translyatsiya poliprotein hosil qiladi, replikatsiya membrana tuzilmalarida (replikatsion organelllar) kechadi. Yangi zarrachalar hujayra lizisi bilan chiqadi. Sikl 6–8 soat. [2, 3]",
+    "Virus hujayra oqsil sintezini to'xtatadi (host shutoff) va hujayra sitopatik ta'sirini chaqiradi. Yuqori mutatsiya tezligi va rekombinatsiya (yangi variantlar) xos. Replikatsiya fermentlari antiviral nishonlar. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Epidemiologiya va yuqish",
+   "content": [
+    "Enteroviruslar dunyo bo'ylab tarqalgan, yozda va kuzda ko'p. Asosiy yuqish yo'li fekal-oral, shuningdek nafas tomchilari va kontakt. Najas orqali virus uzoq (haftalar) ajraladi. Bolalar eng ko'p kasallanadi, ko'p infeksiyalar belgisiz. [2, 5]",
+    "Epidemik chiqishlar maktab, bog'cha va suv ob'ektlarida kuzatiladi. Tashqi muhitda chidamli (suv, tuproq). Sanitariya yetarli bo'lmagan joylarda tarqalish ko'p. Homiladorlikda yangi tug'ilganlarga yuqishi mumkin. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Poliomielit",
+   "content": [
+    "Poliovirus (uch serotip) o'tkir falaj chaqiradi: infeksiyalarning 1 foizidan kamida orqa miya oldingi shoxlari motoneyronlari zararlanib, bo'shashgan falaj rivojlanadi. Ko'pchilik infeksiya belgisiz yoki yengil. Vaksina (og'iz va inyeksion) bilan oldi olinadi. [2, 6]",
+    "Global dastur vahshiy poliovirusni deyarli yo'qotdi (ikki mamlakat qoldi), lekin vaksina kelib chiqishli viruslar xavf. Kuzatuv: o'tkir bo'shashgan falaj holatlari, atrof-muhit (kanalizatsiya) nazorati. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Koksaki viruslari",
+   "content": [
+    "Koksaki A: gerpangina (tomoqda pufakchalar), qo'l-oyoq-og'iz kasalligi, o'tkir gemorragik konyunktivit. Koksaki B: miokardit va perikardit, plevrodiniya (epidemik miozit), aseptik meningit, yangi tug'ilganlarda og'ir sepsis-ga o'xshash infeksiya, diabet (taxminiy bog'liqlik). [2, 4]",
+    "Miokardit yosh odamlarda yurak yetishmovchiligiga olib kelishi mumkin. Yangi tug'ilganlarda Koksaki B jigar, yurak va miyani zararlab, o'limga sabab bo'ladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "ECHO viruslari va yangi enteroviruslar",
+   "content": [
+    "ECHO viruslari aseptik meningit, toshmali isitma, ichak kasalliklari, nafas infeksiyalarini chaqiradi; ko'p infeksiyalar yengil. Epidemik meningit chiqishlari tez-tez ECHO 30, 6, 9 bilan bog'liq. [2, 5]",
+    "EV-A71 qo'l-oyoq-og'iz kasalligi va og'ir ensefalit, o'tkir falaj chaqiradi (Osiyoda epidemiyalar). EV-D68 bolalarda og'ir nafas kasalligi va o'tkir bo'shashgan miyelit bilan bog'liq. EV-D70 o'tkir gemorragik konyunktivit. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Patogenez",
+   "content": [
+    "Virus og'iz yoki nafas yo'li orqali kiradi, halqum va ichak limfoid to'qimasida ko'payadi, birlamchi viremiya hosil qiladi va retikuloendotelial tizimda ko'payib, ikkilamchi viremiya bilan nishon a'zolarga (markaziy asab tizimi, yurak, teri, mushaklar) yetadi. [2, 8]",
+    "Nishon a'zo virus tropizmi va retseptorlar bilan belgilanadi. Immun javob infeksiyani cheklaydi, lekin ba'zi hollarda immunopatologik shikast rivojlanadi. Yangi tug'ilganlar va immuniteti susaygan odamlarda og'ir kechadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Immunitet",
+   "content": [
+    "Infeksiyadan keyin serotipga xos neytrallovchi antitelolar (IgM, so'ng IgG) hosil bo'ladi va umr bo'yi himoya beradi, lekin boshqa serotiplarga qarshi himoya yo'q. Ichak shilliq qavatida sekretor IgA virus ajralishini kamaytiradi. Agammaglobulinemiyada surunkali infeksiya. [6, 8]",
+    "Onadan o'tgan antitelolar chaqaloqlarni birinchi oylarda himoya qiladi. Hujayraviy immunitet ham ishtirok etadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Tashxis uchun namunalar: najas (poliomielitda ikki namuna 24–48 soat oralig'ida), burun-halqum surtmasi, orqa miya suyuqligi, pufakcha suyuqligi, qon, to'qima. Eng sezgir usul RT-PZR (panenterovirus PZR va genotiplash). Virus ajratish hujayra kulturasida (RD, HeLa, Vero), keyin neytralizatsiya yoki PZR bilan tasdiqlash. [6, 9]",
+    "Serologiya (IgM, neytralizatsiya) ikkinchi darajali, serotip ko'pligi sababli. Orqa miya suyuqligi meningitda PZR bilan tekshiriladi. Poliovirus uchun referens laboratoriyalar va intratipik differensiatsiya (vahshiy, vaksina, vaksina kelib chiqishli). [7, 9]"
+   ]
+  },
+  {
+   "heading": "Differensial tashxis",
+   "content": [
+    "Enterovirus infeksiyalarini boshqa virusli meningit (parotit, gerpes, arbovirus), poliomielitga o'xshash kasalliklar (Guillain-Barré, transvers miyelit), qo'l-oyoq-og'iz kasalligini gerpes va boshqa toshmalar bilan farqlash kerak. Miokarditda boshqa viruslar ham hisobga olinadi. [2, 9]",
+    "Epidemiologik ma'lumot (mavsum, kontaktlar, emlash) yordam beradi. Laborator tasdiq muhim, ayniqsa o'tkir bo'shashgan falajda. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "Ko'p enterovirus infeksiyalari uchun maxsus davolash yo'q, davolash simptomatik. Og'ir holatlarda (yangi tug'ilganlar sepsisi, ensefalit, miokardit) intensiv davolash, tomir ichiga immunoglobulin. Pleconaril kabi kapsid ingibitorlari tadqiqotda. Poliomielitda reabilitatsiya. [2, 4]",
+    "Antibiotiklar virusga ta'sir qilmaydi. Davolash kasallik shakliga qarab: meningit — simptomatik, miokardit — yurak yetishmovchiligi davosi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Poliomielitga qarshi emlash (inaktivlangan va og'iz tirik vaksina) eng samarali profilaktika. EV-A71 uchun vaksinalar (Xitoy) ishlab chiqilgan. Qolgan enteroviruslarga vaksina yo'q. Qo'l gigienasi, toza suv, sanitariya, oziq-ovqat xavfsizligi muhim. [5, 6]",
+    "Epidemik chiqishlarda bemorlarni ajratish va dezinfeksiya. Dezinfektantlar: gipoxlorit (spirt samarasiz, virus qobiqsiz). Kasalxonalarda kontakt ehtiyot choralari. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati va kuzatuv",
+   "content": [
+    "Poliomielit kuzatuvi laboratoriya tarmog'iga asoslangan: standart metodika, referens laboratoriya, sifat nazorati va tashqi baholash. Boshqa enteroviruslar ham sentinel kuzatuv bilan. Natijalar epidemiologik xizmatga tez xabar qilinadi. [6, 11]",
+    "Genotiplash va sekvenslash tarqalishni kuzatadi. Namunalar sovuq zanjirda yuboriladi. [7, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Enteroviruslar (jumladan poliovirus, vaksina shtammlaridan tashqari) ikkinchi darajada ishlanadi. Poliovirus bilan ishlash global yo'q qilish dasturi doirasida maxsus qoidalarga (poliovirus xavfsizlik rejasi) bo'ysunadi. Najas namunalari yuqumli. [10, 12]",
+    "Qobiqsiz viruslar dezinfektantlarga chidamli: gipoxlorit, glutar aldegid. Chiqindi avtoklavlanadi. Xodimlar poliomielitga qarshi emlangan bo'lishi kerak. [10, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Enteroviruslar (poliovirus, Koksaki A va B, ECHO, EV-A71, EV-D68) qobiqsiz, musbat qutbli RNK viruslari, fekal-oral va nafas yo'li bilan yuqadi, yengil kasallikdan falaj, meningit, miokardit va yangi tug'ilganlar sepsisigacha chaqiradi. Tashxis RT-PZR va virus ajratish bilan, poliomielit emlash bilan oldi olinadi, ishlar xavfsizlik qoidalariga rioya bilan o'tkaziladi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

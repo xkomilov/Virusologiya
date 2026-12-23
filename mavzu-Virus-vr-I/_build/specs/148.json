@@ -1,0 +1,131 @@
+{
+ "number": 148,
+ "title": "148. OIV virionining tuzilishi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Odamning immun tanqisligi virusi (OIV) Retroviridae oilasi, Lentivirus avlodiga mansub qobiqli RNK virusi. Virion sharsimon, diametri taxminan 100–120 nm, ichida konussimon kapsid va ikki nusxa musbat qutbli bir zanjirli RNK saqlaydi. Virion tuzilishini bilish tashxis, davolash va vaksina yaratish uchun muhim. [1, 2]",
+    "Ushbu mavzuda virionning umumiy tuzilishi, qobiq, glikoproteinlar (gp120, gp41), matriks, kapsid, nukleokapsid, genom, fermentlar (teskari transkriptaza, integraza, proteaza), regulyator va yordamchi oqsillar, rezidualar, tashxis nishonlari va dori nishonlari, xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tuzilishi",
+   "content": [
+    "Virion tashqi lipid qobiq (xo'jayin hujayra membranasidan olingan), uning ichida matriks oqsili qatlami, markazda konussimon kapsid (p24) va uning ichida ikki nusxa RNK genomi, nukleokapsid oqsili va fermentlar joylashgan. Qobiq yuzasida taxminan 10–14 ta glikoprotein trimerlar «tikanlari». [1, 2]",
+    "Virion tarkibida ham virus oqsillari, ham xo'jayin hujayrasining ba'zi oqsillari (HLA, aktin) bo'ladi. Tuzilish kasallik patogenezi, immun qochish va dori nishonlarini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Lipid qobiq",
+   "content": [
+    "Qobiq lipid qatlami xo'jayin hujayrasidan kurtaklanish paytida olinadi, xolesterin va sfingolipidlarga boy. Unda xo'jayin oqsillari (HLA-I, II, adgeziya molekulalari) bo'ladi. Lipid qobiq virusni dezinfektantlar (spirt, sovun) va quritishga sezgir qiladi, shu sababli tashqi muhitda tez nobud bo'ladi. [1, 4]",
+    "Qobiqning mavjudligi virus hujayra membranasi bilan qo'shilishi orqali kirishiga imkon beradi. Qobiq xo'jayin antigenlarini o'z ichiga olgani immun javobni murakkablashtiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Glikoproteinlar gp120 va gp41",
+   "content": [
+    "Env oqsili (gp160) hujayra proteazalari bilan gp120 (yuza) va gp41 (transmembran) ga bo'linadi, ular trimer ko'rinishida (uch gp120 va uch gp41) qobiqda joylashadi. gp120 hujayra retseptori CD4 va koretseptorlar (CCR5, CXCR4) bilan bog'lanadi. [1, 6]",
+    "gp41 membrana qo'shilishini boshqaradi: konformatsion o'zgarish uni hujayra membranasiga kiritadi va qobiq bilan hujayra membranasini birlashtiradi. Env eng o'zgaruvchan oqsil, glikozillanish bilan antitelolardan niqoblanadi. U vaksina va antitelo nishoni. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Matriks (p17)",
+   "content": [
+    "Matriks oqsili (p17, MA) lipid qobiqning ichki yuzasiga yopishgan qatlam hosil qiladi, Gag poliproteinining N-uchidan kelib chiqadi. U virion yig'ilishida Gag oqsilining membranaga yo'nalishi va Env ning qobiqqa kiritilishida rol o'ynaydi. Miristillanish uni membranaga bog'laydi. [1, 3]",
+    "Matriks virion qobig'ini mustahkamlaydi va yadroga o'tishda ishtirok etishi mumkin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Kapsid (p24)",
+   "content": [
+    "Kapsid oqsili (p24, CA) konussimon kapsidni hosil qiladi (taxminan 1500 nusxa), genom va fermentlarni o'rab turadi. Kapsid hujayraga kirgandan keyin yemiriladi (uncoating) va teskari transkripsiya jarayonida muhim. p24 eng ko'p virion oqsili va tashxis uchun eng muhim antigen. [1, 7]",
+    "p24 antigeni erta infeksiyada (4-avlod IFT) qonda aniqlanadi, serokonversiyadan oldingi «oyna davrini» qisqartiradi. Kapsid ingibitorlari (lenakapavir) yangi dori guruhi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Nukleokapsid (p7) va genom",
+   "content": [
+    "Nukleokapsid oqsili (p7, NC) RNK ga bog'lanib uni o'raydi va himoya qiladi, genom o'rashda va teskari transkripsiyada rol o'ynaydi. Virion ikki nusxa bir xil musbat qutbli bir zanjirli RNK ni (taxminan 9,2 ming nukleotid) saqlaydi, 5' kep va 3' poli(A) dumi bilan. [1, 2]",
+    "Genom uchta asosiy gen (gag, pol, env) va oltita qo'shimcha (tat, rev, nef, vif, vpr, vpu) kodlaydi. Uchlarida uzun terminal takrorlar (LTR) transkripsiyani boshqaradi. Ikki nusxali genom rekombinatsiyaga imkon beradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Fermentlar",
+   "content": [
+    "Virion uchta ferment saqlaydi: teskari transkriptaza (RT, RNK dan DNK sintezlaydi, RNKaza H faolligi ham bor), integraza (virus DNK ni hujayra genomiga qo'shadi) va proteaza (Gag va Gag-Pol poliproteinlarini qirqib, virionni yetiltiradi). Ular hujayra kirgach darhol ishlaydi. [1, 8]",
+    "Bu fermentlar antiviral dorilarning asosiy nishonlari: teskari transkriptaza ingibitorlari (zidovudin, tenofovir, efavirenz), proteaza ingibitorlari (darunavir), integraza ingibitorlari (dolutegravir). [1, 8]"
+   ]
+  },
+  {
+   "heading": "Yordamchi va regulyator oqsillar",
+   "content": [
+    "Tat va Rev regulyator oqsillar transkripsiyani va RNK eksportini boshqaradi. Nef, Vif, Vpr, Vpu yordamchi oqsillar hujayra mudofaasini (APOBEC3G, tetherin, MHC-I) chetlab o'tadi va virusning ko'payishi hamda patogenezini kuchaytiradi. Ularning bir qismi virionda ham bor (Vpr, Vif, Nef). [1, 6]",
+    "Bu oqsillar virusning immun qochishi va CD4 hujayralari kamayishida rol o'ynaydi. Ayrim yordamchi oqsillar yangi dori nishonlari sifatida o'rganiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Virionning yig'ilishi va yetilishi",
+   "content": [
+    "Yig'ilish hujayra membranasida Gag poliproteini (MA, CA, NC, p6) bilan boshlanadi, genom RNK sini o'raydi, Env ni qobiqqa kiritadi va kurtaklanadi. Kurtaklanishdan keyin proteaza Gag ni qirqib, virionni yetiltiradi: konussimon kapsid shakllanadi. [1, 3]",
+    "Yetilmagan virionlar yuqumli emas. Proteaza ingibitorlari yetilishni to'sadi. Maturatsiya ingibitorlari ham tadqiq qilinmoqda. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Virion va xo'jayin hujayrasi",
+   "content": [
+    "Virion CD4 va koretseptorlar bilan bog'lanib hujayraga kiradi: CD4 T-hujayralar, makrofaglar, dendrit hujayralar. Koretseptor tanlovi (CCR5 yoki CXCR4) virus tropizmini belgilaydi. CCR5 delesiyasi (Δ32) bo'lgan odamlar infeksiyaga chidamli. [1, 5]",
+    "Kirish ingibitorlari (maravirok CCR5 uchun, enfuvirtid gp41 uchun, ibalizumab CD4 uchun) virion bilan hujayra o'zaro ta'sirini to'sadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Tashxis nishonlari",
+   "content": [
+    "Virion komponentlari tashxis nishoni: p24 antigeni (4-avlod IFT), gp41 va gp120 ga antitelolar (IFT, tezkor testlar, immunobloting), virus RNK si (PZR, virus yuklamasi), proviral DNK (chaqaloqlarda). Antigen-antitelo kombinatsiyalangan testlar oyna davrini qisqartiradi. [1, 7]",
+    "Tasdiqlash algoritmlari bir necha test va nishonlarni birlashtiradi. Genotipik chidamlilik testi teskari transkriptaza, proteaza va integraza genlari mutatsiyalarini aniqlaydi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Vaksina yaratishdagi qiyinchiliklar",
+   "content": [
+    "Env o'zgaruvchanligi va glikan qalqoni antitelo hosil qilishni qiyinlashtiradi. Keng neytrallovchi antitelolar saqlangan hududlarga (CD4 bog'lanish joyi, gp41 MPER) bog'lanadi, lekin ularni vaksina bilan chaqirish qiyin. Provirus latentligi ham to'siq. [1, 10]",
+    "Tadqiqotlar mozaik immunogenlar, vektor vaksinalar va profilaktik antitelolarni sinab ko'rmoqda. Hozircha keng qo'llanadigan vaksina yo'q. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Qo'shimcha: virion barqarorligi va dezinfeksiya",
+   "content": [
+    "OIV virioni tashqi muhitda beqaror: lipid qobiq tufayli quriganda, 56 °C da qizdirilganda, spirt, natriy gipoxlorit, vodorod peroksid, sovun bilan tez inaktivlanadi. Qon tomchilarida qurigandan keyin ham ma'lum vaqt yuqumli bo'lishi mumkin. [1, 4]",
+    "Shu sababli dezinfeksiyada 0,5 foizli gipoxlorit va 70 foizli spirt ishlatiladi, avtoklavlash esa chiqindi uchun. Virion xususiyatlari xavfsizlik choralarini belgilaydi. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "OIV bilan ishlash xavf guruhiga mos: klinik namunalar BSL-2 da universal ehtiyot choralari bilan, konsentrlangan virus va kultura BSL-2+ yoki BSL-3 da. O'tkir buyumlar bilan jarohat asosiy xavf, shu sababli xavfsiz asboblar ishlatiladi. [1, 4]",
+    "Jarohatdan keyin darhol postekspozitsion profilaktika boshlanadi. Chiqindi avtoklavlanadi, sirtlar dezinfeksiya qilinadi. Xodimlar o'qitiladi, avariya to'plami tayyor bo'ladi. [4, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "OIV virioni lipid qobiq, gp120/gp41 glikoproteinlari, matriks (p17), kapsid (p24), nukleokapsid (p7), ikki nusxa musbat qutbli RNK genomi va teskari transkriptaza, integraza, proteaza fermentlaridan iborat. Bu komponentlar virusning hujayraga kirishi va yetilishini belgilaydi, tashxis (p24, antitelolar, RNK) va dori nishonlari (fermentlar, kirish, kapsid) bo'lib xizmat qiladi. [1, 2, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}
