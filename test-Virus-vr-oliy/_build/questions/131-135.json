@@ -1,0 +1,562 @@
+{
+ "131": [
+  {
+   "q": "Musbat qutbli viruslarning genomi to'g'ridan-to'g'ri qanday vazifani bajaradi?",
+   "c": "mRNK vazifasini",
+   "w": [
+    "ribonukleoprotein vazifasini",
+    "polimeraza vazifasini",
+    "proteaza vazifasini"
+   ],
+   "x": "«Musbat qutbli viruslarning genomi to'g'ridan-to'g'ri mRNK vazifasini bajaradi: hujayraga kirgach ribosomalar uni translyatsiya qiladi.»"
+  },
+  {
+   "q": "Baltimor tasnifida manfiy qutbli RNK viruslari qaysi sinfga kiradi?",
+   "c": "V sinf",
+   "w": [
+    "III sinf",
+    "IV sinf",
+    "VI sinf"
+   ],
+   "x": "«IV sinf (musbat qutbli +ssRNK), V sinf (manfiy qutbli -ssRNK), VI sinf (retroviruslar, +ssRNK teskari transkripsiya bilan)»"
+  },
+  {
+   "q": "Gripp virusi genomi nechta segmentdan iborat?",
+   "c": "8 segment",
+   "w": [
+    "3 segment",
+    "2 segment",
+    "bitta segment"
+   ],
+   "x": "«Segmentlangan viruslar (gripp: 8 segment, bunyaviruslar: 3, arenaviruslar: 2) RNK bo'laklariga ega»"
+  },
+  {
+   "q": "Gripp pandemiyalarining paydo bo'lishiga qaysi mexanizm olib keladi?",
+   "c": "Reassortatsiya",
+   "w": [
+    "Kvazituri",
+    "Korreksiya",
+    "Teskari transkripsiya"
+   ],
+   "x": "«Reassortatsiya antigen o'zgarishining muhim mexanizmi: gripp pandemiyalarining paydo bo'lishiga olib keladi.»"
+  },
+  {
+   "q": "Koronaviruslarda mutatsiya tezligi nima sababdan pastroq?",
+   "c": "Ekzonukleaza (nsp14) bor",
+   "w": [
+    "Qobiqsiz va ikosaedral",
+    "Segmentlangan genomga ega",
+    "Genomi eng kichik bo'ladi"
+   ],
+   "x": "«Ularning RNK polimerazasida korreksiyalovchi ekzonukleaza (nsp14) bor»"
+  },
+  {
+   "q": "Manfiy qutbli viruslarning virioni hujayraga nimani olib kiradi?",
+   "c": "O'z RNK polimerazasini",
+   "w": [
+    "Teskari transkriptazani",
+    "Tayyor poliproteinni",
+    "Nukleokapsid oqsilini"
+   ],
+   "x": "«virion o'z RNK polimerazasini olib kiradi, aks holda mRNK hosil bo'lmaydi»"
+  },
+  {
+   "q": "Pikornaviruslarning genomi taxminan necha nukleotiddan iborat?",
+   "c": "7,5 ming nukleotid",
+   "w": [
+    "11 ming nukleotid",
+    "30 ming nukleotid",
+    "15 ming nukleotid"
+   ],
+   "x": "«genomi taxminan 7,5 ming nukleotid, VPg oqsili va IRES elementiga ega»"
+  },
+  {
+   "q": "Retroviruslarda xo'jayin genomiga qo'shiladigan DNK nusxasi nima deyiladi?",
+   "c": "Provirus",
+   "w": [
+    "Poliprotein",
+    "Ribonukleoprotein",
+    "Kvazituri"
+   ],
+   "x": "«teskari transkriptaza yordamida DNK hosil qilib, uni xo'jayin genomiga qo'shadi (provirus)»"
+  },
+  {
+   "q": "Bir zanjirli RNK viruslarini aniqlashning asosiy usuli qaysi?",
+   "c": "RT-PZR",
+   "w": [
+    "Virus ajratish",
+    "Serologiya",
+    "Sekvenirlash"
+   ],
+   "x": "«Bir zanjirli RNK viruslarini aniqlashning asosiy usuli RT-PZR (gripp, SARS-CoV-2, RSV, enteroviruslar, flaviviruslar, qizamiq).»"
+  },
+  {
+   "q": "Pikornaviruslar dezinfektantlarga nisbatan qanday bo'ladi?",
+   "c": "Chidamli",
+   "w": [
+    "Sezgir",
+    "Beqaror",
+    "Komplementar"
+   ],
+   "x": "«Qobiqli viruslar dezinfektantlarga sezgir, qobiqsizlari (pikornaviruslar) chidamli.»"
+  },
+  {
+   "q": "Ebola, Lassa va Qrim-Kongo viruslari bilan ishlash qaysi xavf darajasida bajariladi?",
+   "c": "To'rtinchi daraja",
+   "w": [
+    "Ikkinchi daraja",
+    "Birinchi daraja",
+    "Ikkinchi xavf guruhi"
+   ],
+   "x": "«gemorragik isitma viruslari (Ebola, Lassa, Qrim-Kongo) to'rtinchi daraja»"
+  }
+ ],
+ "132": [
+  {
+   "q": "Transkripsiya jarayonida nima sintezlanadi?",
+   "c": "DNK dan RNK sintezi",
+   "w": [
+    "RNK dan oqsil sintezi",
+    "RNK dan DNK sintezi",
+    "DNK dan DNK sintezi"
+   ],
+   "x": "«Transkripsiya DNK matritsasidan komplementar RNK sintezi.»"
+  },
+  {
+   "q": "Prokariotlarda RNK polimeraza promotorni qaysi omil yordamida taniydi?",
+   "c": "Sigma omili",
+   "w": [
+    "TFIID omili",
+    "TBP omili",
+    "Rho omili"
+   ],
+   "x": "«Prokariotlarda RNK polimeraza sigma omili yordamida promotorni (-10 va -35 bloklar) taniydi.»"
+  },
+  {
+   "q": "Eukariot mRNK ning 5' uchiga nima qo'shiladi?",
+   "c": "Qalpoqcha",
+   "w": [
+    "Poli-A dum",
+    "Splaysosoma",
+    "Intron"
+   ],
+   "x": "«5' uchiga qalpoqcha (m7G), 3' uchiga poli-A dum qo'shiladi»"
+  },
+  {
+   "q": "Genetik kodda 64 kodon nechta aminokislotani kodlaydi?",
+   "c": "20 aminokislotani",
+   "w": [
+    "64 aminokislotani",
+    "3 aminokislotani",
+    "10 aminokislotani"
+   ],
+   "x": "«64 kodon 20 aminokislotani va to'xtash signalini kodlaydi.»"
+  },
+  {
+   "q": "Qaysi kodon boshlanish kodoni bo'lib, metioninni kodlaydi?",
+   "c": "AUG",
+   "w": [
+    "UAA",
+    "UAG",
+    "UGA"
+   ],
+   "x": "«AUG boshlanish kodoni va metioninni kodlaydi.»"
+  },
+  {
+   "q": "Prokariotlarda ribosoma qaysi subbirliklardan iborat?",
+   "c": "50S va 30S",
+   "w": [
+    "60S va 40S",
+    "80S va 70S",
+    "60S va 30S"
+   ],
+   "x": "«Eukariotlarda ribosoma 80S (60S va 40S subbirlik), prokariotlarda 70S (50S va 30S).»"
+  },
+  {
+   "q": "Translyatsiya terminatsiyasida polipeptidni nima ajratadi?",
+   "c": "Ozod qiluvchi omil",
+   "w": [
+    "Initsiator tRNK",
+    "Aminoatsil-tRNK sintetaza",
+    "Poliadenillanish signali"
+   ],
+   "x": "«to'xtash kodonida (UAA, UAG, UGA) ozod qiluvchi omil polipeptidni ajratadi, ribosoma bo'linadi.»"
+  },
+  {
+   "q": "Poksviruslar o'z RNK polimerazasi bilan qayerda transkripsiya qiladi?",
+   "c": "Sitoplazmada",
+   "w": [
+    "Yadroda",
+    "Endoplazmatik to'rda",
+    "Ribosomada"
+   ],
+   "x": "«Poksviruslar sitoplazmada o'z RNK polimerazasiga ega.»"
+  },
+  {
+   "q": "Pikornaviruslarda qalpoqchasiz translyatsiya qaysi element orqali amalga oshadi?",
+   "c": "IRES orqali",
+   "w": [
+    "Poli-A dum orqali",
+    "TATA bloki orqali",
+    "Splaysosoma orqali"
+   ],
+   "x": "«Musbat qutbli viruslar poliprotein sintezlaydi (pikornaviruslarda IRES orqali qalpoqchasiz), keyin proteaza bilan kesadi.»"
+  },
+  {
+   "q": "Koronaviruslar bitta mRNK dan ko'p oqsilni qanday oladi?",
+   "c": "Ribosomali siljish yordamida",
+   "w": [
+    "Alternativ splaysing yordamida",
+    "Teskari transkripsiya yordamida",
+    "Poli-A dum yordamida"
+   ],
+   "x": "«Koronaviruslar ribosomali siljish yordamida bitta mRNK dan ko'p oqsil oladi.»"
+  },
+  {
+   "q": "Antibiotiklar virusga nima uchun ta'sir qilmaydi?",
+   "c": "Virus hujayra ribosomasidan foydalanadi",
+   "w": [
+    "Virus mRNK ni translyatsiya qilmaydi",
+    "Virus o'z ribosomasiga ega",
+    "Virus bakteriya ribosomasidan foydalanadi"
+   ],
+   "x": "«Antibiotiklar bakteriya ribosomasiga ta'sir qiladi (aminoglikozidlar, makrolidlar), lekin virusga ta'sir qilmaydi, chunki virus hujayra ribosomasidan foydalanadi.»"
+  }
+ ],
+ "133": [
+  {
+   "q": "Regulyator oqsillar nimani boshqaradi?",
+   "c": "Virus genomi ifodasini",
+   "w": [
+    "Virion simmetriyasini",
+    "Kapsid hajmini",
+    "Qobiq lipidlarini"
+   ],
+   "x": "«regulyator oqsillar esa virus genomi ifodasi va xo'jayin hujayrasi javobini boshqaradi.»"
+  },
+  {
+   "q": "OIV kapsidi qaysi oqsildan iborat?",
+   "c": "CA (p24) oqsilidan",
+   "w": [
+    "MA (p17) oqsilidan",
+    "NC (p7) oqsilidan",
+    "gp120 oqsilidan"
+   ],
+   "x": "«Pikornaviruslarda kapsid VP1–VP4 oqsillaridan, adenoviruslarda geksonlar va pentonlardan, OIV da CA (p24) oqsilidan iborat.»"
+  },
+  {
+   "q": "Matriks oqsili virionda qayerda joylashadi?",
+   "c": "Qobiq va kapsid orasida",
+   "w": [
+    "Genom va nukleoprotein orasida",
+    "Hujayra yadrosida",
+    "Hujayra membranasida"
+   ],
+   "x": "«Matriks oqsili qobiq va kapsid orasida joylashib, virus yig'ilishi va kurtaklanishini boshqaradi.»"
+  },
+  {
+   "q": "Gripp virusi qobig'idagi glikoproteinlar qaysilar?",
+   "c": "Gemagglyutinin va neyraminidaza",
+   "w": [
+    "Matriks M1 va ion kanali M2",
+    "Regulyator NS1 va NEP oqsili",
+    "Polimeraza PB1, PB2 va PA"
+   ],
+   "x": "«Gripp virusida gemagglyutinin (HA) va neyraminidaza (NA), koronavirusda spayk (S), OIV da gp120 va gp41.»"
+  },
+  {
+   "q": "OIV Tat oqsili qaysi elementga bog'lanadi?",
+   "c": "TAR RNK elementiga",
+   "w": [
+    "RRE elementiga",
+    "Tetherin oqsiliga",
+    "CD4 oqsiliga"
+   ],
+   "x": "«Tat (transkripsiya faollashtiruvchi, TAR RNK elementiga bog'lanib, transkripsiya uzayishini keskin oshiradi)»"
+  },
+  {
+   "q": "OIV Rev oqsili qanday vazifani bajaradi?",
+   "c": "RNK larni yadrodan eksport qiladi",
+   "w": [
+    "Transkripsiya uzayishini oshiradi",
+    "CD4 va MHC-I ni kamaytiradi",
+    "APOBEC3G ni parchalaydi"
+   ],
+   "x": "«Rev (RRE elementiga bog'lanib, to'liq va qisman splaysingli RNK larni yadrodan eksport qiladi)»"
+  },
+  {
+   "q": "OIV Nef oqsili qaysi molekulalar miqdorini kamaytiradi?",
+   "c": "CD4 va MHC-I",
+   "w": [
+    "APOBEC3G va tetherin",
+    "TAR va RRE",
+    "Tat va Rev"
+   ],
+   "x": "«Nef CD4 va MHC-I ni kamaytiradi, Vif APOBEC3G ni parchalaydi, Vpu tetherin ta'sirini bostiradi.»"
+  },
+  {
+   "q": "Gripp NS1 oqsili nimani bostiradi?",
+   "c": "Interferon javobini",
+   "w": [
+    "Neyraminidaza faolligini",
+    "Polimeraza kompleksini",
+    "Ion kanalini"
+   ],
+   "x": "«Gripp NS1 interferon javobini va hujayra mRNK ishlov berilishini bostiradi.»"
+  },
+  {
+   "q": "Papilloma virusining E6 va E7 onkooqsillari qaysi oqsillarni faolsizlantiradi?",
+   "c": "p53 va Rb",
+   "w": [
+    "Nef va Vif",
+    "ICP4 va ICP0",
+    "E1A va E1B"
+   ],
+   "x": "«Papilloma virusida E6 va E7 onkooqsillari p53 va Rb ni faolsizlantirib, o'sma hosil bo'lishiga olib keladi.»"
+  },
+  {
+   "q": "Remdesivir koronavirusning qaysi oqsilini nishon oladi?",
+   "c": "Nsp12 RNK polimerazani",
+   "w": [
+    "Nsp5 asosiy proteazani",
+    "Nsp14 ekzonukleazani",
+    "Spayk oqsilini"
+   ],
+   "x": "«Nsp12 RNK polimeraza (remdesivir nishoni), nsp5 asosiy proteaza (nirmatrelvir nishoni), nsp14 korreksiyalovchi ekzonukleaza.»"
+  },
+  {
+   "q": "Amantadin gripp virusining qaysi oqsilini nishon oladi?",
+   "c": "M2 ion kanalini",
+   "w": [
+    "PA polimerazasini",
+    "Gemagglyutininni",
+    "Neyraminidazani"
+   ],
+   "x": "«M2 (ion kanali; amantadin nishoni), NP, PB1, PB2, PA (polimeraza kompleksi; baloksavir nishoni)»"
+  }
+ ],
+ "134": [
+  {
+   "q": "Spontan mutatsiyalar nima tufayli paydo bo'ladi?",
+   "c": "Replikatsiya xatolari",
+   "w": [
+    "Mutagenlar ta'siri",
+    "Ultrabinafsha nurlanish",
+    "Nukleozid analoglari"
+   ],
+   "x": "«Spontan mutatsiyalar replikatsiya xatolari tufayli tasodifiy paydo bo'ladi.»"
+  },
+  {
+   "q": "Transversiya qanday almashinuv hisoblanadi?",
+   "c": "Purin-pirimidin almashinuvi",
+   "w": [
+    "Purin-purin almashinuvi",
+    "Pirimidin-pirimidin almashinuvi",
+    "Nukleotid qo'shilishi"
+   ],
+   "x": "«Substitutsiya tranzitsiya (purin-purin yoki pirimidin-pirimidin almashinuvi, ko'proq) va transversiya (purin-pirimidin almashinuvi) ga bo'linadi.»"
+  },
+  {
+   "q": "O'qish ramkasi siljishi qachon sodir bo'ladi?",
+   "c": "Nukleotidlar soni uchga bo'linmasa",
+   "w": [
+    "Nukleotidlar soni uchga bo'linsa",
+    "Sinonim substitutsiya natijasida",
+    "Tranzitsiya natijasida"
+   ],
+   "x": "«Agar son uchga bo'linmasa, o'qish ramkasi siljiydi (frameshift), oqsil keskin o'zgaradi yoki buziladi.»"
+  },
+  {
+   "q": "Sinonim mutatsiyada aminokislota qanday bo'ladi?",
+   "c": "O'zgarmaydi",
+   "w": [
+    "Boshqa aminokislotaga almashadi",
+    "To'xtash kodoniga aylanadi",
+    "Qo'shimcha aminokislota qo'shiladi"
+   ],
+   "x": "«Kodlovchi ketma-ketlikdagi substitutsiyalar: sinonim (jim, aminokislota o'zgarmaydi, kodon ikkilamchiligi tufayli), missens (boshqa aminokislota)»"
+  },
+  {
+   "q": "Qaysi mutatsiya retseptor bog'lanishi, antigenlik yoki ferment faolligini o'zgartiradi?",
+   "c": "Missens mutatsiya",
+   "w": [
+    "Sinonim mutatsiya",
+    "Nonsens mutatsiya",
+    "Teskari mutatsiya"
+   ],
+   "x": "«Missens mutatsiyalar eng muhim: ular retseptor bog'lanishi, antigenlik yoki ferment faolligini o'zgartiradi.»"
+  },
+  {
+   "q": "RNK viruslarida mutatsiya tezligi nima sababdan yuqori?",
+   "c": "Korreksiya mexanizmi yo'q",
+   "w": [
+    "Genomi segmentlarga bo'lingan",
+    "Tanlov bosimi yuqori",
+    "Polimeraza hujayradan olinadi"
+   ],
+   "x": "«RNK viruslari yuqori tezlikda mutatsiyaga uchraydi, chunki korreksiya mexanizmi yo'q (koronavirus bundan mustasno).»"
+  },
+  {
+   "q": "Antigen shifti qaysi jarayon natijasida yuzaga keladi?",
+   "c": "Reassortatsiya natijasida",
+   "w": [
+    "Nuqtaviy mutatsiyalar to'planishidan",
+    "Reversiya natijasida",
+    "Supressor mutatsiya natijasida"
+   ],
+   "x": "«Antigen shifti: reassortatsiya natijasi, pandemiya sababi.»"
+  },
+  {
+   "q": "OIV da dori chidamliligi mutatsiyalari qaysilar?",
+   "c": "M184V va K103N",
+   "w": [
+    "H275Y va rt204",
+    "E484K va E627K",
+    "D614G va H275Y"
+   ],
+   "x": "«Dori chidamliligi mutatsiyalari: OIV (M184V, K103N), gripp (H275Y), gepatit B (rt204).»"
+  },
+  {
+   "q": "Teskari mutatsiya mutant shaklni nimaga qaytaradi?",
+   "c": "Yovvoyi tipga",
+   "w": [
+    "Supressor tipga",
+    "Harorat-sezgir tipga",
+    "Neytral tipga"
+   ],
+   "x": "«Teskari mutatsiya (reversiya) mutant shaklni qayta yovvoyi tipga qaytaradi.»"
+  },
+  {
+   "q": "Harorat-sezgir (ts) mutantlar qayerda uchraydi?",
+   "c": "Tirik vaksina shtammlarida",
+   "w": [
+    "Dori chidamliligi testida",
+    "Sekvenirlash (Sanger)",
+    "Epidemik kuzatuvda"
+   ],
+   "x": "«harorat-sezgir (ts, tirik vaksina shtammlarida), xo'jayin diapazoni (hd), blyashka morfologiyasi»"
+  },
+  {
+   "q": "SARS-CoV-2 da immun javobdan qochishni qaysi mutatsiya ta'minlaydi?",
+   "c": "E484K",
+   "w": [
+    "E627K",
+    "H275Y",
+    "M184V"
+   ],
+   "x": "«Eskeyp mutatsiyalari immun javobdan qochishni ta'minlaydi (SARS-CoV-2 E484K).»"
+  }
+ ],
+ "135": [
+  {
+   "q": "Parotit virusining genomi qanday tuzilgan?",
+   "c": "Manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "Musbat qutbli bir zanjirli RNK",
+    "Ikki zanjirli RNK",
+    "Manfiy qutbli ikki zanjirli RNK"
+   ],
+   "x": "«manfiy qutbli bir zanjirli RNK (taxminan 15,4 ming nukleotid) saqlaydi.»"
+  },
+  {
+   "q": "Parotit virusining genotiplari qaysi gen bo'yicha belgilanadi?",
+   "c": "SH geni",
+   "w": [
+    "HN geni",
+    "F geni",
+    "L geni"
+   ],
+   "x": "«Virusning bitta serotipi bor, 12 ta genotipi (A–N) ajratiladi, genotiplar SH geni bo'yicha belgilanadi.»"
+  },
+  {
+   "q": "Parotitda inkubatsiya davri qancha davom etadi?",
+   "c": "12–25 kun",
+   "w": [
+    "2–5 kun",
+    "7–10 kun",
+    "3–5 kun"
+   ],
+   "x": "«Inkubatsiya 12–25 kun (odatda 16–18).»"
+  },
+  {
+   "q": "Orxit qaysi a'zoning yallig'lanishi hisoblanadi?",
+   "c": "Moyak",
+   "w": [
+    "Tuxumdon",
+    "Oshqozon osti bezi",
+    "Quloq oldi bezi"
+   ],
+   "x": "«Orxit (moyak yallig'lanishi) balog'at yoshidan keyin erkaklarda taxminan 20–30 foiz, odatda bir tomonlama, bepushtlik kam.»"
+  },
+  {
+   "q": "Parotitda namuna kasallikning nechanchi kuniga qadar olinadi?",
+   "c": "3–5 kuniga qadar",
+   "w": [
+    "7–10 kuniga qadar",
+    "12–25 kuniga qadar",
+    "2 kuniga qadar"
+   ],
+   "x": "«Namuna kasallikning 3–5 kuniga qadar olinadi.»"
+  },
+  {
+   "q": "Parotit tashxisida RT-PZR qaysi genlarni nishon oladi?",
+   "c": "SH, N yoki F geni",
+   "w": [
+    "HN, M yoki L geni",
+    "NP, V/P yoki L geni",
+    "M, HN yoki NP geni"
+   ],
+   "x": "«Eng sezgir va tezkor usul real vaqtli RT-PZR (virus RNK ni aniqlash). Nishon SH, N yoki F geni.»"
+  },
+  {
+   "q": "Juft zardobda IgG titri necha barobar oshishi tashxisni tasdiqlaydi?",
+   "c": "4 barobar",
+   "w": [
+    "2 barobar",
+    "8 barobar",
+    "10 barobar"
+   ],
+   "x": "«Juft zardobda IgG titri 4 barobar oshishi tasdiqlaydi.»"
+  },
+  {
+   "q": "Parotit virusini ajratish usuli necha hafta davom etadi?",
+   "c": "1–2 hafta",
+   "w": [
+    "3–5 hafta",
+    "5–9 hafta",
+    "7–10 hafta"
+   ],
+   "x": "«Usul sekin (1–2 hafta) va rutin emas.»"
+  },
+  {
+   "q": "Parotitda qanday davolash qo'llanadi?",
+   "c": "Qo'llab-quvvatlovchi davolash",
+   "w": [
+    "Maxsus antiviral davo",
+    "Antibiotiklar bilan davolash",
+    "Ixtisoslashgan davolash"
+   ],
+   "x": "«Parotitga maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi: dam olish, og'riq va isitma tushiruvchilar (paratsetamol)»"
+  },
+  {
+   "q": "Ikki dozali parotit vaksinasining himoya samaradorligi taxminan qancha?",
+   "c": "88 foiz",
+   "w": [
+    "70 foiz",
+    "95 foiz",
+    "30 foiz"
+   ],
+   "x": "«Ikki doza himoya samaradorligi taxminan 88 foiz.»"
+  },
+  {
+   "q": "Parotit bemori kasallik boshlanishidan necha kungacha ajratiladi?",
+   "c": "5 kungacha",
+   "w": [
+    "2 kungacha",
+    "12 kungacha",
+    "25 kungacha"
+   ],
+   "x": "«Bemor kasallik boshlanishidan 5 kungacha ajratiladi (maktabdan chetlashtiriladi).»"
+  }
+ ]
+}

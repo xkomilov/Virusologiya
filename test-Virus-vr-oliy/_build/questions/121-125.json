@@ -1,0 +1,512 @@
+{
+ "121": [
+  {
+   "q": "Metapnevmovirus genomi taxminan qancha nukleotiddan iborat?",
+   "c": "13 ming nukleotid",
+   "w": [
+    "3–6 ming nukleotid",
+    "5–10 ming nukleotid",
+    "7–14 ming nukleotid"
+   ],
+   "x": "«manfiy qutbli bir zanjirli RNK viruslari (genomi taxminan 13 ming nukleotid), sakkizta gen kodlaydi»"
+  },
+  {
+   "q": "Metapnevmovirus infeksiyasining inkubatsiya davri qancha?",
+   "c": "3–6 kun",
+   "w": [
+    "5–10 kun",
+    "7–14 kun",
+    "1–2 hafta"
+   ],
+   "x": "«Yuqori yuqumlilik oilada va bolalar muassasalarida. Inkubatsiya davri 3–6 kun.»"
+  },
+  {
+   "q": "Metapnevmovirus uchun eng sezgir tashxis usuli qaysi?",
+   "c": "real vaqtli RT-PZR",
+   "w": [
+    "immunofluoressensiya",
+    "virus ajratish",
+    "serologiya"
+   ],
+   "x": "«Eng sezgir tashxis usuli real vaqtli teskari transkripsiya polimeraza zanjir reaksiyasi (RT-PZR).»"
+  },
+  {
+   "q": "Sekvenirlash metapnevmovirusning nimasini aniqlaydi?",
+   "c": "genotipni",
+   "w": [
+    "virus antigenini",
+    "antitelolarni",
+    "interferon javobini"
+   ],
+   "x": "«Bu rutin emas, tadqiqot uchun. Sekvenirlash genotipni aniqlaydi.»"
+  },
+  {
+   "q": "Juft zardobda qanday o'zgarish yaqinda infeksiyani ko'rsatadi?",
+   "c": "titr ko'tarilishi",
+   "w": [
+    "titr kamayishi",
+    "IgM yo'qolishi",
+    "antigen kamayishi"
+   ],
+   "x": "«Juft zardobda titr ko'tarilishi yaqinda infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Serologiya metapnevmovirus infeksiyasida asosan qayerda qo'llanadi?",
+   "c": "epidemiologik tadqiqotlarda",
+   "w": [
+    "klinik tashxis qo'yishda",
+    "differensial tashxisda",
+    "bemorlarni davolashda"
+   ],
+   "x": "«Serologiya asosan epidemiologik tadqiqotlarda, aholi immunitetini baholashda qo'llanadi.»"
+  },
+  {
+   "q": "Metapnevmovirus infeksiyasini davolash qanday xarakterga ega?",
+   "c": "qo'llab-quvvatlovchi",
+   "w": [
+    "antiviral davo",
+    "ribavirin va immunoglobulin",
+    "monoklonal antitelolar"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, bronxodilatatorlar (ayrim hollarda), kerak bo'lsa, sun'iy nafas.»"
+  },
+  {
+   "q": "Metapnevmovirus infeksiyasida antibiotiklar qachon qo'llanadi?",
+   "c": "bakterial asorat bo'lganda",
+   "w": [
+    "isitma bo'lganda",
+    "xirillash bo'lganda",
+    "gipoksemiya bo'lganda"
+   ],
+   "x": "«Antibiotiklar faqat bakterial asorat bo'lganda. Yangi dorilar va monoklonal antitelolar klinik sinovda.»"
+  },
+  {
+   "q": "Metapnevmovirus vaksinasining nishoni qaysi oqsil?",
+   "c": "F oqsili",
+   "w": [
+    "G oqsili",
+    "SH oqsili",
+    "N oqsili"
+   ],
+   "x": "«Vaksina nishoni F oqsili. U saqlangan va immunogen.»"
+  },
+  {
+   "q": "Metapnevmovirus bolalarda bronxiolit va zotiljamning necha foizini tashkil qiladi?",
+   "c": "5–10 foizi",
+   "w": [
+    "3–6 foizi",
+    "7–14 foizi",
+    "65 foizi"
+   ],
+   "x": "«U bolalarda pastki nafas yo'li infeksiyasining muhim sababi: bronxiolit va zotiljamning 5–10 foizi.»"
+  }
+ ],
+ "122": [
+  {
+   "q": "Ikkinchi denge infeksiyasi og'ir kasallik xavfini qaysi mexanizm bilan oshiradi?",
+   "c": "antitelo bog'liq kuchayish",
+   "w": [
+    "plazma sizib chiqishi",
+    "qon quyuqlashishi",
+    "gematokrit ko'tarilishi"
+   ],
+   "x": "«Ikkinchi infeksiya og'ir kasallik xavfini oshiradi (antitelo bog'liq kuchayish).»"
+  },
+  {
+   "q": "Denge isitmasining kritik davri qachon boshlanadi?",
+   "c": "isitma pasayishida",
+   "w": [
+    "isitma ko'tarilishida",
+    "toshma davrida",
+    "tiklanish davrida"
+   ],
+   "x": "«kritik (isitma pasayishida; plazma sizib chiqishi, qon ketishi, shok xavfi), tiklanish.»"
+  },
+  {
+   "q": "NS1 oqsili qonda qaysi kunlarda yuqori miqdorda topiladi?",
+   "c": "1–9-kunlarda",
+   "w": [
+    "4–10-kunlarda",
+    "2–7-kunlarda",
+    "10-kunlarda"
+   ],
+   "x": "«NS1 oqsili infeksiya boshida qonda, 1–9-kunlarda, yuqori miqdorda topiladi.»"
+  },
+  {
+   "q": "NS1 testining sezgirligi ikkilamchi infeksiyada nima uchun pastroq?",
+   "c": "antitelolar NS1 ni bog'laydi",
+   "w": [
+    "viremiya tugagan bo'ladi",
+    "IgM kechroq paydo bo'ladi",
+    "IgM kechroq ko'tariladi"
+   ],
+   "x": "«Birlamchi infeksiyada sezgirlik yuqori (80–90 foiz), ikkilamchi infeksiyada pastroq, chunki antitelolar NS1 ni bog'laydi.»"
+  },
+  {
+   "q": "IgG birlamchi denge infeksiyasida taxminan qaysi kunda paydo bo'ladi?",
+   "c": "taxminan 10-kun",
+   "w": [
+    "4–5-kundan keyin",
+    "2–7 kun",
+    "2–3 hafta o'tgach"
+   ],
+   "x": "«IgG birlamchi infeksiyada kechroq (taxminan 10-kun), ikkilamchida tez va yuqori ko'tariladi.»"
+  },
+  {
+   "q": "Flaviviruslarning aniq turini qaysi test ajratadi?",
+   "c": "neytralizatsiya testi (PRNT)",
+   "w": [
+    "NS1 antigen testi",
+    "IgM serologiyasi",
+    "IgG titri ko'tarilishi"
+   ],
+   "x": "«Aniq tur neytralizatsiya testi bilan, ya'ni blyashka kamayishi (PRNT), aniqlanadi.»"
+  },
+  {
+   "q": "Qon ketish xavfi tufayli denge isitmasida qaysi dorilardan saqlaniladi?",
+   "c": "aspirin va NSAID",
+   "w": [
+    "paratsetamol",
+    "suyuqlik davosi",
+    "gematokrit nazorati"
+   ],
+   "x": "«isitma tushirish (paratsetamol; aspirin va NSAID lardan qon ketish xavfi tufayli saqlanish)»"
+  },
+  {
+   "q": "Chivin nazoratiga qaysi chora kiradi?",
+   "c": "suv idishlarini yopish",
+   "w": [
+    "namuna saqlash",
+    "chiqindi avtoklavlash",
+    "qon surtmasi tekshirish"
+   ],
+   "x": "«Chivin nazorati: chivin urchish joylarini yo'q qilish, suv idishlarini yopish, insektitsidlar, to'rlar, repellentlar, yopiq kiyim.»"
+  },
+  {
+   "q": "Denge isitmasida gematokrit oshishi nimani aks ettiradi?",
+   "c": "qon quyuqlashishi",
+   "w": [
+    "jigar kattalashishi",
+    "trombotsitlar pasayishi",
+    "plevra suyuqligi"
+   ],
+   "x": "«Umumiy qon tahlilida trombotsitopeniya, leykopeniya, gematokrit oshishi (qon quyuqlashishi), jigar fermentlari (AST, ALT) ko'tarilishi kuzatiladi.»"
+  },
+  {
+   "q": "Denge infeksiyasida antitelolarni aniqlash uchun namuna qachon olinadi?",
+   "c": "5-kundan keyin",
+   "w": [
+    "birinchi 5–7 kunida",
+    "4–5-kundan oldin",
+    "kasallikning 1–9-kunlarida"
+   ],
+   "x": "«Virus uchun namuna kasallikning birinchi 5–7 kunida, antitelolar uchun 5-kundan keyin olinadi.»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Qaysi struktura faqat SARS-CoV-2 spayk oqsilida bor?",
+   "c": "furin qirqilish joyi",
+   "w": [
+    "TMPRSS2 qirqilish joyi",
+    "katepsin L joyi",
+    "ACE2 bog'lanish joyi"
+   ],
+   "x": "«SARS-CoV-2 da spayk oqsilida furin qirqilish joyi bor (S1/S2 chegarasida, ko'p asosli qoldiqlar), SARS-CoV da yo'q.»"
+  },
+  {
+   "q": "SARS-CoV-2 spayki ACE2 ga necha barobar yuqori yaqinlik bilan bog'lanadi?",
+   "c": "10–20 barobar",
+   "w": [
+    "2–3 barobar",
+    "3–5 barobar",
+    "29 barobar"
+   ],
+   "x": "«SARS-CoV-2 spayk oqsili ACE2 ga yuqoriroq yaqinlik (taxminan 10–20 barobar) bilan bog'lanadi.»"
+  },
+  {
+   "q": "SARS-CoV va SARS-CoV-2 genomlari qancha foiz o'xshash?",
+   "c": "taxminan 79–80 foiz",
+   "w": [
+    "taxminan 76 foiz",
+    "taxminan 10 foiz",
+    "taxminan 50 foiz"
+   ],
+   "x": "«SARS-CoV 2002–2003 yillarda paydo bo'lgan, SARS-CoV-2 2019-yil oxirida. Ularning genomi taxminan 79–80 foiz o'xshash.»"
+  },
+  {
+   "q": "SARS-CoV-2 hujayraga kirishi qaysi omillar orqali amalga oshadi?",
+   "c": "TMPRSS2 yoki katepsin L",
+   "w": [
+    "ORF3b yoki ORF8",
+    "S1 va S2 chegarasi",
+    "ACE2 va furin"
+   ],
+   "x": "«Hujayraga kirish TMPRSS2 yoki katepsin L orqali amalga oshadi.»"
+  },
+  {
+   "q": "SARS-CoV yuqumliligi qaysi davrda yuqori bo'lgan?",
+   "c": "belgilar boshlangandan keyin",
+   "w": [
+    "belgilar boshlanishidan oldin",
+    "belgisiz tashuvchilarda",
+    "epidemiya tugagandan keyin"
+   ],
+   "x": "«SARS-CoV da yuqumlilik asosan kasallik belgilari boshlangandan keyin, avj davrida (7–10-kun) edi»"
+  },
+  {
+   "q": "SARS-CoV ning umumiy letalligi qancha edi?",
+   "c": "taxminan 10 foiz",
+   "w": [
+    "taxminan 1 foiz",
+    "taxminan 8 foiz",
+    "taxminan 50 foiz"
+   ],
+   "x": "«SARS-CoV bo'yicha umumiy letallik taxminan 10 foiz (keksalarda 50 foizdan ortiq)»"
+  },
+  {
+   "q": "Qaysi dori SARS-CoV-2 uchun antiviral hisoblanadi?",
+   "c": "nirmatrelvir",
+   "w": [
+    "ribavirin",
+    "interferon",
+    "kortikosteroidlar"
+   ],
+   "x": "«SARS-CoV-2 uchun antiviral dorilar (nirmatrelvir, remdesivir, molnupiravir), kortikosteroidlar, monoklonal antitelolar mavjud.»"
+  },
+  {
+   "q": "SARS-CoV epidemiyasi qaysi choralar bilan to'xtatildi?",
+   "c": "kontaktlarni kuzatish",
+   "w": [
+    "emlash va niqob",
+    "shamollatish va testlash",
+    "antiviral dorilar va emlash"
+   ],
+   "x": "«SARS-CoV epidemiyasi bemorlarni aniqlash, izolyatsiya, kontaktlarni kuzatish va sayohat cheklovlari bilan to'xtatildi»"
+  },
+  {
+   "q": "SARS-CoV-2 klinik namunalari bilan ishlash qaysi darajada bajariladi?",
+   "c": "ikkinchi daraja",
+   "w": [
+    "uchinchi daraja",
+    "xavf guruhi 4",
+    "yuqori xavfsizlik laboratoriyasi"
+   ],
+   "x": "«SARS-CoV-2 ham ko'paytirish uchun uchinchi daraja, klinik namunalar uchun ikkinchi daraja.»"
+  },
+  {
+   "q": "Furin qirqilish farqi virusning qaysi xususiyatiga ta'sir qiladi?",
+   "c": "to'qima tropizmi",
+   "w": [
+    "genom o'xshashligi",
+    "ORF8 genlari",
+    "retseptor domeni"
+   ],
+   "x": "«Bu farq virusning to'qima tropizmi va yuqori nafas yo'llarida samarali ko'payishiga ta'sir qiladi.»"
+  }
+ ],
+ "124": [
+  {
+   "q": "RNK da timin o'rniga qaysi azot asosi bor?",
+   "c": "uratsil",
+   "w": [
+    "adenin",
+    "guanin",
+    "sitozin"
+   ],
+   "x": "«DNK dan farqi: riboza (dezoksiriboza emas), uratsil (timin o'rniga) va odatda bir zanjirli.»"
+  },
+  {
+   "q": "Eukariot mRNK ning 5' uchida qaysi tuzilma bor?",
+   "c": "qalpoqcha",
+   "w": [
+    "antikodon",
+    "halqalar",
+    "riboza"
+   ],
+   "x": "«Eukariotlarda mRNK 5' qalpoqcha va 3' poli-A dumga ega, bu barqarorlik va translyatsiyani ta'minlaydi.»"
+  },
+  {
+   "q": "tRNK ning 3' uchiga qaysi birikma bog'lanadi?",
+   "c": "aminokislota",
+   "w": [
+    "fosfat",
+    "dezoksiriboza",
+    "peptid"
+   ],
+   "x": "«Antikodon mRNK kodoni bilan juftlashadi, 3' uchi aminokislota bilan bog'lanadi.»"
+  },
+  {
+   "q": "rRNK hujayra RNK sining qancha qismini tashkil qiladi?",
+   "c": "80 foizdan ortig'ini",
+   "w": [
+    "3–5 foizini",
+    "10 foizdan ortig'ini",
+    "50 foizdan ortig'ini"
+   ],
+   "x": "«Ribosomal RNK, ya'ni rRNK, ribosomaning asosiy tarkibiy va katalitik qismi. U hujayra RNK sining 80 foizdan ortig'ini tashkil qiladi.»"
+  },
+  {
+   "q": "Peptid bog'ini hosil qiluvchi markazni qaysi RNK hosil qiladi?",
+   "c": "rRNK",
+   "w": [
+    "tRNK",
+    "mRNK",
+    "snRNK"
+   ],
+   "x": "«rRNK peptid bog'ini hosil qiluvchi peptidiltransferaza markazini hosil qiladi.»"
+  },
+  {
+   "q": "rRNK ni kimyoviy modifikatsiya qiluvchi RNK qaysi?",
+   "c": "snoRNK",
+   "w": [
+    "snRNK",
+    "miRNK",
+    "lncRNK"
+   ],
+   "x": "«Kichik yadro RNK lari (snRNK) splaysosoma tarkibida mRNK splaysingida ishtirok etadi. Kichik nukleolyar RNK (snoRNK) rRNK ni kimyoviy modifikatsiya qiladi.»"
+  },
+  {
+   "q": "MikroRNK taxminan necha nukleotidli bo'ladi?",
+   "c": "22 nukleotid",
+   "w": [
+    "76–90 nukleotid",
+    "200 dan ortiq nukleotid",
+    "28 nukleotid"
+   ],
+   "x": "«MikroRNK (miRNK) taxminan 22 nukleotidli, gen ifodasini boshqaruvchi kichik RNK.»"
+  },
+  {
+   "q": "miRNK va siRNK qaysi ferment bilan hosil bo'ladi?",
+   "c": "Dicer fermenti",
+   "w": [
+    "Cas fermenti",
+    "RNKaza",
+    "telomeraza"
+   ],
+   "x": "«Ular Dicer fermenti bilan hosil bo'ladi, RISC kompleksiga kiradi.»"
+  },
+  {
+   "q": "Uzun kodlamaydigan XIST RNK qaysi jarayonda ishtirok etadi?",
+   "c": "X-xromosoma inaktivatsiyasida",
+   "w": [
+    "mRNK splaysingida",
+    "rRNK modifikatsiyasida",
+    "transpozonlarni bostirishda"
+   ],
+   "x": "«oqsilni kodlamaydi, lekin xromatin tuzilishi, transkripsiya va hujayra signalizatsiyasini boshqaradi. Ular, ya'ni XIST, X-xromosoma inaktivatsiyasida ishtirok etadi.»"
+  },
+  {
+   "q": "Transpozonlarni bostirib, genom barqarorligini saqlovchi RNK qaysi?",
+   "c": "piRNK",
+   "w": [
+    "sirkRNK",
+    "lncRNK",
+    "siRNK"
+   ],
+   "x": "«PIWI-o'zaro ta'sirlashuvchi RNK (piRNK) transpozonlarni bostirib, genom barqarorligini saqlaydi.»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Qaysi gipotezaga ko'ra viruslar avval mustaqil hujayra organizmlar bo'lgan?",
+   "c": "regressiv gipoteza",
+   "w": [
+    "virus-birinchi gipotezasi",
+    "hujayradan qochish gipotezasi",
+    "qo'shma evolyutsiya gipotezasi"
+   ],
+   "x": "«Regressiv, ya'ni qisqarish, gipotezaga ko'ra viruslar avval mustaqil hujayra organizmlar bo'lgan, parazit hayot tarziga o'tib, o'z genlarining ko'p qismini yo'qotgan.»"
+  },
+  {
+   "q": "Hujayradan qochish gipotezasiga ko'ra viruslar nimadan kelib chiqqan?",
+   "c": "hujayra genetik elementlaridan",
+   "w": [
+    "RNK dunyosi molekulalaridan",
+    "gigant viruslar genomidan",
+    "parazit hujayralar genlaridan"
+   ],
+   "x": "«viruslar hujayra genetik elementlaridan (plazmidlar, transpozonlar, RNK) kelib chiqib, hujayradan mustaqil bo'lib qolgan.»"
+  },
+  {
+   "q": "Virus-birinchi gipotezasini qaysi tuzilmalar qo'llab-quvvatlaydi?",
+   "c": "viroidlar",
+   "w": [
+    "plazmidlar",
+    "endogen retroviruslar",
+    "gigant viruslar"
+   ],
+   "x": "«Hujayralar ularning ichida yoki ularning o'zaro ta'sirida paydo bo'lgan. Viroidlar bu g'oyani qo'llab-quvvatlaydi.»"
+  },
+  {
+   "q": "Qaysi viruslar regressiv gipotezaning dalili sifatida keltiriladi?",
+   "c": "gigant viruslar",
+   "w": [
+    "retroviruslar",
+    "bakteriofaglar",
+    "RNK viruslari"
+   ],
+   "x": "«Dalil: gigant viruslar (Mimivirus, Pandoravirus) juda katta genom va ba'zi translyatsiya genlariga ega.»"
+  },
+  {
+   "q": "Genomik tahlil viruslar kelib chiqishi haqida nimani ko'rsatadi?",
+   "c": "bir necha mustaqil kelib chiqish",
+   "w": [
+    "bitta umumiy kelib chiqish",
+    "hujayradan oldin kelib chiqish",
+    "monofiletik kelib chiqish"
+   ],
+   "x": "«Genomik tahlil virus oilalari bir necha mustaqil kelib chiqishga ega ekanligini ko'rsatadi: viruslar monofiletik emas, ya'ni bitta umumiy ajdod yo'q.»"
+  },
+  {
+   "q": "RNK dunyosida RNK qaysi vazifalarni bajargan?",
+   "c": "genetik axborot va katalitik vazifalarni",
+   "w": [
+    "kapsid oqsili va genom vazifalarini",
+    "transpozon va plazmid vazifalarini",
+    "vaksina va dori vazifalarini"
+   ],
+   "x": "«RNK dunyosi gipotezasiga ko'ra hayot RNK dan boshlangan: RNK genetik axborot va katalitik vazifalarni bajargan.»"
+  },
+  {
+   "q": "Platsenta oqsili sinsitin qaysi kelib chiqishga ega?",
+   "c": "retrovirus kelib chiqishi",
+   "w": [
+    "plazmid kelib chiqishi",
+    "transpozon kelib chiqishi",
+    "gigant virus kelib chiqishi"
+   ],
+   "x": "«Viruslar xo'jayin genomiga qo'shilgan (endogen retroviruslar) va hujayra evolyutsiyasiga hissa qo'shgan: platsenta oqsili sinsitin retrovirus kelib chiqishiga ega.»"
+  },
+  {
+   "q": "OIV qaysi hayvonlardan odamga o'tgan?",
+   "c": "primatlardan",
+   "w": [
+    "ko'rshapalaklardan",
+    "qushlardan",
+    "cho'chqalardan"
+   ],
+   "x": "«Misol: OIV (primatlardan), SARS-CoV-2 (ko'rshapalaklardan), gripp pandemiyalari (qushlar va cho'chqalardan), Ebola.»"
+  },
+  {
+   "q": "Chechak virusini vaksina bilan yo'q qilishga qaysi xususiyat imkon berdi?",
+   "c": "kam o'zgaruvchan, hayvon rezervuarsiz",
+   "w": [
+    "yuqori mutatsiya tezligi va reassortatsiya",
+    "hayvon rezervuari va gorizontal gen o'tkazish",
+    "doimiy yangilanuvchi vaksina"
+   ],
+   "x": "«Chechak virusining evolyutsiyasi va barqarorligi, shuningdek vaksina bilan yo'q qilinishi, strategiya samaradorligini ko'rsatdi: kam o'zgaruvchan, hayvon rezervuarsiz virus.»"
+  },
+  {
+   "q": "Taktika darajasida filogenetika nimani ko'rsatadi?",
+   "c": "tarqalish yo'llarini",
+   "w": [
+    "yangi variantlarni",
+    "chidamlilik monitoringini",
+    "epidemik tayyorgarlik rejalarini"
+   ],
+   "x": "«genom sekvenirlash yangi variantlarni aniqlaydi, filogenetika tarqalish yo'llarini ko'rsatadi, epidemik chiqishlarda manba aniqlanadi»"
+  }
+ ]
+}

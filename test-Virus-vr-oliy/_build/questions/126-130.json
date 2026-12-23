@@ -1,0 +1,512 @@
+{
+ "126": [
+  {
+   "q": "Zika virusining asosiy yuqish yo'li qaysi?",
+   "c": "zararlangan Aedes chivini chaqishi",
+   "w": [
+    "homiladorlikda platsenta orqali",
+    "jinsiy aloqa orqali",
+    "qon quyish orqali"
+   ],
+   "x": "«Asosiy yo'l: zararlangan Aedes chivini chaqishi.»"
+  },
+  {
+   "q": "Zika infeksiyasi taxminan necha foizda belgisiz kechadi?",
+   "c": "taxminan 80 foiz",
+   "w": [
+    "taxminan 50 foiz",
+    "taxminan 20 foiz",
+    "taxminan 10 foiz"
+   ],
+   "x": "«Zika infeksiyasi ko'pincha belgisiz (taxminan 80 foiz).»"
+  },
+  {
+   "q": "Zika infeksiyasida inkubatsiya davri qancha davom etadi?",
+   "c": "3–14 kun",
+   "w": [
+    "2–7 kun",
+    "7–14 kun",
+    "3–7 kun"
+   ],
+   "x": "«Kasallik 2–7 kun davom etadi. Inkubatsiya 3–14 kun.»"
+  },
+  {
+   "q": "Homiladorlikda Zika virusi qaysi tug'ma nuqsonni chaqiradi?",
+   "c": "mikrosefaliya",
+   "w": [
+    "Gilen-Barre sindromi",
+    "dog'li-papulali toshma",
+    "konyunktivit"
+   ],
+   "x": "«Homiladorlikda virus homilaga o'tib, tug'ma Zika sindromini chaqiradi: mikrosefaliya, bosh miya nuqsonlari»"
+  },
+  {
+   "q": "Tug'ma Zika sindromi xavfi homiladorlikning qaysi davrida eng yuqori?",
+   "c": "birinchi trimestrida",
+   "w": [
+    "ikkinchi trimestrida",
+    "uchinchi trimestrida",
+    "ikkinchi-uchinchi trimestrida"
+   ],
+   "x": "«Xavf homiladorlikning birinchi trimestrida eng yuqori.»"
+  },
+  {
+   "q": "Zikada eng o'ziga xos serologik usul qaysi?",
+   "c": "blyashka kamayishi neytralizatsiya testi",
+   "w": [
+    "IgM-capture immunoferment tahlili",
+    "juft zardoblarda IgG ko'tarilishi",
+    "real vaqtli RT-PZR"
+   ],
+   "x": "«Blyashka kamayishi neytralizatsiya testi (PRNT) eng o'ziga xos serologik usul.»"
+  },
+  {
+   "q": "Siydikda RT-PZR bilan Zika virusi RNK si kasallikning necha kunigacha aniqlanadi?",
+   "c": "14 kungacha",
+   "w": [
+    "7 kungacha",
+    "5 kungacha",
+    "30 kungacha"
+   ],
+   "x": "«zardob va siydikda, kasallikning birinchi 7 kunida, siydikda 14 kungacha.»"
+  },
+  {
+   "q": "Qaysi virus Zika virusi bilan qarindosh bo'lib, serologik o'zaro reaksiya beradi?",
+   "c": "G'arbiy Nil virusi",
+   "w": [
+    "qizilcha virusi",
+    "sitomegalovirus",
+    "parvovirus B19"
+   ],
+   "x": "«Virus denge, sariq isitma, G'arbiy Nil va yapon ensefaliti viruslari bilan qarindosh»"
+  },
+  {
+   "q": "Zika infeksiyasida isitma va og'riq uchun qaysi dori beriladi?",
+   "c": "paratsetamol",
+   "w": [
+    "aspirin va NSAID",
+    "antiviral davo",
+    "suyuqlik va dam olish"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi: dam olish, suyuqlik, isitma va og'riq uchun paratsetamol.»"
+  },
+  {
+   "q": "Kasallikning birinchi 7 kunida qaysi namunalar olinadi?",
+   "c": "zardob va siydik",
+   "w": [
+    "so'lak va sperma",
+    "kindik qoni va platsenta",
+    "amnion suyuqligi"
+   ],
+   "x": "«Birinchi 7 kunda zardob va siydik, undan keyin siydik va serologiya.»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Elektron mikroskop qanday ajrata olish chegarasiga ega?",
+   "c": "0,1–1 nm gacha",
+   "w": [
+    "20–300 nm gacha",
+    "200 nm gacha",
+    "50–100 nm gacha"
+   ],
+   "x": "«elektron mikroskop 0,1–1 nm gacha ajrata oladi.»"
+  },
+  {
+   "q": "Qaysi mikroskop elektronlar yupqa namuna orqali o'tishi bilan ichki tuzilishni ko'rsatadi?",
+   "c": "transmission elektron mikroskop",
+   "w": [
+    "skanerlovchi elektron mikroskop",
+    "atomik kuch mikroskopi",
+    "optik mikroskop"
+   ],
+   "x": "«Transmission elektron mikroskop (TEM) elektronlar yupqa namuna orqali o'tishi bilan ichki tuzilishni ko'rsatadi.»"
+  },
+  {
+   "q": "Salbiy kontrastda virus qaysi og'ir metall tuzi bilan bo'yaladi?",
+   "c": "uranil atsetat",
+   "w": [
+    "osmiy tetroksid",
+    "glutar aldegid",
+    "qo'rg'oshin"
+   ],
+   "x": "«og'ir metall tuzi (fosfovolfram kislota, uranil atsetat)»"
+  },
+  {
+   "q": "Ultratonkli kesmalar ultramikrotomda qanday qalinlikda kesiladi?",
+   "c": "50–100 nm qalinlikda",
+   "w": [
+    "20–50 nm qalinlikda",
+    "100–300 nm qalinlikda",
+    "1–10 nm qalinlikda"
+   ],
+   "x": "«ultramikrotomda 50–100 nm qalinlikda kesiladi.»"
+  },
+  {
+   "q": "Elektron mikroskopda birinchi marta qaysi virus ko'rilgan?",
+   "c": "tamaki mozaikasi virusi",
+   "w": [
+    "g'ishtsimon chechak virusi",
+    "qobiqli gerpesvirus",
+    "sharsimon gripp virusi"
+   ],
+   "x": "«1939-yilda tamaki mozaikasi virusi birinchi marta ko'rilgan.»"
+  },
+  {
+   "q": "Elektron mikroskopiya najasda qaysi virusni ko'rsatadi?",
+   "c": "rotavirus",
+   "w": [
+    "poliomavirus",
+    "suvchechak virusi",
+    "gerpesvirus"
+   ],
+   "x": "«najas (rotavirus, adenovirus, norovirus, astrovirus), pufakcha suyuqligi (gerpes, poksviruslar, suvchechak), siydik (poliomavirus)»"
+  },
+  {
+   "q": "Salbiy kontrastda virus zarrachalari soni kamida qancha bo'lishi kerak?",
+   "c": "10^5–10^6 zarracha/ml",
+   "w": [
+    "10^2–10^3 zarracha/ml",
+    "10^3–10^4 zarracha/ml",
+    "10^8–10^9 zarracha/ml"
+   ],
+   "x": "«kamida 10^5–10^6 zarracha/ml.»"
+  },
+  {
+   "q": "Elektron mikroskopiyada qaysi viruslar morfologiyasi o'xshash bo'lgani sababli turini ajratish qiyin?",
+   "c": "poksviruslar va gerpesviruslar",
+   "w": [
+    "koronaviruslar va rabdoviruslar",
+    "filoviruslar va koronaviruslar",
+    "rotavirus va adenovirus"
+   ],
+   "x": "«Poksviruslar va gerpesviruslar morfologiyasi o'xshash»"
+  },
+  {
+   "q": "Koronaviruslar elektron mikroskopda qanday ko'rinadi?",
+   "c": "toj shaklidagi tikanlar",
+   "w": [
+    "o'q shaklidagi zarracha",
+    "ipsimon zarracha",
+    "katta g'isht"
+   ],
+   "x": "«koronaviruslar toj shaklidagi tikanlar, rabdoviruslar o'q shaklida, filoviruslar ipsimon.»"
+  },
+  {
+   "q": "Vaksina ishlab chiqarishda elektron mikroskopiya nimani baholaydi?",
+   "c": "virus tozaligi va agregatsiyasi",
+   "w": [
+    "virus tirikligi haqida ma'lumot",
+    "antitelolar sifati va tuzilishi",
+    "kapsomerlar soni va shakli"
+   ],
+   "x": "«Vaksina ishlab chiqarishda elektron mikroskopiya virus tozaligi va agregatsiyasini baholaydi.»"
+  }
+ ],
+ "128": [
+  {
+   "q": "EBV B-limfotsitlarga qaysi retseptor orqali kiradi?",
+   "c": "CD21 (CR2)",
+   "w": [
+    "CD8 retseptori",
+    "LMP1 oqsili",
+    "EBNA2 oqsili"
+   ],
+   "x": "«Virus B-limfotsitlarga gp350 orqali CD21 (CR2) retseptoriga bog'lanib kiradi»"
+  },
+  {
+   "q": "EBV ning umrbod rezervuari qaysi hujayralar?",
+   "c": "xotira B-hujayralar",
+   "w": [
+    "epiteliy hujayralar",
+    "CD8 T-hujayralar",
+    "atipik mononuklearlar"
+   ],
+   "x": "«Xotira B-hujayralar virusning umrbod rezervuari.»"
+  },
+  {
+   "q": "EBV ning asosiy yuqish yo'li qaysi?",
+   "c": "so'lak orqali",
+   "w": [
+    "qon quyish orqali",
+    "jinsiy yo'l orqali",
+    "havo-tomchi yo'li"
+   ],
+   "x": "«Asosiy yo'l so'lak orqali: o'pish»"
+  },
+  {
+   "q": "Infeksion mononukleozda ampitsillin bilan nima paydo bo'lishi mumkin?",
+   "c": "ba'zan toshma",
+   "w": [
+    "taloq yorilishi",
+    "gemolitik anemiya",
+    "nafas yo'llari obstruksiyasi"
+   ],
+   "x": "«ba'zan toshma (ampitsillin bilan)»"
+  },
+  {
+   "q": "EBV bilan bog'liq qaysi o'sma Afrikada endemik?",
+   "c": "Burkitt limfomasi",
+   "w": [
+    "Hodgkin limfomasi",
+    "nazofaringeal karsinoma",
+    "oshqozon karsinomasi"
+   ],
+   "x": "«EBV Burkitt limfomasi (Afrikada endemik), Hodgkin limfomasi»"
+  },
+  {
+   "q": "Paul-Bunnell-Davidson reaksiyasi qaysi antitelolarni aniqlaydi?",
+   "c": "geterofil antitelolarni",
+   "w": [
+    "VCA-IgM antitelolarni",
+    "EBNA-IgG antitelolarni",
+    "EA-IgG antitelolarni"
+   ],
+   "x": "«geterofil antitelolarni (qo'y yoki ot eritrotsitlarini agglyutinatsiya qiluvchi) aniqlaydi.»"
+  },
+  {
+   "q": "Birlamchi EBV infeksiyasida serologik natija qanday bo'ladi?",
+   "c": "VCA-IgM musbat, EBNA manfiy",
+   "w": [
+    "VCA-IgG va EBNA musbat",
+    "VCA-IgM manfiy, EBNA musbat",
+    "EA-IgG va VCA-IgG yuqori"
+   ],
+   "x": "«Birlamchi infeksiya: VCA-IgM musbat, EBNA manfiy.»"
+  },
+  {
+   "q": "O'sma to'qimasida EBV mavjudligining oltin standarti qaysi usul?",
+   "c": "EBER ga in situ gibridizatsiya",
+   "w": [
+    "EBV DNK PZR",
+    "VCA-IgM serologiyasi",
+    "geterofil antitelolar testi"
+   ],
+   "x": "«EBER ga in situ gibridizatsiya (EBER-ISH) o'sma to'qimasida EBV mavjudligining oltin standarti.»"
+  },
+  {
+   "q": "Taloq yorilishi xavfi tufayli kontaktli sportdan qancha vaqt saqlanish kerak?",
+   "c": "3–4 hafta",
+   "w": [
+    "1–2 hafta",
+    "4–6 hafta",
+    "2–4 hafta"
+   ],
+   "x": "«Taloq yorilishi xavfi tufayli 3–4 hafta kontaktli sportdan saqlanish.»"
+  },
+  {
+   "q": "Mononukleozda qon tahlilida atipik mononuklear hujayralar qancha foizdan ko'p topiladi?",
+   "c": "10 foizdan ko'p",
+   "w": [
+    "20 foizdan ko'p",
+    "50 foizdan ko'p",
+    "90 foizdan ko'p"
+   ],
+   "x": "«Qon tahlilida limfotsitoz va atipik mononuklear hujayralar (10 foizdan ko'p) topiladi»"
+  }
+ ],
+ "129": [
+  {
+   "q": "Viruslarni izolyatsiya qilish nimani anglatadi?",
+   "c": "tirik virusni o'stirib olish",
+   "w": [
+    "virus RNK sini aniqlash",
+    "antigen xossalarini aniqlash",
+    "genotipni aniqlash"
+   ],
+   "x": "«klinik yoki tabiiy namunadan tirik virusni sezgir sistemada, ya'ni hujayra kulturasi, tovuq embrioni, laboratoriya hayvoni, o'stirib olishdir»"
+  },
+  {
+   "q": "Gripp virusi izolyatsiyasi uchun qaysi hujayra liniyasi mos?",
+   "c": "MDCK hujayra liniyasi",
+   "w": [
+    "Vero hujayra liniyasi",
+    "RD hujayra liniyasi",
+    "HEp-2 hujayra liniyasi"
+   ],
+   "x": "«Har bir virus uchun mos hujayra liniyasi bor: gripp uchun MDCK»"
+  },
+  {
+   "q": "Qaysi viruslar sekin o'sadi va 2–4 hafta kuzatishni talab qiladi?",
+   "c": "sitomegalovirus va adenovirus",
+   "w": [
+    "enteroviruslar va HSV",
+    "gripp va enteroviruslar",
+    "Ebola va Qrim-Kongo"
+   ],
+   "x": "«Sekin o'sadigan viruslar (sitomegalovirus, adenovirus) uchun kuzatish 2–4 hafta»"
+  },
+  {
+   "q": "Ko'p passaj natijasida virusda nima paydo bo'ladi?",
+   "c": "moslashish mutatsiyalari",
+   "w": [
+    "neytralizatsiya reaksiyasi",
+    "blyashka hosil bo'lishi",
+    "sitopatik ta'sir"
+   ],
+   "x": "«ko'p passaj virus xossalarini o'zgartiradi (moslashish mutatsiyalari).»"
+  },
+  {
+   "q": "Izolyatsiyaning birinchi afzalligi nima?",
+   "c": "tirik, yuqumli virus olinadi",
+   "w": [
+    "virus nuklein kislotasi aniqlanadi",
+    "natija soatlarda tayyor bo'ladi",
+    "tashxis xavfsizroq bo'ladi"
+   ],
+   "x": "«Izolyatsiyaning birinchi afzalligi: tirik, yuqumli virus olinadi.»"
+  },
+  {
+   "q": "Izolyatsiyaning ikkinchi afzalligi qaysi?",
+   "c": "yangi, kutilmagan viruslarni topish",
+   "w": [
+    "antigen dreyfini kuzatish",
+    "vaksina shtammini tayyorlash",
+    "yuqumlilik muddatini baholash"
+   ],
+   "x": "«Ikkinchi afzallik: yangi, kutilmagan viruslarni topish.»"
+  },
+  {
+   "q": "Qaysi virus oddiy hujayra kulturasida o'smaydi?",
+   "c": "gepatit B virusi",
+   "w": [
+    "gripp virusi",
+    "poliovirus",
+    "enteroviruslar"
+   ],
+   "x": "«ba'zi viruslar (gepatit B, C, papilloma, norovirus) oddiy kulturada o'smaydi.»"
+  },
+  {
+   "q": "Xavfli viruslarni izolyatsiya qilish qaysi darajadagi laboratoriyalarda o'tkaziladi?",
+   "c": "3–4 daraja",
+   "w": [
+    "1–2 daraja",
+    "2–3 daraja",
+    "1 daraja"
+   ],
+   "x": "«yuqori xavfsizlik (3–4 daraja) laboratoriyalarida, maxsus ruxsat bilan o'tkaziladi.»"
+  },
+  {
+   "q": "Tovuq embrioni qaysi viruslar uchun ishlatilgan?",
+   "c": "gripp va parotit",
+   "w": [
+    "Koksaki va arbovirus",
+    "poliovirus va qizamiq",
+    "gerpes va quturish"
+   ],
+   "x": "«Tovuq embrioni gripp va parotit uchun, emizikli sichqonchalar Koksaki va arbovirus uchun ishlatilgan.»"
+  },
+  {
+   "q": "PZR o'lik virus RNK sini ham aniqlasa, yuqumli virus mavjudligini qaysi usul tasdiqlaydi?",
+   "c": "virusni izolyatsiya qilish",
+   "w": [
+    "virus titrlash",
+    "virus identifikatsiyasi",
+    "passajlar o'tkazish"
+   ],
+   "x": "«PZR o'lik virus RNK sini ham aniqlaydi, izolyatsiya esa yuqumli virus mavjudligini tasdiqlaydi.»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Immunoglobulinning og'ir zanjiri (H) molekulyar massasi qancha?",
+   "c": "taxminan 50–70 kDa",
+   "w": [
+    "taxminan 25 kDa",
+    "taxminan 150 kDa",
+    "taxminan 900 kDa"
+   ],
+   "x": "«ikkita bir xil og'ir zanjir (H, taxminan 50–70 kDa)»"
+  },
+  {
+   "q": "Fc bo'lagi qaysi tuzilmalar bilan o'zaro ta'sirlashadi?",
+   "c": "komplement va hujayra retseptorlari",
+   "w": [
+    "antigenning komplementar epitopi",
+    "yengil zanjirning V domenlari",
+    "og'ir zanjirning V domenlari"
+   ],
+   "x": "«Fab bo'lagi antigen bilan bog'lanadi, Fc bo'lagi esa komplement va hujayra retseptorlari bilan o'zaro ta'sirlashadi.»"
+  },
+  {
+   "q": "Qaysi sinf immunoglobulini platsentadan o'tib, chaqaloqni passiv himoyalaydi?",
+   "c": "IgG immunoglobulini",
+   "w": [
+    "IgM immunoglobulini",
+    "IgA immunoglobulini",
+    "IgE immunoglobulini"
+   ],
+   "x": "«IgG platsentadan o'tadi va chaqaloqni passiv himoyalaydi.»"
+  },
+  {
+   "q": "IgM pentamerini birlashtiradigan zanjir qaysi?",
+   "c": "J zanjir",
+   "w": [
+    "yengil zanjir",
+    "og'ir zanjir",
+    "lambda zanjir"
+   ],
+   "x": "«IgM pentamer (5 monomer, J zanjir bilan), 900 kDa, eng katta immunoglobulin.»"
+  },
+  {
+   "q": "Shilliq qavat immunitetini qaysi shakl ta'minlaydi?",
+   "c": "sekretor IgA",
+   "w": [
+    "serum IgA",
+    "IgM pentamer",
+    "IgD retseptor"
+   ],
+   "x": "«Sekretor IgA shilliq qavat immunitetini ta'minlaydi, viruslarni epiteliyga yopishishdan to'sadi.»"
+  },
+  {
+   "q": "IgD asosan qayerda retseptor sifatida bo'ladi?",
+   "c": "B-limfotsitlar yuzasida",
+   "w": [
+    "plazma hujayralari yuzasida",
+    "mast hujayralar yuzasida",
+    "shilliq qavatlarda"
+   ],
+   "x": "«IgD asosan B-limfotsitlar yuzasida retseptor sifatida bo'ladi»"
+  },
+  {
+   "q": "Antitelo xilma-xilligi qaysi jarayon bilan ta'minlanadi?",
+   "c": "V(D)J gen segmentlarining qayta guruhlanishi",
+   "w": [
+    "disulfid bog'lanishlar hosil bo'lishi",
+    "Fc bo'lagining kristallanishi",
+    "komplementning faollashuvi"
+   ],
+   "x": "«Xilma-xillik V(D)J gen segmentlarining qayta guruhlanishi, junksional xilma-xillik, somatik giper-mutatsiya»"
+  },
+  {
+   "q": "Neytrallovchi antitelolar nimaning ko'rsatkichi hisoblanadi?",
+   "c": "vaksina samaradorligi",
+   "w": [
+    "komplement faolligi",
+    "allergik reaksiya",
+    "IgG yarim yemirilishi"
+   ],
+   "x": "«Neytrallovchi antitelolar himoya immunitetining asosi va vaksina samaradorligining ko'rsatkichi.»"
+  },
+  {
+   "q": "Onaning IgG si chaqaloqda qancha passiv immunitet beradi?",
+   "c": "3–6 oy davom etadi",
+   "w": [
+    "1–2 oy davom etadi",
+    "12–24 oy davom etadi",
+    "18 oygacha davom etadi"
+   ],
+   "x": "«Bu immunitet 3–6 oy davom etadi va chaqaloq emlash jadvaliga ta'sir qiladi.»"
+  },
+  {
+   "q": "Pepsin fermenti qaysi bo'lakni hosil qiladi?",
+   "c": "F(ab')2 bo'lagini",
+   "w": [
+    "ikkita Fab bo'lagini",
+    "bitta Fc bo'lagini",
+    "antigen bog'lovchi bo'lak"
+   ],
+   "x": "«Pepsin fermenti F(ab')2 bo'lagini hosil qiladi (ikki antigen bog'lovchi joy).»"
+  }
+ ]
+}
