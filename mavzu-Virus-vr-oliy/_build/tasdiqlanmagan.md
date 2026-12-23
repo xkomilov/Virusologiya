@@ -24,3 +24,8 @@
 - 039 (parranda grippi): davolash va tezkor test sezgirligi bo'yicha gaplar WHO gripp qo'llanmasi (WFLU) bilan aniq solishtirilmagan.
 - 040 (immunoblot): OIV immunoblot band mezonlari ishlab chiqaruvchiga bog'liq, aniq mezon kiritilmagan.
 - 056, 057: enterovirus tasnifi, HBV genomi tafsilotlari (genotiplar soni A–J, o'qish ramkalari) darslik va umumiy bilimga tayanadi.
+
+## 061–065
+- 061 (laminar shkaflar): HEPA samaradorligi (99,97 % / 0,3 mkm), sinflar va A2/B2 havo nisbati WHO biosafety qo'llanmasi (4-nashr) va kutubxonadagi slaydlar asosida umumiy bayon qilingan; ISO 14644/EN 12469 kabi aniq me'yoriy hujjatlar bilan solishtirilmagan.
+- 062, 064: WCAN havolasi WHO HPV ma'lumot varaqasi va IARC Monografiyalari 100B ni birlashtiradi; ikkala manba sahifalari ochib o'qilmagan.
+- 063: parvovirus B19 bo'yicha raqamlar (homila xavfi 5–10 %) umumiy bilimga tayanadi.
