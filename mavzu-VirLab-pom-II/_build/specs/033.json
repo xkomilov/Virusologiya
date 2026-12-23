@@ -1,0 +1,160 @@
+{
+ "number": 33,
+ "title": "33. Gepatit C virusining xossalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gepatit C virusi (HCV, Hepacivirus hominis) - Flaviviridae oilasining Hepacivirus avlodiga mansub, jigarni zararlaydigan o'ramli, musbat qutbli bir zanjirli RNK virusi. U o'tkir va surunkali gepatit C, jigar sirrozi va gepatotsellulyar karsinomani chaqiradi. Virus yuqori o'zgaruvchan, shu sababli vaksina yaratilmagan. [1, 2]",
+    "Ushbu mavzuda gepatit C virusining tasnifi, tuzilishi, genomi, oqsillari, genotiplari, chidamliligi, replikatsiyasi va laboratoriya xossalari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tarixi",
+   "content": [
+    "Virus 1989 yilda M. Houghton, Q.-L. Choo va G. Kuo tomonidan «parenteral yo'l bilan yuqadigan A ham B ham bo'lmagan gepatit» qo'zg'atuvchisi sifatida molekulyar klonlash bilan aniqlangan. 2020 yilda Nobel mukofoti (Alter, Houghton, Rice). Virus hujayra kulturasida 2005 yilda o'stirilgan. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Tasnif",
+   "content": [
+    "HCV Flaviviridae oilasi, Hepacivirus avlodi, Hepacivirus hominis turiga kiradi. 8 genotip (1-8) va 90 dan ortiq kichik tip. Genotiplar nukleotid ketma-ketligi bo'yicha 30 foiz farqlanadi. Genotip 1 (1a, 1b) eng ko'p, 3 Janubiy Osiyoda, 4 Yaqin Sharqda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Morfologiya",
+   "content": [
+    "Virion sharsimon, diametri 55-65 nm, lipid o'ramli. O'ramda E1 va E2 glikoproteinlar, ichida kapsid (core oqsili) va RNK. Virion qonda lipoproteinlar (VLDL, LDL) bilan bog'langan lipo-viro-zarracha sifatida aylanadi, shu sababli zichligi past. Bu antitelodan himoyalanishga yordam beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genom",
+   "content": [
+    "Genom - musbat qutbli bir zanjirli RNK (9,6 ming nukleotid), bitta uzun o'qish ramkasi (3000 aminokislotali poliprotein), 5' va 3' uchlarida tarjima qilinmaydigan (UTR) hududlar. 5'-UTR da IRES (ichki ribosoma kirish joyi) translatsiyani boshqaradi. Genomda qalpoqcha yo'q. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oqsillar",
+   "content": [
+    "Poliprotein hujayra va virus proteazalari bilan 10 oqsilga bo'linadi: strukturaviy - core, E1, E2, p7; nostrukturaviy - NS2, NS3 (proteaza/xelikaza), NS4A, NS4B, NS5A, NS5B (RNK-bog'liq RNK-polimeraza). Nostrukturaviy oqsillar antivirus dorilar nishoni. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Antivirus dori nishonlari",
+   "content": [
+    "DAA (to'g'ridan-to'g'ri ta'sir etuvchi antivirus) guruhlari: NS3/4A proteaza ingibitorlari (-previr: glekaprevir, voksilaprevir), NS5A ingibitorlari (-asvir: velpatasvir, ledipasvir, pibrentasvir), NS5B polimeraza ingibitorlari (-buvir: sofosbuvir). Kombinatsiya 95-99 foiz tuzalish beradi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "O'zgaruvchanlik",
+   "content": [
+    "HCV RNK-polimerazasi xatolarni tuzatmaydi, shu sababli virus bemor ichida kvazituzilmalar (bir-biridan farq qiluvchi variantlar) hosil qiladi. Eng o'zgaruvchan joy - E2 oqsilining gipervariabel hududi (HVR1), neytrallovchi antitelolar nishoni. Natijada immun qochish va surunkalilik. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Antigen xossalari",
+   "content": [
+    "Core, NS3, NS4 va NS5 oqsillari antigen xossalariga ega. Anti-HCV (ELISA) bu antigenlarga antitelolar. Virus neytrallovchi antitelolari kam samarali, tez mutatsiya. Himoya immuniteti hosil bo'lmaydi, shu sababli qayta infeksiya mumkin. HCV core antigeni tashxisda ishlatiladi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Chidamlilik: harorat va muhit",
+   "content": [
+    "HCV tashqi muhitda qon dog'ida (quruq sirtlarda) 3-6 hafta yuqumli qolishi mumkin, 60 °C da 30 daqiqada, qaynatishda tez inaktivatsiya bo'ladi. Muzlatilgan holda (-70 °C) uzoq saqlanadi. In'ektsiya asboblarida (shpris bo'shlig'ida) haftalab. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Chidamlilik: kimyoviy",
+   "content": [
+    "Virus o'ramli, efir, xloroform, spirt (70 foiz), formalin, natriy gipoxlorit (0,1-1 foiz), glutaraldegid, ultrabinafsha ta'sirida inaktivatsiya bo'ladi. Sovun va suv qo'lni tozalaydi. Asboblar sterilizatsiya (avtoklav 121 °C 30 daqiqa) qilinadi. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya",
+   "content": [
+    "Qon bilan ifloslangan sirtlar va asboblar 0,5-1 foizli xlorli eritma bilan, tibbiy asboblar sterilizatsiyadan oldin tozalanib, avtoklavlanadi. Bir martalik asboblar afzal. Go'zallik salonlari, tatuirovka va stomatologiya xonalarida sterillik nazorati zarur. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Retseptorlar",
+   "content": [
+    "HCV hepatotsitga bir necha retseptor orqali kiradi: CD81, SR-B1 (skavenjer retseptor B1), claudin-1 va occludin (qattiq birikmalar), LDL retseptori va heparan sulfat. Bu murakkab kirish jarayoni virusning neytralizatsiyadan qochishiga yordam beradi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya",
+   "content": [
+    "Virus endotsitoz bilan kirib, RNK sitoplazmaga chiqadi, IRES orqali poliprotein sintezlanadi, endoplazmatik to'rda «membranali to'r» (replikatsiya majmuasi) hosil bo'ladi, NS5B RNK replikatsiyasini bajaradi. Virus lipid tomchilari va VLDL yo'li bilan chiqadi. Kuniga 10^12 virion hosil bo'lishi mumkin. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Kulturada o'sishi",
+   "content": [
+    "HCV uzoq vaqt kulturada o'smas edi. 2005 yildan JFH-1 shtammi (genotip 2a) Huh-7 hujayralarida o'sadi (HCVcc). Replikon tizimlari (HCV RNK replikatsiyasi) dori kashfiyotida ishlatilgan. Hayvon modellari: shimpanze, insoniylashtirilgan sichqon (jigar). [1, 9]"
+   ]
+  },
+  {
+   "heading": "Patogenlik",
+   "content": [
+    "HCV gepatotsitlarda ko'payadi, jigar zararlanishi asosan immun vositali va qisman bevosita sitopatik. Surunkali yallig'lanish fibroz va sirrozga olib keladi. Virus interferon yo'lini to'sadi (NS3/4A RIG-I/MAVS ni kesadi). Steatoz (genotip 3) va insulin qarshiligi xarakterli. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Surunkalilik",
+   "content": [
+    "Infeksiyaning 55-85 foizi surunkali bo'ladi. Sabablar: kvazituzilmalar va immundan qochish, T-hujayra charchashi, interferon to'silishi. 15-45 foiz kishida virus o'z-o'zidan yo'qoladi (IL28B genotipiga bog'liq). Surunkali infeksiyada yillab-o'nlab yil belgisiz. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik xossalari",
+   "content": [
+    "HCV faqat odamda va shimpanzeda, asosan qon orqali yuqadi: giyohvandlar, noteril tibbiy muolajalar, qon quyish (skrining boshlangunga qadar). Dunyoda 50 million surunkali infeksiya, yiliga 240 mingdan ortiq o'lim. Jinsiy va perinatal yuqish 3-5 foiz. [6, 11]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya belgilari",
+   "content": [
+    "HCV tashxisi: anti-HCV (ELISA, IV avlod), HCV RNK (real-vaqt PZR, viremiya va davo kuzatuvi), HCV core antigeni, genotiplash (sekvenslash), qarshilik tahlili (NS3, NS5A, NS5B). Anti-HCV musbat bo'lsa, RNK bilan faol infeksiya tasdiqlanadi. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Davo",
+   "content": [
+    "DAA davolash (8-12 hafta) 95-99 foiz tuzalish (barqaror virusologik javob SVR12) beradi: sofosbuvir/velpatasvir, glekaprevir/pibrentasvir. Davo qisqa, yaxshi chidaydi, interferon davri o'tgan. Generik dorilar mavjud. JSST virusli gepatitni yo'qotish strategiyasi davolashga tayanadi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Vaksina muammolari",
+   "content": [
+    "HCV ga qarshi vaksina yo'q: yuqori o'zgaruvchanlik, 8 genotip, neytrallovchi antitelolar kamligi, infeksiyadan keyingi himoya yo'qligi, kichik hayvon modellari yo'qligi. Vektorli va T-hujayra vaksinalari klinik sinovda. Hozir asosiy chora - davolash va xavfsizlik. [7, 12]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "HCV bilan BSL-2 sharoitida ishlanadi. Qon namunalari yuqumli: qo'lqop, xalat, shkaf, o'tkir buyum idishlari. Igna jarohatidan yuqish xavfi 1,8 foiz, shu sababli ehtiyot choralari. Chiqindi avtoklavlanadi, sirtlar 1 foizli xlorli eritma bilan dezinfeksiya qilinadi. [10, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gepatit C virusi - Hepacivirus avlodiga mansub, o'ramli, musbat bir zanjirli RNK virusi (9,6 kb), 8 genotip, juda o'zgaruvchan. Poliproteini 10 oqsilga bo'linadi, NS3/4A, NS5A va NS5B antivirus nishonlari. Immun qochish tufayli surunkalilik yuqori, vaksina yo'q, DAA bilan tuzalish 95 foizdan ko'p. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
