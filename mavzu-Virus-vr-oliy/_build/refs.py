@@ -34,3 +34,11 @@ REFS.update({
  'HIVB': "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; "+KUT+"459, 2021.",
 
 })
+REFS.update({
+ 'WPEP': "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024.",
+ 'ORD4': "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining 2008-yil 4-yanvardagi 4-son buyrug'i ijrosini ta'minlash chora-tadbirlari rejasi (OIV infeksiyasining muloqotdan keyin yuqishi profilaktikasi); "+KUT+"511, 2008.",
+ 'WBM': "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+ 'SP1': "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; "+KUT+"604, 2003.",
+ 'SP2': "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; "+KUT+"605, 2008.",
+ 'MU': "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; "+KUT+"2184, 2004.",
+})
