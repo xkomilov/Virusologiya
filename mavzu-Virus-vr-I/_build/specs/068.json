@@ -1,0 +1,119 @@
+{
+ "number": 68,
+ "title": "68. Viruslarning hujayra ichiga kirish mexanizmi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusning hujayraga kirishi infeksiyaning hal qiluvchi bosqichi bo'lib, virusning xo'jayin doirasini va to'qima tropizmini belgilaydi. Bu jarayon virus oqsillari va hujayra retseptorlarining aniq o'zaro ta'siriga asoslanadi. Antitelolar va antiviral dorilar ko'pincha shu bosqichni to'sadi. [1, 2]",
+    "Ushbu mavzuda retseptorlar, bog'lanish, qobiqli va qobiqsiz viruslarning kirish yo'llari, endotsitoz turlari, qobiq birlashishi, genomni sitoplazmaga chiqarish, bakteriofaglar kirishi va kirishni to'suvchi vositalar ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Retseptorlar",
+   "content": [
+    "Retseptorlar hujayra yuzasidagi oqsillar, uglevodlar va lipidlar bo'lib, virus o'ziga xos tarzda bog'lanadi. Poliovirus uchun CD155, OIV uchun CD4 va CCR5 yoki CXCR4, gripp uchun sialik kislotalar, SARS-CoV-2 uchun ACE2 retseptorlari xizmat qiladi. [1, 3]",
+    "Retseptor mavjudligi hujayra va to'qimaning sezgirligini belgilaydi. Bir virus bir necha retseptorga ega bo'lishi mumkin: birinchi bog'lovchi, ikkinchisi kirishni boshlovchi. Retseptor o'zgarishi virus xo'jayin doirasini o'zgartiradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Adsorbsiya",
+   "content": [
+    "Virus yuzasi oqsillari hujayra yuzasiga avval kuchsiz, so'ng aniq bog'lanadi. Tikanli glikoproteinlar, masalan gripp gemagglyutinini, OIV gp120 va koronavirus spayk oqsili, retseptor bilan aloqa qiladi. Bog'lanishning kuchi infeksiya samaradorligiga ta'sir qiladi. [1, 2]",
+    "Yuqori sezgir viruslar sirt glikozaminoglikanlarga ham bog'lanadi, bu virusni hujayraga yaqinlashtiradi. Antitelolar, ayniqsa neytrallovchi turlari, shu bog'lanishni to'sib, hujayra zararlanishining oldini oladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Retseptor vositali endotsitoz",
+   "content": [
+    "Ko'p qobiqsiz va qobiqli viruslar kletrin vositali endotsitoz orqali kiradi. Retseptor-virus kompleksi hujayra membranasi cho'kmasida kletrin bilan qoplanadi va endosomaga tushadi. Endosoma ichida pH pasayadi va virus oqsili konformatsiyasi o'zgaradi. [1, 2]",
+    "Pikornaviruslar, gripp, vezikulyar stomatit viruslari shu yo'ldan foydalanadi. Boshqa viruslar kaveola yoki makropinotsitoz orqali kiradi. Yo'l tanlovi hujayra turiga va virusga bog'liq. Endotsitoz ingibitorlari kirishni to'xtatishi mumkin. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Membranalar birlashishi",
+   "content": [
+    "Qobiqli viruslarda kirish virus va hujayra membranalarining qo'shilishi bilan yakunlanadi. Fuziya oqsili konformatsiyasi o'zgarib, membranalarni yaqinlashtiradi va birlashtiradi. Bu o'zgarish retseptor bilan bog'lanishdan yoki endosoma kislotali muhitidan keyin boshlanadi. [1, 2]",
+    "OIV va paramiksoviruslar hujayra yuzasida, neytral pH da qo'shiladi, gripp virusi esa endosomada. Fuziya natijasida nukleokapsid sitoplazmaga tushadi. Fuziya ingibitorlari, masalan enfuvirtid, OIV kirishini to'sadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Qobiqsiz viruslarning kirishi",
+   "content": [
+    "Qobiqsiz viruslar membranani birlashtira olmaydi, shuning uchun ularda kapsid oqsili konformatsiyasi o'zgarib, endosoma membranasida teshik hosil qiladi yoki uni buzadi. Genom shu teshik orqali sitoplazmaga o'tadi. Poliovirus shu usulda kiradi. [1, 2]",
+    "Adenoviruslar endosomadan chiqib, yadro g'ovakchalari yaqiniga boradi. Bunday viruslar genomni yadroga o'tkazishda hujayra transport tizimidan foydalanadi. Kirish samaradorligi tashqi omillarga va hujayra holatiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genomning ajralishi va yetkazilishi",
+   "content": [
+    "Kirgandan keyin virus kapsidi buziladi va genom ishlash joyiga yo'naltiriladi. DNK viruslari ko'pincha yadroga, RNK viruslari sitoplazmada, retroviruslar preintegratsiya kompleksi sifatida yadroga yetadi. Harakat mikronaychalar va dinein kabi hujayra motor oqsillari bilan amalga oshadi. [1, 2]",
+    "Genomni yadroga yetkazish yadro g'ovakchalari orqali o'tadi. Ayrim viruslar bo'linayotgan hujayrada yadro membranasi yo'qolganda kiradi. OIV bo'linmaydigan hujayralarni ham zararlay oladi, bu uning o'ziga xos xususiyati. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Hujayradan hujayraga o'tish",
+   "content": [
+    "Ba'zi viruslar hujayralar o'rtasida to'g'ridan-to'g'ri o'tadi, masalan sinsitiy hosil qiladi yoki virologik sinapslar orqali. Bu usul antitelolar ta'siridan qochishga imkon beradi. OIV va gerpesviruslar buni faol ishlatadi. [2, 8]",
+    "Hujayralar qo'shilishi natijasida ko'p yadroli yirik hujayralar, sinsitiy, paydo bo'ladi. Qizamiq va RSV infeksiyasida sinsitiy xarakterli. Bu hodisa sitologik tashxisda aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bakteriofag kirishi",
+   "content": [
+    "Bakteriofag bakteriya devoriga o'z reseptor tolalari orqali bog'lanadi, dum qismi qisqarib, DNKni hujayra ichiga kiritadi. Kapsid tashqarida qoladi. Kirishdan keyin bakteriya xromosomasi buzilishi va fag biosintezi boshlanadi. [2, 9]",
+    "Bakteriya retseptorlari o'zgarsa, fag kira olmaydi, bu bakteriyalarning faglarga chidamliligini tushuntiradi. Fag kirishi tadqiqotda virus-hujayra o'zaro ta'sirining sodda modeli bo'lib xizmat qiladi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Kirishni to'suvchi vositalar",
+   "content": [
+    "Neytrallovchi antitelolar virus oqsilini to'sadi. Monoklonal antitelolar, masalan RSV va SARS-CoV-2 ga qarshi, kirishni bevosita to'xtatadi. Ba'zi dori preparatlari retseptorni yoki fuziya oqsilini to'sadi: OIV da maravirok CCR5 ni, enfuvirtid gp41 ni. [3, 7]",
+    "Vaksinalar ham kirish oqsiliga qarshi antitelo hosil qilishga asoslangan. Kirish mexanizmini bilish yangi antiviral vositalar yaratishga yo'l ochadi. Kirishni bostirish virus ko'payishini boshidan to'xtatadi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Laboratoriyada o'rganish",
+   "content": [
+    "Kirishni o'rganishda pseudotiplangan viruslar, ya'ni kasallik chaqirmaydigan vektorga boshqa virus oqsili qo'yilgan zarrachalar ishlatiladi. Bu xavfli virus bilan bevosita ishlashdan qochish va neytrallovchi antitelolarni baholash imkonini beradi. [2, 6]",
+    "Fuziya, hujayra qo'shilish va neytrallash tajribalari hujayra kulturasida o'tkaziladi. CRISPR bilan retseptor genini o'chirib, virus kirishi uchun zarur omillar aniqlanadi. Bu tadqiqotlar tropizmni tushuntiradi. [6, 10]"
+   ]
+  },
+  {
+   "heading": "Sifat va xavfsizlik",
+   "content": [
+    "Virus kirishini o'rganishda virus yoki pseudovirus bilan ishlash tegishli biologik xavfsizlik darajasida bajariladi. Xodimlar shaxsiy himoya vositalaridan foydalanadi, ish yozma tartib bilan boshqariladi, chiqindilar zararsizlantiriladi. Xavf darajasi virus turiga qarab baholanadi. [11, 12]",
+    "Tajriba natijalarining ishonchliligi uchun nazorat, ya'ni retseptorsiz hujayra, neytrallovchi antitelo va tegishli plasmid ishlatiladi. Natijalar bir necha takroriy tajribalarda tasdiqlanadi va aniq yozib boriladi. [6, 13]"
+   ]
+  },
+  {
+   "heading": "Evolyutsion jihatlar",
+   "content": [
+    "Retseptorga moslashish virus evolyutsiyasining muhim yo'nalishi. Bitta aminokislotaning o'zgarishi virusning yangi xo'jayinga o'tishiga imkon berishi mumkin, masalan gripp gemagglyutinini yoki koronavirus spayk oqsilida. Bu zoonoz viruslarning xavfini baholashda hisobga olinadi. [2, 4]",
+    "Viruslar o'z retseptorini hujayra funksiyasi uchun muhim molekulalardan tanlaydi, shu sababli retseptorni yo'q qilish hujayra uchun noqulay bo'ladi. Mutatsiyalar virusni antitelolardan qochirsa ham, retseptorga bog'lanish samaradorligi saqlanishi kerak. [4, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusning hujayraga kirishi retseptorga bog'lanish, endotsitoz yoki membrana birlashishi va genomni yetkazishdan iborat. Bu jarayon tropizm va xo'jayin doirasini belgilaydi va antitelolar, vaksinalar hamda antiviral dorilar uchun asosiy nishon hisoblanadi. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011."
+ ]
+}

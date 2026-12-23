@@ -1,0 +1,123 @@
+{
+ "number": 108,
+ "title": "108. Viruslarning Baltimor tasnifi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslarning Baltimor tasnifi virus genomining turi va mRNK sintez usuliga asoslangan, yetti guruhdan iborat tizim. U 1971-yilda Devid Baltimor tomonidan taklif qilingan. Tasnif virusning ko'payish strategiyasini tushunishga imkon beradi va ICTV taksonomiyasini to'ldiradi. [1, 2]",
+    "Ushbu mavzuda tasnifning mohiyati, mRNK markazi, yetti guruh, ularning vakillari, replikatsiya xususiyatlari, taksonomiya bilan farqi, ahamiyati, dori nishonlari, tashxis va cheklovlar ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnifning mohiyati",
+   "content": [
+    "Barcha viruslar oqsil sintezi uchun mRNK ga muhtoj, mRNK esa musbat qutbli. Baltimor tasnifi virus genomi qanday qilib mRNK ga aylanishini ko'rsatadi: genom DNK yoki RNK, bir yoki ikki zanjirli, musbat yoki manfiy qutbli. [1, 3]",
+    "Bu mantiqiy tizim viruslarning kelib chiqish aloqasini emas, balki ko'payish mexanizmini aks ettiradi. Shu sababli bir guruhga turli oilalar kirishi mumkin. Tasnif tibbiy virusologiyada keng ishlatiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "I guruh: ikki zanjirli DNK",
+   "content": [
+    "Ikki zanjirli DNK viruslari (I guruh) genomi mRNK sifatida hujayra polimerazasi yoki o'z polimerazasi bilan transkripsiya qilinadi. Vakillari: gerpesviruslar, adenoviruslar, papilloma, poliomavirus, poksviruslar va ko'p bakteriofaglar. [1, 2]",
+    "Ko'p viruslar yadroda ko'payadi va hujayra fermentlaridan foydalanadi, poksviruslar esa sitoplazmada va o'z fermentlariga ega. Bu guruhdagi viruslar latentlik va o'sma chaqirishi mumkin. Antiviral dorilar DNK polimerazani nishonga oladi: asiklovir. [1, 4]"
+   ]
+  },
+  {
+   "heading": "II guruh: bir zanjirli DNK",
+   "content": [
+    "Bir zanjirli DNK viruslari (II guruh) avval ikki zanjirli shaklga o'tadi, so'ng mRNK hosil qilinadi. Parvoviruslar (parvovirus B19, adenoassotsiatsiyalangan virus), anelloviruslar va M13 fagi shu guruhda. Genomi kichik. [1, 2]",
+    "Replikatsiya hujayra DNK polimerazasiga bog'liq, shu sababli ko'payadigan hujayralar zarur. Parvovirus B19 eritroid hujayralarda ko'payadi. Bu viruslar o'zining polimerazasini kodlamaydi yoki yordamchi virusga muhtoj. [1, 3]"
+   ]
+  },
+  {
+   "heading": "III guruh: ikki zanjirli RNK",
+   "content": [
+    "Ikki zanjirli RNK viruslari (III guruh): reoviruslar, rotaviruslar. Genom segmentlangan. Virus polimerazasi virion ichida mRNK sintezlaydi, chunki hujayrada ikki zanjirli RNK transkripsiya fermentlari yo'q. [1, 2]",
+    "Segmentlangan genom reassortatsiyaga imkon beradi. Rotavirus bolalarda og'ir ich ketishini chaqiradi, uning vaksinalari bor. Bu guruh hayvon va o'simliklarda ham keng. Ikki zanjirli RNK interferon tizimini kuchli faollashtiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "IV guruh: musbat bir zanjirli RNK",
+   "content": [
+    "Musbat qutbli RNK viruslari (IV guruh) genomi o'zi mRNK vazifasini bajaradi va hujayra ribosomalari tomonidan to'g'ridan-to'g'ri translyatsiya qilinadi. Pikornaviruslar (polio, rinovirus, gepatit A), flaviviruslar (denge, Zika, gepatit C), koronaviruslar, togaviruslar. [1, 2]",
+    "Genom odatda poliprotein sifatida translyatsiya qilinadi, so'ng proteazalar bilan bo'linadi. Replikatsiya sitoplazmada, membrana pufakchalarida. Genom yuqumli, ya'ni tozalangan RNK hujayrani zararlashi mumkin. Bu guruh eng ko'p odam patogenlarini o'z ichiga oladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "V guruh: manfiy bir zanjirli RNK",
+   "content": [
+    "Manfiy qutbli RNK viruslari (V guruh) genomi mRNK ga komplementar, shu sababli virion o'z polimerazasini olib yuradi. Ortomiksoviruslar (gripp), paramiksoviruslar (qizamiq, parotit, RSV), rabdoviruslar (quturish), filoviruslar (Ebola), bunyaviruslar (xantavirus). [1, 2]",
+    "Genom bir bo'lakli (paramiksovirus, rabdovirus) yoki segmentlangan (gripp, bunyavirus). Gripp virusi transkripsiya va replikatsiyani yadroda amalga oshiradi, boshqalari sitoplazmada. Genomning o'zi yuqumli emas, chunki polimerasa kerak. [1, 3]"
+   ]
+  },
+  {
+   "heading": "VI guruh: teskari transkripsiyali RNK",
+   "content": [
+    "VI guruh retroviruslar: genom musbat RNK, lekin u mRNK sifatida emas, DNK ga teskari transkripsiya qilinadi. DNK xromosomaga qo'shiladi, undan mRNK transkripsiya qilinadi. Vakillari: OIV, HTLV, onkogen retroviruslar. [1, 2]",
+    "Teskari transkriptaza va integraza dori nishonlari. Provirus umrbod saqlanadi. Mutatsiya tezligi yuqori, shu sababli dori chidamliligi va antigen o'zgaruvchanligi kuzatiladi. Bu guruh hayvonlarda o'smalar chaqiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "VII guruh: teskari transkripsiyali DNK",
+   "content": [
+    "VII guruhga gepatit B virusi (Hepadnaviridae) va kauliflower mozaikasi virusi kiradi. Genom qisman ikki zanjirli DNK, lekin replikatsiya RNK oraliq shakl orqali, teskari transkripsiya bilan, bo'ladi. [1, 2]",
+    "Gepatit B virusi yadroda kovalent yopiq halqa DNK hosil qiladi, undan RNK transkripsiya qilinadi, so'ng kapsid ichida teskari transkripsiya yangi genomni beradi. Nukleozid analoglari shu bosqichni to'sadi. Bu virusning davolash qiyinligi kovalent yopiq DNK bilan bog'liq. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Guruhlar bo'yicha replikatsiya joyi",
+   "content": [
+    "DNK viruslarining ko'pchiligi yadroda ko'payadi (istisno poksviruslar), RNK viruslari sitoplazmada (istisno gripp, retroviruslar va gepatit D). Yadroda ko'payish hujayra splaysingi va polimerazasidan foydalanishga imkon beradi. [1, 3]",
+    "Replikatsiya joyi virusning hujayra bilan o'zaro ta'sirini, ko'payish tezligini, persistensiya va o'sma chaqirishini belgilaydi. Bu xususiyat dori va vaksinalar nishonini tanlashda hisobga olinadi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "ICTV taksonomiyasi bilan farq",
+   "content": [
+    "ICTV taksonomiyasi viruslarni oila, avlod va tur bo'yicha genom ketma-ketligi, morfologiya va evolyutsion aloqa asosida tasniflaydi. Baltimor tasnifi esa ko'payish strategiyasiga asoslanadi. Ikkalasi bir-birini to'ldiradi. [1, 2]",
+    "ICTV ning zamonaviy tasnifi darajalar: soha, olam, kenja olam, qirollik, tip, sinf, tartib, oila, avlod, tur. Baltimor guruhlari ularning har biri yuqori toifalarga ko'pincha mos keladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Ahamiyati",
+   "content": [
+    "Tasnif virus ko'payishi va hujayra bilan o'zaro ta'sirini oldindan taxmin qilishga imkon beradi: qaysi fermentlar kerak, genom yuqumli bo'ladimi, qayerda ko'payadi. Bu yangi topilgan virusni tavsiflash uchun foydali boshlang'ich. [1, 3]",
+    "Dori nishonlarini tanlashda yordam beradi: DNK polimeraza, RNK polimeraza, teskari transkriptaza, proteazalar. Vaksina strategiyasi va tashxis usullari ham guruhga bog'liq. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Tashxisdagi ahamiyati",
+   "content": [
+    "Genom turi tashxis usulini belgilaydi: DNK viruslari uchun polimeraza zanjir reaksiyasi, RNK viruslari uchun teskari transkripsiya bilan. Sekvenirlash barcha guruhlarda ishlatiladi. Genom o'lchami va tuzilishi namuna tayyorlashga ta'sir qiladi. [8, 9]",
+    "RNK viruslari DNK ga qaraganda beqaror, namunalar tezroq saqlanishi va nukleaza ta'siridan himoyalanishi kerak. Bu laboratoriya amaliyotiga bevosita ta'sir qiladi. [8, 10]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "Tasnif viruslarning kelib chiqish aloqasi va evolyutsiyasini ko'rsatmaydi, shuningdek bir xil guruhdagi viruslar o'rtasida katta farq mavjud. Ba'zi viruslar, masalan gepatit D, viroid va sun'iy tuzilmalar, tizimga aniq sig'maydi. [2, 3]",
+    "Yangi topilgan viruslar, ya'ni gigant viruslar va metagenomik viruslar, tasnifni kengaytiradi. Shunga qaramay, Baltimor tasnifi o'qitish va tushunishda amaliy qulay. [3, 11]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Baltimor tasnifi viruslarni genom turi (DNK/RNK, bir yoki ikki zanjirli, musbat/manfiy) va mRNK sintez yo'liga ko'ra yetti guruhga ajratadi: ikki zanjirli DNK, bir zanjirli DNK, ikki zanjirli RNK, musbat RNK, manfiy RNK, teskari transkripsiyali RNK va DNK viruslari. U ko'payish strategiyasini, dori nishonlarini va tashxis yondashuvini tushuntiradi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011."
+ ]
+}

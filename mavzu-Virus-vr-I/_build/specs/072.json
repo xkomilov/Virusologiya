@@ -1,0 +1,133 @@
+{
+ "number": 72,
+ "title": "72. Rikketsiozlarning laborator tashxisoti.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Rikketsiozlar Rickettsiales tartibiga mansub majburiy hujayra ichi bakteriyalar keltirib chiqaradigan, artropodlar orqali yuqadigan kasalliklardir. Ular isitma, toshma va bosh og'rig'i bilan kechadi. Laborator tashxis klinik va epidemiologik ma'lumot bilan birga serologiya va molekulyar usullarga asoslanadi. [1, 2]",
+    "Ushbu mavzuda rikketsiyalar xususiyatlari, kasalliklar guruhlari, namuna olish, bakterioskopiya, serologiya, polimeraza zanjir reaksiyasi, ajratish, differensial tashxis, talqin, davolash, xavfsizlik va nazorat ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Rikketsiyalar xususiyatlari",
+   "content": [
+    "Rikketsiyalar kichik, gramm-manfiy, majburiy hujayra ichi bakteriyalar, ya'ni tuzilishi bakteriyaga, ko'payishi virusga o'xshash. Ular sun'iy oziq muhitda o'smaydi, hujayra kulturasi yoki tovuq embrionida o'stiriladi. Artropod tashuvchilar orqali yuqadi. [1, 2]",
+    "Rikketsiyalar endotelial hujayralarni zararlaydi, tomir shikastlanishi va toshmaga olib keladi. Ularning tuzilishi, ko'payishi va tashxisi viruslarga o'xshash, shuning uchun virusologiya kursida o'rganiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kasalliklar guruhlari",
+   "content": [
+    "Asosiy guruhlar: toshmali tif (Rickettsia prowazekii, bit orqali), qoramol tif (R. typhi, burga), dog'li isitmalar (R. rickettsii, R. conorii va boshqa kanalar), tsutsugamushi (Orientia tsutsugamushi, kana lichinkalari), Ku isitmasi (Coxiella burnetii), ehrlichioz va anaplazmoz. [1, 3]",
+    "Ku isitmasi ko'pincha aerozol bilan, chorva mollari orqali yuqadi. Boshqalar bit, burga, kana chaqishi bilan. Kasallik turi hudud va vektorga bog'liq. Klinik tashxis bilan birga laboratoriya tasdig'i muhim. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Klinik ko'rinish",
+   "content": [
+    "Inkubatsiya 1–2 hafta, boshlanishi o'tkir: isitma, bosh og'rig'i, mushak og'rig'i, qaltirash. Keyingi bosqichda toshma paydo bo'ladi, tomir shikastlanishi, ayrim hollarda ongning buzilishi. Davolash kech boshlansa, og'ir va o'limga olib kelishi mumkin. [1, 2]",
+    "Toshma turi va joylashuvi, qichishish va tashuvchi chaqishi izi tashxisga yordam beradi. Eshara, ya'ni kana chaqqan joydagi qora yara, tsutsugamushi va boshqa dog'li isitmalarda uchraydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namunalar: qon (zardob, plazma, to'liq qon), toshma biopsiyasi, eshara tamponi yoki qirindisi, orqa miya suyuqligi, o'lim holatida to'qimalar. Juft zardob 2–4 hafta oraliqda olinadi. Biopsiya antibiotik boshlanishidan oldin olinishi kerak. [1, 6]",
+    "Namuna steril olinadi, sovutgichda yoki muzlatilgan holda saqlanadi va tez yuboriladi. Qon namunasi ko'pincha dastlabki kunlarda polimeraza zanjir reaksiyasi uchun, serologiya uchun esa keyinroq olinadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Bakterioskopiya",
+   "content": [
+    "Rikketsiyalarni mikroskopda Gimenez, Machiavello yoki Giemsa usuli bilan bo'yab, ya'ni hujayra ichidagi mayda bakteriyalar, ko'rish mumkin. Usul sezgirligi past, tajriba talab qiladi va rutin tashxisda kam ishlatiladi. [1, 6]",
+    "Immunofluoressensiya yoki immunogistokimyo to'qima kesmasi, masalan toshma biopsiyasi, da rikketsiya antigenini topadi. Bu usul o'ziga xos va tashxis uchun tasdiqlovchi. Sezgirlik namuna sifatiga bog'liq. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Serologik usullar",
+   "content": [
+    "Eng ko'p ishlatiladigan usul bilvosita immunofluoressensiya, IFA, bu gold standart hisoblanadi. U IgM va IgG antitelolarni aniqlaydi. Juft zardoblarda titrning to'rt barobar ko'tarilishi tashxis uchun asos. [1, 6]",
+    "Veyl-Feliks reaksiyasi tarixiy usul, Proteus antigenlari bilan o'zaro reaksiyaga asoslangan, hozir o'ziga xosligi pastligi uchun kam ishlatiladi. Komplementni bog'lash va immunoferment tahlili ham qo'llanadi. Erta kasallikda antitelolar bo'lmasligi mumkin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Molekulyar usullar",
+   "content": [
+    "Polimeraza zanjir reaksiyasi qon, biopsiya va eshara namunasida rikketsiya DNK sini aniqlaydi. Real vaqtli variant sezgir va turga xos. Gen nishonlari, ya'ni gltA, ompA, 16S rRNK, tur va guruhni ajratadi. [6, 8]",
+    "Qondagi sezgirlik kasallikning dastlabki kunlarida yaxshiroq, antibiotik boshlangandan keyin pasayadi. Biopsiya va eshara namunasi yuqori sezgirlik beradi. Sekvenirlash turni aniqlaydi va epidemiologik tahlilga yordam beradi. [6, 9]"
+   ]
+  },
+  {
+   "heading": "Ajratish",
+   "content": [
+    "Rikketsiyalar hujayra kulturasi (Vero, L929), tovuq embrioni sarig' xaltasi yoki laboratoriya hayvonlari, ya'ni dengiz cho'chqasi, da o'stiriladi. Ajratish uchinchi xavfsizlik darajasini talab qiladi, chunki aerozol orqali laboratoriya infeksiyasi xavfi yuqori. [1, 4]",
+    "Ajratish rutin tashxis uchun emas, tadqiqot va referens laboratoriyalar uchun. Natija kunlar yoki haftalar oladi. Xavf va murakkablik sababli amaliyotda molekulyar va serologik usullar afzal. [4, 10]"
+   ]
+  },
+  {
+   "heading": "Ku isitmasi",
+   "content": [
+    "Coxiella burnetii tashxisi bilvosita immunofluoressensiya orqali II faza va I faza antitelolarni aniqlashga asoslanadi: o'tkir kasallikda II faza IgG va IgM, surunkali kasallikda I faza IgG yuqori. Polimeraza zanjir reaksiyasi qonda yoki to'qimada. [1, 6]",
+    "Coxiella chidamli, quruq muhitda uzoq yashaydi, aerozol bilan yuqadi va laboratoriyada xavfli. Shu sababli virulent shtammlar bilan ishlash yuqori xavfsizlik talab qiladi. Chorva bilan aloqada bo'lganlar xavf ostida. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Differensial tashxis",
+   "content": [
+    "Rikketsioz boshqa isitmali va toshmali kasalliklardan farqlanadi: tif va paratif, leptospiroz, qizamiq, meningokokk infeksiyasi, denge, Qrim-Kongo isitmasi, infeksion mononukleoz. Laboratoriya natijalari asosiy farqlovchi omil. [1, 5]",
+    "Epidemiologik tarix muhim: kana chaqishi, bit, burga, hayvon bilan aloqa, hudud. Antibiotik terapiyasiga javob ham klinik belgi bo'lishi mumkin, ammo laboratoriya tasdig'ini kutmasdan davolash boshlanadi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Natijani talqin qilish",
+   "content": [
+    "Erta kasallikda serologiya manfiy bo'lishi mumkin: antitelolar 7–10 kundan keyin paydo bo'ladi. Shu sababli manfiy erta natija kasallikni istisno qilmaydi, ikkinchi zardob kerak. Bitta yuqori titr yaqinda infeksiyani bildirishi mumkin. [1, 6]",
+    "Polimeraza zanjir reaksiyasi musbat bo'lsa, tasdiq beradi, manfiy bo'lsa, istisno qilmaydi. Natija klinik va epidemiologik ma'lumot bilan birga talqin qilinadi. O'zaro reaksiyalar guruhlar o'rtasida kuzatiladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "Rikketsiozda tetratsiklinlar, ya'ni doksitsiklin, tanlov preparati hisoblanadi va klinik ko'rinishga asoslanib, laboratoriya tasdig'ini kutmasdan boshlanadi. Erta davolash o'limni keskin kamaytiradi. Davolash muddati shifokor tomonidan belgilanadi. [1, 11]",
+    "Penitsillin, sefalosporinlar va aminoglikozidlar rikketsiyaga ta'sir qilmaydi. Homilador ayollar va bolalarda tanlov individual baholanadi. Davolash nazorati klinik javob bilan olib boriladi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Profilaktika va nazorat",
+   "content": [
+    "Profilaktika tashuvchilar bilan kurash (pedikulyoz, burga, kana), kanalarga qarshi repellentlar, himoya kiyimi, dezinfeksiya va aholi gigienasi. Epidemik toshmali tif odamlar tig'iz joylashganda va gigiena past bo'lganda tarqaladi. [1, 12]",
+    "Ku isitmasida chorvani nazorat qilish, sut pasterizatsiyasi, tug'ruq chiqindilarini zararsizlantirish. Emlash ayrim hududlarda va xavfli guruhlarda qo'llanadi. Epidemik chiqishda bemorlar izolyatsiya qilinadi. [4, 13]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Rikketsiya bilan ishlash laboratoriya infeksiyasi xavfini tug'diradi. Klinik namunalar bilan ishlash ikkinchi darajada, ajratish va ko'paytirish uchinchi darajada, biologik xavfsizlik shkafi va himoya vositalari bilan bajariladi. Rikketsiyalar aerozol orqali yuqadi. [4, 10]",
+    "Chiqindilar avtoklavlanadi, sirtlar dezinfeksiya qilinadi. Xodim tayyorlangan va kuzatuvdan o'tadi. Hodisa bo'lsa, tibbiy kuzatuv boshlanadi va antibiotik profilaktikasi ko'riladi. [4, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Rikketsiozlar laborator tashxisi bilvosita immunofluoressensiya orqali serologiya (juft zardoblar), polimeraza zanjir reaksiyasi (qon, biopsiya, eshara), immunogistokimyo va maxsus laboratoriyalarda ajratishga asoslanadi. Natija klinik va epidemiologik ma'lumot bilan talqin qilinadi, davolash esa laboratoriya tasdig'ini kutmasdan boshlanadi. [1, 6, 11]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

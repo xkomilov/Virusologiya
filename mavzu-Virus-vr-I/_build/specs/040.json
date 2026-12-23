@@ -1,0 +1,147 @@
+{
+ "number": 40,
+ "title": "40. RSV infeksiyasi. Tashxisot usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Respirator sinsitial virus (RSV) Pneumoviridae oilasi, Orthopneumovirus avlodiga mansub manfiy qutbli bir zanjirli RNK virusi bo'lib, chaqaloqlar va yosh bolalarda bronxiolit va zotiljamning eng ko'p uchraydigan sababi. Keksalarda va immuniteti susaygan odamlarda ham og'ir kasallik beradi. [1, 2]",
+    "Ushbu mavzuda virus tavsifi, epidemiologiyasi, yuqish yo'llari, patogenezi, klinik ko'rinishi, asoratlari, namuna olish, antigen testlari, RT-PZR, virus ajratish, serologiya, talqin, differensial tashxis, davolash, profilaktika va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virus tavsifi",
+   "content": [
+    "RSV qobiqli, plevromorf, diametri 100–350 nm, manfiy qutbli bir zanjirli RNK (taxminan 15,2 ming nukleotid) saqlaydi. Genom 10 gen kodlab, 11 oqsil hosil qiladi: NS1, NS2, N, P, M, SH, G, F, M2-1, M2-2, L. F (fuziya) va G (bog'lanish) oqsillari yuzada joylashgan. [1, 2]",
+    "Ikki asosiy antigen kenja guruhi bor: A va B. F oqsili saqlangan va neytrallovchi antitelolar uchun asosiy nishon, G oqsili o'zgaruvchan. Virus hujayralarda sinsitiy (ko'p yadroli hujayralar) hosil qiladi, shu sababli nomlangan. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Epidemiologiya",
+   "content": [
+    "RSV butun dunyoda mavsumiy epidemiyalar chaqiradi: mo'tadil iqlimda kuz-qish, tropiklarda yomg'irli mavsum. Hayotining birinchi yilida bolalarning ko'pchiligi, ikki yoshgacha deyarli barchasi infeksiya o'tkazadi. Qayta kasallanish umr bo'yi uchraydi. [1, 3]",
+    "RSV bolalarda pastki nafas yo'li infeksiyasi tufayli kasalxonaga yotqizishning asosiy sababi va chaqaloq o'limi sabablari qatorida. Keksalar (65 yosh va undan katta) va surunkali kasalligi borlarda kasalxona va o'lim yuki sezilarli. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'llari",
+   "content": [
+    "RSV nafas yo'llari ajratmalari tomchilari bilan va ifloslangan sirtlar, qo'llar orqali yuqadi. Virus sirtlarda bir necha soat yuqumli. Ko'z va burun shilliq qavatiga tegish yuqishni osonlashtiradi. Inkubatsiya 4–6 kun. [1, 6]",
+    "Virus bolalarda 3–8 kun (kichik chaqaloqlarda va immuniteti susayganlarda haftalab) ajraladi. Kasalxonalarda ichki infeksiya muhim muammo. Qo'l gigienasi va kontakt ehtiyot choralari asosiy himoya. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Patogenez",
+   "content": [
+    "Virus yuqori nafas yo'llari epiteliysida ko'payib, pastki yo'llarga tarqaladi. Bronxiolalarda epiteliy nobud bo'ladi, shilimshiq, hujayra qoldiqlari va shish yo'llarni to'sadi. Natijada havo tutilishi, atelektaz, nafas yetishmovchiligi rivojlanadi. [1, 7]",
+    "Immun javob (neytrofillar, limfotsitlar, sitokinlar) yallig'lanishni kuchaytiradi. Ona antitelolari chaqaloqni qisman himoyalaydi. Immunitet kam davomli, shu sababli qayta infeksiya mumkin. Kasallik og'irligi yosh va xavf omillariga bog'liq. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Klinik ko'rinish",
+   "content": [
+    "Yuqori nafas yo'llari belgilari (burun oqishi, yo'tal, kam isitma) 1–3 kundan keyin pastki yo'llarga o'tadi: xirillash, nafas tezlashishi, ko'krak qafasi tortilishi, ovqatlanishda qiyinchilik. Bronxiolit bolalarda eng xarakterli. Chaqaloqlarda apnoe kuzatilishi mumkin. [1, 3]",
+    "Kattalarda RSV yengil shamollash, bronxit yoki zotiljam bilan, keksalarda va yurak-o'pka kasalligi borlarda og'ir. Kasallik 1–2 hafta davom etadi, yo'tal uzoqroq. Astma va surunkali obstruktiv o'pka kasalligining kuchayishi mumkin. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari va asoratlar",
+   "content": [
+    "Og'ir kasallik xavfi: chala tug'ilganlar, tug'ma yurak nuqsoni yoki surunkali o'pka kasalligi (bronxolegochnaya displaziya) bor bolalar, immun tanqislik, 65 yoshdan kattalar, surunkali yurak-o'pka kasalliklari. Asoratlar: nafas yetishmovchiligi, ikkilamchi bakterial infeksiya, o'rta otit. [1, 3]",
+    "Bolalikda og'ir RSV keyinchalik takroriy xirillash va astma xavfi bilan bog'liq. Immuniteti susayganlarda virus ajralishi uzoq va pnevmoniya og'ir. O'lim kam, asosan xavf guruhlarida. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Eng yaxshi namuna burun-halqum aspirati yoki surtmasi, kasallikning dastlabki kunlarida olinadi, chunki virus miqdori yuqori. Pastki yo'l namunalari (balg'am, bronxoalveolyar yuvindi) og'ir holatlarda. Namuna steril olinadi. [3, 9]",
+    "Namuna virus transport muhitida sovuq (2–8 °C) zanjirda tez yuboriladi, chunki RSV beqaror (qobiqli). Muzlatish virus faolligini kamaytiradi. Namuna etiketlanadi va kasallik boshlanish sanasi ko'rsatiladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Antigen testlari",
+   "content": [
+    "Tezkor antigen testlari (immunoxromatografiya va immunofluoressensiya) burun-halqum namunasida RSV antigenini 15–30 daqiqada aniqlaydi. Bolalarda sezgirlik 80–90 foiz atrofida, o'ziga xoslik yuqori. Kattalarda virus miqdori past, shu sababli sezgirlik pastroq. [1, 9]",
+    "Musbat natija tasdiqlaydi, manfiy natija (ayniqsa kattalarda) kasallikni istisno qilmaydi va RT-PZR bilan tasdiqlash tavsiya qilinadi. Immunofluoressensiya hujayralarda virus antigenini ko'rsatadi, malakali xodim talab qiladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "RT-PZR",
+   "content": [
+    "Real vaqtli RT-PZR eng sezgir va o'ziga xos usul, A va B kenja guruhlarini ajratadi. Multipleks nafas paneli RSV ni boshqa viruslar bilan birga aniqlaydi. U kattalarda va past virus miqdorida ham ishonchli. Natija bir necha soatda. [9, 11]",
+    "Molekulyar tashxis kasalxona ichidagi infeksiyani nazorat qilish, izolyatsiya qarori va antiviral davo ko'rsatmalari uchun muhim. Sekvenirlash genotiplar va tarqalishni kuzatadi. Kontaminatsiya nazorati zarur. [10, 12]"
+   ]
+  },
+  {
+   "heading": "Virus ajratish va serologiya",
+   "content": [
+    "Virus HEp-2 yoki HeLa hujayra kulturasida ajratiladi, sitopatik ta'sir (sinsitiy) 3–7 kunda ko'rinadi. Ajratish sekin, sezgirligi past (virus beqaror), rutin tashxisda kam. Tasdiqlash immunofluoressensiya yoki PZR bilan. [1, 7]",
+    "Serologiya (IgM, IgG, neytralizatsiya) retrospektiv, juft zardob bilan. Chaqaloqlarda ona antitelolari, kattalarda takroriy infeksiya natijani murakkablashtiradi. Serologiya epidemiologik tadqiqotlarda va vaksina baholashda foydali. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Differensial tashxis",
+   "content": [
+    "RSV infeksiyasi boshqa nafas viruslaridan (metapnevmovirus, parainfluenza, gripp, rinovirus, adenovirus, bokavirus, koronaviruslar, SARS-CoV-2) va bakterial pnevmoniya, astma, chet jism aspiratsiyasidan farqlanadi. Mavsumiylik va yosh yordam beradi. [1, 3]",
+    "Laboratoriya tasdig'i differensial tashxis va ichki infeksiya nazorati uchun zarur. Koinfeksiya (RSV + boshqa virus) ko'p uchraydi. Bakterial qo'shilish prokalsitonin va S-reaktiv oqsil bilan baholanadi. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "RSV uchun maxsus antiviral davo cheklangan. Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, burun tozalash, isitma tushirish, kerak bo'lsa yuqori oqimli kislorod yoki sun'iy nafas. Bronxodilatatorlar va kortikosteroidlar bronxiolitda rutin tavsiya etilmaydi. [1, 8]",
+    "Ribavirin immuniteti susaygan bemorlarda cheklangan qo'llanadi, samarasi munozarali. Antibiotiklar bakterial asorat bo'lmasa kerak emas. Yangi antiviral dorilar klinik sinovda. Davolash shifokor tomonidan amaldagi klinik ko'rsatmalarga muvofiq. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Profilaktika: monoklonal antitelolar",
+   "content": [
+    "Palivizumab (xavf ostidagi chaqaloqlar uchun oylik inyeksiya) va uzoq ta'sirli nirsevimab (bir mavsumga bitta doza) RSV ga qarshi passiv himoya beradi. Ular og'ir kasallik va kasalxonaga yotqizishni kamaytiradi. Ko'rsatmalar mamlakatga bog'liq. [8, 13]",
+    "Monoklonal antitelolar F oqsiliga qarshi. Ular chaqaloqlarni birinchi RSV mavsumida himoya qiladi. Xavfsizligi yaxshi, lekin narx va mavjudlik cheklangan. Qo'llanish ko'rsatmalari yangilanib turadi. [4, 13]"
+   ]
+  },
+  {
+   "heading": "Profilaktika: vaksinalar",
+   "content": [
+    "RSV ga qarshi vaksinalar 60 yosh va undan kattalar uchun (rekombinant F oqsili asosidagi, mRNK) hamda homilador ayollar uchun (RSVpreF), ular chaqaloqlarni tug'ilganda passiv himoyalaydi, tasdiqlangan. Ko'rsatmalar milliy darajada belgilanadi. [3, 13]",
+    "Vaksinalar og'ir kasallikdan himoya beradi. Himoya davomiyligi va takroriy doza ehtiyoji o'rganilmoqda. Umumiy profilaktika: qo'l gigienasi, kasallar bilan aloqani cheklash, passiv tamaki tutunidan saqlanish. [5, 13]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "RSV kuzatuvi nafas viruslari sentinel tizimlari va laboratoriya tarmoqlari orqali olib boriladi. Mavsum boshlanishi va avj fazasi aniqlanadi, bu monoklonal antitelo kampaniyalari vaqtini belgilaydi. Kasalxona ichki infeksiyasi qayd etiladi. [3, 5]",
+    "Kasalxonada RSV bemorlari alohida xonada kontakt ehtiyot choralari bilan saqlanadi. Xodimlar kasallik belgisi bilan ishlamaydi. Chiqishlar tekshiriladi va nazorat choralari kuchaytiriladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "RSV klinik namunalari bilan ishlash ikkinchi darajada, biologik xavfsizlik shkafida, himoya vositalari bilan. Virus qobiqli va dezinfektantlarga sezgir, shu sababli sirtlar spirt yoki oddiy dezinfektantlar bilan tozalanadi. [6, 14]",
+    "Chiqindi avtoklavlanadi. Polimeraza zanjir reaksiyasi laboratoriyasida kontaminatsiyadan himoya zonalarga ajratish bilan. Xodimlar qo'l gigienasiga amal qiladi va kasal bo'lsa, ishdan chetlashtiriladi. [6, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "RSV Pneumoviridae oilasiga mansub manfiy qutbli RNK virusi bo'lib, chaqaloqlarda bronxiolit va zotiljam, keksalarda og'ir nafas kasalligi chaqiradi. Tashxis burun-halqum namunasida tezkor antigen testi va real vaqtli RT-PZR bilan qo'yiladi, davolash qo'llab-quvvatlovchi, profilaktika monoklonal antitelolar, vaksinalar va infeksiya nazoratiga asoslanadi. [1, 9, 13]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

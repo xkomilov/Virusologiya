@@ -1,0 +1,106 @@
+{
+ "number": 33,
+ "title": "33. Pikornaviruslar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Pikornaviruslar Picornaviridae oilasiga kiradigan, kichik, qobiqsiz, bir zanjirli musbat RNK saqlovchi viruslardir. Nomi pico (kichik) va RNA so'zlaridan olingan. Oila odam uchun muhim enteroviruslar, rinoviruslar, gepatit A virusi va boshqalarni o'z ichiga oladi. [1, 2]",
+    "Ushbu mavzuda oila tuzilishi, genomi, avlodlari, ko'payishi, patogenez, kasalliklari, epidemiologiya, laborator tashxis, profilaktika va davolash masalalari ketma-ket ko'rib chiqiladi. Pikornaviruslar kasalliklarining keng doirasi, yengil nafas yo'llari infeksiyasidan paralitik poliomielitgacha. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tuzilishi",
+   "content": [
+    "Virion ikosaedral, qobiqsiz, diametri 22–30 nm. Kapsid to'rtta oqsildan tashkil topgan: VP1, VP2, VP3 tashqi yuzada, VP4 ichki qismda joylashgan. Tashqi oqsillar antigen xossasini va retseptor bilan bog'lanishni belgilaydi. [1, 2]",
+    "Genom musbat qutbli bir zanjirli RNK, taxminan 7,5 ming nukleotid. U 5' uchida VPg oqsiliga bog'langan, 3' uchida poli-A ketma-ketligi bor. Bir ochiq o'qish ramkasi poliproteinni kodlaydi va u proteazalar yordamida bo'laklanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Avlodlar",
+   "content": [
+    "Odam uchun muhim avlodlar: Enterovirus (poliovirus, Koksaki, ECHO, rinoviruslar), Hepatovirus (gepatit A), Parechovirus, Cardiovirus, Aphthovirus (oyoq-og'iz virusi, hayvonlarda) va Kobuvirus. Enteroviruslar yana turlarga bo'lingan: Enterovirus A–D va Rhinovirus A–C. [1, 2]",
+    "Avlodlar ko'payish xususiyatlari, kislotaga chidamlilik va to'qima tropizmi bilan farqlanadi. Enteroviruslar kislotaga chidamli, ichak orqali yuqadi. Rinoviruslar kislotaga sezgir, harorat 33°C da yaxshi ko'payadi, shu sababli yuqori nafas yo'llari infeksiyasini chaqiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ko'payishi",
+   "content": [
+    "Virus hujayra retseptoriga bog'lanadi: poliovirus CD155, ko'p rinoviruslar ICAM-1, ba'zi Koksaki viruslar CAR. Genom sitoplazmaga tushadi, bevosita ribosomada translyatsiya qilinadi. Poliprotein proteazalar bilan qirqilib, strukturaviy va fermentativ oqsillar hosil bo'ladi. [1, 3]",
+    "Replikatsiya sitoplazmada RNK-bog'liq RNK polimeraza yordamida, manfiy zanjir orqali bo'ladi. Yig'ilgan virionlar hujayrani parchalab chiqadi. Jarayon tez, bir necha soatda tugaydi. Hujayra oqsil sintezi bostiriladi va sitopatik ta'sir chaqiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Chidamliligi",
+   "content": [
+    "Pikornaviruslar efir, spirt va ko'p dezinfektantlarga chidamli. Enteroviruslar kislotada barqaror va oshqozonda saqlanadi. Tashqi muhitda, suv va oziqada haftalar saqlanadi. Qizdirish, formalin, xlor va ultrabinafsha nurlari ularni faolsizlantiradi. [1, 3]",
+    "Magniy xloridi qizdirishga chidamlilikni oshiradi, vaksina virusini stabillashtirish uchun shu ishlatiladi. Rinoviruslar esa kislotali pH da faolsizlanadi. Chidamlilik fekal-oral tarqalish va nozokomial chiqishlarning sababi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Poliovirus",
+   "content": [
+    "Poliovirus uch serotipi bor va markaziy asab tizimida orqa miya old shoxi neyronlarini zararlab, sust falaj chaqiradi. Belgisiz infeksiyalar ko'p. Emlash tufayli yo'q qilish arafasida. Axlatdan virus ajratish asosiy tashxis usuli. [1, 4]",
+    "Inaktivatsiyalangan va tirik og'iz vaksinalari mavjud. Dunyo bo'yicha yo'q qilish dasturi falajli kasalliklarni faol kuzatuv, namuna yig'ish va laboratoriya tarmog'iga tayanadi. Vaksinadan kelib chiqqan viruslar ham kuzatiladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Koksaki va ECHO viruslar",
+   "content": [
+    "Koksaki viruslar A va B guruhlariga bo'linadi. A guruhi gerpangina, qo'l-oyoq-og'iz kasalligi, B guruhi miokardit, perikardit, plevrodiniya va aseptik meningit chaqiradi. ECHO viruslar meningit, toshma va ichak infeksiyalarini keltirib chiqaradi. Ular yangi tug'ilgan bolalarda og'ir kasallik bera oladi. [1, 3]",
+    "Enterovirus 71 qo'l-oyoq-og'iz kasalligini asab tizimi asoratlari bilan keltirib chiqargan. Enteroviruslar yozning oxiri va kuzda ko'p uchraydi. Tashxis axlat, halqum surtmasi, orqa miya suyuqligi va qonni polimeraza zanjir reaksiyasi bilan tekshirishga asoslanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Rinoviruslar",
+   "content": [
+    "Rinoviruslar eng keng tarqalgan shamollash qo'zg'atuvchilari, 100 dan ortiq serotipi bor. Ular yuqori nafas yo'llarini zararlaydi, burun oqishi, aksirish, tomoq og'rig'i bilan kechadi. Astma va surunkali o'pka kasalliklarida xurujni kuchaytirishi mumkin. [1, 3]",
+    "Serotiplarning ko'pligi uchun vaksina yaratish qiyin, immunitet qisqa. Antiviral dori yo'q, davolash simptomatik. Qo'l gigiyenasi va kontaktni cheklash yuqish xavfini kamaytiradi. Virus asosan qo'l va yuza orqali ham tarqaladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Gepatit A virusi",
+   "content": [
+    "Gepatit A virusi Hepatovirus avlodiga kiradi, fekal-oral yo'l bilan, ifloslangan suv va oziq orqali yuqadi. Yashirin davr 15–50 kun. Kasallik odatda o'tkir, o'z-o'zidan tuzaluvchi, surunkali shaklga o'tmaydi. Bolalarda ko'pincha belgisiz. [1, 3]",
+    "Tashxis IgM antitelolarini aniqlash bilan qo'yiladi. Emlash inaktivatsiyalangan vaksina bilan amalga oshiriladi va yuqori himoya beradi. Profilaktika suv sifati, gigiyena va ichish suvini xlorlashga asoslanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Epidemiologiya",
+   "content": [
+    "Pikornaviruslar keng tarqalgan, odamlar orasida doimiy aylanadi. Manba kasal odam yoki tashuvchi, yuqish fekal-oral, havo-tomchi yoki kontakt orqali. Mavsumiy, ko'pincha yozgi-kuzgi o'sish kuzatiladi. Bolalar muassasalarida tarqalish tez. [1, 3]",
+    "Aholi immuniteti turlarga xos, shu sababli ko'p serotiplar tufayli odam umr bo'yi qayta kasallanadi. Nazorat gigiyena, suv va emlashga asoslangan. Epidemik chiqishlar laborator tasdiqlanib, genotiplanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Material kasallik shakliga qarab: axlat, rektal va halqum surtmasi, orqa miya suyuqligi, qon, to'qima. Virus hujayra kulturasida o'sadi, lekin sekin. Teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir va tez, shuningdek turni aniqlaydi. [1, 6]",
+    "Serologiya juft zardoblarda neytrallash reaksiyasi bilan ishlaydi, ko'p serotiplar uchun qiyin. Gepatit A da IgM aniqlash standart. Poliomielitda maxsus tartib: axlat namunalari akkreditatsiyalangan laboratoriyada tekshiriladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Davolash va profilaktika",
+   "content": [
+    "Ko'pchilik pikornavirus infeksiyalarining maxsus davosi yo'q, davolash simptomatik. Pleconaril kabi kapsid ingibitorlari tadqiqot bosqichida. Og'ir enterovirus meningit va miokarditda intensiv yordam kerak. Immunoglobulin yangi tug'ilganlarda ishlatiladi. [1, 7]",
+    "Profilaktika: poliomielit va gepatit A vaksinasi, gigiyena, xavfsiz suv, qo'l yuvish, sirtlarni dezinfeksiya qilish. Efirga chidamlilik tufayli spirt yetarli emas, xlorli vositalar kerak. Epidemiya o'choqlarida kasallar ajratiladi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Pikornaviruslar kichik, qobiqsiz, musbat bir zanjirli RNKli viruslar bo'lib, poliomielit, gepatit A, Koksaki, ECHO va rinovirus infeksiyalarini keltirib chiqaradi. Ular tashqi muhitda barqaror va keng tarqalgan. Tashxis molekulyar usulga asoslangan, profilaktika emlash va gigiyenaga tayanadi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}
