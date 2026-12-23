@@ -57,3 +57,6 @@
 - 114–115: Baltimor guruhlari va antigen aniqlash usullari darslik ma'lumoti.
 - 116–120: klinik raqamlar (inkubatsiya, yuqumlilik muddati, vaksina dozalari), maymun chechagi kladlari va letalligi, PZR harorat/vaqt parametrlari umumiy darslik va WHO ma'lumotlariga tayanadi; maxsus sahifalar to'liq ochilmagan. Suvchechak emlash sxemasi va kontaktdan keyingi profilaktika muddatlari milliy kalendar bilan solishtirilmagan.
 - 118: tekovirimat/brinsidofovir samarasi bo'yicha ma'lumotlar tez yangilanadi — qo'lda tekshirilsin.
+- 121–125: hMPV, denge, SARS/SARS-CoV-2 solishtirish (o'xshashlik foizlari, R0, letallik, ACE2 yaqinligi), RNK turlari va virus kelib chiqishi gipotezalari darslik va umumiy ilmiy bilimga tayanadi; WHO/ICTV sahifalari ochilmagan, raqamlar taxminiy.
+- 122: denge NS1 sezgirligi, IgM/IgG dinamikasi, vaksina ko'rsatmalari mamlakatga bog'liq — milliy hujjat bilan solishtirilmagan.
+- 125: gipotezalar ilmiy munozaralidir; bitta aniq javob sifatida berilmagan.
