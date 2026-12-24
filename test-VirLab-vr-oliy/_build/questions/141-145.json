@@ -1,0 +1,562 @@
+{
+  "141": [
+    {
+      "q": "Bokavirus genomi nechta ochiq o'qish ramkasini kodlaydi?",
+      "c": "Uchta ochiq o'qish ramkasini",
+      "w": [
+        "To'rtta ochiq o'qish ramkasini",
+        "Ikkita ochiq o'qish ramkasini",
+        "Oltita ochiq o'qish ramkasini"
+      ],
+      "x": "«Genom uchta ochiq o'qish ramkasini kodlaydi: NS1 (strukturaviy bo'lmagan), NP1 (bokaviruslarga xos) va VP1/VP2 (kapsid oqsillari).»"
+    },
+    {
+      "q": "Bokavirus kapsidi qaysi oqsillardan hosil bo'ladi?",
+      "c": "VP1 va VP2 oqsillaridan",
+      "w": [
+        "NS1 va NP1 oqsillaridan",
+        "NS1 va VP2 oqsillaridan",
+        "NP1 va VP1 oqsillaridan"
+      ],
+      "x": "«Kapsid VP1 va VP2 oqsillaridan hosil bo'ladi.»"
+    },
+    {
+      "q": "Odam bokaviruslarining qaysi turi nafas yo'llari infeksiyasi bilan bog'liq?",
+      "c": "HBoV1 turi",
+      "w": [
+        "HBoV2 turi",
+        "HBoV3 turi",
+        "HBoV4 turi"
+      ],
+      "x": "«HBoV1 (nafas yo'llari infeksiyasi bilan bog'liq), HBoV2, HBoV3 va HBoV4 (asosan ichak infeksiyasi va najasda).»"
+    },
+    {
+      "q": "Bokavirus infeksiyasi eng ko'p qaysi yosh oralig'ida uchraydi?",
+      "c": "6 oy–2 yosh oralig'ida",
+      "w": [
+        "2–5 yosh oralig'ida",
+        "5–20 yosh oralig'ida",
+        "2–8 yosh oralig'ida"
+      ],
+      "x": "«Infeksiya eng ko'p 6 oy–2 yosh oralig'ida, ona antitelolari kamayganda.»"
+    },
+    {
+      "q": "Kattalarda bokavirusga seroprevalentlik qancha?",
+      "c": "90 foizdan yuqori",
+      "w": [
+        "20 foizdan yuqori",
+        "50 foizdan past",
+        "5 foizdan yuqori"
+      ],
+      "x": "«Bolalarning ko'pchiligi 5 yoshgacha antitelolarga ega bo'ladi, kattalarda seroprevalentlik 90 foizdan yuqori.»"
+    },
+    {
+      "q": "Bokavirusning qaysi yuqish yo'li isbotlanmagan?",
+      "c": "Qon va transplantatsiya orqali",
+      "w": [
+        "Havo-tomchi yo'li orqali",
+        "Ifloslangan sirtlar orqali",
+        "Fekal-oral yo'l orqali"
+      ],
+      "x": "«Qon va transplantatsiya orqali yuqish isbotlanmagan.»"
+    },
+    {
+      "q": "HBoV1 DNK si qon zardobida aniqlansa, bu qanday hisoblanadi?",
+      "c": "Kasallik bilan bog'liq",
+      "w": [
+        "Belgisiz tashuvchilik",
+        "Uzoq ajralish natijasi",
+        "Boshqa viruslar bilan birga infeksiya"
+      ],
+      "x": "«HBoV1 DNK qon zardobida aniqlansa, kasallik bilan bog'liq deb hisoblanadi.»"
+    },
+    {
+      "q": "Bokavirus infeksiyasining asosiy tashxis usuli qaysi?",
+      "c": "Real vaqtli PZR",
+      "w": [
+        "Immunoferment tahlili",
+        "Hujayra kulturasida o'stirish",
+        "Elektron mikroskopiya"
+      ],
+      "x": "«Asosiy tashxis usuli real vaqtli PZR (NP1 yoki VP1 geni nishon).»"
+    },
+    {
+      "q": "Juft zardobda IgG qanchaga ko'tarilishi yaqinda infeksiyani ko'rsatadi?",
+      "c": "4 barobar ko'tarilishi",
+      "w": [
+        "2 barobar ko'tarilishi",
+        "10 barobar ko'tarilishi",
+        "8 barobar ko'tarilishi"
+      ],
+      "x": "«IgM yoki juft zardobda IgG 4 barobar ko'tarilishi yaqinda infeksiyani ko'rsatadi.»"
+    },
+    {
+      "q": "Bokavirus infeksiyasini davolash qanday olib boriladi?",
+      "c": "Qo'llab-quvvatlovchi davolash",
+      "w": [
+        "Maxsus antiviral davolash",
+        "Vaksina bilan davolash",
+        "Antibiotiklar bilan davolash"
+      ],
+      "x": "«Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, bronxodilatatorlar astma yoki xirillash bo'lsa, kerak bo'lsa sun'iy nafas.»"
+    },
+    {
+      "q": "HBoV1 qaysi hujayralarda ko'payadi?",
+      "c": "Qutblangan epiteliy hujayralarida",
+      "w": [
+        "Bo'linmayotgan epiteliy hujayralarida",
+        "Najasdagi epiteliy hujayralarida",
+        "Zardobdagi T-hujayralarda"
+      ],
+      "x": "«Virus nafas yo'llari epiteliysini zararlaydi (HBoV1 qutblangan epiteliy hujayralarida ko'payadi), kipriklar yo'qoladi»"
+    }
+  ],
+  "142": [
+    {
+      "q": "OIV qaysi avlodga kiradi?",
+      "c": "Lentivirus avlodiga",
+      "w": [
+        "Orthoretrovirinae avlodiga",
+        "Retroviridae avlodiga",
+        "Primatlar avlodiga"
+      ],
+      "x": "«OIV Retroviridae oilasi, Orthoretrovirinae kenja oilasi, Lentivirus avlodiga kiradi.»"
+    },
+    {
+      "q": "OIV-2 qaysi virusdan kelib chiqqan?",
+      "c": "Qorakuya maymun virusidan",
+      "w": [
+        "Shimpanze virusidan",
+        "Mushuk lentiviruslaridan",
+        "Echki lentiviruslaridan"
+      ],
+      "x": "«OIV-1 shimpanze (SIVcpz), OIV-2 qorakuya maymun (SIVsmm) virusidan kelib chiqqan.»"
+    },
+    {
+      "q": "Pandemiyaning 90 foizdan ortiq qismini qaysi guruh keltirib chiqaradi?",
+      "c": "M guruhi",
+      "w": [
+        "N guruhi",
+        "O guruhi",
+        "P guruhi"
+      ],
+      "x": "«M guruhi pandemiyaning 90 foizdan ortiq qismini keltirib chiqaradi.»"
+    },
+    {
+      "q": "Dunyo bo'yicha eng ko'p uchraydigan subtip qaysi?",
+      "c": "Subtip C",
+      "w": [
+        "Subtip B",
+        "Subtip A",
+        "Subtip D"
+      ],
+      "x": "«Subtip C dunyo bo'yicha eng ko'p (taxminan yarmi) uchraydi.»"
+    },
+    {
+      "q": "Aylanuvchi rekombinant shakl nechta bog'liq bo'lmagan holatda aniqlanishi kerak?",
+      "c": "Kamida uch holatda",
+      "w": [
+        "Kamida to'rt holatda",
+        "Kamida 200 holatda",
+        "Kamida 500 holatda"
+      ],
+      "x": "«CRF kamida uch bog'liq bo'lmagan holatda aniqlanishi kerak.»"
+    },
+    {
+      "q": "R5-tropik viruslar qaysi ko-retseptordan foydalanadi?",
+      "c": "CCR5 ishlatadi",
+      "w": [
+        "CXCR4 ishlatadi",
+        "CD4 ishlatadi",
+        "V3 ishlatadi"
+      ],
+      "x": "«Tropizmga ko'ra: R5-tropik (CCR5 ishlatadi, infeksiyaning dastlabki bosqichida ustun), X4-tropik (CXCR4) va dual/mixed-tropik viruslar.»"
+    },
+    {
+      "q": "Tropizm testi qaysi dorilarni tayinlashdan oldin o'tkaziladi?",
+      "c": "CCR5 antagonistlari",
+      "w": [
+        "Proteaza ingibitorlari",
+        "Integraza ingibitorlari",
+        "Teskari transkriptaza ingibitorlari"
+      ],
+      "x": "«Tropizm testi CCR5 antagonistlari (maravirok) tayinlashdan oldin o'tkaziladi.»"
+    },
+    {
+      "q": "OITS bosqichida CD4 limfotsitlar soni qancha bo'ladi?",
+      "c": "200 hujayra/mkl dan past",
+      "w": [
+        "500 hujayra/mkl dan yuqori",
+        "200–499 hujayra/mkl",
+        "350 hujayra/mkl dan past"
+      ],
+      "x": "«OITS bosqichida CD4 limfotsitlar soni 200 hujayra/mkl dan past yoki OITS-indikator kasalliklar paydo bo'ladi»"
+    },
+    {
+      "q": "JSST tasnifida OIV infeksiyasi nechta klinik bosqichdan iborat?",
+      "c": "To'rt klinik bosqich",
+      "w": [
+        "Uch klinik bosqich",
+        "Ikki klinik bosqich",
+        "Bir klinik bosqich"
+      ],
+      "x": "«JSST OIV infeksiyasini to'rt klinik bosqichga ajratadi: 1-bosqich (belgisiz yoki umumiy limfadenopatiya)»"
+    },
+    {
+      "q": "CDC tasnifida CD4 limfotsitlarning 1-kategoriyasi qanday ko'rsatkichga ega?",
+      "c": "500 dan yuqori hujayra",
+      "w": [
+        "200 dan past hujayra",
+        "200–499 hujayra",
+        "350 dan yuqori hujayra"
+      ],
+      "x": "«CD4 kategoriyalari 1 (500 dan yuqori), 2 (200–499), 3 (200 dan past)»"
+    },
+    {
+      "q": "Virus yuklamasi aniqlanmaydigan darajada bo'lsa, yuqish xavfi qanday?",
+      "c": "Yuqish xavfi yo'q",
+      "w": [
+        "Yuqish xavfi yuqori",
+        "Yuqish xavfi saqlanadi",
+        "Yuqish xavfi CD4 ga bog'liq"
+      ],
+      "x": "«Virus yuklamasi aniqlanmaydigan darajada bo'lsa, yuqish xavfi yo'q (U=U).»"
+    }
+  ],
+  "143": [
+    {
+      "q": "RSV genomi nechta gen kodlaydi?",
+      "c": "10 gen",
+      "w": [
+        "11 gen",
+        "15 gen",
+        "100 gen"
+      ],
+      "x": "«Genom 10 gen kodlab, 11 oqsil hosil qiladi: NS1, NS2, N, P, M, SH, G, F, M2-1, M2-2, L.»"
+    },
+    {
+      "q": "RSV yuzasida qaysi oqsillar joylashgan?",
+      "c": "F va G oqsillari",
+      "w": [
+        "N va P oqsillari",
+        "M va L oqsillari",
+        "SH va NS1 oqsillari"
+      ],
+      "x": "«F (fuziya) va G (bog'lanish) oqsillari yuzada joylashgan.»"
+    },
+    {
+      "q": "Neytrallovchi antitelolar uchun asosiy nishon qaysi oqsil?",
+      "c": "F oqsili",
+      "w": [
+        "G oqsili",
+        "N oqsili",
+        "L oqsili"
+      ],
+      "x": "«F oqsili saqlangan va neytrallovchi antitelolar uchun asosiy nishon, G oqsili o'zgaruvchan.»"
+    },
+    {
+      "q": "RSV infeksiyasida inkubatsiya davri qancha?",
+      "c": "4–6 kun",
+      "w": [
+        "1–3 kun",
+        "3–8 kun",
+        "1–2 hafta"
+      ],
+      "x": "«Ko'z va burun shilliq qavatiga tegish yuqishni osonlashtiradi. Inkubatsiya 4–6 kun.»"
+    },
+    {
+      "q": "Antigen testlari RSV antigenini qancha vaqtda aniqlaydi?",
+      "c": "15–30 daqiqa",
+      "w": [
+        "Bir necha soat",
+        "3–7 kun",
+        "1–2 hafta"
+      ],
+      "x": "«Tezkor antigen testlari (immunoxromatografiya va immunofluoressensiya) burun-halqum namunasida RSV antigenini 15–30 daqiqada aniqlaydi.»"
+    },
+    {
+      "q": "RSV tashxisida qaysi usul eng sezgir va o'ziga xos?",
+      "c": "Real vaqtli RT-PZR",
+      "w": [
+        "Antigen testlari",
+        "Virus ajratish",
+        "Serologiya"
+      ],
+      "x": "«Real vaqtli RT-PZR eng sezgir va o'ziga xos usul, A va B kenja guruhlarini ajratadi.»"
+    },
+    {
+      "q": "Hujayra kulturasida sitopatik ta'sir (sinsitiy) necha kunda ko'rinadi?",
+      "c": "3–7 kunda",
+      "w": [
+        "1–3 kunda",
+        "4–6 kunda",
+        "15–30 kunda"
+      ],
+      "x": "«Virus HEp-2 yoki HeLa hujayra kulturasida ajratiladi, sitopatik ta'sir (sinsitiy) 3–7 kunda ko'rinadi.»"
+    },
+    {
+      "q": "Nirsevimab qanday qo'llanadi?",
+      "c": "Bir mavsumga bitta doza",
+      "w": [
+        "Oylik inyeksiya",
+        "Mavsumga ikki doza",
+        "Tug'ilganda bitta doza"
+      ],
+      "x": "«Palivizumab (xavf ostidagi chaqaloqlar uchun oylik inyeksiya) va uzoq ta'sirli nirsevimab (bir mavsumga bitta doza) RSV ga qarshi passiv himoya beradi.»"
+    },
+    {
+      "q": "RSV ga qarshi vaksinalar qaysi yoshdagi kattalar uchun mo'ljallangan?",
+      "c": "60 yosh va undan katta",
+      "w": [
+        "65 yosh va undan katta",
+        "5 yosh va undan katta",
+        "2 yosh va undan katta"
+      ],
+      "x": "«RSV ga qarshi vaksinalar 60 yosh va undan kattalar uchun (rekombinant F oqsili asosidagi, mRNK) hamda homilador ayollar uchun (RSVpreF)»"
+    },
+    {
+      "q": "Bronxiolitda qaysi dorilar rutin tavsiya etilmaydi?",
+      "c": "Bronxodilatatorlar va kortikosteroidlar",
+      "w": [
+        "Kislorod, suyuqlik va burun tozalash",
+        "Palivizumab va nirsevimab inyeksiyasi",
+        "Ribavirin va yangi antiviral dorilar"
+      ],
+      "x": "«Bronxodilatatorlar va kortikosteroidlar bronxiolitda rutin tavsiya etilmaydi.»"
+    },
+    {
+      "q": "RSV tashxisi uchun eng yaxshi namuna qaysi?",
+      "c": "Burun-halqum aspirati yoki surtmasi",
+      "w": [
+        "Bronxoalveolyar yuvindi yoki balg'am",
+        "Pastki yo'l balg'am namunasi",
+        "Pastki yo'l namunalari"
+      ],
+      "x": "«Eng yaxshi namuna burun-halqum aspirati yoki surtmasi, kasallikning dastlabki kunlarida olinadi, chunki virus miqdori yuqori.»"
+    }
+  ],
+  "144": [
+    {
+      "q": "Genotipik tahlil nimani aniqlaydi?",
+      "c": "Dori nishoni genidagi mutatsiyalarni",
+      "w": [
+        "Virus dori sezgirligini to'g'ridan-to'g'ri",
+        "Hujayra kulturasida virus o'sishini",
+        "Dori qabul qilish davrini"
+      ],
+      "x": "«Genotipik tahlil dori nishoni genidagi mutatsiyalarni aniqlaydi: sekvenirlash (Sanger yoki keyingi avlod), maxsus PZR, gibridizatsiya.»"
+    },
+    {
+      "q": "Fenotipik tahlil natijasi qanday ifodalanadi?",
+      "c": "IC50 yoki katlama o'zgarishi",
+      "w": [
+        "Virus yuklamasi yoki nusxa/ml",
+        "Sanger sezgirligi yoki NGS qamrovi",
+        "Mutatsiyalar ro'yxati yoki RAS"
+      ],
+      "x": "«Natija IC50 yoki katlama o'zgarishi sifatida beriladi.»"
+    },
+    {
+      "q": "Sanger sezgirligi qancha atrofida?",
+      "c": "15–20 foiz atrofida",
+      "w": [
+        "1–5 foiz atrofida",
+        "50–70 foiz atrofida",
+        "90 foiz atrofida"
+      ],
+      "x": "«Cheklovlari: noma'lum mutatsiyalar talqini, aralash populyatsiyada kam chastotali variantlar sezilmasligi (Sanger sezgirligi 15–20 foiz atrofida).»"
+    },
+    {
+      "q": "Keyingi avlod sekvenirlash qanday chastotadagi variantlarni aniqlaydi?",
+      "c": "1–5 foiz chastotali",
+      "w": [
+        "15–20 foiz chastotali",
+        "50 foiz chastotali",
+        "30–40 foiz chastotali"
+      ],
+      "x": "«Keyingi avlod sekvenirlash (NGS) kam chastotali variantlarni (1–5 foiz) aniqlaydi va chuqur tahlil beradi.»"
+    },
+    {
+      "q": "OIV chidamlilik tahlili uchun virus yuklamasi odatda qancha bo'lishi kerak?",
+      "c": "500–1000 nusxa/ml dan yuqori",
+      "w": [
+        "500–1000 nusxa/ml dan past",
+        "15–20 nusxa/ml dan yuqori",
+        "1000 nusxa/ml dan past"
+      ],
+      "x": "«Virus yuklamasi yetarli bo'lishi kerak (OIV uchun odatda 500–1000 nusxa/ml dan yuqori).»"
+    },
+    {
+      "q": "M184V mutatsiyasi qaysi dorilarga chidamlilik beradi?",
+      "c": "Lamivudin va emtritsitabin",
+      "w": [
+        "Efavirenz va nevirapin",
+        "Tenofovir va entekavir",
+        "Oseltamivir va baloksavir"
+      ],
+      "x": "«Misol mutatsiyalar: M184V (lamivudin, emtritsitabin), K103N (efavirenz, nevirapin), K65R (tenofovir), integraza: Q148H, N155H.»"
+    },
+    {
+      "q": "Gepatit B da lamivudin va adefovirga chidamlilik qaysi mutatsiya bilan bog'liq?",
+      "c": "YMDD (rtM204V/I) mutatsiyasi",
+      "w": [
+        "H275Y (N1) mutatsiyasi",
+        "PA I38T o'rinbosari",
+        "UL97 kinaza mutatsiyasi"
+      ],
+      "x": "«Gepatit B da lamivudin va adefovirga chidamlilik YMDD (rtM204V/I) va boshqa polimeraza mutatsiyalari bilan, entekavir va tenofovirga chidamlilik past.»"
+    },
+    {
+      "q": "Gripp virusida oseltamivirga chidamlilik qaysi mutatsiya bilan bog'liq?",
+      "c": "H275Y (N1) mutatsiyasi",
+      "w": [
+        "S31N mutatsiyasi",
+        "PA I38T mutatsiyasi",
+        "UL97 mutatsiyasi"
+      ],
+      "x": "«Gripp virusida neyraminidaza ingibitorlariga (oseltamivir) chidamlilik H275Y (N1) mutatsiyasi bilan, baloksavirga PA I38T o'rinbosari bilan»"
+    },
+    {
+      "q": "Sitomegalovirusda gansiklovirga chidamlilik qaysi mutatsiyalar bilan bog'liq?",
+      "c": "UL97 kinaza va UL54 polimeraza",
+      "w": [
+        "Timidinkinaza va polimeraza",
+        "NS3/4A va NS5B",
+        "PA I38T va H275Y"
+      ],
+      "x": "«Sitomegalovirusda gansiklovirga chidamlilik UL97 kinaza va UL54 polimeraza mutatsiyalari bilan.»"
+    },
+    {
+      "q": "Birlamchi chidamlilik nima?",
+      "c": "Dorini olmagan bemorda chidamli virus yuqishi",
+      "w": [
+        "Davolash paytida chidamlilik paydo bo'lishi",
+        "Dori kombinatsiyalari tufayli chidamlilik",
+        "Mutatsiyalar yig'indisi ta'siri"
+      ],
+      "x": "«Chidamlilik birlamchi (dorini hech qachon olmagan bemorda, chidamli virus yuqishi) va ikkilamchi (davolash paytida) bo'ladi.»"
+    },
+    {
+      "q": "Chidamlilikni oldini olish uchun qaysi chora qo'llanadi?",
+      "c": "Davolashga rioya qilish",
+      "w": [
+        "Ortiqcha antiviral qo'llash",
+        "Dori qabul qilishni to'xtatish",
+        "Tirik virus bilan ishlash"
+      ],
+      "x": "«Chidamlilikni oldini olish: davolashga rioya qilish (adherentlik), kombinatsiyalangan davo, dorilarni oqilona qo'llash, monitoring, ortiqcha antiviral qo'llashdan saqlanish.»"
+    }
+  ],
+  "145": [
+    {
+      "q": "Antigen dreyfi qaysi o'zgarishlar to'planishi natijasida paydo bo'ladi?",
+      "c": "Nuqtaviy mutatsiyalar",
+      "w": [
+        "Genom segmentlari almashinuvi",
+        "Reassortatsiya natijasi",
+        "Yangi subtip paydo bo'lishi"
+      ],
+      "x": "«Antigen dreyfi gripp viruslarida yuzaki glikoproteinlar, ya'ni gemagglyutinin (HA) va neyraminidaza (NA), genlaridagi nuqtaviy mutatsiyalar to'planishi natijasida antigen xossalarining asta-sekin o'zgarishi.»"
+    },
+    {
+      "q": "Gripp A va B da genom nechta segmentdan iborat?",
+      "c": "8 segment",
+      "w": [
+        "4 segment",
+        "10 segment",
+        "11 segment"
+      ],
+      "x": "«Virion qobiqli, sharsimon yoki ipsimon, manfiy qutbli bir zanjirli segmentlangan RNK (A va B da 8 segment).»"
+    },
+    {
+      "q": "Neyraminidaza (NA) qanday vazifani bajaradi?",
+      "c": "Yangi virionlarni hujayradan ajratadi",
+      "w": [
+        "Hujayra retseptoriga bog'lanishni ta'minlaydi",
+        "Membrana qo'shilishini ta'minlaydi",
+        "Glikozillanish joylarini yashiradi"
+      ],
+      "x": "«HA hujayra retseptoriga (sialik kislota) bog'lanishni va membrana qo'shilishini ta'minlaydi, NA yangi virionlarni hujayradan ajratadi.»"
+    },
+    {
+      "q": "Retseptor bog'lanish cho'ntagi atrofida nima joylashgan?",
+      "c": "HA antigen joylari",
+      "w": [
+        "NA antigen joylari",
+        "M2e epitoplari",
+        "HA poyasi"
+      ],
+      "x": "«HA da bir necha antigen joylari bor (H3 da A–E, H1 da Sa, Sb, Ca1, Ca2, Cb), ular retseptor bog'lanish cho'ntagi atrofida joylashgan.»"
+    },
+    {
+      "q": "Pandemiyalarni qaysi o'zgarish keltirib chiqaradi?",
+      "c": "Antigen shifti",
+      "w": [
+        "Antigen dreyfi",
+        "Antigen kartografiya",
+        "Antigenik imprinting"
+      ],
+      "x": "«Dreyf mavsumiy epidemiyalar sababi, shift esa pandemiya sababi.»"
+    },
+    {
+      "q": "Antigen shifti qaysi gripp tipida uchraydi?",
+      "c": "Faqat gripp A",
+      "w": [
+        "Faqat gripp B",
+        "Gripp A va B",
+        "Gripp B va C"
+      ],
+      "x": "«Shift faqat gripp A da, dreyf esa A va B da.»"
+    },
+    {
+      "q": "H3N2 antigen klasterlari taxminan necha yilda almashadi?",
+      "c": "3–5 yilda",
+      "w": [
+        "1–2 yilda",
+        "10–15 yilda",
+        "6–8 yilda"
+      ],
+      "x": "«H3N2 viruslari 1968-yildan beri dreyf qiladi, antigen klasterlar bir necha yilda almashadi (taxminan 3–5 yil).»"
+    },
+    {
+      "q": "Gripp B qaysi ikki avlodga bo'lingan?",
+      "c": "Viktoriya va Yamagata",
+      "w": [
+        "Gripp A va gripp B",
+        "H1N1 va H3N2 subtiplari",
+        "HA va NA avlodlari"
+      ],
+      "x": "«Gripp B ikki avlodga (Viktoriya va Yamagata) bo'lingan, ular o'zaro antigen jihatdan farq qiladi va dreyf qiladi, lekin A ga qaraganda sekinroq.»"
+    },
+    {
+      "q": "Jahon sog'liqni saqlash tashkiloti vaksina tarkibini necha marta aytib o'tadi?",
+      "c": "Yiliga ikki marta",
+      "w": [
+        "Yiliga bir marta",
+        "Yiliga uch marta",
+        "Mavsum oxirida bir marta"
+      ],
+      "x": "«Jahon sog'liqni saqlash tashkiloti yiliga ikki marta, shimoliy va janubiy yarim shar uchun, yangi vaksina tarkibini aytib o'tadi»"
+    },
+    {
+      "q": "Antigen dreyfi qaysi reaksiya bilan baholanadi?",
+      "c": "Gemagglyutinatsiyani to'sish reaksiyasi",
+      "w": [
+        "Antigen kartografiya reaksiyasi",
+        "Immunoxromatografiya reaksiyasi",
+        "Neytralizatsiya reaksiyasi"
+      ],
+      "x": "«Antigen dreyfi gemagglyutinatsiyani to'sish reaksiyasi (HI) bilan, ferretlarda hosil qilingan zardob orqali baholanadi»"
+    },
+    {
+      "q": "Baloksavir nishoni qaysi oqsil?",
+      "c": "PA oqsili",
+      "w": [
+        "HA oqsili",
+        "NA oqsili",
+        "M2e oqsili"
+      ],
+      "x": "«Baloksavir PA oqsiliga qaratilgan, antigen dreyfiga bog'liq emas.»"
+    }
+  ]
+}

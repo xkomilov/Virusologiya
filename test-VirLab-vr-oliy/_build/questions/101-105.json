@@ -1,0 +1,562 @@
+{
+  "101": [
+    {
+      "q": "I sinf biologik xavfsizlik shkafi nimani himoya qilmaydi?",
+      "c": "Namunani",
+      "w": [
+        "Xodimni",
+        "Atrof-muhitni",
+        "Xonadagi havoni"
+      ],
+      "x": "«U xodim va atrof-muhitni himoya qiladi, lekin namunani himoya qilmaydi, chunki xonadan kirgan havo namunaga tegadi.»"
+    },
+    {
+      "q": "Qaysi sinf shkafi eng keng tarqalgan?",
+      "c": "II sinf shkaf",
+      "w": [
+        "I sinf shkaf",
+        "III sinf shkaf",
+        "Toza havo stoli"
+      ],
+      "x": "«II sinf shkafi eng keng tarqalgan: u xodim, mahsulot va atrof-muhitni himoya qiladi.»"
+    },
+    {
+      "q": "III sinf shkaf ichida qanday bosim saqlanadi?",
+      "c": "Manfiy bosim",
+      "w": [
+        "Yuqori bosim",
+        "Past bosim",
+        "Tashqi bosim"
+      ],
+      "x": "«Havo ham kirish, ham chiqishda filtrlanadi, shkaf ichida manfiy bosim saqlanadi.»"
+    },
+    {
+      "q": "III sinf shkaf qaysi xavfsizlik darajasidagi patogenlar uchun ishlatiladi?",
+      "c": "To'rtinchi xavfsizlik darajasi",
+      "w": [
+        "Birinchi xavfsizlik darajasi",
+        "Ikkinchi xavfsizlik darajasi",
+        "Uchinchi xavfsizlik darajasi"
+      ],
+      "x": "«U eng xavfli patogenlar, to'rtinchi xavfsizlik darajasi, uchun ishlatiladi.»"
+    },
+    {
+      "q": "Shkaf ichida gaz gorelkasi ishlatilmasligining sababi nima?",
+      "c": "Oqimni buzadi va filtrlarni shikastlaydi",
+      "w": [
+        "Namunani ifloslantiradi va oqimni sekinlashtiradi",
+        "Dezinfeksiyani buzadi va ishchi yuzani shikastlaydi",
+        "Aerozolni ko'paytiradi va xodimni himoya qilmaydi"
+      ],
+      "x": "«Olov, ya'ni gaz gorelkasi, ishlatilmaydi: u oqimni buzadi va filtrlarni shikastlashi mumkin.»"
+    },
+    {
+      "q": "Toza havo stoli, ya'ni laminar tozalik shkafi, nimani himoya qiladi?",
+      "c": "Faqat mahsulotni",
+      "w": [
+        "Xodimni va mahsulotni",
+        "Atrof-muhitni",
+        "Xodimni"
+      ],
+      "x": "«Gorizontal yoki vertikal laminar tozalik shkafi, ya'ni toza havo stoli, faqat mahsulotni himoya qiladi: filtrlangan havo xodimga tomon oqadi.»"
+    },
+    {
+      "q": "Biologik xavfsizlik shkafi qaysi holatda sertifikatlanadi?",
+      "c": "Ko'chirilgandan keyin",
+      "w": [
+        "Ish tugagandan keyin",
+        "Dezinfeksiyadan keyin",
+        "Ishchi yuza dezinfeksiyadan keyin"
+      ],
+      "x": "«Shkaf o'rnatilgandan keyin, ko'chirilgandan va filtr almashtirilgandan keyin hamda har yili sertifikatlanadi.»"
+    },
+    {
+      "q": "II sinf shkafning qaysi turlari havoning ko'p qismini to'g'ridan-to'g'ri tashqariga chiqaradi?",
+      "c": "B1 va B2 chiqarish",
+      "w": [
+        "A1 va A2 chiqarish",
+        "A1 va B1 chiqarish",
+        "A2 va B2 chiqarish"
+      ],
+      "x": "«B1 va B2 tashqariga chiqarish bilan, ko'p qismi havo to'g'ridan-to'g'ri tashqariga chiqariladi.»"
+    },
+    {
+      "q": "Oddiy virusologik ishlar uchun II sinfning qaysi turi yetarli?",
+      "c": "A2 yetarli",
+      "w": [
+        "B2 yetarli",
+        "B1 yetarli",
+        "A1 yetarli"
+      ],
+      "x": "«Oddiy virusologik ishlar uchun A2 yetarli.»"
+    },
+    {
+      "q": "Ish tugagach chiqindi qayerga yig'iladi?",
+      "c": "Yopiq idishga",
+      "w": [
+        "Ishchi yuza ostidagi trayga",
+        "Old panjara ustiga",
+        "Ishchi yuza ustiga"
+      ],
+      "x": "«Chiqindi yopiq idishga yig'iladi va avtoklavlanadi.»"
+    },
+    {
+      "q": "To'rtinchi xavfsizlik darajasida III sinf shkafdan tashqari nima qo'llanadi?",
+      "c": "Himoya kostyumi",
+      "w": [
+        "Gaz gorelkasi",
+        "Ultrabinafsha lampasi",
+        "Toza havo stoli"
+      ],
+      "x": "«To'rtinchi darajada III sinf shkaf yoki himoya kostyumi qo'llanadi.»"
+    }
+  ],
+  "102": [
+    {
+      "q": "Tamaki mozaikasi virusi kapsidi nechta bir xil oqsil subbirligidan iborat?",
+      "c": "2130 ta subbirlik",
+      "w": [
+        "130 ta subbirlik",
+        "158 ta subbirlik",
+        "34 ta subbirlik"
+      ],
+      "x": "«Kapsid 2130 ta bir xil oqsil subbirligidan iborat, ular 130 ta burilishli spiral hosil qiladi.»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusi genomi qanday tuzilgan?",
+      "c": "Bir zanjirli musbat RNK",
+      "w": [
+        "Ikki zanjirli musbat RNK",
+        "Bir zanjirli manfiy RNK",
+        "Ikki zanjirli RNK"
+      ],
+      "x": "«Genomi bir zanjirli musbat RNK, taxminan 6400 nukleotid.»"
+    },
+    {
+      "q": "Yig'ilishni boshlovchi ketma-ketlik RNK ning qayerida joylashgan?",
+      "c": "3' uchidan 1000 nukleotid",
+      "w": [
+        "5' uchidan 1000 nukleotid",
+        "3' uchidan 6400 nukleotid",
+        "3' uchidan 130 nukleotid"
+      ],
+      "x": "«Bu joy RNK 3' uchidan taxminan 1000 nukleotid masofasida, RNK ning siljigan shpilkasimon tuzilmasida joylashgan.»"
+    },
+    {
+      "q": "1955-yilda Fraenkel-Conrat va Williams tajribasi nimani ko'rsatdi?",
+      "c": "Yig'ilish o'z-o'zidan ketishini",
+      "w": [
+        "Qo'shimcha energiya kerakligini",
+        "Yig'ilishda fermentlar kerakligini",
+        "Oqsilsiz RNK yuqumsizligini"
+      ],
+      "x": "«Bu virus yig'ilishi o'z-o'zidan ketadi va qo'shimcha energiya yoki fermentlar kerak emasligini ko'rsatdi.»"
+    },
+    {
+      "q": "Kapsid oqsili subbirliklaridan hosil bo'lgan disk necha subbirlikdan iborat?",
+      "c": "34 subbirlikdan",
+      "w": [
+        "158 subbirlikdan",
+        "130 subbirlikdan",
+        "2130 subbirlikdan"
+      ],
+      "x": "«Disk 34 subbirlikdan iborat ikki qatlamli halqa.»"
+    },
+    {
+      "q": "Spiral viruslarning uzunligini nima belgilaydi?",
+      "c": "Genom uzunligi",
+      "w": [
+        "Kapsid oqsili miqdori",
+        "pH va ion kuchi",
+        "Harorat va konsentratsiya"
+      ],
+      "x": "«Spiral viruslarning uzunligi genom uzunligi bilan belgilanadi: nuklein kislota uzunroq bo'lsa, spiral uzayadi.»"
+    },
+    {
+      "q": "Qaysi virus qobiqli spiral virus hisoblanadi?",
+      "c": "Qizamiq virusi",
+      "w": [
+        "Tamaki mozaikasi virusi",
+        "Kartoshka X virusi",
+        "Bakteriofag M13"
+      ],
+      "x": "«Ko'pchiligi qobiqli: gripp, qizamiq, quturish.»"
+    },
+    {
+      "q": "Kislotali pH da RNK bo'lmaganda oqsil subbirliklari nimaga yig'iladi?",
+      "c": "Bo'sh spiralga",
+      "w": [
+        "Yuqumli virionga",
+        "Qobiqli nukleokapsidga",
+        "Ikki qatlamli halqaga"
+      ],
+      "x": "«Oqsil subbirliklari RNK bo'lmaganda ham, kislotali pH da, bo'sh spiralga yig'iladi.»"
+    },
+    {
+      "q": "O'simlik viruslari hujayradan hujayraga qanday tarqaladi?",
+      "c": "Plazmodesma orqali",
+      "w": [
+        "Membrana orqali kurtaklanib",
+        "Hujayra parchalanganda",
+        "Tashqi muhit orqali"
+      ],
+      "x": "«O'simlik viruslari hujayradan hujayraga plazmodesma orqali tarqaladi, harakat oqsillari yordamida.»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusi zarrachalari biotexnologiyada nima sifatida ishlatiladi?",
+      "c": "Nanotayoqchalar sifatida",
+      "w": [
+        "Qobiq oqsili sifatida",
+        "Antiviral dori sifatida",
+        "Yig'ilish nishoni sifatida"
+      ],
+      "x": "«tamaki mozaikasi virusi zarrachalari nanotayoqchalar sifatida ishlatiladi.»"
+    },
+    {
+      "q": "Tamaki mozaikasi virusi kapsid oqsili necha aminokislotadan iborat?",
+      "c": "158 aminokislota",
+      "w": [
+        "130 aminokislota",
+        "34 aminokislota",
+        "2130 aminokislota"
+      ],
+      "x": "«Tamaki mozaikasi virusi kapsid oqsili 158 aminokislotadan iborat, to'rtta alfa-spiral to'plamidan tuzilgan.»"
+    }
+  ],
+  "103": [
+    {
+      "q": "PDCA tsiklida muammoni aniqlash va maqsad qo'yish qaysi bosqichga kiradi?",
+      "c": "Rejalashtirish",
+      "w": [
+        "Bajarish",
+        "Tekshirish",
+        "Harakat qilish"
+      ],
+      "x": "«Rejalashtirish (muammoni aniqlash, maqsad qo'yish), bajarish (o'zgarishni kiritish), tekshirish (natijani baholash)»"
+    },
+    {
+      "q": "Ichki sifat nazoratida har ish seriyasida qanday nazorat namunalari tekshiriladi?",
+      "c": "Musbat, manfiy va chegaraviy",
+      "w": [
+        "Faqat musbat va manfiy",
+        "Manfiy va noma'lum",
+        "Noma'lum va chegaraviy"
+      ],
+      "x": "«Har ish seriyasida nazorat namunalari, ya'ni musbat, manfiy va chegaraviy, tekshiriladi.»"
+    },
+    {
+      "q": "Malaka sinovlarida laboratoriya qanday namunalarni tekshiradi?",
+      "c": "Noma'lum namunalarni",
+      "w": [
+        "Ichki nazorat namunalarini",
+        "Musbat namunalarni",
+        "Chegaraviy namunalarni"
+      ],
+      "x": "«Laboratoriya noma'lum namunalarni tekshirib, natijasini yuboradi, javobni oladi.»"
+    },
+    {
+      "q": "Natijalarning bir yo'nalishda siljishi, ya'ni tendensiya, nimani ko'rsatadi?",
+      "c": "Tizimli xatoni",
+      "w": [
+        "Kontaminatsiya hodisasini",
+        "Xodim malakasini",
+        "Nishon qiymatni"
+      ],
+      "x": "«Tendensiyalar, ya'ni natijalarning bir yo'nalishda siljishi, tizimli xatoni ko'rsatadi: reagent eskirishi yoki asbob muammosi.»"
+    },
+    {
+      "q": "Rahbariyat sifat tizimini qancha muddatda ko'rib chiqadi?",
+      "c": "Kamida yiliga bir marta",
+      "w": [
+        "Har ish seriyasida",
+        "Audit natijalaridan keyin",
+        "Tashqi baholashdan keyin"
+      ],
+      "x": "«Rahbariyat muntazam, kamida yiliga bir marta, sifat tizimini ko'rib chiqadi»"
+    },
+    {
+      "q": "Tuzatuvchi chora nimani yo'qotadi?",
+      "c": "Mavjud nomuvofiqlik sababini",
+      "w": [
+        "Hali sodir bo'lmagan nuqsonni",
+        "Xodimlar malakasini",
+        "Talabdan chetga chiqishni"
+      ],
+      "x": "«Tuzatuvchi chora mavjud nomuvofiqlikning sababini yo'qotadi, oldini oluvchi chora hali sodir bo'lmagan nuqsonni oldindan bartaraf etadi.»"
+    },
+    {
+      "q": "Ichki audit kimlar tomonidan o'tkaziladi?",
+      "c": "Mustaqil xodimlar tomonidan",
+      "w": [
+        "Rahbariyat tomonidan",
+        "Ish bajaruvchi xodimlar tomonidan",
+        "Tashqi laboratoriya tomonidan"
+      ],
+      "x": "«Audit mustaqil xodimlar tomonidan, rejalashtirilgan, jadval bo'yicha o'tkaziladi.»"
+    },
+    {
+      "q": "Qaysi ko'rsatkich virusologik laboratoriyada qo'shimcha ko'rsatkich hisoblanadi?",
+      "c": "Kontaminatsiya hodisalari",
+      "w": [
+        "Namuna rad etish foizi",
+        "Natija berish muddati",
+        "Qayta tekshiruvlar soni"
+      ],
+      "x": "«Virusologik laboratoriyada qo'shimcha ko'rsatkichlar: noto'g'ri musbat va noto'g'ri manfiy natijalar, kontaminatsiya hodisalari, namuna aylanish vaqti, tashxis uchun sarflangan vaqt.»"
+    },
+    {
+      "q": "Xatolarning katta qismi qaysi bosqichlarda yuzaga keladi?",
+      "c": "Tekshiruvgacha va tekshiruvdan keyingi",
+      "w": [
+        "Faqat tekshiruv bosqichida",
+        "Audit va rahbariyat tahlilida",
+        "Kalibrlash va nazorat bosqichida"
+      ],
+      "x": "«Xatolarning katta qismi tekshiruvgacha va tekshiruvdan keyingi bosqichlarda yuzaga keladi.»"
+    },
+    {
+      "q": "Nima bartaraf etilmasa, nomuvofiqlik takrorlanadi?",
+      "c": "Asosiy sabab",
+      "w": [
+        "Xato natija",
+        "Yozuv va hujjat",
+        "Nazorat namunasi"
+      ],
+      "x": "«Sabab bartaraf etilmasa, nomuvofiqlik takrorlanadi.»"
+    },
+    {
+      "q": "Uzluksiz yaxshilash konsepsiyasi xatoga qanday yondashadi?",
+      "c": "Sababni topish",
+      "w": [
+        "Xatoni jazolash",
+        "Aybdorni topish",
+        "Natijani qaytarish"
+      ],
+      "x": "«Konsepsiya xatoni jazolash emas, balki tizimdagi sababni topish va bartaraf etishga qaratilgan.»"
+    }
+  ],
+  "104": [
+    {
+      "q": "Qaysi biologik xavfsizlik darajasida ish ochiq stolda bajariladi?",
+      "c": "Birinchi daraja",
+      "w": [
+        "Ikkinchi daraja",
+        "Uchinchi daraja",
+        "To'rtinchi daraja"
+      ],
+      "x": "«Birinchi daraja (BSL-1) sog'lom odam uchun xavf tug'dirmaydigan xavf guruhi 1 mikroorganizmlar uchun. Ish ochiq stolda bajariladi, maxsus shkaf kerak emas.»"
+    },
+    {
+      "q": "To'rtinchi xavf guruhi qanday xavf bilan tavsiflanadi?",
+      "c": "Yuqori shaxsiy va jamoat xavfi",
+      "w": [
+        "O'rtacha shaxsiy, kam jamoat xavfi",
+        "Yuqori shaxsiy, o'rtacha jamoat xavfi",
+        "Juda kam shaxsiy xavf"
+      ],
+      "x": "«to'rtinchi guruh yuqori shaxsiy va jamoat xavfi.»"
+    },
+    {
+      "q": "To'rtinchi darajada ish qayerda bajariladi?",
+      "c": "III sinf shkafida",
+      "w": [
+        "I sinf shkafida",
+        "II sinf shkafida",
+        "Ochiq stolda"
+      ],
+      "x": "«Ish III sinf shkafida yoki ijobiy bosimli himoya kostyumida bajariladi.»"
+    },
+    {
+      "q": "Uchinchi daraja laboratoriyasiga kirish qanday bo'ladi?",
+      "c": "Ikki eshikli",
+      "w": [
+        "Ikki bosqichli",
+        "Izolyatsiyalangan",
+        "Qat'iy nazorat ostida"
+      ],
+      "x": "«Talablar: ikki eshikli kirish, manfiy bosim, yo'naltirilgan havo oqimi»"
+    },
+    {
+      "q": "Sil mikobakteriyasi bilan ishlash qaysi darajada bajariladi?",
+      "c": "BSL-3 darajasi",
+      "w": [
+        "BSL-1 darajasi",
+        "BSL-2 darajasi",
+        "BSL-4 darajasi"
+      ],
+      "x": "«Uchinchi daraja (BSL-3) havo orqali yuqadigan, jiddiy yoki o'limga olib keladigan kasalliklar chaqiradigan patogenlar uchun: sil mikobakteriyasi»"
+    },
+    {
+      "q": "Qaysi omil jihozdan muhimroq hisoblanadi?",
+      "c": "Mikrobiologik amaliyot",
+      "w": [
+        "Bino ventilyatsiyasi",
+        "Himoya kostyumi",
+        "Avtoklav"
+      ],
+      "x": "«Amaliyot jihozdan muhimroq: yaxshi jihozlangan laboratoriyada ham noto'g'ri harakat xavfli.»"
+    },
+    {
+      "q": "Ikkilamchi to'siq nimadan iborat?",
+      "c": "Bino va ventilyatsiya",
+      "w": [
+        "Biologik xavfsizlik shkaflari",
+        "Yopiq markazdan qochirma stakanlar",
+        "Himoya vositalari"
+      ],
+      "x": "«Ikkilamchi to'siq esa bino va ventilyatsiya: eshiklar, filtrlar, manfiy bosim.»"
+    },
+    {
+      "q": "Klinik namuna bilan ishlash va virusni ko'paytirishdan qaysi biri yuqoriroq daraja talab qiladi?",
+      "c": "Virusni ko'paytirish",
+      "w": [
+        "Klinik namuna bilan ishlash",
+        "Xodim tayyorgarligi",
+        "Ichki nazorat"
+      ],
+      "x": "«Masalan, klinik namuna bilan ishlash past daraja, virusni ko'paytirish yuqoriroq.»"
+    },
+    {
+      "q": "Kontaktdan keyingi profilaktika qaysi infeksiyalarda muhim?",
+      "c": "OIV va gepatit B",
+      "w": [
+        "Gripp va gerpes",
+        "Sil va MERS",
+        "Ebola va Lassa"
+      ],
+      "x": "«Kontaktdan keyingi profilaktika OIV va gepatit B da muhim.»"
+    },
+    {
+      "q": "Laboratoriya darajasini kim tasdiqlaydi?",
+      "c": "Vakolatli organ",
+      "w": [
+        "Laboratoriya rahbari",
+        "Mas'ul xodim",
+        "Xodimlar"
+      ],
+      "x": "«Laboratoriya darajasi vakolatli organ tomonidan tasdiqlanadi, tekshiriladi va davriy qayta baholanadi.»"
+    },
+    {
+      "q": "Ikkinchi darajada aerozol xavfi bo'lsa, ish qayerda bajariladi?",
+      "c": "Xavfsizlik shkafida",
+      "w": [
+        "Ochiq stolda",
+        "Himoya kostyumida",
+        "Avtoklavda"
+      ],
+      "x": "«Ish aerozol xavfi bo'lsa, biologik xavfsizlik shkafida.»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Xantaviruslar genomi qanday tuzilgan?",
+      "c": "Uch segmentli bir zanjirli RNK",
+      "w": [
+        "Ikki segmentli bir zanjirli RNK",
+        "Bir segmentli bir zanjirli RNK",
+        "Uch segmentli ikki zanjirli RNK"
+      ],
+      "x": "«Xantaviruslar qobiqli, manfiy qutbli, uch segmentli bir zanjirli RNK viruslari (L, M, S).»"
+    },
+    {
+      "q": "Qaysi virus bilan letallik 30–40 foizga yaqin?",
+      "c": "Sin Nombre virusi",
+      "w": [
+        "Puumala virusi",
+        "Hantaan virusi",
+        "Dobrava virusi"
+      ],
+      "x": "«Puumala bilan yengil (1 foizdan kam), Hantaan bilan 5–15 foiz, Sin Nombre bilan 30–40 foizga yaqin.»"
+    },
+    {
+      "q": "Yangi dunyoda xantaviruslar qaysi kasallikni chaqiradi?",
+      "c": "Xantavirus o'pka sindromi",
+      "w": [
+        "Buyrak sindromli gemorragik isitma",
+        "Qrim-Kongo isitmasi",
+        "Leptospiroz"
+      ],
+      "x": "«Yangi dunyoda (Amerika) xantavirus o'pka sindromi, ya'ni o'tkir nafas yetishmovchiligi va shok.»"
+    },
+    {
+      "q": "Juft zardobning ikkinchi namunasi qachon olinadi?",
+      "c": "1–2 haftadan keyin",
+      "w": [
+        "Dastlabki kunlarida",
+        "O'lim holatida",
+        "Tiklangandan keyin"
+      ],
+      "x": "«Juft zardob kasallikning dastlabki kunlarida va 1–2 haftadan keyin.»"
+    },
+    {
+      "q": "Qaysi serologik usul eng o'ziga xos hisoblanadi?",
+      "c": "Neytralizatsiya reaksiyasi",
+      "w": [
+        "Immunoferment tahlili",
+        "Immunoblot reaksiyasi",
+        "Immunofluoressensiya reaksiyasi"
+      ],
+      "x": "«Neytralizatsiya turni aniqlaydi va eng o'ziga xos.»"
+    },
+    {
+      "q": "Teskari transkripsiya polimeraza zanjir reaksiyasi kasallikning qaysi davrida foydali?",
+      "c": "Antitelo paydo bo'lmasdan oldin",
+      "w": [
+        "IgG uzoq saqlanadigan davrda",
+        "Tiklangan bemorlar davrida",
+        "Viremiya davri o'tgan paytda"
+      ],
+      "x": "«U kasallikning erta, antitelo paydo bo'lmasdan oldingi, davrida foydali.»"
+    },
+    {
+      "q": "Xantavirusni hujayra kulturasida ajratish qayerlarda qo'llanadi?",
+      "c": "Tadqiqot va referens laboratoriyalarda",
+      "w": [
+        "Rutin tashxis laboratoriyalarida",
+        "Klinik namunalar tekshiruvida",
+        "Epidemiologik kuzatuv xizmatida"
+      ],
+      "x": "«Ajratish rutin tashxis uchun emas, tadqiqot va referens laboratoriyalar uchun.»"
+    },
+    {
+      "q": "Xantavirusning klinik namunalari uchun qaysi daraja yetarli?",
+      "c": "Ikkinchi daraja",
+      "w": [
+        "Uchinchi daraja",
+        "Yuqori xavfsizlik darajasi",
+        "Qat'iy xavfsizlik darajasi"
+      ],
+      "x": "«Klinik namunalar uchun ikkinchi daraja yetarli.»"
+    },
+    {
+      "q": "Kemiruvchi ajratmalari qanday tozalanadi?",
+      "c": "Nam dezinfeksiya orqali",
+      "w": [
+        "Quruq tozalash orqali",
+        "Kemiruvchilarni tutish orqali",
+        "Binolarni yopiq saqlash orqali"
+      ],
+      "x": "«Quruq tozalash chang hosil qiladi, shu sababli kemiruvchi ajratmalari nam dezinfeksiya bilan tozalanadi.»"
+    },
+    {
+      "q": "Ribavirin qaysi sindromda erta qo'llanganda foydali bo'lgan?",
+      "c": "Buyrak sindromida",
+      "w": [
+        "O'pka sindromida",
+        "Leptospirozda",
+        "Sepsisda"
+      ],
+      "x": "«ribavirin buyrak sindromida erta qo'llanganda ba'zi sinovlarda foydali bo'lgan, o'pka sindromida samarasi isbotlanmagan.»"
+    },
+    {
+      "q": "Xantavirus odamga qanday yuqadi?",
+      "c": "Aerozolni nafas olish orqali",
+      "w": [
+        "Odamdan odamga keng tarqalib",
+        "Zardob va qon plazma orqali",
+        "Hujayra kulturasi orqali"
+      ],
+      "x": "«Odam virus bilan zararlangan aerozolni nafas olishi orqali kasallanadi»"
+    }
+  ]
+}

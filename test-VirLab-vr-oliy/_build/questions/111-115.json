@@ -1,0 +1,562 @@
+{
+  "111": [
+    {
+      "q": "Odam papilloma virusining genomi qanday tuzilgan?",
+      "c": "Ikki zanjirli halqasimon DNK",
+      "w": [
+        "Bir zanjirli halqasimon DNK",
+        "Ikki zanjirli chiziqli DNK",
+        "Ikki zanjirli qobiqli DNK"
+      ],
+      "x": "«ikki zanjirli halqasimon DNK saqlovchi, qobiqsiz virus»"
+    },
+    {
+      "q": "Yangi papilloma virus turi uchun L1 geni ketma-ketligida qancha farq kerak?",
+      "c": "Kamida 10 foiz farq",
+      "w": [
+        "Kamida 70 foiz farq",
+        "Kamida 90 foiz farq",
+        "Kamida 12 foiz farq"
+      ],
+      "x": "«yangi tur sifatida kamida 10 foiz farq kerak»"
+    },
+    {
+      "q": "Bachadon bo'yni saratonining taxminan 70 foizi qaysi genotiplar bilan bog'liq?",
+      "c": "16 va 18 genotiplar",
+      "w": [
+        "31 va 33 turlar",
+        "51 va 52 turlar",
+        "35 va 39 turlar"
+      ],
+      "x": "«Eng muhimlari 16 va 18 genotiplar: bachadon bo'yni saratonining taxminan 70 foizi shular bilan bog'liq»"
+    },
+    {
+      "q": "Tanosil siyiliklarining taxminan 90 foizini qaysi genotiplar chaqiradi?",
+      "c": "6 va 11 genotiplar",
+      "w": [
+        "1, 2 va 4 genotiplar",
+        "45 va 58 turlar",
+        "56 va 59 turlar"
+      ],
+      "x": "«6 va 11 genotiplar past xavfli turlar bo'lib, tanosil siyiliklarining taxminan 90 foizini va hiqildoqning takroriy papillomatozini chaqiradi»"
+    },
+    {
+      "q": "E6 onkoproteini qaysi hujayra oqsilini parchalanishga yo'naltiradi?",
+      "c": "p53 oqsilini",
+      "w": [
+        "pRB oqsilini",
+        "L1 oqsilini",
+        "telomeraza oqsilini"
+      ],
+      "x": "«E6 oqsili hujayra p53 oqsilini parchalanishga yo'naltiradi va telomeraza faolligini oshiradi»"
+    },
+    {
+      "q": "E7 onkoproteini qaysi oqsilni inaktivlaydi?",
+      "c": "Retinoblastoma oqsili",
+      "w": [
+        "Kapsid oqsili L1",
+        "Replikatsiya oqsili E1",
+        "Telomeraza oqsili E6"
+      ],
+      "x": "«E7 oqsili retinoblastoma oqsili pRB ni inaktivlaydi, bu hujayra bo'linishini boshqarib turuvchi to'siqni olib tashlaydi»"
+    },
+    {
+      "q": "Papilloma virusida qaysi oqsillar kapsid oqsillari hisoblanadi?",
+      "c": "L1 va L2 oqsillari",
+      "w": [
+        "E1 va E2 oqsillari",
+        "E6 va E7 oqsillari",
+        "E4 va E5 oqsillari"
+      ],
+      "x": "«L1 va L2 kapsid oqsillari, E1 va E2 replikatsiya va transkripsiyani boshqaradi»"
+    },
+    {
+      "q": "Surunkali infeksiyadan saratongacha jarayon qancha davom etadi?",
+      "c": "O'n yil va undan ko'p",
+      "w": [
+        "Bir-ikki yil ichida",
+        "Ikki yil va undan kam",
+        "O'n kun va undan kam"
+      ],
+      "x": "«E6 va E7 ning uzluksiz ifodalanishi va qo'shimcha genetik o'zgarishlar bilan saratonga olib keladi. Jarayon o'n yil va undan ko'p davom etadi»"
+    },
+    {
+      "q": "Papilloma virusiga qarshi vaksinalar nima uchun xavfsiz hisoblanadi?",
+      "c": "Genom saqlamaydi",
+      "w": [
+        "E6 oqsilini saqlaydi",
+        "E7 oqsilini saqlaydi",
+        "Virus DNK saqlaydi"
+      ],
+      "x": "«Ular genom saqlamaydi, shuning uchun xavfsiz»"
+    },
+    {
+      "q": "Papilloma virusiga qarshi emlashning eng yaxshi yoshi qaysi?",
+      "c": "9–14 yosh, jinsiy hayotdan oldin",
+      "w": [
+        "1–2 yosh, jinsiy hayotdan oldin",
+        "9–14 yosh, jinsiy hayotdan keyin",
+        "16–25 yosh, jinsiy hayotdan keyin"
+      ],
+      "x": "«Eng yaxshi emlash yoshi jinsiy hayotdan oldin, 9–14 yosh»"
+    },
+    {
+      "q": "Saraton oldi o'zgarishlarni olib tashlash uchun qaysi usullar qo'llanadi?",
+      "c": "Krioterapiya, lazer, konizatsiya",
+      "w": [
+        "Kimyoterapiya, nurlanish va jarrohlik",
+        "Kimyoviy, krio va jarrohlik usullar",
+        "Maxsus antiviral dori va vaksina"
+      ],
+      "x": "«Davolash saraton oldi o'zgarishlarni olib tashlashga qaratilgan: krioterapiya, lazer, konizatsiya, elektroeksiziya»"
+    }
+  ],
+  "112": [
+    {
+      "q": "Suyuqlik sitologiya usulida olingan hujayralar qayerga solinadi?",
+      "c": "Saqlovchi suyuqlik idishiga",
+      "w": [
+        "Bevosita shisha ustiga",
+        "Shpatel va cho'tka ustiga",
+        "Spirtli lubrikant idishiga"
+      ],
+      "x": "«shisha ustiga emas, balki saqlovchi suyuqlik idishiga solinadi»"
+    },
+    {
+      "q": "Suyuqlik usulida namunaning qancha qismi ishlatiladi?",
+      "c": "Deyarli barchasi",
+      "w": [
+        "Katta qismi cho'tkada qoladi",
+        "Yetarli bo'lmagan qismi",
+        "Bir qismi"
+      ],
+      "x": "«cho'tka uchi idishga solinib chayiladi, shu sababli namunaning deyarli barchasi ishlatiladi»"
+    },
+    {
+      "q": "ThinPrep texnologiyasi qaysi tamoyilga asoslangan?",
+      "c": "Membrana filtriga",
+      "w": [
+        "Zichlik gradientiga",
+        "Papanikolau bo'yashiga",
+        "Kompyuter tasvir tahliliga"
+      ],
+      "x": "«membrana filtri (ThinPrep) va zichlik gradienti bilan cho'ktirish (SurePath)»"
+    },
+    {
+      "q": "Suyuqlik sitologiya preparati qaysi usul bilan bo'yaladi?",
+      "c": "Papanikolau usuli",
+      "w": [
+        "Bethesda usuli",
+        "Gibridizatsiya in situ usuli",
+        "Immunofluoressensiya usuli"
+      ],
+      "x": "«Preparat Papanikolau usuli bilan bo'yaladi. Bu yadro va sitoplazmaning rangini ajratadi»"
+    },
+    {
+      "q": "Bachadon bo'yni namunasini olishda nimadan foydalanilmaydi?",
+      "c": "Lubrikant",
+      "w": [
+        "Maxsus cho'tka",
+        "Shpatel",
+        "Ma'lumot varag'i"
+      ],
+      "x": "«Namuna olishda lubrikant ishlatilmaydi, hayz paytida namuna olinmaydi»"
+    },
+    {
+      "q": "Spirt asosidagi fiksatsiya muhiti qanday vazifani bajaradi?",
+      "c": "Shilimshiqni eritadi",
+      "w": [
+        "Namunani quritadi",
+        "Hujayra yadrosini bo'yaydi",
+        "Idishni filtrlaydi"
+      ],
+      "x": "«Muhit spirt asosida bo'lib, hujayralarni fiksatsiya qiladi, shilimshiqni eritadi va eritrotsitlarni parchalaydi»"
+    },
+    {
+      "q": "Bethesda tizimida past darajali intraepitelial shikastlanish qanday belgilanadi?",
+      "c": "LSIL",
+      "w": [
+        "HSIL",
+        "ASC-US",
+        "ASC-H"
+      ],
+      "x": "«past darajali (LSIL) va yuqori darajali (HSIL) intraepitelial shikastlanish»"
+    },
+    {
+      "q": "Koilotsitlar qanday hujayralar?",
+      "c": "Yadro atrofida tiniq halqali",
+      "w": [
+        "Yadrosi yo'q yassi hujayralar",
+        "Shilimshiq bilan qoplangan hujayralar",
+        "Ustma-ust tushgan yallig'lanish hujayralari"
+      ],
+      "x": "«Koilotsitlar, ya'ni yadro atrofida tiniq halqali hujayralar, virus ta'sirining belgisi»"
+    },
+    {
+      "q": "ASC-US natijasida papilloma virus testi musbat bo'lsa, nima o'tkaziladi?",
+      "c": "Kolposkopiya",
+      "w": [
+        "Takror tekshiruv",
+        "Davolash",
+        "Namuna qayta olinadi"
+      ],
+      "x": "«manfiy bo'lsa, xavf past, musbat bo'lsa, kolposkopiya»"
+    },
+    {
+      "q": "Suyuqlik sitologiyasining kamchiligi qaysi?",
+      "c": "Qimmat idish, asbob va filtr",
+      "w": [
+        "Yetarli bo'lmagan namunalar ko'p",
+        "Fon qon bilan ifloslanadi",
+        "Namuna kam vaqt talab qiladi"
+      ],
+      "x": "«Kamchiliklari: qimmat (maxsus idish, asbob va filtr), sitolog qayta o'qitilishi, namunadan ko'proq vaqt talab»"
+    },
+    {
+      "q": "Sifat nazoratida qaysi ko'rsatkich kuzatiladi?",
+      "c": "Yetarsiz namunalar foizi",
+      "w": [
+        "Idishlar saqlash muddati",
+        "Xodimlar charchog'i",
+        "Qon va shilimshiq ulushi"
+      ],
+      "x": "«Ko'rsatkichlar, ya'ni LSIL/HSIL ulushi, yetarsiz namunalar foizi, kuzatiladi»"
+    }
+  ],
+  "113": [
+    {
+      "q": "Hozirgi grippga qarshi vaksinalar B virusining qaysi liniyasini saqlaydi?",
+      "c": "Viktoriya",
+      "w": [
+        "Yamagata",
+        "H1N1",
+        "H3N2"
+      ],
+      "x": "«B viruslarining ikki liniyasidan (Viktoriya va Yamagata) hozirgi vaksinalar bittasini, ya'ni Viktoriya, saqlaydi»"
+    },
+    {
+      "q": "Inaktivlangan vaksinada virus nima bilan o'ldiriladi?",
+      "c": "Formalin yoki beta-propiolakton",
+      "w": [
+        "Detergent yoki neyraminidaza",
+        "Baculovirus va hasharot hujayralari",
+        "Sovuqqa moslashgan hujayralar"
+      ],
+      "x": "«tovuq embrionida o'stirilgan virusni formalin yoki beta-propiolakton bilan o'ldirib tayyorlanadi»"
+    },
+    {
+      "q": "Subbirlik vaksina qaysi komponentlardan iborat?",
+      "c": "Gemagglyutinin va neyraminidaza",
+      "w": [
+        "Parchalangan virion qobig'i",
+        "Sovuqqa moslashgan virus",
+        "Gemagglyutinin poyasi"
+      ],
+      "x": "«subbirlik (tozalangan gemagglyutinin va neyraminidaza) turlarida»"
+    },
+    {
+      "q": "Butun virionli vaksinalarning kamchiligi nima?",
+      "c": "Ko'proq nojo'ya ta'sir beradi",
+      "w": [
+        "Antigen miqdori yuqori",
+        "Reaktogenligi pastroq",
+        "Tovuq tuxumiga bog'liq emas"
+      ],
+      "x": "«Butun virionli vaksinalar kuchliroq immunogen, lekin ko'proq nojo'ya ta'sir beradi»"
+    },
+    {
+      "q": "Keksalarga beriladigan yuqori dozali vaksinada gemagglyutinin miqdori qancha?",
+      "c": "4 barobar",
+      "w": [
+        "2 barobar",
+        "40 barobar",
+        "45 barobar"
+      ],
+      "x": "«yuqori dozali (4 barobar gemagglyutinin) yoki adyuvantli (MF59) vaksinalar beriladi»"
+    },
+    {
+      "q": "Tirik susaytirilgan vaksina virusi qayerda ko'payadi?",
+      "c": "Burun-halqumda",
+      "w": [
+        "Pastki nafas yo'llarida",
+        "Tovuq embrionida",
+        "Teri ostida"
+      ],
+      "x": "«sovuqqa moslashgan, haroratga sezgir virusdan iborat: u burun-halqumda ko'payadi, lekin pastki nafas yo'llarida emas»"
+    },
+    {
+      "q": "Rekombinant vaksina gemagglyutinini qayerda sintezlanadi?",
+      "c": "Hasharot hujayralarida",
+      "w": [
+        "Tovuq embrionida",
+        "Sutemizuvchilar hujayralarida",
+        "Hujayra kulturasida"
+      ],
+      "x": "«Rekombinant vaksina gemagglyutinin oqsilini hasharot hujayralarida baculovirus tizimi bilan sintezlab olinadi»"
+    },
+    {
+      "q": "Hujayra kulturasida o'stirilgan vaksinalar qaysi turga kiradi?",
+      "c": "Inaktivlangan subbirlik",
+      "w": [
+        "Tirik susaytirilgan",
+        "Rekombinant",
+        "mRNK"
+      ],
+      "x": "«Tovuq embrioniga kerak emas, tuxum moslashishi mutatsiyalari kam, ishlab chiqarish embrion tanqisligiga bog'liq emas. Ular inaktivlangan subbirlik vaksinalar»"
+    },
+    {
+      "q": "Grippga qarshi vaksina samaradorligi qancha atrofida o'zgarib turadi?",
+      "c": "40–60 foiz atrofida",
+      "w": [
+        "70–90 foiz atrofida",
+        "10–12 foiz atrofida",
+        "Olti-sakkiz foiz atrofida"
+      ],
+      "x": "«Vaksina samaradorligi yilga, yoshga va vaksina shtammining dala virusiga mosligiga bog'liq: 40–60 foiz atrofida o'zgarib turadi»"
+    },
+    {
+      "q": "Vaksina ishlab chiqarish jarayoni qancha davom etadi?",
+      "c": "Taxminan olti oy",
+      "w": [
+        "Taxminan bir hafta",
+        "Taxminan olti hafta",
+        "Taxminan sakkiz oy"
+      ],
+      "x": "«Vaksina shtammi dala viruslaridan reassortatsiya bilan tayyorlanadi. Jarayon taxminan olti oy davom etadi»"
+    },
+    {
+      "q": "Bolalar birinchi marta emlanganda necha doza oladi?",
+      "c": "Ikki doza",
+      "w": [
+        "Bir doza",
+        "Uch doza",
+        "Yarim doza"
+      ],
+      "x": "«Immunitet bir necha hafta ichida rivojlanadi va taxminan olti-sakkiz oy davom etadi. Bolalar birinchi marta emlanganda ikki doza oladi»"
+    }
+  ],
+  "114": [
+    {
+      "q": "Baltimor tasnifi viruslarni qaysi belgilarga ko'ra guruhlarga ajratadi?",
+      "c": "Genom turi va mRNK sintez usuli",
+      "w": [
+        "Genom turi va evolyutsion aloqa",
+        "Replikatsiya joyi va ko'payish tezligi",
+        "Morfologiya va evolyutsion aloqa"
+      ],
+      "x": "«virus genomining turi va mRNK sintez usuliga asoslangan, yetti guruhdan iborat tizim»"
+    },
+    {
+      "q": "Baltimor tasnifi viruslarning nimasini aks ettiradi?",
+      "c": "Ko'payish mexanizmini",
+      "w": [
+        "Genom ketma-ketligini",
+        "Evolyutsion aloqani",
+        "Kelib chiqish aloqasini"
+      ],
+      "x": "«Bu mantiqiy tizim viruslarning kelib chiqish aloqasini emas, balki ko'payish mexanizmini aks ettiradi»"
+    },
+    {
+      "q": "Ikki zanjirli DNK viruslariga qaysi viruslar kiradi?",
+      "c": "Gerpesviruslar va adenoviruslar",
+      "w": [
+        "Parvoviruslar va anelloviruslar",
+        "Reoviruslar va rotaviruslar",
+        "Pikornaviruslar va flaviviruslar"
+      ],
+      "x": "«Vakillari: gerpesviruslar, adenoviruslar, papilloma, poliomavirus, poksviruslar va ko'p bakteriofaglar»"
+    },
+    {
+      "q": "Bir zanjirli DNK viruslari mRNK hosil qilishdan oldin qanday shaklga o'tadi?",
+      "c": "Ikki zanjirli DNK shakli",
+      "w": [
+        "Bir zanjirli RNK shakli",
+        "Segmentlangan RNK shakli",
+        "Komplementar RNK shakli"
+      ],
+      "x": "«Bir zanjirli DNK viruslari (II guruh) avval ikki zanjirli shaklga o'tadi, so'ng mRNK hosil qilinadi»"
+    },
+    {
+      "q": "Ikki zanjirli RNK viruslari mRNK sintezini nima sababdan virion ichida o'tkazadi?",
+      "c": "Hujayrada transkripsiya fermentlari yo'q",
+      "w": [
+        "Genom bevosita translyatsiya qilinadi",
+        "Genom teskari transkripsiya qilinadi",
+        "Hujayra polimerazasi mRNK sintezlaydi"
+      ],
+      "x": "«Virus polimerazasi virion ichida mRNK sintezlaydi, chunki hujayrada ikki zanjirli RNK transkripsiya fermentlari yo'q»"
+    },
+    {
+      "q": "Musbat qutbli RNK viruslari genomining o'ziga xosligi nimada?",
+      "c": "O'zi mRNK vazifasini bajaradi",
+      "w": [
+        "Virion o'z polimerazasini olib yuradi",
+        "DNK ga teskari transkripsiya qilinadi",
+        "Avval ikki zanjirli shaklga o'tadi"
+      ],
+      "x": "«genomi o'zi mRNK vazifasini bajaradi va hujayra ribosomalari tomonidan to'g'ridan-to'g'ri translyatsiya qilinadi»"
+    },
+    {
+      "q": "Gripp virusi transkripsiya va replikatsiyani qayerda amalga oshiradi?",
+      "c": "Yadroda",
+      "w": [
+        "Sitoplazmada",
+        "Membrana pufakchalarida",
+        "Virion ichida"
+      ],
+      "x": "«Gripp virusi transkripsiya va replikatsiyani yadroda amalga oshiradi, boshqalari sitoplazmada»"
+    },
+    {
+      "q": "Retroviruslar uchun qaysi fermentlar dori nishonlari hisoblanadi?",
+      "c": "Teskari transkriptaza va integraza",
+      "w": [
+        "DNK polimeraza va proteazalar",
+        "RNK polimeraza va proteazalar",
+        "Nukleaza va integraza"
+      ],
+      "x": "«Teskari transkriptaza va integraza dori nishonlari. Provirus umrbod saqlanadi»"
+    },
+    {
+      "q": "Teskari transkripsiyali DNK viruslari guruhiga qaysi virus kiradi?",
+      "c": "Gepatit B virusi",
+      "w": [
+        "Parvovirus B19",
+        "Rotavirus",
+        "Adenovirus"
+      ],
+      "x": "«VII guruhga gepatit B virusi (Hepadnaviridae) va kauliflower mozaikasi virusi kiradi»"
+    },
+    {
+      "q": "Gepatit B virusini davolash qiyinligi nima bilan bog'liq?",
+      "c": "Kovalent yopiq DNK",
+      "w": [
+        "Provirus umrbod saqlanishi",
+        "Segmentlangan genom",
+        "Yuqori mutatsiya tezligi"
+      ],
+      "x": "«Bu virusning davolash qiyinligi kovalent yopiq DNK bilan bog'liq»"
+    },
+    {
+      "q": "DNK viruslaridan qaysilari sitoplazmada ko'payadi?",
+      "c": "Poksviruslar",
+      "w": [
+        "Gerpesviruslar",
+        "Adenoviruslar",
+        "Poliomaviruslar"
+      ],
+      "x": "«Ko'p viruslar yadroda ko'payadi va hujayra fermentlaridan foydalanadi, poksviruslar esa sitoplazmada va o'z fermentlariga ega»"
+    }
+  ],
+  "115": [
+    {
+      "q": "Antigen aniqlash usullarida natija qancha vaqtda chiqadi?",
+      "c": "Soatlar ichida",
+      "w": [
+        "Kunlar ichida",
+        "Kasallikning dastlabki kunlarida",
+        "10–30 daqiqada"
+      ],
+      "x": "«Usul kultura talab qilmaydi va tirik virusni bildirmaydi: antigen o'lik zarrachadan ham topiladi. Natija soatlar ichida chiqadi»"
+    },
+    {
+      "q": "Immunofluoressensiyada virus antigeni qanday antitelolar bilan bo'yaladi?",
+      "c": "Floresent belgilangan",
+      "w": [
+        "Ferment bilan belgilangan",
+        "Kolloid oltin bilan belgilangan",
+        "Lateks bilan qoplangan"
+      ],
+      "x": "«Zararlangan hujayralardagi virus antigeni floresent belgilangan antitelolar bilan bo'yaladi va floresent mikroskopda ko'riladi»"
+    },
+    {
+      "q": "ELISA da rang zichligi nimaga mutanosib?",
+      "c": "Antigen miqdoriga",
+      "w": [
+        "Substrat miqdoriga",
+        "Plastinka o'lchamiga",
+        "Antitelo sifatiga"
+      ],
+      "x": "«so'ngra ferment bilan belgilangan ikkinchi antitelo qo'shiladi va substrat rang beradi. Rang zichligi antigen miqdoriga mutanosib»"
+    },
+    {
+      "q": "Immunoferment tahlilida qaysi usul eng ko'p qo'llanadi?",
+      "c": "Sendvich usuli",
+      "w": [
+        "Lateks usuli",
+        "Bilvosita usul",
+        "To'g'ridan-to'g'ri usul"
+      ],
+      "x": "«Sendvich usuli eng ko'p qo'llanadi. U gepatit B yuza antigeni (HBsAg), OIV p24 antigeni, rotavirus, RSV, gripp va boshqa viruslarni aniqlaydi»"
+    },
+    {
+      "q": "Immunoxromatografik testda chiziq qaysi belgi bilan paydo bo'ladi?",
+      "c": "Kolloid oltin",
+      "w": [
+        "Floresent bo'yoq",
+        "Ferment",
+        "Lyuminessent belgi"
+      ],
+      "x": "«kolloid oltin bilan belgilangan antitelo antigenni topganda chiziq paydo bo'ladi»"
+    },
+    {
+      "q": "Immunoxemilyuminissent tahlilning sezgirligi ELISA ga nisbatan qanday?",
+      "c": "ELISA dan yuqori",
+      "w": [
+        "ELISA dan past",
+        "Polimeraza zanjir reaksiyasidan yuqori",
+        "Immunoblotdan past"
+      ],
+      "x": "«Sezgirlik ELISA dan yuqori, dinamik diapazon keng, avtomatlashtirilgan»"
+    },
+    {
+      "q": "Immunogistokimyo virus antigenini qaysi materialda aniqlaydi?",
+      "c": "To'qima kesmasida",
+      "w": [
+        "Najas namunalarida",
+        "Zardob namunasida",
+        "Burun-halqum yuvindisida"
+      ],
+      "x": "«Immunogistokimyo to'qima kesmasida virus antigenini ferment-belgilangan antitelolar va rangli substrat bilan aniqlaydi»"
+    },
+    {
+      "q": "Immunoblot ba'zan qanday test sifatida ishlatiladi?",
+      "c": "Tasdiqlovchi test",
+      "w": [
+        "Skrining test",
+        "Miqdoriy test",
+        "Bemor yonidagi test"
+      ],
+      "x": "«Usul ma'lum oqsil bandlarini ko'rsatadi va ba'zan tasdiqlovchi test sifatida ishlatiladi»"
+    },
+    {
+      "q": "Gemagglyutinatsiya viruslarning qaysi xossasiga asoslanadi?",
+      "c": "Eritrotsitlarni bog'lash",
+      "w": [
+        "Hujayralarni zararlash",
+        "Plastinkaga yopishish",
+        "Antitelo bilan belgilangan"
+      ],
+      "x": "«Gemagglyutinatsiya va gemadsorbsiya viruslarning eritrotsitlarni bog'lash xossasiga asoslanadi»"
+    },
+    {
+      "q": "Immunoelektron mikroskopiya sezgirlikni qanday oshiradi?",
+      "c": "Antitelo bilan agglyutinatsiyalab",
+      "w": [
+        "Kolloid oltin bilan bo'yab",
+        "Ferment bilan belgilab",
+        "Lateks zarrachalari bilan qoplab"
+      ],
+      "x": "«Immunoelektron mikroskopiya antitelo bilan viruslarni agglyutinatsiyalab sezgirlikni oshiradi va turni aniqlaydi»"
+    },
+    {
+      "q": "Antigen aniqlash usullarining asosiy cheklovi nima?",
+      "c": "Molekulyar usullarga nisbatan past sezgirlik",
+      "w": [
+        "Tirik virus talab qilishi",
+        "Natija chiqishining uzoq kechikishi",
+        "Qimmat va murakkab bajarilishi"
+      ],
+      "x": "«Cheklovlari: molekulyar usullarga nisbatan sezgirlik past, noto'g'ri manfiy natija, namuna sifatiga sezgirlik»"
+    }
+  ]
+}
