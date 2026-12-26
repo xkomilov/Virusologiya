@@ -1,0 +1,512 @@
+{
+  "146": [
+    {
+      "q": "Xavfni baholash qanday muntazamlik bilan yangilanadi?",
+      "c": "yiliga bir marta",
+      "w": [
+        "yiliga ikki marta",
+        "yiliga uch marta",
+        "kunlik"
+      ],
+      "x": "«Baholash muntazam (yiliga bir marta) va o'zgarishlarda (yangi material, yangi xodim) yangilanadi.»"
+    },
+    {
+      "q": "Biologik himoya (biosecurity) patogen materialni nimadan saqlaydi?",
+      "c": "ruxsatsiz ishlatishdan",
+      "w": [
+        "harorat buzilishidan",
+        "elektr uzilishidan",
+        "yong'in va suv"
+      ],
+      "x": "«Biologik himoya patogen materialni o'g'irlash, suiiste'mol qilish yoki ruxsatsiz ishlatishdan saqlaydi.»"
+    },
+    {
+      "q": "Begonalar saqlash joyiga qanday kiradi?",
+      "c": "kuzatuvchi bilan kiradi",
+      "w": [
+        "shaxsiy kalit bilan kiradi",
+        "kod orqali kiradi",
+        "karta orqali kiradi"
+      ],
+      "x": "«Begonalar kuzatuvchi bilan kiradi va yozib boriladi.»"
+    },
+    {
+      "q": "Inventarizatsiyada ro'yxat bilan farq aniqlansa, nima qilinadi?",
+      "c": "tekshiriladi, xabar beriladi",
+      "w": [
+        "ro'yxat qayta yangilanadi",
+        "kirish vaqtincha cheklanadi",
+        "material yo'q qilinadi"
+      ],
+      "x": "«Farq aniqlansa, tekshiriladi va tegishli xabar beriladi.»"
+    },
+    {
+      "q": "Materialni saqlashdan olish qanday asosda bo'ladi?",
+      "c": "yozma so'rov va tasdiqlash asosida",
+      "w": [
+        "tibbiy ko'rik va emlash asosida",
+        "jurnalga qayd etish asosida",
+        "rahbariyat ruxsati asosida"
+      ],
+      "x": "«Materialni saqlashdan olish yozma so'rov va tasdiqlash asosida bo'ladi: kim, nima, qancha, maqsad, qaytarish muddati.»"
+    },
+    {
+      "q": "Har bir harakatni qaysi ikki shaxs tasdiqlaydi?",
+      "c": "saqlovchi va ishlatuvchi",
+      "w": [
+        "mas'ul shaxs va o'rinbosar",
+        "saqlovchi va laboratoriya rahbari",
+        "biologik xavfsizlik mas'uli"
+      ],
+      "x": "«Har bir harakat ikki shaxs (saqlovchi va ishlatuvchi) tomonidan tasdiqlanadi.»"
+    },
+    {
+      "q": "Materialni tashqariga yuborishda qanday qadoq talab qilinadi?",
+      "c": "uch qatlamli qadoq",
+      "w": [
+        "ikki qatlamli qadoq",
+        "bir qatlamli qadoq",
+        "himoyalangan idish"
+      ],
+      "x": "«Materialni boshqa laboratoriyaga yoki tashqariga yuborish rahbariyat ruxsati, qabul qiluvchining tayyorligi va tashish qoidalariga (uch qatlamli qadoq, hujjatlar) muvofiq.»"
+    },
+    {
+      "q": "Saqlash vaqtida materiallar qaysi holatdan saqlanadi?",
+      "c": "qayta muzlatishdan",
+      "w": [
+        "qayta ishlatishdan",
+        "qayta tasdiqlashdan",
+        "qayta tekshirishdan"
+      ],
+      "x": "«Harorat kunlik nazorat qilinadi, datchik va signal tizimi bilan. Qayta muzlatishdan saqlanadi.»"
+    },
+    {
+      "q": "Material tashqariga qachon chiqarilishi mumkin?",
+      "c": "inaktivlashdan keyin",
+      "w": [
+        "auditdan keyin",
+        "inventarizatsiyadan keyin",
+        "dalolatnomadan keyin"
+      ],
+      "x": "«Material tashqariga chiqarilishi faqat inaktivlashdan keyin.»"
+    },
+    {
+      "q": "Muzlatgich buzilsa, materiallar qayerga o'tkaziladi?",
+      "c": "zaxira muzlatgichga",
+      "w": [
+        "boshqa laboratoriyaga",
+        "saqlash xonasiga",
+        "avariya to'plamiga"
+      ],
+      "x": "«Muzlatgich buzilsa, materiallar zaxira muzlatgichga o'tkaziladi.»"
+    }
+  ],
+  "147": [
+    {
+      "q": "Ebola va Marburg kabi davolash yo'q viruslar bilan qaysi darajadagi laboratoriyada ishlanadi?",
+      "c": "BSL-4",
+      "w": [
+        "BSL-1",
+        "BSL-2",
+        "BSL-3"
+      ],
+      "x": "«BSL-4 (hayot uchun xavfli, davolash yo'q viruslar: Ebola, Marburg).»"
+    },
+    {
+      "q": "PZR laboratoriyasi nechta alohida xonaga bo'linadi?",
+      "c": "uch alohida xonaga",
+      "w": [
+        "ikki alohida xonaga",
+        "bir alohida xonaga",
+        "bir yo'nalishda alohida xonaga"
+      ],
+      "x": "«PZR laboratoriyasi bir yo'nalishda uch alohida xonaga (namuna tayyorlash, reagent aralashtirish, amplifikatsiya va tahlil) bo'linadi»"
+    },
+    {
+      "q": "BSL-3 laboratoriyasida havo almashinuvi soatiga necha marta bo'ladi?",
+      "c": "soatiga 6–12 marta",
+      "w": [
+        "soatiga 2–4 marta",
+        "soatiga 20–30 marta",
+        "soatiga 1–3 marta"
+      ],
+      "x": "«Havo almashinuvi soatiga 6–12 marta.»"
+    },
+    {
+      "q": "Yuqori darajali laboratoriyalar ichida boshqa xonalarga nisbatan qanday bosim saqlanadi?",
+      "c": "manfiy bosim",
+      "w": [
+        "musbat bosim",
+        "yuqori bosim",
+        "oraliq bosim"
+      ],
+      "x": "«Yuqori darajali laboratoriyalar ichida boshqa xonalarga nisbatan manfiy bosim saqlanadi»"
+    },
+    {
+      "q": "Biologik xavfsizlik shkaflari o'rnatilgandan keyin qanday muntazamlikda sertifikatlanadi?",
+      "c": "yiliga bir marta",
+      "w": [
+        "yiliga ikki marta",
+        "ikki yilda bir marta",
+        "o'rnatilgandan keyin bir marta"
+      ],
+      "x": "«Shkaflar o'rnatilgandan keyin va yiliga bir marta sertifikatlanadi (havo oqimi, HEPA filtr).»"
+    },
+    {
+      "q": "Laboratoriyadan chiqindi qaysi tomondan chiqariladi?",
+      "c": "iflos tomondan",
+      "w": [
+        "toza tomondan",
+        "oraliq zonadan",
+        "ma'muriy zonadan"
+      ],
+      "x": "«namuna toza tomondan kiradi, chiqindi iflos tomondan chiqadi, kesishmasdan.»"
+    },
+    {
+      "q": "Shlyuz xodimlar harakati vaqtida nimani ushlaydi?",
+      "c": "bosim va ifloslanishni",
+      "w": [
+        "havo oqimini",
+        "namuna oqimini",
+        "chiqindi harakatini"
+      ],
+      "x": "«Bu xodimlar harakati vaqtida bosim va ifloslanishni ushlaydi.»"
+    },
+    {
+      "q": "BSL-3 da avtoklav qanday joylashtiriladi?",
+      "c": "ikki eshikli, devor orqali",
+      "w": [
+        "bir eshikli, devor orqali",
+        "ikki eshikli, shkaf ichida",
+        "bir eshikli, shlyuz orqali"
+      ],
+      "x": "«Avtoklav laboratoriya ichida yoki unga yaqin (BSL-3 da ikki eshikli, devor orqali, ifloslangan tomondan yuklash, toza tomondan olish) joylashtiriladi.»"
+    },
+    {
+      "q": "Yuqori xavfli viruslar bilan ishlashda qaysi sinf shkafi ishlatiladi?",
+      "c": "III sinf",
+      "w": [
+        "II sinf",
+        "IV sinf",
+        "I sinf"
+      ],
+      "x": "«Yuqumli material bilan ish biologik xavfsizlik shkafida (II sinf, aerozol xavfida; III sinf, yuqori xavfli viruslarda) o'tkaziladi.»"
+    },
+    {
+      "q": "BSL-3 da chiqayotgan havo qaysi filtr orqali tashqariga chiqariladi?",
+      "c": "HEPA filtr",
+      "w": [
+        "ikki bosqichli filtr",
+        "kimyoviy filtr",
+        "havo filtri"
+      ],
+      "x": "«havo qayta aylantirilmaydi, chiqayotgan havo HEPA filtr orqali tashqariga chiqariladi.»"
+    }
+  ],
+  "148": [
+    {
+      "q": "OIV virionining diametri qancha?",
+      "c": "virion diametri 100–120 nm",
+      "w": [
+        "virion diametri 40–60 nm",
+        "virion diametri 10–14 nm",
+        "virion diametri 1500 nm"
+      ],
+      "x": "«Virion sharsimon, diametri taxminan 100–120 nm»"
+    },
+    {
+      "q": "Kapsid oqsili (p24) taxminan necha nusxada bo'ladi?",
+      "c": "oqsil taxminan 1500 nusxa",
+      "w": [
+        "oqsil taxminan 150 nusxa",
+        "oqsil taxminan 500 nusxa",
+        "oqsil taxminan 9 nusxa"
+      ],
+      "x": "«Kapsid oqsili (p24, CA) konussimon kapsidni hosil qiladi (taxminan 1500 nusxa)»"
+    },
+    {
+      "q": "OIV genomi taxminan necha nukleotiddan iborat?",
+      "c": "taxminan 9,2 ming nukleotid",
+      "w": [
+        "taxminan 11 ming nukleotid",
+        "taxminan 7,5 ming nukleotid",
+        "taxminan 3 ming nukleotid"
+      ],
+      "x": "«musbat qutbli bir zanjirli RNK ni (taxminan 9,2 ming nukleotid) saqlaydi»"
+    },
+    {
+      "q": "gp120 qaysi retseptorlar bilan bog'lanadi?",
+      "c": "CD4 va koretseptorlar",
+      "w": [
+        "HLA va aktin",
+        "APOBEC3G va tetherin",
+        "MHC-I va tetherin"
+      ],
+      "x": "«gp120 hujayra retseptori CD4 va koretseptorlar (CCR5, CXCR4) bilan bog'lanadi.»"
+    },
+    {
+      "q": "Qaysi glikoprotein membrana qo'shilishini boshqaradi?",
+      "c": "gp41",
+      "w": [
+        "gp120",
+        "gp160",
+        "p17"
+      ],
+      "x": "«gp41 membrana qo'shilishini boshqaradi»"
+    },
+    {
+      "q": "Matriks oqsilini membranaga qaysi jarayon bog'laydi?",
+      "c": "miristillanish",
+      "w": [
+        "glikozillanish",
+        "kurtaklanish",
+        "konformatsion o'zgarish"
+      ],
+      "x": "«Miristillanish uni membranaga bog'laydi.»"
+    },
+    {
+      "q": "Qaysi ferment virus DNK sini hujayra genomiga qo'shadi?",
+      "c": "integraza",
+      "w": [
+        "proteaza",
+        "teskari transkriptaza",
+        "RNKaza H"
+      ],
+      "x": "«integraza (virus DNK ni hujayra genomiga qo'shadi)»"
+    },
+    {
+      "q": "Kurtaklanishdan keyin proteaza qirqib virionni yetiltiradigan oqsil qaysi?",
+      "c": "Gag poliproteini",
+      "w": [
+        "Env glikoprotein oqsili",
+        "Tat regulyator oqsili",
+        "Rev regulyator oqsili"
+      ],
+      "x": "«Kurtaklanishdan keyin proteaza Gag ni qirqib, virionni yetiltiradi»"
+    },
+    {
+      "q": "OIV bilan ifloslangan chiqindi uchun qaysi usul ishlatiladi?",
+      "c": "avtoklavlash",
+      "w": [
+        "70 foizli spirt",
+        "0,5 foizli gipoxlorit",
+        "vodorod peroksid"
+      ],
+      "x": "«dezinfeksiyada 0,5 foizli gipoxlorit va 70 foizli spirt ishlatiladi, avtoklavlash esa chiqindi uchun.»"
+    },
+    {
+      "q": "Lenakapavir qaysi dori guruhiga kiradi?",
+      "c": "kapsid ingibitorlari",
+      "w": [
+        "proteaza ingibitorlari",
+        "integraza ingibitorlari",
+        "kirish ingibitorlari"
+      ],
+      "x": "«Kapsid ingibitorlari (lenakapavir) yangi dori guruhi.»"
+    }
+  ],
+  "149": [
+    {
+      "q": "Qaysi subtip eng og'ir kechadi va o'lim 20 foizgacha boradi?",
+      "c": "Uzoq Sharq subtipi",
+      "w": [
+        "Yevropa subtipi",
+        "Sibir subtipi",
+        "Langat subtipi"
+      ],
+      "x": "«Uzoq Sharq (TBEV-FE, og'ir, o'lim 20 foizgacha)»"
+    },
+    {
+      "q": "Tabiiy o'choqda virus aylanishi qaysi hayvonlar orasida kechadi?",
+      "c": "mayda kemiruvchilar",
+      "w": [
+        "yirik hayvonlar",
+        "qushlar",
+        "echki, qo'y, sigir"
+      ],
+      "x": "«Rezervuar: mayda kemiruvchilar (tabiiy o'choqda virus aylanishi)»"
+    },
+    {
+      "q": "Kana chaqishidan tashqari ikkinchi yuqish yo'li qaysi?",
+      "c": "alimentar yo'l",
+      "w": [
+        "laboratoriya aerozoli",
+        "qon quyish",
+        "odamdan odamga"
+      ],
+      "x": "«Ikkinchi yo'l zararlangan xom sut (echki, qo'y, sigir) va sut mahsulotlari bilan alimentar.»"
+    },
+    {
+      "q": "Kana ensefalitida inkubatsiya davri qancha?",
+      "c": "taxminan 7–14 kun",
+      "w": [
+        "taxminan 2–7 kun",
+        "taxminan 28–40 kun",
+        "taxminan 3–5 kun"
+      ],
+      "x": "«Inkubatsiya 7–14 kun (2–28).»"
+    },
+    {
+      "q": "Orqa miya suyuqligida qaysi ko'rsatkich biroz oshgan bo'ladi?",
+      "c": "oqsil",
+      "w": [
+        "glyukoza",
+        "ALT",
+        "leykopeniya"
+      ],
+      "x": "«oqsil biroz oshgan, glyukoza me'yorda.»"
+    },
+    {
+      "q": "Kana ensefalitining asosiy serologik tashxis usuli qaysi?",
+      "c": "IFT bilan IgM va IgG aniqlash",
+      "w": [
+        "RT-PZR bilan RNK aniqlash",
+        "sichqonda virus ajratish",
+        "elektromiografiya bilan tekshirish"
+      ],
+      "x": "«Asosiy usul zardobda va orqa miya suyuqligida TBEV ga qarshi IgM va IgG antitelolarini IFT bilan aniqlash.»"
+    },
+    {
+      "q": "RT-PZR da virus RNK si qonda qaysi fazada ko'pincha aniqlanmaydi?",
+      "c": "ikkinchi fazada",
+      "w": [
+        "birinchi fazada",
+        "yaxshilanish fazada",
+        "reabilitatsiya fazada"
+      ],
+      "x": "«ikkinchi fazada RNK qonda ko'pincha aniqlanmaydi»"
+    },
+    {
+      "q": "Kana ensefaliti davosi qanday?",
+      "c": "qo'llab-quvvatlovchi davo",
+      "w": [
+        "maxsus antiviral davo",
+        "antibiotik bilan davo",
+        "kortikosteroidli davo"
+      ],
+      "x": "«Maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi»"
+    },
+    {
+      "q": "Inaktivlangan vaksinaning birlamchi seriyasi necha dozadan iborat?",
+      "c": "3 doza",
+      "w": [
+        "1 doza",
+        "2 doza",
+        "5 doza"
+      ],
+      "x": "«inaktivlangan vaksinalar (3 doza birlamchi seriya, keyin revaksinatsiya har 3–5 yilda)»"
+    },
+    {
+      "q": "TBEV ni ko'paytirish va ajratish qaysi darajada olib boriladi?",
+      "c": "BSL-3",
+      "w": [
+        "BSL-1",
+        "BSL-2",
+        "BSL-4"
+      ],
+      "x": "«TBEV bilan ishlash BSL-3 da (virus ajratish, ko'paytirish)»"
+    }
+  ],
+  "150": [
+    {
+      "q": "Interferensiyada ikkinchi virus qanday ataladi?",
+      "c": "interferensiya qilinuvchi virus",
+      "w": [
+        "interferensiya qiluvchi virus",
+        "indikator virus",
+        "nuqsonli virus"
+      ],
+      "x": "«Birinchi virus interferensiya qiluvchi, ikkinchisi interferensiya qilinuvchi virus deb yuritiladi.»"
+    },
+    {
+      "q": "Gomologik interferensiya qaysi viruslar o'rtasida yuzaga keladi?",
+      "c": "yaqin qarindosh viruslar",
+      "w": [
+        "tasnifi uzoq viruslar",
+        "qo'shni hujayralardagi viruslar",
+        "respirator viruslar"
+      ],
+      "x": "«Gomologik interferensiya bir turning turli shtammlari yoki yaqin qarindosh viruslar o'rtasida yuzaga keladi.»"
+    },
+    {
+      "q": "Neyraminidaza fermenti qayta zararlanishni qanday cheklaydi?",
+      "c": "sial kislotali retseptorlarni parchalab",
+      "w": [
+        "qo'shni hujayra retseptorlarini band qilib",
+        "virus RNKsini va oqsillarni parchalab",
+        "interferon ishlab chiqarishni to'xtatib"
+      ],
+      "x": "«neyraminidaza fermenti sial kislotali retseptorlarni parchalab, qayta zararlanishni cheklaydi.»"
+    },
+    {
+      "q": "Hujayra virus nuklein kislotasini qaysi retseptorlar orqali taniydi?",
+      "c": "tug'ma retseptorlar",
+      "w": [
+        "sial kislotali retseptorlar",
+        "qo'shni hujayra retseptorlari",
+        "interferon retseptorlari"
+      ],
+      "x": "«Hujayra virus RNKsi yoki DNKsini tug'ma retseptorlar orqali taniydi»"
+    },
+    {
+      "q": "Nuqsonli interferensiyalovchi zarrachalar qanday paydo bo'ladi?",
+      "c": "replikatsiya xatolari tufayli",
+      "w": [
+        "interferon ta'sirida",
+        "retseptorlar yo'qolishidan",
+        "passaj natijasida"
+      ],
+      "x": "«Replikatsiya xatolari tufayli genomining bir qismi yo'qolgan virus zarrachalari paydo bo'ladi.»"
+    },
+    {
+      "q": "Nuqsonli zarrachalar to'planishi laboratoriyada nimaga sabab bo'ladi?",
+      "c": "virus titrining tushishiga",
+      "w": [
+        "interferon hosil bo'lishiga",
+        "persistent infeksiya yo'qolishiga",
+        "kultura ifloslanishiga"
+      ],
+      "x": "«laboratoriyada virus titrining tushishiga sabab bo'ladi.»"
+    },
+    {
+      "q": "Qaysi virus tarqalishi grippning yoyilishini vaqtincha kechiktirishi mumkin?",
+      "c": "rinovirus",
+      "w": [
+        "qizilcha virusi",
+        "enteroviruslar",
+        "gepatit virusi"
+      ],
+      "x": "«rinovirus tarqalishi grippning keng yoyilishini vaqtincha kechiktirishi mumkin.»"
+    },
+    {
+      "q": "Og'iz orqali beriladigan poliomielit vaksinasi shtammining o'rnashishiga nima to'sqinlik qiladi?",
+      "c": "ichakdagi boshqa enteroviruslar",
+      "w": [
+        "birinchi tip interferon ishlab chiqarish",
+        "nuqsonli interferensiyalovchi zarrachalar",
+        "persistent gepatit viruslari"
+      ],
+      "x": "«ichakdagi boshqa enteroviruslar vaksina shtammining o'rnashishiga to'sqinlik qiladi.»"
+    },
+    {
+      "q": "Interferensiya reaksiyasida yuqtirilgan kulturaga nima qo'shiladi?",
+      "c": "sitopatik indikator virus",
+      "w": [
+        "interferon hosil qiluvchi hujayra",
+        "tirik vaksina shtammi",
+        "nuqsonli virus kulturasi"
+      ],
+      "x": "«Tekshirilayotgan material yuqtirilgan kulturaga sitopatik indikator virus qo'shiladi.»"
+    },
+    {
+      "q": "Persistent infeksiyada gepatit virusining bir turi boshqasiga qanday ta'sir qiladi?",
+      "c": "replikatsiyasini vaqtincha bostiradi",
+      "w": [
+        "replikatsiyasini to'liq to'xtatadi",
+        "interferon ishlab chiqaradi",
+        "virion chiqishini cheklaydi"
+      ],
+      "x": "«Gepatit virusining bir turi boshqasining replikatsiyasini vaqtincha bostirishi ana shunday holatga misol bo'lib»"
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+ "081": [
+  {
+   "q": "G'arbiy Nil virusi uchun odam va otlar qanday xo'jayin hisoblanadi?",
+   "c": "tasodifiy (tupik) xo'jayin",
+   "w": [
+    "tabiiy rezervuar xo'jayin",
+    "asosiy tashuvchi xo'jayin",
+    "qushlar xo'jayin"
+   ],
+   "x": "«U Culex chivinlari orqali qushlardan qushlarga yuqadi, odam va otlar tasodifiy (tupik) xo'jayin.»"
+  },
+  {
+   "q": "G'arbiy Nil virusining inkubatsiya davri qancha davom etadi?",
+   "c": "2–14 kun",
+   "w": [
+    "3–8 kun",
+    "1–3 kun",
+    "7–14 kun"
+   ],
+   "x": "«Inkubatsiya 2–14 kun.»"
+  },
+  {
+   "q": "G'arbiy Nil virusi bilan zararlanganlarning qancha qismida belgilar bo'lmaydi?",
+   "c": "taxminan 80 foizida",
+   "w": [
+    "taxminan 20 foizida",
+    "taxminan 10 foizida",
+    "taxminan 1 foizida"
+   ],
+   "x": "«Zararlanganlarning taxminan 80 foizida belgilar yo'q, 20 foizida isitma, bosh og'rig'i, toshma.»"
+  },
+  {
+   "q": "IgM antitelolar kasallik boshlanganidan keyin qachon paydo bo'ladi?",
+   "c": "3–8 kunda",
+   "w": [
+    "4–7 kunda",
+    "1–3 kunda",
+    "2–14 kunda"
+   ],
+   "x": "«IgM odatda kasallik boshlanganidan 3–8 kunda paydo bo'ladi va 1–3 oy (ba'zan uzoqroq) saqlanadi.»"
+  },
+  {
+   "q": "Eng o'ziga xos serologik usul va tasdiqlovchi hisoblangan reaksiya qaysi?",
+   "c": "neytralizatsiya (PRNT)",
+   "w": [
+    "IgM aniqlash (IFT)",
+    "RT-PZR (virus RNK)",
+    "virus ajratish (Vero)"
+   ],
+   "x": "«Blyashkani kamaytiruvchi neytralizatsiya testi (PRNT) eng o'ziga xos serologik usul, tasdiqlovchi hisoblanadi.»"
+  },
+  {
+   "q": "Neytralizatsiya reaksiyasi tirik virus bilan qanday xavfsizlik darajasidagi laboratoriyada o'tkaziladi?",
+   "c": "3-daraja laboratoriyada",
+   "w": [
+    "1-daraja laboratoriyada",
+    "2-daraja laboratoriyada",
+    "4-daraja laboratoriyada"
+   ],
+   "x": "«Usul mehnat talab qiladi, tirik virus bilan yuqori xavfsizlik laboratoriyasida o'tkaziladi (3-daraja) va faqat referens laboratoriyalarda bajariladi.»"
+  },
+  {
+   "q": "RT-PZR ning sezgirligi nima sababdan cheklangan?",
+   "c": "viremiya qisqa va past",
+   "w": [
+    "IgM uzoq saqlanadi",
+    "IgG kechroq paydo bo'ladi",
+    "namuna muzlatiladi"
+   ],
+   "x": "«Viremiya qisqa va past, shuning uchun sezgirlik cheklangan: qon yoki zardobda kasallikning birinchi haftasida, orqa miya suyuqligida ko'proq.»"
+  },
+  {
+   "q": "G'arbiy Nil ensefaliti bo'lganda orqa miya suyuqligida glyukoza qanday bo'ladi?",
+   "c": "me'yorida",
+   "w": [
+    "yuqori",
+    "past",
+    "ko'payadi"
+   ],
+   "x": "«Odatda limfotsitar pleotsitoz (hujayralar ko'payishi), oqsil yuqori, glyukoza me'yorida.»"
+  },
+  {
+   "q": "Kasallikning birinchi 7 kunida IgM manfiy bo'lsa, nima talab qilinadi?",
+   "c": "takroriy tekshirish",
+   "w": [
+    "virus ajratish",
+    "emlash o'tkazish",
+    "chivinlar tekshiruvi"
+   ],
+   "x": "«Manfiy IgM kasallikning birinchi 7 kunida takroriy tekshirishni talab qiladi.»"
+  },
+  {
+   "q": "Flaviviruslar antigen jihatdan o'xshash bo'lgani uchun serologik testlarda nima mumkin?",
+   "c": "noto'g'ri musbat natija",
+   "w": [
+    "noto'g'ri manfiy natija",
+    "IgM uzoq saqlanishi",
+    "viremiya ko'payishi"
+   ],
+   "x": "«Flaviviruslar (denge, sariq isitma, yapon ensefaliti, kana ensefaliti, Zika) antigen jihatdan o'xshash, shuning uchun serologik testlar o'zaro reaksiya beradi va noto'g'ri musbat natija mumkin.»"
+  },
+  {
+   "q": "Qon donorlari endemik mavsumda qaysi usul bilan skrining qilinadi?",
+   "c": "nuklein kislotani aniqlash",
+   "w": [
+    "IgG ni aniqlash",
+    "virus ajratish",
+    "neytralizatsiya reaksiyasi"
+   ],
+   "x": "«Qon donorlari endemik mavsumda skrining qilinadi (nuklein kislotani aniqlash).»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Odamni zararlaydigan koronaviruslardan nechtasi og'ir kasallik chaqiradi?",
+   "c": "uchta tur",
+   "w": [
+    "to'rtta tur",
+    "yettita tur",
+    "uchta mavsumiy tur"
+   ],
+   "x": "«Odamni zararlaydigan yetti tur ma'lum: to'rtta mavsumiy, yengil kechadigan va uchta og'ir kasallik chaqiradigan.»"
+  },
+  {
+   "q": "Koronaviruslar genomi taxminan qancha nukleotiddan iborat?",
+   "c": "taxminan 26–32 ming nukleotid",
+   "w": [
+    "taxminan 10–30 ming nukleotid",
+    "taxminan 2–14 ming nukleotid",
+    "taxminan 4–7 ming nukleotid"
+   ],
+   "x": "«Koronaviruslar genomi virus RNK lari ichida eng kattalaridan, taxminan 26–32 ming nukleotid.»"
+  },
+  {
+   "q": "Qaysi mavsumiy koronaviruslar betakoronaviruslar hisoblanadi?",
+   "c": "HCoV-OC43 va HCoV-HKU1",
+   "w": [
+    "HCoV-229E va HCoV-NL63",
+    "HCoV-229E va HCoV-OC43",
+    "HCoV-NL63 va HCoV-HKU1"
+   ],
+   "x": "«Mavsumiy turlar: HCoV-229E va HCoV-NL63 (alfakoronaviruslar), HCoV-OC43 va HCoV-HKU1 (betakoronaviruslar).»"
+  },
+  {
+   "q": "SARS-CoV chaqirgan kasallikning letalligi qancha bo'lgan?",
+   "c": "taxminan 10 foiz",
+   "w": [
+    "taxminan 35 foiz",
+    "taxminan 1 foiz",
+    "taxminan 30 foiz"
+   ],
+   "x": "«Kasallik zotiljam, nafas yetishmovchiligi bilan o'tgan, letalligi taxminan 10 foiz.»"
+  },
+  {
+   "q": "MERS-CoV uchun qaysi hayvonlar rezervuar hisoblanadi?",
+   "c": "tuyalar",
+   "w": [
+    "palma mushuklari",
+    "cho'chqalar",
+    "parrandalar"
+   ],
+   "x": "«Tuyalar rezervuar, ko'rshapalaklar kelib chiqish manbasi bo'lishi mumkin.»"
+  },
+  {
+   "q": "Qaysi virus 2012-yilda Saudiya Arabistonida aniqlangan?",
+   "c": "MERS-CoV",
+   "w": [
+    "SARS-CoV",
+    "SARS-CoV-2",
+    "HCoV-OC43"
+   ],
+   "x": "«MERS-CoV, ya'ni Yaqin Sharq respirator sindromi virusi, 2012-yilda Saudiya Arabistonida aniqlangan, merbekovirus kenja avlodiga mansub.»"
+  },
+  {
+   "q": "Koronaviruslarda yangi variantlarni qaysi jarayon hosil qiladi?",
+   "c": "rekombinatsiya",
+   "w": [
+    "tuzatish fermenti",
+    "genomning katta o'lchami",
+    "mavsumiy tarqalish"
+   ],
+   "x": "«Genomning katta o'lchami va nsp14 tuzatish fermenti mutatsiya tezligini cheklaydi, lekin rekombinatsiya yangi variantlar hosil qiladi.»"
+  },
+  {
+   "q": "Emlash va kasallik birgalikda qanday immunitet hosil qiladi?",
+   "c": "gibrid immunitet",
+   "w": [
+    "qisqa immunitet",
+    "o'zaro immunitet",
+    "qisman immunitet"
+   ],
+   "x": "«Emlash va kasallik birgalikda gibrid immunitet hosil qilib, himoyani kuchaytiradi.»"
+  },
+  {
+   "q": "SARS-CoV uchun oraliq xo'jayin vazifasini qaysi hayvon o'tashi mumkin?",
+   "c": "palma mushugi",
+   "w": [
+    "tuya",
+    "cho'chqa",
+    "ko'rshapalak"
+   ],
+   "x": "«Ko'rshapalaklar rezervuar, oraliq xo'jayin palma mushugi bo'lishi mumkin.»"
+  },
+  {
+   "q": "COVID-19 da bolalarda qanday sindrom uchrashi mumkin?",
+   "c": "ko'p tizimli yallig'lanish sindromi",
+   "w": [
+    "og'ir o'tkir respirator sindrom",
+    "Yaqin Sharq respirator sindromi",
+    "uzoq vaqt davom etadigan sindrom"
+   ],
+   "x": "«Bolalarda ko'p tizimli yallig'lanish sindromi uchrashi mumkin.»"
+  },
+  {
+   "q": "Parrandalarda koronavirus qanday kasallik chaqiradi?",
+   "c": "yuqumli bronxit",
+   "w": [
+    "yuqumli gastroenteriti",
+    "epidemik diareya",
+    "koronavirus enteriti"
+   ],
+   "x": "«Hayvon koronaviruslari ham kasallik chaqiradi: cho'chqalarning yuqumli gastroenteriti, cho'chqa epidemik diareyasi, qoramolning koronavirus enteriti, itlarning va mushuklarning koronavirusi, parrandalarning yuqumli bronxiti, sichqonlar gepatit virusi.»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Tibbiyotda gen terapiyasi qaysi hujayralarda qo'llaniladi?",
+   "c": "somatik hujayralarda",
+   "w": [
+    "jinsiy hujayralarda",
+    "embrionlarda",
+    "o'sma hujayralarida"
+   ],
+   "x": "«Tibbiyotda faqat somatik hujayralar gen terapiyasi qo'llaniladi, ya'ni o'zgarish bemorning o'zida qoladi va avlodga o'tmaydi.»"
+  },
+  {
+   "q": "Ex vivo usulining qanday afzalligi bor?",
+   "c": "yuborishdan oldin o'zgarishni nazorat qilish",
+   "w": [
+    "vektorni to'g'ridan-to'g'ri yuborish",
+    "vektorni asab tizimiga yuborish",
+    "texnik jihatdan qisqaroq bo'lish"
+   ],
+   "x": "«Bu yo'l kiritilgan o'zgarishni yuborishdan oldin nazorat qilish imkonini beradi.»"
+  },
+  {
+   "q": "Adenoassotsiatsiyalangan virus vektorlari in vivo davolashda qaysi sababli yetakchi o'rin tutadi?",
+   "c": "uzoq ifoda bergani",
+   "w": [
+    "xromosomaga qo'shilishi",
+    "vaqtinchalik ifoda bergani",
+    "bo'linuvchi hujayralarda saqlanishi"
+   ],
+   "x": "«Adenoassotsiatsiyalangan virus vektorlari bo'linmayotgan hujayralarda uzoq ifoda bergani uchun in vivo davolashda yetakchi o'rin tutadi.»"
+  },
+  {
+   "q": "Vektor kapsidiga qarshi neytrallovchi antitelolarning yuqori titri nimaga to'sqinlik qiladi?",
+   "c": "genning hujayraga yetib borishiga",
+   "w": [
+    "genni tahrirlashga",
+    "gen ifodasini susaytirishga",
+    "vektorni venaga yuborishga"
+   ],
+   "x": "«Davolashdan oldin bemor zardobida vektor kapsidiga qarshi neytrallovchi antitelolar tekshirilishi mumkin, chunki yuqori titr genning hujayraga yetib borishiga to'sqinlik qiladi.»"
+  },
+  {
+   "q": "Ta'siri vaqtinchalik bo'lgani uchun takroriy yuborishni talab qiladigan vosita qaysi?",
+   "c": "interferensiyalovchi RNK",
+   "w": [
+    "CRISPR-Cas9 tizimi",
+    "CAR-T terapiyasi",
+    "lipid nanozarrachalar"
+   ],
+   "x": "«Qisqa interferensiyalovchi RNK va antisens oligonukleotidlar genni o'zgartirmasdan, uning mahsuloti hosil bo'lishini susaytiradi yoki RNK splaysingini o'zgartiradi. Ularning ta'siri vaqtinchalik bo'lgani sababli takroriy yuborish kerak.»"
+  },
+  {
+   "q": "CRISPR-Cas9 tizimida fermentni DNKning kerakli qismiga nima olib boradi?",
+   "c": "yo'naltiruvchi RNK",
+   "w": [
+    "tuzatish qolipi",
+    "vektor kapsidi",
+    "lipid nanozarrachalar"
+   ],
+   "x": "«CRISPR-Cas9 tizimida yo'naltiruvchi RNK fermentni DNKning kerakli qismiga olib boradi va u yerda uzilish hosil qilinadi.»"
+  },
+  {
+   "q": "Asosli va praym tahrirlash usullari nimani ta'minlaydi?",
+   "c": "ikki zanjirni kesmasdan o'zgartirishni",
+   "w": [
+    "ikki zanjirni to'liq kesishni",
+    "yirik deletsiyalar hosil qilishni",
+    "xromosoma qayta tuzilishini"
+   ],
+   "x": "«Asosli va praym tahrirlash usullari ikki zanjirni to'liq kesmasdan o'zgartirish imkonini beradi.»"
+  },
+  {
+   "q": "CAR-T terapiyasida T-limfotsitlarga qaysi gen kiritiladi?",
+   "c": "ximer retseptor geni",
+   "w": [
+    "yo'naltiruvchi RNK geni",
+    "adenozin dezaminaza geni",
+    "o'sma antigeni geni"
+   ],
+   "x": "«Bemorning T-limfotsitlariga lentivirus yoki retrovirus vektori bilan o'sma antigenini taniydigan ximer retseptor geni kiritiladi.»"
+  },
+  {
+   "q": "Birinchi klinik sinovlar qaysi tanqislikka ega bolalarda o'tkazilgan?",
+   "c": "adenozin dezaminaza tanqisligi",
+   "w": [
+    "gemofiliya",
+    "orqa miya mushak atrofiyasi",
+    "o'roqsimon hujayrali anemiya"
+   ],
+   "x": "«Birinchi klinik sinovlar o'tgan asrning to'qsoninchi yillarida adenozin dezaminaza tanqisligi bo'lgan bolalarda o'tkazilgan.»"
+  },
+  {
+   "q": "Tahrirlashga asoslangan davolash qaysi kasalliklarda klinik amaliyotga kirib keldi?",
+   "c": "o'roqsimon hujayrali anemiya va beta-talassemiya",
+   "w": [
+    "orqa miya mushak atrofiyasi va gemofiliya",
+    "nasliy to'r parda distrofiyasi",
+    "og'ir kombinatsiyalangan immun tanqisligi"
+   ],
+   "x": "«O'roqsimon hujayrali anemiya va beta-talassemiyada bemorning ildiz hujayralarini tahrirlashga asoslangan davolash klinik amaliyotga kirib keldi.»"
+  }
+ ],
+ "084": [
+  {
+   "q": "CD8 T-hujayralar zararlangan hujayrani qaysi moddalar yordamida o'ldiradi?",
+   "c": "perforin va granzimlar",
+   "w": [
+    "fagotsitoz va sitokinlar",
+    "antitelolar va fagotsitoz",
+    "makrofaglar va interferonlar"
+   ],
+   "x": "«CD8 T-hujayralar (CTL) zararlangan hujayra yuzasidagi virus peptid-MHC-I kompleksini taniydi va uni perforin va granzimlar yordamida yoki Fas-ligand orqali apoptozga uchratadi.»"
+  },
+  {
+   "q": "MHC-II orqali antigen qaysi hujayralarga taqdim etiladi?",
+   "c": "CD4 hujayralarga",
+   "w": [
+    "CD8 hujayralarga",
+    "NK-hujayralarga",
+    "B-hujayralarga"
+   ],
+   "x": "«MHC-I (hujayra ichidagi, masalan, virus peptidlari) CD8 hujayralarga, MHC-II (hujayradan tashqari antigenlar) CD4 hujayralarga taqdim etiladi.»"
+  },
+  {
+   "q": "T-hujayralar qayerda yetiladi?",
+   "c": "timusda",
+   "w": [
+    "suyak ko'migida",
+    "limfa tugunlarida",
+    "to'qimada"
+   ],
+   "x": "«T-hujayralar suyak ko'migidan chiqib, timusda yetiladi: ijobiy va salbiy tanlov orqali o'z MHC ni taniydigan, lekin o'z antigenlariga reaksiya bermaydigan hujayralar qoladi.»"
+  },
+  {
+   "q": "Regulyator T-hujayralar qaysi sitokinlarni ishlab chiqaradi?",
+   "c": "interleykin-10 va TGF-beta",
+   "w": [
+    "interferonlar va xemokinlar",
+    "interleykinlar va TNF",
+    "interferon-gamma va TNF"
+   ],
+   "x": "«Regulyator T-hujayralar (Treg, FOXP3 ifodalovchi) immun javobni chegaralaydi, autoimmunitetni oldini oladi va yallig'lanishni to'xtatadi. Ular interleykin-10 va TGF-beta ishlab chiqaradi.»"
+  },
+  {
+   "q": "NK-hujayralar qanday hujayralarni aniqlab o'ldiradi?",
+   "c": "MHC-I ni kamaytirgan hujayralarni",
+   "w": [
+    "MHC-I ni oshirgan hujayralarni",
+    "MHC-II ni kamaytirgan hujayralarni",
+    "xotira T-hujayralarni"
+   ],
+   "x": "«NK-hujayralar (tabiiy killerlar) tug'ma immunitetning limfotsitlari bo'lib, MHC-I ni kamaytirgan yoki stress belgilarini ko'rsatgan zararlangan va o'sma hujayralarini aniqlab o'ldiradi.»"
+  },
+  {
+   "q": "Qaysi yordamchi hujayralar interferon-gamma orqali hujayraviy javobni va makrofaglarni rag'batlantiradi?",
+   "c": "Th1 hujayralar",
+   "w": [
+    "Th2 hujayralar",
+    "Th17 hujayralar",
+    "Treg hujayralar"
+   ],
+   "x": "«CD4 T-hujayralar sitokinlar orqali boshqa hujayralarni boshqaradi. Th1 (interferon-gamma) hujayraviy javobni va makrofaglarni, Th2 (IL-4, IL-5) gumoral va allergik javobni, Th17 shilliq qavat himoyasini, Tfh (follikulyar yordamchi) B-hujayralar javobini rag'batlantiradi.»"
+  },
+  {
+   "q": "B-hujayralar javobini qaysi yordamchi hujayralar rag'batlantiradi?",
+   "c": "Tfh hujayralar",
+   "w": [
+    "makrofaglar",
+    "CD8 hujayralar",
+    "regulyator hujayralar"
+   ],
+   "x": "«Tfh (follikulyar yordamchi) B-hujayralar javobini rag'batlantiradi.»"
+  },
+  {
+   "q": "OIV da immun holat ko'rsatkichi nima?",
+   "c": "CD4 soni",
+   "w": [
+    "CD8 soni",
+    "NK soni",
+    "CD19 soni"
+   ],
+   "x": "«CD4 sonini o'lchash OIV da immun holat ko'rsatkichi.»"
+  },
+  {
+   "q": "IL-12 sitokini qaysi yo'nalishni beradi?",
+   "c": "Th1 yo'nalishi",
+   "w": [
+    "Th2 yo'nalishi",
+    "Th17 yo'nalishi",
+    "Tfh yo'nalishi"
+   ],
+   "x": "«Sitokinlar hujayralararo signal moddalari: interleykinlar (IL-2 T-hujayra ko'payishi, IL-12 Th1 yo'nalishi), interferonlar, TNF, xemokinlar.»"
+  },
+  {
+   "q": "Qaysi hujayralar virusga qarshi yuqori miqdorda I tur interferon ishlab chiqaradi?",
+   "c": "plazmatsitoid dendrit hujayralar",
+   "w": [
+    "makrofaglar va NK-hujayralar",
+    "regulyator T-hujayralar",
+    "naiv T-hujayralar"
+   ],
+   "x": "«Plazmatsitoid dendrit hujayralar virusga qarshi yuqori miqdorda I tur interferon ishlab chiqaradi.»"
+  },
+  {
+   "q": "Hujayraviy javob infeksiyadan keyin qachon kuchayadi?",
+   "c": "4–7 kunda",
+   "w": [
+    "1–2 kunda",
+    "8–10 kunda",
+    "10–14 kunda"
+   ],
+   "x": "«Javob 4–7 kunda kuchayadi va infeksiya yo'qolgach, xotira hujayralar qoladi.»"
+  }
+ ],
+ "085": [
+  {
+   "q": "D614G klinik og'irlikni o'zgartirmadi, lekin nimani oshirdi?",
+   "c": "tarqalish tezligini",
+   "w": [
+    "kasallik og'irligini",
+    "antitelodan qochishni",
+    "dori chidamliligini"
+   ],
+   "x": "«D614G klinik og'irlikni sezilarli o'zgartirmadi, lekin tarqalish tezligini oshirdi.»"
+  },
+  {
+   "q": "N501Y mutatsiyasi spayk oqsilining qaysi qismida joylashgan?",
+   "c": "retseptor domenida",
+   "w": [
+    "N-terminal domenida",
+    "furin joyi yaqinida",
+    "nukleokapsid oqsilida"
+   ],
+   "x": "«N501Y mutatsiyasi spayk oqsili retseptor bog'lanish domenida, ya'ni ACE2 bilan bog'lanish yuzasida, joylashgan.»"
+  },
+  {
+   "q": "E484K mutatsiyasi virusga qanday ta'sir qiladi?",
+   "c": "antitelodan qochishga yordam beradi",
+   "w": [
+    "furin qirqilishini yaxshilaydi",
+    "retseptorga yaqinlikni oshiradi",
+    "polimeraza sezgirligini o'zgartiradi"
+   ],
+   "x": "«E484K spayk oqsilidagi mutatsiya antitelodan qochishga yordam beradi: neytrallovchi antitelolar bog'lanishini kamaytiradi.»"
+  },
+  {
+   "q": "L452R mutatsiyasi qaysi variantda uchraydi?",
+   "c": "delta variantida",
+   "w": [
+    "beta variantida",
+    "alfa variantida",
+    "gamma variantida"
+   ],
+   "x": "«L452R delta variantida bor: u yuqumlilikni oshiradi va ba'zi antitelolarga qarshi himoyani pasaytiradi.»"
+  },
+  {
+   "q": "P681H va P681R mutatsiyalari spayk oqsilining qaysi joyi yaqinida joylashgan?",
+   "c": "furin qirqilish joyi",
+   "w": [
+    "retseptor bog'lanish domeni",
+    "N-terminal domeni",
+    "nukleokapsid oqsili"
+   ],
+   "x": "«P681H va P681R mutatsiyalari spayk oqsilining furin qirqilish joyi yaqinida joylashgan.»"
+  },
+  {
+   "q": "H69/V70 deletsiyasi ba'zi PZR testlarida nimaga olib keladi?",
+   "c": "S-gen nishonining o'tkazib yuborilishiga",
+   "w": [
+    "N-gen nishonining kuchayishiga",
+    "furin joyi o'zgarishiga",
+    "praymerlar bog'lanishining kuchayishiga"
+   ],
+   "x": "«H69/V70 deletsiyasi alfa va omikronda uchraydi: u ba'zi polimeraza zanjir reaksiyasi testlarida S-gen nishonining o'tkazib yuborilishiga olib keladi, shuning uchun S-gen tushib qolishi variantni taxmin qilishga imkon beradi.»"
+  },
+  {
+   "q": "Omikron variantida spayk oqsilida nechta mutatsiya bor?",
+   "c": "30 dan ortiq",
+   "w": [
+    "10 dan ortiq",
+    "20 dan ortiq",
+    "5 dan ortiq"
+   ],
+   "x": "«Omikron varianti 2021-yil oxirida paydo bo'lgan va spayk oqsilida 30 dan ortiq mutatsiyaga ega.»"
+  },
+  {
+   "q": "Antigen testlari qaysi oqsilga mo'ljallangan?",
+   "c": "nukleokapsid oqsiliga",
+   "w": [
+    "spayk oqsiliga",
+    "ORF8 oqsiliga",
+    "3CLpro fermentiga"
+   ],
+   "x": "«Antigen testlari nukleokapsid oqsiliga mo'ljallangan, shu sababli ularning ishlashi mutatsiyalardan unchalik buzilmaydi.»"
+  },
+  {
+   "q": "P323L mutatsiyasi qaysi oqsilda joylashgan?",
+   "c": "polimerazada",
+   "w": [
+    "spayk oqsilida",
+    "nukleokapsid oqsilida",
+    "3CLpro fermentida"
+   ],
+   "x": "«Mutatsiyalar spayk bilan chegaralanmaydi: nukleokapsid (N) oqsilidagi R203K/G204R, ORF1ab (masalan P323L polimerazada), ORF8 va boshqa genlarda ham keng tarqalgan.»"
+  },
+  {
+   "q": "Immunosupressiyali bemorlarda ko'p mutatsiyali variantlar paydo bo'lishiga nima olib kelishi mumkin?",
+   "c": "uzoq davom etgan infeksiya",
+   "w": [
+    "kuchli immun javob",
+    "hujayra fermentlari ta'siri",
+    "tuzatish fermenti ta'siri"
+   ],
+   "x": "«Immunosupressiyali bemorlarda uzoq davom etgan infeksiya ko'p mutatsiyali variantlar paydo bo'lishiga olib kelishi mumkin.»"
+  }
+ ]
+}

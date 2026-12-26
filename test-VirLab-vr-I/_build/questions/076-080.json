@@ -1,0 +1,552 @@
+{
+ "076": [
+  {
+   "q": "Akkreditatsiya sertifikatlashdan qanday jihati bilan farq qiladi?",
+   "c": "Texnik vakolatni ham tasdiqlaydi",
+   "w": [
+    "Natijalar maxfiyligini saqlaydi",
+    "Hujjatlar nazorati",
+    "Xizmat shartnomalari nazorati"
+   ],
+   "x": "«U sertifikatlashdan farq qiladi: sertifikat boshqaruv tizimini tasdiqlaydi, akkreditatsiya texnik vakolatni ham.»"
+  },
+  {
+   "q": "Ichki sifat nazorati qachon o'tkaziladi?",
+   "c": "Har ish seriyasida",
+   "w": [
+    "Oraliq nazorat vaqtida",
+    "Ekspertlar tomonidan baholashda",
+    "Qaror qabul qilinganda"
+   ],
+   "x": "«Ichki sifat nazorati har ish seriyasida nazorat namunalari bilan o'tkaziladi.»"
+  },
+  {
+   "q": "Tashqi sifat baholash boshqacha qanday ataladi?",
+   "c": "Malaka sinovlari",
+   "w": [
+    "Ichki audit",
+    "Oraliq nazorat",
+    "Usullarni tasdiqlash"
+   ],
+   "x": "«Tashqi sifat baholash, ya'ni malaka sinovlari, laboratoriya natijalarini boshqa laboratoriyalar bilan taqqoslaydi.»"
+  },
+  {
+   "q": "Laboratoriya sifat tizimida nomuvofiqliklar nimani anglatadi?",
+   "c": "Xatolarni",
+   "w": [
+    "Kalibrlash natijalarini",
+    "Nazorat namunalarini",
+    "Oraliq baholashlarni"
+   ],
+   "x": "«Nomuvofiqliklar, ya'ni xatolar, aniqlanadi, sabablari topiladi va tuzatiladi.»"
+  },
+  {
+   "q": "Usullarni tasdiqlashda qaysi ko'rsatkich baholanadi?",
+   "c": "Aniqlash chegarasi",
+   "w": [
+    "Nazorat chegarasi",
+    "Saqlash muddati",
+    "Kalibrlash natijalari"
+   ],
+   "x": "«Laboratoriya qo'llaydigan usullar tasdiqlanadi: sezgirlik, o'ziga xoslik, aniqlik, takrorlanuvchanlik, aniqlash chegarasi.»"
+  },
+  {
+   "q": "O'lchash noaniqligi nimani ko'rsatadi?",
+   "c": "Natijaga ishonchlilik darajasini",
+   "w": [
+    "Natija olingan usul turini",
+    "Namuna saqlash muddatini",
+    "Usulni ishlab chiqqan xodimni"
+   ],
+   "x": "«O'lchash noaniqligi natijaga ishonchlilik darajasini ko'rsatadi.»"
+  },
+  {
+   "q": "Akkreditatsiya jarayonida ariza topshirilgandan keyin qaysi bosqich keladi?",
+   "c": "Hujjatlarni ko'rib chiqish",
+   "w": [
+    "Qaror qabul qilish",
+    "Muntazam nazorat",
+    "Akkreditatsiya berish"
+   ],
+   "x": "«Jarayon bosqichlari: ariza topshirish, hujjatlarni ko'rib chiqish, ekspertlar tomonidan joyida baholash»"
+  },
+  {
+   "q": "Referens laboratoriyalar qaysi xalqaro tarmoq bilan hamkorlik qiladi?",
+   "c": "JSST",
+   "w": [
+    "ISO",
+    "Sog'liqni saqlash vazirligi",
+    "Akkreditatsiya organi"
+   ],
+   "x": "«Referens laboratoriyalar xalqaro tarmoq, ya'ni JSST, bilan hamkorlik qiladi.»"
+  },
+  {
+   "q": "Akkreditatsiya ko'pincha qancha muddatga beriladi?",
+   "c": "Ko'pincha to'rt yilga beriladi",
+   "w": [
+    "Ko'pincha ikki yilga beriladi",
+    "Ko'pincha bir yilga beriladi",
+    "Ko'pincha olti yilga beriladi"
+   ],
+   "x": "«Akkreditatsiya ma'lum muddatga, ko'pincha to'rt yilga, beriladi va oraliq nazorat baholashlari o'tkaziladi.»"
+  },
+  {
+   "q": "Yozuvlar qancha vaqt saqlanadi?",
+   "c": "Belgilangan muddat",
+   "w": [
+    "Ko'pincha to'rt yilga",
+    "Ko'pincha bir yilga",
+    "Audit o'tkazilguncha muddat"
+   ],
+   "x": "«Yozuvlar, ya'ni natijalar, kalibrlash, nazorat, o'qitish va nomuvofiqliklar, belgilangan muddat saqlanadi.»"
+  }
+ ],
+ "077": [
+  {
+   "q": "Sifat bo'yicha menejer kimga to'g'ridan-to'g'ri hisobot beradi?",
+   "c": "Rahbariyatga",
+   "w": [
+    "Auditorlarga",
+    "Xodimlarga",
+    "Buyurtmachilarga"
+   ],
+   "x": "«U rahbariyatga to'g'ridan-to'g'ri hisobot beradi va sifat masalalarida mustaqil vakolatga ega bo'ladi.»"
+  },
+  {
+   "q": "Ish joyida hujjatlarning qaysi versiyalari bo'ladi?",
+   "c": "Joriy versiyalar",
+   "w": [
+    "Barcha versiyalar",
+    "Eskilari va joriylari",
+    "Xodimlar tasdiqlagan versiyalar"
+   ],
+   "x": "«Ish joyida faqat joriy versiyalar bo'ladi, eskilari olib tashlanadi.»"
+  },
+  {
+   "q": "Har bir hujjat nimalarga ega bo'ladi?",
+   "c": "Tartib raqami, versiya, tasdiqlash sanasi",
+   "w": [
+    "Shikoyat raqami, sana, mas'ul",
+    "Nazorat chegarasi, chastota, qoida",
+    "Reagent partiyasi, muddat, sertifikat"
+   ],
+   "x": "«Har bir hujjat tartib raqami, versiya va tasdiqlash sanasiga ega.»"
+  },
+  {
+   "q": "Ichki nazorat dasturida nimalar belgilanadi?",
+   "c": "Nazorat materiallari va chastota",
+   "w": [
+    "Auditorlar ro'yxati va hisobot",
+    "Reagent partiyasi va muddati",
+    "Xavf reyestri va shikoyatlar"
+   ],
+   "x": "«Menejer ichki nazorat dasturini ishlab chiqadi: nazorat materiallari, chastota, qabul qilish chegaralari, qoidalar.»"
+  },
+  {
+   "q": "Auditorlar tekshirilayotgan sohaga nisbatan qanday bo'ladi?",
+   "c": "Sohadan mustaqil",
+   "w": [
+    "Rahbariyatga bog'liq",
+    "Uskunaga bog'liq",
+    "Xodimlarga bog'liq"
+   ],
+   "x": "«Auditorlar tekshirilayotgan sohadan mustaqil bo'ladi.»"
+  },
+  {
+   "q": "Rahbariyat tomonidan ko'rib chiqish qanchalik tez-tez o'tkaziladi?",
+   "c": "Yiliga kamida bir marta",
+   "w": [
+    "Oyiga kamida bir marta",
+    "Har chorakda bir marta",
+    "Har yili bir marta"
+   ],
+   "x": "«Ko'rib chiqish odatda yiliga kamida bir marta o'tkaziladi.»"
+  },
+  {
+   "q": "Nomuvofiqliklar qanday holatlar?",
+   "c": "Talabga mos kelmaydigan holatlar",
+   "w": [
+    "Tuzatuvchi harakat natijalari",
+    "Xavfni kamaytirish choralari",
+    "Xodimlar xabar bergan holatlar"
+   ],
+   "x": "«Menejer nomuvofiqliklarni (talabga mos kelmaydigan holatlar) qayd etish tizimini yuritadi: aniqlash, ajratib qo'yish, sabab tahlili, tuzatish»"
+  },
+  {
+   "q": "Takrorlanuvchi nomuvofiqliklar nimani bildiradi?",
+   "c": "Tizimli muammoni",
+   "w": [
+    "Uskuna ishlamay qolishini",
+    "Reagent yetishmasligini",
+    "Xodimlar xavfsizligini"
+   ],
+   "x": "«Takrorlanuvchi nomuvofiqliklar tizimli muammoni bildiradi va chuqur tahlil talab qiladi.»"
+  },
+  {
+   "q": "Reagentning yangi partiyasi qachon tekshiriladi?",
+   "c": "Foydalanishdan oldin",
+   "w": [
+    "Yaroqlilik muddati nazorat qilinganda",
+    "Xodimlar tayyorgarligi oshirilganda",
+    "Audit hisoboti tuzilganda"
+   ],
+   "x": "«Yangi partiya foydalanishdan oldin tekshiriladi. Yaroqlilik muddati nazorat qilinadi.»"
+  },
+  {
+   "q": "Nosoz uskuna bilan nima qilinadi?",
+   "c": "Belgilanadi va ishlatilmaydi",
+   "w": [
+    "Zaxira rejasiga kiritiladi",
+    "Kalibrlanib ishlatiladi",
+    "Ta'mirsiz saqlanadi"
+   ],
+   "x": "«Uskunalarning ro'yxati, kalibrovka, texnik xizmat, validatsiya va ta'mir yozuvlari yuritiladi. Nosoz uskuna belgilanadi va ishlatilmaydi.»"
+  },
+  {
+   "q": "Qaysi ko'rsatkich sifat ko'rsatkichlariga kiradi?",
+   "c": "Takroriy tahlillar",
+   "w": [
+    "Xavf reyestri",
+    "Uskunalar ro'yxati",
+    "Audit hisoboti"
+   ],
+   "x": "«Sifat ko'rsatkichlari (tahlil bajarilish muddati, takroriy tahlillar, noto'g'ri natijalar, shikoyatlar) yig'iladi va tahlil qilinadi.»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Ikkinchi xavf guruhida qanday xavf bor?",
+   "c": "O'rtacha shaxsiy, kam jamoat xavfi",
+   "w": [
+    "Yuqori shaxsiy, o'rtacha jamoat xavfi",
+    "Yuqori shaxsiy va jamoat xavfi",
+    "Odam uchun juda kam xavf"
+   ],
+   "x": "«ikkinchi guruh o'rtacha shaxsiy, kam jamoat xavfi; uchinchi guruh yuqori shaxsiy, o'rtacha jamoat xavfi»"
+  },
+  {
+   "q": "Qaysi patogenlar to'rtinchi xavf guruhiga kiradi?",
+   "c": "Ebola, Marburg, Lassa, chechak",
+   "w": [
+    "Gepatit B, gripp, gerpes",
+    "Sil mikobakteriyasi, MERS",
+    "Sariq isitma, quturish"
+   ],
+   "x": "«Ekstremal xavfli patogenlar, ya'ni Ebola, Marburg, Lassa, chechak, to'rtinchi guruhda.»"
+  },
+  {
+   "q": "Birinchi darajada ish qayerda bajariladi?",
+   "c": "Ochiq stolda",
+   "w": [
+    "Biologik xavfsizlik shkafida",
+    "III sinf shkafida",
+    "Himoya kostyumida"
+   ],
+   "x": "«Ish ochiq stolda bajariladi, maxsus shkaf kerak emas.»"
+  },
+  {
+   "q": "Davolash yoki emlash mavjud, og'ir xavf tug'dirmaydigan patogenlar uchun qaysi daraja belgilangan?",
+   "c": "Ikkinchi daraja",
+   "w": [
+    "Birinchi daraja",
+    "Uchinchi daraja",
+    "To'rtinchi daraja"
+   ],
+   "x": "«Ikkinchi daraja (BSL-2) inson kasalligini chaqirishi mumkin, lekin og'ir xavf tug'dirmaydigan va davolash yoki emlash mavjud patogenlar uchun»"
+  },
+  {
+   "q": "Uchinchi darajada qanday kirish talab qilinadi?",
+   "c": "Ikki eshikli kirish",
+   "w": [
+    "Cheklangan kirish",
+    "Ijobiy bosimli kirish",
+    "Kimyoviy dush orqali kirish"
+   ],
+   "x": "«Talablar: ikki eshikli kirish, manfiy bosim, yo'naltirilgan havo oqimi, chiqarish havosi filtrlanishi»"
+  },
+  {
+   "q": "To'rtinchi darajada ish qaysi himoya vositasida bajariladi?",
+   "c": "Ijobiy bosimli himoya kostyumida",
+   "w": [
+    "Manfiy bosimli himoya kostyumida",
+    "Biologik xavfsizlik shkafida",
+    "Avtoklav laboratoriya ichida"
+   ],
+   "x": "«Ish III sinf shkafida yoki ijobiy bosimli himoya kostyumida bajariladi.»"
+  },
+  {
+   "q": "Mikrobiologik amaliyotda qaysi harakat taqiqlanadi?",
+   "c": "Og'iz bilan so'rish",
+   "w": [
+    "Dezinfeksiya qilish",
+    "Xavfsiz utilizatsiya qilish",
+    "Aerozolni kamaytirish"
+   ],
+   "x": "«pipetkani og'iz bilan so'rish taqiqlanadi, aerozol hosil bo'lishi kamaytiriladi, sirtlar dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Ikkilamchi to'siq nimadan iborat?",
+   "c": "Bino va ventilyatsiya",
+   "w": [
+    "Xavfsizlik shkaflari",
+    "Himoya vositalari",
+    "Yopiq markazdan qochirma stakanlar"
+   ],
+   "x": "«Birlamchi to'siq jihozlar: biologik xavfsizlik shkaflari, yopiq markazdan qochirma stakanlar, himoya vositalari. Ikkilamchi to'siq esa bino va ventilyatsiya»"
+  },
+  {
+   "q": "Qaysi ish turi yuqoriroq daraja talab qiladi?",
+   "c": "Virusni ko'paytirish",
+   "w": [
+    "Klinik namuna bilan ishlash",
+    "Qo'l yuvish",
+    "Ish joyini dezinfeksiya qilish"
+   ],
+   "x": "«Masalan, klinik namuna bilan ishlash past daraja, virusni ko'paytirish yuqoriroq.»"
+  },
+  {
+   "q": "Yuqori darajalar uchun nima talab qilinadi?",
+   "c": "Maxsus ruxsat va inspeksiyalar",
+   "w": [
+    "Qo'shimcha emlash va qo'lqop",
+    "Ochiq stolda ishlash",
+    "Ko'z yuvish va avtoklav"
+   ],
+   "x": "«Yuqori darajalar uchun maxsus ruxsat va inspeksiyalar talab qilinadi.»"
+  },
+  {
+   "q": "Kontaktdan keyingi profilaktika qaysi infeksiyalarda muhim?",
+   "c": "OIV va gepatit B",
+   "w": [
+    "Sil va quturish",
+    "Ebola va Marburg",
+    "Gripp va salmonella"
+   ],
+   "x": "«Kontaktdan keyingi profilaktika OIV va gepatit B da muhim.»"
+  }
+ ],
+ "079": [
+  {
+   "q": "Xantavirus genomi qanday tuzilgan?",
+   "c": "Uch segmentli, bir zanjirli RNK",
+   "w": [
+    "Ikki segmentli, bir zanjirli RNK",
+    "To'rt segmentli, bir zanjirli RNK",
+    "Uch segmentli, ikki zanjirli RNK"
+   ],
+   "x": "«Xantaviruslar qobiqli, manfiy qutbli, uch segmentli bir zanjirli RNK viruslari (L, M, S).»"
+  },
+  {
+   "q": "Odam xantavirusga qanday yo'l bilan kasallanadi?",
+   "c": "Zararlangan aerozolni nafas olish",
+   "w": [
+    "Qon va to'qima orqali",
+    "Zardob va qon orqali",
+    "Kemiruvchilar chiqindisi orqali"
+   ],
+   "x": "«Odam virus bilan zararlangan aerozolni nafas olishi orqali kasallanadi»"
+  },
+  {
+   "q": "Eski dunyoda xantaviruslar qaysi kasallikni chaqiradi?",
+   "c": "Buyrak sindromi bilan gemorragik isitma",
+   "w": [
+    "Xantavirus o'pka sindromi va shok",
+    "O'tkir glomerulonefrit va sepsis",
+    "O'tkir nafas yetishmovchiligi sindromi"
+   ],
+   "x": "«Eski dunyoda (Yevropa, Osiyo) xantaviruslar buyrak sindromi bilan gemorragik isitmani chaqiradi»"
+  },
+  {
+   "q": "Sin Nombre virusida letallik qancha?",
+   "c": "30–40 foizga yaqin",
+   "w": [
+    "5–15 foizga yaqin",
+    "1 foizdan kam",
+    "50–60 foizga yaqin"
+   ],
+   "x": "«Puumala bilan yengil (1 foizdan kam), Hantaan bilan 5–15 foiz, Sin Nombre bilan 30–40 foizga yaqin.»"
+  },
+  {
+   "q": "Juft zardobning ikkinchi namunasi qachon olinadi?",
+   "c": "1–2 haftadan keyin",
+   "w": [
+    "Dastlabki kunlarida",
+    "O'lim holatida",
+    "Kasallik boshlanish davrida"
+   ],
+   "x": "«Juft zardob kasallikning dastlabki kunlarida va 1–2 haftadan keyin.»"
+  },
+  {
+   "q": "Xantavirus IgM qachon musbat bo'ladi?",
+   "c": "Belgilar paydo bo'lganda",
+   "w": [
+    "Tiklangan bemorlarda",
+    "Viremiya davri o'tgandan keyin",
+    "Ikkinchi zardobda"
+   ],
+   "x": "«Xantavirus IgM klinik belgilar paydo bo'lganda odatda allaqachon musbat»"
+  },
+  {
+   "q": "Qaysi reaksiya turni aniqlaydi va eng o'ziga xos?",
+   "c": "Neytralizatsiya reaksiyasi",
+   "w": [
+    "Immunoblot",
+    "Immunofluoressensiya",
+    "Immunogistokimyo"
+   ],
+   "x": "«Immunofluoressensiya, immunoblot va neytralizatsiya reaksiyasi ham ishlatiladi. Neytralizatsiya turni aniqlaydi va eng o'ziga xos.»"
+  },
+  {
+   "q": "RT-PZR kasallikning qaysi davrida foydali?",
+   "c": "Antitelo paydo bo'lmasdan oldingi davrda",
+   "w": [
+    "Uzoq muddatli immunitet davrida",
+    "Antitelo paydo bo'lgandan keyin",
+    "Tiklanish davrida"
+   ],
+   "x": "«U kasallikning erta, antitelo paydo bo'lmasdan oldingi, davrida foydali.»"
+  },
+  {
+   "q": "Xantavirus ajratish qaysi laboratoriyalar uchun mo'ljallangan?",
+   "c": "Tadqiqot va referens laboratoriyalar",
+   "w": [
+    "Rutin klinik laboratoriyalar",
+    "Faqat klinik laboratoriyalar",
+    "Klinik va epidemiologik laboratoriyalar"
+   ],
+   "x": "«Ajratish rutin tashxis uchun emas, tadqiqot va referens laboratoriyalar uchun.»"
+  },
+  {
+   "q": "Tabiiy o'choqlarga borishdan oldin nima tushuntiriladi?",
+   "c": "Ehtiyot choralari",
+   "w": [
+    "Davolash usullari",
+    "Kasallik belgilari",
+    "Dializ va nafas yordami"
+   ],
+   "x": "«Aholi ma'lumot bilan ta'minlanadi. Tabiiy o'choqlarga borishdan oldin ehtiyot choralari tushuntiriladi.»"
+  },
+  {
+   "q": "Ribavirin qaysi sindromda erta qo'llanganda foydali bo'lgan?",
+   "c": "Buyrak sindromida",
+   "w": [
+    "O'pka sindromida",
+    "Sepsis sindromida",
+    "Nafas yetishmovchiligi sindromida"
+   ],
+   "x": "«ribavirin buyrak sindromida erta qo'llanganda ba'zi sinovlarda foydali bo'lgan, o'pka sindromida samarasi isbotlanmagan.»"
+  }
+ ],
+ "080": [
+  {
+   "q": "Ichki baholashni kim o'tkazadi?",
+   "c": "O'z xavfsizlik xodimlari",
+   "w": [
+    "Mustaqil ekspertlar",
+    "Nazorat organlari",
+    "Akkreditatsiya organlari"
+   ],
+   "x": "«Ichki baholash laboratoriyaning o'z xavfsizlik xodimlari yoki auditorlari tomonidan o'tkaziladi.»"
+  },
+  {
+   "q": "Baholash natijalari nimani yangilashga imkon beradi?",
+   "c": "Ishchi xavfsizlik rejasini",
+   "w": [
+    "Reagent yetkazib berish jadvalini",
+    "Xodimlar emlash holatini",
+    "Kalibrlash natijalarini"
+   ],
+   "x": "«Natijalar rahbariyatga taqdim etiladi. Ular ishchi xavfsizlik rejasini yangilashga imkon beradi.»"
+  },
+  {
+   "q": "Immuniteti susaygan yoki homilador xodimlar uchun nima o'tkaziladi?",
+   "c": "Alohida xavf baholash",
+   "w": [
+    "Kirish o'qitishi",
+    "Shkaf sertifikati",
+    "Tibbiy kuzatuv"
+   ],
+   "x": "«Immuniteti susaygan yoki homilador xodimlar uchun alohida xavf baholash.»"
+  },
+  {
+   "q": "Avtoklavlar ish qobiliyati nima orqali tasdiqlanadi?",
+   "c": "Biologik va kimyoviy indikatorlar",
+   "w": [
+    "Bosim va oqim ko'rsatkichi",
+    "Kalibrlash va texnik xizmat jadvallari",
+    "Xodimlar malakasi va emlash"
+   ],
+   "x": "«Avtoklavlar ish qobiliyati biologik va kimyoviy indikatorlar bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Xavf ortiqcha baholansa nima yuz beradi?",
+   "c": "Resurs yo'qotilishi",
+   "w": [
+    "Nosozlik xavfi",
+    "Past baholangan xavf",
+    "Xavf baholash yozma bo'lishi"
+   ],
+   "x": "«Past baholangan xavf nosozlik, ortiqcha baholash esa resurs yo'qotilishi.»"
+  },
+  {
+   "q": "Suyuq chiqindi yo'q qilishdan oldin nima qilinadi?",
+   "c": "Oldindan zararsizlantiriladi",
+   "w": [
+    "Maxsus idishda saqlanadi",
+    "Jurnalga yoziladi",
+    "Chiqindi hisobi yuritiladi"
+   ],
+   "x": "«Suyuq chiqindi yo'q qilishdan oldin zararsizlantiriladi.»"
+  },
+  {
+   "q": "Dezinfektant tanlashda nima tekshiriladi?",
+   "c": "Konsentratsiya va ta'sir vaqti",
+   "w": [
+    "Shkaf sertifikati va joylashuvi",
+    "Xodimlar malakasi va emlash",
+    "Bosim va oqim ko'rsatkichi"
+   ],
+   "x": "«Dezinfektantlar tanlangan patogenlarga mos, konsentratsiya va ta'sir vaqti bajarilgani, eskirgan eritmalar ishlatilmasligi tekshiriladi.»"
+  },
+  {
+   "q": "Jiddiy nomuvofiqlik topilsa, ish nima bo'ladi?",
+   "c": "To'xtatiladi yoki cheklanadi",
+   "w": [
+    "Qayta tekshiruv o'tkaziladi",
+    "Tuzatish muddati belgilanadi",
+    "Hujjatlashtiriladi va saqlanadi"
+   ],
+   "x": "«Jiddiy nomuvofiqlik bo'lsa, ish to'xtatiladi yoki cheklanadi.»"
+  },
+  {
+   "q": "Darhol xavf tug'diradigan topilma qanday tasniflanadi?",
+   "c": "Jiddiy topilma",
+   "w": [
+    "Muhim topilma",
+    "Kichik topilma",
+    "Qisman topilma"
+   ],
+   "x": "«Topilmalar jiddiyligiga qarab tasniflanadi: jiddiy (darhol xavf), muhim va kichik.»"
+  },
+  {
+   "q": "Qaysi akkreditatsiya mezoni biologik xavfsizlik talablarini ham qamrab oladi?",
+   "c": "ISO 15189",
+   "w": [
+    "Milliy sanitariya qoidalari",
+    "Xavf baholash",
+    "Shkaf sertifikati"
+   ],
+   "x": "«Akkreditatsiya mezonlari, ya'ni ISO 15189, biologik xavfsizlik talablarini ham qamrab oladi.»"
+  },
+  {
+   "q": "Milliy qoidalar bilan xalqaro amaliyot orasida farq bo'lsa, nima tanlanadi?",
+   "c": "Qat'iyroq talab",
+   "w": [
+    "Xalqaro amaliyot",
+    "Ichki baholash",
+    "Qo'shimcha tayanch"
+   ],
+   "x": "«Milliy qoidalar majburiy, xalqaro amaliyot qo'shimcha tayanch. Ikkalasi o'rtasida farq bo'lsa, qat'iyroq talab tanlanadi.»"
+  }
+ ]
+}

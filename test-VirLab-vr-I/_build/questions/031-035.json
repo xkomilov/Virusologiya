@@ -1,0 +1,562 @@
+{
+ "031": [
+  {
+   "q": "Paragripp virusining genomi qanday?",
+   "c": "Bir zanjirli manfiy RNK",
+   "w": [
+    "Bir zanjirli musbat RNK",
+    "Ikki zanjirli manfiy RNK",
+    "Bir zanjirli manfiy DNK"
+   ],
+   "x": "«Paragripp viruslari qobiqli, plevromorf, o'lchami 150–250 nm, genomi bir zanjirli manfiy RNK.»"
+  },
+  {
+   "q": "Paragripp virusining fuziya oqsili qanday vazifani bajaradi?",
+   "c": "Qobiqni hujayra membranasi bilan birlashtiradi",
+   "w": [
+    "Virionni hujayra retseptoriga bog'laydi",
+    "Antitelo titrini to'rt barobar oshiradi",
+    "Virusni dezinfektantlarga sezgir qiladi"
+   ],
+   "x": "«Gemagglyutinin-neyraminidaza hujayra retseptoriga bog'lanadi, fuziya oqsili qobiqni hujayra membranasi bilan birlashtiradi.»"
+  },
+  {
+   "q": "Hiqildoq va traxeyani shikastlab, krup chaqiruvchi paragripp turlari qaysilar?",
+   "c": "Birinchi va ikkinchi turlar",
+   "w": [
+    "Birinchi va uchinchi turlar",
+    "Ikkinchi va uchinchi turlar",
+    "Birinchi, ikkinchi, uchinchi turlar"
+   ],
+   "x": "«Birinchi va ikkinchi turlar hiqildoq va traxeyani shikastlab, krup chaqiradi.»"
+  },
+  {
+   "q": "Pastki yo'llarni zararlab, bronxiolit va zotiljamga olib keluvchi paragripp turi qaysi?",
+   "c": "Uchinchi tur",
+   "w": [
+    "Birinchi tur",
+    "Ikkinchi tur",
+    "Birinchi va ikkinchi tur"
+   ],
+   "x": "«Uchinchi tur pastki yo'llarni zararlab, bronxiolit va zotiljamga olib keladi.»"
+  },
+  {
+   "q": "Paragripp infeksiyasining yashirin davri qancha davom etadi?",
+   "c": "Bir-besh kun",
+   "w": [
+    "Bir-ikki kun",
+    "Bir necha hafta",
+    "Bir hafta ichida"
+   ],
+   "x": "«Yashirin davr bir-besh kun.»"
+  },
+  {
+   "q": "To'g'ridan-to'g'ri immunofluoressensiya usulida natija qancha vaqtda tayyor bo'ladi?",
+   "c": "Bir-ikki soatda",
+   "w": [
+    "Bir kun ichida",
+    "Bir necha haftada",
+    "Bir-ikki kun ichida"
+   ],
+   "x": "«Natija bir-ikki soatda tayyor bo'ladi.»"
+  },
+  {
+   "q": "Paragripp tashxisidagi eng sezgir va o'ziga xos usul qaysi?",
+   "c": "Teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "Gemagglyutinatsiyani to'xtatish reaksiyasi",
+    "To'g'ridan-to'g'ri immunofluoressensiya",
+    "Kompleksni bog'lash reaksiyasi"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir va o'ziga xos usul, to'rt turni ajratadi.»"
+  },
+  {
+   "q": "Juft zardoblarda antitelo titrining qanday o'zgarishi yaqinda infeksiyani ko'rsatadi?",
+   "c": "To'rt barobar oshishi",
+   "w": [
+    "Ikki barobar oshishi",
+    "To'rt barobar kamayishi",
+    "Besh barobar oshishi"
+   ],
+   "x": "«Titrning to'rt barobar oshishi yaqinda infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Gemadsorbsiya reaksiyasida eritrotsitlar nimani bog'laydi?",
+   "c": "Virus bo'lgan hujayralarni",
+   "w": [
+    "Virus bo'lmagan hujayralarni",
+    "Antitelo bo'lgan zardobni",
+    "Gripp viruslarini"
+   ],
+   "x": "«Gemadsorbsiya reaksiyasi eritrotsitlar bilan virus bo'lgan hujayralarni bog'laydi.»"
+  },
+  {
+   "q": "Krupda nafas yo'llari shishini nima kamaytiradi?",
+   "c": "Glyukokortikoidlar va adrenalin ingalyatsiyasi",
+   "w": [
+    "Suyuqlik, nafas yo'lini namlash, isitma tushirish",
+    "Ribavirin va boshqa antivirallar maxsus holatlarda",
+    "Immunoglobulin yoki ribavirin sinab ko'rilgan"
+   ],
+   "x": "«Krupda glyukokortikoidlar va adrenalin ingalyatsiyasi nafas yo'llari shishini kamaytiradi.»"
+  },
+  {
+   "q": "Difteriya krupi paragripp krupidan nimasi bilan farqlanadi?",
+   "c": "Yopishgan parda va yuqori zaharlanish",
+   "w": [
+    "Qichqiriqsimon yo'tal va stridor",
+    "Burun oqishi va tomoq og'rig'i",
+    "Ovozning bo'g'iqligi va nafas qiyinlashuvi"
+   ],
+   "x": "«Krup uchun xarakterli yo'tal va stridor, lekin difteriyada yopishgan parda va yuqori zaharlanish bo'ladi.»"
+  }
+ ],
+ "032": [
+  {
+   "q": "Tirik attenuatsiyalangan vaksinalar nimani saqlaydi?",
+   "c": "Kuchsizlantirilgan virusni",
+   "w": [
+    "O'ldirilgan zarrachalarni",
+    "Tozalangan komponentlarni",
+    "Rekombinant oqsillarni"
+   ],
+   "x": "«Ular kuchsizlantirilgan virusni saqlaydi: u ko'payadi, lekin kasallik keltirmaydi.»"
+  },
+  {
+   "q": "Tirik attenuatsiyalangan vaksinani qaysi holatlarda qo'llab bo'lmaydi?",
+   "c": "Immun tanqisligi va homiladorlarda",
+   "w": [
+    "Kasalxona va poliklinikalarda",
+    "Sovuq zanjir saqlangan holatlarda",
+    "Qayta emlash zarur bo'lgan holatlarda"
+   ],
+   "x": "«kuchsizlangan virus kamdan-kam hollarda qaytib virulent bo'lishi mumkin, immun tanqisligi va homiladorlarda qo'llab bo'lmaydi»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksinalarda virus qaysi usulda o'ldiriladi?",
+   "c": "Kimyoviy yoki fizik usul",
+   "w": [
+    "Sovuq zanjir usuli",
+    "Rekombinant texnologiya usuli",
+    "Gen injeneriyasi usuli"
+   ],
+   "x": "«Inaktivatsiyalangan vaksinalar kimyoviy yoki fizik usul bilan o'ldirilgan virusni saqlaydi.»"
+  },
+  {
+   "q": "Qaysi kasallikka qarshi vaksina inaktivatsiyalangan turga kiradi?",
+   "c": "Quturish",
+   "w": [
+    "Qizamiq",
+    "Suvchechak",
+    "Sariq isitma"
+   ],
+   "x": "«Quturish, inaktivatsiyalangan poliomielit, gepatit A va gripp vaksinalari shunday.»"
+  },
+  {
+   "q": "Rekombinant gepatit B vaksinasi yuza antigenini qayerda ishlab chiqaradi?",
+   "c": "Achitqida",
+   "w": [
+    "Alyuminiy tuzlarida",
+    "Vaksina virusida",
+    "Adenovirus vektorida"
+   ],
+   "x": "«Rekombinant gepatit B vaksinasi yuza antigenini achitqida ishlab chiqaradi.»"
+  },
+  {
+   "q": "Virus o'xshash zarrachalar qanday tuzilmalar?",
+   "c": "Genomsiz bo'sh tuzilmalar",
+   "w": [
+    "Nuklein kislotali tuzilmalar",
+    "Kuchsizlantirilgan tirik viruslar",
+    "Tozalangan toksin zarrachalari"
+   ],
+   "x": "«Virus o'xshash zarrachalar virus kapsid oqsilidan yig'ilgan, genomsiz bo'sh tuzilmalardir.»"
+  },
+  {
+   "q": "Toksoid vaksinalar nimani zararsizlantirgan holda ishlatadi?",
+   "c": "Bakteriya toksinini",
+   "w": [
+    "Virus kapsid oqsilini",
+    "Polisaxarid antigenini",
+    "Antigen genini"
+   ],
+   "x": "«Toksoid vaksinalar bakteriya toksinini zararsizlantirgan holda ishlatadi, masalan difteriya va qoqshol.»"
+  },
+  {
+   "q": "Konyugat vaksinalarda polisaxarid antigeni nimaga bog'lanadi?",
+   "c": "Oqsil tashuvchiga",
+   "w": [
+    "Lipid nanozarrachaga",
+    "Adyuvant tuzlariga",
+    "Vaksina virusiga"
+   ],
+   "x": "«Konyugat vaksinalar polisaxarid antigenini oqsil tashuvchiga bog'laydi, bu bolalarda immunitetni kuchaytiradi.»"
+  },
+  {
+   "q": "Vektorli vaksinalarda tashuvchi sifatida nima ishlatiladi?",
+   "c": "Zararsiz virus",
+   "w": [
+    "Bakteriya toksini",
+    "Virus o'xshash zarracha",
+    "Lipid nanozarracha"
+   ],
+   "x": "«Vektorli vaksinalar zararsiz virusni, masalan adenovirus, vesikulyar stomatit virusi yoki vaksina virusini tashuvchi sifatida ishlatib, unga boshqa virusning antigen genini joylaydi.»"
+  },
+  {
+   "q": "mRNK vaksinalari qanday zarrachalarda beriladi?",
+   "c": "Lipid nanozarrachalarda",
+   "w": [
+    "Virus o'xshash zarrachalarda",
+    "Kapsid zarrachalarida",
+    "Alyuminiy zarrachalarida"
+   ],
+   "x": "«mRNK vaksinalari lipid nanozarrachalarda beriladi va COVID-19 pandemiyasida keng ishlatilgan.»"
+  },
+  {
+   "q": "Adyuvantlar nimani kuchaytiradi?",
+   "c": "Immun javobni",
+   "w": [
+    "Virus ko'payishini",
+    "Saqlash muddatini",
+    "Sovuq zanjirni"
+   ],
+   "x": "«Adyuvantlar immun javobni kuchaytiradi: alyuminiy tuzlari, emulsiyalar, lipid yoki nuklein kislota asosidagi stimulyatorlar.»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Pikornavirus kapsidining ichki qismida qaysi oqsil joylashgan?",
+   "c": "VP4",
+   "w": [
+    "VP1",
+    "VP2",
+    "VP3"
+   ],
+   "x": "«Kapsid to'rtta oqsildan tashkil topgan: VP1, VP2, VP3 tashqi yuzada, VP4 ichki qismda joylashgan.»"
+  },
+  {
+   "q": "Pikornavirus genomining 3' uchida nima bor?",
+   "c": "Poli-A ketma-ketligi",
+   "w": [
+    "VPg oqsili",
+    "Proteaza ketma-ketligi",
+    "Kapsid ketma-ketligi"
+   ],
+   "x": "«U 5' uchida VPg oqsiliga bog'langan, 3' uchida poli-A ketma-ketligi bor.»"
+  },
+  {
+   "q": "Poliovirus qaysi hujayra retseptoriga bog'lanadi?",
+   "c": "CD155",
+   "w": [
+    "ICAM-1",
+    "CAR",
+    "VPg"
+   ],
+   "x": "«Virus hujayra retseptoriga bog'lanadi: poliovirus CD155, ko'p rinoviruslar ICAM-1, ba'zi Koksaki viruslar CAR.»"
+  },
+  {
+   "q": "Pikornaviruslarni qaysi omillar faolsizlantiradi?",
+   "c": "Qizdirish, formalin, xlor",
+   "w": [
+    "Efir, spirt, dezinfektantlar",
+    "Spirt, efir, magniy xloridi",
+    "Efir, kislota, magniy xloridi"
+   ],
+   "x": "«Qizdirish, formalin, xlor va ultrabinafsha nurlari ularni faolsizlantiradi.»"
+  },
+  {
+   "q": "Poliovirus qaysi hujayralarni zararlab, sust falaj chaqiradi?",
+   "c": "Orqa miya old shoxi neyronlarini",
+   "w": [
+    "Orqa miya orqa shoxi neyronlarini",
+    "Qon hujayralarini",
+    "Ichak hujayralarini"
+   ],
+   "x": "«Poliovirus uch serotipi bor va markaziy asab tizimida orqa miya old shoxi neyronlarini zararlab, sust falaj chaqiradi.»"
+  },
+  {
+   "q": "Koksaki viruslarning B guruhi qaysi kasalliklarni chaqiradi?",
+   "c": "Miokardit, perikardit, plevrodiniya",
+   "w": [
+    "Gerpangina va qo'l-oyoq-og'iz kasalligi",
+    "Toshma va ichak infeksiyalari",
+    "Burun oqishi va tomoq og'rig'i"
+   ],
+   "x": "«A guruhi gerpangina, qo'l-oyoq-og'iz kasalligi, B guruhi miokardit, perikardit, plevrodiniya va aseptik meningit chaqiradi.»"
+  },
+  {
+   "q": "Eng keng tarqalgan shamollash qo'zg'atuvchilari qaysi viruslar?",
+   "c": "Rinoviruslar",
+   "w": [
+    "Koksaki viruslar",
+    "ECHO viruslar",
+    "Gepatit A virusi"
+   ],
+   "x": "«Rinoviruslar eng keng tarqalgan shamollash qo'zg'atuvchilari, 100 dan ortiq serotipi bor.»"
+  },
+  {
+   "q": "Gepatit A virusi qaysi avlodga kiradi?",
+   "c": "Hepatovirus avlodiga",
+   "w": [
+    "Parechovirus avlodiga",
+    "Cardiovirus avlodiga",
+    "Kobuvirus avlodiga"
+   ],
+   "x": "«Gepatit A virusi Hepatovirus avlodiga kiradi, fekal-oral yo'l bilan, ifloslangan suv va oziq orqali yuqadi.»"
+  },
+  {
+   "q": "Efirga chidamlilik tufayli sirtlarni dezinfeksiya qilishda qaysi vositalar kerak?",
+   "c": "Xlorli vositalar",
+   "w": [
+    "Spirtli vositalar",
+    "Magniy xloridi vositalari",
+    "Kislotali vositalar"
+   ],
+   "x": "«Efirga chidamlilik tufayli spirt yetarli emas, xlorli vositalar kerak.»"
+  },
+  {
+   "q": "Pikornaviruslarda serologiya juft zardoblarda qaysi reaksiya bilan ishlaydi?",
+   "c": "Neytrallash reaksiyasi",
+   "w": [
+    "Polimeraza zanjir reaksiyasi",
+    "Teskari transkripsiya reaksiyasi",
+    "Sitopatik ta'sir reaksiyasi"
+   ],
+   "x": "«Serologiya juft zardoblarda neytrallash reaksiyasi bilan ishlaydi, ko'p serotiplar uchun qiyin.»"
+  },
+  {
+   "q": "Poliovirusning asosiy tashxis usuli qaysi?",
+   "c": "Axlatdan virus ajratish",
+   "w": [
+    "IgM antitelolarini aniqlash",
+    "Qonni tekshirish",
+    "Halqum surtmasini tekshirish"
+   ],
+   "x": "«Emlash tufayli yo'q qilish arafasida. Axlatdan virus ajratish asosiy tashxis usuli.»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Qaysi viruslar efirga chidamli?",
+   "c": "Qobiqsiz viruslar",
+   "w": [
+    "Qobiqli viruslar",
+    "Retroviruslar",
+    "Filoviruslar"
+   ],
+   "x": "«Lipid qobig'i bor viruslar efirga sezgir, qobiqsiz viruslar esa efirga chidamli.»"
+  },
+  {
+   "q": "Efir bug'lantirilgandan so'ng sinovda nima tekshiriladi?",
+   "c": "Qolgan yuqumli faollik",
+   "w": [
+    "Qolgan lipid qobig'i",
+    "Qolgan kapsid oqsili",
+    "Qolgan efirga sezgirlik"
+   ],
+   "x": "«Virus suspenziyasi efir bilan ma'lum vaqt aralashtiriladi, so'ng efir bug'lantiriladi va qolgan yuqumli faollik tekshiriladi.»"
+  },
+  {
+   "q": "Efir ta'sirida qobiqli viruslarda nima eriydi?",
+   "c": "Lipid qobig'i",
+   "w": [
+    "Kapsid oqsili",
+    "Nuklein kislota",
+    "Virus glikoproteinlari"
+   ],
+   "x": "«Qobiqli viruslarda lipid qobig'i erib, yuqumlilik yo'qoladi.»"
+  },
+  {
+   "q": "Lipid qobig'i yo'qolsa, virus nimani yo'qotadi?",
+   "c": "Hujayraga kirish qobiliyatini",
+   "w": [
+    "Efirga sezgirligini",
+    "Quritishga chidamliligini",
+    "Dezinfeksiyaga chidamliligini"
+   ],
+   "x": "«Qobiq yo'qolsa, virus hujayraga kirish qobiliyatini yo'qotadi.»"
+  },
+  {
+   "q": "Norovirus qaysi virus guruhiga kiradi?",
+   "c": "Kaliciviruslar",
+   "w": [
+    "Reoviruslar",
+    "Parvoviruslar",
+    "Astroviruslar"
+   ],
+   "x": "«Efirga chidamli viruslarga pikornaviruslar (poliovirus, Koksaki, ECHO, gepatit A, rinoviruslar), adenoviruslar, reoviruslar (rotavirus), kaliciviruslar (norovirus), parvoviruslar, papillomaviruslar, poliomaviruslar va astroviruslar kiradi.»"
+  },
+  {
+   "q": "Qaysi virus efirga sezgir?",
+   "c": "Koronavirus",
+   "w": [
+    "Adenovirus",
+    "Poliomavirus",
+    "Papillomavirus"
+   ],
+   "x": "«Efirga sezgir viruslar gripp, qizamiq, parotit, gerpesviruslar, koronaviruslar, retroviruslar, rabdoviruslar, filoviruslar va flaviviruslarni o'z ichiga oladi.»"
+  },
+  {
+   "q": "Qaysi qobiqli viruslar tashqi muhitda ancha barqaror?",
+   "c": "Poksviruslar va gepatit B virusi",
+   "w": [
+    "Gripp va qizamiq viruslari",
+    "Gerpesviruslar va koronaviruslar",
+    "Rabdoviruslar va filoviruslar"
+   ],
+   "x": "«Biroq sezgirlik mutlaq emas: ayrim qobiqli viruslar, masalan poksviruslar va gepatit B virusi, tashqi muhitda ancha barqaror.»"
+  },
+  {
+   "q": "Poliovirus nimadan o'tadi?",
+   "c": "Oshqozon kislotasidan",
+   "w": [
+    "Xlorlangan suvdan",
+    "Qaynatilgan suvdan",
+    "Formaldegiddan"
+   ],
+   "x": "«Poliovirus oshqozon kislotasidan o'tadi, bu ichak infeksiyalarining yuqish yo'lini tushuntiradi.»"
+  },
+  {
+   "q": "Efirga chidamli viruslarga qarshi qaysi vosita samarali?",
+   "c": "Xlor birikmalari",
+   "w": [
+    "Kuchsiz dezinfektantlar",
+    "Spirtli antiseptiklar",
+    "Efir bug'lari"
+   ],
+   "x": "«Samarali vositalar: yuqori konsentratsiyali xlor birikmalari, peroksidlar, formaldegid, glutar aldegid, fenol hosilalari va yuqori harorat.»"
+  },
+  {
+   "q": "Qobiqsiz viruslarga qarshi qo'l gigiyenasida nima afzal bo'lishi mumkin?",
+   "c": "Sovun bilan yuvish",
+   "w": [
+    "Spirt bilan yuvish",
+    "Efir bilan ishlash",
+    "Peroksid bilan ishlash"
+   ],
+   "x": "«Qo'l gigiyenasida sovun bilan yuvish mexanik tozalashga asoslanadi va qobiqsiz viruslarga qarshi spirtdan afzal bo'lishi mumkin.»"
+  },
+  {
+   "q": "Enterik viruslar tashxisi uchun qaysi namuna ko'p miqdorda virus saqlaydi?",
+   "c": "Axlat namunalari",
+   "w": [
+    "Qon namunalari",
+    "Halqum surtmasi",
+    "Orqa miya suyuqligi"
+   ],
+   "x": "«Axlat namunalari ko'p miqdorda virus saqlaydi, shuning uchun enterik viruslar tashxisi qulay.»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Gripp A virusi genomi nechta segmentdan iborat?",
+   "c": "Sakkiz segment",
+   "w": [
+    "Bir segment",
+    "Ikki segment",
+    "Ikki xil segment"
+   ],
+   "x": "«Gripp A virusi segmentlangan genomga ega: sakkiz segment bir zanjirli manfiy RNK.»"
+  },
+  {
+   "q": "Antigen shifti qaysi mexanizm natijasida paydo bo'ladi?",
+   "c": "Reassortatsiya",
+   "w": [
+    "Antigen dreyfi",
+    "Filogenetik tahlil",
+    "Sekvenirlash"
+   ],
+   "x": "«Antigen shifti ikki xil gripp virusi bir hujayrani birgalikda zararlaganda segmentlar almashinuvi, ya'ni reassortatsiya natijasida paydo bo'ladi.»"
+  },
+  {
+   "q": "Gripp A subtiplarining tabiiy rezervuari kim?",
+   "c": "Yovvoyi suv qushlari",
+   "w": [
+    "Uy qushlari va cho'chqa",
+    "Cho'chqa va ot",
+    "Uy qushlari va ot"
+   ],
+   "x": "«Yovvoyi suv qushlari barcha gripp A subtiplarining tabiiy rezervuari.»"
+  },
+  {
+   "q": "Antigen dreyfi nima tufayli yuzaga keladi?",
+   "c": "Nuqtali mutatsiyalar",
+   "w": [
+    "Segmentlar almashinuvi",
+    "Aralash infeksiya",
+    "Yangi gemagglyutinin segmenti"
+   ],
+   "x": "«Antigen dreyfi nuqtali mutatsiyalar tufayli kichik, ketma-ket o'zgarishlar, shifti esa yangi gemagglyutinin segmentini olish, ya'ni katta sakrash.»"
+  },
+  {
+   "q": "Antigen shifti nimaga olib keladi?",
+   "c": "Kamdan-kam pandemiyaga",
+   "w": [
+    "Mavsumiy epidemiyalarga",
+    "Har yili pandemiyaga",
+    "Nuqtali mutatsiyalarga"
+   ],
+   "x": "«Dreyf har yili mavsumiy epidemiyalarga, shift esa kamdan-kam pandemiyaga olib keladi.»"
+  },
+  {
+   "q": "Antigen shifti qaysi gripp virusida bo'ladi?",
+   "c": "Gripp A virusida",
+   "w": [
+    "Gripp B virusida",
+    "Qush virusida",
+    "Cho'chqa virusida"
+   ],
+   "x": "«Shift faqat gripp A da, ba'zan gripp C da bo'ladi.»"
+  },
+  {
+   "q": "Har bir pandemiya nima bilan bog'liq?",
+   "c": "Yangi gemagglyutinin segmenti",
+   "w": [
+    "Yangi neyraminidaza segmenti",
+    "Yangi matriks oqsili",
+    "Yangi polimeraza kompleksi"
+   ],
+   "x": "«Har bir pandemiya yangi gemagglyutinin segmenti bilan bog'liq, ba'zida neyraminidaza va ichki segmentlar ham almashgan.»"
+  },
+  {
+   "q": "Shift sodir bo'lganda davolashda qaysi preparatlar samarali bo'lib qoladi?",
+   "c": "Neyraminidaza ingibitorlari",
+   "w": [
+    "Gemagglyutinin ingibitorlari",
+    "Polimeraza ingibitorlari",
+    "Matriks ingibitorlari"
+   ],
+   "x": "«Davolashda neyraminidaza ingibitorlari odatda samarali bo'lib qoladi, lekin chidamli shtammlar kuzatuvga olinadi.»"
+  },
+  {
+   "q": "Sekvenirlash nimani aniqlaydi?",
+   "c": "Segmentlar kelib chiqishini",
+   "w": [
+    "Antigen o'zgarishini",
+    "Chidamli shtammlar xavfini",
+    "Aholi immunitetini"
+   ],
+   "x": "«Sekvenirlash segmentlarning kelib chiqishini, ya'ni qaysi ota-ona virusidan olinganini aniqlaydi.»"
+  },
+  {
+   "q": "Mavsumiy gripp vaksinasi tarkibi nimaga asoslanib yangilanadi?",
+   "c": "Kuzatuv natijalariga",
+   "w": [
+    "Aholi immunitetiga",
+    "Pandemiya tarixiga",
+    "Antiviral zaxiraga"
+   ],
+   "x": "«Mavsumiy gripp vaksinasining tarkibi har yili kuzatuv natijalariga asoslanib yangilanadi.»"
+  },
+  {
+   "q": "Odamga o'tganda yangi gemagglyutinin saqlovchi qush grippi viruslari qaysilar?",
+   "c": "H5N1 va H7N9",
+   "w": [
+    "H1N1 va H3N2",
+    "H2N2 va H3N2",
+    "H1N1 va H2N2"
+   ],
+   "x": "«Qush grippi viruslari, masalan H5N1 va H7N9, odamga o'tganda yangi gemagglyutinin saqlaydi va aholida immunitet yo'q.»"
+  }
+ ]
+}

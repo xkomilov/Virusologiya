@@ -1,0 +1,532 @@
+{
+  "111": [
+    {
+      "q": "CCR5 genidagi delta 32 mutatsiyasida nechta nukleotid yo'qoladi?",
+      "c": "32 juft nukleotid",
+      "w": [
+        "10 juft nukleotid",
+        "50 juft nukleotid",
+        "1 juft nukleotid"
+      ],
+      "x": "«CCR5-delta 32 CCR5 genidagi 32 juft nukleotidning yo'qolishi bo'lib, o'qish ramkasini siljitadi va qisqargan, funksiyasiz oqsil hosil qiladi.»"
+    },
+    {
+      "q": "Qaysi genotipli odamlar R5-tropik OIV infeksiyasidan deyarli to'liq himoyalangan?",
+      "c": "delta 32 gomozigota",
+      "w": [
+        "yovvoyi tip holat",
+        "geterozigota holat",
+        "promotor polimorfizmi"
+      ],
+      "x": "«Delta 32 gomozigotalar CCR5 oqsilini ishlab chiqarmaydi va R5-tropik OIV bilan infeksiyadan deyarli to'liq himoyalangan.»"
+    },
+    {
+      "q": "Geterozigotalar CCR5 ni qancha miqdorda ifodalaydi?",
+      "c": "taxminan 50 foizga yaqin",
+      "w": [
+        "taxminan 10 foizga yaqin",
+        "taxminan 1 foizga yaqin",
+        "taxminan 32 foizga yaqin"
+      ],
+      "x": "«Geterozigotalar CCR5 ni kamaytirilgan miqdorda ifodalaydi (taxminan 50 foizga yaqin).»"
+    },
+    {
+      "q": "Gomozigotalarda ham OIV infeksiyasi qaysi viruslar tufayli sodir bo'lishi mumkin?",
+      "c": "X4-tropik yoki dual-tropik viruslar",
+      "w": [
+        "R5-tropik viruslar",
+        "CCR2-64I variantli viruslar",
+        "RANTES bilan bog'langan viruslar"
+      ],
+      "x": "«Ular orasida OIV infeksiyasi juda kam, lekin mutlaq emas, chunki X4-tropik yoki dual-tropik viruslar CXCR4 orqali kirishi mumkin.»"
+    },
+    {
+      "q": "Delta 32 allelining chastotasi qaysi hududda eng yuqori?",
+      "c": "Yevropa populyatsiyalarida",
+      "w": [
+        "Afrika populyatsiyalarida",
+        "Osiyo populyatsiyalarida",
+        "Amerika tub aholisida"
+      ],
+      "x": "«Delta 32 allelining chastotasi Yevropa populyatsiyalarida eng yuqori (taxminan 10 foiz, shimoliy Yevropada ko'proq), janub va sharqda kamayadi»"
+    },
+    {
+      "q": "Berlin bemori OIV dan qaysi usul bilan tuzalgan hisoblandi?",
+      "c": "o'zak hujayra transplantatsiyasi",
+      "w": [
+        "CRISPR-Cas9 gen tahriri",
+        "maravirok bilan davolash",
+        "tropizm testi asosidagi davo"
+      ],
+      "x": "«OIV infeksiyasi va o'tkir leykemiya tufayli delta 32 gomozigota donordan o'zak hujayra transplantatsiyasi oldi va OIV dan tuzalgan hisoblandi.»"
+    },
+    {
+      "q": "Maravirok qaysi turdagi dori hisoblanadi?",
+      "c": "CCR5 antagonisti",
+      "w": [
+        "CXCR4 antagonisti",
+        "CD4 antagonisti",
+        "RANTES antagonisti"
+      ],
+      "x": "«CCR5 antagonisti (maravirok) faqat R5-tropik virusda samarali.»"
+    },
+    {
+      "q": "Davolashda CCR5 antagonistini tanlash uchun qaysi test o'tkaziladi?",
+      "c": "tropizm testi",
+      "w": [
+        "bukkal surtma testi",
+        "genotip PZR testi",
+        "elektroforez testi"
+      ],
+      "x": "«Tropizm testi (fenotipik yoki genotipik V3 sohasi) davolashda CCR5 antagonistini tanlash uchun o'tkaziladi.»"
+    },
+    {
+      "q": "Embrionlarda CCR5 tahriri ishi qaysi yilda etik tortishuvga sabab bo'ldi?",
+      "c": "2018-yilda",
+      "w": [
+        "2007-yilda",
+        "1996-yilda",
+        "2014-yilda"
+      ],
+      "x": "«2018-yilda embrionlarda CCR5 tahriri bo'yicha e'lon qilingan ish katta etik tortishuvga sabab bo'ldi»"
+    },
+    {
+      "q": "Infeksiyaning boshlang'ich davrida qaysi viruslar ustun bo'ladi?",
+      "c": "R5-tropik viruslar",
+      "w": [
+        "X4-tropik viruslar",
+        "dual-tropik viruslar",
+        "CXCR4 tropik viruslar"
+      ],
+      "x": "«infeksiyaning boshlang'ich davrida va uzatilishda R5-tropik viruslar (CCR5) ustun.»"
+    },
+    {
+      "q": "OIV qobig'idagi gp120 oqsili avval qaysi retseptorga bog'lanadi?",
+      "c": "CD4 retseptoriga",
+      "w": [
+        "CCR5 ko'retseptoriga",
+        "CXCR4 ko'retseptoriga",
+        "gp41 oqsiliga"
+      ],
+      "x": "«OIV qobig'idagi gp120 oqsili CD4 retseptoriga bog'lanadi, so'ng konformatsiya o'zgarib»"
+    }
+  ],
+  "112": [
+    {
+      "q": "Immunoferment tahlilida rang zichligi nimaga mutanosib?",
+      "c": "antigen miqdoriga",
+      "w": [
+        "ferment miqdoriga",
+        "substrat miqdoriga",
+        "namuna miqdoriga"
+      ],
+      "x": "«Rang zichligi antigen miqdoriga mutanosib.»"
+    },
+    {
+      "q": "Tezkor immunoxromatografik testda natija qancha vaqtda chiqadi?",
+      "c": "10–30 daqiqada",
+      "w": [
+        "bir necha soat ichida",
+        "10–30 soat ichida",
+        "bir necha kun ichida"
+      ],
+      "x": "«Natija 10–30 daqiqada.»"
+    },
+    {
+      "q": "Najas namunalarida rotavirus, adenovirus, norovirus qaysi usulda bevosita ko'rinadi?",
+      "c": "elektron mikroskopiyada",
+      "w": [
+        "immunoblotda",
+        "immunogistokimyoda",
+        "lateks agglyutinatsiyada"
+      ],
+      "x": "«Elektron mikroskopiya namunada virus zarrachalarini bevosita ko'rsatadi: najas namunalarida rotavirus, adenovirus, norovirus.»"
+    },
+    {
+      "q": "Qaysi usul to'qima kesmasida virus antigenini rangli substrat bilan aniqlaydi?",
+      "c": "immunogistokimyo",
+      "w": [
+        "immunoblot",
+        "immunofluoressensiya",
+        "immunoxromatografiya"
+      ],
+      "x": "«Immunogistokimyo to'qima kesmasida virus antigenini ferment-belgilangan antitelolar va rangli substrat bilan aniqlaydi.»"
+    },
+    {
+      "q": "Immunoblot qaysi infeksiya tashxisida tasdiqlovchi test sifatida ishlatilgan?",
+      "c": "OIV tashxisida",
+      "w": [
+        "rotavirus tashxisida",
+        "quturish tashxisida",
+        "gripp tashxisida"
+      ],
+      "x": "«ba'zan tasdiqlovchi test sifatida ishlatiladi: OIV tashxisida (hozir ko'pincha boshqa usullar bilan almashtirilgan), gepatit C va gerpes tashxisida.»"
+    },
+    {
+      "q": "Antigen testlari qaysi usulga qaraganda kamroq sezgir?",
+      "c": "polimeraza zanjir reaksiyasi",
+      "w": [
+        "immunofluoressensiya",
+        "lateks agglyutinatsiya",
+        "immunogistokimyo"
+      ],
+      "x": "«Antigen testlari polimeraza zanjir reaksiyasiga qaraganda kamroq sezgir.»"
+    },
+    {
+      "q": "Immunofluoressensiyada preparat qaysi mikroskopda ko'riladi?",
+      "c": "floresent mikroskopda",
+      "w": [
+        "elektron mikroskopda",
+        "oddiy mikroskopda",
+        "immunoelektron mikroskopda"
+      ],
+      "x": "«Zararlangan hujayralardagi virus antigeni floresent belgilangan antitelolar bilan bo'yaladi va floresent mikroskopda ko'riladi.»"
+    },
+    {
+      "q": "Quturish tashxisi uchun qaysi namuna olinadi?",
+      "c": "miya to'qimasi",
+      "w": [
+        "najas namunasi",
+        "zardob namunasi",
+        "burun-halqum surtmasi"
+      ],
+      "x": "«gepatit B uchun zardob, rotavirus uchun najas, quturish uchun miya to'qimasi.»"
+    },
+    {
+      "q": "Gemagglyutinatsiya viruslarning qaysi xossasiga asoslanadi?",
+      "c": "eritrotsitlarni bog'lash xossasiga",
+      "w": [
+        "antitelo bilan qoplanish xossasiga",
+        "fermentni bo'yash xossasiga",
+        "kolloid oltinga bog'lanish xossasiga"
+      ],
+      "x": "«Gemagglyutinatsiya va gemadsorbsiya viruslarning eritrotsitlarni bog'lash xossasiga asoslanadi»"
+    },
+    {
+      "q": "Lateks agglyutinatsiya reaksiyasida antitelo bilan qaysi zarrachalar qoplanadi?",
+      "c": "lateks zarrachalari",
+      "w": [
+        "kolloid oltin zarrachalari",
+        "eritrotsit zarrachalari",
+        "virus zarrachalari"
+      ],
+      "x": "«Lateks agglyutinatsiya reaksiyasida antitelo bilan qoplangan lateks zarrachalari antigen bilan to'planib, ko'rinadigan agglyutinat hosil qiladi.»"
+    }
+  ],
+  "113": [
+    {
+      "q": "Rinoviruslarning nechta serotipi bor?",
+      "c": "160 dan ortiq",
+      "w": [
+        "30 dan ortiq",
+        "10 dan ortiq",
+        "8 dan ortiq"
+      ],
+      "x": "«rinoviruslar, 160 dan ortiq serotipi bor.»"
+    },
+    {
+      "q": "Rinoviruslar genomi qanday tuzilgan?",
+      "c": "musbat qutbli bir zanjirli RNK",
+      "w": [
+        "manfiy qutbli bir zanjirli RNK",
+        "musbat qutbli ikki zanjirli RNK",
+        "musbat qutbli bir zanjirli DNK"
+      ],
+      "x": "«musbat qutbli bir zanjirli RNK saqlaydi (taxminan 7200 nukleotid).»"
+    },
+    {
+      "q": "Bemorning yuqumliligi necha kun davom etadi?",
+      "c": "3–5 kun",
+      "w": [
+        "7–10 kun",
+        "2–4 kun",
+        "6–8 kun"
+      ],
+      "x": "«Bemor kasallik boshlangan zahotiyoq virus ajratadi va yuqumliligi 3–5 kun davom etadi.»"
+    },
+    {
+      "q": "Rinovirus belgilari qaysi vositachilar ta'sirida paydo bo'ladi?",
+      "c": "bradikinin va sitokinlar",
+      "w": [
+        "interferon va IgA",
+        "VP1 va VP4 oqsillari",
+        "ICAM-1 va LDL"
+      ],
+      "x": "«Belgilar virusning o'zidan ko'ra, yallig'lanish vositachilari, ya'ni bradikinin va sitokinlar, ta'sirida paydo bo'ladi.»"
+    },
+    {
+      "q": "Rinovirus tashxisining asosiy usuli qaysi?",
+      "c": "RT-PZR",
+      "w": [
+        "immunofluoressensiya",
+        "virus kulturasida ajratish",
+        "immunoxromatografiya"
+      ],
+      "x": "«Asosiy tashxis usuli teskari transkripsiya polimeraza zanjir reaksiyasi, ya'ni RT-PZR.»"
+    },
+    {
+      "q": "Rinovirus infeksiyasida antibiotiklar qachon kerak bo'ladi?",
+      "c": "bakterial asorat bo'lsa",
+      "w": [
+        "har doim",
+        "astma kasallarida",
+        "kasallik boshlangan zahotiyoq"
+      ],
+      "x": "«Antibiotiklar viruslarga ta'sir qilmaydi va bakterial asorat bo'lmasa kerak emas.»"
+    },
+    {
+      "q": "Rinovirusga qarshi vaksina nima sababli yo'q?",
+      "c": "serotiplar ko'p",
+      "w": [
+        "virus qobiqli",
+        "virus sekin ko'payadi",
+        "kasallik og'ir kechadi"
+      ],
+      "x": "«Vaksina yo'q, chunki serotiplar ko'p.»"
+    },
+    {
+      "q": "Rinovirus infeksiyasida qo'lni nima bilan yuvish afzal?",
+      "c": "suv va sovun",
+      "w": [
+        "spirtli antiseptik",
+        "efir va detergent",
+        "burun tomchilari"
+      ],
+      "x": "«shu sababli qo'lni suv va sovun bilan yuvish afzal.»"
+    },
+    {
+      "q": "Rinoviruslar bolalarda qaysi kasallik xurujlarining asosiy sababi?",
+      "c": "astma xurujlari",
+      "w": [
+        "o'rta quloq yallig'lanishi",
+        "sinusit kuchayishi",
+        "zotiljam rivojlanishi"
+      ],
+      "x": "«Rinoviruslar astma xurujlarining asosiy sababi, ayniqsa bolalarda.»"
+    },
+    {
+      "q": "Qaysi kasallikda isitma yo'q, qichish va aksirish uzoq davom etadi?",
+      "c": "allergik rinit",
+      "w": [
+        "gripp",
+        "bakterial sinusit",
+        "adenovirus infeksiyasi"
+      ],
+      "x": "«Allergik rinitda isitma yo'q, qichish va aksirish uzoq davom etadi.»"
+    }
+  ],
+  "114": [
+    {
+      "q": "Varicella-zoster virusi qanday nuklein kislota saqlaydi?",
+      "c": "ikki zanjirli DNK",
+      "w": [
+        "bir zanjirli DNK",
+        "ikosaedral kapsid",
+        "bir zanjirli qobiqli DNK"
+      ],
+      "x": "«ikosaedral kapsid va ikki zanjirli DNK (taxminan 125 ming juft nukleotid) saqlaydi.»"
+    },
+    {
+      "q": "Suvchechak virusi qayerda latent bo'lib qoladi?",
+      "c": "orqa miya tugunlarida",
+      "w": [
+        "limfa tugunlarida",
+        "jigar va taloqda",
+        "teri epiteliysida"
+      ],
+      "x": "«Virus teri sezgir nerv uchlari orqali orqa miya tugunlariga o'tib, latent bo'lib qoladi.»"
+    },
+    {
+      "q": "Suvchechakda inkubatsiya davri qancha?",
+      "c": "10–21 kun",
+      "w": [
+        "5–7 kun",
+        "7–10 kun",
+        "3–5 kun"
+      ],
+      "x": "«Inkubatsiya 10–21 kun.»"
+    },
+    {
+      "q": "Suvchechakka qarshi vaksina necha oylikdan beriladi?",
+      "c": "12 oylikdan",
+      "w": [
+        "10 oylikdan",
+        "21 oylikdan",
+        "28 oylikdan"
+      ],
+      "x": "«Suvchechakka qarshi tirik susaytirilgan vaksina (Oka shtammi) 12 oylikdan beriladi, odatda ikki doza.»"
+    },
+    {
+      "q": "Sog'lom bolalarda suvchechakda isitma tushiruvchi sifatida qaysi dori berilmaydi?",
+      "c": "aspirin",
+      "w": [
+        "asiklovir",
+        "valasiklovir",
+        "antibiotiklar"
+      ],
+      "x": "«Sog'lom bolalarda davolash simptomatik: qichishga qarshi, isitma tushiruvchi (aspirin emas), tirnoqlarni kesish, gigiena.»"
+    },
+    {
+      "q": "Laborator tashxisda eng sezgir usul qaysi?",
+      "c": "polimeraza zanjir reaksiyasi",
+      "w": [
+        "immunofluoressensiya",
+        "Tsank usuli",
+        "virus kulturasida ajratish"
+      ],
+      "x": "«Eng sezgir usul pufakcha suyuqligi yoki qo'tir qirindisida polimeraza zanjir reaksiyasi (VZV DNK).»"
+    },
+    {
+      "q": "Homiladorlikning birinchi yarmida suvchechak qaysi sindromni chaqirishi mumkin?",
+      "c": "tug'ma varitsella sindromi",
+      "w": [
+        "Reye sindromi",
+        "zoster nevralgiyasi",
+        "suvchechak pnevmoniyasi"
+      ],
+      "x": "«Homiladorlikning birinchi yarmida suvchechak tug'ma varitsella sindromini, ya'ni teri chandiqlari, ko'z va miya nuqsonlari, oyoq-qo'l rivojlanmasligi, keltirib chiqarishi mumkin»"
+    },
+    {
+      "q": "Xavf ostidagilar kontaktdan keyin necha kun ichida immunoglobulin oladi?",
+      "c": "10 kun ichida",
+      "w": [
+        "3–5 kun ichida",
+        "21 kun ichida",
+        "28 kun ichida"
+      ],
+      "x": "«bemor bilan kontaktdan keyin 10 kun ichida varitsella-zoster immunoglobulinini oladi.»"
+    },
+    {
+      "q": "Maymun chechagi suvchechakdan qaysi belgisi bilan farq qiladi?",
+      "c": "elementlar bir xil bosqichda",
+      "w": [
+        "elementlar polimorf bosqichda",
+        "bosh terisida ham toshma",
+        "qichish juda xarakterli"
+      ],
+      "x": "«Maymun chechagi bilan farq: u elementlar bir xil bosqichda, kaft va oyoq tagida, limfa tugunlari kattalashgan.»"
+    },
+    {
+      "q": "Og'ir shakllarda asiklovir qanday yo'l bilan beriladi?",
+      "c": "vena ichiga",
+      "w": [
+        "og'iz orqali",
+        "teri orqali",
+        "nerv orqali"
+      ],
+      "x": "«Og'ir shakllarda vena ichiga asiklovir beriladi.»"
+    }
+  ],
+  "115": [
+    {
+      "q": "Qaysi klad Markaziy Afrikada tarqalgan va og'irroq kechadi?",
+      "c": "I klad",
+      "w": [
+        "II klad",
+        "G'arbiy Afrika kladi",
+        "kenja kladlar"
+      ],
+      "x": "«Ikki asosiy klad bor: I klad (Markaziy Afrika, og'irroq) va II klad (G'arbiy Afrika, yengilroq), ikkalasida kenja kladlar.»"
+    },
+    {
+      "q": "Maymun chechagi virusining tabiiy rezervuari nima?",
+      "c": "Afrika kemiruvchilari",
+      "w": [
+        "laboratoriya maymunlari",
+        "ifloslangan choyshablar",
+        "kasal odamlar"
+      ],
+      "x": "«Tabiiy rezervuar Afrika kemiruvchilari (arqon sincaplari, qopli kalamushlar).»"
+    },
+    {
+      "q": "Maymun chechagida inkubatsiya davri qancha?",
+      "c": "3–21 kun",
+      "w": [
+        "1–3 kun",
+        "2–4 kun",
+        "2–8 kun"
+      ],
+      "x": "«Inkubatsiya 3–21 kun (odatda 6–13 kun).»"
+    },
+    {
+      "q": "Maymun chechagining muhim farqlovchi belgisi nima?",
+      "c": "limfa tugunlarining kattalashishi",
+      "w": [
+        "isitma va bosh og'rig'i",
+        "mushak og'rig'i va holsizlik",
+        "pufakchali toshma paydo bo'lishi"
+      ],
+      "x": "«limfa tugunlarining kattalashishi (muhim farqlovchi belgi).»"
+    },
+    {
+      "q": "Laboratoriya tekshiruvi uchun eng yaxshi namuna qaysi?",
+      "c": "toshma elementi",
+      "w": [
+        "halqum surtmasi",
+        "rektal surtma",
+        "siydik namunasi"
+      ],
+      "x": "«Eng yaxshi namuna toshma elementi: pufakcha, yiringli pufakcha yoki qo'tir.»"
+    },
+    {
+      "q": "2022-yilgi global tarqalish qaysi klad bilan bog'liq?",
+      "c": "II b kladi",
+      "w": [
+        "I kladi",
+        "II kladi",
+        "Markaziy Afrika kladi"
+      ],
+      "x": "«2022-yilgi global tarqalish II b kladi bilan bog'liq.»"
+    },
+    {
+      "q": "Maymun chechagi tashxisining asosiy usuli qaysi?",
+      "c": "real vaqtli polimeraza zanjir reaksiyasi",
+      "w": [
+        "antigen testlari va serologiya",
+        "elektron mikroskopiya va sekvenirlash",
+        "hujayra kulturasida ajratish"
+      ],
+      "x": "«Asosiy usul real vaqtli polimeraza zanjir reaksiyasi.»"
+    },
+    {
+      "q": "Qaysi vaksina maymun chechagidan ma'lum darajada himoya qiladi?",
+      "c": "chechakka qarshi vaksina",
+      "w": [
+        "suvchechakka qarshi vaksina",
+        "qizamiqqa qarshi vaksina",
+        "gerpesga qarshi vaksina"
+      ],
+      "x": "«Chechakka qarshi vaksinalar (vaksinia asosida, tirik susaytirilgan ikkinchi va uchinchi avlod) maymun chechagidan ma'lum darajada himoya qiladi.»"
+    },
+    {
+      "q": "Gumon qilingan holatda kontaktlar necha kun kuzatiladi?",
+      "c": "21 kun",
+      "w": [
+        "13 kun",
+        "8 kun",
+        "4 kun"
+      ],
+      "x": "«Gumon qilingan holat ajratiladi va laboratoriyaga yuboriladi, kontaktlar 21 kun kuzatiladi.»"
+    },
+    {
+      "q": "Maymun chechagi virusi qaysi xavf guruhiga kiradi?",
+      "c": "ikkinchi xavf guruhiga",
+      "w": [
+        "birinchi xavf guruhiga",
+        "uchinchi xavf guruhiga",
+        "yuqori xavf guruhiga"
+      ],
+      "x": "«Maymun chechagi virusi ikkinchi xavf guruhida, klinik namunalar bilan ishlash ikkinchi darajada, biologik xavfsizlik shkafida, himoya vositalari bilan.»"
+    },
+    {
+      "q": "Virus 1958-yilda qayerda topilgan?",
+      "c": "laboratoriya maymunlarida",
+      "w": [
+        "Afrika kemiruvchilarida",
+        "arqon sincaplarida",
+        "qopli kalamushlarda"
+      ],
+      "x": "«Virus 1958-yilda laboratoriya maymunlarida topilgan»"
+    }
+  ]
+}

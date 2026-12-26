@@ -1,0 +1,532 @@
+{
+ "046": [
+  {
+   "q": "Deyn zarrachasining diametri qancha?",
+   "c": "taxminan 42–47 nm",
+   "w": [
+    "taxminan 22 nm",
+    "taxminan 27–35 nm",
+    "taxminan 50–100 nm"
+   ],
+   "x": "«To'liq HBV virioni (Deyn zarrachasi) diametri taxminan 42–47 nm, qobiqli, sharsimon.»"
+  },
+  {
+   "q": "Gepatit B virusining yuza oqsillari qaysi gendan kodlanadi?",
+   "c": "S gen",
+   "w": [
+    "C gen",
+    "P gen",
+    "X gen"
+   ],
+   "x": "«ular bitta ochiq o'qish ramkasidan (S gen) kodlanadi»"
+  },
+  {
+   "q": "Gepatit B virusi hujayraga qanday kiradi?",
+   "c": "NTCP retseptori orqali",
+   "w": [
+    "HBsAg retseptori orqali",
+    "cccDNK retseptori orqali",
+    "HBx retseptori orqali"
+   ],
+   "x": "«Virus hujayraga NTCP retseptori orqali kiradi, nukleokapsid yadroga o'tadi»"
+  },
+  {
+   "q": "cccDNK qanday vazifani bajaradi?",
+   "c": "Transkripsiya matritsasi",
+   "w": [
+    "Replikatsiya matritsasi",
+    "Teskari transkripsiya nishoni",
+    "Neytrallovchi antitelo nishoni"
+   ],
+   "x": "«cccDNK transkripsiya matritsasi, u yadroda saqlanadi va davolashga chidamli rezervuar.»"
+  },
+  {
+   "q": "Gepatit B virusi polimerazasi nima uchun mutatsiyaga moyil?",
+   "c": "Korreksiyaga ega emas",
+   "w": [
+    "Genomi juda katta",
+    "Qobiq lipidi ko'p",
+    "Genomi ikki zanjirli"
+   ],
+   "x": "«Polimeraza korreksiyaga ega emas, shuning uchun HBV mutatsiyaga moyil (DNK virusi uchun yuqori tezlik).»"
+  },
+  {
+   "q": "HBeAg qaysi holatning markeri hisoblanadi?",
+   "c": "Faol ko'payish va yuqumlilik",
+   "w": [
+    "Emlanganlik va immunitet",
+    "O'tgan infeksiya belgisi",
+    "Jigar saratoni belgisi"
+   ],
+   "x": "«U virus faol ko'payishi va yuqumlilikning markeri, shuningdek immun tolerantlikda ishtirok etadi.»"
+  },
+  {
+   "q": "Qonda bo'sh zarrachalar Deyn zarrachalaridan necha marta ko'p?",
+   "c": "1000–10000 marta",
+   "w": [
+    "100–1000 marta",
+    "50–100 marta",
+    "10–1000 marta"
+   ],
+   "x": "«Qonda Deyn zarrachalaridan 1000–10000 marta ko'proq noyuqumli zarrachalar»"
+  },
+  {
+   "q": "Gepatit B virusi genotiplari qaysi harflar oralig'ida ajratiladi?",
+   "c": "A dan J gacha",
+   "w": [
+    "A dan E gacha",
+    "A dan H gacha",
+    "B dan C gacha"
+   ],
+   "x": "«HBV genotiplari A dan J gacha ajratiladi (genom ketma-ketligi bo'yicha 8 foizdan ortiq farq).»"
+  },
+  {
+   "q": "Faqat anti-HBs musbat bo'lsa, nima ko'rsatadi?",
+   "c": "Emlanganlikni ko'rsatadi",
+   "w": [
+    "Surunkali infeksiyani ko'rsatadi",
+    "O'tkir infeksiyani ko'rsatadi",
+    "Faol ko'payishni ko'rsatadi"
+   ],
+   "x": "«Faqat anti-HBs musbat emlanganlikni ko'rsatadi.»"
+  },
+  {
+   "q": "Jarohat holatida gepatit B profilaktikasi nimadan iborat?",
+   "c": "Vaksina va immunoglobulin",
+   "w": [
+    "Interferon va lamivudin",
+    "Entekavir va tenofovir",
+    "Bulevirtid va interferon"
+   ],
+   "x": "«Jarohat holatida gepatit B profilaktikasi (vaksina va immunoglobulin) beriladi.»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Odam T-limfotrop virusi genomi qanday tuzilgan?",
+   "c": "Ikki nusxa bir zanjirli musbat RNK",
+   "w": [
+    "Bir nusxa bir zanjirli musbat RNK",
+    "Ikki nusxa ikki zanjirli musbat RNK",
+    "Uch nusxa bir zanjirli musbat RNK"
+   ],
+   "x": "«Genom ikki nusxa bir zanjirli musbat RNK, taxminan 9 ming nukleotid.»"
+  },
+  {
+   "q": "Tax oqsili hujayraga qanday ta'sir qiladi?",
+   "c": "Hujayra o'sishini faollashtiradi",
+   "w": [
+    "Hujayra o'sishini bostiradi",
+    "Apoptozni faollashtiradi",
+    "Virus transkripsiyasini bostiradi"
+   ],
+   "x": "«Tax oqsili virus transkripsiyasini va hujayra o'sishini faollashtiradi, bu onkogen ta'sir bilan bog'liq.»"
+  },
+  {
+   "q": "Odamda qaysi HTLV turlari ma'lum?",
+   "c": "HTLV-1, HTLV-2, HTLV-3, HTLV-4",
+   "w": [
+    "HTLV-1 va HTLV-2",
+    "HTLV-1, HTLV-2 va HTLV-3",
+    "HTLV-2, HTLV-3 va HTLV-4"
+   ],
+   "x": "«Odamda to'rt tur ma'lum: HTLV-1, HTLV-2, HTLV-3 va HTLV-4.»"
+  },
+  {
+   "q": "HTLV-1 bilan zararlanganlarning necha foizida kasallik rivojlanadi?",
+   "c": "2–5 foizida",
+   "w": [
+    "10–15 foizida",
+    "20–30 foizida",
+    "50–100 foizida"
+   ],
+   "x": "«Zararlanganlarning faqat 2–5 foizida kasallik rivojlanadi.»"
+  },
+  {
+   "q": "Endemik hududlarda onadan bolaga yuqishni kamaytirish uchun nima qilinadi?",
+   "c": "Uzoq emizishni cheklash",
+   "w": [
+    "Donorlikni cheklash",
+    "Jinsiy aloqani cheklash",
+    "Injeksiyani cheklash"
+   ],
+   "x": "«Endemik hududlarda onaning uzoq emizishini cheklash bolaga yuqishni kamaytiradi.»"
+  },
+  {
+   "q": "Tropik spastik paraparezda qaysi tuzilma yallig'lanadi?",
+   "c": "Orqa miya",
+   "w": [
+    "Limfa tugunlari",
+    "Taloq va teri",
+    "Qon limfotsitlari"
+   ],
+   "x": "«Orqa miya yallig'lanishi va demielinizatsiya, ayniqsa ko'krak sohada.»"
+  },
+  {
+   "q": "Musbat skrining natijasi qaysi usul bilan tasdiqlanadi?",
+   "c": "Immunoblot usuli",
+   "w": [
+    "Sekvenirlash usuli",
+    "Xemilyuminessent test",
+    "Immunoferment tahlili"
+   ],
+   "x": "«Musbat natija immunoblot yoki polimeraza zanjir reaksiyasi bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Asimptomatik tashuvchilarga nima tavsiya etiladi?",
+   "c": "Kuzatuv va maslahat",
+   "w": [
+    "Kimyoterapiya va zidovudin",
+    "Kortikosteroidlar va interferon",
+    "Ildiz hujayra transplantatsiyasi"
+   ],
+   "x": "«Asimptomatik tashuvchilarga davolash tavsiya etilmaydi, faqat kuzatuv va maslahat.»"
+  },
+  {
+   "q": "Donorlikda musbat chiqqan qon bo'lagi bilan nima qilinadi?",
+   "c": "Qon bo'lagi yo'q qilinadi",
+   "w": [
+    "Qon bo'lagi qayta tekshiriladi",
+    "Qon bo'lagi bemorga beriladi",
+    "Qon bo'lagi tozalanadi"
+   ],
+   "x": "«Musbat qon bo'lagi yo'q qilinadi, donor tasdiqlash va maslahat uchun yo'naltiriladi.»"
+  },
+  {
+   "q": "Leykozni davolashda qaysi dori kombinatsiyasi qo'llaniladi?",
+   "c": "Zidovudin va interferon",
+   "w": [
+    "Kortikosteroidlar va interferon",
+    "Zidovudin va kortikosteroidlar",
+    "Simptomatik vositalar va interferon"
+   ],
+   "x": "«Davolash kimyoterapiya, zidovudin va interferon kombinatsiyasi, ba'zan ildiz hujayra transplantatsiyasidan iborat.»"
+  }
+ ],
+ "048": [
+  {
+   "q": "HEPA filtr 0,3 mikrometrli zarrachalarni kamida necha foiz ushlaydi?",
+   "c": "kamida 99,97 foiz",
+   "w": [
+    "kamida 70 foiz",
+    "kamida 30 foiz",
+    "kamida 99,7 foiz"
+   ],
+   "x": "«HEPA, ya'ni yuqori samarali zarrachalarni ushlab qoluvchi filtr, 0,3 mikrometr o'lchamli zarrachalarni kamida 99,97 foiz ushlaydi.»"
+  },
+  {
+   "q": "Toza havo shkafi nimani himoya qiladi?",
+   "c": "Faqat mahsulotni",
+   "w": [
+    "Faqat xodimni",
+    "Xodim va atrof-muhitni",
+    "Xodim va mahsulotni"
+   ],
+   "x": "«Bu shkaf faqat mahsulotni, masalan hujayra kulturasi, reagent yoki steril eritma, ifloslanishdan himoya qiladi.»"
+  },
+  {
+   "q": "Ikkinchi sinf A2 turi havoning qancha qismini qayta aylantiradi?",
+   "c": "Taxminan 70 foizini",
+   "w": [
+    "Taxminan 30 foizini",
+    "Taxminan 50 foizini",
+    "Taxminan 0,3 foizini"
+   ],
+   "x": "«Ikkinchi sinf A2 turi havoning taxminan 70 foizini qayta aylantiradi va 30 foizini chiqaradi»"
+  },
+  {
+   "q": "Uchinchi sinf biologik xavfsizlik shkafi nimalar uchun mo'ljallangan?",
+   "c": "Gemorragik isitmalar",
+   "w": [
+    "Reagent aralashtirish",
+    "Muhit tayyorlash",
+    "Hujayra kulturasi"
+   ],
+   "x": "«Uchinchi sinf eng xavfli viruslar, masalan gemorragik isitmalar uchun mo'ljallangan.»"
+  },
+  {
+   "q": "Shkaf sertifikatlash qanchalik tez-tez takrorlanadi?",
+   "c": "Yiliga kamida bir marta",
+   "w": [
+    "Oyiga kamida bir marta",
+    "Haftada kamida bir marta",
+    "Har kuni bir marta"
+   ],
+   "x": "«Yiliga kamida bir marta, shuningdek ko'chirilgandan yoki filtr almashtirilgandan keyin takrorlanadi.»"
+  },
+  {
+   "q": "Ultrabinafsha nuri dezinfeksiyada qanday rol o'ynaydi?",
+   "c": "Yordamchi vosita",
+   "w": [
+    "Asosiy dezinfeksiya",
+    "Filtr almashtirish",
+    "Sertifikatlash vositasi"
+   ],
+   "x": "«Ultrabinafsha nuri yordamchi vosita, uni asosiy dezinfeksiya sifatida qo'llab bo'lmaydi, chunki soya va chang ta'sirini pasaytiradi.»"
+  },
+  {
+   "q": "Shkafdagi ochiq alanga nimaga zarar yetkazadi?",
+   "c": "Havo oqimi va filtr",
+   "w": [
+    "Old oyna va korpus",
+    "Ishchi stol va yoritish",
+    "Ventilyator va signalizatsiya"
+   ],
+   "x": "«Shkafda ochiq alanga havo oqimini buzadi va filtrga zarar yetkazadi.»"
+  },
+  {
+   "q": "Ish vaqtida shkafning qaysi qismlari to'sib qo'yilmasligi kerak?",
+   "c": "Old tirqish va orqa panjara",
+   "w": [
+    "Old oyna va korpus",
+    "Ishchi stol va yoritish",
+    "Kirish va chiqish filtrlari"
+   ],
+   "x": "«Old tirqish va orqa panjara to'sib qo'yilmaydi.»"
+  },
+  {
+   "q": "Filtr almashtirilganda eski filtr bilan nima qilinadi?",
+   "c": "Zararsizlantirib yo'q qilinadi",
+   "w": [
+    "Qayta sertifikatlanadi",
+    "Boshqa shkafga o'rnatiladi",
+    "Xonaga chiqarib yuboriladi"
+   ],
+   "x": "«Filtr almashtirishda xodim himoya vositalarida ishlaydi va eski filtrni zararsizlantirib yo'q qiladi.»"
+  },
+  {
+   "q": "Polimeraza zanjir reaksiyasi laboratoriyasida xavfsizlik shkaflari qaysi zonada ishlatiladi?",
+   "c": "Namuna ochish zonasida",
+   "w": [
+    "Reagent tayyorlash zonasida",
+    "Filtr almashtirish zonasida",
+    "Dezinfeksiya zonasida"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi laboratoriyasida toza shkaflar reagent tayyorlash zonasida, xavfsizlik shkaflari esa namuna ochish zonasida ishlatiladi.»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Virus kapsidi qanday birliklardan tashkil topadi?",
+   "c": "Kapsomerlar deb ataladigan birliklar",
+   "w": [
+    "Pentamerlar deb ataladigan birliklar",
+    "Prokapsid deb ataladigan birliklar",
+    "Geksamerlar deb ataladigan birliklar"
+   ],
+   "x": "«U kapsomerlar deb ataladigan oqsil birliklaridan tashkil topadi.»"
+  },
+  {
+   "q": "Ikosaedral kapsid nechta uchburchak yoqdan iborat?",
+   "c": "20 uchburchak yoqdan",
+   "w": [
+    "12 uchburchak yoqdan",
+    "30 uchburchak yoqdan",
+    "6 uchburchak yoqdan"
+   ],
+   "x": "«Ikosaedral kapsid sharsimon, 20 uchburchak yoqdan va 12 uchdan iborat.»"
+  },
+  {
+   "q": "Spiral simmetriya ko'pchilik qaysi viruslarda uchraydi?",
+   "c": "Qobiqli RNK viruslarida",
+   "w": [
+    "Qobiqsiz RNK viruslarida",
+    "Qobiqli ikosaedral viruslarda",
+    "Murakkab simmetriyali viruslarda"
+   ],
+   "x": "«Spiral simmetriya ko'pchilik qobiqli RNK viruslarida bo'lib, nukleokapsid qobiq ichida joylashadi.»"
+  },
+  {
+   "q": "Poliovirus kapsid oqsili VP1 qaysi retseptorga bog'lanadi?",
+   "c": "CD155 retseptori",
+   "w": [
+    "Koksaki-adenovirus retseptori",
+    "Kapsid yuza retseptori",
+    "Antitelo retseptori"
+   ],
+   "x": "«Poliovirus kapsid oqsili VP1 CD155 ga, adenovirus tolasi koksaki-adenovirus retseptoriga bog'lanadi.»"
+  },
+  {
+   "q": "Kapsid yig'ilishida oqsil subbirliklari avval qaysi oraliq tuzilmalarga birlashadi?",
+   "c": "Pentamerlar va geksamerlar",
+   "w": [
+    "Skafoldlar va chaperonlar",
+    "Kapsomerlar va nukleokapsidlar",
+    "Prokapsidlar va virionlar"
+   ],
+   "x": "«Oqsil subbirliklari avval kichik oraliq tuzilmalarga, ya'ni pentamerlar va geksamerlarga, so'ng prokapsidga birlashadi.»"
+  },
+  {
+   "q": "OIV kapsid ingibitori lenakapavir kapsidga qanday ta'sir qiladi?",
+   "c": "Kapsid funksiyasini buzadi",
+   "w": [
+    "Kapsidni barqarorlashtiradi",
+    "Polimeraza reaksiyasini buzadi",
+    "Hujayra retseptorini buzadi"
+   ],
+   "x": "«OIV kapsid ingibitori lenakapavir kapsid funksiyasini buzadi.»"
+  },
+  {
+   "q": "Virus o'xshash zarrachalar vaksinalari qaysi kasalliklarga qarshi tayyorlanadi?",
+   "c": "Papilloma, gepatit B va E",
+   "w": [
+    "Gerpes va poksda",
+    "OIV va gerpes",
+    "Adenovirus va papilloma"
+   ],
+   "x": "«Virus o'xshash zarrachalar vaksinalari kapsid oqsilining o'z-o'zidan yig'ilishidan hosil qilinadi: papilloma, gepatit B va E vaksinalari.»"
+  },
+  {
+   "q": "OIV infeksiyasini aniqlashda qaysi kapsid antigeni ishlatiladi?",
+   "c": "p24 antigeni",
+   "w": [
+    "Yadro antigeni",
+    "VP1 antigeni",
+    "VP4 antigeni"
+   ],
+   "x": "«Kapsid oqsillari tashxis testlarida antigen sifatida ishlatiladi: OIV p24 antigeni, gepatit B yadro antigeni, adenovirus geksoni.»"
+  },
+  {
+   "q": "Qaysi usul virionni muzlatilgan holda bevosita ko'rsatadi?",
+   "c": "Krio-elektron mikroskopiya",
+   "w": [
+    "Rentgen kristallografiya",
+    "Yadro magnit-rezonans",
+    "Immunoferment tahlili"
+   ],
+   "x": "«Krio-elektron mikroskopiya virionni muzlatilgan holda bevosita ko'rsatadi va yuqori aniqlikdagi tuzilmani beradi.»"
+  },
+  {
+   "q": "Kapsid hajmi nima bilan chegaralangan?",
+   "c": "Genom hajmi",
+   "w": [
+    "Simmetriya turi",
+    "Hujayra retseptori",
+    "Oqsil subbirliklari"
+   ],
+   "x": "«Kapsid hajmi genom hajmi bilan chegaralangan.»"
+  },
+  {
+   "q": "Gepatit B virusida kapsid ichida qaysi jarayon boradi?",
+   "c": "Teskari transkripsiya",
+   "w": [
+    "Proteolitik qirqilish",
+    "Oqsil translyatsiyasi",
+    "Kapsid yig'ilishi"
+   ],
+   "x": "«Gepatit B virusida pregenom RNK kapsidga o'raladi va teskari transkripsiya kapsid ichida boradi.»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Gripp virusi genomi nechta segmentdan iborat?",
+   "c": "Sakkiz segment",
+   "w": [
+    "Ikki segment",
+    "Bir segment",
+    "O'n bir segment"
+   ],
+   "x": "«Genom manfiy qutbli bir zanjirli RNK, sakkiz segmentdan iborat va o'n bir oqsilgacha kodlaydi.»"
+  },
+  {
+   "q": "Odam gripp viruslari qaysi bog'lanishli sialik kislotani ko'proq taniydi?",
+   "c": "Alfa-2,6 bog'lanishli",
+   "w": [
+    "Alfa-2,3 bog'lanishli",
+    "Neyraminidaza bog'lanishli",
+    "Gemagglyutinin bog'lanishli"
+   ],
+   "x": "«Odam gripp viruslari ko'proq alfa-2,6 bog'lanishli sialik kislotani taniydi, qush viruslari esa alfa-2,3 bog'lanishli.»"
+  },
+  {
+   "q": "Gemagglyutinin faollashishi uchun qaysi bo'laklarga ajralishi kerak?",
+   "c": "HA1 va HA2",
+   "w": [
+    "Matriks va nukleoprotein",
+    "PB1 va PB2 oqsillari",
+    "NS1 va PA oqsillari"
+   ],
+   "x": "«Gemagglyutinin faollashishi uchun hujayra proteazasi bilan HA1 va HA2 bo'laklarga ajralishi kerak.»"
+  },
+  {
+   "q": "Endosomada protonlar virion ichiga qaysi kanal orqali kiradi?",
+   "c": "M2 ion kanali",
+   "w": [
+    "M1 ion kanali",
+    "PB1 ion kanali",
+    "PA ion kanali"
+   ],
+   "x": "«Endosoma ichidagi kislotalilik M2 ion kanali orqali virion ichiga protonlar kirishiga imkon beradi.»"
+  },
+  {
+   "q": "Polimeraza hujayra mRNKsidan necha nukleotidli bo'lakni ajratib oladi?",
+   "c": "10–13 nukleotidli",
+   "w": [
+    "8–9 nukleotidli",
+    "20–30 nukleotidli",
+    "80–120 nukleotidli"
+   ],
+   "x": "«virus polimerazasi hujayra mRNKsidan 10–13 nukleotidli bo'lakni ajratib oladi»"
+  },
+  {
+   "q": "Baloksavir qaysi nishonga ta'sir qiladi?",
+   "c": "Polimeraza endonukleazasi",
+   "w": [
+    "M2 ion kanali",
+    "Neyraminidaza oqsili",
+    "Gemagglyutinin oqsili"
+   ],
+   "x": "«M2 kanali (amantadin), neyraminidaza (oseltamivir, zanamivir), polimeraza endonukleazasi (baloksavir) va polimeraza (favipiravir).»"
+  },
+  {
+   "q": "Neyraminidaza zarrachani hujayradan ajratish uchun nimani qirqadi?",
+   "c": "Sialik kislota bog'lanishlarini",
+   "w": [
+    "Matriks oqsili bog'lanishlarini",
+    "Hujayra qalpoqchasi bog'lanishlarini",
+    "HA1 va HA2 bo'laklarini"
+   ],
+   "x": "«Neyraminidaza zarracha va hujayra yuzasidagi sialik kislota bog'lanishlarini qirqib, virusni hujayradan ajratadi»"
+  },
+  {
+   "q": "NS1 oqsili hujayrada nimani bostiradi?",
+   "c": "Interferon javobini",
+   "w": [
+    "Oqsil translyatsiyasini",
+    "Endosoma kislotaliligini",
+    "Genom segmentlarini"
+   ],
+   "x": "«Strukturaviy bo'lmagan oqsil NS1 hujayra interferon javobini bostiradi.»"
+  },
+  {
+   "q": "Gripp virusi transkripsiya va replikatsiyani qayerda bajaradi?",
+   "c": "Hujayra yadrosida",
+   "w": [
+    "Endosoma ichida",
+    "Endoplazmatik to'rda",
+    "Hujayra membranasida"
+   ],
+   "x": "«Gripp virusi RNK viruslari ichida alohida: u transkripsiya va replikatsiyani hujayra yadrosida bajaradi.»"
+  },
+  {
+   "q": "Antigen shifti nimani anglatadi?",
+   "c": "Segmentlar almashinuvi",
+   "w": [
+    "Nuqtali mutatsiyalar",
+    "Polimeraza xatolari",
+    "Qobiq oqsillari o'zgarishi"
+   ],
+   "x": "«Antigen dreyfi, ya'ni nuqtali mutatsiyalar, va antigen shifti, ya'ni segmentlar almashinuvi, virusning ko'payishi bilan bevosita bog'liq.»"
+  },
+  {
+   "q": "Gemagglyutinatsiya reaksiyasi nimani o'lchaydi?",
+   "c": "Virus miqdorini",
+   "w": [
+    "Yuqumli birliklarni",
+    "RNK miqdorini",
+    "Chidamlilik mutatsiyalarini"
+   ],
+   "x": "«Gemagglyutinatsiya reaksiyasi virus miqdorini, blyashka usuli esa yuqumli birliklarni o'lchaydi.»"
+  }
+ ]
+}

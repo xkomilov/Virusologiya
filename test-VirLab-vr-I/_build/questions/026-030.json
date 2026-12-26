@@ -1,0 +1,562 @@
+{
+ "026": [
+  {
+   "q": "Aerozol cho'kishi uchun xona kamida qancha vaqt yopiq qoladi?",
+   "c": "kamida 30 daqiqa",
+   "w": [
+    "kamida 15 daqiqa",
+    "kamida 2 soat",
+    "kamida 72 soat"
+   ],
+   "x": "«Aerozolning cho'kishi uchun xona kamida 30 daqiqa yopiq qoladi»"
+  },
+  {
+   "q": "Biomaterial teriga tegsa, joy qancha vaqt yuviladi?",
+   "c": "taxminan 15 daqiqa",
+   "w": [
+    "taxminan 30 daqiqa",
+    "taxminan 2 soat",
+    "taxminan 6 hafta"
+   ],
+   "x": "«joy darhol sovun va oqar suv bilan yaxshilab yuviladi (taxminan 15 daqiqa)»"
+  },
+  {
+   "q": "OIV bo'yicha postekspozitsion profilaktika ideal holda necha soat ichida boshlanishi kerak?",
+   "c": "2 soat ichida",
+   "w": [
+    "72 soat ichida",
+    "6 hafta ichida",
+    "30 daqiqa ichida"
+   ],
+   "x": "«OIV bo'yicha postekspozitsion profilaktika imkon qadar tezroq, ideal holda 2 soat, lekin 72 soat ichida boshlanishi kerak»"
+  },
+  {
+   "q": "Sachragan o'tkir parchalar nima bilan yig'iladi?",
+   "c": "cho'tka va qisqich",
+   "w": [
+    "qo'l va yutuvchi material",
+    "yutuvchi qog'oz salfetka",
+    "xavfli chiqindi idishi"
+   ],
+   "x": "«O'tkir parchalar cho'tka va qisqich bilan yig'iladi, qo'l bilan emas»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkafi ichida to'kilish bo'lsa, shkaf qanday holatda qoladi?",
+   "c": "ishlashda qoladi",
+   "w": [
+    "darhol o'chiriladi",
+    "yopiq saqlanadi",
+    "avtoklavlanadi"
+   ],
+   "x": "«Shkaf ichida to'kilish bo'lsa, shkaf ishlashda qoladi (havo oqimi aerozolni ushlaydi)»"
+  },
+  {
+   "q": "Qobiqsiz viruslar uchun gipoxlorit konsentratsiyasi qancha bo'lishi kerak?",
+   "c": "0,1–0,5 foiz",
+   "w": [
+    "15–30 foiz",
+    "3–4 foiz",
+    "6 foiz"
+   ],
+   "x": "«qobiqsizlar uchun gipoxlorit (0,1–0,5 foiz), perasetik kislota»"
+  },
+  {
+   "q": "Igna yoki shisha bilan jarohatda jarohat joyi nima bilan yuviladi?",
+   "c": "oqar suv va sovun",
+   "w": [
+    "fiziologik eritma va spirt",
+    "gipoxlorit va perasetik kislota",
+    "dezinfektant va antiseptik"
+   ],
+   "x": "«jarohat joyi oqar suv va sovun bilan yuviladi, qon bosilmaydi va siqilmaydi, antiseptik qo'llanadi»"
+  },
+  {
+   "q": "Avariyadan keyin ta'sirga uchragan xodimdan boshlang'ich namunadan so'ng qachon namunalar olinadi?",
+   "c": "6 hafta, 3 va 6 oyda",
+   "w": [
+    "2 hafta, 3 va 6 oyda",
+    "6 hafta, 2 va 3 oyda",
+    "3 hafta, 6 va 3 oyda"
+   ],
+   "x": "«Namunalar boshlang'ich (hodisa vaqtida) va keyin muntazam (masalan, 6 hafta, 3 va 6 oyda) olinadi»"
+  },
+  {
+   "q": "Avariya haqidagi yozma hisobotga nimalar kiritiladi?",
+   "c": "vaqt, joy, sabab, ishtirokchilar",
+   "w": [
+    "xavf guruhi, rotor, filtr, jurnal",
+    "dezinfektant, stakan, ko'zoynak, qisqich",
+    "xalat, qo'lqop, niqob, respirator"
+   ],
+   "x": "«yozma hisobot tuziladi: vaqt, joy, sabab, ishtirokchilar, qilingan harakatlar»"
+  },
+  {
+   "q": "Markazdan qochirmada qaysi vositalar ishlatilsa, xavf kamayadi?",
+   "c": "germetik stakanlar",
+   "w": [
+    "ochiq stakanlar",
+    "qopqoqsiz rotorlar",
+    "yopiq qopqoq"
+   ],
+   "x": "«Markazdan qochirmada germetik stakanlar va yopiq rotorlar ishlatilsa, xavf kamayadi»"
+  },
+  {
+   "q": "Avariyada birinchi qadam nima?",
+   "c": "xodimning o'zi va boshqalarning xavfsizligi",
+   "w": [
+    "sachragan joyni dezinfeksiya qilish",
+    "voqeani hujjatlashtirish",
+    "xavfli chiqindini avtoklavlash"
+   ],
+   "x": "«Avariyada birinchi qadam xodimning o'zi va boshqalarning xavfsizligi: jabrlanuvchiga yordam, xavfli zonadan chiqish»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Havo-tomchi yo'lida tomchilar necha metrga yetadi?",
+   "c": "1–2 metrga",
+   "w": [
+    "5–6 metrga",
+    "12–18 metrga",
+    "4 metrga"
+   ],
+   "x": "«Tomchilar 1–2 metrga yetadi va tezda cho'kadi»"
+  },
+  {
+   "q": "Aerozol yo'lida zarrachalar o'lchami qanday bo'ladi?",
+   "c": "5 mikrondan kichik",
+   "w": [
+    "1–2 mikrondan kichik",
+    "12–18 mikrondan kichik",
+    "4 mikrondan kichik"
+   ],
+   "x": "«Juda mayda zarrachalar (aerozol, 5 mikrondan kichik) havoda uzoq turadi va masofaga tarqaladi»"
+  },
+  {
+   "q": "Qaysi virus juda yuqumli hisoblanadi?",
+   "c": "qizamiq virusi",
+   "w": [
+    "gepatit B virusi",
+    "OIV",
+    "poliovirus"
+   ],
+   "x": "«Qizamiq (R0 12–18), suvchechak va parotit juda yuqumli, gepatit B va OIV kam yuqumli»"
+  },
+  {
+   "q": "Yuqish mexanizmi qo'zg'atuvchining qaysi xususiyatiga mos keladi?",
+   "c": "xo'jayindagi joylashuviga",
+   "w": [
+    "tashqi muhitdagi chidamliligiga",
+    "ajralish miqdoriga",
+    "kirish darvozasiga"
+   ],
+   "x": "«Yuqish mexanizmi qo'zg'atuvchining xo'jayindagi joylashuviga mos: nafas yo'llarida bo'lsa, havo orqali»"
+  },
+  {
+   "q": "Qaysi viruslar tashqi muhitda chidamli va xlorlashga ko'proq bardoshli?",
+   "c": "qobiqsiz viruslar",
+   "w": [
+    "qobiqli viruslar",
+    "arboviruslar",
+    "nafas yo'llari viruslari"
+   ],
+   "x": "«Qobiqsiz viruslar tashqi muhitda chidamli, xlorlashga ko'proq bardoshli»"
+  },
+  {
+   "q": "Qon bilan yuqadigan viruslarga qaysi virus kiradi?",
+   "c": "gepatit D",
+   "w": [
+    "gepatit A",
+    "rotavirus",
+    "norovirus"
+   ],
+   "x": "«Qon bilan yuqadigan viruslar (OIV, gepatit B, C, D, HTLV, sitomegalovirus)»"
+  },
+  {
+   "q": "Homiladorlikda platsenta orqali qaysi virus yuqadi?",
+   "c": "Zika virusi",
+   "w": [
+    "rotavirus",
+    "norovirus",
+    "poliovirus"
+   ],
+   "x": "«Onadan bolaga homiladorlikda (platsenta orqali: qizilcha, sitomegalovirus, Zika, parvovirus B19, OIV)»"
+  },
+  {
+   "q": "Arboviruslar qaysi tashuvchilar chaqishi bilan yuqadi?",
+   "c": "chivin va kana",
+   "w": [
+    "it va ko'rshapalak",
+    "igna va asboblar",
+    "najas va siydik"
+   ],
+   "x": "«chivin, kana va boshqa artropodlar chaqishi bilan yuqadi»"
+  },
+  {
+   "q": "Quturish virusi qaysi hayvonlardan odamga o'tadi?",
+   "c": "it, ko'rshapalak",
+   "w": [
+    "chivin, kana",
+    "parranda, maymun",
+    "maymun, chivin"
+   ],
+   "x": "«Zoonoz viruslar hayvondan odamga o'tadi: quturish (it, ko'rshapalak), Ebola, Lassa»"
+  },
+  {
+   "q": "Tibbiy muolajalar bilan yuqish qanday yo'l deyiladi?",
+   "c": "iatrogen yo'l",
+   "w": [
+    "transmissiv yo'l",
+    "parenteral yo'l",
+    "vertikal yo'l"
+   ],
+   "x": "«Tibbiy muolajalar bilan yuqish (transplantatsiya, organ va to'qima, qon mahsulotlari, sterilizatsiya buzilishi) iatrogen yo'l deyiladi»"
+  },
+  {
+   "q": "Qizamiqda yuqumlilik toshmadan qancha oldin boshlanadi?",
+   "c": "4 kun oldin",
+   "w": [
+    "1 kun oldin",
+    "12 kun oldin",
+    "umr bo'yi"
+   ],
+   "x": "«grippda belgilar boshlanishidan 1 kun oldin, qizamiqda toshmadan 4 kun oldin, OIV da umr bo'yi»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Papilloma virusining E6 oqsili qaysi oqsilni parchalaydi?",
+   "c": "p53 oqsili",
+   "w": [
+    "Rb oqsili",
+    "myc oqsili",
+    "ras oqsili"
+   ],
+   "x": "«Papilloma virusi E6 (p53 ni parchalaydi) va E7 (Rb ni faolsizlantiradi), adenovirus E1A va E1B»"
+  },
+  {
+   "q": "Sekin transformatsiyalovchi retroviruslar onkogenni qaysi mexanizm bilan faollashtiradi?",
+   "c": "insersion mutagenez",
+   "w": [
+    "kontakt ingibitsiyasi",
+    "episomal saqlanish",
+    "in situ gibridizatsiya"
+   ],
+   "x": "«Sekin transformatsiyalovchi viruslar onkogen yaqiniga integratsiyalanib (insersion mutagenez) uni faollashtiradi»"
+  },
+  {
+   "q": "HTLV-1 T-hujayra leykemiyasini qaysi oqsil orqali chaqiradi?",
+   "c": "Tax oqsili",
+   "w": [
+    "E7 oqsili",
+    "LMP1 oqsili",
+    "EBNA2 oqsili"
+   ],
+   "x": "«HTLV-1 ni o'z transaktivator oqsili Tax orqali T-hujayra leykemiyasini chaqiradi»"
+  },
+  {
+   "q": "Gepatit B virusi qaysi oqsil bilan transformatsiya qilishi mumkin?",
+   "c": "HBx oqsili",
+   "w": [
+    "E6 oqsili",
+    "E1A oqsili",
+    "E1B oqsili"
+   ],
+   "x": "«Gepatit B virusi DNK sini hujayra genomiga qo'shib, HBx oqsili bilan transformatsiya qilishi mumkin»"
+  },
+  {
+   "q": "Afrikada endemik Burkitt limfomasi qaysi infeksiya bilan birga uchraydi?",
+   "c": "bezgak",
+   "w": [
+    "aflatoksin",
+    "gepatit B",
+    "alkogol"
+   ],
+   "x": "«EBV Burkitt limfomasi (Afrikada endemik, bezgak bilan birga), Hodgkin limfomasi, nazofaringeal karsinoma»"
+  },
+  {
+   "q": "KSHV (HHV-8) qaysi o'smani chaqiradi?",
+   "c": "Kaposhi sarkomasi",
+   "w": [
+    "Burkitt limfomasi",
+    "Hodgkin limfomasi",
+    "nazofaringeal karsinoma"
+   ],
+   "x": "«KSHV (HHV-8) Kaposhi sarkomasi, birlamchi efuziya limfomasi va Kastleman kasalligini chaqiradi»"
+  },
+  {
+   "q": "HTLV-1 tashuvchilarning qancha qismida yetuk T-hujayra leykemiyasi rivojlanadi?",
+   "c": "taxminan 2–5 foiz",
+   "w": [
+    "taxminan 16–18 foiz",
+    "taxminan 4–9 foiz",
+    "taxminan 9–16 foiz"
+   ],
+   "x": "«HTLV-1 yetuk T-hujayra leykemiyasi/limfomasini (taxminan 2–5 foiz tashuvchilarda) va tropik spastik paraparezni chaqiradi»"
+  },
+  {
+   "q": "Merkel hujayrali karsinoma qaysi odamlarda uchraydi?",
+   "c": "keksa va immuniteti susaygan",
+   "w": [
+    "o'smirlar va yoshlar",
+    "o'smirlar va xodimlar",
+    "gepatit tashuvchilari va xodimlar"
+   ],
+   "x": "«Kasallik keksa va immuniteti susaygan odamlarda uchraydi»"
+  },
+  {
+   "q": "Qaysi virus asosida talimogen laxerparepvek yaratilgan?",
+   "c": "gerpes simpleks virusi",
+   "w": [
+    "adenovirus va reovirus",
+    "papilloma virusi",
+    "Epshteyn-Barr virusi"
+   ],
+   "x": "«Gerpes simpleks virusi asosidagi talimogen laxerparepvek melanomada ishlatiladi»"
+  },
+  {
+   "q": "Virus bilan transformatsiyada hujayrada qaysi xususiyat yo'qoladi?",
+   "c": "kontakt ingibitsiyasi",
+   "w": [
+    "o'lmaslik",
+    "yuqori o'sish tezligi",
+    "koloniyalar hosil qilish"
+   ],
+   "x": "«Virus bilan transformatsiya hujayra xususiyatlarining o'zgarishi: kontakt ingibitsiyasi yo'qolishi, o'lmaslik, yuqori o'sish tezligi»"
+  },
+  {
+   "q": "Jigar saratoni skrining uchun qaysi usullar ishlatiladi?",
+   "c": "ultratovush va alfa-fetoprotein",
+   "w": [
+    "sitologiya va HPV testi",
+    "serologiya va genotiplash",
+    "PZR va genotiplash"
+   ],
+   "x": "«Jigar saratoni skrining: ultratovush va alfa-fetoprotein»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Kiyish ketma-ketligida birinchi bosqich qaysi?",
+   "c": "qo'l gigienasi",
+   "w": [
+    "xalat yoki kombinezon",
+    "niqob yoki respirator",
+    "qo'lqop"
+   ],
+   "x": "«Umumiy tavsiya etilgan kiyish tartibi: 1) qo'l gigienasi; 2) xalat yoki kombinezon; 3) niqob yoki respirator»"
+  },
+  {
+   "q": "Yechish ketma-ketligida birinchi bo'lib qaysi vosita yechiladi?",
+   "c": "qo'lqop",
+   "w": [
+    "xalat",
+    "niqob",
+    "ko'zoynak"
+   ],
+   "x": "«yechish tartibi esa qo'lqop, qo'l gigienasi, ko'z himoyasi, xalat, niqob va yana qo'l gigienasidan iborat»"
+  },
+  {
+   "q": "Sovun va suv bilan qo'l yuvish qancha davom etadi?",
+   "c": "40–60 soniya",
+   "w": [
+    "20–30 soniya",
+    "30 soniya",
+    "60 soniya"
+   ],
+   "x": "«Sovun va suv bilan yuvish (40–60 soniya) yoki spirtli antiseptik (20–30 soniya) ishlatiladi»"
+  },
+  {
+   "q": "Xodim o'ziga mos respirator o'lchamini qaysi tekshiruv orqali topadi?",
+   "c": "moslik testi",
+   "w": [
+    "musbat bosim sinovi",
+    "manfiy bosim sinovi",
+    "xavfni baholash"
+   ],
+   "x": "«Har bir xodim o'ziga mos o'lchamni topish uchun moslik testidan (fit-test) o'tadi»"
+  },
+  {
+   "q": "To'rtinchi darajali laboratoriyada qanday himoya vositasi ishlatiladi?",
+   "c": "to'liq berk kostyum",
+   "w": [
+    "suv o'tkazmaydigan fartuk",
+    "tibbiy niqob va xalat",
+    "bahila va bosh qopqog'i"
+   ],
+   "x": "«To'rtinchi darajali laboratoriyada to'liq berk kostyum bosimli, dushdan o'tish bilan»"
+  },
+  {
+   "q": "Qon sachrash xavfi bo'lsa, qaysi himoya vositalari ishlatiladi?",
+   "c": "suv o'tkazmaydigan xalat va fartuk",
+   "w": [
+    "ko'zoynak, bosh qopqog'i, bahila",
+    "respirator va oyoq kiyim bahila",
+    "ikki juft qo'lqop va xalat"
+   ],
+   "x": "«Sachrash xavfi (qon, ajratmalar) bo'lsa, suv o'tkazmaydigan xalat va fartuk»"
+  },
+  {
+   "q": "Ishlatilgan bir martalik SHHV qaysi idishga tashlanadi?",
+   "c": "maxsus idish (sariq paket)",
+   "w": [
+    "umumiy chiqindi idishi",
+    "qayta ishlatiladigan idish",
+    "toza paket"
+   ],
+   "x": "«Ishlatilgan bir martalik SHHV xavfli tibbiy chiqindi sifatida maxsus idish (sariq paket) ga tashlanadi, avtoklavlanadi yoki yoqiladi»"
+  },
+  {
+   "q": "Lateksga allergiya bo'lsa, qaysi muqobil material ishlatiladi?",
+   "c": "nitril",
+   "w": [
+    "bir martalik xalat",
+    "suv o'tkazmaydigan fartuk",
+    "qayta ishlatiladigan qalqon"
+   ],
+   "x": "«Allergik reaksiya (lateks) bo'lsa, muqobil materiallar (nitril) ishlatiladi»"
+  },
+  {
+   "q": "SHHV xavfsizlikning qanday to'sig'i hisoblanadi?",
+   "c": "oxirgi to'sig'i",
+   "w": [
+    "birinchi to'sig'i",
+    "muhandislik to'sig'i",
+    "qo'shimcha to'sig'i"
+   ],
+   "x": "«SHHV xavfsizlikning oxirgi to'sig'i: birinchi navbatda muhandislik choralari»"
+  },
+  {
+   "q": "Aerozol xavfi bo'lsa, qaysi vosita qo'shiladi?",
+   "c": "respirator",
+   "w": [
+    "fartuk",
+    "bahila",
+    "bosh qopqog'i"
+   ],
+   "x": "«Aerozol xavfi yoki yuqori xavf guruhli viruslarda respirator qo'shiladi»"
+  },
+  {
+   "q": "Himoya vositalarini kiyish qayerda bajariladi?",
+   "c": "toza zonada",
+   "w": [
+    "ifloslangan zonada",
+    "bosimli zonada",
+    "maxsus zonada"
+   ],
+   "x": "«Kiyish toza zonada, ifloslanmagan joyda bajariladi»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Prion kasalliklari qancha vaqtda o'lim bilan tugaydi?",
+   "c": "bir-ikki yilda",
+   "w": [
+    "bir necha oydan so'ng",
+    "o'nlab yillarda",
+    "6 oydan so'ng"
+   ],
+   "x": "«Kasallik odatda bir-ikki yilda o'lim bilan tugaydi, ayrim shakllarda uzoqroq»"
+  },
+  {
+   "q": "O'tkir osti sklerozlovchi panensefalit qaysi virus bilan bog'liq?",
+   "c": "qizamiq virusi",
+   "w": [
+    "JC poliomavirus",
+    "qizilcha virusi",
+    "OIV"
+   ],
+   "x": "«Virusli sekin infeksiyalarga kiradi: o'tkir osti sklerozlovchi panensefalit (qizamiq virusi), progressiv ko'p o'choqli leykoensefalopatiya (JC poliomavirus)»"
+  },
+  {
+   "q": "Prionlar nima?",
+   "c": "nuklein kislotasiz yuqumli oqsil",
+   "w": [
+    "nuklein kislotali yuqumli virus",
+    "nuklein kislotasiz nuqsonli virus",
+    "o'zgargan nuklein kislota"
+   ],
+   "x": "«Prionlar nuklein kislotasiz, o'zgargan konformatsiyali yuqumli oqsildir»"
+  },
+  {
+   "q": "Normal hujayra oqsili PrPC hujayraning qayerida joylashgan?",
+   "c": "neyronlar membranasida",
+   "w": [
+    "orqa miya suyuqligida",
+    "qattiq miya pardasida",
+    "zardobda"
+   ],
+   "x": "«Normal hujayra oqsili PrPC neyronlar membranasida joylashgan»"
+  },
+  {
+   "q": "Prionni faolsizlantirish uchun qaysi usul talab etiladi?",
+   "c": "yuqori haroratdagi avtoklavlash",
+   "w": [
+    "oddiy dezinfeksiya, qaynatish",
+    "qaynatish va ultrabinafsha",
+    "ultrabinafsha va dezinfeksiya"
+   ],
+   "x": "«Maxsus rejimlar, masalan yuqori haroratdagi avtoklavlash yoki kuchli ishqor bilan ishlov berish talab etiladi»"
+  },
+  {
+   "q": "Prion kasalliklarida orqa miya suyuqligida qaysi oqsil aniqlanadi?",
+   "c": "14-3-3 oqsili",
+   "w": [
+    "PRNP oqsili",
+    "amiloid oqsili",
+    "IgG antitelolari"
+   ],
+   "x": "«Prion kasalliklarida orqa miya suyuqligida 14-3-3 oqsili, elektroentsefalografiyada xarakterli davriy kompleks»"
+  },
+  {
+   "q": "Tiriklik davrida patologik oqsilning juda kam miqdorini qaysi usul aniqlaydi?",
+   "c": "kvaking-induksiyalangan konversiya",
+   "w": [
+    "polimeraza zanjir reaksiyasi",
+    "immunogistokimyo va immunoblot",
+    "miya to'qimasi biopsiyasi"
+   ],
+   "x": "«Yangi usullar, masalan real vaqtli kvaking-induksiyalangan konversiya, orqa miya suyuqligida patologik oqsilning juda kam miqdorini aniqlaydi»"
+  },
+  {
+   "q": "Irsiy prion shakllarida genetik tahlil nimani aniqlaydi?",
+   "c": "PRNP genidagi mutatsiyalarni",
+   "w": [
+    "neyronlar membranasidagi o'zgarishlarni",
+    "orqa miya suyuqligidagi oqsilni",
+    "miyadagi amiloid to'plamlarni"
+   ],
+   "x": "«Genetik tahlil irsiy shakllarda PRNP genidagi mutatsiyalarni aniqlaydi»"
+  },
+  {
+   "q": "Kuru kasalligi nima bilan bog'liq edi?",
+   "c": "marosimiy kannibalizm",
+   "w": [
+    "ifloslangan jarrohlik asboblari",
+    "zararlangan oziqa",
+    "qon quyish"
+   ],
+   "x": "«Kuru kasalligi marosimiy kannibalizm bilan bog'liq edi. Qoramol ensefalopatiyasi esa zararlangan oziqa orqali odamda variant Kreytsfeldt-Yakob kasalligini chaqirgan»"
+  },
+  {
+   "q": "Bug'u va losda qaysi prion kasalligi uchraydi?",
+   "c": "surunkali ozish kasalligi",
+   "w": [
+    "skrapi",
+    "spongiform ensefalopatiya",
+    "fatal oilaviy uyqusizlik"
+   ],
+   "x": "«Hayvonlarning prion kasalliklari qo'y va echkida skrapi, qoramolda spongiform ensefalopatiya, bug'u va losda surunkali ozish kasalligi»"
+  },
+  {
+   "q": "Tibbiy asboblarni to'g'ri zararsizlantirish qaysi infeksiya yuqishini kamaytiradi?",
+   "c": "prion yuqishini",
+   "w": [
+    "qizamiq yuqishini",
+    "OIV yuqishini",
+    "qizilcha yuqishini"
+   ],
+   "x": "«qizamiqqa qarshi emlash virusli panensefalitni, tibbiy asboblarni to'g'ri zararsizlantirish prion yuqishini kamaytiradi»"
+  }
+ ]
+}
