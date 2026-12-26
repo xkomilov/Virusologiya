@@ -1,0 +1,542 @@
+{
+ "091": [
+  {
+   "q": "Eritrotsit yuzasidagi qaysi retseptorga gemagglyutinin bog'lanadi?",
+   "c": "sialik kislota",
+   "w": [
+    "neyraminidaza",
+    "allantois suyuqligi",
+    "fiziologik eritma"
+   ],
+   "x": "«Virus yuzasidagi gemagglyutinin (HA) eritrotsit yuzasidagi retseptorlarga (sialik kislota) bog'lanib, ularni bir-biriga ulaydi.»"
+  },
+  {
+   "q": "Reaksiya uchun eritrotsitlarning necha foizli suspenziyasi tayyorlanadi?",
+   "c": "0,5-1 foizli",
+   "w": [
+    "3-5 foizli",
+    "2-3 foizli",
+    "1-2 foizli"
+   ],
+   "x": "«eritrotsitlar 0,5-1 foizli suspenziyasi (tovuq, kalamush yoki odam O), fiziologik eritma (yoki fosfat bufer)»"
+  },
+  {
+   "q": "RTGA uchun antigen miqdori standartlashtirilganda necha GAB tayyorlanadi?",
+   "c": "4 GAB",
+   "w": [
+    "1 GAB",
+    "3 GAB",
+    "2 GAB"
+   ],
+   "x": "«Gemagglyutinatsion birlik RTGA uchun antigen miqdorini standartlashtirishga ishlatiladi. Odatda 4 GAB tayyorlanadi.»"
+  },
+  {
+   "q": "Eritrotsitlar fiziologik eritmada necha marta yuviladi?",
+   "c": "3 marta",
+   "w": [
+    "2 marta",
+    "4 marta",
+    "5 marta"
+   ],
+   "x": "«Eritrotsitlar steril qondan (antikoagulyantli) olinib, fiziologik eritmada 3 marta yuviladi (markazdan qochma)»"
+  },
+  {
+   "q": "Gripp virusidagi neyraminidaza qanday vazifani bajaradi?",
+   "c": "virusni hujayradan ajratadi",
+   "w": [
+    "retseptorga bog'lanishni ta'minlaydi",
+    "eritrotsitlarni agglyutinatsiya qiladi",
+    "antitelolarni neytrallaydi"
+   ],
+   "x": "«neyraminidaza (NA) esa virusni hujayradan ajratadi»"
+  },
+  {
+   "q": "RTGA'da agglyutinatsiya bo'lmasa, nima aniqlanadi?",
+   "c": "zardobda antitelolar bor",
+   "w": [
+    "zardobda antitelolar yo'q",
+    "virus titri past",
+    "nazorat yaroqsiz"
+   ],
+   "x": "«Agglyutinatsiya bo'lmasa (tugma), zardobda antitelolar bor.»"
+  },
+  {
+   "q": "Zararlangan hujayra yuzasiga eritrotsit yopishishiga sabab nima?",
+   "c": "hujayra yuzasida virus gemagglyutinini bor",
+   "w": [
+    "hujayra yuzasida antitelolar bor",
+    "hujayra yuzasida neyraminidaza yo'q",
+    "eritrotsit yuzasida virus bor"
+   ],
+   "x": "«eritrotsitlar zararlangan hujayralar yuzasiga yopishadi (gemadsorbsiya), chunki hujayra yuzasida virus gemagglyutinini bor.»"
+  },
+  {
+   "q": "Gripp virusida 37 °C da qanday jarayon kuzatiladi?",
+   "c": "elyuziya",
+   "w": [
+    "gemadsorbsiya",
+    "agglyutinatsiya",
+    "absorbsiya"
+   ],
+   "x": "«37 °C da virus eritrotsitdan ajraladi (elyuziya).»"
+  },
+  {
+   "q": "Qizamiq virusi qaysi hayvon eritrotsitlari bilan reaksiya beradi?",
+   "c": "maymun eritrotsitlari",
+   "w": [
+    "tovuq eritrotsitlari",
+    "g'oz eritrotsitlari",
+    "kalamush eritrotsitlari"
+   ],
+   "x": "«gripp - tovuq, kalamush, odam O; qizamiq - maymun; parotit - tovuq; arbovirus - g'oz.»"
+  },
+  {
+   "q": "Eritrotsit suspenziyasi necha kunlik bo'lishi kerak?",
+   "c": "3-5 kun",
+   "w": [
+    "2-3 kun",
+    "1-2 kun",
+    "30-60 kun"
+   ],
+   "x": "«Suspenziya yangi (3-5 kun) bo'lishi, gemolizsiz bo'lishi kerak.»"
+  }
+ ],
+ "092": [
+  {
+   "q": "Presipitatsiyada cho'kma beradigan antitelo qanday nomlanadi?",
+   "c": "presipitin",
+   "w": [
+    "presipitinogen",
+    "presipitat",
+    "normal zardob"
+   ],
+   "x": "«Presipitinogen (antigen, eruvchan), presipitin (antitelo, immun zardobda), elektrolit (fiziologik eritma).»"
+  },
+  {
+   "q": "Xalqa presipitatsiyada qanday probirka ishlatiladi?",
+   "c": "tor probirka",
+   "w": [
+    "tiniq probirka",
+    "nazorat probirka",
+    "ifloslangan probirka"
+   ],
+   "x": "«Tor probirkaga (diametri 2-3 mm) avval immun zardob quyiladi, uning ustiga antigen ehtiyotkorlik bilan qatlam qilib qo'shiladi.»"
+  },
+  {
+   "q": "Askoli reaksiyasi qaysi kasallik antigenini aniqlaydi?",
+   "c": "kuydirgi antigeni",
+   "w": [
+    "streptokokk antigeni",
+    "meningokokk antigeni",
+    "pnevmokokk antigeni"
+   ],
+   "x": "«Askoli termoprecipitatsiya reaksiyasi kuydirgi antigenini jun, teri, go'sht kabi materialdan aniqlash uchun ishlatiladi.»"
+  },
+  {
+   "q": "Lensfild reaksiyasi qaysi mikroblarni guruhlarga tasniflaydi?",
+   "c": "streptokokk",
+   "w": [
+    "meningokokk",
+    "pnevmokokk",
+    "gemofil"
+   ],
+   "x": "«Bu streptokokkni A, B, C, G va boshqa guruhlarga tasniflaydi (Lensfild bo'yicha).»"
+  },
+  {
+   "q": "Antigen ekstraktini tayyorlashda material necha soat ekstraksiya qilinadi?",
+   "c": "12-18 soat",
+   "w": [
+    "2-3 soat",
+    "1-3 soat",
+    "15-30 soat"
+   ],
+   "x": "«maydalanib, fiziologik eritma bilan 12-18 soat ekstraksiya qilinadi, filtrlanadi va tiniq filtrat olinadi.»"
+  },
+  {
+   "q": "Musbat reaksiyada xalqa odatda qancha vaqtda paydo bo'ladi?",
+   "c": "1-3 daqiqa",
+   "w": [
+    "15-30 daqiqa",
+    "12-18 daqiqa",
+    "2-3 daqiqa"
+   ],
+   "x": "«Xalqa 1-3 daqiqada (sekin bo'lsa 15-30 daqiqa) chegarada paydo bo'lsa, reaksiya musbat.»"
+  },
+  {
+   "q": "Antitelo ko'p bo'lgan zona nima deb ataladi?",
+   "c": "prozon",
+   "w": [
+    "postzon",
+    "ekvivalent zona",
+    "titr"
+   ],
+   "x": "«Antitelo ko'p bo'lsa (prozon) yoki antigen ko'p bo'lsa (postzon), cho'kma kam yoki yo'q bo'ladi»"
+  },
+  {
+   "q": "Xalqa presipitatsiyada immun zardob ustiga nima qatlam qilinadi?",
+   "c": "antigen",
+   "w": [
+    "elektrolit",
+    "fiziologik eritma",
+    "tiniq filtrat"
+   ],
+   "x": "«Probirkaga 0,2-0,3 ml immun zardob solinadi. Uning devori bo'ylab 0,2-0,3 ml antigen (ekstrakt) ohista qatlanadi, aralashtirmaslikka harakat qilinadi.»"
+  },
+  {
+   "q": "Presipitatsiyada nazorat uchun qaysi zardob ishlatiladi?",
+   "c": "normal zardob",
+   "w": [
+    "loyqa zardob",
+    "ifloslangan zardob",
+    "kuydirgi zardobi"
+   ],
+   "x": "«Antigen tiniq ekstrakt (sibir yarasi - Askoli reaksiyasi), toksin, oqsil yoki polisaxarid bo'ladi. Nazorat uchun normal zardob ishlatiladi.»"
+  },
+  {
+   "q": "Presipitatsiyada qanday antigen mayda molekula sifatida cho'kadi?",
+   "c": "eruvchi antigen",
+   "w": [
+    "korpuskulyar antigen",
+    "bakteriya antigeni",
+    "eritrotsit antigeni"
+   ],
+   "x": "«Agglyutinatsiyada korpuskulyar antigen (bakteriya, eritrotsit) yopishadi, presipitatsiyada esa eruvchi antigen mayda molekula sifatida cho'kadi.»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Gel muhitida qanday konsentratsiyali agar ishlatiladi?",
+   "c": "1-1,5 foizli",
+   "w": [
+    "2-3 foizli",
+    "30-60 foizli",
+    "24-48 foizli"
+   ],
+   "x": "«Odatda 1-1,5 foizli agar yoki agaroza gelli (borat yoki fosfat buferda) ishlatiladi.»"
+  },
+  {
+   "q": "Ouxterlon usulida markaziy chuqurchaga nima solinadi?",
+   "c": "zardob",
+   "w": [
+    "antigen",
+    "bufer",
+    "toksin"
+   ],
+   "x": "«Markaziy chuqurchaga zardob, atrofdagilarga antigenlar solinadi.»"
+  },
+  {
+   "q": "Ouxterlon usulida chiziqlar birlashishi nimani bildiradi?",
+   "c": "antigenlarning bir xilligini",
+   "w": [
+    "antigenlarning farqini",
+    "qisman o'xshashlikni",
+    "antitelo miqdorini"
+   ],
+   "x": "«Chiziq birlashishi antigenlarning bir xilligini (identiklik), chiziqlar kesishmasdan o'tishi ularning farqini, shpor hosil bo'lishi qisman o'xshashlikni ko'rsatadi.»"
+  },
+  {
+   "q": "Radial immundiffuziyada halqa diametri nimaga mutanosib?",
+   "c": "antigen miqdoriga",
+   "w": [
+    "antitelo miqdoriga",
+    "gel qalinligiga",
+    "zardob miqdoriga"
+   ],
+   "x": "«Antigen atrofida presipitat halqa hosil bo'ladi, uning diametri antigen miqdoriga mutanosib.»"
+  },
+  {
+   "q": "Qarama-qarshi immunoelektroforezda presipitat qancha vaqtda hosil bo'ladi?",
+   "c": "30-60 daqiqa",
+   "w": [
+    "24-48 daqiqa",
+    "24-72 daqiqa",
+    "1-3 daqiqa"
+   ],
+   "x": "«Antigen va antitelo qarama-qarshi tomonga elektr maydonida harakatlanib uchrashadi, tezroq (30-60 daqiqada) presipitat hosil qiladi.»"
+  },
+  {
+   "q": "Elek reaksiyasi qaysi kasallik tashxisida qo'llanadi?",
+   "c": "difteriya",
+   "w": [
+    "mieloma",
+    "paraproteinemiya",
+    "immunitet tanqisligi"
+   ],
+   "x": "«Elek reaksiyasi difteriya tayoqchasining toksin hosil qilish xususiyatini (toksigenligini) agarda in vitro aniqlaydi.»"
+  },
+  {
+   "q": "Elek reaksiyasida idish qancha vaqt inkubatsiya qilinadi?",
+   "c": "24-48 soat",
+   "w": [
+    "24-72 soat",
+    "1-3 soat",
+    "2-3 soat"
+   ],
+   "x": "«Idish 37 °C da 24-48 soat inkubatsiya qilinadi.»"
+  },
+  {
+   "q": "Elek reaksiyasida chiziqlar bo'lmasa, shtamm qanday hisoblanadi?",
+   "c": "atoksigen",
+   "w": [
+    "toksigen",
+    "nazorat shtamm",
+    "identik"
+   ],
+   "x": "«u agarga diffuziya qilib, zardobdan diffuziya qilgan antitoksin bilan uchrashgan joyda oq presipitatsiya chiziqlari hosil qiladi. Chiziqlar bo'lmasa, shtamm atoksigen.»"
+  },
+  {
+   "q": "Radial immundiffuziya zardobdagi qaysi oqsillar miqdorini aniqlaydi?",
+   "c": "IgG, IgA, IgM",
+   "w": [
+    "alfa-fetoprotein",
+    "kapsula polisaxaridlari",
+    "HBsAg"
+   ],
+   "x": "«Radial immundiffuziya zardobdagi IgG, IgA, IgM miqdorini aniqlaydi.»"
+  },
+  {
+   "q": "Immunoelektroforezda antigenlar nimada ajratiladi?",
+   "c": "elektr maydonida",
+   "w": [
+    "nam kamerada",
+    "qora fonda",
+    "borat buferda"
+   ],
+   "x": "«Antigenlar elektr maydonida gelda ajratiladi (elektroforez), so'ng ariqchaga zardob qo'yilib, diffuziya natijasida presipitat yoylari hosil bo'ladi.»"
+  },
+  {
+   "q": "Oudin usulida chiziqlar soni nimani bildiradi?",
+   "c": "antigen sonini",
+   "w": [
+    "antitelo sonini",
+    "toksin miqdorini",
+    "antigen miqdorini"
+   ],
+   "x": "«Antigen gelga diffuziyalanib, antitelo bilan uchrashgan joyda gorizontal chiziqlar hosil qiladi. Chiziqlar soni antigen sonini ko'rsatadi.»"
+  }
+ ],
+ "094": [
+  {
+   "q": "Komplement faollashganda nima hosil qiladi?",
+   "c": "ketma-ket kaskad",
+   "w": [
+    "gemolitik zardob",
+    "indikator tizim",
+    "antikomplementar ta'sir"
+   ],
+   "x": "«Komplement - qon zardobida mavjud 30 dan ortiq oqsildan iborat tizim bo'lib, faollashganda ketma-ket kaskad hosil qiladi.»"
+  },
+  {
+   "q": "Reaksiyada ishlatiladigan komplement qanday zardobdan olinadi?",
+   "c": "yangi zardob",
+   "w": [
+    "inaktivlangan zardob",
+    "chiriyotgan zardob",
+    "lipemik zardob"
+   ],
+   "x": "«Reaksiyada 1,5-2 doza qo'llanadi. Komplement yangi dengiz cho'chqasi zardobidan olinadi.»"
+  },
+  {
+   "q": "Indikator tizim qanday komponentlardan iborat?",
+   "c": "qo'y eritrotsitlari va gemolizin",
+   "w": [
+    "antigen va bemor zardobi",
+    "komplement va gemolizin",
+    "bemor zardobi va gemolizin"
+   ],
+   "x": "«Ikkinchi (indikator) tizim: qo'y eritrotsitlari va gemolizin (gemolitik zardob).»"
+  },
+  {
+   "q": "KBRda gemoliz bo'lmasa, natija qanday baholanadi?",
+   "c": "musbat natija",
+   "w": [
+    "manfiy natija",
+    "yaroqsiz natija",
+    "yolg'on natija"
+   ],
+   "x": "«Gemoliz yo'q (eritrotsitlar cho'kmada, suyuqlik tiniq) - musbat natija: zardobda antitelo bor, komplement bog'langan.»"
+  },
+  {
+   "q": "Reaksiyada gemolizinning necha dozasi ishlatiladi?",
+   "c": "3 doza",
+   "w": [
+    "1,5-2 doza",
+    "1 doza",
+    "4 doza"
+   ],
+   "x": "«Gemoliz beradigan eng yuqori suyultirish gemolizin titri, uning 3 doza ishlatiladi.»"
+  },
+  {
+   "q": "Tekshiriladigan tizim 37 °C da qancha inkubatsiya qilinadi?",
+   "c": "1 soat",
+   "w": [
+    "30-60 daqiqa",
+    "18 soat",
+    "30 daqiqa"
+   ],
+   "x": "«aralashtirib, 37 °C da 1 soat (yoki 4 °C da 18 soat) inkubatsiya qilinadi.»"
+  },
+  {
+   "q": "Vassermann reaksiyasi qaysi kasallik serodiagnostikasi uchun yaratilgan?",
+   "c": "zaxm",
+   "w": [
+    "bruselloz",
+    "leptospiroz",
+    "tulyaremiya"
+   ],
+   "x": "«Vassermann reaksiyasi (1906) zaxm serodiagnostikasi uchun birinchi KBR edi»"
+  },
+  {
+   "q": "Zardob nazorati qaysi ta'sirni aniqlaydi?",
+   "c": "antikomplementar ta'sirni",
+   "w": [
+    "o'z-o'zidan bog'lanishni",
+    "gemoliz yo'qligini",
+    "komplement titrini"
+   ],
+   "x": "«Zardob nazorati (antigensiz) antikomplementar ta'sirni, antigen nazorati (zardobsiz) o'z-o'zidan bog'lanishni, komplement nazorati va eritrotsit nazorati (gemoliz yo'qligi) reaksiya to'g'riligini ko'rsatadi.»"
+  },
+  {
+   "q": "Juft zardobda titr necha barobar oshsa, tashxis qo'yiladi?",
+   "c": "4 barobar",
+   "w": [
+    "1,5-2 barobar",
+    "2 barobar",
+    "3 barobar"
+   ],
+   "x": "«tulyaremiya, parazit kasalliklari (exinokokkoz) tashxisida qo'llangan. Juft zardobda 4 barobar titr o'sishi tashxis.»"
+  },
+  {
+   "q": "Komplement titri sifatida qaysi hajm olinadi?",
+   "c": "eng kichik hajm",
+   "w": [
+    "eng yuqori suyultirish",
+    "eng ko'p gemoliz",
+    "eng kam gemoliz"
+   ],
+   "x": "«To'liq gemoliz beradigan eng kichik hajm titr (1 doza) deb olinadi.»"
+  },
+  {
+   "q": "Klassik yo'lda C1 ni nima faollashtiradi?",
+   "c": "antigen-antitelo majmuasi",
+   "w": [
+    "bemor zardobi",
+    "gemolizin va eritrotsit",
+    "indikator tizim"
+   ],
+   "x": "«Klassik yo'lda antigen-antitelo majmuasi (IgG, IgM) C1 ni faollashtiradi.»"
+  }
+ ],
+ "095": [
+  {
+   "q": "Vaksinalar qanday immunitet hosil qiladi?",
+   "c": "faol immunitet",
+   "w": [
+    "passiv immunitet",
+    "antitoksik immunitet",
+    "qisqa immunitet"
+   ],
+   "x": "«Vaksinalar - faol immunitet hosil qiluvchi preparatlar. Ular tirik susaytirilgan, o'ldirilgan (inaktivlangan), anatoksin, subbirlik (kimyoviy), rekombinant, konyugat, DNK va mRNK, vektorli turlarga bo'linadi.»"
+  },
+  {
+   "q": "Qaysi vaksinalar kuchli va uzoq immunitet beradi?",
+   "c": "tirik vaksinalar",
+   "w": [
+    "anatoksinlar",
+    "subbirlik vaksinalar",
+    "DNK vaksinalar"
+   ],
+   "x": "«Tirik susaytirilgan vaksinalar (BCG, qizamiq, qizilcha, parotit, suvchechak, sariq isitma, og'iz polio) mikrobning virulentligi pasaytirilgan shtamm. Kuchli va uzoq immunitet beradi»"
+  },
+  {
+   "q": "Anatoksinlar qaysi modda bilan zararsizlantiriladi?",
+   "c": "formalin",
+   "w": [
+    "adjuvant",
+    "adrenalin",
+    "levamizol"
+   ],
+   "x": "«Anatoksinlar - formalin bilan zararsizlantirilgan, antigenligi saqlangan toksinlar (difteriya, qoqshol, botulizm).»"
+  },
+  {
+   "q": "Gepatit B va HPV qaysi turdagi vaksina hisoblanadi?",
+   "c": "rekombinant",
+   "w": [
+    "konyugat",
+    "vektorli",
+    "anatoksin"
+   ],
+   "x": "«Rekombinant vaksinalar (gepatit B, HPV) mikrob antigenini boshqa hujayra (xamirturush) da ishlab chiqarish orqali olinadi.»"
+  },
+  {
+   "q": "mRNK vaksinalar hujayralarda nimani sintez qilishga undaydi?",
+   "c": "antigen oqsilini",
+   "w": [
+    "antitelo oqsilini",
+    "toksin oqsilini",
+    "interferon oqsilini"
+   ],
+   "x": "«mRNK vaksinalar (COVID-19) antigen oqsilini hujayralarning o'zida sintez qilishga undaydi.»"
+  },
+  {
+   "q": "Bakteriofaglar qaysi guruh mikroorganizmlarga kiradi?",
+   "c": "viruslar",
+   "w": [
+    "bakteriyalar",
+    "probiotiklar",
+    "xamirturush"
+   ],
+   "x": "«Bakteriofaglar - bakteriyalarni tanlab eritadigan viruslar. Ular dizenteriya, salmonellyoz, stafilokokk, koli, psevdomonad infeksiyalarini davolash va profilaktikasida»"
+  },
+  {
+   "q": "Qaysi vaksina platformasi antigen genini zararsiz virus yordamida yetkazadi?",
+   "c": "vektorli vaksinalar",
+   "w": [
+    "rekombinant vaksinalar",
+    "mRNK vaksinalar",
+    "konyugat vaksinalar"
+   ],
+   "x": "«Vektorli (adenovirus) vaksinalar antigen genini zararsiz virus yordamida yetkazadi.»"
+  },
+  {
+   "q": "Interferon preparatlari qanday ta'sirga ega?",
+   "c": "antiviral va immunomodulyator",
+   "w": [
+    "antibakterial va antitoksik",
+    "profilaktik va diagnostik",
+    "antitoksik va antibakterial"
+   ],
+   "x": "«Interferon preparatlari (alfa, beta, gamma) antiviral va immunomodulyator ta'sirga ega.»"
+  },
+  {
+   "q": "Allergiyada qaysi monoklonal antitelo ishlatiladi?",
+   "c": "omalizumab",
+   "w": [
+    "levamizol",
+    "siklosporin",
+    "tuberkulin"
+   ],
+   "x": "«Monoklonal antitelolar bitta antigenga xos, ko'p qo'llanish sohasi bor: o'smalar, autoimmun kasalliklar, transplantatsiya, infeksiyalar (RSV, COVID-19, Ebola), allergiya (omalizumab).»"
+  },
+  {
+   "q": "Tuberkulin va brusellin teri sinamasida qaysi allergiyani aniqlaydi?",
+   "c": "kechikkan allergiya",
+   "w": [
+    "anafilaksiya xavfi",
+    "changlanish va uy changi",
+    "desensibilizatsiya"
+   ],
+   "x": "«Diagnostik allergenlar (tuberkulin, brusellin) teri sinamasi bilan kechikkan allergiyani aniqlaydi.»"
+  },
+  {
+   "q": "Faol immunoprofilaktika qanday himoya beradi?",
+   "c": "uzoq muddatli himoya",
+   "w": [
+    "qisqa muddatli himoya",
+    "tezkor himoya",
+    "kontaktdan keyingi himoya"
+   ],
+   "x": "«Faol immunoprofilaktika (vaksinatsiya) uzoq muddatli himoya beradi. Passiv immunoprofilaktika (immunoglobulin, zardob) tezkor, qisqa muddatli.»"
+  }
+ ]
+}

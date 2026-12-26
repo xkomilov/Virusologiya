@@ -1,0 +1,318 @@
+{
+ "146": [
+  {
+   "q": "Botulotoksin ta'sirida qanday falaj paydo bo'ladi?",
+   "c": "Yumshoq (so'lak) falaj",
+   "w": [
+    "Spastik falaj",
+    "Mushak spazmi",
+    "Sezuvchanlik yo'qolgan falaj"
+   ],
+   "x": "«natijada yumshoq (so'lak) falaj paydo bo'ladi.»"
+  },
+  {
+   "q": "Odamda botulizm asosan qaysi toksin tiplari bilan kechadi?",
+   "c": "A, B, E toksinlari",
+   "w": [
+    "C, D toksinlari",
+    "F, G toksinlari",
+    "A, C, D toksinlari"
+   ],
+   "x": "«Odamda kasallik A, B, E, ba'zan F toksinlari bilan.»"
+  },
+  {
+   "q": "Pishirish va konservalashda sporani o'ldirish uchun qanday harorat kerak?",
+   "c": "120 °C da qizdirish",
+   "w": [
+    "100 °C da qizdirish",
+    "80 °C da qizdirish",
+    "30 °C da qizdirish"
+   ],
+   "x": "«E tipi spora kamroq chidamli (80 °C da 15 daqiqa). Pishirish va konservalashda 120 °C kerak.»"
+  },
+  {
+   "q": "Chaqaloqlar botulizmida spora manbai nima?",
+   "c": "Asal va chang",
+   "w": [
+    "Dudlangan baliq",
+    "Konservalangan go'sht",
+    "Sho'r baliq"
+   ],
+   "x": "«spora (asal, chang) ichakda o'sib toksin chiqaradi.»"
+  },
+  {
+   "q": "Ovqat botulizmida inkubatsiya davri qancha?",
+   "c": "12-36 soat",
+   "w": [
+    "4-14 kun",
+    "1-4 kun",
+    "5-7 kun"
+   ],
+   "x": "«Inkubatsiya 12-36 soat (2 soatdan 8 kungacha).»"
+  },
+  {
+   "q": "Botulotoksinni aniqlashning standart usuli qaysi?",
+   "c": "Sichqonda bioanaliz",
+   "w": [
+    "Qonli agarda ekish",
+    "PZR orqali aniqlash",
+    "Toksinni qizdirish"
+   ],
+   "x": "«Toksinni aniqlash standart usuli - sichqonda bioanaliz (neytrallanish reaksiyasi)»"
+  },
+  {
+   "q": "Botulinik antitoksin nimani neytrallaydi?",
+   "c": "Qondagi toksinni",
+   "w": [
+    "Nerv uchlaridagi toksinni",
+    "Ichakdagi sporani",
+    "Yaradagi tayoqchani"
+   ],
+   "x": "«toksinni qonda neytrallaydi (nerv uchlariga o'tganini emas)»"
+  },
+  {
+   "q": "Zamonaviy davo bilan botulizmda o'lim qancha foiz?",
+   "c": "5-10 foiz",
+   "w": [
+    "60-70 foiz",
+    "10-20 foiz",
+    "1-4 foiz"
+   ],
+   "x": "«Zamonaviy davo bilan o'lim 5-10 foiz (ilgari 60-70).»"
+  },
+  {
+   "q": "Uy konservalarini necha daqiqa qaynatish toksinni yo'qotadi?",
+   "c": "10 daqiqa",
+   "w": [
+    "15 daqiqa",
+    "30 daqiqa",
+    "3-5 soat"
+   ],
+   "x": "«uy konservalarini qaynatish (10 daqiqa, toksinni yo'qotadi)»"
+  },
+  {
+   "q": "Chaqaloqlar botulizmida qaysi preparat qo'llanadi?",
+   "c": "BabyBIG immunoglobulini",
+   "w": [
+    "Ot zardobi antitoksini",
+    "Penitsillin bilan tozalash",
+    "Polivalent antitoksin"
+   ],
+   "x": "«Ot zardobi allergiya xavfi bor, sinab ko'rib yuboriladi. Chaqaloqlarda BabyBIG (odam immunoglobulini).»"
+  }
+ ],
+ "147": [
+  {
+   "q": "Tetanospazmin orqa miyaga qaysi yo'l bilan yetadi?",
+   "c": "Retrograd aksonal transport",
+   "w": [
+    "Qon orqali tarqalish",
+    "Antitoksin bilan bog'lanish",
+    "Yara orqali kirish"
+   ],
+   "x": "«nerv uchlariga bog'lanadi, retrograd aksonal transport bilan orqa miyaga yetib»"
+  },
+  {
+   "q": "Qoqshol tayoqchasi sporasi qayerda joylashgan?",
+   "c": "Tayoqcha uchida",
+   "w": [
+    "Tayoqcha bo'ylab",
+    "Tayoqcha va spora",
+    "Tayoqchadan tashqarida"
+   ],
+   "x": "«Spora yumaloq, terminal (tayoqcha uchida), hujayradan katta»"
+  },
+  {
+   "q": "Qoqsholda inkubatsiya davri qancha?",
+   "c": "3-21 kun",
+   "w": [
+    "3-14 kun",
+    "1-3 soat",
+    "10-25 kun"
+   ],
+   "x": "«Inkubatsiya 3-21 kun (odatda 7-10): qisqaroq bo'lsa og'ir kechadi.»"
+  },
+  {
+   "q": "Qoqshol sporasi odam ichagida necha foizda uchraydi?",
+   "c": "10-25 foiz",
+   "w": [
+    "50-90 foiz",
+    "10-20 foiz",
+    "5-10 foiz"
+   ],
+   "x": "«hayvonlar (ot, qoramol) va odam ichagida (10-25 foiz) uchraydi.»"
+  },
+  {
+   "q": "Davolanmagan qoqsholda o'lim qancha foiz?",
+   "c": "50-90 foiz",
+   "w": [
+    "10-20 foiz",
+    "10-25 foiz",
+    "5-10 foiz"
+   ],
+   "x": "«Davolanmasa o'lim 50-90 foiz, davo bilan 10-20 foiz.»"
+  },
+  {
+   "q": "Qoqsholda qaysi dorilar spazmlarga qarshi qo'llanadi?",
+   "c": "Diazepam, magniy sulfat",
+   "w": [
+    "Metronidazol yoki penitsillin",
+    "Fenol va formalin",
+    "Yod va gipoxlorit"
+   ],
+   "x": "«spazmlarga qarshi (diazepam, magniy sulfat), mexanik ventilyatsiya»"
+  },
+  {
+   "q": "Kattalarda qoqshol toksoidi bilan ustama emlash qanday muddatda o'tkaziladi?",
+   "c": "Har 10 yilda",
+   "w": [
+    "Har 5 yilda",
+    "Har 2-3 yilda",
+    "Har 6-7 yilda"
+   ],
+   "x": "«kattalarda har 10 yilda ustama (revaksinatsiya).»"
+  },
+  {
+   "q": "Chiqindi avtoklavlashda spora uchun 121 °C da necha daqiqa kerak?",
+   "c": "30 daqiqa",
+   "w": [
+    "15-20 daqiqa",
+    "1-3 soat",
+    "10 daqiqa"
+   ],
+   "x": "«chiqindi avtoklavlash (spora uchun 121 °C 30 daqiqa)»"
+  },
+  {
+   "q": "Tetanolizin qanday modda hisoblanadi?",
+   "c": "Kislorodga sezgir gemolizin",
+   "w": [
+    "Kolesterolga sezgir toksin",
+    "Qand fermentlovchi ferment",
+    "Inhibitor neyrotransmitter"
+   ],
+   "x": "«Tetanolizin kislorodga sezgir gemolizin, kolesterolga bog'lanib»"
+  },
+  {
+   "q": "Chaqaloq qoqsholining oldini olishda qaysi chora qo'llanadi?",
+   "c": "Xomilador ayollarni toksoid bilan emlash",
+   "w": [
+    "Chaqaloqqa ot antitoksini yuborish",
+    "Kindikni nekrotik to'qimasini kesish",
+    "Chaqaloqlarni karantinga olish"
+   ],
+   "x": "«xomilador ayollarni qoqshol toksoidi bilan emlash orqali oldini oladi.»"
+  }
+ ],
+ "148": [
+  {
+   "q": "Treponema harakati qaysi tuzilma hisobiga amalga oshadi?",
+   "c": "Periplazmatik xivchinlar",
+   "w": [
+    "Spora va kapsula",
+    "Tashqi membrana oqsillari",
+    "Lipoproteinlar va polisaxarid"
+   ],
+   "x": "«periplazmatik xivchinlar - endoflagella»"
+  },
+  {
+   "q": "Qaysi usulda tirik harakatchan treponema ko'rinadi?",
+   "c": "Qorong'i maydon mikroskopiyasi",
+   "w": [
+    "Gram bo'yog'i",
+    "Romanovskiy-Gimza bo'yog'i",
+    "Burri bo'yog'i"
+   ],
+   "x": "«Treponema qorong'i maydon mikroskopiyasida (tirik, harakatchan)»"
+  },
+  {
+   "q": "Zaxmda bitta kontaktda yuqish xavfi qancha?",
+   "c": "10-30 foiz",
+   "w": [
+    "2-5 foiz",
+    "3-6 foiz",
+    "1-10 foiz"
+   ],
+   "x": "«Yuqish xavfi bitta kontaktda 10-30 foiz.»"
+  },
+  {
+   "q": "Zaxm shankri qanday ko'rinishda bo'ladi?",
+   "c": "Yagona, og'riqsiz, qattiq asosli",
+   "w": [
+    "Ko'p, og'riqli, yumshoq asosli",
+    "Tarqoq, og'riqli, yumshoq",
+    "Yagona, og'riqli, yumshoq asosli"
+   ],
+   "x": "«Zaxm shankri (qattiq shankr): yagona, og'riqsiz, qattiq asosli, yumaloq, tiniq chegarali yara»"
+  },
+  {
+   "q": "Ikkilamchi zaxm shankrdan necha hafta o'tgach boshlanadi?",
+   "c": "6-12 hafta",
+   "w": [
+    "3-6 hafta",
+    "3 hafta",
+    "10-90 kun"
+   ],
+   "x": "«Shankrdan 6-12 hafta o'tgach: tarqoq toshma»"
+  },
+  {
+   "q": "Davolanmagan zaxmning necha foizida uchlamchi davr rivojlanadi?",
+   "c": "15-40 foizida",
+   "w": [
+    "20-30 foizida",
+    "2-5 foizida",
+    "10-14 foizida"
+   ],
+   "x": "«Davolanmagan zaxmning 15-40 foizida 3-15 yildan keyin»"
+  },
+  {
+   "q": "RPR va VDRL testlari qaysi antigen bilan reaksiya beradi?",
+   "c": "Kardiolipin-lesitin-xolesterol",
+   "w": [
+    "Treponema lipoproteinlari",
+    "Polisaxarid antigen",
+    "Rekombinant oqsillar"
+   ],
+   "x": "«RPR (rapid plasma reagin) va VDRL kardiolipin-lesitin-xolesterol antigeni bilan reaksiya beradi»"
+  },
+  {
+   "q": "Davodan keyin ham umrbod musbat qoladigan testlar qaysilar?",
+   "c": "Spesifik treponema testlari",
+   "w": [
+    "Nospesifik reagin testlari",
+    "Qorong'i maydon mikroskopiyasi",
+    "Likvor tekshiruvlari"
+   ],
+   "x": "«TPHA/TPPA (agglyutinatsiya), FTA-abs (immunofluoressensiya), ELISA va xemilyuminessent testlar treponema antigenlariga antitelolarni aniqlaydi. Spesifik, umrbod musbat bo'ladi (davo bilan ham).»"
+  },
+  {
+   "q": "Erta zaxmda benzatin benzilpenitsillin necha doza yuboriladi?",
+   "c": "Bitta doza",
+   "w": [
+    "Haftasiga 3 doza",
+    "Ikki doza",
+    "10-14 kun davomida"
+   ],
+   "x": "«erta zaxmda bitta doza (2,4 mln birlik), kech va noaniq muddatda haftasiga 3 doza»"
+  },
+  {
+   "q": "Yarisch-Gerksgeymer reaksiyasi davo boshlanganidan qachon paydo bo'ladi?",
+   "c": "2-24 soatdan keyin",
+   "w": [
+    "10-90 kun o'tgach",
+    "3-15 yildan keyin",
+    "1 yildan keyin"
+   ],
+   "x": "«Davo boshlanganidan 2-24 soatdan keyin: isitma, titroq, bosh og'rig'i»"
+  },
+  {
+   "q": "Davo muvaffaqiyatli bo'lganini qaysi o'zgarish ko'rsatadi?",
+   "c": "Titr 4 barobar pasayishi",
+   "w": [
+    "Yolg'on musbat natija",
+    "Titr umrbod musbat qolishi",
+    "Manfiy natija bo'lishi"
+   ],
+   "x": "«RPR/VDRL titri 4 barobar pasayishi muvaffaqiyat»"
+  }
+ ]
+}

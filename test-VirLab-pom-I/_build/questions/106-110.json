@@ -1,0 +1,532 @@
+{
+ "106": [
+  {
+   "q": "Zardob kasalligida asosan qaysi tur mexanizm ishtirok etadi?",
+   "c": "III tur (immun komplekslar)",
+   "w": [
+    "I tur (urtikariya)",
+    "II tur (gemolitik anemiya)",
+    "IV tur (T-hujayralar)"
+   ],
+   "x": "«Zardob kasalligi asosan III tur (immun komplekslar), lekin I tur (urtikariya) va IV tur elementlari ham bo'ladi.»"
+  },
+  {
+   "q": "Geterologik zardob yuborilgandan necha kundan keyin zardob kasalligi belgilari paydo bo'ladi?",
+   "c": "7-12 kundan keyin",
+   "w": [
+    "4-8 kundan keyin",
+    "1-3 kundan keyin",
+    "3-7 kundan keyin"
+   ],
+   "x": "«Geterologik zardob yoki dori yuborilgandan 7-12 kundan keyin isitma, toshma, bo'g'im og'rig'i paydo bo'ladi.»"
+  },
+  {
+   "q": "Atopik astmaning kechki fazasida qaysi hujayralar ishtirok etadi?",
+   "c": "Eozinofillar va Th2 hujayralar",
+   "w": [
+    "Mast hujayralar va IgE",
+    "Immun komplekslar va komplement",
+    "Limfotsit va granuloma"
+   ],
+   "x": "«Atopik astma I tur (IgE, mast hujayralar) bilan boshlanib, kechki fazada eozinofillar, Th2 hujayralar va IV tur yallig'lanishni o'z ichiga oladi.»"
+  },
+  {
+   "q": "Bronxial astmada surunkali yallig'lanish nimaga olib keladi?",
+   "c": "Bronx devori o'zgarishiga",
+   "w": [
+    "O'pka fibroziga",
+    "Fibroz va granuloma",
+    "Eozinofiliya paydo bo'lishiga"
+   ],
+   "x": "«Surunkali yallig'lanish bronx devori o'zgarishiga (remodeling) olib keladi. Davo ham yallig'lanishga qaratiladi (inhalyatsion steroid).»"
+  },
+  {
+   "q": "Penitsillinning II tur reaksiyasi qaysi holat bilan namoyon bo'ladi?",
+   "c": "Gemolitik anemiya",
+   "w": [
+    "Anafilaksiya va urtikariya",
+    "Zardob kasalligi",
+    "Kontakt dermatit, toshma"
+   ],
+   "x": "«Penitsillin I tur (anafilaksiya), II tur (gemolitik anemiya), III tur (zardob kasalligi) va IV tur (kontakt dermatit, toshma) reaksiyalar chaqirishi mumkin.»"
+  },
+  {
+   "q": "Ekzogen allergik alveolit qaysi mexanizmlar bilan bog'liq?",
+   "c": "III tur va IV tur",
+   "w": [
+    "I tur va II tur",
+    "I tur va IV tur",
+    "II tur va III tur"
+   ],
+   "x": "«Ekzogen allergik alveolit (fermer o'pkasi, parranda boquvchi o'pkasi) III tur (immun kompleks) va IV tur (T-hujayra granuloma) mexanizmlari bilan bog'liq.»"
+  },
+  {
+   "q": "Gipersensitivlik pnevmonitning o'tkir shaklida belgilar qancha vaqtda paydo bo'ladi?",
+   "c": "4-8 soatda",
+   "w": [
+    "1-3 kunda",
+    "7-12 kunda",
+    "4-8 kunda"
+   ],
+   "x": "«O'tkir shakl 4-8 soatda isitma, yo'tal, nafas qisilishi. Surunkali shakl o'pka fibroziga olib keladi.»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqning gemolitik kasalligi qaysi tur reaksiyaga kiradi?",
+   "c": "II tur reaksiya",
+   "w": [
+    "I tur reaksiya",
+    "III tur reaksiya",
+    "IV tur reaksiya"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqning gemolitik kasalligi (rezus-konflikt) II tur reaksiya, ammo ona antitelolari platsentadan o'tishi (IgG)»"
+  },
+  {
+   "q": "Transplantatni rad etishda qaysi tur reaksiya ustun bo'ladi?",
+   "c": "IV tur (T-hujayralar)",
+   "w": [
+    "I tur (IgE)",
+    "II tur (antitelolar)",
+    "III tur (immun komplekslar)"
+   ],
+   "x": "«Transplantatni rad etishda IV tur (T-hujayralar) ustun, ammo antitelolar (II tur, giperostrim rad etish), immun komplekslar (III tur) ham ishtirok etadi.»"
+  },
+  {
+   "q": "Omalizumab qaysi nishonga qaratilgan monoklonal antitelo hisoblanadi?",
+   "c": "Anti-IgE",
+   "w": [
+    "Anti-IL-5",
+    "Anti-IL-4/13",
+    "Antigistamin"
+   ],
+   "x": "«Anti-IgE (omalizumab), anti-IL-5 (mepolizumab), anti-IL-4/13 (dupilumab) monoklonal antitelolari og'ir astma va atopik dermatitda aralash mexanizmlarga ta'sir qiladi.»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Koch hodisasida silga chalingan dengiz cho'chqasiga tuberkulin kiritilganda nima kuzatiladi?",
+   "c": "Joyida nekroz va isitma",
+   "w": [
+    "Infiltrat va vezikula",
+    "Anergiya va isitma",
+    "Papula va qizarish"
+   ],
+   "x": "«Koch (1890) silga chalingan dengiz cho'chqasiga tuberkulin kiritilganda joyida nekroz va isitma, sog'lom hayvonda esa reaksiya yo'qligini ko'rsatdi»"
+  },
+  {
+   "q": "Infeksion allergiya asosan qaysi tur mexanizm bilan rivojlanadi?",
+   "c": "IV turda",
+   "w": [
+    "I turda",
+    "II turda",
+    "III turda"
+   ],
+   "x": "«Infeksion allergiya asosan kechikkan turda (IV): T-limfotsitlar mikrob antigeniga sensibilizatsiya qilinadi, allergen bilan takroriy kontaktda Th1 hujayralar sitokin ajratib, makrofaglarni faollashtiradi.»"
+  },
+  {
+   "q": "Silda tuberkulin allergiyasi infeksiyadan necha hafta o'tgach rivojlanadi?",
+   "c": "4-8 hafta",
+   "w": [
+    "2-3 hafta",
+    "3-4 hafta",
+    "1-2 hafta"
+   ],
+   "x": "«Silda tuberkulin allergiyasi infeksiya (yoki BCG emlashi) dan 4-8 hafta o'tgach rivojlanadi va uzoq saqlanadi.»"
+  },
+  {
+   "q": "Brutsellyozda Byurne sinamasida qaysi preparat ishlatiladi?",
+   "c": "Brusellin sinamasi",
+   "w": [
+    "Tuberkulin sinamasi",
+    "Tulyarin sinamasi",
+    "Kandidin sinamasi"
+   ],
+   "x": "«Brutsellyozda Byurne sinamasi (brusellin) kechikkan reaksiya bilan musbat bo'ladi.»"
+  },
+  {
+   "q": "Teri sinamasi natijasi nima bilan o'lchanadi?",
+   "c": "Papula diametri",
+   "w": [
+    "Qizarish diametri",
+    "Vezikula diametri",
+    "Nekroz diametri"
+   ],
+   "x": "«natija 24-72 soatdan keyin papula (infiltrat) diametri bilan o'lchanadi. Qizarish emas, infiltrat muhim.»"
+  },
+  {
+   "q": "Allergik sinamalarning manfiy bo'lishi qaysi holatlarda kuzatiladi?",
+   "c": "OIV va og'ir sil",
+   "w": [
+    "Brutsellyoz va tulyaremiya",
+    "Revmatizm va glomerulonefrit",
+    "BCG emlashi va mikoz"
+   ],
+   "x": "«Anergiya - OIV, og'ir sil, qizamiq, kimyoterapiya, steroidlar va qariyalikda allergik sinamalarning manfiy bo'lishi.»"
+  },
+  {
+   "q": "Streptokokk M-oqsili va yurak miozi o'rtasidagi kross-reaksiya mexanizmi qanday ataladi?",
+   "c": "Molekulyar mimikriya",
+   "w": [
+    "Immunologik xotira",
+    "Desensibilizatsiya jarayoni",
+    "Superantigenlar ta'siri"
+   ],
+   "x": "«A guruh streptokokk M-oqsili va yurak to'qimasi miozini kross-reaksiya qiladi (molekulyar mimikriya), revmatik isitma va yurak kasalligi rivojlanadi.»"
+  },
+  {
+   "q": "Gillen-Barre sindromi qaysi infeksiya bilan bog'liq?",
+   "c": "Kampilobakter infeksiyasi",
+   "w": [
+    "Streptokokk infeksiyasi",
+    "Sitomegalovirus infeksiyasi",
+    "Toksoplazmoz infeksiyasi"
+   ],
+   "x": "«Misollar: Gillen-Barre sindromi (kampilobakter), revmatik isitma, reaktiv artrit.»"
+  },
+  {
+   "q": "Infeksion allergik astmada atopik turdan farqli nima kuzatiladi?",
+   "c": "Allergenlar topilmaydi",
+   "w": [
+    "Teri sinamasi musbat bo'ladi",
+    "Giperergik reaksiya kuzatiladi",
+    "Sensibilizatsiya yo'qoladi"
+   ],
+   "x": "«Infeksion allergik astma bronx infeksiyalari (virus, bakteriya) fonida rivojlanadi: mikroblar antigeniga sensibilizatsiya, bronx yallig'lanishi, spazm. Atopik turdan farqli, allergenlar topilmaydi.»"
+  },
+  {
+   "q": "Silga shubhali bemor namunalari bilan qayerda ishlanadi?",
+   "c": "BSL-3 shkafda",
+   "w": [
+    "BSL-2 shkafda",
+    "BSL-1 shkafda",
+    "BSL-4 shkafda"
+   ],
+   "x": "«Silga shubhali bemor namunalari bilan ishlash BSL-3 shkafda.»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Prik-testda natija qancha vaqtdan keyin baholanadi?",
+   "c": "15-20 daqiqada",
+   "w": [
+    "24-72 soatda",
+    "48-96 soatda",
+    "1-4 soatda"
+   ],
+   "x": "«15-20 daqiqada papula (shish) diametri o'lchanadi: 3 mm dan katta musbat deb qaraladi.»"
+  },
+  {
+   "q": "Patch-testda kontakt allergenlar teriga necha soat yopishtiriladi?",
+   "c": "48 soat",
+   "w": [
+    "24 soat",
+    "72 soat",
+    "96 soat"
+   ],
+   "x": "«Kontakt allergenlar teriga alyuminiy kameralar bilan 48 soat yopishtirib qo'yiladi.»"
+  },
+  {
+   "q": "Prik-test va intradermal sinama qaysi tur reaksiyalarni aniqlaydi?",
+   "c": "I tur reaksiyalarni",
+   "w": [
+    "II tur reaksiyalarni",
+    "III tur reaksiyalarni",
+    "IV tur reaksiyalarni"
+   ],
+   "x": "«Prik-test va intradermal I tur, patch-test IV tur reaksiyalarni aniqlaydi.»"
+  },
+  {
+   "q": "Prik-testda manfiy nazorat sifatida nima qo'llanadi?",
+   "c": "Fiziologik eritma",
+   "w": [
+    "Allergen tomchisi",
+    "Gistamin tomchisi",
+    "Adrenalin eritma"
+   ],
+   "x": "«Gistamin musbat, fiziologik eritma manfiy nazorat sifatida qo'llanadi.»"
+  },
+  {
+   "q": "Zardob triptazasi anafilaksiyadan qancha vaqt o'tgach oshadi?",
+   "c": "1-4 soat o'tgach",
+   "w": [
+    "15-20 daqiqa o'tgach",
+    "4-8 soat o'tgach",
+    "24-72 soat o'tgach"
+   ],
+   "x": "«Zardob triptazasi mast hujayra faollashuvining belgisi: anafilaksiyadan 1-4 soat o'tgach oshadi.»"
+  },
+  {
+   "q": "Komponentli tashxis nimani aniqlaydi?",
+   "c": "Molekulalarga qarshi IgE",
+   "w": [
+    "Umumiy IgE miqdori",
+    "Eozinofillar soni",
+    "Mast hujayra faollashuvi"
+   ],
+   "x": "«Komponentli tashxis (molekulyar allergologiya) allergen manbaining alohida molekulalariga (masalan, Bet v 1, Ara h 2) qarshi IgE ni aniqlaydi.»"
+  },
+  {
+   "q": "Limfotsit transformatsiya testi va IGRA nimani aniqlaydi?",
+   "c": "T-hujayra sensibilizatsiyasini",
+   "w": [
+    "Bazofil degranulyatsiyasini",
+    "Spesifik IgE miqdorini",
+    "Zardob triptazasini"
+   ],
+   "x": "«Limfotsit transformatsiya testi, IFN-gamma ajralish testlari (IGRA) T-hujayra sensibilizatsiyasini aniqlaydi.»"
+  },
+  {
+   "q": "Teri sinamalaridan oldin antigistaminlar necha kun to'xtatiladi?",
+   "c": "3-7 kun",
+   "w": [
+    "1-2 kun",
+    "1-2 hafta",
+    "2-4 hafta"
+   ],
+   "x": "«Teri sinamalaridan oldin antigistaminlar 3-7 kun, steroid mazlar 1-2 hafta to'xtatiladi.»"
+  },
+  {
+   "q": "Allergik testlardan keyin bemor necha daqiqa kuzatiladi?",
+   "c": "30 daqiqa",
+   "w": [
+    "15-20 daqiqa",
+    "1-4 soat",
+    "48 soat"
+   ],
+   "x": "«shoshilinch yordam to'plami (adrenalin, antigistamin, glyukokortikoid, kislorod) tayyor, bemor 30 daqiqa kuzatiladi»"
+  },
+  {
+   "q": "Intradermal sinamada teri ichiga qancha allergen yuboriladi?",
+   "c": "0,02-0,05 ml allergen",
+   "w": [
+    "0,1-0,2 ml allergen",
+    "0,5-1 ml allergen",
+    "3-5 ml allergen"
+   ],
+   "x": "«Teri ichiga 0,02-0,05 ml suyultirilgan allergen yuboriladi. Sezgirroq, ammo anafilaksiya xavfi yuqori.»"
+  }
+ ],
+ "109": [
+  {
+   "q": "Kokklarning diametri qancha bo'ladi?",
+   "c": "0,5-1,5 mkm",
+   "w": [
+    "0,2-0,5 mkm",
+    "1,5-2,5 mkm",
+    "5-10 mkm"
+   ],
+   "x": "«Kokklar sharsimon, diametri 0,5-1,5 mkm, harakatsiz (ba'zilari xivchinli), asosan spora hosil qilmaydi.»"
+  },
+  {
+   "q": "Streptokokklar mikroskopda qanday joylashadi?",
+   "c": "Zanjir",
+   "w": [
+    "Uzum bosh",
+    "Sarsina",
+    "Tetrada"
+   ],
+   "x": "«Joylashishi turli: stafilokokklar uzum bosh kabi, streptokokklar zanjir, pnevmokokklar juft, tetrada, sarsina.»"
+  },
+  {
+   "q": "Tashqi muhitda qaysi kokklar eng chidamli hisoblanadi?",
+   "c": "Stafilokokklar",
+   "w": [
+    "Streptokokklar",
+    "Meningokokklar",
+    "Pnevmokokklar"
+   ],
+   "x": "«Stafilokokklar tashqi muhitda eng chidamli, streptokokklar va meningokokklar kamroq.»"
+  },
+  {
+   "q": "S. aureus burun va halqumda necha foiz tashuvchilik beradi?",
+   "c": "20-40 foiz",
+   "w": [
+    "5-10 foiz",
+    "50-60 foiz",
+    "1-4 foiz"
+   ],
+   "x": "«Burun va halqumdagi tashuvchilik (S. aureus 20-40 foiz, meningokokk 5-10 foiz) kasallik manbai.»"
+  },
+  {
+   "q": "Stafilokokk enterotoksini bilan zaharlanish qancha vaqtda boshlanadi?",
+   "c": "1-6 soatda",
+   "w": [
+    "4-8 soatda",
+    "24-72 soatda",
+    "18-24 soatda"
+   ],
+   "x": "«Stafilokokk enterotoksini oziq-ovqatda (pishloq, krem, go'sht) uzoq saqlanganda hosil bo'ladi va qaynatishga chidamli. Oziq-ovqat bilan zaharlanish 1-6 soatda boshlanadi.»"
+  },
+  {
+   "q": "Katalaza testida stafilokokklarda nima kuzatiladi?",
+   "c": "Pufakchalar paydo bo'ladi",
+   "w": [
+    "Gemoliz paydo bo'ladi",
+    "Yashil zona hosil bo'ladi",
+    "Oltin sariq koloniyalar"
+   ],
+   "x": "«Katalaza testi vodorod peroksidni parchalashni ko'rsatadi: stafilokokklarda pufakchalar paydo bo'ladi, streptokokklarda yo'q.»"
+  },
+  {
+   "q": "Koagulaza testi nimani ajratadi?",
+   "c": "S. aureusni boshqa stafilokokklardan",
+   "w": [
+    "Stafilokokkni streptokokkdan",
+    "Neysseriyani boshqa kokklardan",
+    "Alfa-gemolizni beta-gemolizdan"
+   ],
+   "x": "«Koagulaza testi quyon plazmasining ivishi bilan S. aureusni boshqa stafilokokklardan ajratadi.»"
+  },
+  {
+   "q": "Qonli agarda alfa-gemoliz qanday ko'rinadi?",
+   "c": "Yashil, to'liqsiz",
+   "w": [
+    "Tiniq, to'liq",
+    "Gemoliz yo'q",
+    "Yashil, to'liq"
+   ],
+   "x": "«Qonli agarda alfa-gemoliz (yashil, to'liqsiz: viridans, pnevmokokk), beta-gemoliz (tiniq, to'liq: S. pyogenes, S. aureus), gamma (gemoliz yo'q: enterokokk)»"
+  },
+  {
+   "q": "Sarg'ish-tuzli agarda S. aureus qanday koloniyalar beradi?",
+   "c": "Oltin sariq koloniyalar",
+   "w": [
+    "Tiniq koloniyalar",
+    "Yashil koloniyalar",
+    "Pufakchali koloniyalar"
+   ],
+   "x": "«Sarg'ish-tuzli agarda S. aureus oltin sariq koloniyalar beradi, tuzga chidamli.»"
+  },
+  {
+   "q": "Kokklar kulturalari bilan ishlash biologik xavfsizlikning qaysi darajasida o'tkaziladi?",
+   "c": "BSL-2 darajasida",
+   "w": [
+    "BSL-1 darajasida",
+    "BSL-3 darajasida",
+    "BSL-4 darajasida"
+   ],
+   "x": "«Kokklar kulturalari bilan ishlash BSL-2 darajasida o'tkaziladi: himoya vositalari, shkaf, qo'l gigienasi va chiqindini avtoklavlash.»"
+  },
+  {
+   "q": "Streptokokk, pnevmokokk va meningokokk qaysi yo'l bilan yuqadi?",
+   "c": "Havo-tomchi yo'li",
+   "w": [
+    "Oziq-ovqat yo'li",
+    "Kontakt yo'li",
+    "Suv yo'li"
+   ],
+   "x": "«Streptokokk, pnevmokokk, meningokokk va difteriya aralash infeksiyalari havo-tomchi yo'li bilan yuqadi.»"
+  }
+ ],
+ "110": [
+  {
+   "q": "S. saprophyticus qanday rangli pigment beradi?",
+   "c": "Limon-sariq pigment",
+   "w": [
+    "Oltin-sariq pigment",
+    "Oq pigment",
+    "Pigmentsiz koloniya"
+   ],
+   "x": "«S. aureus ko'pincha oltin-sariq, S. epidermidis oq, S. saprophyticus limon-sariq pigment beradi.»"
+  },
+  {
+   "q": "Stafilokokklar qancha NaCl miqdoriga chidamli?",
+   "c": "10-15 foiz NaCl",
+   "w": [
+    "1-5 foiz NaCl",
+    "20-25 foiz NaCl",
+    "50-60 foiz NaCl"
+   ],
+   "x": "«Stafilokokklar fakultativ anaerob, 35-37 °C, pH 7,2-7,4 da yaxshi o'sadi, oziq muhitga talabchan emas. Tuzga chidamli (10-15 foiz NaCl)»"
+  },
+  {
+   "q": "Stafilokokklarda pigment qaysi haroratda yaxshi hosil bo'ladi?",
+   "c": "20-25 °C haroratda",
+   "w": [
+    "35-37 °C haroratda",
+    "10-45 °C haroratda",
+    "60-80 °C haroratda"
+   ],
+   "x": "«Pigment (karotinoidlar) kislorod va 20-25 °C haroratda yaxshi hosil bo'ladi.»"
+  },
+  {
+   "q": "A oqsili nimani to'sadi?",
+   "c": "Opsonizatsiya va fagotsitozni",
+   "w": [
+    "Koagulaza ishlab chiqarishni",
+    "Biofilm hosil bo'lishini",
+    "Lipaza hosil bo'lishini"
+   ],
+   "x": "«A oqsili IgG ning Fc bo'lagini teskari bog'lab, opsonizatsiya va fagotsitozni to'sadi, komplementni faollashtirishdan himoya qiladi.»"
+  },
+  {
+   "q": "MRSA qaysi gen orqali PBP2a hosil qiladi?",
+   "c": "mecA geni",
+   "w": [
+    "spa geni",
+    "TSST-1 geni",
+    "DNKaza geni"
+   ],
+   "x": "«MRSA mecA geni orqali PBP2a hosil qiladi va barcha beta-laktamlarga chidamli.»"
+  },
+  {
+   "q": "Stafilokokk biofilmida bakteriyalar qanday matriks ichida himoyalanadi?",
+   "c": "Polisaxarid matriks",
+   "w": [
+    "Peptidoglikan matriks",
+    "Oqsil matriks",
+    "Teyxoy matriks"
+   ],
+   "x": "«Stafilokokklar tibbiy asboblar (kateter, protez, klapan) yuzasida biofilm hosil qiladi: polisaxarid matriks ichida bakteriyalar himoyalanadi.»"
+  },
+  {
+   "q": "Stafilokokklar 80 °C da necha daqiqada nobud bo'ladi?",
+   "c": "10 daqiqada",
+   "w": [
+    "30 daqiqada",
+    "60 daqiqada",
+    "3 daqiqada"
+   ],
+   "x": "«Stafilokokklar tashqi muhitda chidamli: quritilgan holda oylab, 60 °C da 30 daqiqa, 80 °C da 10 daqiqa.»"
+  },
+  {
+   "q": "Stafilokokk namunasi 37 °C da necha soat inkubatsiya qilinadi?",
+   "c": "18-24 soat",
+   "w": [
+    "4-8 soat",
+    "48-72 soat",
+    "1-6 soat"
+   ],
+   "x": "«Namuna qonli agar va sarg'ish-tuzli agarga ekiladi, 37 °C da 18-24 soat inkubatsiya.»"
+  },
+  {
+   "q": "Stafilokokklarni streptokokklardan qaysi biokimyoviy xossa ajratadi?",
+   "c": "Katalaza musbat bo'lishi",
+   "w": [
+    "Koagulaza musbat bo'lishi",
+    "Oksidaza musbat bo'lishi",
+    "Mannit fermentlanishi"
+   ],
+   "x": "«Katalaza musbat (vodorod peroksid pufakchalari), oksidaza manfiy: stafilokokklarni streptokokklardan (katalaza manfiy) va mikrokokklardan (oksidaza musbat, mannit) ajratadi.»"
+  },
+  {
+   "q": "D-test qaysi antibiotik uchun induksion chidamlilikni aniqlaydi?",
+   "c": "Klindamitsin",
+   "w": [
+    "Vankomitsin",
+    "Linezolid",
+    "Daptomitsin"
+   ],
+   "x": "«D-test klindamitsinga induksion chidamlilikni aniqlaydi. Natija davo tanlash uchun muhim.»"
+  },
+  {
+   "q": "MRSA antibiogrammada qaysi disk bilan ko'rsatiladi?",
+   "c": "Sefoksitin diski",
+   "w": [
+    "Klindamitsin diski",
+    "Vankomitsin diski",
+    "Linezolid diski"
+   ],
+   "x": "«Aniqlash: sefoksitin disk, mecA/PBP2a. Davo vankomitsin, linezolid, daptomitsin.»"
+  }
+ ]
+}

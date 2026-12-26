@@ -1,0 +1,512 @@
+{
+ "121": [
+  {
+   "q": "A guruh streptokokkining asosiy virulentlik omili nima?",
+   "c": "M oqsili",
+   "w": [
+    "R oqsili",
+    "T oqsili",
+    "Lipoteyxoy kislota"
+   ],
+   "x": "«M oqsili A guruh streptokokkining asosiy virulentlik omili: fagotsitozga qarshi turadi, 100 dan ortiq serotipga ega.»"
+  },
+  {
+   "q": "Lensfild bo'yicha guruhlar qaysi antigen asosida ajratiladi?",
+   "c": "Hujayra devori C-polisaxaridi",
+   "w": [
+    "Hujayra devori peptidoglikani",
+    "Kapsula gialuroni",
+    "Lipoteyxoy kislota"
+   ],
+   "x": "«Lensfild bo'yicha beta-gemolitik streptokokklar hujayra devori C-polisaxaridi antigeniga qarab A, B, C, D, F, G va boshqa guruhlarga bo'linadi.»"
+  },
+  {
+   "q": "Streptokokklarning hujayra devori qaysi oqsillardan iborat?",
+   "c": "M, T va R oqsillari",
+   "w": [
+    "M, S va O oqsillari",
+    "T, C va R oqsillari",
+    "M, T va C oqsillari"
+   ],
+   "x": "«Hujayra devori peptidoglikan, guruhga xos C-polisaxarid, M, T va R oqsillaridan iborat.»"
+  },
+  {
+   "q": "Qonli agarda alfa-gemoliz qanday zona beradi?",
+   "c": "To'liqsiz, yashil zona",
+   "w": [
+    "To'liq, tiniq zona",
+    "Gemoliz yo'q",
+    "Kichik, quruq zona"
+   ],
+   "x": "«Qonli agarda: alfa-gemoliz (to'liqsiz, yashil zona - viridans, pnevmokokk), beta-gemoliz (to'liq, tiniq zona - S. pyogenes, S. agalactiae)»"
+  },
+  {
+   "q": "Qaysi modda ta'siriga pnevmokokk sezgir, viridans streptokokklar esa chidamli?",
+   "c": "Optoxin",
+   "w": [
+    "Bacitracin",
+    "Penitsillin",
+    "Klindamitsin"
+   ],
+   "x": "«Pnevmokokk optoxinga sezgir va safroda eriydi, viridans streptokokklar chidamli.»"
+  },
+  {
+   "q": "CAMP-testi musbat bo'lgan tur qaysi?",
+   "c": "S. agalactiae",
+   "w": [
+    "S. pyogenes",
+    "S. pneumoniae",
+    "Enterokokk"
+   ],
+   "x": "«S. pyogenes pirrolidonil-arilamidaza (PYR) musbat, bacitracinga sezgir; S. agalactiae CAMP-testi musbat, gippurat gidrolizi musbat»"
+  },
+  {
+   "q": "Streptolizin S qanday xossaga ega?",
+   "c": "Kislorodga chidamli, antigen emas",
+   "w": [
+    "Antigen, kislorodga sezgir",
+    "Kislorodga sezgir, antigen emas",
+    "Antigen, kislorodga chidamli"
+   ],
+   "x": "«Streptolizin O (kislorodga sezgir, antigen, ASLO titri tashxisda) va streptolizin S (kislorodga chidamli, antigen emas) eritrotsit, leykotsit va trombotsitlarni eritadi.»"
+  },
+  {
+   "q": "Streptokinaza qanday ta'sir ko'rsatadi?",
+   "c": "Plazminogenni plazminga aylantiradi",
+   "w": [
+    "Fibrinni hosil qiladi",
+    "To'qima bog'lovchi moddasini parchalaydi",
+    "Eritrotsitlarni eritadi"
+   ],
+   "x": "«Streptokinaza plazminogenni plazminga aylantirib, fibrinni eritadi va infeksiyani tarqatadi.»"
+  },
+  {
+   "q": "Streptokokk infeksiyasidan keyingi immunitet qanday xarakterga ega?",
+   "c": "Tip-spesifik",
+   "w": [
+    "Guruhga xos",
+    "Antitoksik",
+    "Mustahkam"
+   ],
+   "x": "«Streptokokk infeksiyasidan keyin immunitet tip-spesifik (M oqsiliga qarshi antitelolar)»"
+  },
+  {
+   "q": "A guruh streptokokklar qaysi diskka sezgir?",
+   "c": "Bacitracin",
+   "w": [
+    "Optoxin",
+    "Safro-eskulin",
+    "Gippurat"
+   ],
+   "x": "«A guruh streptokokklar bacitracin (0,04 birlik) diskiga sezgir (zona), boshqa beta-gemolitik streptokokklar chidamli.»"
+  }
+ ],
+ "122": [
+  {
+   "q": "Streptolizin O hujayra membranasida nima hosil qiladi?",
+   "c": "Teshik",
+   "w": [
+    "Kapsula",
+    "Koloniya",
+    "Gialuron"
+   ],
+   "x": "«Streptolizin O (SLO) kislorodga sezgir, kolesterolga bog'lanib, hujayra membranasida teshik hosil qiladi»"
+  },
+  {
+   "q": "ASLO antitelolar infeksiyadan qancha vaqtdan keyin paydo bo'ladi?",
+   "c": "1-3 haftadan keyin",
+   "w": [
+    "3-4 haftadan keyin",
+    "1 hafta keyin",
+    "10 haftadan keyin"
+   ],
+   "x": "«Kuchli antigen: ASLO antitelolar infeksiyadan 1-3 haftadan keyin paydo bo'ladi.»"
+  },
+  {
+   "q": "Dik reaksiyasi manfiy bo'lsa, nima aniqlanadi?",
+   "c": "Antitoksik immunitet bor",
+   "w": [
+    "Sezuvchanlik bor",
+    "Antitoksin yo'q",
+    "Qizarish paydo bo'ladi"
+   ],
+   "x": "«Dik reaksiyasi - eritrogen toksinning kichik dozasini teriga yuborib, qizarish paydo bo'lishini ko'rsatish (sezuvchanlik, antitoksin yo'q). Antitoksik immunitet bor odamda reaksiya manfiy.»"
+  },
+  {
+   "q": "Toksik shok sindromida o'lim darajasi qancha?",
+   "c": "30-60 foiz",
+   "w": [
+    "3-4 foiz",
+    "1-3 foiz",
+    "10 foiz"
+   ],
+   "x": "«Ko'pincha yumshoq to'qima infeksiyasi (nekrotik fasiit) bilan. O'lim 30-60 foiz.»"
+  },
+  {
+   "q": "Nekrotik fasiitda shoshilinch qaysi muolaja o'tkaziladi?",
+   "c": "Jarrohlik debridman",
+   "w": [
+    "Dik reaksiyasi",
+    "Anatoksin yuborish",
+    "Lateks-agglyutinatsiya"
+   ],
+   "x": "«Shoshilinch jarrohlik debridman va yuqori doza penitsillin + klindamitsin davo.»"
+  },
+  {
+   "q": "S5a peptidaza qaysi omilni parchalaydi?",
+   "c": "Komplementning C5a omilini",
+   "w": [
+    "Plazminogenni",
+    "Gialuron kislotasini",
+    "Fibrinogenni"
+   ],
+   "x": "«S5a peptidaza komplementning xemotaktik C5a omilini parchalab, neytrofillarning jalb qilinishini kamaytiradi.»"
+  },
+  {
+   "q": "A guruh streptokokk kapsulasi nima uchun immunogen emas?",
+   "c": "Odam to'qimasiga o'xshashligi",
+   "w": [
+    "Kislorodga chidamliligi",
+    "Zardobda inaktivlanishi",
+    "Lizogen fag kodlashi"
+   ],
+   "x": "«A guruh streptokokk kapsulasi gialuron kislotasidan iborat, odam to'qimasiga o'xshashligi sababli immunogen emas.»"
+  },
+  {
+   "q": "speB geni qayerda joylashgan?",
+   "c": "Xromosomada",
+   "w": [
+    "Bakteriofag genomida",
+    "Lizogen fag genomida",
+    "Pirogen toksin genomida"
+   ],
+   "x": "«Toksin genlari (speA, speC, ssa) bakteriofag genomida, speB xromosomada joylashgan.»"
+  },
+  {
+   "q": "ASLO titri qancha bo'lsa patologik hisoblanadi?",
+   "c": "200 IU/ml dan yuqori",
+   "w": [
+    "10 IU/ml dan yuqori",
+    "50 IU/ml dan yuqori",
+    "200 IU/ml dan kam"
+   ],
+   "x": "«ASLO lateks-agglyutinatsiya yoki turbidimetriya bilan aniqlanadi: titr 200 IU/ml dan yuqori (bolalarda 250-333) patologik.»"
+  },
+  {
+   "q": "Qaysi antibiotik toksin sintezini to'sadi?",
+   "c": "Klindamitsin",
+   "w": [
+    "Penitsillin",
+    "Benzatin penitsillin",
+    "Venadan immunoglobulin"
+   ],
+   "x": "«Antibiotikdan klindamitsin va linezolid toksin sintezini to'sadi, penitsillin esa bakteriyani o'ldiradi.»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Chaqaloq sepsisi va meningitini qaysi guruh streptokokki chaqiradi?",
+   "c": "B guruh",
+   "w": [
+    "A guruh",
+    "C guruh",
+    "D guruh"
+   ],
+   "x": "«S. agalactiae (B guruh) - chaqaloq sepsisi va meningiti, homilador ayollarda infeksiya.»"
+  },
+  {
+   "q": "Tish kariesi sababchisi bo'lgan streptokokklar guruhi qaysi?",
+   "c": "Viridans guruhi",
+   "w": [
+    "A guruh",
+    "Enterokokklar",
+    "Pnevmokokk"
+   ],
+   "x": "«Viridans guruhi (S. mutans, S. sanguinis, S. mitis) og'iz mikroflorasi, tish kariesi va infeksion endokardit (yurak klapani) sababchisi.»"
+  },
+  {
+   "q": "Skarlatinada toshma qachon paydo bo'ladi?",
+   "c": "1-2 kunda",
+   "w": [
+    "7-10 kunda",
+    "2-4 haftada",
+    "0-7 kunda"
+   ],
+   "x": "«Toshma 1-2 kunda paydo bo'lib, keyin teri ko'chadi.»"
+  },
+  {
+   "q": "Revmatizm anginadan qancha vaqt keyin rivojlanadi?",
+   "c": "2-4 hafta keyin",
+   "w": [
+    "1-3 hafta keyin",
+    "2-4 kundan keyin",
+    "10 kundan keyin"
+   ],
+   "x": "«Revmatizm (o'tkir revmatik isitma) A guruh streptokokk anginasidan 2-4 hafta keyin yurak (kardit), bo'g'im (artrit), asab (xoreya), teri (halqasimon eritema) zararlanishi.»"
+  },
+  {
+   "q": "Post-streptokokk glomerulonefritda buyrak glomerulalarida nima cho'kadi?",
+   "c": "Immun komplekslar",
+   "w": [
+    "Streptokinaza",
+    "Gialuronidaza",
+    "Bakteriofaglar"
+   ],
+   "x": "«A guruh streptokokki infeksiyasidan (angina yoki teri infeksiyasi) 1-3 hafta keyin immun komplekslar buyrak glomerulalarida cho'kib, gematuriya, shish, gipertoniya chaqiradi.»"
+  },
+  {
+   "q": "Streptokokk infeksiyalarida tanlangan dori qaysi?",
+   "c": "Penitsillin",
+   "w": [
+    "Klindamitsin",
+    "Vankomitsin",
+    "Ampitsillin"
+   ],
+   "x": "«Penitsillin (benzilpenitsillin, fenoksimetilpenitsillin, benzatin penitsillin) - tanlangan dori.»"
+  },
+  {
+   "q": "B guruh streptokokkining kech shaklida chaqaloqlarda qaysi kasallik rivojlanadi?",
+   "c": "Meningit",
+   "w": [
+    "Sepsis",
+    "Pnevmoniya",
+    "Endokardit"
+   ],
+   "x": "«B guruh streptokokki chaqaloqlarda erta (0-7 kun, sepsis, pnevmoniya) va kech (7 kundan keyin, meningit) kasallik chaqiradi.»"
+  },
+  {
+   "q": "Homilador ayollarda B guruh uchun skrining qachon o'tkaziladi?",
+   "c": "35-37 haftada",
+   "w": [
+    "10-15 haftada",
+    "20-25 haftada",
+    "40-42 haftada"
+   ],
+   "x": "«Homilador ayollarda 35-37 haftada skrining va tug'ruq paytida antibiotik profilaktikasi.»"
+  },
+  {
+   "q": "Rojista qanday kasallik?",
+   "c": "Terining o'tkir yallig'lanishi",
+   "w": [
+    "Yuza yiringli infeksiya",
+    "Teri osti yallig'lanishi",
+    "Qobiq va pufakchalar"
+   ],
+   "x": "«Rojista (erizipelas) - terining o'tkir yallig'lanishi: aniq chegarali qizil, issiq, og'riqli dog', isitma.»"
+  },
+  {
+   "q": "Angina va skarlatina qaysi yo'l bilan yuqadi?",
+   "c": "Havo-tomchi yo'li",
+   "w": [
+    "Kontakt yo'li",
+    "Oziq-ovqat yo'li",
+    "Tug'ruq yo'li"
+   ],
+   "x": "«Yuqish havo-tomchi yo'li (angina, skarlatina), kontakt (impetigo, rojista), oziq-ovqat (sut, tuxum salati).»"
+  }
+ ],
+ "124": [
+  {
+   "q": "Skarlatinadan keyingi antitoksik immunitet qancha saqlanadi?",
+   "c": "Umrbod",
+   "w": [
+    "7-10 kun",
+    "2-3 hafta",
+    "10 kun"
+   ],
+   "x": "«Skarlatina eritrogen toksiniga qarshi antitoksik immunitet umrbod saqlanadi va qayta skarlatinadan himoya qiladi»"
+  },
+  {
+   "q": "Nospesifik himoyada streptokokklarni qaysi omillar yo'qotadi?",
+   "c": "Fagotsitoz, komplement, lizotsim",
+   "w": [
+    "Antitoksin, ASLO, anti-DNKaza",
+    "Opsonizatsiyalovchi M-antitelolar",
+    "Th1 va Th17 hujayralar"
+   ],
+   "x": "«Fagotsitoz (neytrofillar, makrofaglar), komplement va lizotsim streptokokklarni yo'qotadi.»"
+  },
+  {
+   "q": "Angina chiqishlarida kontaktlar necha kun kuzatiladi?",
+   "c": "7 kun",
+   "w": [
+    "3 kun",
+    "14 kun",
+    "30 kun"
+   ],
+   "x": "«Skarlatina va angina chiqishlarida bemor izolyatsiya qilinadi (10 kun yoki davo tugaguncha), kontaktlar 7 kun kuzatiladi»"
+  },
+  {
+   "q": "Halqum tashuvchilari qaysi dorilar bilan sanatsiya qilinadi?",
+   "c": "Penitsillin yoki sefalosporin",
+   "w": [
+    "Klindamitsin yoki gentamitsin",
+    "Linezolid yoki daptomitsin",
+    "Parasetamol yoki ampitsillin"
+   ],
+   "x": "«Halqum tashuvchilari penitsillin yoki sefalosporin (10 kun) bilan sanatsiya qilinadi.»"
+  },
+  {
+   "q": "Revmatizmda benzatin penitsillin qanday muddatda beriladi?",
+   "c": "3-4 haftada",
+   "w": [
+    "3-4 kun",
+    "2-3 hafta",
+    "7-10 kun"
+   ],
+   "x": "«Ikkilamchi - revmatizm bilan og'rigan bemorlarga benzatin penitsillin har 3-4 haftada (yurak shikastlanishi bo'lsa uzoq yillar, ba'zan umrbod).»"
+  },
+  {
+   "q": "Tug'ruqda antibiotik chaqaloq erta sepsisini qancha kamaytiradi?",
+   "c": "80 foizdan ko'proq",
+   "w": [
+    "10 foizdan ko'proq",
+    "100 foizdan ko'proq",
+    "3-4 foizdan ko'proq"
+   ],
+   "x": "«Musbat bo'lsa, tug'ruq paytida venadan penitsillin yoki ampitsillin beriladi. Bu chaqaloq erta sepsisini 80 foizdan ko'proq kamaytiradi.»"
+  },
+  {
+   "q": "Benzatin penitsillin A guruh infeksiyasida qanday yuboriladi?",
+   "c": "Mushak ichiga, bitta doza",
+   "w": [
+    "Venadan, bitta doza",
+    "Ichish, 10 kun",
+    "Mushak ichiga, 10 kun"
+   ],
+   "x": "«fenoksimetilpenitsillin ichish (10 kun), benzatin penitsillin mushak ichiga (bitta doza).»"
+  },
+  {
+   "q": "Enterokokk endokarditi qaysi dorilar bilan davolanadi?",
+   "c": "Ampitsillin + gentamitsin",
+   "w": [
+    "Benzilpenitsillin + klindamitsin",
+    "Makrolid + sefalosporin",
+    "Linezolid + parasetamol"
+   ],
+   "x": "«enterokokk endokarditi ampitsillin + gentamitsin bilan, VRE da linezolid yoki daptomitsin bilan davolanadi.»"
+  },
+  {
+   "q": "A guruh streptokokkida qaysi antibiotiklarga chidamlilik ortmoqda?",
+   "c": "Makrolid va klindamitsin",
+   "w": [
+    "Penitsillin va sefalosporin",
+    "Benzilpenitsillin va ampitsillin",
+    "Gentamitsin va linezolid"
+   ],
+   "x": "«A guruh streptokokkida penitsillinga chidamlilik yo'q, ammo makrolid va klindamitsinga chidamlilik ortmoqda.»"
+  },
+  {
+   "q": "Xavfsiz streptokokk vaksinalari qaysi qism asosida tadqiq qilinmoqda?",
+   "c": "M oqsilining C-qismi",
+   "w": [
+    "M oqsilining N-qismi",
+    "N-asetilglyukozamin",
+    "C5a peptidaza"
+   ],
+   "x": "«Shuning uchun vaksinalar xavfsiz epitoplar (M oqsilining C-qismi) asosida tadqiq qilinmoqda.»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Halqum surtmasi tilni shpatel bilan bosib, qaysi joydan olinadi?",
+   "c": "Halqumning orqa devoridan",
+   "w": [
+    "Til, lunj va tishlardan",
+    "Burun surtmasidan",
+    "Qin-rektal surtmadan"
+   ],
+   "x": "«steril paxta tamponi bilan tonzilla va halqumning orqa devoridan (tilni shpatel bilan bosib) olinadi.»"
+  },
+  {
+   "q": "Material necha soat ichida laboratoriyaga yetkaziladi?",
+   "c": "2 soat ichida",
+   "w": [
+    "24 soat ichida",
+    "10 soat ichida",
+    "6 soat ichida"
+   ],
+   "x": "«Material 2 soat ichida laboratoriyaga yetkaziladi, transport muhiti (Emes, Stuart) ishlatiladi»"
+  },
+  {
+   "q": "A guruh antigenini aniqlovchi test natijasi qancha vaqtda chiqadi?",
+   "c": "10-15 daqiqada",
+   "w": [
+    "18-24 soat",
+    "2 soat ichida",
+    "70-90 daqiqada"
+   ],
+   "x": "«A guruh streptokokk antigenini halqum surtmasidan aniqlash (lateks, immunoxromatografiya) 10-15 daqiqada natija beradi.»"
+  },
+  {
+   "q": "B guruh uchun qaysi boyitish bulyoni ishlatiladi?",
+   "c": "Todd-Xyuitt",
+   "w": [
+    "Emes",
+    "Stuart",
+    "Kolistin-nalidiksin"
+   ],
+   "x": "«Beta-gemolitik koloniyalar tekshiriladi. B guruh uchun boyitish bulyoni (Todd-Xyuitt) ishlatiladi.»"
+  },
+  {
+   "q": "Safro-eskulin testi qaysi mikrobni aniqlaydi?",
+   "c": "Enterokokk",
+   "w": [
+    "Pnevmokokk",
+    "A guruh streptokokki",
+    "B guruh streptokokki"
+   ],
+   "x": "«PYR testi (A guruh musbat), bacitracin sezgirligi, CAMP-test (B guruh), safro-eskulin (D, enterokokk), optoxin (pnevmokokk).»"
+  },
+  {
+   "q": "Juft zardobda titr qanday o'sishi muhim?",
+   "c": "2 barobar va undan ko'p",
+   "w": [
+    "10 barobar va undan ko'p",
+    "Bitta yuqori titr",
+    "1 barobar o'sish"
+   ],
+   "x": "«Juft zardobda 2 barobar va undan ko'p titr o'sishi muhim.»"
+  },
+  {
+   "q": "Endokarditda qon necha marta olinadi?",
+   "c": "3 marta, turli vaqtda",
+   "w": [
+    "2 marta, turli vaqtda",
+    "3 marta, och qoringa",
+    "2 marta, 8-10 ml"
+   ],
+   "x": "«Musbat signalda Gram, subkultura, identifikatsiya va antibiogramma o'tkaziladi. Endokarditda 3 marta, turli vaqtda qon olinadi.»"
+  },
+  {
+   "q": "Lensfild guruhlashda qaysi reaksiya qo'llanadi?",
+   "c": "Lateks-agglyutinatsiya",
+   "w": [
+    "Katalaza testi",
+    "CAMP-test",
+    "Bacitracin sezgirligi"
+   ],
+   "x": "«Hujayra devori C-polisaxaridi ekstraksiya qilinib, guruh spesifik zardoblar bilan presipitatsiya yoki lateks-agglyutinatsiya reaksiyasiga qo'yiladi.»"
+  },
+  {
+   "q": "Pnevmokokkni PZR da qaysi gen aniqlaydi?",
+   "c": "lytA",
+   "w": [
+    "speA",
+    "speB",
+    "emm"
+   ],
+   "x": "«PZR halqum surtmasida A guruh streptokokki DNK sini, B guruh, pnevmokokk (lytA), toksin genlarini (speA, speB) aniqlaydi.»"
+  },
+  {
+   "q": "Qon yoki likvor musbat bo'lsa, natija qanday yetkaziladi?",
+   "c": "Shifokorga telefon orqali",
+   "w": [
+    "Yo'naltirish varaqasi orqali",
+    "Hisobotda izoh sifatida",
+    "Sifat nazorati orqali"
+   ],
+   "x": "«Muhim natija (qon, likvor musbat) shifokorga darhol telefon orqali xabar qilinadi.»"
+  }
+ ]
+}

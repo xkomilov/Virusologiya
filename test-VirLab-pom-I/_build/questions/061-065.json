@@ -1,0 +1,522 @@
+{
+ "061": [
+  {
+   "q": "Frederik Tuort stafilokokk koloniyalarining shaffof bo'lib qolishini qaysi yilda kuzatdi?",
+   "c": "1915 yilda",
+   "w": [
+    "1917 yilda",
+    "1952 yilda",
+    "1940 yilda"
+   ],
+   "x": "«Ingliz bakteriologi Frederik Tuort 1915 yilda stafilokokk kulturasi koloniyalarining shishasimon shaffof bo'lib qolishini (lizis) kuzatdi»"
+  },
+  {
+   "q": "Feliks d'Errel 1917 yilda qaysi bakteriyani o'ldiruvchi filtrdan o'tuvchi agentni topdi?",
+   "c": "Dizenteriya bakteriyasini",
+   "w": [
+    "Vabo vibrionini",
+    "Stafilokokk bakteriyasini",
+    "Ichak tayoqchasini"
+   ],
+   "x": "«Fransuz-kanadalik Feliks d'Errel 1917 yilda dizenteriya bakteriyasini o'ldiruvchi filtrdan o'tuvchi agentni topdi»"
+  },
+  {
+   "q": "Blyashka hosil qiluvchi birliklar soni (BHB) nimani aniqlashda hisoblanadi?",
+   "c": "Fag miqdorini",
+   "w": [
+    "Bakteriya populyatsiyasini",
+    "Toksin miqdorini",
+    "Virus zarrachalarini"
+   ],
+   "x": "«Fag miqdorini aniqlashda blyashka hosil qiluvchi birliklar soni (BHB) hisoblanadi.»"
+  },
+  {
+   "q": "Fag titri qaysi usulda aniqlanadi?",
+   "c": "Ikki qavatli agar usulida",
+   "w": [
+    "Fagoterapiya usulida",
+    "Fag displey usulida",
+    "Liofil quritish usulida"
+   ],
+   "x": "«Fag titri ikki qavatli agar usulida (Grasia): fagli suspenziya va bakteriya suyuq agar bilan qatlamlab ekiladi, blyashkalar soni sanaladi.»"
+  },
+  {
+   "q": "Fagni inaktivlovchi omillar qaysilar?",
+   "c": "Yuqori harorat va kislota",
+   "w": [
+    "Past harorat va qorong'ilik",
+    "Glitserin va liofil quritish",
+    "Qorong'ida saqlash"
+   ],
+   "x": "«Fagni inaktivlovchi omillar: yuqori harorat, kislota, UB nur, ba'zi dezinfektantlar.»"
+  },
+  {
+   "q": "Tibbiyotda qaysi fag turi ishlatiladi?",
+   "c": "Virulent faglar",
+   "w": [
+    "Mo'tadil faglar",
+    "Kolifaglar",
+    "Stafilofaglar"
+   ],
+   "x": "«Tibbiyotda virulent faglar ishlatiladi.»"
+  },
+  {
+   "q": "Fag orqali bakteriyalar o'rtasida genlar ko'chib o'tishi nima deyiladi?",
+   "c": "Transduksiya",
+   "w": [
+    "Lizogen konversiya",
+    "Lizogeniya",
+    "Replikatsiya"
+   ],
+   "x": "«Fag orqali bakteriyalar o'rtasida genlar ko'chib o'tadi (transduksiya).»"
+  },
+  {
+   "q": "Xersh-Chase tajribasi (1952) nimani isbotladi?",
+   "c": "DNK genetik material ekanini",
+   "w": [
+    "RNK genetik material ekanini",
+    "Oqsil genetik material ekanini",
+    "Fag jonli zarracha ekanini"
+   ],
+   "x": "«Xersh-Chase tajribasi (1952) DNK genetik material ekanini isbotladi.»"
+  },
+  {
+   "q": "Suv va oziq-ovqatda kolifaglar topilishi nimadan dalolat beradi?",
+   "c": "Ichak tayoqchasi ifloslanishidan",
+   "w": [
+    "Stafilokokk ifloslanishidan",
+    "Dizenteriya bakteriyasi ifloslanishidan",
+    "Vabo vibrioni ifloslanishidan"
+   ],
+   "x": "«Suv va oziq-ovqatda kolifaglar topilishi ichak tayoqchasi va enterovirus ifloslanishidan dalolat beradi.»"
+  },
+  {
+   "q": "Difteriya tayoqchasi toksini qaysi fag orqali beriladi?",
+   "c": "Beta-fag",
+   "w": [
+    "CTXphi fagi",
+    "Lambda fagi",
+    "T4 fagi"
+   ],
+   "x": "«Difteriya tayoqchasi toksini beta-fag, vabo vibrioni toksini CTXphi fagi, A guruh streptokokk eritrogen toksini fag orqali beriladi.»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Eng ko'p o'rganilgan fag qaysi?",
+   "c": "T-juft",
+   "w": [
+    "Lambda",
+    "Qbeta",
+    "fiX174"
+   ],
+   "x": "«Eng ko'p o'rganilgan fag T-juft (T2, T4) bo'lib, uning tuzilishi namunaviy hisoblanadi.»"
+  },
+  {
+   "q": "Fag boshi (kapsid) qanday shaklda bo'ladi?",
+   "c": "Ikosaedral",
+   "w": [
+    "Ipsimon",
+    "Kubsimon",
+    "Olti burchakli"
+   ],
+   "x": "«Bosh ikosaedral shaklda, oqsil molekulalaridan (kapsomerlar) tuzilgan, o'lchami 40-100 nm.»"
+  },
+  {
+   "q": "Dum ichi bo'sh nay va uni o'rab turuvchi qisqaruvchi qobiqdan iborat fag qaysi oilaga kiradi?",
+   "c": "Myoviridae",
+   "w": [
+    "Siphoviridae",
+    "Podoviridae",
+    "Inoviridae"
+   ],
+   "x": "«Dum ichi bo'sh nay (tayoqcha) va uni o'rab turuvchi qisqaruvchi qobiqdan iborat (Myoviridae).»"
+  },
+  {
+   "q": "M13 fagi qaysi texnologiyada ishlatiladi?",
+   "c": "Fag displey texnologiyasida",
+   "w": [
+    "Fagoterapiya texnologiyasida",
+    "Transduksiya texnologiyasida",
+    "Lizogeniya texnologiyasida"
+   ],
+   "x": "«M13 bakteriyani o'ldirmaydi, fag displey texnologiyasida ishlatiladi.»"
+  },
+  {
+   "q": "T4 fagida qancha juft asos DNK bor?",
+   "c": "169 ming juft asos",
+   "w": [
+    "200 ming juft asos",
+    "3 ming juft asos",
+    "100 ming juft asos"
+   ],
+   "x": "«T4 fagida 169 ming juft asos DNK bor.»"
+  },
+  {
+   "q": "Fag tolalari bakteriya yuzasidagi qaysi tuzilmaga bog'lanadi?",
+   "c": "Retseptorga",
+   "w": [
+    "Kapsidga",
+    "Dum qobig'iga",
+    "Bazal plastinkaga"
+   ],
+   "x": "«Tolalar bakteriya yuzasidagi retseptorga (LPS, oqsil, pili) bog'lanadi.»"
+  },
+  {
+   "q": "Endolizin fag oqsili qanday vazifani bajaradi?",
+   "c": "Bakteriya devorini parchalaydi",
+   "w": [
+    "Membranada teshik hosil qiladi",
+    "Nuklein kislotani yuboradi",
+    "Retseptorga bog'lanadi"
+   ],
+   "x": "«Endolizin (lizin) bakteriya devorini ichkaridan parchalaydi, xolin (holin) membranada teshik hosil qiladi.»"
+  },
+  {
+   "q": "Fag asosan nimadan iborat?",
+   "c": "Oqsil va nuklein kislotadan",
+   "w": [
+    "Lipid va oqsildan",
+    "Nuklein kislota va lipiddan",
+    "Lipid va kapsid"
+   ],
+   "x": "«Fag asosan oqsil (50 foiz) va nuklein kislotadan (50 foiz) iborat.»"
+  },
+  {
+   "q": "Jumbo-faglar genomi nechadan oshadi?",
+   "c": "200 ming juft asosdan",
+   "w": [
+    "169 ming juft asosdan",
+    "3 ming juft asosdan",
+    "100 ming juft asosdan"
+   ],
+   "x": "«Eng katta faglar (jumbo-faglar) genomi 200 ming juft asosdan oshadi.»"
+  },
+  {
+   "q": "Kapsid bakteriyaga genomni kiritish uchun nima hosil qiladi?",
+   "c": "Bosim",
+   "w": [
+    "Retseptor",
+    "Endolizin",
+    "Qobiq"
+   ],
+   "x": "«Kapsid genomni himoya qiladi va bakteriyaga kiritish uchun bosim hosil qiladi.»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Fag bakteriya yuzasidagi retseptorga qaysi qismi bilan bog'lanadi?",
+   "c": "Dum tolalari",
+   "w": [
+    "Oqsil qobig'i",
+    "Nuklein kislota",
+    "Profag"
+   ],
+   "x": "«Fag dum tolalari bilan bakteriya yuzasidagi o'ziga xos retseptorga (LPS, oqsil, teyxoy kislota, pili) bog'lanadi.»"
+  },
+  {
+   "q": "Eklips davrida hujayra ichida nima topilmaydi?",
+   "c": "Tayyor fag",
+   "w": [
+    "Fag genomi",
+    "Sintezlangan oqsillar",
+    "Nuklein kislota"
+   ],
+   "x": "«Fag nuklein kislotasi replikatsiya qilinadi va fag oqsillari sintezlanadi. Bu davrda hujayra ichida tayyor fag topilmaydi.»"
+  },
+  {
+   "q": "T4 fagi ichak tayoqchasida 25-30 daqiqada nechta yangi zarracha hosil qiladi?",
+   "c": "100-200 zarracha",
+   "w": [
+    "50-200 zarracha",
+    "10-40 zarracha",
+    "25-30 zarracha"
+   ],
+   "x": "«Ichak tayoqchasida T4 fagi 25-30 daqiqada 100-200 yangi zarracha hosil qiladi.»"
+  },
+  {
+   "q": "Lizogen holatda repressor oqsil nimani to'sadi?",
+   "c": "Litik genlar ifodasini",
+   "w": [
+    "Fag oqsillari sintezini",
+    "Profag qo'shilishini",
+    "Bakteriya bo'linishini"
+   ],
+   "x": "«Mo'tadil fag genomi hujayra xromosomasiga qo'shiladi (profag, lizogen holat) va bakteriya bilan birga bo'linadi. Repressor oqsil litik genlar ifodasini to'sadi.»"
+  },
+  {
+   "q": "Profagning faollashishida qaysi javob ishga tushadi?",
+   "c": "SOS javobi",
+   "w": [
+    "CRISPR javobi",
+    "Immunitet javobi",
+    "Abortiv infeksiya"
+   ],
+   "x": "«UB nur, kimyoviy moddalar yoki boshqa stress SOS javobini ishga tushiradi, repressor parchalanadi, profag xromosomadan ajraladi va litik sikl boshlanadi (induksiya).»"
+  },
+  {
+   "q": "Lambda fagida lizogeniyani qaysi oqsil boshqaradi?",
+   "c": "CI repressor",
+   "w": [
+    "Cro oqsili",
+    "Endolizin",
+    "Holin oqsili"
+   ],
+   "x": "«CI repressor lizogeniyani, Cro litik siklni boshqaradi.»"
+  },
+  {
+   "q": "Umumiy transduksiyada fag tasodifan nimani oladi?",
+   "c": "Bakteriya DNK bo'lagini",
+   "w": [
+    "Qo'shni genlarni",
+    "Toksin genlarini",
+    "Repressor oqsilini"
+   ],
+   "x": "«Umumiy transduksiyada fag tasodifan bakteriya DNK bo'lagini oladi.»"
+  },
+  {
+   "q": "CRISPR-Cas tizimi xotirada nimani saqlaydi?",
+   "c": "Fag DNK parchalarini",
+   "w": [
+    "Bakteriya DNK parchalarini",
+    "Toksin genlarini",
+    "Retseptor oqsillarini"
+   ],
+   "x": "«CRISPR-Cas fag DNK parchalarini xotirada saqlaydi va qayta kirgan fagni taniydi, uni Cas fermentlari kesadi.»"
+  },
+  {
+   "q": "Fagoterapiyada bakteriya yo'qolgach, fag nima bo'ladi?",
+   "c": "Fag ham yo'qoladi",
+   "w": [
+    "Fag xromosomaga qo'shiladi",
+    "Fag chidamli bo'ladi",
+    "Fag toksin hosil qiladi"
+   ],
+   "x": "«Fag o'zi ko'payadi, bakteriya bor joyda ko'p bo'ladi (o'z-o'zidan dozalash). Bakteriya yo'qolgach, fag ham yo'qoladi.»"
+  },
+  {
+   "q": "Bakteriya fagga chidamli shtamm hosil qilganda nima tiklanadi?",
+   "c": "Antibiotikka sezgirlik",
+   "w": [
+    "Lizogen konversiya",
+    "Fag retseptori",
+    "Virulentlik"
+   ],
+   "x": "«Bakteriya fagga chidamli shtamm hosil qilganda ba'zan antibiotikka sezgirlik tiklanadi, virulentlik pasayadi (evolyutsion savdo).»"
+  }
+ ],
+ "064": [
+  {
+   "q": "Faglarni qaysi omillar inaktivlaydi?",
+   "c": "Kislotali muhit va UB nur",
+   "w": [
+    "Spirt, efir va xloroform",
+    "Fenol va past harorat",
+    "Past harorat va muhit"
+   ],
+   "x": "«Kislotali muhit (pH 3 dan past) va UB nur ularni inaktivlaydi.»"
+  },
+  {
+   "q": "Fagni og'iz orqali berishdan oldin nima ichiladi?",
+   "c": "Natriy gidrokarbonat eritmasi",
+   "w": [
+    "Spirt va efir eritmasi",
+    "Xloroform va fenol eritmasi",
+    "Dezinfektant eritmasi"
+   ],
+   "x": "«og'iz orqali berishdan oldin natriy gidrokarbonat eritmasi ichiladi.»"
+  },
+  {
+   "q": "Fag sezgirligi qaysi usulda tekshiriladi?",
+   "c": "Fagogramma",
+   "w": [
+    "Fag titri reaksiyasi",
+    "Fagotiplash",
+    "Fagovar"
+   ],
+   "x": "«fagogramma (fag preparati tomchisi bakteriya o'sgan agarga tushiriladi, lizis zonasi baholanadi).»"
+  },
+  {
+   "q": "Epidemiya o'chog'ida kontaktlarga fag berilishi qanday nomlanadi?",
+   "c": "Fagoprofilaktika",
+   "w": [
+    "Fagoterapiya",
+    "Fagodiagnostika",
+    "Fagotiplash"
+   ],
+   "x": "«Fagoprofilaktika - infeksiyadan oldin faglar bilan himoya. Epidemiya o'chog'ida kontaktlarga fag beriladi (dizenteriya, salmonellyoz, vabo).»"
+  },
+  {
+   "q": "Fagotiplash bakteriyalarni nimaga qarab tiplarga ajratadi?",
+   "c": "Fagga sezgirlik bo'yicha",
+   "w": [
+    "Antibiotikka sezgirlik bo'yicha",
+    "Toksin hosil qilish bo'yicha",
+    "Kolifag miqdori bo'yicha"
+   ],
+   "x": "«Fagotiplash bakteriyalarni fagga sezgirlik bo'yicha tiplarga (fagovarlar) ajratadi.»"
+  },
+  {
+   "q": "Reporter faglar bakteriyaga kirib nima chiqaradi?",
+   "c": "Yorug'lik",
+   "w": [
+    "Toksin",
+    "Endolizin",
+    "Antitelo"
+   ],
+   "x": "«Lyuminessent genlar bilan o'zgartirilgan reporter faglar bakteriyaga kirib, yorug'lik chiqaradi.»"
+  },
+  {
+   "q": "Fag titri reaksiyasida namunada qo'zg'atuvchi bo'lsa, qo'shilgan fag nima qiladi?",
+   "c": "Ko'payadi",
+   "w": [
+    "Inaktivlanadi",
+    "Yo'qoladi",
+    "Kamayadi"
+   ],
+   "x": "«Namunada qo'zg'atuvchi bor bo'lsa, unga qo'shilgan fag ko'payadi va titr oshadi.»"
+  },
+  {
+   "q": "Fag tanlab ta'sir qilgani uchun nimani buzmaydi?",
+   "c": "Normal mikroflorani",
+   "w": [
+    "Antibiotik sezgirligini",
+    "Fag titrini",
+    "Bakteriya biofilmini"
+   ],
+   "x": "«Fag tanlab ta'sir qiladi va normal mikroflorani buzmaydi, antibiotikka chidamli bakteriyalarga ham ta'sir qiladi»"
+  },
+  {
+   "q": "Fag og'iz orqali qaysi infeksiyalarda qo'llanadi?",
+   "c": "Ichak infeksiyalarida",
+   "w": [
+    "Teri infeksiyalarida",
+    "Siydik yo'li infeksiyalarida",
+    "O'pka infeksiyalarida"
+   ],
+   "x": "«Fag og'iz orqali (ichak infeksiyalarida), mahalliy (yara, kuyish, teri, burun, quloq), in'ektsiya, ingalyatsiya»"
+  },
+  {
+   "q": "Fag chidamlilik tizimlarini kamaytirib, nimani tiklaydi?",
+   "c": "Antibiotik sezgirligini",
+   "w": [
+    "Fag sezgirligini",
+    "Normal mikroflorani",
+    "Fag preparatini"
+   ],
+   "x": "«Fag va antibiotik birga ishlatilganda sinergiya kuzatilishi mumkin: fag biofilmni buzadi, antibiotik bakteriyalarni o'ldiradi. Fag chidamlilik tizimlarini kamaytirib, antibiotik sezgirligini tiklaydi.»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Penitsillinni 1928 yilda kim topdi?",
+   "c": "Fleming",
+   "w": [
+    "Vaksman",
+    "Flori va Chen",
+    "Paster"
+   ],
+   "x": "«Fleming 1928 yilda penitsillinni topdi, Flori va Chen 1940 yilda uni tozaladi va klinikaga olib kirdi (1941).»"
+  },
+  {
+   "q": "Polimiksin qaysi manbadan olinadi?",
+   "c": "Bakteriyalardan",
+   "w": [
+    "Zamburug'lardan",
+    "Aktinomisetlardan",
+    "Sintetik yo'l"
+   ],
+   "x": "«aktinomisetlardan (streptomitsin, tetratsiklin, eritromitsin), bakteriyalardan (polimiksin, gramitsidin) olinadi.»"
+  },
+  {
+   "q": "Bakteritsid antibiotiklar guruhiga qaysi biri kiradi?",
+   "c": "Aminoglikozidlar",
+   "w": [
+    "Tetratsiklinlar",
+    "Makrolidlar",
+    "Xloramfenikol"
+   ],
+   "x": "«bakteritsid antibiotiklar o'ldiradi (beta-laktamlar, aminoglikozidlar, xinolonlar, vankomitsin).»"
+  },
+  {
+   "q": "Immuniteti susaygan va og'ir infeksiyalarda qaysi dorilar afzal?",
+   "c": "Bakteritsid dorilar",
+   "w": [
+    "Bakteriostatik dorilar",
+    "Tor spektrli dorilar",
+    "Sintetik dorilar"
+   ],
+   "x": "«Immuniteti susaygan va og'ir infeksiyalarda bakteritsid dorilar afzal.»"
+  },
+  {
+   "q": "Keng spektrli dorilar nimani ham buzadi?",
+   "c": "Normal mikroflorani",
+   "w": [
+    "Hujayra devorini",
+    "Folat sintezini",
+    "Suyak iligini"
+   ],
+   "x": "«keng spektrli (tetratsiklin, ampitsillin, sefalosporin, karbapenem, floroxinolon) ko'p turga ta'sir qiladi. Keng spektrli dorilar normal mikroflorani ham buzadi.»"
+  },
+  {
+   "q": "Beta-laktamlar peptidoglikan sintezida qaysi fermentni to'sadi?",
+   "c": "Transpeptidaza",
+   "w": [
+    "Dihidrofolat reduktaza",
+    "Dihidropteroat sintetaza",
+    "Beta-laktamaza"
+   ],
+   "x": "«Beta-laktamlar (penitsillinlar, sefalosporinlar, karbapenemlar) peptidoglikan sintezida transpeptidaza (penitsillin bog'lovchi oqsillar) ni to'sadi»"
+  },
+  {
+   "q": "Vankomitsin qaysi moddaga bog'lanib devor sintezini to'sadi?",
+   "c": "Peptidoglikan prekursori",
+   "w": [
+    "Dihidrofolat reduktaza",
+    "Penitsillin bog'lovchi oqsil",
+    "Aminoatsil-tRNK"
+   ],
+   "x": "«Vankomitsin peptidoglikan prekursori D-ala-D-ala ga bog'lanib, devor sintezini to'sadi.»"
+  },
+  {
+   "q": "Rifampitsin qaysi fermentni to'sadi?",
+   "c": "RNK-polimeraza",
+   "w": [
+    "DNK-giraza",
+    "Topoizomeraza IV",
+    "Peptidil transferaza"
+   ],
+   "x": "«Rifampitsin DNK ga bog'liq RNK-polimerazani to'sadi (sil, lepra).»"
+  },
+  {
+   "q": "Sulfanilamid va trimetoprim birgalikdagi preparati qanday nomlanadi?",
+   "c": "Kotrimoksazol",
+   "w": [
+    "Siprofloksatsin",
+    "Klindamitsin",
+    "Gentamitsin"
+   ],
+   "x": "«Birgalikda (kotrimoksazol) folat sintezini ketma-ket to'sib, sinergiya beradi.»"
+  },
+  {
+   "q": "MRSA da nishon o'zgarishi qaysi oqsil orqali yuzaga keladi?",
+   "c": "PBP2a",
+   "w": [
+    "Karbapenemaza",
+    "BLRS",
+    "D-ala-D-ala"
+   ],
+   "x": "«Chidamlilik dori inaktivatsiyasi (beta-laktamaza), nishon o'zgarishi (PBP2a - MRSA), membrana o'tkazuvchanligining pasayishi, chiqaruvchi nasoslar va metabolik aylanma yo'llar orqali yuzaga keladi.»"
+  },
+  {
+   "q": "Ko'p chidamli grammanfiy shtammlarga qarshi so'nggi vosita qaysi?",
+   "c": "Kolistin",
+   "w": [
+    "Vankomitsin",
+    "Metronidazol",
+    "Rifampitsin"
+   ],
+   "x": "«Kolistin grammanfiy bakteriyalarga, ko'p chidamli shtammlarga qarshi so'nggi vosita.»"
+  }
+ ]
+}

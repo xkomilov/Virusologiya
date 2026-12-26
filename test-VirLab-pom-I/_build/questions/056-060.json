@@ -1,0 +1,562 @@
+{
+ "056": [
+  {
+   "q": "Erkin oqimli bug' vegetativ shakllarni qaysi haroratda o'ldiradi?",
+   "c": "100 °C",
+   "w": [
+    "harorat 63-72 °C",
+    "60-80 °C harorat",
+    "harorat 57-59 °C"
+   ],
+   "x": "«Erkin oqimli bug' 100 °C haroratda mikroblarning vegetativ shakllarini 30-60 daqiqada o'ldiradi.»"
+  },
+  {
+   "q": "Tindalizatsiya necha kun ketma-ket o'tkaziladi?",
+   "c": "uch kun",
+   "w": [
+    "24 soat",
+    "2-3 sutka",
+    "30-60 daqiqa"
+   ],
+   "x": "«Fraksion sterilizatsiya (tindalizatsiya, Tindall usuli) bug' oqimida 100 °C da 30-60 daqiqa, uch kun ketma-ket o'tkaziladi.»"
+  },
+  {
+   "q": "Koxning bug' qozonida pastki qismida nima bo'ladi?",
+   "c": "suv",
+   "w": [
+    "to'r",
+    "qopqoq",
+    "oziq muhit"
+   ],
+   "x": "«Koxning bug' apparati - silindr shaklida metall qozon, pastki qismida suv, ustida to'r va yopiq qopqoq.»"
+  },
+  {
+   "q": "Tindalizatsiya qaysi muhitlar uchun ishlatiladi?",
+   "c": "qonli va zardobli muhitlar",
+   "w": [
+    "oddiy GPB muhitlari",
+    "shpris va metall asboblar",
+    "kiyim va choyshab"
+   ],
+   "x": "«Tindalizatsiya 100 °C dan yuqorida buziladigan oziq muhitlar (qonli, zardobli, shakarli, jelatinali, sut) uchun ishlatiladi.»"
+  },
+  {
+   "q": "Sporalarni yo'qotish uchun qanday bug' kerak?",
+   "c": "bosim ostida bug'",
+   "w": [
+    "erkin oqimli bug'",
+    "100 °C dan past bug'",
+    "formalin bug'i"
+   ],
+   "x": "«Sporalar uchun bosim ostida bug' (avtoklav) kerak.»"
+  },
+  {
+   "q": "Sterillangan muhit 37 °C da termostatda qancha saqlanadi?",
+   "c": "2-3 sutka",
+   "w": [
+    "1 sutka",
+    "30-60 daqiqa",
+    "24 soat"
+   ],
+   "x": "«Sterillangan muhit 37 °C da 2-3 sutka termostatda saqlanib, o'sish bo'lmasa steril deb hisoblanadi.»"
+  },
+  {
+   "q": "Bug' dezinfeksiya kameralari qaysi buyumlarni zararsizlantiradi?",
+   "c": "kiyim va choyshab",
+   "w": [
+    "metall asboblar",
+    "oziq muhitlar",
+    "probirka va kolba"
+   ],
+   "x": "«Bug' dezinfeksiya kameralari kiyim, choyshab, matras va yumshoq jihozlarni zararsizlantiradi.»"
+  },
+  {
+   "q": "Qaysi indikator sterilizatsiya samarasini isbotlaydi?",
+   "c": "biologik indikator",
+   "w": [
+    "kimyoviy indikator",
+    "oddiy termometr",
+    "termometr qaydlari"
+   ],
+   "x": "«Biologik indikator sterilizatsiya samarasini isbotlaydi.»"
+  },
+  {
+   "q": "Suyuqliklarni bug' oqimida sterillashda ta'sir vaqti qachondan hisoblanadi?",
+   "c": "o'rtasi 100 °C ga yetganidan",
+   "w": [
+    "qopqoq yopilganidan",
+    "material sovitilganidan",
+    "isitish boshlanganidan"
+   ],
+   "x": "«Vaqt materialning o'rtasi 100 °C ga yetganidan hisoblanadi.»"
+  },
+  {
+   "q": "Bug' qozoni bilan ishlaganda qo'lqop nimadan himoya qiladi?",
+   "c": "kuyishdan",
+   "w": [
+    "namlikdan",
+    "zanglashdan",
+    "qaynashdan"
+   ],
+   "x": "«ishchi kuyishdan himoya qo'lqop kiyadi.»"
+  },
+  {
+   "q": "Oqimli bug' qaysi shakllarni bir yo'la o'ldirmaydi?",
+   "c": "sporalarni",
+   "w": [
+    "vegetativ shakllarni",
+    "oqsillarni",
+    "kulturalarni"
+   ],
+   "x": "«Oqimli bug' sporalarni bir yo'la o'ldirmaydi»"
+  }
+ ],
+ "057": [
+  {
+   "q": "1 atm ortiqcha bosimda avtoklavda suv qaysi haroratda qaynaydi?",
+   "c": "121 °C",
+   "w": [
+    "126 °C",
+    "112 °C",
+    "134 °C"
+   ],
+   "x": "«1 atm ortiqcha bosimda 121 °C, 2 atm da 134 °C.»"
+  },
+  {
+   "q": "Kameradagi havo chiqarilmasa, manometr bosimi yuqori bo'lsa ham nima past qoladi?",
+   "c": "harorat",
+   "w": [
+    "namlik",
+    "vaqt",
+    "hajm"
+   ],
+   "x": "«Kameradagi havo to'liq chiqarilishi shart, aks holda manometr bosimi yuqori bo'lsa ham harorat past qoladi.»"
+  },
+  {
+   "q": "2 atm bosimda 132-134 °C da sterilizatsiya qancha davom etadi?",
+   "c": "5-10 daqiqa",
+   "w": [
+    "15 daqiqa",
+    "20 daqiqa",
+    "60 daqiqa"
+   ],
+   "x": "«132-134 °C (2 atm) da 5-10 daqiqa.»"
+  },
+  {
+   "q": "Suyuqlik idishlari avtoklavga qancha hajmgacha to'ldiriladi?",
+   "c": "2/3 hajmgacha",
+   "w": [
+    "3/4 hajmgacha",
+    "1/2 hajmgacha",
+    "to'liq hajmgacha"
+   ],
+   "x": "«Suyuqlik idishlari 2/3 hajmgacha.»"
+  },
+  {
+   "q": "Avtoklav qopqog'i qachon ochiladi?",
+   "c": "bosim nolga yetganda",
+   "w": [
+    "harorat 134 °C ga yetganda",
+    "isitish boshlanganda",
+    "havo chiqarilganda"
+   ],
+   "x": "«qopqoq faqat bosim nolga yetganda ochiladi.»"
+  },
+  {
+   "q": "Kimyoviy indikatorlar qayerda qo'llanadi?",
+   "c": "har bir paketda",
+   "w": [
+    "har yuklamada",
+    "har hafta",
+    "har bir kamerada"
+   ],
+   "x": "«Ular har bir paketda ishlatiladi.»"
+  },
+  {
+   "q": "Prionlarni inaktivlash uchun 134 °C da kamida necha daqiqa kerak?",
+   "c": "18 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "30 daqiqa",
+    "3 daqiqa"
+   ],
+   "x": "«Ularni inaktivlashtirish uchun 134 °C da kamida 18 daqiqa, shuningdek kuchli natriy gidroksid yoki gipoxlorit kerak.»"
+  },
+  {
+   "q": "Shakarli muhitlar nima maqsadda 112 °C da sterillanadi?",
+   "c": "karamellanish oldini olish",
+   "w": [
+    "bug' o'tishini yaxshilash",
+    "sporalarni o'stirish",
+    "havoni chiqarish"
+   ],
+   "x": "«ayniqsa shakar bor muhitlar 112 °C da 30 daqiqa (karamellanish oldini olish uchun).»"
+  },
+  {
+   "q": "Yuqumli chiqindi avtoklavda 121 °C da qancha vaqt zararsizlantiriladi?",
+   "c": "30-60 daqiqa",
+   "w": [
+    "15-20 daqiqa",
+    "20-30 daqiqa",
+    "1-2 daqiqa"
+   ],
+   "x": "«Yuqumli chiqindi (kulturalar, ishlatilgan idishlar, bog'lov) 121 °C da 30-60 daqiqa, hajmi kattaroq bo'lsa uzoq.»"
+  },
+  {
+   "q": "Kasalxonada katta hajm uchun qaysi avtoklav qo'llanadi?",
+   "c": "gorizontal avtoklav",
+   "w": [
+    "vertikal avtoklav",
+    "ko'chma avtoklav",
+    "vakuumli avtoklav"
+   ],
+   "x": "«Avtoklavlar vertikal (laboratoriya, kichik hajm), gorizontal (kasalxona, katta hajm), ko'chma (maishiy) va vakuumli (fraksion havo chiqarish) turlarda.»"
+  },
+  {
+   "q": "Avtoklavdan oldin asboblarda qaysi qoldiq bug' kirishiga to'sqinlik qiladi?",
+   "c": "organik qoldiq",
+   "w": [
+    "suv qoldig'i",
+    "kimyoviy qoldiq",
+    "paxta qoldig'i"
+   ],
+   "x": "«organik qoldiq (qon, yiring) bug' kirishiga to'sqinlik qiladi.»"
+  }
+ ],
+ "058": [
+  {
+   "q": "Quruq issiq sterilizatsiyada 180 °C da necha daqiqa kerak?",
+   "c": "30 daqiqa",
+   "w": [
+    "60 daqiqa",
+    "150 daqiqa",
+    "2,5 soat"
+   ],
+   "x": "«Asosiy rejimlar: 160 °C da 150 daqiqa (2,5 soat), 170 °C da 60 daqiqa, 180 °C da 30 daqiqa.»"
+  },
+  {
+   "q": "Quruq pechda harorat nima sababdan 200 °C dan oshmaydi?",
+   "c": "qog'oz va paxta kuyadi",
+   "w": [
+    "shisha idish yoriladi",
+    "metall asbob zanglaydi",
+    "kukunlar va yog'lar kuyadi"
+   ],
+   "x": "«Harorat 200 °C dan oshmaydi, chunki qog'oz va paxta kuyadi.»"
+  },
+  {
+   "q": "Ish davomida pech eshigi ochilsa, nima tushadi?",
+   "c": "harorat",
+   "w": [
+    "bosim",
+    "namlik",
+    "havo"
+   ],
+   "x": "«Eshik ish davomida ochilmaydi, aks holda harorat tushadi va vaqt qaytadan hisoblanadi.»"
+  },
+  {
+   "q": "Quruq issiq havoda qaysi materiallar sterillanadi?",
+   "c": "kukunlar va yog'lar",
+   "w": [
+    "rezina va plastik",
+    "qog'oz va matolar",
+    "termolabil eritmalar"
+   ],
+   "x": "«kukunlar, yog'lar, vazelin, talk sterillanadi.»"
+  },
+  {
+   "q": "Quruq pechda qaysi materiallar sterillanmaydi?",
+   "c": "zardoblar va eritmalar",
+   "w": [
+    "qaychi va skalpel",
+    "pipetka va probirka",
+    "vazelin va talk"
+   ],
+   "x": "«zardoblar va termolabil eritmalar yuqori harorat tufayli quruq pechda sterillanmaydi.»"
+  },
+  {
+   "q": "Bakteriologik sirtmoq qaysi usulda sterillanadi?",
+   "c": "olovda kuydirish",
+   "w": [
+    "yoqish",
+    "Paster pechida",
+    "avtoklavlash"
+   ],
+   "x": "«Olovda kuydirish (kalsinatsiya) - bakteriologik sirtmoqni, igna, skalpel ucini spirtovka olovida qizartirib sterillash.»"
+  },
+  {
+   "q": "Yoqish (insineratsiya) maxsus pechlarda qaysi haroratda o'tkaziladi?",
+   "c": "800 °C",
+   "w": [
+    "160 °C",
+    "180 °C",
+    "200 °C"
+   ],
+   "x": "«U maxsus pechlarda 800 °C va undan yuqorida o'tkaziladi.»"
+  },
+  {
+   "q": "Sterillangan buyumlarning yaroqlilik muddati qancha?",
+   "c": "3 kundan 6 oygacha",
+   "w": [
+    "1 kundan 3 oygacha",
+    "6 kundan 3 oygacha",
+    "2 kundan 1 oygacha"
+   ],
+   "x": "«Yaroqlilik muddati qadoqqa bog'liq (3 kundan 6 oygacha).»"
+  },
+  {
+   "q": "Termometr pechning qaysi nuqtasida joylashtiriladi?",
+   "c": "eng sovuq nuqtasida",
+   "w": [
+    "eng issiq nuqtasida",
+    "eshik yonida",
+    "isitgich yonida"
+   ],
+   "x": "«Termometr yoki datchik pechning eng sovuq nuqtasida va material yonida joylashtiriladi.»"
+  },
+  {
+   "q": "Issiq havoning issiqlik o'tkazuvchanligi qanday?",
+   "c": "past",
+   "w": [
+    "yuqori",
+    "bir tekis",
+    "kuchli"
+   ],
+   "x": "«Issiq havoning issiqlik o'tkazuvchanligi past»"
+  },
+  {
+   "q": "Tugagach material qaysi haroratgacha pech ichida sovitiladi?",
+   "c": "60-80 °C gacha",
+   "w": [
+    "160 °C gacha",
+    "200 °C gacha",
+    "180 °C gacha"
+   ],
+   "x": "«Tugagach pech o'chiriladi, material 60-80 °C gacha pech ichida sovitiladi.»"
+  }
+ ],
+ "059": [
+  {
+   "q": "UB nur eng samarali qaysi to'lqin uzunligida ta'sir qiladi?",
+   "c": "254 nm",
+   "w": [
+    "280 nm",
+    "185 nm",
+    "200 nm"
+   ],
+   "x": "«UB nur 200-280 nm diapazonda (UV-C), eng samarali 254 nm da, mikroblar DNK sida qo'shni timin asoslari orasida dimerlar hosil qiladi.»"
+  },
+  {
+   "q": "UB nur DNK ning qo'shni timin asoslari orasida nima hosil qiladi?",
+   "c": "dimerlar",
+   "w": [
+    "erkin radikallar",
+    "ozon",
+    "kimyoviy qoldiq"
+   ],
+   "x": "«mikroblar DNK sida qo'shni timin asoslari orasida dimerlar hosil qiladi.»"
+  },
+  {
+   "q": "Radiatsion sterilizatsiyada odatda qaysi doza ishlatiladi?",
+   "c": "25 kGy",
+   "w": [
+    "2-10 mJ/sm2",
+    "20-100 mJ/sm2",
+    "254 nm"
+   ],
+   "x": "«Odatda 25 kGy doza ishlatiladi. Mikrob soni va chidamliligiga qarab doza tanlanadi.»"
+  },
+  {
+   "q": "Gamma nurlari qaysi manbalardan olinadi?",
+   "c": "kobalt-60 va seziy-137",
+   "w": [
+    "simob bug'li lampalar",
+    "kvars lampalar",
+    "UV-LED lampalar"
+   ],
+   "x": "«Gamma nurlari (kobalt-60, seziy-137), rentgen va tezlashtirilgan elektronlar yuqori energiya bilan DNK ni uzadi va suvdan erkin radikallar hosil qiladi.»"
+  },
+  {
+   "q": "UB nurning asosiy cheklovi nima?",
+   "c": "chuqur kirmaydi",
+   "w": [
+    "chuqur kirib boradi",
+    "ozon hosil qiladi",
+    "kimyoviy qoldiq qoldiradi"
+   ],
+   "x": "«UB nur chuqur kirmaydi: shisha, plastik, chang, organik qoldiq va soya uni to'sadi.»"
+  },
+  {
+   "q": "Fotoreaktivatsiyada shikastlangan DNK qaysi nur ostida tiklanadi?",
+   "c": "ko'rinadigan yorug'lik",
+   "w": [
+    "ultrabinafsha nur",
+    "gamma nurlari",
+    "rentgen nurlari"
+   ],
+   "x": "«UB nur bilan shikastlangan DNK ko'rinadigan yorug'likda fotoliaza fermenti yordamida tiklanishi mumkin (fotoreaktivatsiya).»"
+  },
+  {
+   "q": "Ozon hosil qiluvchi lampadan keyin xonaga kirishdan oldin nima zarur?",
+   "c": "xonani shamollatish",
+   "w": [
+    "lampani almashtirish",
+    "xonani tozalash",
+    "lampani o'chirish"
+   ],
+   "x": "«Xonaga kirishdan oldin shamollatish zarur.»"
+  },
+  {
+   "q": "UB lampa quvvati qaysi asbob bilan tekshiriladi?",
+   "c": "radiometr",
+   "w": [
+    "dozimetr",
+    "test mikroblar",
+    "biologik indikator"
+   ],
+   "x": "«Lampa ishlash vaqti jurnalda yoziladi, quvvati radiometr bilan tekshiriladi, ishlash muddati tugagach almashtiriladi.»"
+  },
+  {
+   "q": "UB nur suvda qaysi xlorga chidamli parazitlarni yo'qotadi?",
+   "c": "kriptosporidiya va giardiya",
+   "w": [
+    "grammanfiy bakteriyalar",
+    "mikobakteriyalar",
+    "sporalar va viruslar"
+   ],
+   "x": "«Xlorga chidamli parazitlar (kriptosporidiya, giardiya) ham yo'qotiladi.»"
+  },
+  {
+   "q": "Radiatsion sterilizatsiya qaysi buyumlar uchun asosiy usul?",
+   "c": "bir martalik buyumlar",
+   "w": [
+    "qayta ishlatiladigan asboblar",
+    "havo va yuzalar",
+    "ichimlik suvi"
+   ],
+   "x": "«Yangi ishlab chiqarilgan bir martalik buyumlar uchun asosiy usul.»"
+  },
+  {
+   "q": "Nurga qaysi mikroblar chidamli?",
+   "c": "sporalar va mikobakteriyalar",
+   "w": [
+    "grammanfiy bakteriyalar",
+    "vegetativ bakteriyalar",
+    "kriptosporidiya va giardiya"
+   ],
+   "x": "«grammanfiy bakteriyalar sezgirroq, sporalar va mikobakteriyalar chidamli, viruslar turli.»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Dekontaminatsiya nima?",
+   "c": "patogenlarni inaktivlash",
+   "w": [
+    "sporalarni to'liq yo'qotish",
+    "dezinfektantni suyultirish",
+    "chiqindini yig'ish va tashish"
+   ],
+   "x": "«Zararsizlantirish (dekontaminatsiya) - materialdagi patogenlarni o'ldirish yoki inaktivlash, uni xavfsiz holatga keltirish.»"
+  },
+  {
+   "q": "Mikrobiologik kulturalar tibbiy chiqindining qaysi toifasiga kiradi?",
+   "c": "V - o'ta xavfli",
+   "w": [
+    "A - oddiy",
+    "G - kimyoviy",
+    "D - radioaktiv"
+   ],
+   "x": "«A (yuqumli xavfsiz, oddiy), B (xavfli, yuqumli), V (o'ta xavfli, mikrobiologik kulturalar), G (kimyoviy, farmatsevtik), D (radioaktiv).»"
+  },
+  {
+   "q": "Qon bor bo'lsa natriy gipoxlorit konsentratsiyasi qancha bo'ladi?",
+   "c": "1 foiz",
+   "w": [
+    "0,1 foiz",
+    "0,5 foiz",
+    "0,1-0,5 foiz"
+   ],
+   "x": "«Natriy gipoxlorit (0,1-0,5 foiz, qon va organik ifloslik bor bo'lsa 1 foiz) keng spektrli, arzon, viruslar, bakteriyalar, sporalarga ta'sir qiladi.»"
+  },
+  {
+   "q": "Ishlatilgan kulturalar avtoklavda 121 °C da necha daqiqa sterillanadi?",
+   "c": "60 daqiqa",
+   "w": [
+    "30 daqiqa",
+    "90 daqiqa",
+    "15 daqiqa"
+   ],
+   "x": "«kulturalar avtoklavga maxsus xaltalarda joylanadi, 121 °C da 60 daqiqa sterillanadi, so'ng chiqindi sifatida yo'q qilinadi.»"
+  },
+  {
+   "q": "Dezinfektant samarasi qaysi omilga bog'liq?",
+   "c": "organik ifloslikka",
+   "w": [
+    "chiqindi toifasiga",
+    "xodimlar o'qitilishiga",
+    "jurnal yuritilishiga"
+   ],
+   "x": "«Dezinfektant samarasi uning konsentratsiyasi, ta'sir vaqti, harorat va organik ifloslikka bog'liq.»"
+  },
+  {
+   "q": "Chiqindi idishi qancha to'lganda yopiladi?",
+   "c": "3/4 to'lganda",
+   "w": [
+    "1/2 to'lganda",
+    "2/3 to'lganda",
+    "to'liq to'lganda"
+   ],
+   "x": "«Idish 3/4 to'lganda yopiladi.»"
+  },
+  {
+   "q": "Yuqumli bo'limdagi kiyim va choyshab qanday tashiladi?",
+   "c": "maxsus xaltada",
+   "w": [
+    "yopiq idishda",
+    "rangli idishda",
+    "alohida idishda"
+   ],
+   "x": "«Yuqumli bo'limdagi kiyim, choyshab maxsus xaltada tashiladi, dezinfektantda ivitiladi yoki yuqori haroratda (90 °C) yuviladi»"
+  },
+  {
+   "q": "O'ta xavfli patogenlar bilan ishlaganda xodim nima kiyadi?",
+   "c": "to'liq himoya kiyimi",
+   "w": [
+    "oddiy xalat",
+    "xalat va niqob",
+    "qo'lqop va ko'zoynak"
+   ],
+   "x": "«Xodim to'liq himoya kiyimi (kombinezon, respirator, qo'lqop) kiyadi.»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkaflari havoni qaysi filtrlar orqali tozalaydi?",
+   "c": "HEPA filtrlar",
+   "w": [
+    "UB filtrlar",
+    "kimyoviy filtrlar",
+    "xlorli filtrlar"
+   ],
+   "x": "«Biologik xavfsizlik shkaflari HEPA filtrlar orqali havoni tozalaydi.»"
+  },
+  {
+   "q": "Zararsizlantirish bilan ishlovchi xodim qaysi infeksiyaga qarshi emlangan bo'ladi?",
+   "c": "gepatit B",
+   "w": [
+    "gepatit C",
+    "kuydirgi",
+    "vabo"
+   ],
+   "x": "«Xodim emlangan (gepatit B) va o'qitilgan bo'ladi.»"
+  },
+  {
+   "q": "Sachragan material ustiga dezinfektantli qog'oz qo'yilgach, qachon yig'iladi?",
+   "c": "30 daqiqadan keyin",
+   "w": [
+    "60 daqiqadan keyin",
+    "10 daqiqadan keyin",
+    "90 daqiqadan keyin"
+   ],
+   "x": "«Sachragan material ustiga dezinfektantli qog'oz yoki mato qo'yiladi, 30 daqiqadan keyin yig'iladi.»"
+  }
+ ]
+}

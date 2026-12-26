@@ -1,0 +1,522 @@
+{
+ "031": [
+  {
+   "q": "Anti-HAV IgM kasallik belgilari paydo bo'lgandan keyin qancha muddat musbat saqlanadi?",
+   "c": "3-6 oy saqlanadi",
+   "w": [
+    "1-2 hafta saqlanadi",
+    "12 soat saqlanadi",
+    "2-7 hafta saqlanadi"
+   ],
+   "x": "«Kasallik belgilari paydo bo'lganda musbat, 3-6 oy (ba'zan 12 oy) saqlanadi.»"
+  },
+  {
+   "q": "Zardob 2-8 °C da qancha vaqt saqlanadi?",
+   "c": "72 soat",
+   "w": [
+    "2-7 hafta",
+    "1-2 hafta",
+    "12 soat"
+   ],
+   "x": "«zardob ajratiladi, 2-8 °C da 72 soat yoki -20 °C da uzoq saqlanadi.»"
+  },
+  {
+   "q": "Gepatit A tashxisida qaysi material asosiy hisoblanadi?",
+   "c": "Zardob",
+   "w": [
+    "Najas",
+    "So'lak",
+    "Siydik"
+   ],
+   "x": "«so'lak (tadqiqot). Zardob asosiy tashxis materiali. Najas va qon epidemiologik tekshiruvlarda PZR uchun.»"
+  },
+  {
+   "q": "Emlashdan keyin antitelo miqdori qanday qiymatdan yuqori bo'lsa himoya darajasi baholanadi?",
+   "c": ">20 mIU/ml",
+   "w": [
+    ">95 foiz",
+    "ALT 500-5000 IU/l",
+    "5 ml qon"
+   ],
+   "x": "«Emlashdan keyin antitelo miqdori (>20 mIU/ml) himoya darajasini baholaydi.»"
+  },
+  {
+   "q": "Najasdan virus RNK sini PZR bilan aniqlash qaysi holatda foydali?",
+   "c": "Chiqishlarda genotiplash",
+   "w": [
+    "Immunitetni tekshirishda",
+    "Fulminant shaklni baholashda",
+    "Emlash holatini aniqlashda"
+   ],
+   "x": "«Najasdan virus RNK sini PZR bilan aniqlash chiqishlarda (genotiplash) foydali.»"
+  },
+  {
+   "q": "Gepatit A da ALT qachon ko'tariladi?",
+   "c": "Sariqlikdan oldin",
+   "w": [
+    "Sariqlikdan keyin",
+    "Emlashdan keyin",
+    "Najasda virus ajralganda"
+   ],
+   "x": "«ishqoriy fosfataza o'rtacha oshadi. ALT sariqlikdan oldin ko'tariladi.»"
+  },
+  {
+   "q": "Protrombin vaqtining uzayishi nimani bildiradi?",
+   "c": "Og'ir shakl belgisi",
+   "w": [
+    "Immunitet belgisi",
+    "O'tgan infeksiya belgisi",
+    "Yengil shakl belgisi"
+   ],
+   "x": "«Protrombin vaqti jigar sintez funksiyasini baholaydi (uzayish og'ir shakl belgisi).»"
+  },
+  {
+   "q": "Anti-HAV IgM manfiy, IgG musbat bo'lsa qanday xulosa qilinadi?",
+   "c": "O'tgan yoki emlangan",
+   "w": [
+    "O'tkir gepatit A",
+    "Sezuvchan holat",
+    "Yolg'on musbat IgM"
+   ],
+   "x": "«IgM manfiy, IgG musbat - o'tgan yoki emlangan.»"
+  },
+  {
+   "q": "Algoritmda anti-HAV IgM manfiy bo'lsa qaysi sabablar ko'rib chiqiladi?",
+   "c": "Gepatit E, autoimmun va dori sabablari",
+   "w": [
+    "Gemoliz, lipemiya va saqlash xatolari",
+    "Epidemiologik anamnez va genotiplash",
+    "Najas va qon PZR natijalari"
+   ],
+   "x": "«Manfiy bo'lsa, gepatit E, autoimmun va dori sabablari ko'rib chiqiladi.»"
+  },
+  {
+   "q": "Bolalarda gepatit A qanday kechadi?",
+   "c": "Ko'pincha belgisiz yoki yengil",
+   "w": [
+    "Ko'pincha fulminant shaklda",
+    "Leykopeniya va limfotsitoz",
+    "Qora siydik va oq najas"
+   ],
+   "x": "«Bolalarda gepatit A ko'pincha belgisiz yoki yengil, shu sababli oiladagi bemor aniqlanganda kontaktlar ham tekshiriladi.»"
+  }
+ ],
+ "032": [
+  {
+   "q": "Dane zarrachasi deb ataladigan HBV virionining diametri qancha?",
+   "c": "Diametri 42 nm",
+   "w": [
+    "Diametri 3,2 nm",
+    "Diametri 10 nm",
+    "Diametri 70 nm"
+   ],
+   "x": "«HBV - Hepadnaviridae oilasining Orthohepadnavirus avlodiga mansub, o'ramli, diametri 42 nm (Dane zarrachasi)»"
+  },
+  {
+   "q": "HBV genomi qanday tuzilgan?",
+   "c": "Qisman ikki zanjirli halqasimon DNK",
+   "w": [
+    "To'liq ikki zanjirli halqasimon DNK",
+    "Bir zanjirli halqasimon DNK",
+    "Qisman ikki zanjirli teskari DNK"
+   ],
+   "x": "«diametri 42 nm (Dane zarrachasi), qisman ikki zanjirli halqasimon DNK (3,2 kb).»"
+  },
+  {
+   "q": "HBV quritilgan qonda qancha vaqt yuqumli bo'ladi?",
+   "c": "7 kun va ko'proq",
+   "w": [
+    "10 soat va ko'proq",
+    "10 daqiqa va ko'proq",
+    "30 daqiqa va ko'proq"
+   ],
+   "x": "«HBV tashqi muhitda chidamli: quritilgan qonda 7 kun va ko'proq yuqumli»"
+  },
+  {
+   "q": "Emlash bo'lmasa, HBsAg musbat onadan chaqaloqqa tug'ruqda yuqish xavfi qancha?",
+   "c": "70-90 foiz",
+   "w": [
+    "90-95 foiz",
+    "30-50 foiz",
+    "20-30 foiz"
+   ],
+   "x": "«HBsAg (va HBeAg) musbat onadan chaqaloqqa tug'ruqda yuqish 70-90 foiz (emlash bo'lmasa)»"
+  },
+  {
+   "q": "Chaqaloqda gepatit B surunkali infeksiyaga o'tish xavfi qancha?",
+   "c": "90 foiz",
+   "w": [
+    "5 foiz",
+    "0,5-1 foiz",
+    "95 foiz"
+   ],
+   "x": "«Surunkali infeksiyaga o'tish xavfi yoshga bog'liq: chaqaloqda 90 foiz, kattalarda 5 foiz.»"
+  },
+  {
+   "q": "Gepatit B qaysi yo'l bilan yuqmaydi?",
+   "c": "Fekal-oral yo'l",
+   "w": [
+    "Perinatal yo'l",
+    "Parenteral yo'l",
+    "Jinsiy aloqa"
+   ],
+   "x": "«Fekal-oral yuqmaydi, havo-tomchi ham yo'q.»"
+  },
+  {
+   "q": "Gepatit B da jigar zararlanishi asosan nimaning natijasi?",
+   "c": "Immun javob, sitotoksik T-hujayralar",
+   "w": [
+    "Virusning bevosita sitotoksik ta'siri",
+    "Virus yuki va cccDNK ko'payishi",
+    "Integratsiya va transkripsiya shabloni yo'qolishi"
+   ],
+   "x": "«jigar zararlanishi virusning bevosita ta'siri emas, asosan immun javob (sitotoksik T-hujayralar) natijasi.»"
+  },
+  {
+   "q": "Gepatotsit yadrosidagi cccDNK qanday vazifani bajaradi?",
+   "c": "Transkripsiya shabloni",
+   "w": [
+    "Himoya antitelosi",
+    "Yuza antigen zarrachasi",
+    "Regulyator antigen"
+   ],
+   "x": "«u transkripsiya shabloni bo'lib, uzoq saqlanadi va virusni to'liq yo'qotishni qiyinlashtiradi.»"
+  },
+  {
+   "q": "Gepatit B ning inkubatsiya davri qancha davom etadi?",
+   "c": "45-180 kun",
+   "w": [
+    "60-90 kun",
+    "12-24 kun",
+    "30-50 kun"
+   ],
+   "x": "«Inkubatsiya davri 45-180 kun (o'rtacha 60-90).»"
+  },
+  {
+   "q": "Chaqaloqlarga vaksinaning birinchi dozasi qachon beriladi?",
+   "c": "Tug'ilgandan 24 soat ichida",
+   "w": [
+    "Tug'ilgandan 7 kun ichida",
+    "Tug'ilgandan 6 oy ichida",
+    "Tug'ilgandan 12 oy keyin"
+   ],
+   "x": "«Chaqaloqlarga tug'ilgandan 24 soat ichida birinchi doza.»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Surunkali gepatit B da HBsAg qancha muddat saqlanadi?",
+   "c": "6 oydan ko'p",
+   "w": [
+    "1-12 hafta",
+    "7 kun",
+    "15-20 daqiqa"
+   ],
+   "x": "«o'tkirda 6 oy ichida yo'qoladi, surunkalida 6 oydan ko'p saqlanadi.»"
+  },
+  {
+   "q": "Anti-HBs nimaning belgisi hisoblanadi?",
+   "c": "Himoya va immunitet belgisi",
+   "w": [
+    "Yuqumlilik markeri",
+    "Serokonversiya belgisi",
+    "Davoga chidamlilik belgisi"
+   ],
+   "x": "«Anti-HBs (yuza antigenga antitelo) himoya va immunitet belgisi»"
+  },
+  {
+   "q": "Anti-HBc IgM nimani ko'rsatadi?",
+   "c": "O'tkir infeksiya belgisi",
+   "w": [
+    "Himoya immuniteti belgisi",
+    "Emlashdan keyingi holat",
+    "O'tgan infeksiya belgisi"
+   ],
+   "x": "«Anti-HBc IgM o'tkir infeksiya belgisi (yoki surunkalida qaytalanish).»"
+  },
+  {
+   "q": "HBeAg nimaning markeri hisoblanadi?",
+   "c": "Virus faol ko'payishi markeri",
+   "w": [
+    "Himoya immuniteti markeri",
+    "Serokonversiya markeri",
+    "Emlash markeri"
+   ],
+   "x": "«HBeAg virus faol ko'payishi va yuqumlilik markeri (HBV DNK yuqori).»"
+  },
+  {
+   "q": "Surunkali gepatit B da davo ko'rsatmasi HBV DNK miqdorining qanday qiymatida belgilanadi?",
+   "c": "DNK >2000 IU/ml",
+   "w": [
+    "DNK <2000 IU/ml",
+    "DNK <0,05 IU/ml",
+    "DNK <10 IU/ml"
+   ],
+   "x": "«Surunkali gepatit B da davo ko'rsatmasi (DNK >2000 IU/ml bilan ALT ko'tarilgan va fibroz).»"
+  },
+  {
+   "q": "Emlangan shaxsda qanday serologik tasvir bo'ladi?",
+   "c": "Faqat anti-HBs musbat",
+   "w": [
+    "Anti-HBs va anti-HBc musbat",
+    "Barcha markerlar manfiy",
+    "HBsAg va anti-HBc IgM musbat"
+   ],
+   "x": "«Emlanganda faqat anti-HBs (+), boshqa markerlar manfiy.»"
+  },
+  {
+   "q": "Yashirin gepatit B da qanday tasvir kuzatiladi?",
+   "c": "HBsAg manfiy, HBV DNK past",
+   "w": [
+    "HBsAg musbat, HBV DNK yuqori",
+    "Anti-HBs musbat, anti-HBc manfiy",
+    "HBsAg musbat, anti-HBe musbat"
+   ],
+   "x": "«Yashirin (occult) gepatit B - HBsAg manfiy, lekin jigarda yoki qonda HBV DNK (past) mavjud.»"
+  },
+  {
+   "q": "YMDD mutatsiyasi qaysi dori bilan bog'liq?",
+   "c": "Lamivudin",
+   "w": [
+    "Rituximab",
+    "Kortikosteroid",
+    "Interferon"
+   ],
+   "x": "«davoga chidamlilik mutatsiyalari (lamivudin YMDD, tenofovir) sekvenslash bilan aniqlanadi.»"
+  },
+  {
+   "q": "HBV reaktivatsiyasi qaysi holatda sodir bo'ladi?",
+   "c": "Immunosupressiya davrida",
+   "w": [
+    "Emlash davrida",
+    "Tuzalish va emlash davrida",
+    "Donor skriningida"
+   ],
+   "x": "«HBV reaktivatsiyasi immunosupressiya (kimyoterapiya, rituximab, kortikosteroid, biologik dori) davrida HBsAg yoki anti-HBc musbat bemorda sodir bo'ladi»"
+  },
+  {
+   "q": "GTSK skrining uchun qaysi tekshiruvlar o'tkaziladi?",
+   "c": "Alfa-fetoprotein va ultratovush",
+   "w": [
+    "HBsAg va anti-HBs titri",
+    "APRI va FIB-4 indekslari",
+    "ALT va bilirubin miqdori"
+   ],
+   "x": "«GTSK skrining uchun alfa-fetoprotein va ultratovush.»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Gepatit C qancha foiz holatda surunkali bo'ladi?",
+   "c": "55-85 foiz",
+   "w": [
+    "70-80 foiz",
+    "10-20 foiz",
+    "95 foiz"
+   ],
+   "x": "«55-85 foiz holatda surunkali bo'ladi va sirroz hamda jigar saratoniga olib kelishi mumkin.»"
+  },
+  {
+   "q": "HCV genomi qanday tuzilgan?",
+   "c": "Musbat qutbli bir zanjirli RNK",
+   "w": [
+    "Manfiy qutbli bir zanjirli RNK",
+    "Musbat qutbli ikki zanjirli RNK",
+    "Musbat qutbli bir zanjirli DNK"
+   ],
+   "x": "«musbat qutbli bir zanjirli RNK (9,6 kb) virusi.»"
+  },
+  {
+   "q": "HCV nechta genotipga ega?",
+   "c": "8 genotip",
+   "w": [
+    "3 genotip",
+    "10 genotip",
+    "4 genotip"
+   ],
+   "x": "«HCV ning 8 genotipi (1-8) va ko'p kichik tipi bor.»"
+  },
+  {
+   "q": "HCV tashqi muhitda qon dog'ida qancha vaqt yuqumli qolishi mumkin?",
+   "c": "3-6 hafta",
+   "w": [
+    "2-26 hafta",
+    "6-10 hafta",
+    "3-5 hafta"
+   ],
+   "x": "«tashqi muhitda qon dog'ida 3-6 hafta yuqumli qolishi mumkin.»"
+  },
+  {
+   "q": "Gepatit C da infeksiyadan keyin himoya immuniteti nima sababdan hosil bo'lmaydi?",
+   "c": "Antitelolar virusni neytrallay olmaydi",
+   "w": [
+    "Virus o'z-o'zidan yo'qoladi",
+    "Virus tashqi muhitda chidamli",
+    "Qon dog'ida yuqumli qolishi mumkin"
+   ],
+   "x": "«Infeksiyadan keyin himoya immuniteti hosil bo'lmaydi: antitelolar virusni to'liq neytrallay olmaydi»"
+  },
+  {
+   "q": "HCV perinatal yo'l bilan qancha foiz hollarda yuqadi?",
+   "c": "3-5 foiz",
+   "w": [
+    "15-45 foiz",
+    "20-30 foiz",
+    "1-4 foiz"
+   ],
+   "x": "«perinatal (3-5 foiz); jinsiy (kam, ko'p sherikli, OIV bor)»"
+  },
+  {
+   "q": "Zamonaviy DAA bilan davolanish qancha davom etadi?",
+   "c": "8-12 hafta",
+   "w": [
+    "10-20 hafta",
+    "20-30 hafta",
+    "12 hafta"
+   ],
+   "x": "«Davolanish 8-12 hafta, 95 foiz va undan ko'p tuzalish (barqaror virusologik javob).»"
+  },
+  {
+   "q": "Qonda HCV RNK infeksiyadan keyin qancha vaqtda paydo bo'ladi?",
+   "c": "1-3 hafta ichida",
+   "w": [
+    "8-12 hafta ichida",
+    "6-10 hafta ichida",
+    "2-26 hafta ichida"
+   ],
+   "x": "«Qonda HCV RNK 1-3 hafta ichida paydo bo'ladi, antitelolar 8-12 haftadan keyin.»"
+  },
+  {
+   "q": "Qaysi yilgacha qon quyilgan bemorlar xavf guruhiga kiradi?",
+   "c": "1992 yilgacha",
+   "w": [
+    "2030 yilgacha",
+    "1945 yilgacha",
+    "20-30 yilgacha"
+   ],
+   "x": "«qon quyilgan bemorlar (1992 yilgacha), tibbiyot xodimlari (igna jarohati)»"
+  },
+  {
+   "q": "Igna jarohati orqali HCV yuqish xavfi qancha?",
+   "c": "1,8 foiz",
+   "w": [
+    "3-6 foiz",
+    "9,6 foiz",
+    "8-12 foiz"
+   ],
+   "x": "«Igna jarohati orqali yuqish xavfi 1,8 foiz atrofida.»"
+  }
+ ],
+ "035": [
+  {
+   "q": "HDV virionining diametri qancha?",
+   "c": "Diametri 36-43 nm",
+   "w": [
+    "Diametri 1,7 nm",
+    "Diametri 24 nm",
+    "Diametri 27 nm"
+   ],
+   "x": "«Virion sharsimon, diametri 36-43 nm.»"
+  },
+  {
+   "q": "Kichik delta antigen (S-HDAg) massasi qancha?",
+   "c": "24 kDa",
+   "w": [
+    "27 kDa",
+    "1,7 kDa",
+    "12 kDa"
+   ],
+   "x": "«kichik (S-HDAg, 24 kDa, replikatsiya) va katta (L-HDAg, 27 kDa, virion yig'ilishi).»"
+  },
+  {
+   "q": "HDV genomi qanday tuzilgan?",
+   "c": "Halqasimon manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "Halqasimon musbat qutbli bir zanjirli RNK",
+    "Halqasimon manfiy qutbli ikki zanjirli RNK",
+    "Halqasimon manfiy qutbli bir zanjirli DNK"
+   ],
+   "x": "«HDV genomi - 1,7 kb halqasimon manfiy qutbli bir zanjirli RNK, o'z-o'zidan juftlashib tayoqcha shaklini oladi.»"
+  },
+  {
+   "q": "HDV RNK sining ribozim faolligi nimada namoyon bo'ladi?",
+   "c": "O'zini avtokatalitik kesadi va bog'laydi",
+   "w": [
+    "O'z polimerazasini kodlaydi",
+    "HBsAg o'ramini kesadi va bog'laydi",
+    "Hujayra RNK-polimerazasini kodlaydi"
+   ],
+   "x": "«o'zini avtokatalitik kesadi va bog'laydi.»"
+  },
+  {
+   "q": "HDV genomini ko'chiruvchi ferment qaysi?",
+   "c": "Hujayra RNK-polimerazasi II",
+   "w": [
+    "Virusning o'z polimerazasi",
+    "L-HDAg oqsili",
+    "S-HDAg oqsili"
+   ],
+   "x": "«HDV genomi hujayra RNK-polimerazasi II tomonidan ko'chiriladi, o'z polimerazasi yo'q.»"
+  },
+  {
+   "q": "L-HDAg qanday vazifani bajaradi?",
+   "c": "Virion yig'ilishini boshlaydi",
+   "w": [
+    "RNK replikatsiyasini kuchaytiradi",
+    "NTCP retseptoriga bog'lanadi",
+    "Antigenom hosil qiladi"
+   ],
+   "x": "«L-HDAg (prenillanish bilan) replikatsiyani to'xtatib, HBsAg bilan yig'ilishni (virion hosil bo'lishi) boshlaydi.»"
+  },
+  {
+   "q": "Koinfeksiyada HDV infeksiyasi necha foiz hollarda tuzaladi?",
+   "c": "90 foiz",
+   "w": [
+    "70-90 foiz",
+    "20-25 foiz",
+    "5 foiz"
+   ],
+   "x": "«koinfeksiya (HBV va HDV bir vaqtda yuqishi, ko'pincha o'tkir gepatit, 90 foiz tuzaladi)»"
+  },
+  {
+   "q": "Qaysi infeksiya varianti og'irroq kechadi va ko'proq sirrozga olib keladi?",
+   "c": "Superinfeksiya",
+   "w": [
+    "Koinfeksiya",
+    "HBV mono-infeksiyasi",
+    "HBsAg tashuvchilik"
+   ],
+   "x": "«Superinfeksiya og'irroq va ko'proq sirrozga olib keladi.»"
+  },
+  {
+   "q": "HDV da sirroz qancha vaqtda rivojlanadi?",
+   "c": "5-10 yilda",
+   "w": [
+    "20-25 yilda",
+    "12-72 yilda",
+    "8 yilda"
+   ],
+   "x": "«tezroq fibroz, sirroz (5-10 yilda), jigar yetishmovchiligi va GTSK.»"
+  },
+  {
+   "q": "Bulevirtid qanday dori hisoblanadi?",
+   "c": "NTCP kirish ingibitori",
+   "w": [
+    "Nukleozid analogi",
+    "Peginterferon alfa",
+    "Ribozim ingibitori"
+   ],
+   "x": "«bulevirtid (NTCP kirish ingibitori, Yevropada tasdiqlangan, 2 mg/kun).»"
+  },
+  {
+   "q": "Surunkali HDV da peginterferon alfa kursi qancha davom etadi?",
+   "c": "48 hafta",
+   "w": [
+    "8 hafta",
+    "12 hafta",
+    "20-25 hafta"
+   ],
+   "x": "«peginterferon alfa (48 hafta, 20-25 foiz javob)»"
+  }
+ ]
+}

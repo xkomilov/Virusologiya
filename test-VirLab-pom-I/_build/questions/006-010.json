@@ -1,0 +1,522 @@
+{
+ "006": [
+  {
+   "q": "Gemagglyutinatsiyani to'xtatish reaksiyasida himoya titri qanday deb qabul qilinadi?",
+   "c": "1:40 va undan yuqori",
+   "w": [
+    "40-60 foiz va undan yuqori",
+    "70-90 foiz va undan yuqori",
+    "75 mg va undan yuqori"
+   ],
+   "x": "«Himoya titri gemagglyutinatsiyani to'xtatish reaksiyasida 1:40 va undan yuqori deb qabul qilinadi.»"
+  },
+  {
+   "q": "Antigen drift qanday o'zgarish hisoblanadi?",
+   "c": "Kichik nuqtaviy mutatsiyalar",
+   "w": [
+    "Genlarning qayta guruhlanishi",
+    "Hayvon va odam viruslari aralashishi",
+    "Interferon yo'lining to'silishi"
+   ],
+   "x": "«Antigen drift - gemagglyutinin va neyraminidaza genlaridagi kichik nuqtaviy mutatsiyalar.»"
+  },
+  {
+   "q": "Antigen shift qaysi jarayon natijasida yuz beradi?",
+   "c": "Qayta guruhlanish (reassortatsiya)",
+   "w": [
+    "Kichik nuqtaviy mutatsiyalar",
+    "Original antigen gunohi",
+    "Interferon javobining pasayishi"
+   ],
+   "x": "«Antigen shift - turli subtip genlarining qayta guruhlanishi (reassortatsiya) natijasida yangi antigenli virus paydo bo'lishi.»"
+  },
+  {
+   "q": "Kattalarda oseltamivir ichish uchun qancha davom ettiriladi?",
+   "c": "5 kun",
+   "w": [
+    "48 soat",
+    "1-2 kun",
+    "6-8 oy oldin"
+   ],
+   "x": "«Oseltamivir ichish uchun 75 mg kuniga 2 marta 5 kun (kattalar).»"
+  },
+  {
+   "q": "Gripp virusining NS1 oqsili qaysi yo'lni to'sadi?",
+   "c": "Interferon yo'lini",
+   "w": [
+    "Neyraminidaza yo'lini",
+    "Gemagglyutinin yo'lini",
+    "Mukotsiliar tozalash yo'lini"
+   ],
+   "x": "«Gripp virusining NS1 oqsili interferon yo'lini to'sadi.»"
+  },
+  {
+   "q": "Amantadin va rimantadin nima sababdan tavsiya etilmaydi?",
+   "c": "Chidamlilik tufayli",
+   "w": [
+    "Allergiya tufayli",
+    "Nojo'ya ta'sirlar tufayli",
+    "Asoratlar tufayli"
+   ],
+   "x": "«Amantadin va rimantadin (M2 kanal ingibitorlari) hozirgi gripp A shtammlarida chidamlilik tufayli tavsiya etilmaydi.»"
+  },
+  {
+   "q": "Kimyoprofilaktika ekspozitsiyadan keyin qancha vaqt ichida beriladi?",
+   "c": "48 soat ichida",
+   "w": [
+    "5 kun ichida",
+    "1-2 kun ichida",
+    "6 oy ichida"
+   ],
+   "x": "«Kontaktdagi xavf guruhlariga oseltamivir yoki baloksavir bilan kimyoprofilaktika beriladi (ekspozitsiyadan keyin 48 soat ichida).»"
+  },
+  {
+   "q": "Gripp vaksinasi tarkibini qaysi tashkilot har yili yangilaydi?",
+   "c": "JSST",
+   "w": [
+    "Ishlab chiqaruvchilar",
+    "Sentinel postlar",
+    "Sog'liqni saqlash vazirligi"
+   ],
+   "x": "«Vaksina tarkibini JSST global gripp kuzatuv tarmog'i ma'lumotlari asosida har yili ikki marta (shimoliy va janubiy yarim shar uchun) yangilaydi.»"
+  },
+  {
+   "q": "CD8 sitotoksik T-limfotsitlar qanday vazifani bajaradi?",
+   "c": "Zararlangan hujayralarni yo'q qiladi",
+   "w": [
+    "Virus chiqishini cheklaydi",
+    "Hujayralarni virusga chidamli qiladi",
+    "Neytrallovchi antitelo hosil qiladi"
+   ],
+   "x": "«CD8 sitotoksik T-limfotsitlar zararlangan hujayralarni yo'q qiladi va tuzalishni tezlashtiradi.»"
+  },
+  {
+   "q": "Gripp emlashining himoya darajasi qancha?",
+   "c": "40-60 foiz",
+   "w": [
+    "70-90 foiz",
+    "6-8 foiz",
+    "1-2 foiz"
+   ],
+   "x": "«Himoya darajasi 40-60 foiz (mos kelganda yuqori), og'ir kasallik va o'limdan himoya ayniqsa muhim.»"
+  }
+ ],
+ "007": [
+  {
+   "q": "Quturish virusi genomi nechta genni kodlaydi?",
+   "c": "5 ta gen",
+   "w": [
+    "12 ta gen",
+    "17 ta gen",
+    "4 ta gen"
+   ],
+   "x": "«Genom - 12 kb bir zanjirli, manfiy qutbli, bo'lakli bo'lmagan RNK. U 5 ta gen: N (nukleoprotein), P (fosfoprotein), M (matriks), G (glikoprotein) va L (RNK polimeraza) ni kodlaydi.»"
+  },
+  {
+   "q": "Quturish virionining diametri qancha bo'ladi?",
+   "c": "Diametri 60-80 nm",
+   "w": [
+    "Uzunligi 130-300 nm",
+    "Diametri 15-30 nm",
+    "Uzunligi 6-14 nm"
+   ],
+   "x": "«Virion o'qsimon (o'q kallagi yoki o'q uchi shaklida), uzunligi 130-300 nm, diametri 60-80 nm.»"
+  },
+  {
+   "q": "Genomni o'rab, ribonukleoprotein hosil qiluvchi oqsil qaysi?",
+   "c": "Nukleoprotein (N)",
+   "w": [
+    "Fosfoprotein (P)",
+    "Matriks (M)",
+    "Glikoprotein (G)"
+   ],
+   "x": "«Nukleoprotein (N) genomni o'rab, ribonukleoprotein hosil qiladi.»"
+  },
+  {
+   "q": "Negri tanachalari qaysi virus oqsillaridan iborat?",
+   "c": "Nukleoprotein va fosfoprotein",
+   "w": [
+    "Glikoprotein va matriks",
+    "Matriks va polimeraza",
+    "Glikoprotein va nukleoprotein"
+   ],
+   "x": "«Negri tanachalari - nerv hujayralari (gippokamp piramidal, Purkinye) sitoplazmasidagi eozinofil kiritmalar bo'lib, virus nukleoprotein va fosfoproteinidan iborat.»"
+  },
+  {
+   "q": "Quturish virusi qaynatishda qancha vaqtda o'ladi?",
+   "c": "2 daqiqada",
+   "w": [
+    "15-30 daqiqada",
+    "6-14 kunda",
+    "7-10 kunda"
+   ],
+   "x": "«56 °C da 15-30 daqiqada, qaynatishda 2 daqiqada o'ladi»"
+  },
+  {
+   "q": "Quturishda inkubatsiya davri chaqish joyining nimasiga bog'liq?",
+   "c": "Bosh miyaga yaqinligiga",
+   "w": [
+    "Virion yuzasidagi o'simtalar",
+    "Nerv hujayralari kiritmalari",
+    "Negri tanachalari miqdori"
+   ],
+   "x": "«chaqish joyining bosh miyaga yaqinligi, jarohat og'irligi va virus miqdoriga bog'liq»"
+  },
+  {
+   "q": "Quturish virusi qaysi hayvonlarni zararlamaydi?",
+   "c": "Sovuq qonlilar",
+   "w": [
+    "Yovvoyi yirtqichlar",
+    "Amerika yarasalari",
+    "Osiyo itlari"
+   ],
+   "x": "«Qushlar sezgir emas (juda kam), sovuq qonlilar zararlanmaydi.»"
+  },
+  {
+   "q": "Quturish virusi periferik nervdan miyaga qanday yetadi?",
+   "c": "Retrograd aksonal transport",
+   "w": [
+    "Interferon javobini to'sish",
+    "Mushak hujayralarida ko'payish",
+    "Membranalar qo'shilishi"
+   ],
+   "x": "«periferik nerv oxirlariga o'tadi, retrograd aksonal transport bilan orqa miya va bosh miyaga (gippokamp, miyacha, bo'ylama miya) yetadi»"
+  },
+  {
+   "q": "Chaqqan hayvon necha kun kuzatiladi?",
+   "c": "10 kun",
+   "w": [
+    "15 kun",
+    "7 kun",
+    "1-3 kun"
+   ],
+   "x": "«chaqqan hayvonni 10 kun kuzatish, chaqish joyini sovun bilan 15 daqiqa yuvish»"
+  },
+  {
+   "q": "Klinik belgilar paydo bo'lgach, quturish necha kunda o'ldiradi?",
+   "c": "7-10 kunda",
+   "w": [
+    "6-14 kunda",
+    "15-30 kunda",
+    "1-3 kunda"
+   ],
+   "x": "«Klinik belgilar paydo bo'lgach, davo samarasiz, kasallik 7-10 kunda o'ldiradi.»"
+  }
+ ],
+ "008": [
+  {
+   "q": "Quturishda himoya korrelyati sifatida qaysi titr yetarli hisoblanadi?",
+   "c": "0,5 xalqaro birlik/ml",
+   "w": [
+    "20 xalqaro birlik/ml",
+    "40 xalqaro birlik/ml",
+    "70 xalqaro birlik/ml"
+   ],
+   "x": "«Virus G glikoproteiniga qarshi neytrallovchi antitelolar himoya korrelyati: 0,5 xalqaro birlik/ml va undan yuqori titr yetarli deb qabul qilinadi.»"
+  },
+  {
+   "q": "Jarohat sovun va oqar suv bilan kamida qancha yuviladi?",
+   "c": "15 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "3 daqiqa",
+    "7 daqiqa"
+   ],
+   "x": "«Jarohat sovun va oqar suv bilan kamida 15 daqiqa yuviladi»"
+  },
+  {
+   "q": "Ochiq teriga tishlash (II toifa) holatida nima qilinadi?",
+   "c": "Darhol vaksina",
+   "w": [
+    "Profilaktika kerak emas",
+    "Immunoglobulin infiltratsiyasi",
+    "Karantin e'lon qilinadi"
+   ],
+   "x": "«II - ochiq teriga tishlash, qonamagan tirnash (darhol vaksina)»"
+  },
+  {
+   "q": "Odam quturish immunoglobulinining (HRIG) dozasi qancha?",
+   "c": "HRIG, 20 IU/kg",
+   "w": [
+    "ERIG, 40 IU/kg",
+    "HRIG, 40 IU/kg",
+    "ERIG, 20 IU/kg"
+   ],
+   "x": "«odam quturish immunoglobulini (HRIG, 20 IU/kg) yoki ot immunoglobulini (ERIG, 40 IU/kg) jarohat atrofiga infiltratsiya qilinadi»"
+  },
+  {
+   "q": "Essen sxemasida nechta doza beriladi?",
+   "c": "4-5 doza",
+   "w": [
+    "1-2 doza",
+    "2-3 doza",
+    "6-7 doza"
+   ],
+   "x": "«Muskul ichiga sxema: 0, 3, 7, 14 (va 28) kunlarda 1 doza (Essen sxemasi, 4-5 doza)»"
+  },
+  {
+   "q": "Oldin emlangan shaxs qaysi kunlarda ikki doza oladi?",
+   "c": "0 va 3 kunlarda",
+   "w": [
+    "0 va 7 kunlarda",
+    "0, 7, 21 kunlarda",
+    "7 va 14 kunlarda"
+   ],
+   "x": "«Oldin emlangan shaxs 0 va 3 kunlarda ikki doza oladi.»"
+  },
+  {
+   "q": "Itlar orasida qancha qamrov inson o'limini kamaytiradi?",
+   "c": "70 foiz",
+   "w": [
+    "100 foiz",
+    "15 foiz",
+    "10 foiz"
+   ],
+   "x": "«Itlar orasida 70 foiz qamrov inson o'limini kamaytiradi.»"
+  },
+  {
+   "q": "Sog'lom ko'ringan it chaqqanda hayvon necha kun kuzatiladi?",
+   "c": "10 kun",
+   "w": [
+    "7 kun",
+    "14 kun",
+    "28 kun"
+   ],
+   "x": "«Sog'lom ko'ringan it yoki mushuk chaqqan bo'lsa, 10 kun kuzatiladi»"
+  },
+  {
+   "q": "Odamdan odamga quturish yuqishi qaysi holatda bo'lgan?",
+   "c": "A'zo transplantatsiyasida",
+   "w": [
+    "Yarasa bilan kontaktda",
+    "Hayvon chaqishida",
+    "Jarohat tozalashda"
+   ],
+   "x": "«Odamdan odamga yuqish kuzatilmagan, faqat a'zo transplantatsiyasida (kornea, a'zo) holatlari bor.»"
+  },
+  {
+   "q": "Semple vaksinalari qaysi to'qimadan tayyorlangan?",
+   "c": "Asab to'qimasi",
+   "w": [
+    "Tovuq fibroblasti",
+    "Inson diploid hujayra",
+    "Vero hujayra"
+   ],
+   "x": "«Eski asab to'qimasi vaksinalari (Semple) chiqarilgan.»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Negri tanachalarini ko'rish usulining sezgirligi qancha?",
+   "c": "50-80 foiz",
+   "w": [
+    "98-100 foiz",
+    "2-4 foiz",
+    "5-6 foiz"
+   ],
+   "x": "«nerv hujayrasi sitoplazmasida pushti-qizil kiritmalar. Sezgirlik past (50-80 foiz)»"
+  },
+  {
+   "q": "Hayvondan tekshirish uchun asosiy material nima?",
+   "c": "Hayvonning bosh miyasi",
+   "w": [
+    "Zardob tekshiruvi",
+    "Teri biopsiyasi",
+    "So'lak surtmasi"
+   ],
+   "x": "«O'lgan yoki o'ldirilgan hayvonning bosh miyasi (gippokamp - Ammon shoxi, miyacha, bo'ylama miya) asosiy material.»"
+  },
+  {
+   "q": "Teri biopsiyasi qaysi sohadan olinadi?",
+   "c": "Ensa terisidan",
+   "w": [
+    "Bosh terisidan",
+    "Yuz terisidan",
+    "Shox parda izlari"
+   ],
+   "x": "«Ensa terisidan 5-6 mm biopsiya (tuk follikulalari atrofidagi nerv oxirlari) muzlatilgan kesma holida DFA bilan tekshiriladi.»"
+  },
+  {
+   "q": "Hayvon miyasida DFA musbat bo'lsa, chaqilgan odamlarda nima qilinadi?",
+   "c": "EKP davom ettiriladi",
+   "w": [
+    "EKP to'xtatiladi",
+    "Namuna yoqiladi",
+    "Emlash tekshiriladi"
+   ],
+   "x": "«Hayvon miyasida DFA musbat bo'lsa, kasallik tasdiqlanadi, chaqilgan odamlarda EKP davom ettiriladi.»"
+  },
+  {
+   "q": "Chirigan yoki zaif saqlangan namuna qanday natijaga olib keladi?",
+   "c": "Yolg'on manfiy natijaga",
+   "w": [
+    "Yolg'on musbat natijaga",
+    "Sezgirlikni oshirishga",
+    "Tashxis tasdiqlanishiga"
+   ],
+   "x": "«Chirigan yoki zaif saqlangan namuna, noto'g'ri fiksatsiya, miya zonasini noto'g'ri tanlash (faqat miyacha), reagent sifati, past malaka yolg'on manfiy natijaga olib keladi.»"
+  },
+  {
+   "q": "Hujayra kulturasida antigen qancha vaqtda ko'rinadi?",
+   "c": "24-48 soatda",
+   "w": [
+    "6-14 kunda",
+    "15 daqiqada",
+    "2-4 soatda"
+   ],
+   "x": "«Hujayra kulturasida antigen immunofluoressensiya bilan 24-48 soatda ko'rinadi.»"
+  },
+  {
+   "q": "RT-PZR nimani aniqlaydi?",
+   "c": "Virus RNK sini",
+   "w": [
+    "Virus antigenini",
+    "Neytrallovchi antitelolarni",
+    "Negri tanachalarini"
+   ],
+   "x": "«Teskari transkripsiyali PZR (RT-PZR) so'lak, miya, teri biopsiyasi va likvorda virus RNK sini aniqlaydi.»"
+  },
+  {
+   "q": "Quturishda antitelolar klinik kasallikning qaysi kunidan keyin paydo bo'ladi?",
+   "c": "7-8 kunidan keyin",
+   "w": [
+    "2-4 kunidan keyin",
+    "5-6 kunidan keyin",
+    "6-14 kunidan keyin"
+   ],
+   "x": "«Antitelolar klinik kasallikning 7-8 kunidan keyin paydo bo'ladi.»"
+  },
+  {
+   "q": "Quturishni boshqa kasalliklardan farqlashda qaysi belgilar hal qiluvchi?",
+   "c": "Gidrofobiya va aerofobiya",
+   "w": [
+    "Psixoz va isteriya",
+    "Tetanus va ensefalit",
+    "Giyen-Barre sindromi"
+   ],
+   "x": "«Anamnez (hayvon chaqishi), gidrofobiya, aerofobiya va laboratoriya ma'lumotlari hal qiluvchi.»"
+  },
+  {
+   "q": "Emlanmagan bemorda qaysi antitelolar tashxisiy ahamiyatga ega?",
+   "c": "Likvor antitelolari",
+   "w": [
+    "Zardob antitelolari",
+    "So'lak antitelolari",
+    "Emlangan zardob titri"
+   ],
+   "x": "«Emlanmagan bemorda likvor antitelolari tashxisiy.»"
+  }
+ ],
+ "010": [
+  {
+   "q": "Koksaki B guruhida nechta serotip bor?",
+   "c": "6 serotip",
+   "w": [
+    "23 serotip",
+    "24 serotip",
+    "9 serotip"
+   ],
+   "x": "«A guruhda 23 ga yaqin serotip (A1-A24, A23 ECHO-9 ga qo'shilgan), B guruhda 6 serotip (B1-B6) bor.»"
+  },
+  {
+   "q": "Koksaki A viruslari emizikli sichqonda qanday falaj chaqiradi?",
+   "c": "Yumshoq falaj",
+   "w": [
+    "Spastik falaj",
+    "Gemorragik falaj",
+    "Tarqoq falaj"
+   ],
+   "x": "«Koksaki A viruslari yangi tug'ilgan emizikli sichqonda tarqoq mioziti va yumshoq falaj chaqiradi.»"
+  },
+  {
+   "q": "Koksaki virionining diametri qancha?",
+   "c": "24-30 nm diametrli zarracha",
+   "w": [
+    "6-8 nm diametrli zarracha",
+    "1-2 nm diametrli zarracha",
+    "60 nm diametrli zarracha"
+   ],
+   "x": "«Virion diametri 24-30 nm, ikosaedral simmetriyali, o'ramsiz (yalang'och) zarracha.»"
+  },
+  {
+   "q": "Koksaki virusi genomining uzunligi qancha?",
+   "c": "7,4 ming nukleotid",
+   "w": [
+    "24 ming nukleotid",
+    "60 ming nukleotid",
+    "6 ming nukleotid"
+   ],
+   "x": "«Genom - bir zanjirli, musbat qutbli, 7,4 ming nukleotidli chiziqli RNK.»"
+  },
+  {
+   "q": "Koksaki virusining replikatsiya sikli qancha davom etadi?",
+   "c": "6-8 soat",
+   "w": [
+    "2-10 soat",
+    "24-30 soat",
+    "1-2 soat"
+   ],
+   "x": "«Yangi virionlar hujayra parchalanishi (lizis) bilan chiqadi, sikl 6-8 soat.»"
+  },
+  {
+   "q": "Ayrim Koksaki viruslari qaysi eritrotsitlarni agglyutinatsiya qiladi?",
+   "c": "Inson O-guruh eritrotsitlarini",
+   "w": [
+    "Maymun eritrotsitlarini",
+    "Sichqon eritrotsitlarini",
+    "Quyon eritrotsitlarini"
+   ],
+   "x": "«Ayrim Koksaki viruslari (A20, A21, A24, B3) inson O-guruh eritrotsitlarini 4 °C da agglyutinatsiya qiladi.»"
+  },
+  {
+   "q": "Koksaki viruslarini zararsizlantirish uchun qaysi vosita ishlatiladi?",
+   "c": "Xlorli dezinfektant",
+   "w": [
+    "Spirtli antiseptik",
+    "Efir va xloroform",
+    "Yuvish vositalari"
+   ],
+   "x": "«0,5-1 foizli xlorli dezinfektant, formalin, yuqori harorat (qaynatish), ultrabinafsha ishlatiladi.»"
+  },
+  {
+   "q": "Koksaki viruslarining qaysi guruhi hujayra kulturasida ko'pincha o'smaydi?",
+   "c": "Ko'pchilik A viruslar",
+   "w": [
+    "B guruhi viruslari",
+    "A7 virusi",
+    "A16 virusi"
+   ],
+   "x": "«Ko'pchilik A viruslar kulturada o'smaydi.»"
+  },
+  {
+   "q": "Koksaki virusi najasdan qancha vaqt ajraladi?",
+   "c": "4-8 hafta",
+   "w": [
+    "1-2 hafta",
+    "2-10 kun",
+    "6-8 soat"
+   ],
+   "x": "«Virus halqumdan 1-2 hafta, najasdan 4-8 hafta, ba'zan oylab ajraladi.»"
+  },
+  {
+   "q": "O'tkir gemorragik konyunktivitni qaysi serotip chaqiradi?",
+   "c": "Koksaki A24",
+   "w": [
+    "Koksaki A16",
+    "Koksaki B3",
+    "Koksaki B5"
+   ],
+   "x": "«qo'l-oyoq-og'iz kasalligi (A16, A6, A10: kaft, tovon va og'izda pufakchalar), o'tkir gemorragik konyunktivit (A24)»"
+  },
+  {
+   "q": "Koksaki infeksiyasining aksariyati qanday kechadi?",
+   "c": "Belgisiz kechadi",
+   "w": [
+    "Og'ir kechadi",
+    "Meningit bilan kechadi",
+    "Miokardit bilan kechadi"
+   ],
+   "x": "«so'ng viremiya orqali nerv sistemasi, yurak, mushak, jigar, teri kabi a'zolarga tarqaladi. Infeksiyaning aksariyati belgisiz kechadi.»"
+  }
+ ]
+}

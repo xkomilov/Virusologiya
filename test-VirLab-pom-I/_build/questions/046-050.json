@@ -1,0 +1,532 @@
+{
+ "046": [
+  {
+   "q": "Sporulyatsiya qaysi sharoitda ishga tushadi?",
+   "c": "Ozuqa tanqisligida",
+   "w": [
+    "Qulay namlikda",
+    "Yuqori haroratda",
+    "Anaerob sharoitda"
+   ],
+   "x": "«Jarayon ozuqa tanqisligida ishga tushadi.»"
+  },
+  {
+   "q": "Spora bakteriyaning qanday holati hisoblanadi?",
+   "c": "Dam olish shakli",
+   "w": [
+    "Ko'payish usuli",
+    "Toksin hosil qilish usuli",
+    "Sterilizatsiya usuli"
+   ],
+   "x": "«Spora - ba'zi bakteriyalar noqulay sharoitda hosil qiladigan nihoyatda chidamli dam olish shakli.»"
+  },
+  {
+   "q": "Sporaning chidamliligiga qaysi kompleks sabab bo'ladi?",
+   "c": "Dipikolinat-kalsiy kompleksi",
+   "w": [
+    "Peptidoglikan-korteks kompleksi",
+    "Safranin-malaxit kompleksi",
+    "Kutikula-oqsil kompleksi"
+   ],
+   "x": "«Chidamlilikka dipikolinat-kalsiy kompleksi, suvsizlik, qalin qobiqlar, DNK ni himoya qiluvchi kichik kislotali oqsillar (SASP) sabab bo'ladi.»"
+  },
+  {
+   "q": "Klostridiy sporalarini yo'qotish uchun avtoklavda qanday harorat va muddat talab etiladi?",
+   "c": "121 °C, 20-30 daqiqa",
+   "w": [
+    "100 °C, 20-30 daqiqa",
+    "121 °C, 2 soat",
+    "160 °C, 10-15 daqiqa"
+   ],
+   "x": "«sterilizatsiya uchun avtoklav (121 °C, 20-30 daqiqa) talab etiladi.»"
+  },
+  {
+   "q": "Qoqshol tayoqchasi sporasi ona hujayrada qayerda joylashadi?",
+   "c": "Terminal (baraban tayog'i)",
+   "w": [
+    "Markaziy (kuydirgi tayoqchasi)",
+    "Subterminal (botulizm klostridiyasi)",
+    "Ichki membrana (korteks)"
+   ],
+   "x": "«markaziy (Bacillus anthracis), subterminal (botulizm klostridiyasi), terminal (qoqshol tayoqchasi - baraban tayog'iga o'xshash).»"
+  },
+  {
+   "q": "Ozeshko usulida spora qanday rangda ko'rinadi?",
+   "c": "Yashil rangda",
+   "w": [
+    "Qizil rangda",
+    "Rangsiz bo'shliq sifatida",
+    "Qizil bo'shliq sifatida"
+   ],
+   "x": "«Spora Ozeshko usulida (malaxit yashili bilan qizdirib, safranin bilan) yashil rangda, vegetativ hujayra qizil.»"
+  },
+  {
+   "q": "Pasterizatsiya qaysi shaklni yo'qotadi?",
+   "c": "Vegetativ hujayralarni",
+   "w": [
+    "Sporalarni",
+    "Dipikolin kislotasini",
+    "Korteks qobig'ini"
+   ],
+   "x": "«Pasterizatsiya (63-72 °C) vegetativ hujayralarni yo'qotadi, sporani emas.»"
+  },
+  {
+   "q": "Sterilizatsiya sifati qaysi biologik indikator bilan tekshiriladi?",
+   "c": "Geobacillus stearothermophilus sporalari",
+   "w": [
+    "Bacillus anthracis sporalari",
+    "Clostridium botulinum sporalari",
+    "Bacillus cereus sporalari"
+   ],
+   "x": "«Sterilizatsiya sifati biologik indikatorlar (Geobacillus stearothermophilus sporalari) bilan tekshiriladi, chunki spora eng chidamli shakl.»"
+  },
+  {
+   "q": "Sporalarni tanlab ajratish uchun namuna avval qanday qizdiriladi?",
+   "c": "80 °C da 10-15 daqiqa",
+   "w": [
+    "60 °C da 30 daqiqa",
+    "100 °C da 2 soat",
+    "121 °C da 10-15 daqiqa"
+   ],
+   "x": "«Namuna avval 80 °C da 10-15 daqiqa qizdiriladi, vegetativ hujayralar nobud bo'ladi, sporalar o'sadi.»"
+  },
+  {
+   "q": "Tindall sporalarni yo'qotish uchun qaysi usulni ishlab chiqdi?",
+   "c": "Fraksion sterilizatsiyani",
+   "w": [
+    "Pasterizatsiyani",
+    "Faza-kontrast mikroskopiyani",
+    "Ozeshko usulini"
+   ],
+   "x": "«Tindall sporalarni yo'qotish uchun fraksion sterilizatsiyani ishlab chiqdi.»"
+  },
+  {
+   "q": "Kuydirgi sporalari tuproqda qancha saqlanadi?",
+   "c": "O'nlab yil",
+   "w": [
+    "Bir necha soat",
+    "Bir necha daqiqa",
+    "1-2 soat"
+   ],
+   "x": "«B. anthracis sporalari tuproqda o'nlab yil saqlanadi.»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Kapsula bakteriyani qaysi omillar ta'siridan himoya qiladi?",
+   "c": "Fagotsitoz va komplement",
+   "w": [
+    "Adgeziya va biofilm",
+    "Serotip va vaksina",
+    "Taloq va opsonizatsiya"
+   ],
+   "x": "«U virulentlik omili bo'lib, bakteriyani fagotsitoz va komplement ta'siridan himoya qiladi.»"
+  },
+  {
+   "q": "Kuydirgi tayoqchasi kapsulasi nimadan iborat?",
+   "c": "D-glutamin kislotasi polipeptididan",
+   "w": [
+    "Polisaxarid qavatdan",
+    "Shilimshiq qatlamdan (slime)",
+    "Konyugat vaksinadan"
+   ],
+   "x": "«Kuydirgi tayoqchasi kapsulasi D-glutamin kislotasi polipeptididan iborat, organizmda hosil bo'ladi.»"
+  },
+  {
+   "q": "Kapsula necha foiz suvdan iborat?",
+   "c": "98 foiz",
+   "w": [
+    "90 foiz",
+    "12 foiz",
+    "100 foiz"
+   ],
+   "x": "«Kapsula 98 foiz suvdan iborat. Tarkibi serotipni belgilaydi.»"
+  },
+  {
+   "q": "Griffit tajribasida qanday hodisa kuzatildi?",
+   "c": "Transformatsiya hodisasi",
+   "w": [
+    "Agglyutinatsiya hodisasi",
+    "Presipitatsiya hodisasi",
+    "Opsonizatsiya hodisasi"
+   ],
+   "x": "«Bu transformatsiya hodisasi bo'lib, keyinchalik DNK irsiyat tashuvchisi ekani isbotlandi.»"
+  },
+  {
+   "q": "Tush bilan bajariladigan qaysi usulda kapsula oq halo ko'rinishida ko'rinadi?",
+   "c": "Burri-Gins usulida",
+   "w": [
+    "Gram-Kristall usulida",
+    "Mak-Fadyan usulida",
+    "Gins usulida"
+   ],
+   "x": "«Kapsula Burri-Gins usulida (tush bilan) oq halo ko'rinishida, Gins bo'yash, Mak-Fadyan bo'yash, Gram-Kristall usulida aniqlanadi.»"
+  },
+  {
+   "q": "Kvelling reaksiyasida kapsula antiserum bilan qanday ko'rinadi?",
+   "c": "Bo'rtib ko'rinadi",
+   "w": [
+    "Oq ko'rinadi",
+    "Pushti ko'rinadi",
+    "Shilimshiq ko'rinadi"
+   ],
+   "x": "«Kvelling reaksiyasi: kapsula antiserum bilan bo'rtib ko'rinadi.»"
+  },
+  {
+   "q": "Bolalarda immun xotira hosil qilish uchun polisaxarid qaysi tashuvchiga bog'lanadi?",
+   "c": "Oqsil tashuvchi",
+   "w": [
+    "Antitelo tashuvchi",
+    "Opsonin tashuvchi",
+    "Serotip tashuvchi"
+   ],
+   "x": "«Sof polisaxarid T-mustaqil javob beradi, konyugatlash (oqsil tashuvchiga bog'lash) bolalarda xotira hosil qiladi.»"
+  },
+  {
+   "q": "Taloq olingan bemorlar kapsulali bakteriyalardan qanday xavf ostida?",
+   "c": "Og'ir sepsis xavfida",
+   "w": [
+    "Kapsula yo'qolish xavfida",
+    "Serotip almashinuvi xavfida",
+    "Biofilm hosil bo'lish xavfida"
+   ],
+   "x": "«Taloq olingan yoki ishlamaydigan bemorlar kapsulali bakteriyalar (pnevmokokk, meningokokk, gemofil) bilan og'ir sepsis xavfida.»"
+  },
+  {
+   "q": "Bakteriyalar kapsula serotipini nima uchun o'zgartiradi?",
+   "c": "Vaksina bosimidan qochish",
+   "w": [
+    "Biofilm hosil qilish",
+    "Taloqni olib tashlash",
+    "Adgeziya hosil bo'lishi"
+   ],
+   "x": "«bakteriyalar kapsula serotipini o'zgartirib, vaksina bosimidan qochishi mumkin (serotip almashinuvi).»"
+  },
+  {
+   "q": "Klebsiella pneumoniae qanday kapsula hosil qiladi?",
+   "c": "Yirik shilimshiq kapsula",
+   "w": [
+    "Yupqa tartibsiz kapsula",
+    "Konyugat polisaxarid kapsula",
+    "Polipeptid kapsula"
+   ],
+   "x": "«Klebsiella pneumoniae yirik shilimshiq kapsula hosil qiladi»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Xivchinning uch qismi qaysilar?",
+   "c": "Filament, ilgak, bazal tanacha",
+   "w": [
+    "Filament, halqa, aksial ipcha",
+    "Ilgak, motor, aksial ipcha",
+    "Bazal tanacha, pili, filament"
+   ],
+   "x": "«Xivchin uch qismdan: spiral ip (filament), ilgak (kanca) va bazal tanacha.»"
+  },
+  {
+   "q": "Flagellin qaysi retseptor orqali immun tizimi tomonidan taniladi?",
+   "c": "Toll-o'xshash retseptor 5",
+   "w": [
+    "Toll-o'xshash retseptor 1",
+    "Toll-o'xshash retseptor 2",
+    "Toll-o'xshash retseptor 3"
+   ],
+   "x": "«Flagellin immun tizimi tomonidan Toll-o'xshash retseptor 5 (TLR5) orqali taniladi va yallig'lanish reaksiyasini boshlaydi.»"
+  },
+  {
+   "q": "Xivchinning qalinligi qancha?",
+   "c": "Qalinligi 12-20 nm",
+   "w": [
+    "Qalinligi 20-60 nm",
+    "Qalinligi 0,2-0,5 nm",
+    "Qalinligi 37 nm"
+   ],
+   "x": "«Xivchin uzunligi hujayra uzunligidan bir necha baravar ko'p, qalinligi 12-20 nm bo'lgan spiral ip.»"
+  },
+  {
+   "q": "Xivchinlari butun yuzada joylashgan bakteriyalar qanday ataladi?",
+   "c": "Peritrix bakteriyalar",
+   "w": [
+    "Monotrix bakteriyalar",
+    "Lofotrix bakteriyalar",
+    "Amfitrix bakteriyalar"
+   ],
+   "x": "«Joylashishi bo'yicha: monotrix (bitta xivchin, vibrion), lofotrix (bir qutbda bir dasta), amfitrix (ikki qutbda), peritrix (butun yuzada, ichak tayoqchasi, salmonella).»"
+  },
+  {
+   "q": "Spiroxetalarning aksial ipchalari qayerda joylashgan?",
+   "c": "Devor va tashqi qobiq o'rtasida",
+   "w": [
+    "Filament va ilgak o'rtasida",
+    "Ichki membrana va devor o'rtasida",
+    "Bazal tanacha va ilgak o'rtasida"
+   ],
+   "x": "«Spiroxetalar xivchinlari hujayra devori va tashqi qobiq o'rtasida (periplazmatik) joylashgan aksial ipchalar.»"
+  },
+  {
+   "q": "Xivchinlar soat strelkasiga qarshi aylanganda hujayra qanday harakat qiladi?",
+   "c": "Oldinga siljiydi",
+   "w": [
+    "Yo'nalish o'zgartiradi",
+    "Tasodifiy aylanadi",
+    "Teskari aylanadi"
+   ],
+   "x": "«Xivchinlar soat strelkasiga qarshi aylanganda dasta hosil bo'lib hujayra oldinga siljiydi, teskari aylanganda tumble.»"
+  },
+  {
+   "q": "Yarim suyuq agarda harakatchan bakteriya qanday o'sadi?",
+   "c": "Ekish chizig'idan tashqariga tarqaladi",
+   "w": [
+    "Ekish chizig'ida o'sadi",
+    "Faqat ekilgan joyda o'sadi",
+    "Aktin dumlari orqali harakatlanadi"
+   ],
+   "x": "«Yarim suyuq agarda (0,2-0,5 foiz) harakatchan bakteriya ekish chizig'idan tashqariga tarqaladi.»"
+  },
+  {
+   "q": "Listeria monocytogenes qaysi haroratda xivchinli va harakatchan bo'ladi?",
+   "c": "Harorat 25 °C",
+   "w": [
+    "Harorat 37 °C",
+    "Harorat 60 °C",
+    "Harorat 20 °C"
+   ],
+   "x": "«psevdomonadlar, klostridiylar (ko'pi), listeriya (harorat 25 °C da).»"
+  },
+  {
+   "q": "Salmonellada H-antigen bilan Vidal reaksiyasi qaysi kasallikni aniqlaydi?",
+   "c": "Tifo-paratifni",
+   "w": [
+    "Vabo vibrionini",
+    "Listeriyani",
+    "Ichak tayoqchasini"
+   ],
+   "x": "«Serologik tashxisda Vidal reaksiyasida H-agglyutinatsiya ishlatiladi. Bu usul tifo-paratifni aniqlaydi.»"
+  },
+  {
+   "q": "Xivchinlarni kumush bilan bo'yash qaysi usul bilan ataladi?",
+   "c": "Morozov usuli",
+   "w": [
+    "Leffler usuli",
+    "Gram usuli",
+    "Vidal usuli"
+   ],
+   "x": "«Ularni kumush bilan (Morozov usuli), Leffler usuli bilan bo'yab, yoki elektron mikroskopda ko'rish mumkin.»"
+  },
+  {
+   "q": "Pililar xivchinlardan farqli qanday vazifani bajaradi?",
+   "c": "Yopishish va konyugatsiya",
+   "w": [
+    "Harakat va xemotaksis",
+    "Bo'yash va identifikatsiya",
+    "Antigen va adjuvant"
+   ],
+   "x": "«Xivchinlar uzun va harakat vazifasini bajaradi, pililar (fimbriyalar) qisqa va yopishish uchun. Jinsiy pili konyugatsiyada.»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Bakteriya hujayrasining qancha qismi suv?",
+   "c": "70-85 foizi",
+   "w": [
+    "50 foizi",
+    "10-20 foizi",
+    "2-4 foizi"
+   ],
+   "x": "«Bakteriya hujayrasining 70-85 foizi suv. Suv erkin va bog'langan holda bo'ladi.»"
+  },
+  {
+   "q": "Quruq massaning qancha qismi oqsil?",
+   "c": "50 foizi",
+   "w": [
+    "3 foizi",
+    "10 foizi",
+    "2-4 foizi"
+   ],
+   "x": "«Quruq massaning 50 foizi oqsil, 10-20 foizi RNK, 3 foizi DNK, 10-20 foizi uglevodlar, 10 foizi lipidlar, 2-4 foizi mineral moddalar.»"
+  },
+  {
+   "q": "Mikobakteriyalarda lipidlar necha foizgacha bo'ladi?",
+   "c": "40 foizgacha",
+   "w": [
+    "20 foizgacha",
+    "10 foizgacha",
+    "50 foizgacha"
+   ],
+   "x": "«Lipidlar membrana va devor qismi, uglevodlar kapsula, devor va zaxira moddalar (glikogen). Mikobakteriyalarda lipidlar (mikol kislotalari) 40 foizgacha»"
+  },
+  {
+   "q": "Katabolizmda energiya qanday o'zgaradi?",
+   "c": "Energiya hosil bo'ladi",
+   "w": [
+    "Energiya sarflanadi",
+    "Anabolizm sintezi",
+    "Oqsil yig'iladi"
+   ],
+   "x": "«katabolizm (parchalanish, energiya hosil bo'lishi) va anabolizm (sintez, energiya sarflanishi).»"
+  },
+  {
+   "q": "Induksion fermentlar qachon hosil bo'ladi?",
+   "c": "Substrat borida",
+   "w": [
+    "Doimo ishlab chiqariladi",
+    "Antibiotik borida",
+    "Glyukoza borida"
+   ],
+   "x": "«Konstitutiv fermentlar doimo ishlab chiqariladi, induksion fermentlar substrat borida hosil bo'ladi»"
+  },
+  {
+   "q": "Gialuronidaza fermenti qanday vazifa bajaradi?",
+   "c": "To'qimada tarqalish",
+   "w": [
+    "Qon ivitish",
+    "Lipid parchalash",
+    "Nuklein kislota sintezi"
+   ],
+   "x": "«Gialuronidaza (to'qimada tarqalish), koagulaza (qon ivitish), gemolizin, proteaza, DNKaza, neyraminidaza, kollagenaza va lesitinaza virulentlik omillari.»"
+  },
+  {
+   "q": "Bijg'ish mahsulotlariga qaysi moddalar kiradi?",
+   "c": "Sut kislotasi va spirt",
+   "w": [
+    "Katalaza va oksidaza",
+    "Glikogen va mikol kislotasi",
+    "Piotsianin va glyukoza"
+   ],
+   "x": "«Mahsulotlari sut kislotasi, spirt, sirka kislotasi, gaz (CO2, H2).»"
+  },
+  {
+   "q": "Aminokislotalarni tashqaridan oladigan bakteriyalar qanday ataladi?",
+   "c": "Auksotrof bakteriyalar",
+   "w": [
+    "Prototrof bakteriyalar",
+    "Koliform bakteriyalar",
+    "Grammanfiy bakteriyalar"
+   ],
+   "x": "«Bakteriya aminokislotalar, vitaminlar va nukleotidlarni o'zi sintez qiladi (prototrof) yoki tashqaridan oladi (auksotrof).»"
+  },
+  {
+   "q": "Staphylococcus aureus qanday rangli pigment hosil qiladi?",
+   "c": "Oltin rang",
+   "w": [
+    "Ko'k-yashil rang",
+    "Yashil rang",
+    "Oq rang"
+   ],
+   "x": "«Ayrim bakteriyalar pigment (Pseudomonas - ko'k-yashil piotsianin, Staphylococcus aureus - oltin rang), fermentlar, antibiotik (aktinomisetlar), vitaminlar, gaz hosil qiladi.»"
+  },
+  {
+   "q": "Sulfanilamidlar qaysi sintezni to'sadi?",
+   "c": "Folat sintezini",
+   "w": [
+    "Nuklein kislotalar sintezini",
+    "Oqsil sintezini",
+    "Lipidlar sintezini"
+   ],
+   "x": "«Sulfanilamidlar folat sintezini, kimyoviy moddalar nuklein kislotalar sintezini to'sadi.»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Aerob nafas olishda oxirgi elektron akseptor nima?",
+   "c": "Molekulyar kislorod",
+   "w": [
+    "Nitrat yoki sulfat",
+    "Karbonat yoki fumarat",
+    "Vodorod peroksid"
+   ],
+   "x": "«Aerob nafas olishda oxirgi elektron akseptor - molekulyar kislorod.»"
+  },
+  {
+   "q": "Aerob nafas olishda bir glyukoza molekulasidan qancha ATF olinadi?",
+   "c": "30-38 ATF",
+   "w": [
+    "5-10 ATF",
+    "48-72 ATF",
+    "1000 ATF"
+   ],
+   "x": "«Glyukoza to'liq CO2 va suvgacha oksidlanadi, bir molekuladan 30-38 ATF olinadi.»"
+  },
+  {
+   "q": "Mikroaerofillar qancha kislorodda o'sadi?",
+   "c": "5-10 foiz",
+   "w": [
+    "30-38 foiz",
+    "48-72 foiz",
+    "1000 foiz"
+   ],
+   "x": "«Mikroaerofillar past kislorod (5-10 foiz) va ko'proq CO2 da o'sadi: Campylobacter, Helicobacter, Brucella abortus (5-10 CO2).»"
+  },
+  {
+   "q": "Anaerob kulturalar qancha inkubatsiya qilinadi?",
+   "c": "48-72 soat",
+   "w": [
+    "30-38 soat",
+    "5-10 soat",
+    "1000 soat"
+   ],
+   "x": "«anaerob kulturalar 48-72 soat yoki undan ko'p inkubatsiya qilinadi.»"
+  },
+  {
+   "q": "Katalaza va peroksidaza qaysi moddani parchalaydi?",
+   "c": "Vodorod peroksidni",
+   "w": [
+    "Superoksid anionni",
+    "Gidroksil radikalni",
+    "Glyukozani"
+   ],
+   "x": "«Aerob va fakultativ bakteriyalarda superoksiddismutaza (superoksidni peroksidga aylantiradi), katalaza va peroksidaza (peroksidni parchalaydi) bor.»"
+  },
+  {
+   "q": "Kislorod qaysi bakteriyalar uchun zaharli?",
+   "c": "Majburiy anaeroblar",
+   "w": [
+    "Majburiy aeroblar",
+    "Fakultativ anaeroblar",
+    "Mikroaerofillar"
+   ],
+   "x": "«Majburiy anaeroblar kislorod bor joyda o'lmaydi yoki o'smaydi, chunki kislorod ular uchun zaharli»"
+  },
+  {
+   "q": "Yarim suyuq agarda o'rta qismda o'sish qaysi nafas turiga xos?",
+   "c": "Mikroaerofil bakteriyalar",
+   "w": [
+    "Aerob bakteriyalar",
+    "Anaerob bakteriyalar",
+    "Fakultativ bakteriyalar"
+   ],
+   "x": "«Probirkada yarim suyuq agarda o'sish: yuqorida - aerob, pastda - anaerob, butun chuqurlikda - fakultativ, o'rta qismda - mikroaerofil.»"
+  },
+  {
+   "q": "Anaeroblar aminoglikozidlarga nima sababdan chidamli?",
+   "c": "Energiya kerak bo'lishi",
+   "w": [
+    "Katalaza ishlab chiqarishi",
+    "Kislorod toksikligi",
+    "Vodorod peroksid borligi"
+   ],
+   "x": "«Anaeroblar metronidazol, klindamitsin, karbapenemlarga sezgir, aminoglikozidlarga chidamli (energiya kerak).»"
+  },
+  {
+   "q": "Giperbarik kislorod davosi nimani kamaytiradi?",
+   "c": "Toksin hosil bo'lishini",
+   "w": [
+    "Kislorod toksikligini",
+    "Aerob nafas olishni",
+    "Bijg'ish tezligini"
+   ],
+   "x": "«Giperbarik kislorod davosi anaerob muhitni o'zgartiradi va toksin hosil bo'lishini kamaytiradi.»"
+  },
+  {
+   "q": "Oksidaza testida qaysi bakteriyalar musbat natija beradi?",
+   "c": "Neysseriya, psevdomonad, vibrion",
+   "w": [
+    "Enterobakteriyalar va stafilokokk",
+    "Streptokokk va stafilokokk",
+    "Salmonella va shigella"
+   ],
+   "x": "«Oksidaza testi nafas zanjiridagi sitoxrom oksidaza borligini ko'rsatadi: neysseriya, psevdomonad, vibrion musbat, enterobakteriyalar manfiy.»"
+  }
+ ]
+}
