@@ -1,0 +1,532 @@
+{
+ "001": [
+  {
+   "q": "Virus genomi qanday nuklein kislotadan iborat?",
+   "c": "Bitta turdagi nuklein kislota",
+   "w": [
+    "DNK va RNK birgalikda",
+    "Ikki turdagi nuklein kislota",
+    "Lipid qobiq va glikoproteinlar"
+   ],
+   "x": "«Virus - genomi bitta turdagi nuklein kislota (DNK yoki RNK) dan iborat»"
+  },
+  {
+   "q": "Viruslarning o'lchami qancha oraliqda bo'ladi?",
+   "c": "20 dan 300 nm gacha",
+   "w": [
+    "20 dan 30 nm gacha",
+    "30 dan 300 nm gacha",
+    "10 dan 30 nm gacha"
+   ],
+   "x": "«Viruslarning o'lchami taxminan 20 dan 300 nm gacha»"
+  },
+  {
+   "q": "Baltimor tasnifi viruslarni nechta sinfga ajratadi?",
+   "c": "7 sinfga",
+   "w": [
+    "6 sinfga",
+    "8 sinfga",
+    "3 sinfga"
+   ],
+   "x": "«Baltimor tasnifi viruslarni mRNK hosil qilish yo'liga qarab 7 sinfga ajratadi»"
+  },
+  {
+   "q": "OIV hujayra yuzasidagi qaysi molekulaga bog'lanadi?",
+   "c": "CD4 molekulasiga",
+   "w": [
+    "Sialik kislotaga",
+    "Interferon molekulasiga",
+    "Kapsomerlarga"
+   ],
+   "x": "«gripp virusi sialik kislotaga, OIV CD4 molekulasiga bog'lanadi»"
+  },
+  {
+   "q": "RNK viruslari hujayraning qayerida ko'payadi?",
+   "c": "Sitoplazmada",
+   "w": [
+    "Yadroda",
+    "Hujayra membranasida",
+    "Mitoxondriya ichida"
+   ],
+   "x": "«DNK viruslari asosan yadroda, RNK viruslari sitoplazmada ko'payadi»"
+  },
+  {
+   "q": "Virus hujayrani nobud qilmay, ko'payib chiqib tursa, qaysi ta'sir turi kuzatiladi?",
+   "c": "Doimiy ta'sir",
+   "w": [
+    "Litik ta'sir",
+    "Latent ta'sir",
+    "Transformatsiya ta'sir"
+   ],
+   "x": "«virus hujayrada ko'payib, uni nobud qilmay chiqib turadi (doimiy)»"
+  },
+  {
+   "q": "Qaysi viruslar dezinfektantlarga chidamli bo'ladi?",
+   "c": "Qobiqsiz viruslar",
+   "w": [
+    "Qobiqli viruslar",
+    "RNK viruslari",
+    "Poks viruslar"
+   ],
+   "x": "«Qobiqli viruslar issiqlik, quritish, yog' erituvchilar va dezinfektantlarga sezgir, qobiqsiz viruslar esa chidamli.»"
+  },
+  {
+   "q": "Qaysi viruslar xlorga nisbatan chidamli?",
+   "c": "Gepatit A va poliovirus",
+   "w": [
+    "Gripp va qizamiq",
+    "OIV va quturish",
+    "Rotavirus va enterovirus"
+   ],
+   "x": "«Gepatit A va poliovirus xlorga nisbatan chidamli.»"
+  },
+  {
+   "q": "Virusologiya qaysi tajribalardan boshlandi?",
+   "c": "Ivanovskiy va Beyerink tajribalari",
+   "w": [
+    "Hayvon viruslari tajribalari",
+    "Bakteriofaglar va elektron mikroskop",
+    "Hujayra kulturasi usullari"
+   ],
+   "x": "«Virusologiya XIX asr oxirida Ivanovskiy va Beyerink tajribalaridan boshlandi.»"
+  },
+  {
+   "q": "Gripp va quturish viruslarida kapsomerlar qanday simmetriya hosil qiladi?",
+   "c": "Spiral simmetriya",
+   "w": [
+    "Kubsimon simmetriya",
+    "Murakkab simmetriya",
+    "Ikosaedral simmetriya"
+   ],
+   "x": "«Spiral simmetriyada kapsomerlar nuklein kislota atrofida spiral hosil qiladi (gripp, quturish)»"
+  },
+  {
+   "q": "Zararlangan hujayralarni qaysi immun omil yo'qotadi?",
+   "c": "T-limfotsitlar",
+   "w": [
+    "Antitelolar",
+    "Interferon",
+    "Immun xotira"
+   ],
+   "x": "«Antitelolar hujayradan tashqaridagi virionni neytrallaydi, T-limfotsitlar zararlangan hujayralarni yo'qotadi.»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Gripp virusi genomi nechta RNK bo'lagidan iborat?",
+   "c": "8 RNK bo'lagi",
+   "w": [
+    "2 RNK bo'lagi",
+    "3 RNK bo'lagi",
+    "12 RNK bo'lagi"
+   ],
+   "x": "«Gripp virusida 8 RNK bo'lagi, retroviruslarda 2 nusxa RNK bor.»"
+  },
+  {
+   "q": "Qobiqli viruslarda nukleokapsiddan tashqari qaysi qatlam bo'ladi?",
+   "c": "Lipid qatlam",
+   "w": [
+    "Oqsil qobiq",
+    "Uglevod qatlam",
+    "Kapsid qatlam"
+   ],
+   "x": "«Qobiqli viruslarda lipid qatlam va yuza glikoproteinlari bo'ladi.»"
+  },
+  {
+   "q": "Quturish virusi qaysi to'qimani tanlaydi?",
+   "c": "Nerv to'qimasini",
+   "w": [
+    "Jigar to'qimasini",
+    "Nafas yo'llari epiteliysini",
+    "Eritrotsitlarni"
+   ],
+   "x": "«Gepatit B virusi jigarni, quturish virusi nerv to'qimasini, rinoviruslar nafas yo'llari epiteliysini tanlaydi.»"
+  },
+  {
+   "q": "Gerpes virusi necha soatda ko'payib bo'ladi?",
+   "c": "18-24 soatda",
+   "w": [
+    "6-8 soatda",
+    "8-12 soatda",
+    "24-48 soatda"
+   ],
+   "x": "«Poliovirus 6-8 soatda, gripp 8-12 soatda, gerpes 18-24 soatda ko'payib bo'ladi.»"
+  },
+  {
+   "q": "Viruslar qanday usulda ko'payadi?",
+   "c": "Disjunktiv ko'payish",
+   "w": [
+    "Hujayra bo'linishi",
+    "Genomning bo'linishi",
+    "Qobiq bo'linishi"
+   ],
+   "x": "«Viruslar bo'linmaydi, ular genom va oqsilni alohida sintezlab, so'ng yig'iladi (disjunktiv ko'payish).»"
+  },
+  {
+   "q": "Gemagglyutinatsiya hodisasida viruslar nimani yopishtiradi?",
+   "c": "Eritrotsitlarni",
+   "w": [
+    "Antitelolarni",
+    "Glikoproteinlarni",
+    "Nukleokapsidlarni"
+   ],
+   "x": "«Gripp, paragripp, qizamiq va boshqa viruslar eritrotsitlarni yopishtiradi.»"
+  },
+  {
+   "q": "Hujayra kulturasida viruslar qanday o'zgarish chaqiradi?",
+   "c": "Hujayralarning yumaloqlanishi",
+   "w": [
+    "Hujayralarning ko'payishi",
+    "Eritrotsitlarning yopishishi",
+    "Hujayralarning bo'linishi"
+   ],
+   "x": "«Viruslar hujayra kulturasida hujayralarning yumaloqlanishi, sinsitiy, vakuolizatsiya va lizisini chaqiradi.»"
+  },
+  {
+   "q": "Viruslar qaysi haroratda halok bo'ladi?",
+   "c": "50-60 °C da halok bo'ladi",
+   "w": [
+    "20-30 °C da halok bo'ladi",
+    "37-40 °C da halok bo'ladi",
+    "70-80 °C da halok bo'ladi"
+   ],
+   "x": "«Viruslar muzlatilganda uzoq saqlanadi, 50-60 °C da halok bo'ladi, glitserinda saqlanadi»"
+  },
+  {
+   "q": "Qobiqsiz virus qaysi vosita bilan yaxshi yo'qotiladi?",
+   "c": "Gipoxlorit",
+   "w": [
+    "Spirt",
+    "Efir",
+    "Xloroform"
+   ],
+   "x": "«Masalan, qobiqli virus spirt bilan, qobiqsiz esa gipoxlorit bilan yaxshi yo'qotiladi.»"
+  },
+  {
+   "q": "Virusli infeksiyalarda antibiotiklar qaysi asoratlarga qarshi ishlatiladi?",
+   "c": "Ikkilamchi bakterial asoratlar",
+   "w": [
+    "Ikkilamchi virusli asoratlar",
+    "Virusli asoratlar",
+    "Genetik asoratlar"
+   ],
+   "x": "«Virusli infeksiyalarda antibiotiklar faqat ikkilamchi bakterial asoratlar uchun ishlatiladi.»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Qaysi viruslar eng katta genomga ega?",
+   "c": "Mimivirus va pandoraviruslar",
+   "w": [
+    "Sirkoviruslar va retroviruslar",
+    "Gerpes viruslari va OIV",
+    "Gripp virusi va rotavirus"
+   ],
+   "x": "«Sirkoviruslar eng kichik, mimivirus va pandoraviruslar eng katta genomga ega.»"
+  },
+  {
+   "q": "RNK viruslari genomi necha nukleotiddan oshmaydi?",
+   "c": "30 ming nukleotiddan",
+   "w": [
+    "2 ming nukleotiddan",
+    "10 ming nukleotiddan",
+    "2,5 million nukleotiddan"
+   ],
+   "x": "«RNK viruslari genomi odatda 30 ming nukleotiddan oshmaydi»"
+  },
+  {
+   "q": "Retroviruslarda RNK dan DNK hosil bo'lishini qaysi ferment ta'minlaydi?",
+   "c": "Teskari transkriptaza",
+   "w": [
+    "Neyraminidaza va proteaza",
+    "Proteaza va interferon",
+    "DNK-polimeraza"
+   ],
+   "x": "«Retroviruslarda esa RNK dan teskari transkriptaza yordamida DNK hosil bo'ladi»"
+  },
+  {
+   "q": "Nukleotid almashinishi qaysi mutatsiya turiga kiradi?",
+   "c": "Nuqtaviy mutatsiya",
+   "w": [
+    "Delesiya mutatsiyasi",
+    "Kiritish mutatsiyasi",
+    "Rekombinatsiya"
+   ],
+   "x": "«Nuqtaviy (almashinish), kiritish va olib tashlash (delesiya) mutatsiyalari farqlanadi.»"
+  },
+  {
+   "q": "DNK viruslarida xato tezligi RNK viruslariga nisbatan necha marta past?",
+   "c": "100-1000 marta",
+   "w": [
+    "10-100 marta",
+    "2-5 marta",
+    "30-50 marta"
+   ],
+   "x": "«DNK viruslarida xato tezligi 100-1000 marta past.»"
+  },
+  {
+   "q": "Haroratga sezgir mutantlar qaysi sharoitda ko'paymaydi?",
+   "c": "Yuqori haroratda",
+   "w": [
+    "Past haroratda",
+    "Aralash infeksiyada",
+    "Hujayra xromosomasida"
+   ],
+   "x": "«Haroratga sezgir (ts) mutantlar yuqori haroratda ko'paymaydi, past haroratda ko'payadi.»"
+  },
+  {
+   "q": "Gripp virusida reassortatsiya qaysi o'zgarishga olib keladi?",
+   "c": "Antigen shift",
+   "w": [
+    "Antigen drift",
+    "Teskari genetika",
+    "Genetik xaritalash"
+   ],
+   "x": "«Gripp virusida bu antigen shiftni, ya'ni yangi subtip paydo bo'lishini keltirib chiqaradi»"
+  },
+  {
+   "q": "Aralash infeksiyada bir virus genomi boshqa virus qobig'iga o'ralsa, qaysi hodisa kuzatiladi?",
+   "c": "Fenotipik aralashish",
+   "w": [
+    "Komplementatsiya",
+    "Rekombinatsiya",
+    "Genom integratsiyasi"
+   ],
+   "x": "«Aralash infeksiyada bir virusning genomi boshqa virusning qobig'iga o'raladi.»"
+  },
+  {
+   "q": "Dori chidamliligi qaysi tekshiruv bilan aniqlanadi?",
+   "c": "Genotipik tekshiruv",
+   "w": [
+    "Fenotipik tekshiruv",
+    "Mutant tahlili",
+    "Restriksion tahlil"
+   ],
+   "x": "«Chidamlilik genotipik tekshiruv bilan aniqlanadi.»"
+  },
+  {
+   "q": "Keyingi avlod sekvenslash bir necha soatda nimani o'qiydi?",
+   "c": "Butun genomni",
+   "w": [
+    "Mutatsiyalarni topish",
+    "Bitta genni",
+    "Virus oqsillarini"
+   ],
+   "x": "«Keyingi avlod sekvenslash bir necha soatda butun genomni o'qiydi.»"
+  }
+ ],
+ "004": [
+  {
+   "q": "Qaysi hujayra kulturalari chekli bo'linadi?",
+   "c": "Diploid kulturalar",
+   "w": [
+    "Uzluksiz liniyalar",
+    "Birlamchi kulturalar",
+    "Sezgir kulturalar"
+   ],
+   "x": "«diploid kulturalar chekli bo'linadi (MRC-5, WI-38), uzluksiz liniyalar cheksiz ko'payadi (HeLa, Vero, HEp-2, MDCK).»"
+  },
+  {
+   "q": "Virus yuborish uchun tovuq tuxumi necha kunlik bo'lishi kerak?",
+   "c": "9-12 kunlik",
+   "w": [
+    "1-3 kunlik",
+    "3-5 kunlik",
+    "15-20 kunlik"
+   ],
+   "x": "«9-12 kunlik urug'langan tovuq tuxumiga virus xorion-allantois pardaga, allantois yoki amnion bo'shlig'iga, sariqlik xaltasiga yuboriladi.»"
+  },
+  {
+   "q": "Kulturadagi hujayralar uchun qanday pH me'yori optimal?",
+   "c": "optimal pH 7,2-7,4",
+   "w": [
+    "optimal pH 6,2-6,4",
+    "optimal pH 7,8-8,0",
+    "optimal pH 5,0-5,5"
+   ],
+   "x": "«Optimal harorat 37 °C, CO2 5 foiz, pH 7,2-7,4.»"
+  },
+  {
+   "q": "Agarli qoplama ostida har bir virus zarrachasi nimani hosil qiladi?",
+   "c": "Hujayralar o'chog'i",
+   "w": [
+    "Hujayralar monoqatlami",
+    "Hujayra qoldig'i",
+    "Embrion oq o'choqlari"
+   ],
+   "x": "«Hujayralar agarli qoplama bilan yopilgach, har bir virus zarrachasi hujayralar o'chog'i (plyak) hosil qiladi.»"
+  },
+  {
+   "q": "Hujayra kulturasida ko'paymaydigan qaysi viruslar uchun laboratoriya hayvonlari ishlatiladi?",
+   "c": "Kokssaki A va arboviruslar",
+   "w": [
+    "Gepatit B va C",
+    "Gripp va poks",
+    "Poliomielit va qizamiq"
+   ],
+   "x": "«Sutemizuvchi hayvonlar (emizikli sichqon, kalamush, dengiz cho'chqasi, quyon, maymun) kulturada ko'paymaydigan viruslar (kokssaki A, arboviruslar, quturish) uchun ishlatiladi.»"
+  },
+  {
+   "q": "Tovuq embrionida qaysi viruslar yaxshi ko'payadi?",
+   "c": "Gripp va parotit",
+   "w": [
+    "Quturish va kokssaki",
+    "Papilloma va qizilcha",
+    "Qizamiq va quturish"
+   ],
+   "x": "«Embrionda gripp, parotit va ba'zi poks viruslar yaxshi ko'payadi.»"
+  },
+  {
+   "q": "Yig'ilgan virus kichik porsiyalarda qaysi haroratda saqlanadi?",
+   "c": "-70 °C da saqlanadi",
+   "w": [
+    "-20 °C da saqlanadi",
+    "4 °C da saqlanadi",
+    "37 °C da saqlanadi"
+   ],
+   "x": "«virus kichik porsiyalarda -70 °C da saqlanadi.»"
+  },
+  {
+   "q": "Virusni kulturada ketma-ket ko'paytirish nima deb ataladi?",
+   "c": "Virus passaji",
+   "w": [
+    "Virus titri",
+    "Virus tozalash",
+    "Virus yig'ish"
+   ],
+   "x": "«Virusni kulturada ketma-ket ko'paytirish passaj deyiladi.»"
+  },
+  {
+   "q": "Kultura usuli qanday xususiyatga ega?",
+   "c": "Sezgir, lekin sekin",
+   "w": [
+    "Sezgir, lekin axloqiy murakkab",
+    "Sezgir, lekin hayvon kerak",
+    "Sezgir va patogenezni aks ettiradi"
+   ],
+   "x": "«Kultura usuli sezgir, lekin sekin: natija kunlar-haftalarda chiqadi.»"
+  },
+  {
+   "q": "Gripp virusini undirish uchun qaysi kultura ishlatiladi?",
+   "c": "MDCK yoki embrion",
+   "w": [
+    "RD va Vero",
+    "HeLa va HEp-2",
+    "Neyroblastoma yoki sichqon"
+   ],
+   "x": "«Gripp uchun MDCK yoki embrion, enteroviruslar uchun RD va Vero, quturish uchun neyroblastoma hujayralari yoki sichqon ishlatiladi.»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Emizikli sichqonlarni zararlash qayerga amalga oshiriladi?",
+   "c": "Miya ichiga yoki teri ostiga",
+   "w": [
+    "Qorin bo'shlig'iga yoki mushak ichiga",
+    "Tomir ichiga yoki burun ichiga",
+    "Teri orqali yoki tomir ichiga"
+   ],
+   "x": "«Zararlash miya ichiga yoki teri ostiga amalga oshiriladi.»"
+  },
+  {
+   "q": "Emizikli sichqonlarda kasallik qanday namoyon bo'ladi?",
+   "c": "Falaj, titroq va o'lim",
+   "w": [
+    "Falaj, ishtaha va vazn",
+    "Titroq, harakat va ishtaha",
+    "Falaj va tashqi ko'rinish"
+   ],
+   "x": "«Kasallik falaj, titroq va o'lim bilan namoyon bo'ladi.»"
+  },
+  {
+   "q": "LD50 qaysi dozani bildiradi?",
+   "c": "50 foiz hayvon o'ladigan doza",
+   "w": [
+    "50 foiz zararlanadigan doza",
+    "Barcha hayvon o'ladigan doza",
+    "50 foiz hayvon immunlanadigan doza"
+   ],
+   "x": "«Virus miqdori hayvon o'limi bilan LD50 (50 foiz hayvon o'ladigan doza) yoki ID50 (50 foiz zararlanadigan doza) birligida aniqlanadi.»"
+  },
+  {
+   "q": "Titrni hisoblash qaysi usul bilan bajariladi?",
+   "c": "Reed-Muench usuli",
+   "w": [
+    "Statistik tahlil",
+    "Kuzatuv varaqasi",
+    "Tasodifiy taqsimlash"
+   ],
+   "x": "«Hisoblash Reed-Muench usuli bilan bajariladi.»"
+  },
+  {
+   "q": "SARS-CoV-2 va Nipax uchun qaysi hayvon ishlatiladi?",
+   "c": "Suriya xomyagi",
+   "w": [
+    "Dengiz cho'chqasi",
+    "Emizikli sichqon",
+    "Maymunlar"
+   ],
+   "x": "«Suriya xomyagi SARS-CoV-2 va Nipax uchun, ilkis grippni o'rganish uchun, maymunlar poliomielit, OIV (SIV) va Ebola uchun ishlatiladi.»"
+  },
+  {
+   "q": "Gripp virusi hayvonga qaysi yo'l bilan yuboriladi?",
+   "c": "Burun orqali",
+   "w": [
+    "Miya orqali",
+    "Mushak orqali",
+    "Teri orqali"
+   ],
+   "x": "«Yo'l tabiiy infeksiyaga mos tanlanadi: gripp burun orqali, quturish miyaga yoki mushakka.»"
+  },
+  {
+   "q": "Vaksina sinovida immunlangan hayvon qaysi shtamm bilan zararlanadi?",
+   "c": "Virulent shtamm",
+   "w": [
+    "Susaygan shtamm",
+    "Vaksina shtammi",
+    "Inbred shtamm"
+   ],
+   "x": "«Immunlangan hayvon virusning virulent shtammi bilan zararlanib (challenge), himoya baholanadi.»"
+  },
+  {
+   "q": "Immun zardob tayyorlash uchun qaysi hayvonlar antigen bilan immunlanadi?",
+   "c": "Quyon, ot yoki qo'y",
+   "w": [
+    "Sichqon, kalamush yoki xomyak",
+    "Maymun, ilkis yoki primat",
+    "Dengiz cho'chqasi, ilkis yoki sichqon"
+   ],
+   "x": "«Quyon, ot yoki qo'y antigen bilan immunlanadi, qon olinadi va zardob ajratiladi.»"
+  },
+  {
+   "q": "Zararlangan hayvon jasadlari qanday yo'q qilinadi?",
+   "c": "Avtoklavlanadi yoki yoqiladi",
+   "w": [
+    "Sovuqda saqlanadi yoki yuboriladi",
+    "Dezinfeksiya qilinib saqlanadi",
+    "Homogenlanadi yoki markazdan qochiriladi"
+   ],
+   "x": "«Zararlangan hayvon jasadi va to'shamasi yuqumli material hisoblanadi. U avtoklavlanadi yoki yoqiladi.»"
+  },
+  {
+   "q": "Qaysi hayvonlar odamga eng yaqin model hisoblanadi?",
+   "c": "Primatlar",
+   "w": [
+    "Kalamushlar",
+    "Quyonlar",
+    "Ilkislar"
+   ],
+   "x": "«Primatlar odamga eng yaqin, lekin qimmat va xavfsizligi murakkab.»"
+  },
+  {
+   "q": "Monoklonal antitelolar qaysi hayvon hujayralarida olinadi?",
+   "c": "Sichqon hujayralarida",
+   "w": [
+    "Quyon hujayralarida",
+    "Ot hujayralarida",
+    "Maymun hujayralarida"
+   ],
+   "x": "«Monoklonal antitelolar sichqon hujayralarida olinadi.»"
+  }
+ ]
+}

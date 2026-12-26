@@ -1,0 +1,512 @@
+{
+  "111": [
+    {
+      "q": "Eksfoliativ toksinlar terining donador qatlamida qaysi oqsilni parchalaydi?",
+      "c": "Desmoglein-1",
+      "w": [
+        "MHC-II",
+        "Gemolizinni",
+        "Eritrotsit membranasini"
+      ],
+      "x": "«Eksfoliativ (epidermolitik) toksinlar A va B terining donador qatlamidagi desmoglein-1 ni parchalab, epidermisni ajratadi.»"
+    },
+    {
+      "q": "Enterotoksinlar qaynatishga necha daqiqa chidaydi?",
+      "c": "30 daqiqa",
+      "w": [
+        "5 daqiqa",
+        "10 daqiqa",
+        "60 daqiqa"
+      ],
+      "x": "«Enterotoksinlar (A, B, C, D, E va boshqa) termostabil oqsillar (qaynatishga 30 daqiqa chidaydi), oziq-ovqatda hosil bo'ladi.»"
+    },
+    {
+      "q": "Superantigen T-hujayralarning necha foizini faollashtiradi?",
+      "c": "5-20 foiz",
+      "w": [
+        "0,001-0,0001 foiz",
+        "1-2 foiz",
+        "1-6 foiz"
+      ],
+      "x": "«Superantigen (enterotoksin, TSST-1) MHC-II va T-hujayra retseptorining V-beta qismini bog'lab, T-hujayralarning 5-20 foizini faollashtiradi (oddiy antigen 0,001-0,0001 foiz).»"
+    },
+    {
+      "q": "Toksinli oziq-ovqat iste'mol qilingach zaharlanish necha soatda boshlanadi?",
+      "c": "1-6 soatda",
+      "w": [
+        "1-2 soatda",
+        "5 soatda",
+        "30 soatda"
+      ],
+      "x": "«Zaharlanish toksin bor oziq-ovqat (sut, krem, go'sht, pishloq, salat) istemol qilingach 1-6 soatda boshlanadi: kuchli qusish, qorin og'rig'i, diareya, kamdan-kam isitma.»"
+    },
+    {
+      "q": "Panton-Valentin leykotsidini qaysi hujayralarni o'ldiradi?",
+      "c": "Leykotsit va makrofaglarni",
+      "w": [
+        "Eritrotsit va trombotsitlarni",
+        "Epiteliy va eritrotsitlarni",
+        "Ichak nerv oxirlarini"
+      ],
+      "x": "«Panton-Valentin leykotsidini (PVL) polimorfyadroli leykotsit va makrofaglarni o'ldiradi, fagotsitozni buzadi.»"
+    },
+    {
+      "q": "Enterotoksin nimaga ta'sir qilib qusish markazini faollashtiradi?",
+      "c": "Ichak nerv oxirlariga",
+      "w": [
+        "Eritrotsit membranasiga",
+        "Teri donador qatlamiga",
+        "T-hujayra retseptoriga"
+      ],
+      "x": "«Ichak nerv oxirlariga ta'sir qilib, qusish markazini faollashtiradi.»"
+    },
+    {
+      "q": "Stafilokokk toksin genlari qaysi usul bilan aniqlanadi?",
+      "c": "PZR",
+      "w": [
+        "ELISA",
+        "Immunoxromatografiya",
+        "Lateks-agglyutinatsiya"
+      ],
+      "x": "«Toksin genlari plazmida, bakteriofag, patogenlik orollari (SaPI) orqali joylashadi va gorizontal ko'chadi. Toksigenlik shtammlar epidemik tarqaladi. Genlarni PZR bilan aniqlash mumkin»"
+    },
+    {
+      "q": "Toksik shok sindromi davosida qaysi vosita toksin sintezini to'sadi?",
+      "c": "Klindamitsin",
+      "w": [
+        "Beta-laktam",
+        "Immunoglobulin",
+        "Alfa-toksoid"
+      ],
+      "x": "«antibiotik (klindamitsin toksin sintezini to'sadi, beta-laktam), suyuqlik, vena ichiga immunoglobulin, intensiv terapiya.»"
+    },
+    {
+      "q": "Tayyor taomlar xonada necha soatdan ko'p qoldirilmaydi?",
+      "c": "2 soatdan",
+      "w": [
+        "1 soatdan",
+        "6 soatdan",
+        "30 soatdan"
+      ],
+      "x": "«Tayyor taomlar 2 soatdan ko'p xonada qoldirilmaydi.»"
+    },
+    {
+      "q": "Superantigen guruhiga qaysi toksinlar kiradi?",
+      "c": "Enterotoksinlar va TSST-1",
+      "w": [
+        "Gemolizinlar va leykotsidin",
+        "Eksfoliativ toksinlar A va B",
+        "Koagulaza va gialuronidaza"
+      ],
+      "x": "«superantigenlar (enterotoksinlar, TSST-1), eksfoliativ toksinlar (A, B), shuningdek, agressiv fermentlar.»"
+    }
+  ],
+  "112": [
+    {
+      "q": "Koagulaza plazma fibrinogenini nimaga aylantiradi?",
+      "c": "Fibringa",
+      "w": [
+        "Plazminga",
+        "Plazminogenga",
+        "Gialuron kislotasiga"
+      ],
+      "x": "«Koagulaza (plazmakoagulaza) plazma fibrinogenini fibringa aylantirib, plazmani ivitadi.»"
+    },
+    {
+      "q": "Erkin koagulaza probirka usulida qancha vaqtda aniqlanadi?",
+      "c": "4-24 soat",
+      "w": [
+        "10 soniya",
+        "24-48 soat",
+        "1-2 soat"
+      ],
+      "x": "«Probirka usuli (erkin koagulaza, 4-24 soat) va shisha usuli (bog'langan, 10 soniya) ishlatiladi.»"
+    },
+    {
+      "q": "Letsitinaza qaysi moddani parchalaydi?",
+      "c": "Lesitinni",
+      "w": [
+        "Yog'larni",
+        "Fosfat efirlarini",
+        "Gialuron kislotasini"
+      ],
+      "x": "«Letsitinaza (fosfolipaza C) lesitinni parchalaydi: tuxum sarig'i agarida koloniya atrofida loyqa zona hosil bo'ladi (lesitovitellaza testi).»"
+    },
+    {
+      "q": "Fenolftalein-fosfat agarida fosfataza koloniyalarni qanday rangga o'tkazadi?",
+      "c": "Pushti rangga",
+      "w": [
+        "Sariq rangga",
+        "Qora rangga",
+        "Tiniq rangga"
+      ],
+      "x": "«Fenolftalein-fosfat agarida koloniyalar pushti rangga o'tadi.»"
+    },
+    {
+      "q": "DNK-aza qanday boshqa nom bilan ataladi?",
+      "c": "Termonukleaza",
+      "w": [
+        "Fosfolipaza C",
+        "Fibrinolizin",
+        "Plazmakoagulaza"
+      ],
+      "x": "«DNK-aza (termonukleaza) DNK ni parchalaydi. DNK-agarga ekilganda koloniya atrofida tiniq zona hosil bo'ladi»"
+    },
+    {
+      "q": "Gialuron kislotasini qaysi ferment parchalaydi?",
+      "c": "Gialuronidaza",
+      "w": [
+        "Stafilokinaza",
+        "Letsitinaza",
+        "Lipaza"
+      ],
+      "x": "«to'qima bog'lovchi moddasi gialuron kislotasini parchalab, bakteriyaning teri va to'qimalar orasida tarqalishiga yordam beradi»"
+    },
+    {
+      "q": "Stafilokinaza qaysi moddani plazminga aylantiradi?",
+      "c": "Plazminogenni",
+      "w": [
+        "Fibrinogenni",
+        "Immunoglobulinni",
+        "Gemolizinni"
+      ],
+      "x": "«Stafilokinaza plazminogenni plazminga aylantirib, fibrin ivigini eritadi.»"
+    },
+    {
+      "q": "Lipaza ijobiy koloniyalar atrofida tuxum sarig'i agarida nima hosil bo'ladi?",
+      "c": "Yog' tomchilari",
+      "w": [
+        "Opalessent zona",
+        "Gemoliz zonasi",
+        "Pushti halqa"
+      ],
+      "x": "«Tuxum sarig'i agarida lipaza ijobiy koloniyalar atrofida yog' tomchilari, qora halqa hosil qiladi.»"
+    },
+    {
+      "q": "Sarg'ish-tuzli agarda mannit fermentatsiyasi qanday zona hosil qiladi?",
+      "c": "Sariq zona",
+      "w": [
+        "Loyqa zona",
+        "Tiniq zona",
+        "Pushti zona"
+      ],
+      "x": "«S. aureus mannitni anaerob sharoitda fermentlab kislota hosil qiladi (sarg'ish-tuzli agarda sariq zona, indikator o'zgaradi).»"
+    },
+    {
+      "q": "Agr tizimi qaysi jarayon orqali ferment ishlab chiqarishni boshqaradi?",
+      "c": "Kvorum sezish",
+      "w": [
+        "Fagotsitoz",
+        "Mannit fermentatsiyasi",
+        "Lateks-agglyutinatsiya"
+      ],
+      "x": "«Agr tizimi (kvorum sezish) fermentlar va toksinlar ishlab chiqarishni boshqaradi: yuqori zichlikda ular ko'proq hosil bo'ladi.»"
+    }
+  ],
+  "113": [
+    {
+      "q": "S. saprophyticus yosh ayollarda qaysi infeksiyani chaqiradi?",
+      "c": "Siydik yo'li infeksiyasini",
+      "w": [
+        "Kateter infeksiyasini",
+        "Protez infeksiyasini",
+        "Yara infeksiyasini"
+      ],
+      "x": "«Koagulaza-manfiy turlar: S. epidermidis (kateter, protez infeksiyasi), S. saprophyticus (siydik yo'li infeksiyasi yosh ayollarda), S. haemolyticus.»"
+    },
+    {
+      "q": "Yuz furunkuli nima uchun xavfli?",
+      "c": "Miya tomirlariga o'tishi mumkin",
+      "w": [
+        "Yurak klapaniga o'tishi mumkin",
+        "Suyak iligiga o'tishi mumkin",
+        "O'pka plevrasiga o'tishi mumkin"
+      ],
+      "x": "«karbunkul - bir nechta furunkul birlashishi, qizish va umumiy intoksikatsiya bilan. Yuz furunkuli xavfli (miya tomirlariga o'tishi mumkin).»"
+    },
+    {
+      "q": "Ritter kasalligi qaysi toksin tufayli rivojlanadi?",
+      "c": "Eksfoliativ toksin",
+      "w": [
+        "Toksik shok toksini",
+        "Enterotoksin A",
+        "PVL toksini"
+      ],
+      "x": "«eksfoliativ toksin tufayli rivojlanadi. Bolalarda yuqumli. Davo antibiotik va parvarish.»"
+    },
+    {
+      "q": "Infeksion endokardit nimaning yallig'lanishi?",
+      "c": "Yurak klapani yallig'lanishi",
+      "w": [
+        "Suyak iligi yallig'lanishi",
+        "Soch follikulasi yallig'lanishi",
+        "Plevra yallig'lanishi"
+      ],
+      "x": "«Infeksion endokardit (yurak klapani yallig'lanishi) in'ektsion giyohvandlik, klapan protezi va tomir kateteri bilan bog'liq.»"
+    },
+    {
+      "q": "Stafilokokk sepsisida o'lim xavfi qancha?",
+      "c": "20-30 foiz",
+      "w": [
+        "1-6 foiz",
+        "1-2 foiz",
+        "3 foiz"
+      ],
+      "x": "«Davo kuchli antibiotik, o'choqni yo'qotish, intensiv terapiya. O'lim xavfi 20-30 foiz.»"
+    },
+    {
+      "q": "Toksik shok sindromida nechta a'zo tizimi zararlanadi?",
+      "c": "3 ta a'zo tizimi",
+      "w": [
+        "2 ta a'zo tizimi",
+        "4 ta a'zo tizimi",
+        "5 ta a'zo tizimi"
+      ],
+      "x": "«TSST-1 yoki enterotoksin sababli yuqori isitma (>38,9 °C), toshma (tarqoq qizarish, keyin teri ko'chishi), qon bosimi pasayishi va 3 ta a'zo tizimi zararlanishi.»"
+    },
+    {
+      "q": "Jamoada orttirilgan CA-MRSA qaysi toksin bilan bog'liq?",
+      "c": "PVL-musbat",
+      "w": [
+        "TSST-1 musbat",
+        "Enterotoksin musbat",
+        "Eksfoliatin musbat"
+      ],
+      "x": "«CA-MRSA (PVL-musbat) sog'lom odamlarda, sportchilarda, bolalar jamoalarida teri va yumshoq to'qima infeksiyalari (furunkul, abssess) va nekrotik pnevmoniya chaqiradi.»"
+    },
+    {
+      "q": "Gospitalda stafilokokk yuqishining asosiy yo'li qaysi?",
+      "c": "Xodim qo'li",
+      "w": [
+        "Havo-chang",
+        "Oziq-ovqat",
+        "Endogen yo'l"
+      ],
+      "x": "«Gospitalda xodim qo'li asosiy yo'l. Tashuvchilik burun, qo'ltiq, perineumda.»"
+    },
+    {
+      "q": "MRSA infeksiyalarida qaysi antibiotik qo'llanadi?",
+      "c": "Vankomitsin",
+      "w": [
+        "Oksasillin",
+        "Sefazolin",
+        "Mupirotsin"
+      ],
+      "x": "«Davo antibiotik (oksasillin, sefazolin - sezgir S. aureus; vankomitsin, linezolid, daptomitsin - MRSA)»"
+    },
+    {
+      "q": "Kateter bilan bog'liq infeksiyada antibiotik bilan birga qaysi chora qo'llanadi?",
+      "c": "Kateterni olib tashlash",
+      "w": [
+        "Abssessni drenajlash",
+        "Kontakt izolyatsiyasi",
+        "Qo'l gigienasi"
+      ],
+      "x": "«Davo - kateterni olib tashlash va antibiotik. Profilaktika - asepsis, kateterni vaqtida almashtirish.»"
+    }
+  ],
+  "114": [
+    {
+      "q": "Stafilokokk infeksiyasidan keyingi immunitet qanday?",
+      "c": "Zaif va nosteril",
+      "w": [
+        "Mustahkam va to'liq",
+        "Qisqa muddatli va steril",
+        "Antitoksik va steril"
+      ],
+      "x": "«Stafilokokk infeksiyasidan keyin immunitet zaif, qisqa muddatli va nosteril, ko'pincha qaytalanish, furunkulyoz.»"
+    },
+    {
+      "q": "IL-17 qaysi hujayralarni jalb qiladi?",
+      "c": "Neytrofillarni",
+      "w": [
+        "Komplementni",
+        "Lizotsimni",
+        "Antitelolarni"
+      ],
+      "x": "«T-hujayralar (Th1, Th17) stafilokokk infeksiyasini cheklashda ishtirok etadi, IL-17 neytrofillarni jalb qiladi.»"
+    },
+    {
+      "q": "Burun tashuvchiligi bilan kurashishda mupirotsin necha kun qo'llanadi?",
+      "c": "5 kun",
+      "w": [
+        "6 kun",
+        "5-7 hafta",
+        "4 kun"
+      ],
+      "x": "«Burun tashuvchiligi bilan kurashish uchun mupirotsin (5 kun), xlorgeksidin bilan yuvish, kerak bo'lsa kombinatsiya qo'llanadi.»"
+    },
+    {
+      "q": "Endokarditda davo muddati qancha?",
+      "c": "4-6 hafta",
+      "w": [
+        "6 hafta va ortiq",
+        "5-7 kun",
+        "4-6 kun"
+      ],
+      "x": "«Davo muddati infeksiya turiga bog'liq (teri 5-7 kun, endokardit 4-6 hafta, osteomielit 6 hafta va ortiq).»"
+    },
+    {
+      "q": "Biofilmdagi bakteriyalar antibiotiklarga necha marta chidamli?",
+      "c": "100-1000 marta",
+      "w": [
+        "5-7 marta",
+        "10-100 marta",
+        "48-72 marta"
+      ],
+      "x": "«asosiy chora - implantni olib tashlash yoki almashtirish. Biofilmdagi bakteriyalar antibiotiklarga 100-1000 marta chidamli.»"
+    },
+    {
+      "q": "MRSA ning og'ir infeksiyalarida qaysi antibiotik qo'llanadi?",
+      "c": "Vankomitsin",
+      "w": [
+        "Kotrimoksazol",
+        "Doksitsillin",
+        "Oksasillin"
+      ],
+      "x": "«MRSA infeksiyalarida vankomitsin (og'ir), linezolid, daptomitsin, seftarolin, tigetsiklin; yengil teri infeksiyalarida kotrimoksazol, doksitsillin, klindamitsin (sezgirlik bilan).»"
+    },
+    {
+      "q": "Stafilokokklarni tanlab eritadigan davo vositasi qaysi?",
+      "c": "Stafilokokk bakteriofagi",
+      "w": [
+        "Stafilokokk anatoksini",
+        "Antistafilokokk immunoglobulin",
+        "Stafilokokk vaksinasi"
+      ],
+      "x": "«Stafilokokk bakteriofagi stafilokokklarni tanlab eritadi, mahalliy (surtma, yuvish, ichish) va tizimli qo'llanadi.»"
+    },
+    {
+      "q": "Stafilokokk anatoksini alfa-toksinni qaysi modda bilan zararsizlantirib tayyorlanadi?",
+      "c": "Formalin",
+      "w": [
+        "Mupirotsin",
+        "Xlorgeksidin",
+        "Rifampitsin"
+      ],
+      "x": "«Stafilokokk anatoksini (formalin bilan zararsizlantirilgan alfa-toksin) surunkali stafilokokk infeksiyalarida (furunkulyoz, pioderma) faol immunizatsiya uchun»"
+    },
+    {
+      "q": "Tashuvchilarni aniqlash uchun surtma qaysi joydan olinadi?",
+      "c": "Burun va halqumdan",
+      "w": [
+        "Jarohat va kindikdan",
+        "Qon va kindikdan",
+        "Burun va kindikdan"
+      ],
+      "x": "«Tibbiyot xodimlari, tug'ruqxona va operatsiya bo'limi ishchilari burun va halqum surtmasi bilan tekshiriladi.»"
+    },
+    {
+      "q": "Qonda bakteriya necha soatdan keyin ham saqlansa, o'choq va endokardit qidiriladi?",
+      "c": "48-72 soatdan",
+      "w": [
+        "5-7 soatdan",
+        "4-6 soatdan",
+        "6 soatdan"
+      ],
+      "x": "«Qonda bakteriya 48-72 soatdan keyin ham saqlansa, o'choq va endokardit qidiriladi.»"
+    }
+  ],
+  "115": [
+    {
+      "q": "Sepsis gumonida qon necha marta olinadi?",
+      "c": "2-3 marta",
+      "w": [
+        "1-2 marta",
+        "5-7 marta",
+        "4-6 marta"
+      ],
+      "x": "«Sepsis gumonida 2-3 marta, turli joylardan, 8-10 ml qon (bolalarda kam) tomir teshishdan oldin teri antiseptik bilan tozalanib»"
+    },
+    {
+      "q": "Material necha soat ichida laboratoriyaga yetkaziladi?",
+      "c": "2 soat ichida",
+      "w": [
+        "4 soat ichida",
+        "24 soat ichida",
+        "1-2 soat ichida"
+      ],
+      "x": "«Material 2 soat ichida laboratoriyaga yetkaziladi, kechiksa sovutgich (4 °C) da saqlanadi»"
+    },
+    {
+      "q": "Mikroskopiya natijasida nima aniqlanadi?",
+      "c": "Dastlabki tashxis",
+      "w": [
+        "Oltin-sariq pigment",
+        "Antibiotik sezgirligi",
+        "Toksin turi"
+      ],
+      "x": "«Mikroskopiya dastlabki tashxisni beradi, lekin tur aniqlamaydi (S. aureus va S. epidermidis farqlanmaydi).»"
+    },
+    {
+      "q": "Stafilokokk uchun selektiv muhit qaysi?",
+      "c": "Sarg'ish-tuzli agar",
+      "w": [
+        "Qonli agar",
+        "Qiyalangan agar",
+        "DNK-agar"
+      ],
+      "x": "«Material qonli agar (gemoliz uchun) va sarg'ish-tuzli agarga (selektiv) ekiladi, ba'zan boyitish muhiti (6,5 foiz NaCl bulyon) qo'llanadi.»"
+    },
+    {
+      "q": "Ekmalar 37 °C da necha soat inkubatsiya qilinadi?",
+      "c": "18-24 soat",
+      "w": [
+        "10-20 soat",
+        "2-3 soat",
+        "8-10 soat"
+      ],
+      "x": "«37 °C da 18-24 soat inkubatsiya qilinadi. Shilliq qavat namunalarida selektiv muhit foydali.»"
+    },
+    {
+      "q": "Shisha usulida bog'langan koagulaza qancha vaqtda aniqlanadi?",
+      "c": "10-20 soniya",
+      "w": [
+        "4-24 soatda",
+        "1-2 soatda",
+        "10-20 soatda"
+      ],
+      "x": "«Shisha usulida bog'langan koagulaza (10-20 soniya) va probirka usulida erkin koagulaza (quyon plazmasi, 4-24 soat) aniqlanadi.»"
+    },
+    {
+      "q": "MALDI-TOF nimaning spektrini olib identifikatsiya qiladi?",
+      "c": "Bakteriya oqsillarining",
+      "w": [
+        "Toksin genlarining",
+        "Antitelolarning",
+        "Koloniya pigmentining"
+      ],
+      "x": "«MALDI-TOF mass-spektrometriyasi koloniyadan bakteriya oqsillarining spektrini olib, tur darajasida minutlarda identifikatsiya qiladi.»"
+    },
+    {
+      "q": "Disk-diffuziya usulida MRSA ni qaysi disk aniqlaydi?",
+      "c": "Sefoksitin diski",
+      "w": [
+        "Oksasillin diski",
+        "Vankomitsin diski",
+        "Klindamitsin diski"
+      ],
+      "x": "«Sefoksitin diski MRSA ni aniqlaydi, oksasillin MIK, vankomitsin MIK (E-test).»"
+    },
+    {
+      "q": "MRSA ni PZR bilan tasdiqlashda qaysi gen aniqlanadi?",
+      "c": "mecA/mecC geni",
+      "w": [
+        "nuc geni",
+        "se genlari",
+        "16S rRNK geni"
+      ],
+      "x": "«MRSA mecA/mecC geni PZR yoki PBP2a lateks-agglyutinatsiyasi bilan tasdiqlanadi.»"
+    },
+    {
+      "q": "Qaysi joydan S. aureus ajratilishi har doim ahamiyatli?",
+      "c": "Qon va likvordan",
+      "w": [
+        "Burun surtmasidan",
+        "Shilliq qavatdan",
+        "Halqum surtmasidan"
+      ],
+      "x": "«Steril joylardan (qon, likvor, bo'g'im) S. aureus ajratilishi har doim ahamiyatli.»"
+    }
+  ]
+}

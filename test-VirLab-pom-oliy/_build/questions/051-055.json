@@ -1,0 +1,562 @@
+{
+ "051": [
+  {
+   "q": "Tibbiy ahamiyatga ega bakteriyalar uglerodni o'zlashtirish bo'yicha qaysi turga kiradi?",
+   "c": "Geterotroflar",
+   "w": [
+    "Avtotroflar",
+    "Fototroflar",
+    "Prototroflar"
+   ],
+   "x": "«Avtotroflar uglerodni CO2 dan o'zlashtiradi, geterotroflar organik moddalardan oladi. Tibbiy ahamiyatga ega bakteriyalar geterotrof.»"
+  },
+  {
+   "q": "Odam patogenlari uglerod va energiya olish bo'yicha qaysi turga kiradi?",
+   "c": "Xemogeterotrof",
+   "w": [
+    "Fotoavtotroflar",
+    "Fotogeterotroflar",
+    "Xemoavtotroflar"
+   ],
+   "x": "«Birgalikda: fotoavtotroflar, fotogeterotroflar, xemoavtotroflar, xemogeterotroflar. Odam patogenlari xemogeterotrof.»"
+  },
+  {
+   "q": "Mutatsiya tufayli biror moddani sintez qilish qobiliyatini yo'qotgan bakteriyalar qanday ataladi?",
+   "c": "Auksotroflar",
+   "w": [
+    "Prototroflar",
+    "Saprofitlar",
+    "Parazitlar"
+   ],
+   "x": "«Auksotroflar mutatsiya tufayli biror modda (aminokislota, vitamin) sintez qilish qobiliyatini yo'qotgan, uni tashqaridan olishi kerak.»"
+  },
+  {
+   "q": "Oddiy minimal muhitda o'sib, barcha birikmalarni o'zi sintez qiladigan bakteriya qaysi?",
+   "c": "Ichak tayoqchasi",
+   "w": [
+    "Rikketsiyalar",
+    "Xlamidiyalar",
+    "Saprofit bakteriyalar"
+   ],
+   "x": "«Prototroflar (yovvoyi turlar) oddiy minimal muhitda o'sib, barcha zarur birikmalarni o'zi sintez qiladi. Ichak tayoqchasi prototrof.»"
+  },
+  {
+   "q": "Gemofil bakteriyalar o'sishi uchun zarur V-omil qaysi modda?",
+   "c": "NAD",
+   "w": [
+    "Gemin",
+    "Siderofor",
+    "Laktoferrin"
+   ],
+   "x": "«Ayrim bakteriyalar o'sishi uchun maxsus omillar kerak: gemofil bakteriya X-omil (gemin) va V-omil (NAD), streptokokklar qon, mikobakteriyalar yog'li muhit.»"
+  },
+  {
+   "q": "Oqsilni parchalovchi ekzoferment qaysi?",
+   "c": "Proteaza",
+   "w": [
+    "Amilaza",
+    "Lipaza",
+    "Kofaktor"
+   ],
+   "x": "«Bu tashqi hazm. Oqsilni proteaza, kraxmalni amilaza, yog'ni lipaza parchalaydi.»"
+  },
+  {
+   "q": "Bakteriyalar temirni bog'lash uchun qanday modda ishlab chiqaradi?",
+   "c": "Siderofor",
+   "w": [
+    "Laktoferrin",
+    "Transferrin",
+    "Gemin"
+   ],
+   "x": "«Bakteriyalar siderofor (temir bog'lovchi moddalar) ishlab chiqaradi, xo'jayin laktoferrin va transferrin bilan temirni yashiradi.»"
+  },
+  {
+   "q": "Sulfanilamidlar qaysi moddaning raqibi sifatida folat sintezini to'sadi?",
+   "c": "PABK",
+   "w": [
+    "NAD",
+    "Gemin",
+    "ATF"
+   ],
+   "x": "«Sulfanilamidlar PABK ning raqibi sifatida folat sintezini to'sadi, trimetoprim keyingi bosqichni to'xtatadi.»"
+  },
+  {
+   "q": "Hujayra quruq massasining qancha qismini uglerod tashkil qiladi?",
+   "c": "50 foiz",
+   "w": [
+    "14 foiz",
+    "20 foiz",
+    "75 foiz"
+   ],
+   "x": "«Bakteriya uchun zarur: uglerod (hujayra quruq massasining 50 foizi), azot (14 foiz), vodorod, kislorod, fosfor, oltingugurt, kaliy, magniy, kalsiy, temir va mikroelementlar.»"
+  },
+  {
+   "q": "Differensial muhitlar bakteriyalarni qaysi xususiyat bo'yicha farqlaydi?",
+   "c": "Laktoza fermentlash",
+   "w": [
+    "Oqsilni parchalash",
+    "Gemoliz turi bo'yicha",
+    "Temir bog'lash"
+   ],
+   "x": "«Differensial muhit (Endo, EMS, Levin) laktoza fermentlash bo'yicha bakteriyalarni farqlaydi.»"
+  },
+  {
+   "q": "Qaysi mikroblarni sun'iy oziq muhitida o'stirib bo'lmaydi?",
+   "c": "Majburiy parazitlarni",
+   "w": [
+    "Fakultativ parazitlarni",
+    "Saprofitlarni",
+    "Prototroflarni"
+   ],
+   "x": "«Majburiy hujayra ichi parazitlari (rikketsiya, xlamidiya, viruslar) faqat tirik hujayrada ko'payadi, ularni sun'iy muhitda o'stirib bo'lmaydi.»"
+  }
+ ],
+ "052": [
+  {
+   "q": "Bakteriyalar asosan qaysi usul bilan ko'payadi?",
+   "c": "Oddiy ikkiga bo'linish",
+   "w": [
+    "Kurtaklanish",
+    "Fragmentatsiya",
+    "Elementar tanachalar orqali"
+   ],
+   "x": "«Bakteriyalar asosan oddiy ikkiga bo'linish yo'li bilan ko'payadi, shuningdek boshqa usullar mavjud.»"
+  },
+  {
+   "q": "Ichak tayoqchasining avlod davri qancha?",
+   "c": "20 daqiqa",
+   "w": [
+    "30 daqiqa",
+    "18 soat",
+    "1-2 soat"
+   ],
+   "x": "«Avlod davri (generatsiya vaqti) - populyatsiya soni ikki baravar bo'lishi uchun ketadigan vaqt. Ichak tayoqchasida 20 daqiqa, stafilokokkda 30, silda 18-24 soat.»"
+  },
+  {
+   "q": "Yangi muhitga moslashadigan, lekin hujayra soni oshmaydigan faza qaysi?",
+   "c": "Lag-faza",
+   "w": [
+    "Logarifmik faza",
+    "Statsionar faza",
+    "O'lish fazasi"
+   ],
+   "x": "«Lag-fazada bakteriyalar yangi muhitga moslashadi, hujayralar hajmi oshadi, fermentlar sintezlanadi, lekin soni oshmaydi.»"
+  },
+  {
+   "q": "Bakteriyalar antibiotiklarga va nurga eng sezgir bo'ladigan faza qaysi?",
+   "c": "Eksponensial faza",
+   "w": [
+    "Moslashish fazasi",
+    "Susayish fazasi",
+    "Barqaror faza"
+   ],
+   "x": "«Eksponensial (log) fazada hujayralar maksimal tezlikda bo'linadi, ularning fiziologik holati bir xil. Bu fazadagi bakteriyalar antibiotiklarga, nurga eng sezgir.»"
+  },
+  {
+   "q": "Statsionar fazada qaysi jarayon kuchayadi?",
+   "c": "Spora hosil bo'lishi",
+   "w": [
+    "Fermentlar sintezi",
+    "Avtoliz jarayoni",
+    "Geometrik progressiya"
+   ],
+   "x": "«Statsionar fazada ozuqa tugaydi, toksik mahsulotlar to'planadi, bo'linish va o'lim tezligi tenglashadi, hujayra soni barqaror. Bu fazada spora hosil bo'lishi, toksin va ikkilamchi metabolitlar (antibiotiklar) sintezi kuchayadi.»"
+  },
+  {
+   "q": "Uzluksiz kulturada hujayralar qaysi fazada ushlab turiladi?",
+   "c": "Log-fazada",
+   "w": [
+    "Lag-fazada",
+    "Statsionar fazada",
+    "O'lish fazasida"
+   ],
+   "x": "«Uzluksiz (xemostat) kulturada muhit doimo yangilanib, hujayralar log-fazada ushlab turiladi.»"
+  },
+  {
+   "q": "Sil va kuydirgi tayoqchasida qaysi shakldagi koloniya ko'rinadi?",
+   "c": "R-shakl",
+   "w": [
+    "S-shakl",
+    "Mukoid",
+    "Silliq shakl"
+   ],
+   "x": "«Virulent shtammlar ko'pincha S-shakl, R-shakl sil, kuydirgi tayoqchasida ko'rinadi.»"
+  },
+  {
+   "q": "Ko'p patogenlar eng yaxshi ko'payadigan pH qiymati qancha?",
+   "c": "pH 7,2-7,6 da ko'payadi",
+   "w": [
+    "pH 5,0-6,0 da ko'payadi",
+    "pH 8,5-9,0 da ko'payadi",
+    "pH 6,5-7,5 da ko'payadi"
+   ],
+   "x": "«Ko'p patogenlar 37 °C, pH 7,2-7,6 da eng yaxshi ko'payadi.»"
+  },
+  {
+   "q": "Termofillar qaysi harorat oralig'ida o'sadi?",
+   "c": "45-80 °C da o'sadi",
+   "w": [
+    "0-20 °C da o'sadi",
+    "20-37 °C da o'sadi",
+    "37-45 °C da o'sadi"
+   ],
+   "x": "«Psixrofillar past (0-20 °C), termofillar yuqori (45-80 °C) haroratda o'sadi.»"
+  },
+  {
+   "q": "Bakteriostatik ta'sirga ega dori qaysi?",
+   "c": "Tetratsiklin",
+   "w": [
+    "Penitsillin",
+    "Aminoglikozid",
+    "Beta-laktam"
+   ],
+   "x": "«Bakteriostatik moddalar (tetratsiklin, makrolid) ko'payishni to'xtatadi, bakteritsid (penitsillin, aminoglikozid) o'ldiradi.»"
+  },
+  {
+   "q": "Sarsina bo'linish tekisligi nechta?",
+   "c": "Uch tekislik",
+   "w": [
+    "Bir tekislik",
+    "Ikki tekislik",
+    "Ko'p tekislik"
+   ],
+   "x": "«Bo'linish tekisligi hujayra joylashuvini belgilaydi: diplokokk (bir tekislik, juft), streptokokk (bir tekislik, zanjir), stafilokokk (ko'p tekislik, uzum shingili), tetrakokk (ikki tekislik), sarsina (uch tekislik).»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Qaysi omil fizikaviy omillar guruhiga kiradi?",
+   "c": "Harorat",
+   "w": [
+    "Tuzlar",
+    "Antagonizm",
+    "Bakteriofaglar"
+   ],
+   "x": "«Fizikaviy omillar: harorat, namlik (quritish), bosim, nurlanish, ultratovush, filtrlash.»"
+  },
+  {
+   "q": "Mikroblar ichida eng chidamli shakl qaysi?",
+   "c": "Sporalar",
+   "w": [
+    "Vegetativ hujayralar",
+    "Qobiqsiz viruslar",
+    "Yosh hujayralar"
+   ],
+   "x": "«Sporalar eng chidamli, vegetativ hujayralar eng sezgir, viruslar va qobiqsiz viruslar oraliq.»"
+  },
+  {
+   "q": "Muzlatilgan mikrobni vakuumda quritish qanday ataladi?",
+   "c": "Liofilizatsiya",
+   "w": [
+    "Denaturatsiya",
+    "Kavitatsiya",
+    "Filtrlash"
+   ],
+   "x": "«Liofilizatsiya - muzlatilgan mikrobni vakuumda quritish. Bunda mikroblar uzoq (yillab) tirik saqlanadi.»"
+  },
+  {
+   "q": "Giper-tonik muhit hujayradan suvni tortib qanday hodisa chaqiradi?",
+   "c": "Plazmoliz",
+   "w": [
+    "Bakteriostaz",
+    "Fagotsitoz",
+    "Oligodinamik ta'sir"
+   ],
+   "x": "«Giper-tonik muhit (tuz, shakar) hujayradan suvni tortib plazmoliz chaqiradi va o'sishni to'xtatadi.»"
+  },
+  {
+   "q": "Ultrabinafsha nur DNK da nimani hosil qilib bakteriyalarni o'ldiradi?",
+   "c": "Timin dimerlarini",
+   "w": [
+    "Sulfgidril guruhlarni",
+    "Nuklein kislotalarni",
+    "Fermentlarni"
+   ],
+   "x": "«Ultrabinafsha nur (260 nm) DNK da timin dimerlarini hosil qilib, bakteriyalarni o'ldiradi.»"
+  },
+  {
+   "q": "Bakterial filtrlarning teshigi qancha?",
+   "c": "0,22 mkm",
+   "w": [
+    "0,45 mkm",
+    "1,0 mkm",
+    "7,5 mkm"
+   ],
+   "x": "«Bakterial filtrlar (membranali, 0,22 mkm) bakteriyani ushlab qoladi, suyuqlikni sterillaydi.»"
+  },
+  {
+   "q": "Qaysi konsentratsiyadagi etanol samaraliroq?",
+   "c": "70 foizli",
+   "w": [
+    "95 foizli",
+    "50 foizli",
+    "30 foizli"
+   ],
+   "x": "«70 foizli etanol 95 foizdan samaraliroq, chunki suv oqsilga o'tishga yordam beradi.»"
+  },
+  {
+   "q": "Chaqaloq ko'zini gonoreyadan himoyalash uchun qaysi tuz ishlatilgan?",
+   "c": "Kumush nitrat",
+   "w": [
+    "Simob tuzlari",
+    "Mis tuzlari",
+    "Xlorli birikmalar"
+   ],
+   "x": "«Kumush nitrat chaqaloq ko'zini gonoreyadan himoyalash uchun ishlatilgan.»"
+  },
+  {
+   "q": "Mo'tadil fag genomi bakteriya genomi bilan qo'shilishi qanday ataladi?",
+   "c": "Lizogeniya",
+   "w": [
+    "Kolonizatsiya",
+    "Probiotiklar",
+    "Fagoterapiya"
+   ],
+   "x": "«Virulent fag bakteriyani lizisga uchratadi, mo'tadil fag genomi bilan qo'shiladi (lizogeniya).»"
+  },
+  {
+   "q": "Bir tomonlama foyda beradigan munosabat qanday ataladi?",
+   "c": "Kommensalizm",
+   "w": [
+    "Simbioz",
+    "Parazitizm",
+    "Antagonizm"
+   ],
+   "x": "«Mikroorganizmlar o'zaro va xo'jayin bilan simbioz (o'zaro foyda), kommensalizm (bir tomonlama foyda) va parazitizm (zarar) munosabatida bo'ladi.»"
+  },
+  {
+   "q": "Matritsa ichidagi bakteriyalar jamoasi qanday ataladi?",
+   "c": "Biofilm",
+   "w": [
+    "Kapsula",
+    "Sporalar",
+    "Plazmidalar"
+   ],
+   "x": "«Biofilm - bakteriyalarning matritsa ichidagi jamoasi, kateter, implant va tishda hosil bo'ladi.»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Haroratga chidamliligiga ko'ra mikroblar necha guruhga bo'linadi?",
+   "c": "Uch guruhga",
+   "w": [
+    "Bir guruhga",
+    "Ko'p guruhga",
+    "Psixrofil guruhga"
+   ],
+   "x": "«Haroratga chidamliligiga ko'ra mikroblar uch guruhga bo'linadi: psixrofillar, mezofillar va termofillar.»"
+  },
+  {
+   "q": "Psixrofillar qaysi harorat oralig'ida o'sadi?",
+   "c": "0-20 °C da o'sadi",
+   "w": [
+    "20-45 °C da o'sadi",
+    "45-90 °C da o'sadi",
+    "40-50 °C da o'sadi"
+   ],
+   "x": "«Psixrofillar (sovuqsevarlar) 0-20 °C da o'sadi, optimumi 10-15 °C.»"
+  },
+  {
+   "q": "Mezofillarning optimal harorati qancha?",
+   "c": "Optimumi 30-40 °C",
+   "w": [
+    "Optimumi 10-15 °C",
+    "Optimumi 50-60 °C",
+    "Optimumi 36,6 °C"
+   ],
+   "x": "«Mezofillar 20-45 °C da o'sadi, optimumi 30-40 °C.»"
+  },
+  {
+   "q": "Spora nam issiqlikda 121 °C da qancha vaqtda nobud bo'ladi?",
+   "c": "15-20 daqiqada",
+   "w": [
+    "30 daqiqada",
+    "60 daqiqada",
+    "15-20 soniyada"
+   ],
+   "x": "«Spora 121 °C nam issiqlikda 15-20 daqiqada, 160 °C quruq issiqlikda 2 soatda nobud bo'ladi.»"
+  },
+  {
+   "q": "Qaynatish qaysi mikroblarni o'ldirmaydi?",
+   "c": "Sporalarni",
+   "w": [
+    "Vegetativ bakteriyalarni",
+    "Ko'p viruslarni",
+    "Mikobakteriyalarni"
+   ],
+   "x": "«Qaynatish 100 °C da 30-60 daqiqa vegetativ bakteriyalarni, ko'p viruslarni o'ldiradi, sporalarni emas.»"
+  },
+  {
+   "q": "Oziq-ovqatda ko'payishni qaysi usul to'xtatadi?",
+   "c": "Chuqur muzlatish (-18 °C)",
+   "w": [
+    "Sovutgich (+4 °C)",
+    "Pasterizatsiya (90 °C)",
+    "Termostat (37 °C)"
+   ],
+   "x": "«Sovutgich (+4 °C) oziq-ovqatni buzilishdan saqlaydi, lekin psixrofil patogenlar ko'payadi. Chuqur muzlatish (-18 °C) ko'payishni to'xtatadi.»"
+  },
+  {
+   "q": "Pishirishda oziq-ovqatning ichki harorati qancha bo'lishi lozim?",
+   "c": "Ichki harorat 70-75 °C",
+   "w": [
+    "Ichki harorat 37-45 °C",
+    "Ichki harorat 60-100 °C",
+    "Ichki harorat 20-37 °C"
+   ],
+   "x": "«Tayyor ovqat 60 °C dan issiq yoki 5 °C dan sovuq saqlanishi kerak. Pishirishda ichki harorat 70-75 °C ga yetishi lozim.»"
+  },
+  {
+   "q": "D-qiymat mikrob necha foizga kamayishi uchun kerak vaqtni bildiradi?",
+   "c": "90 foizga",
+   "w": [
+    "50 foizga",
+    "99 foizga",
+    "10 foizga"
+   ],
+   "x": "«D-qiymat - mikrob 90 foizga kamayishi uchun kerak vaqt.»"
+  },
+  {
+   "q": "Viruslar odatda qaysi haroratda inaktivlanadi?",
+   "c": "56-60 °C da inaktivlanadi",
+   "w": [
+    "80-100 °C da inaktivlanadi",
+    "121 °C da inaktivlanadi",
+    "160 °C da inaktivlanadi"
+   ],
+   "x": "«Viruslar odatda 56-60 °C da inaktivlanadi, lekin gepatit A va B chidamli.»"
+  },
+  {
+   "q": "Termofillar uchun termostat qaysi haroratga sozlanadi?",
+   "c": "55 °C ga sozlanadi",
+   "w": [
+    "37 °C ga sozlanadi",
+    "4-20 °C ga sozlanadi",
+    "90 °C ga sozlanadi"
+   ],
+   "x": "«Termostatlar 37 °C ga, psixrofillar uchun 4-20 °C, termofillar uchun 55 °C ga sozlanadi.»"
+  },
+  {
+   "q": "Muzlatilgan holatda sekin nobud bo'ladigan mikroblar qaysilar?",
+   "c": "Bakteriyalar",
+   "w": [
+    "Sporalar",
+    "Viruslar",
+    "Termofillar"
+   ],
+   "x": "«Sporalar va viruslar sovuqqa juda chidamli, ko'p yillar saqlanadi. Bakteriyalar muzlatilgan holatda sekin nobud bo'ladi.»"
+  }
+ ],
+ "055": [
+  {
+   "q": "Hujayra tarkibining qancha qismini suv tashkil qiladi?",
+   "c": "70-85 foizi",
+   "w": [
+    "50-60 foizi",
+    "14-20 foizi",
+    "90-95 foizi"
+   ],
+   "x": "«Hujayra tarkibining 70-85 foizi suv bo'lgani uchun suv yo'qolishi moddalar almashinuvini to'xtatadi.»"
+  },
+  {
+   "q": "Qaysi mikrob quritishga juda sezgir?",
+   "c": "Gonokokk",
+   "w": [
+    "Sil tayoqchasi",
+    "Stafilokokk",
+    "Difteriya tayoqchasi"
+   ],
+   "x": "«Gonokokk, meningokokk, vabo vibrioni, treponema quritishga juda sezgir, bir necha soatda o'ladi.»"
+  },
+  {
+   "q": "Quritish mikroblarga qanday ta'sir qiladi?",
+   "c": "Ko'payishini to'xtatadi",
+   "w": [
+    "To'liq o'ldiradi",
+    "Sporalarni yo'q qiladi",
+    "Mikroblarni yo'q qiladi"
+   ],
+   "x": "«Bu usul mikroblarni yo'qotmaydi, faqat ko'payishini to'xtatadi.»"
+  },
+  {
+   "q": "Avtoklavda bug' harorati qancha bo'ladi?",
+   "c": "121-134 °C ga yetadi",
+   "w": [
+    "40-50 °C ga yetadi",
+    "20-30 °C ga yetadi",
+    "70-85 °C ga yetadi"
+   ],
+   "x": "«Avtoklavda 1-2 atmosfera bosimda suv bug'ining harorati 121-134 °C ga yetadi, sporalar ham o'ladi.»"
+  },
+  {
+   "q": "Ultrabinafsha nurning bakteritsid ta'siri qaysi to'lqin uzunligida eng yuqori?",
+   "c": "To'lqin uzunligi 254-260 nm",
+   "w": [
+    "To'lqin uzunligi 400-700 nm",
+    "To'lqin uzunligi 100-200 nm",
+    "To'lqin uzunligi 300-400 nm"
+   ],
+   "x": "«UB nurning bakteritsid ta'siri 254-260 nm to'lqin uzunligida eng yuqori. U DNK da timin dimerlarini hosil qiladi, replikatsiya to'xtaydi.»"
+  },
+  {
+   "q": "Ultrabinafsha nur qaysi sohani zararsizlantiradi?",
+   "c": "Yuza va havoni",
+   "w": [
+    "Ko'z va terini",
+    "Bir martalik asboblarni",
+    "Tayyor ovqatni"
+   ],
+   "x": "«Nur kam kirish qobiliyatiga ega: faqat yuza va havoni zararsizlantiradi.»"
+  },
+  {
+   "q": "Radiatsion sterilizatsiyada odatda qaysi doza qo'llanadi?",
+   "c": "25 kGy",
+   "w": [
+    "5 kGy",
+    "50 kGy",
+    "100 kGy"
+   ],
+   "x": "«Radiatsion sterilizatsiya sovuq usul: kobalt-60 manbai bilan, odatda 25 kGy doza qo'llanadi.»"
+  },
+  {
+   "q": "HEPA filtrlari 0,3 mkm zarrachalarning qancha qismini ushlaydi?",
+   "c": "99,97 foizini",
+   "w": [
+    "90 foizini",
+    "95 foizini",
+    "99 foizini"
+   ],
+   "x": "«HEPA filtrlari 0,3 mkm zarrachalarning 99,97 foizini ushlaydi. Ular biologik xavfsizlik shkaflari, boks va toza xonalar havosini tozalaydi.»"
+  },
+  {
+   "q": "Vodorod peroksid plazmasi qaysi haroratda asboblarni sterillaydi?",
+   "c": "Past haroratda (40-50 °C)",
+   "w": [
+    "Yuqori haroratda (121-134 °C)",
+    "Past haroratda (20-30 °C)",
+    "Yuqori haroratda (100 °C)"
+   ],
+   "x": "«Vodorod peroksid plazmasi past haroratda (40-50 °C) asboblarni sterillaydi.»"
+  },
+  {
+   "q": "Gamma va rentgen nurlari hujayrani qanday o'ldiradi?",
+   "c": "DNK uzilishlari orqali",
+   "w": [
+    "Timin dimerlari orqali",
+    "Kavitatsiya orqali",
+    "Osmotik bosim orqali"
+   ],
+   "x": "«Gamma va rentgen nurlari yuqori energiyaga ega, DNK uzilishlari va suv radikallari orqali hujayrani o'ldiradi.»"
+  },
+  {
+   "q": "Tibbiyotda sterilizatsiya uchun odatda ishlatilmaydigan vosita qaysi?",
+   "c": "Mikroto'lqinli pech",
+   "w": [
+    "Bakteritsid lampa",
+    "Ionlashtiruvchi nur",
+    "Bug' bosimi"
+   ],
+   "x": "«Mikroto'lqinli pech kam darajada mikroblarga ta'sir qiladi (qizish orqali), tibbiyotda sterilizatsiya uchun odatda ishlatilmaydi.»"
+  }
+ ]
+}

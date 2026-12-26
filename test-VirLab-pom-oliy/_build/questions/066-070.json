@@ -1,0 +1,542 @@
+{
+ "066": [
+  {
+   "q": "Disbakteriozning eng ko'p uchraydigan sababi nima?",
+   "c": "Antibiotik qo'llash",
+   "w": [
+    "Immunitet pasayishi",
+    "Noto'g'ri ovqatlanish",
+    "Ichak infeksiyalari"
+   ],
+   "x": "«Antibiotik eng ko'p uchraydigan sabab.»"
+  },
+  {
+   "q": "Disbakterioz holati qanday ta'riflanadi?",
+   "c": "Mustaqil kasallik emas, sindrom",
+   "w": [
+    "Mustaqil ichak kasalligi",
+    "Surunkali ichak kasalligi",
+    "Allergik kasallik belgisi"
+   ],
+   "x": "«Bu mustaqil kasallik emas, sindrom.»"
+  },
+  {
+   "q": "Psevdomembranoz kolitni davolashda qaysi dorilar qo'llanadi?",
+   "c": "Vankomitsin yoki fidaksomitsin",
+   "w": [
+    "Flukonazol yoki nistatin",
+    "Klindamitsin yoki ampitsillin",
+    "Rifampitsin yoki izoniazid"
+   ],
+   "x": "«Davosi vankomitsin yoki fidaksomitsin, najas mikrobiotasi transplantatsiyasi.»"
+  },
+  {
+   "q": "Kandidozni davolashda qaysi dorilar guruhi qo'llanadi?",
+   "c": "Antimikotik dorilar",
+   "w": [
+    "Antiseptik dorilar",
+    "Keng spektrli antibiotiklar",
+    "Vitamin preparatlari"
+   ],
+   "x": "«Davosi antimikotiklar (flukonazol, nistatin).»"
+  },
+  {
+   "q": "Aminoglikozidlar ichki quloq hujayralariga ta'sir qilib, nima chaqiradi?",
+   "c": "Karlik va muvozanat buzilishi",
+   "w": [
+    "Qorin og'rig'i va meteorizm",
+    "Aplastik anemiya va kulrang sindrom",
+    "Toshma va anafilaktik shok"
+   ],
+   "x": "«Aminoglikozidlar buyrak kanalchalarini zararlaydi va ichki quloq (kokleya, labirint) hujayralariga ta'sir qilib, karlik va muvozanat buzilishi chaqiradi.»"
+  },
+  {
+   "q": "Xloramfenikol qaysi to'qimani bostiradi?",
+   "c": "Suyak iligini",
+   "w": [
+    "Jigar hujayralarini",
+    "Buyrak kanalchalarini",
+    "Ichki quloq hujayralarini"
+   ],
+   "x": "«Xloramfenikol suyak iligini bostiradi (aplastik anemiya, kulrang sindrom chaqaloqlarda).»"
+  },
+  {
+   "q": "Antibiotiklar ichida allergiyani eng ko'p qaysi guruh chaqiradi?",
+   "c": "Penitsillinlar",
+   "w": [
+    "Aminoglikozidlar",
+    "Tetratsiklinlar",
+    "Makrolidlar"
+   ],
+   "x": "«Penitsillinlar eng ko'p allergiya chaqiradi: toshma, qichishish, angioedema, anafilaktik shok.»"
+  },
+  {
+   "q": "Yarisch-Herxheimer reaksiyasi qaysi infeksiyalarda antibiotik boshlanganda kuzatiladi?",
+   "c": "Zaxm, leptospiroz",
+   "w": [
+    "Bakterial vaginoz, kandidoz",
+    "Psevdomembranoz kolit, kandidoz",
+    "Ichak infeksiyalari, sepsis"
+   ],
+   "x": "«Zaxm, leptospiroz kabi infeksiyalarda antibiotik boshlanganda bakteriyalar yo'qolishi toksinlar chiqishiga va isitma, hushidan ketishga olib keladi (Yarisch-Herxheimer).»"
+  },
+  {
+   "q": "Antibiotik qabul qiluvchilarning qanchasida diareya paydo bo'ladi?",
+   "c": "5-25 foizida",
+   "w": [
+    "10-50 foizida",
+    "1-5 foizida",
+    "30-60 foizida"
+   ],
+   "x": "«Antibiotik qabul qiluvchilarning 5-25 foizida diareya paydo bo'ladi.»"
+  },
+  {
+   "q": "Prebiotiklar qanday moddalar hisoblanadi?",
+   "c": "Hazm bo'lmaydigan moddalar",
+   "w": [
+    "Tirik foydali mikroorganizmlar",
+    "Antiseptik preparatlari",
+    "Bakteriofag preparatlari"
+   ],
+   "x": "«Prebiotiklar (laktuloza, inulin) foydali bakteriyalar o'sishini rag'batlantiradigan hazm bo'lmaydigan moddalar.»"
+  },
+  {
+   "q": "Disbakteriozning to'rtinchi bosqichida qanday xavf paydo bo'ladi?",
+   "c": "Sepsis xavfi",
+   "w": [
+    "Belgisiz kamayish",
+    "Ichak funksiyasi buzilishi",
+    "Yallig'lanish belgilari"
+   ],
+   "x": "«Uchinchisida yallig'lanish va tizimli belgilar. To'rtinchisida sepsis xavfi.»"
+  }
+ ],
+ "067": [
+  {
+   "q": "Antibiotikka sezgirlikni aniqlash uchun qaysi agar standart muhit hisoblanadi?",
+   "c": "Myuller-Xinton agari",
+   "w": [
+    "Qonli agar",
+    "Bulyon muhiti",
+    "Fiziologik eritma"
+   ],
+   "x": "«Myuller-Xinton agari antibiotik sezgirligini aniqlash uchun standart muhit: 4 mm chuqurlikda, pH 7,2-7,4, tarkibida inhibitorlar kam.»"
+  },
+  {
+   "q": "Inokulum mutnosti qaysi standartga moslanadi?",
+   "c": "0,5 Makfarland standarti",
+   "w": [
+    "1,5 Makfarland standarti",
+    "2 Makfarland standarti",
+    "0,25 Makfarland standarti"
+   ],
+   "x": "«mutnosti 0,5 Makfarland standartiga (taxminan 1,5x10 ning 8 darajasi KHB/ml) moslanadi.»"
+  },
+  {
+   "q": "Idishlar qanday harorat va muddatda inkubatsiya qilinadi?",
+   "c": "35±1 °C da 16-20 soat",
+   "w": [
+    "35±1 °C da 3-5 daqiqa",
+    "2-8 °C da 16-20 soat",
+    "-20 °C da 15 daqiqa"
+   ],
+   "x": "«Idishlar ekishdan 15 daqiqa ichida qopqog'i pastga qaratib 35±1 °C da 16-20 soat inkubatsiya qilinadi.»"
+  },
+  {
+   "q": "Antibiotik disklari orasidagi masofa kamida qancha bo'lishi kerak?",
+   "c": "Kamida 24 mm",
+   "w": [
+    "Kamida 15 mm",
+    "Kamida 60 mm",
+    "Kamida 90 mm"
+   ],
+   "x": "«Disklar orasi kamida 24 mm, chetidan 15 mm.»"
+  },
+  {
+   "q": "Inokulum miqdori ko'p bo'lsa, zona o'lchamiga qanday ta'sir qiladi?",
+   "c": "Zona kichrayadi",
+   "w": [
+    "Zona kattalashadi",
+    "Zona o'zgarmaydi",
+    "Zona o'lchanmaydi"
+   ],
+   "x": "«Inokulum miqdori natijaga katta ta'sir qiladi: ko'p bo'lsa zona kichrayadi.»"
+  },
+  {
+   "q": "Zona o'lchami MIK bilan qanday bog'liq?",
+   "c": "Teskari mutanosib",
+   "w": [
+    "To'g'ri mutanosib",
+    "O'zgarmas bog'liqlik",
+    "Bog'liq emas"
+   ],
+   "x": "«Zona o'lchami MIK (minimal ingibitor konsentratsiya) ga teskari mutanosib: katta zona - kichik MIK.»"
+  },
+  {
+   "q": "MIK qaysi usulda aniqlanadi va oltin standart hisoblanadi?",
+   "c": "Ketma-ket ikki barobar suyultirish",
+   "w": [
+    "Gradient polosa qo'yish usuli",
+    "Disklarni agarga joylash",
+    "Nitrosefin bilan rang o'zgarishi"
+   ],
+   "x": "«Bulyonda yoki agarda antibiotikni ketma-ket ikki barobar suyultirish yo'li bilan MIK aniqlanadi.»"
+  },
+  {
+   "q": "Nitrosefin testi nimani aniqlaydi?",
+   "c": "Beta-laktamaza hosil qilishni",
+   "w": [
+    "Metitsillinga chidamlilikni",
+    "Zona diametrini",
+    "Inokulum zichligini"
+   ],
+   "x": "«Beta-laktamaza hosil qilishni nitrosefin testi tezda ko'rsatadi (rang o'zgarishi).»"
+  },
+  {
+   "q": "MRSA aniqlashda qaysi disk ishlatiladi?",
+   "c": "Sefoksitin diski",
+   "w": [
+    "Sefalosporin diski",
+    "Klavulanat diski",
+    "Nitrosefin diski"
+   ],
+   "x": "«Metitsillinga chidamli stafilokokk (MRSA) sefoksitin diski yoki oksasillin MIK bilan, mecA geni PZR yoki PBP2a lateks testi bilan aniqlanadi.»"
+  },
+  {
+   "q": "Sifat nazoratida S. aureus uchun qaysi tayanch shtamm ishlatiladi?",
+   "c": "ATCC 25923",
+   "w": [
+    "ATCC 25922",
+    "ATCC 27853",
+    "ATCC 2774"
+   ],
+   "x": "«E. coli ATCC 25922, S. aureus ATCC 25923, P. aeruginosa ATCC 27853»"
+  },
+  {
+   "q": "Natijada oraliq (I) baho nimani bildiradi?",
+   "c": "Yuqori dozada sezgir",
+   "w": [
+    "Standart dozada sezgir",
+    "Davo samarasiz bo'lishi ehtimoli yuqori",
+    "Sezgirlik aniqlanmaydi"
+   ],
+   "x": "«oraliq (I, yuqori dozada sezgir) yoki chidamli (R) deb baholanadi.»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Erlix zaxmga qarshi qaysi arsenik birikmani yaratdi?",
+   "c": "Salvarsanni",
+   "w": [
+    "Sefazolinni",
+    "Izoniazidni",
+    "Rifampitsinni"
+   ],
+   "x": "«Erlix 1909 yilda salvarsanni (arsenik birikma) zaxmga qarshi yaratdi.»"
+  },
+  {
+   "q": "Terapevtik indeks qaysi nisbatni ifodalaydi?",
+   "c": "Toksik va terapevtik doza nisbati",
+   "w": [
+    "Dori konsentratsiyasi va davo muddati nisbati",
+    "Qo'zg'atuvchi va dori nisbati",
+    "Bemor yoshi va dori dozasi nisbati"
+   ],
+   "x": "«Terapevtik indeks dori xavfsizligini ko'rsatadi: toksik doza va terapevtik doza nisbati.»"
+  },
+  {
+   "q": "Qaysi davo qo'zg'atuvchi noma'lum bo'lganda taxminiy tanlanadi?",
+   "c": "Empirik davo",
+   "w": [
+    "Etiotrop davo",
+    "Patogenetik davo",
+    "Simptomatik davo"
+   ],
+   "x": "«Empirik davo - qo'zg'atuvchi noma'lum bo'lganda taxminiy, tanlangan davo - aniqlangan sezgirlikka asosan.»"
+  },
+  {
+   "q": "Revmatizmda ikkilamchi kimyoprofilaktika uchun qaysi dori ishlatiladi?",
+   "c": "Penitsillin",
+   "w": [
+    "Sefazolin",
+    "Mefloxin",
+    "Izoniazid"
+   ],
+   "x": "«ikkilamchi (infeksiyadan keyin qaytalanishni oldini olish, masalan revmatizmda penitsillin)»"
+  },
+  {
+   "q": "Endemik hududga borishdan oldin bezgak profilaktikasi uchun qaysi dorilar beriladi?",
+   "c": "Mefloxin yoki atovakvon",
+   "w": [
+    "Rifampitsin yoki siprofloksatsin",
+    "Sefazolin yoki izoniazid",
+    "Sefazolin yoki penitsillin"
+   ],
+   "x": "«Bezgak endemik hududga borishdan oldin mefloxin yoki atovakvon»"
+  },
+  {
+   "q": "Jarrohlik profilaktikasida antibiotik operatsiyadan qancha oldin yuboriladi?",
+   "c": "30-60 daqiqa",
+   "w": [
+    "15-20 daqiqa",
+    "5-10 daqiqa",
+    "2-3 daqiqa"
+   ],
+   "x": "«Operatsiyadan 30-60 daqiqa oldin bitta doza antibiotik (sefazolin) qon va to'qimada yuqori konsentratsiya hosil qiladi.»"
+  },
+  {
+   "q": "Davo samarasi bo'lmasa, qancha vaqtdan keyin davo qayta ko'riladi?",
+   "c": "48-72 soatda",
+   "w": [
+    "2-3 kunda",
+    "5-7 kunda",
+    "15-20 daqiqada"
+   ],
+   "x": "«48-72 soatda samara bo'lmasa, davo qayta ko'riladi.»"
+  },
+  {
+   "q": "Silda ko'p dorili davo tarkibiga qaysi dorilar kiradi?",
+   "c": "Pirazinamid, etambutol",
+   "w": [
+    "Sefazolin, mefloxin",
+    "Atovakvon, siprofloksatsin",
+    "Penitsillin, mefloxin"
+   ],
+   "x": "«Silda ko'p dorili davo (izoniazid, rifampitsin, pirazinamid, etambutol) chidamlilikni oldini oladi.»"
+  },
+  {
+   "q": "Penitsillin allergiyasi qaysi usullar bilan aniqlanadi?",
+   "c": "Anamnez va teri sinamalari",
+   "w": [
+    "Disk usuli va antibiogramma",
+    "Farmakokinetik nazorat",
+    "Takroriy ekish natijasi"
+   ],
+   "x": "«Penitsillin allergiyasi anamnez, teri sinamalari (prik-test, intradermal) va maxsus IgE bilan aniqlanadi.»"
+  },
+  {
+   "q": "Qaysi dorilar konsentratsiyasi qonda o'lchanadi (terapevtik dori monitoringi)?",
+   "c": "Aminoglikozid, vankomitsin, kolistin",
+   "w": [
+    "Penitsillin, sefazolin, mefloxin",
+    "Izoniazid, rifampitsin, etambutol",
+    "Pirazinamid, sefazolin, siprofloksatsin"
+   ],
+   "x": "«Aminoglikozid, vankomitsin, kolistin konsentratsiyasi qonda o'lchanadi (terapevtik dori monitoringi), dozasi shunga moslanadi.»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Qizamiqning kontagiozlik indeksi qancha?",
+   "c": "95-100 foiz",
+   "w": [
+    "70-80 foiz",
+    "10-20 foiz",
+    "1 foiz"
+   ],
+   "x": "«qizamiq 95-100 foiz, suvchechak 90, ko'k yo'tal 70-80, difteriya 10-20, poliomielit 1 foiz.»"
+  },
+  {
+   "q": "Virulentlik nimani ifodalaydi?",
+   "c": "Shtamm patogenligining darajasi",
+   "w": [
+    "Mikroorganizmning kasallik chaqirish qobiliyati",
+    "Infeksion doza miqdori",
+    "Immunitet hosil bo'lish darajasi"
+   ],
+   "x": "«virulentlik - shtamm patogenligining darajasi (miqdoriy).»"
+  },
+  {
+   "q": "Virulentlik nima bilan o'lchanadi?",
+   "c": "LD50 yoki ID50",
+   "w": [
+    "Kontagiozlik indeksi",
+    "Inkubatsiya davri",
+    "Tashuvchilik shakli"
+   ],
+   "x": "«Virulentlik LD50 yoki ID50 bilan o'lchanadi: kichik doza kasallik chaqirsa, shtamm yuqori virulent.»"
+  },
+  {
+   "q": "Prodromal davrda qanday belgilar bo'ladi?",
+   "c": "Umumiy belgilar",
+   "w": [
+    "Aniq klinika",
+    "Belgisiz kechish",
+    "Qaytalanish belgilari"
+   ],
+   "x": "«inkubatsiya (belgisiz), prodromal (umumiy belgilar), avj (aniq klinika), tuzalish (rekonvalessensiya).»"
+  },
+  {
+   "q": "Tashuvchilik o'tkir bo'lsa, qancha davom etadi?",
+   "c": "3 oygacha",
+   "w": [
+    "3 oydan ortiq",
+    "1 oygacha",
+    "6 oygacha"
+   ],
+   "x": "«U o'tkir (3 oygacha), surunkali (3 oydan ortiq, tifo, gepatit B), tranzitor shakllarida.»"
+  },
+  {
+   "q": "Belgisiz (inapparant) infeksiyada laboratoriyada nima topiladi?",
+   "c": "Qo'zg'atuvchi yoki antitelolar",
+   "w": [
+    "Aniq klinik belgilar va davriylik",
+    "Qaytalanish belgilari yoki residiv",
+    "Epidemik tarqalish belgilari"
+   ],
+   "x": "«Belgisiz (inapparant) infeksiyada klinik belgilar yo'q, lekin laboratoriyada qo'zg'atuvchi yoki antitelolar topiladi.»"
+  },
+  {
+   "q": "Reinfeksiya nima?",
+   "c": "Tuzalgandan keyin qayta kasallanish",
+   "w": [
+    "Kasallik davomida yana zararlanish",
+    "Ichki manbadan kasallik qaytalanishi",
+    "Belgisiz mikrob tashish"
+   ],
+   "x": "«Reinfeksiya - tuzalgandan keyin o'sha qo'zg'atuvchi bilan qayta kasallanish»"
+  },
+  {
+   "q": "Opportunistik infeksiyalarni qaysi mikroblar chaqiradi?",
+   "c": "Shartli patogenlar",
+   "w": [
+    "Virulent shtammlar",
+    "Gospital qo'zg'atuvchilar",
+    "Belgisiz tashuvchilar"
+   ],
+   "x": "«Opportunistik infeksiyalar shartli patogenlar chaqiradi va immuniteti susaygan bemorlarda (OIV, leykoz, transplantatsiya) uchraydi.»"
+  },
+  {
+   "q": "Gialuronidaza va kollagenaza qaysi virulentlik omillari guruhiga kiradi?",
+   "c": "Invaziya omillari",
+   "w": [
+    "Adgeziya omillari",
+    "Temir olish omillari",
+    "Toksinlar guruhi"
+   ],
+   "x": "«invaziya (gialuronidaza, kollagenaza), kapsula (fagotsitozdan himoya), toksinlar»"
+  },
+  {
+   "q": "Infeksion jarayon uchun zarur bo'lgan yetarli mikrob miqdori qanday ataladi?",
+   "c": "Infeksion doza",
+   "w": [
+    "Kontagiozlik indeksi",
+    "Virulentlik darajasi",
+    "Patogenlik orollari"
+   ],
+   "x": "«Jarayon yuzaga kelishi uchun: patogen mikroorganizm, yetarli miqdor (infeksion doza), kirish darvozasi, sezgir makroorganizm, tashqi muhit sharoitlari (ijtimoiy va tabiiy).»"
+  },
+  {
+   "q": "Ikkilamchi infeksiya nima?",
+   "c": "Asosiy kasallikka boshqa mikrob qo'shilishi",
+   "w": [
+    "Bir vaqtda bir necha qo'zg'atuvchi",
+    "Belgisiz kechuvchi mikrob tashish",
+    "Kolonizatsiyadan kasallikkacha barcha ko'rinish"
+   ],
+   "x": "«ikkilamchi - asosiy kasallikka boshqa mikrob qo'shilishi (gripp ustiga bakterial pnevmoniya)»"
+  }
+ ],
+ "070": [
+  {
+   "q": "Ekzotoksinlarning kimyoviy tabiati qanday?",
+   "c": "Oqsil tabiatli",
+   "w": [
+    "Lipopolisaxarid tabiatli",
+    "Lipid tabiatli",
+    "Polisaxarid tabiatli"
+   ],
+   "x": "«Ekzotoksinlar oqsil (polipeptid) tabiatli, ko'pincha hujayradan tashqariga chiqariladi.»"
+  },
+  {
+   "q": "Endotoksin qaysi bakteriyalar tashqi membranasida joylashgan?",
+   "c": "Grammanfiy bakteriyalar",
+   "w": [
+    "Grammusbat bakteriyalar",
+    "Difteriya tayoqchalari",
+    "Botulizm bakteriyalari"
+   ],
+   "x": "«Endotoksin - grammanfiy bakteriyalar tashqi membranasidagi lipopolisaxarid (LPS), hujayra parchalanganda ajraladi.»"
+  },
+  {
+   "q": "Endotoksinning toksik qismi qaysi?",
+   "c": "Lipid A",
+   "w": [
+    "O-antigen zanjiri",
+    "O'zak polisaxarid",
+    "B bog'lovchi qismi"
+   ],
+   "x": "«Lipid A toksik qism, o'zak polisaxarid va O-antigen zanjiri.»"
+  },
+  {
+   "q": "Ekzotoksinlar qanday haroratda inaktivlanadi?",
+   "c": "60-80 °C da inaktivlanadi",
+   "w": [
+    "37-40 °C da ishlanadi",
+    "20-30 °C da inaktivlanadi",
+    "90-100 °C da qaynatiladi"
+   ],
+   "x": "«Ular termolabil (60-80 °C da inaktivlanadi), yuqori antigen, kuchli zahar, tanlab ta'sir qiladi.»"
+  },
+  {
+   "q": "Difteriya toksini oqsil sintezini qanday to'sadi?",
+   "c": "EF-2 omilini ADF-ribozillab",
+   "w": [
+    "Atsetilxolin ajralishini to'sib",
+    "Tormozlovchi neyronlarni to'sib",
+    "Adenilatsiklazani faollashtirib"
+   ],
+   "x": "«Corynebacterium diphtheriae toksini (beta-faga bog'liq) EF-2 omilini ADF-ribozillab, oqsil sintezini to'sadi.»"
+  },
+  {
+   "q": "Botulinik toksin qanday falaj beradi?",
+   "c": "Sust falaj",
+   "w": [
+    "Spastik falaj",
+    "Yurak falaji",
+    "Nerv o'tkazuvchanligi buzilishi"
+   ],
+   "x": "«Qoqshol toksini (tetanospazmin) tormozlovchi neyronlarni to'sib, spastik falaj chaqiradi, botulinik toksin atsetilxolin ajralishini to'sib, sust falaj beradi.»"
+  },
+  {
+   "q": "Superantigenlar qaysi hujayralarni faollashtiradi?",
+   "c": "T-hujayralarni",
+   "w": [
+    "Makrofaglarni",
+    "B-hujayralarni",
+    "Antitelolarni"
+   ],
+   "x": "«A guruh streptokokk toksinlari T-hujayralarni antigen ixtisoslashuvidan qat'i nazar faollashtirib, sitokinlar bo'ronini va toksik shokni chaqiradi.»"
+  },
+  {
+   "q": "LPS makrofaglardagi qaysi retseptorga bog'lanadi?",
+   "c": "TLR4 retseptoriga",
+   "w": [
+    "IL-1 retseptoriga",
+    "TNF retseptoriga",
+    "T-hujayra retseptoriga"
+   ],
+   "x": "«LPS makrofag va boshqa hujayralardagi TLR4 retseptoriga bog'lanib, IL-1, IL-6, TNF kabi sitokinlar chiqarilishiga olib keladi.»"
+  },
+  {
+   "q": "Ekzotoksin anatoksinga qaysi modda bilan ishlanganda aylanadi?",
+   "c": "Formalin",
+   "w": [
+    "Gipoxlorit",
+    "Antitoksin zardob",
+    "Avtoklav"
+   ],
+   "x": "«Ekzotoksin formalin bilan 37-40 °C da 3-4 hafta ishlansa, toksikligini yo'qotib, antigenligini saqlaydi (anatoksin).»"
+  },
+  {
+   "q": "Difteriya tayoqchasi toksigenligi qaysi reaksiya bilan aniqlanadi?",
+   "c": "Elek reaksiyasi",
+   "w": [
+    "Ramon usuli",
+    "Anatoksin emlashi",
+    "Antitoksin zardobi"
+   ],
+   "x": "«Elek reaksiyasi - difteriya tayoqchasi toksigenligini agarda presipitatsiya orqali aniqlash.»"
+  }
+ ]
+}

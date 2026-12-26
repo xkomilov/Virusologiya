@@ -1,0 +1,542 @@
+{
+ "086": [
+  {
+   "q": "Immunoglobulin molekulasi nechta polipeptid zanjirdan iborat?",
+   "c": "to'rtta polipeptid zanjir",
+   "w": [
+    "ikkita polipeptid zanjir",
+    "bitta og'ir zanjir",
+    "bitta yengil zanjir"
+   ],
+   "x": "«to'rtta polipeptid zanjirdan iborat: ikkita bir xil og'ir zanjir (H, taxminan 50–70 kDa)»"
+  },
+  {
+   "q": "Antigen bog'lovchi joyni qaysi domenlar hosil qiladi?",
+   "c": "og'ir va yengil zanjirning V domenlari",
+   "w": [
+    "og'ir zanjirning doimiy domenlari",
+    "yengil zanjirning doimiy domenlari",
+    "Fc bo'lagining doimiy domenlari"
+   ],
+   "x": "«Og'ir va yengil zanjirning V domenlari antigen bog'lovchi joyni hosil qiladi.»"
+  },
+  {
+   "q": "Papain fermenti immunoglobulin molekulasini nechta bo'lakka ajratadi?",
+   "c": "uch bo'lakka",
+   "w": [
+    "ikki bo'lakka",
+    "to'rt bo'lakka",
+    "bir bo'lakka"
+   ],
+   "x": "«Papain fermenti molekulani uch bo'lakka ajratadi: ikkita Fab (antigen bog'lovchi) va bitta Fc (kristallanuvchi, effektor).»"
+  },
+  {
+   "q": "IgG qon zardobidagi immunoglobulinlarning qancha qismini tashkil qiladi?",
+   "c": "75–80 foizini",
+   "w": [
+    "taxminan 25 foizini",
+    "50–70 foizini",
+    "21 foizini"
+   ],
+   "x": "«IgG qon zardobidagi immunoglobulinlarning 75–80 foizini tashkil qiladi.»"
+  },
+  {
+   "q": "IgM molekulasining massasi qancha?",
+   "c": "900 kDa",
+   "w": [
+    "150 kDa",
+    "25 kDa",
+    "50–70 kDa"
+   ],
+   "x": "«IgM pentamer (5 monomer, J zanjir bilan), 900 kDa, eng katta immunoglobulin.»"
+  },
+  {
+   "q": "Sekretor IgA qanday molekula shaklida bo'ladi?",
+   "c": "dimer",
+   "w": [
+    "monomer",
+    "pentamer",
+    "Fc bo'lagi"
+   ],
+   "x": "«sekretor IgA (dimer, sekretor komponent bilan), shilliq qavatlarda»"
+  },
+  {
+   "q": "Platsentadan o'tib, chaqaloqni passiv himoyalaydigan immunoglobulin qaysi?",
+   "c": "IgG",
+   "w": [
+    "IgM",
+    "IgA",
+    "IgE"
+   ],
+   "x": "«IgG platsentadan o'tadi va chaqaloqni passiv himoyalaydi.»"
+  },
+  {
+   "q": "IgG ning yarim yemirilish davri qancha?",
+   "c": "taxminan 21 kun",
+   "w": [
+    "taxminan 18 kun",
+    "taxminan 10 kun",
+    "taxminan 25 kun"
+   ],
+   "x": "«Yarim yemirilish davri uzoq (taxminan 21 kun).»"
+  },
+  {
+   "q": "Antitelo xilma-xilligi nima orqali ta'minlanadi?",
+   "c": "V(D)J gen segmentlarining qayta guruhlanishi",
+   "w": [
+    "sinfni o'zgartirish va xotira hujayralari",
+    "disulfid bog'lanishlarning qayta guruhlanishi",
+    "domenlarning immunoglobulin buklanishi"
+   ],
+   "x": "«Xilma-xillik V(D)J gen segmentlarining qayta guruhlanishi, junksional xilma-xillik, somatik giper-mutatsiya va yengil/og'ir zanjir kombinatsiyasi bilan ta'minlanadi.»"
+  },
+  {
+   "q": "Avidlik testida past avidlik nimani ko'rsatadi?",
+   "c": "yaqinda infeksiyani",
+   "w": [
+    "allergik reaksiyani",
+    "uzoq muddatli himoyani",
+    "immunitet tanqisligini"
+   ],
+   "x": "«Avidlik testi birlamchi infeksiyani ajratishda ishlatiladi: past avidlik yaqinda infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Onaning IgG si chaqaloqqa beradigan passiv immunitet qancha davom etadi?",
+   "c": "3–6 oy davom etadi",
+   "w": [
+    "18 oygacha davom etadi",
+    "taxminan 25 kun davom etadi",
+    "taxminan 21 kun davom etadi"
+   ],
+   "x": "«Bu immunitet 3–6 oy davom etadi va chaqaloq emlash jadvaliga ta'sir qiladi.»"
+  }
+ ],
+ "087": [
+  {
+   "q": "Autoantitelolar qanday antitelolar?",
+   "c": "o'z to'qimalariga qarshi antitelolar",
+   "w": [
+    "begona antigenlarga qarshi antitelolar",
+    "mast hujayralarga bog'langan antitelolar",
+    "T-hujayra retseptori"
+   ],
+   "x": "«Autoantitelolar esa organizmning o'z to'qimalariga qarshi hosil bo'ladigan antitelolardir.»"
+  },
+  {
+   "q": "Immun tizimining markaziy a'zolari qaysilar?",
+   "c": "suyak ilik va timus",
+   "w": [
+    "limfa tugunlari va taloq",
+    "shilliq qavat limfoid to'qimasi",
+    "makrofaglar va dendritik hujayralar"
+   ],
+   "x": "«Immun tizimi markaziy (suyak ilik, timus) va periferik (limfa tugunlari, taloq, shilliq qavat limfoid to'qimasi) a'zolar»"
+  },
+  {
+   "q": "Birlamchi antitelo javobida yashirin davr qancha davom etadi?",
+   "c": "5-10 kun",
+   "w": [
+    "1-3 kun",
+    "21 kun",
+    "5-7 kun"
+   ],
+   "x": "«Birlamchi javobda yashirin davr 5-10 kun, antitelo kam, asosan IgM.»"
+  },
+  {
+   "q": "T-yordamchi hujayra B-hujayrani qaysi molekulalar orqali faollashtiradi?",
+   "c": "CD40-CD40L va sitokinlar",
+   "w": [
+    "MHC-II va CD4",
+    "IgM va IgG",
+    "komplement va fagotsit retseptorlari"
+   ],
+   "x": "«T-yordamchi hujayra B-hujayra bilan CD40-CD40L va sitokinlar (IL-4, IL-21) orqali aloqa qilib, uni faollashtiradi.»"
+  },
+  {
+   "q": "Sinf almashinuvida antitelo molekulasining qaysi qismi o'zgarmaydi?",
+   "c": "V-qism",
+   "w": [
+    "konstant (C) qism",
+    "effektor funksiya",
+    "Fc bo'lagi"
+   ],
+   "x": "«V-qism o'zgarmaydi, ya'ni spesifiklik saqlanadi, effektor funksiya o'zgaradi.»"
+  },
+  {
+   "q": "Mikrofaglarga qaysi hujayralar kiradi?",
+   "c": "neytrofillar, eozinofillar va bazofillar",
+   "w": [
+    "makrofaglar va dendritik hujayralar",
+    "T va B limfotsitlar",
+    "NK hujayralar va plazmatik hujayralar"
+   ],
+   "x": "«Mikrofaglar - neytrofillar, eozinofillar va bazofillar (polimorfyadroli granulotsitlar).»"
+  },
+  {
+   "q": "Neytropeniyada qanday infeksiyalar rivojlanadi?",
+   "c": "og'ir bakterial va zamburug' infeksiyalari",
+   "w": [
+    "gelmintlar va allergik reaksiyalar",
+    "o'tkir bakterial infeksiyalarda yiring",
+    "autoimmun kasalliklar va allergiya"
+   ],
+   "x": "«Neytrofillar kamayganda (neytropeniya) og'ir bakterial va zamburug' infeksiyalari rivojlanadi.»"
+  },
+  {
+   "q": "Monoklonal antitelolar qanday hujayra klonidan olinadi?",
+   "c": "bitta B-hujayra klonidan",
+   "w": [
+    "ikkita B-hujayra klonidan",
+    "plazmatik hujayra klonidan",
+    "T-yordamchi hujayra klonidan"
+   ],
+   "x": "«Monoklonal antitelolar bitta B-hujayra klonidan olingan, bir epitopga xos.»"
+  },
+  {
+   "q": "Juft zardobda titr necha barobar oshishi infeksiyani tasdiqlaydi?",
+   "c": "4 barobar",
+   "w": [
+    "ikki barobar",
+    "10 barobar",
+    "5-10 barobar"
+   ],
+   "x": "«Juft zardobda titr 4 barobar oshishi infeksiyani tasdiqlaydi.»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqda IgM bo'lishi nimani ko'rsatadi?",
+   "c": "ona infeksiyasini",
+   "w": [
+    "emlash samarasini",
+    "allergiyani",
+    "autoimmun kasallikni"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqda IgM bo'lishi ona infeksiyasini ko'rsatadi.»"
+  }
+ ],
+ "088": [
+  {
+   "q": "Serologik reaksiyaning ikkinchi bosqichida nima kuzatiladi?",
+   "c": "ko'rinadigan o'zgarish",
+   "w": [
+    "komplement bog'lanishi",
+    "fermentli konyugat qo'shilishi",
+    "zardob suyultirilishi"
+   ],
+   "x": "«birinchi - spesifik (antigen-antitelo bog'lanishi, ko'rinmaydi), ikkinchisi - nospesifik (ko'rinadigan o'zgarish: cho'kma, g'ovak)»"
+  },
+  {
+   "q": "Ikkinchi bosqich uchun zarur elektrolit konsentratsiyasi qancha?",
+   "c": "0,85 foiz NaCl",
+   "w": [
+    "0,01 foiz NaCl",
+    "10 foiz NaCl",
+    "7,0 foiz NaCl"
+   ],
+   "x": "«Elektrolit (0,85 foiz NaCl) borligi ikkinchi bosqichga zarur.»"
+  },
+  {
+   "q": "Prozon hodisasi yolg'on manfiy natijani qachon beradi?",
+   "c": "antitelo juda ko'p bo'lganda",
+   "w": [
+    "antigen juda ko'p bo'lganda",
+    "zardob juda ko'p bo'lganda",
+    "namuna juda ko'p bo'lganda"
+   ],
+   "x": "«Prozon hodisasi (juda ko'p antitelo) yolg'on manfiy natija berishi mumkin.»"
+  },
+  {
+   "q": "Titr nima?",
+   "c": "zardobning eng yuqori suyultirilishi",
+   "w": [
+    "zardobning eng past suyultirilishi",
+    "antigenning eng yuqori konsentratsiyasi",
+    "antitelo sinfining eng yuqori darajasi"
+   ],
+   "x": "«Titr - reaksiya beradigan zardobning eng yuqori suyultirilish darajasi (masalan, 1:160).»"
+  },
+  {
+   "q": "Presipitatsiya reaksiyasida qaysi antigen ishtirok etadi?",
+   "c": "eruvchi antigen",
+   "w": [
+    "korpuskulyar antigen",
+    "qo'y eritrotsitlari",
+    "lateks zarrachalari"
+   ],
+   "x": "«agglyutinatsiya (korpuskulyar antigen), presipitatsiya (eruvchi antigen), neytralizatsiya (toksin, virus)»"
+  },
+  {
+   "q": "Komplement bog'lanish reaksiyasida musbat natija qanday bo'ladi?",
+   "c": "gemoliz yo'q",
+   "w": [
+    "gemoliz bo'ladi",
+    "cho'kma hosil bo'ladi",
+    "g'ovak hosil bo'ladi"
+   ],
+   "x": "«Indikator tizim (qo'y eritrotsitlari va gemolitik zardob) komplement qolgan yoki qolmaganini ko'rsatadi. Gemoliz yo'q - musbat.»"
+  },
+  {
+   "q": "ELISA'da natija qanday kattalik bilan o'lchanadi?",
+   "c": "optik zichlik",
+   "w": [
+    "agglyutinat miqdori",
+    "cho'kma hosil bo'ladi",
+    "ko'rinadigan o'zgarish"
+   ],
+   "x": "«fermentli konyugat qo'shiladi, substrat rang beradi, optik zichlik o'lchanadi»"
+  },
+  {
+   "q": "Zardobni uzoq saqlash uchun nima qilinadi?",
+   "c": "muzlatiladi",
+   "w": [
+    "ajratiladi",
+    "belgilanadi",
+    "dezinfeksiya qilinadi"
+   ],
+   "x": "«Qon steril olinadi, zardob ajratiladi, 2-8 °C da saqlanadi (uzoq - muzlatiladi).»"
+  },
+  {
+   "q": "Sezgirlik nimani bildiradi?",
+   "c": "kasallarni to'g'ri aniqlash ulushi",
+   "w": [
+    "sog'larni to'g'ri aniqlash ulushi",
+    "antigenni to'g'ri aniqlash ulushi",
+    "kasallik tarqalganligi ulushi"
+   ],
+   "x": "«Sezgirlik - kasallarni to'g'ri aniqlash ulushi, spesifiklik - sog'larni to'g'ri aniqlash ulushi.»"
+  },
+  {
+   "q": "Skrining testlari qanday xususiyatga ega?",
+   "c": "yuqori sezgirlik",
+   "w": [
+    "yuqori spesifiklik",
+    "yuqori titr",
+    "yuqori suyultirish"
+   ],
+   "x": "«Skrining testlari yuqori sezgirlik, tasdiqlovchi testlar yuqori spesifiklikka ega.»"
+  },
+  {
+   "q": "Immunoblot (Western blot) qaysi infeksiyani tasdiqlashda ishlatiladi?",
+   "c": "OIV",
+   "w": [
+    "toksoplazma",
+    "difteriya",
+    "streptokokk"
+   ],
+   "x": "«Immunoblot (Western blot) antigen oqsillarini ajratib, ularga qarshi antitelolarni aniqlaydi (OIV tasdiqlash).»"
+  }
+ ],
+ "089": [
+  {
+   "q": "Taxminiy reaksiyada nazorat tomchisiga nima tomiziladi?",
+   "c": "fiziologik eritma",
+   "w": [
+    "agglyutinatsiyalovchi zardob",
+    "bakteriya suspenziyasi",
+    "dezinfektsiya vositasi"
+   ],
+   "x": "«Oynaga ikki tomchi tomiziladi: bittasiga zardob, ikkinchisiga fiziologik eritma (nazorat).»"
+  },
+  {
+   "q": "Taxminiy reaksiya natijasi qaysi usullar bilan tasdiqlanadi?",
+   "c": "kengaytirilgan reaksiya",
+   "w": [
+    "polivalent O-zardob",
+    "monovalent H-zardob",
+    "anti-globulin zardobi"
+   ],
+   "x": "«Natija kengaytirilgan reaksiya va biokimyoviy xossalar bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Taxminiy reaksiya musbat bo'lganda zardobli tomchida nima hosil bo'ladi?",
+   "c": "donador yoki g'ovak cho'kma",
+   "w": [
+    "tekis loyqa tomchi",
+    "tiniq suyuqlik",
+    "tekis loyqa suspenziya"
+   ],
+   "x": "«Zardobli tomchida donador yoki g'ovak cho'kma hosil bo'lib, suyuqlik tiniqlashsa, reaksiya musbat.»"
+  },
+  {
+   "q": "Nazorat tomchisi ham yopishsa, nima ko'rsatadi?",
+   "c": "o'z-o'zidan agglyutinatsiya",
+   "w": [
+    "noto'g'ri kultura yoshi",
+    "kross-reaksiya hodisasi",
+    "prozon hodisasi"
+   ],
+   "x": "«Nazorat ham yopishsa, kultura o'z-o'zidan agglyutinatsiyalanadi (R-forma, mos emas), natija noaniq.»"
+  },
+  {
+   "q": "Salmonella kulturasi avval qaysi zardob bilan agglyutinatsiya qilinadi?",
+   "c": "polivalent O-zardob",
+   "w": [
+    "monovalent H-zardob",
+    "monovalent O-zardob",
+    "antitelosiz zardob"
+   ],
+   "x": "«Salmonella kulturasi avval polivalent O-zardob (A, B, C, D), keyin monovalent O-zardoblar va H-zardoblar bilan agglyutinatsiya qilinadi.»"
+  },
+  {
+   "q": "Kumbs reaksiyasi qanday antitelolarni aniqlaydi?",
+   "c": "to'liq bo'lmagan antitelolarni",
+   "w": [
+    "to'liq agglyutinatsiyalovchi antitelolarni",
+    "korpuskulyar antigenlarni",
+    "antigensiz eritma"
+   ],
+   "x": "«Kumbs reaksiyasi to'liq bo'lmagan (blokirovka qiluvchi) antitelolarni aniqlaydi.»"
+  },
+  {
+   "q": "Koagglyutinatsiyada tashuvchi vazifasini nima bajaradi?",
+   "c": "stafilokokk A-oqsili",
+   "w": [
+    "eritrotsit yuzasi",
+    "lateks zarrachasi",
+    "fiziologik eritma"
+   ],
+   "x": "«Koagglyutinatsiyada stafilokokk A-oqsili (IgG ning Fc bo'lagini bog'laydi) tashuvchi vazifasida, unga antitelo bog'lanadi.»"
+  },
+  {
+   "q": "Vidal reaksiyasida qaysi titr tashxisni qo'llab-quvvatlaydi?",
+   "c": "1:200 va undan yuqori",
+   "w": [
+    "1:50 va undan past",
+    "1:25 va undan past",
+    "1:200 va undan past"
+   ],
+   "x": "«Titr 1:200 va undan yuqori yoki 4 barobar oshishi tashxisni qo'llab-quvvatlaydi.»"
+  },
+  {
+   "q": "Vidal reaksiyasi qaysi kasallikni tashxislash uchun ishlatiladi?",
+   "c": "tifo-paratif",
+   "w": [
+    "brutsellyoz",
+    "rezus konflikt",
+    "qon guruhi"
+   ],
+   "x": "«Tifo-paratifni tashxislash uchun bemor zardobining suyultirilishi diagnostikumlar (O va H) bilan agglyutinatsiya qilinadi.»"
+  },
+  {
+   "q": "Taxminiy reaksiya uchun kultura necha soatlik bo'lishi kerak?",
+   "c": "18-24 soatlik",
+   "w": [
+    "1-3 soatlik",
+    "4 soatlik",
+    "7-10 soatlik"
+   ],
+   "x": "«Taxminiy reaksiya uchun kultura toza, 18-24 soatlik, qattiq muhitdan olingan bo'lishi kerak.»"
+  }
+ ],
+ "090": [
+  {
+   "q": "Kengaytirilgan hajm agglyutinatsiya reaksiyasi nimani aniqlaydi?",
+   "c": "antitelolar titrini",
+   "w": [
+    "zardob nomerini",
+    "antigen nazoratini",
+    "diagnostikum partiyasini"
+   ],
+   "x": "«Kengaytirilgan hajm agglyutinatsiya reaksiyasi probirkalarda bemor zardobining ketma-ket suyultirilishida antitelolar titrini aniqlash uchun o'tkaziladi.»"
+  },
+  {
+   "q": "Reaksiya uchun zardob qanday sharoitda isitiladi?",
+   "c": "56 °C, 30 daqiqa",
+   "w": [
+    "37 °C, 2 soat",
+    "37 °C, 30 daqiqa",
+    "56 °C, 2 soat"
+   ],
+   "x": "«Bemor zardobi (isitilgan 56 °C da 30 daqiqa), diagnostikum (o'ldirilgan bakteriya suspenziyasi)»"
+  },
+  {
+   "q": "Probirkalar avval qanday sharoitda inkubatsiya qilinadi?",
+   "c": "37 °C termostatda 2 soat",
+   "w": [
+    "xona haroratida 2 soat",
+    "56 °C termostatda 30 daqiqa",
+    "37 °C termostatda 18-20 soat"
+   ],
+   "x": "«Probirkalar shtativi 37 °C termostatga 2 soat, so'ng xona haroratiga 18-20 soatga qo'yiladi (yoki rejimga qarab 4 soat).»"
+  },
+  {
+   "q": "Suyultirish qatoridagi birinchi probirkaga qanday suyultirilgan zardob solinadi?",
+   "c": "1:25 yoki 1:50",
+   "w": [
+    "1:100 yoki 1:200",
+    "1:400 yoki 1:800",
+    "1:200 yoki 1:400"
+   ],
+   "x": "«Birinchi probirkaga 1:25 yoki 1:50 suyultirilgan zardob solinib, aralashtiriladi»"
+  },
+  {
+   "q": "Kengaytirilgan reaksiyada titr qanday aniqlanadi?",
+   "c": "++ ko'rsatgan eng yuqori suyultirish",
+   "w": [
+    "++++ ko'rsatgan eng past suyultirish",
+    "+ ko'rsatgan eng past suyultirish",
+    "- ko'rsatgan eng yuqori suyultirish"
+   ],
+   "x": "«Titr - agglyutinatsiyaning kamida ++ (ba'zi hollarda +) agglyutinatsiya ko'rsatgan eng yuqori suyultirishi.»"
+  },
+  {
+   "q": "Qancha barobar titr oshishi o'tkir infeksiyani ko'rsatadi?",
+   "c": "kamida 4 barobar",
+   "w": [
+    "kamida 2 barobar",
+    "kamida 10 barobar",
+    "kamida 18 barobar"
+   ],
+   "x": "«Titrning kamida 4 barobar oshishi o'tkir infeksiyani ko'rsatadi, chunki bir martalik titr oldingi emlash yoki kasallik natijasi bo'lishi mumkin.»"
+  },
+  {
+   "q": "Emlash yoki o'tgan kasallikdan keyin uzoq saqlanadigan agglyutinin qaysi?",
+   "c": "H-agglyutinin",
+   "w": [
+    "O-agglyutinin",
+    "Kumbs agglyutinini",
+    "Vidal agglyutinini"
+   ],
+   "x": "«H-agglyutinin uzoq saqlanadi (emlash yoki o'tgan kasallikdan).»"
+  },
+  {
+   "q": "Prozon hodisasida past suyultirishda agglyutinatsiya qanday bo'ladi?",
+   "c": "yo'q yoki zaif bo'ladi",
+   "w": [
+    "to'liq ++++ bo'ladi",
+    "yirik g'ovak bo'ladi",
+    "tiniq bo'ladi"
+   ],
+   "x": "«Antitelo juda ko'p bo'lganda (past suyultirishda) agglyutinatsiya yo'q yoki zaif, yuqori suyultirishda esa paydo bo'ladi (prozon).»"
+  },
+  {
+   "q": "Mikroagglyutinatsiya reaksiyasi qayerda bajariladi?",
+   "c": "plastinka chuqurchalarida",
+   "w": [
+    "probirkalarda",
+    "probirkalar shtativida",
+    "probirkalar qatorida"
+   ],
+   "x": "«Plastinka chuqurchalarida kichik hajmda (mikrotitr usuli) bajariladi.»"
+  },
+  {
+   "q": "Rikketsiozlarda qaysi kengaytirilgan reaksiya ishlatiladi?",
+   "c": "Veyl-Feliks",
+   "w": [
+    "Vidal reaksiyasi",
+    "Rayt reaksiyasi",
+    "Kumbs reaksiyasi"
+   ],
+   "x": "«dizenteriya va rikketsiozlarda (Veyl-Feliks) kengaytirilgan reaksiya ishlatiladi.»"
+  },
+  {
+   "q": "Kengaytirilgan reaksiyaning kam tomoni qaysi?",
+   "c": "ancha ko'p vaqt oladi",
+   "w": [
+    "titr beradi",
+    "oddiy va arzon",
+    "kross-reaksiya yo'q"
+   ],
+   "x": "«ammo ancha ko'p vaqt oladi (18-24 soat), sezgirligi past va kross-reaksiyalar bor.»"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "006": [
+  {
+   "q": "Gripp virusi genomi nechta bo'lakdan iborat?",
+   "c": "8 ta bo'lak",
+   "w": [
+    "11 ta bo'lak",
+    "18 ta bo'lak",
+    "3 ta bo'lak"
+   ],
+   "x": "«Genom 8 ta manfiy zanjirli bir ipli RNK bo'lagidan iborat (A va B turlarda).»"
+  },
+  {
+   "q": "Virus necha kunlik tovuq embrionida ko'payadi?",
+   "c": "9-11 kunlik",
+   "w": [
+    "3-5 kunlik",
+    "1-2 kunlik",
+    "18-20 kunlik"
+   ],
+   "x": "«Virus MDCK, Vero hujayralarida va 9-11 kunlik tovuq embrionida ko'payadi.»"
+  },
+  {
+   "q": "Gemagglyutininning nechta subtipi ma'lum?",
+   "c": "18 ta subtip",
+   "w": [
+    "11 ta subtip",
+    "8 ta subtip",
+    "3 ta subtip"
+   ],
+   "x": "«HA ning 18 ta subtipi ma'lum (H1-H18).»"
+  },
+  {
+   "q": "Neyraminidaza qanday vazifani bajaradi?",
+   "c": "Yangi virionlarni hujayradan ajratadi",
+   "w": [
+    "Virusni hujayraga biriktiradi",
+    "Tur bariyeri sifatida xizmat qiladi",
+    "Qobiq bilan membranani qo'shadi"
+   ],
+   "x": "«NA yangi virionlarni hujayra yuzasidan ajratadi, ya'ni sialik kislotani parchalaydi.»"
+  },
+  {
+   "q": "Antigen drift qaysi hodisaga sabab bo'ladi?",
+   "c": "Mavsumiy epidemiyalarga",
+   "w": [
+    "Pandemiyalarga",
+    "Reassortatsiyaga",
+    "Genom bo'laklari almashinishiga"
+   ],
+   "x": "«HA va NA genlarida mutatsiyalar asta-sekin to'planadi va antigenlik biroz o'zgaradi. Bu mavsumiy epidemiyalarga sabab.»"
+  },
+  {
+   "q": "Ikki gripp virusi bir hujayrani zararlaganda nima sodir bo'ladi?",
+   "c": "Genom bo'laklari almashinadi",
+   "w": [
+    "Mutatsiyalar asta-sekin to'planadi",
+    "Antigenlik biroz o'zgaradi",
+    "Virus kurtaklanish bilan chiqadi"
+   ],
+   "x": "«Ikki gripp virusi bir hujayrani zararlaganda genom bo'laklari almashinadi va butunlay yangi HA yoki NA paydo bo'ladi.»"
+  },
+  {
+   "q": "Odam gripp viruslari qaysi retseptorga bog'lanadi?",
+   "c": "alfa-2,6-sialik kislotaga",
+   "w": [
+    "alfa-2,3-sialik kislotaga",
+    "M2 ion kanaliga",
+    "nukleoproteinga"
+   ],
+   "x": "«Odam gripp viruslari yuqori nafas yo'llaridagi alfa-2,6-sialik kislotaga, qush viruslari esa alfa-2,3-sialik kislotaga bog'lanadi.»"
+  },
+  {
+   "q": "Gripp virusining subtipini aniqlaydigan eng sezgir usul qaysi?",
+   "c": "RT-PZR",
+   "w": [
+    "Immunofluoressensiya",
+    "Kultura",
+    "Gemadsorbsiya"
+   ],
+   "x": "«RT-PZR eng sezgir va subtipni aniqlaydi.»"
+  },
+  {
+   "q": "Qaysi dorilar chidamlilik tufayli ishlatilmaydi?",
+   "c": "Adamantanlar (M2 ingibitorlari)",
+   "w": [
+    "Oseltamivir va zanamivir",
+    "Neyraminidaza ingibitorlari",
+    "Baloksavir (endonukleaza ingibitori)"
+   ],
+   "x": "«Adamantanlar (M2 ingibitorlari) chidamlilik tufayli ishlatilmaydi.»"
+  },
+  {
+   "q": "NS1 oqsili qanday ta'sir ko'rsatadi?",
+   "c": "Interferon javobini susaytiradi",
+   "w": [
+    "Antitelolarni neytrallaydi",
+    "Sialik kislotani parchalaydi",
+    "Hujayra membranasi bilan qo'shiladi"
+   ],
+   "x": "«NS1 oqsili interferon javobini susaytiradi.»"
+  }
+ ],
+ "007": [
+  {
+   "q": "Gripp inkubatsiya davri qancha davom etadi?",
+   "c": "1-4 kun",
+   "w": [
+    "5-7 kun",
+    "10 kun",
+    "2-3 hafta"
+   ],
+   "x": "«Inkubatsiya davri odatda 1-4 kun (o'rtacha 2 kun).»"
+  },
+  {
+   "q": "Mavsumiy epidemiya necha hafta davom etadi?",
+   "c": "6-8 hafta",
+   "w": [
+    "1-2 hafta",
+    "3-5 hafta",
+    "10 hafta"
+   ],
+   "x": "«Epidemiya 6-8 hafta davom etib, aholining 5-20 foizini qamrab oladi.»"
+  },
+  {
+   "q": "Gripp yuqishining asosiy yo'li qaysi?",
+   "c": "Havo-tomchi yo'li",
+   "w": [
+    "Kontakt yo'li",
+    "Aerozol yo'li",
+    "Ifloslangan yuza orqali"
+   ],
+   "x": "«Havo-tomchi yo'li asosiy: yo'talganda, aksirganda, gaplashganda mayda tomchilar tarqaladi.»"
+  },
+  {
+   "q": "Pandemiya qachon yuz beradi?",
+   "c": "Yangi subtip paydo bo'lganda",
+   "w": [
+    "Antigen drift natijasida",
+    "Qish oylarida sovuq havoda",
+    "Kasallanish chegarasi o'tganda"
+   ],
+   "x": "«Epidemiya mavsumiy antigen drift natijasida, pandemiya yangi subtip (antigen shift) paydo bo'lganda yuz beradi.»"
+  },
+  {
+   "q": "Virus qonga o'tganda qaysi holat chaqiriladi?",
+   "c": "Umumiy intoksikatsiya",
+   "w": [
+    "Sitokin bo'roni",
+    "Reye sindromi",
+    "Kirpikchali epiteliy yo'qolishi"
+   ],
+   "x": "«Virus qonga o'tib, umumiy intoksikatsiyani (isitma, bosh og'rig'i, mushak og'rig'i) chaqiradi.»"
+  },
+  {
+   "q": "O'limning asosiy sababi bo'lgan asoratlar qaysilar?",
+   "c": "Bakterial infeksiyalar",
+   "w": [
+    "Virusli pnevmoniya",
+    "Miokardit va ensefalit",
+    "Reye sindromi"
+   ],
+   "x": "«bakterial infeksiyalar (pnevmokokk, stafilokokk) qo'shiladi. Bu asoratlar o'limning asosiy sababi.»"
+  },
+  {
+   "q": "Gripp kasalligida isitma necha kun davom etadi?",
+   "c": "3-5 kun",
+   "w": [
+    "1-2 kun",
+    "6-8 kun",
+    "10 kun"
+   ],
+   "x": "«Isitma 3-5 kun davom etadi.»"
+  },
+  {
+   "q": "Bolalarda Reye sindromi qaysi dori bilan bog'liq?",
+   "c": "Aspirin",
+   "w": [
+    "Antiviral dori",
+    "Interferon",
+    "Sitokinlar"
+   ],
+   "x": "«Virusli va bakterial pnevmoniya, bronxit, otit, sinusit, miokardit, ensefalit, Reye sindromi (bolalarda aspirin bilan) uchraydi.»"
+  },
+  {
+   "q": "Mavsumiy grippda bazaviy reproduktiv son R0 qancha?",
+   "c": "1,3-1,8 atrofida",
+   "w": [
+    "2,3-2,8 atrofida",
+    "0,3-0,8 atrofida",
+    "5-20 atrofida"
+   ],
+   "x": "«Bazaviy reproduktiv son R0 mavsumiy grippda 1,3-1,8 atrofida.»"
+  },
+  {
+   "q": "Immunitet qancha vaqtda shakllanadi?",
+   "c": "1-2 haftada",
+   "w": [
+    "2-3 haftada",
+    "3-5 kun ichida",
+    "6-8 haftada"
+   ],
+   "x": "«Interferon virus ko'payishini cheklaydi, tabiiy killer va T-limfotsitlar zararlangan hujayralarni yo'qotadi, antitelolar virusni neytrallaydi. Immunitet 1-2 haftada shakllanadi.»"
+  },
+  {
+   "q": "Patogenezning birinchi bosqichida nima yo'qoladi?",
+   "c": "Kirpikchali epiteliy qoplami",
+   "w": [
+    "Qon tomir o'tkazuvchanligi",
+    "Sialik kislota retseptori",
+    "Tabiiy killer hujayralar"
+   ],
+   "x": "«Epiteliy hujayralarida virus ko'payadi, hujayralar halok bo'ladi, kirpikchali epiteliy qoplami yo'qoladi.»"
+  }
+ ],
+ "008": [
+  {
+   "q": "Tezkor antigen testlarining sezgirligi qancha?",
+   "c": "50–70 foiz",
+   "w": [
+    "20–30 foiz",
+    "80–90 foiz",
+    "95–99 foiz"
+   ],
+   "x": "«Ular qulay, lekin sezgirligi PZRdan past (50–70 foiz)»"
+  },
+  {
+   "q": "Gripp tashxisi uchun eng yaxshi namuna qaysi?",
+   "c": "Burun-halqum surtmasi",
+   "w": [
+    "Bronx lavaji namunasi",
+    "Traxeya aspirati",
+    "Juft zardob namunasi"
+   ],
+   "x": "«Eng yaxshi namuna: burun-halqum surtmasi yoki burun va tomoq surtmasi, kasallikning birinchi 3–4 kunida»"
+  },
+  {
+   "q": "Real vaqtli RT-PZR natijani qancha vaqtda beradi?",
+   "c": "Bir necha soatda",
+   "w": [
+    "Bir necha daqiqada",
+    "15–30 daqiqada",
+    "48–72 soatgacha"
+   ],
+   "x": "«Real vaqtli RT-PZR bir necha soatda natija beradi.»"
+  },
+  {
+   "q": "Juft zardobda qanday titr o'zgarishi serologik tashxisni tasdiqlaydi?",
+   "c": "4 barobar oshishi",
+   "w": [
+    "2 barobar oshishi",
+    "8 barobar oshishi",
+    "10 barobar oshishi"
+   ],
+   "x": "«Serologiya (GTR — gemagglyutinatsiyani to'sish, neytralizatsiya) juft zardobda titr 4 barobar oshishini topadi.»"
+  },
+  {
+   "q": "Antiviral dorilar kasallik boshlanishidan qancha vaqt ichida eng samarali?",
+   "c": "48 soat ichida",
+   "w": [
+    "72 soat ichida",
+    "3–4 kun ichida",
+    "1–4 kun ichida"
+   ],
+   "x": "«oseltamivir, zanamivir, peramivir, baloksavir kabi antiviral dorilar kasallik boshlanishidan 48 soat ichida eng samarali»"
+  },
+  {
+   "q": "Pandemik potentsialli shtammlar kulturasi qaysi biologik xavfsizlik darajasini talab qiladi?",
+   "c": "BSL-3 darajasi",
+   "w": [
+    "BSL-2 darajasi",
+    "BSL-1 darajasi",
+    "BSL-4 darajasi"
+   ],
+   "x": "«Pandemik potentsialli shtammlar (H5N1, H7N9) bilan kulturani ko'paytirish BSL-3 darajasini talab qiladi.»"
+  },
+  {
+   "q": "Gripp har yili aholining necha foizini kasallantiradi?",
+   "c": "5–15 foizini",
+   "w": [
+    "1–3 foizini",
+    "20–30 foizini",
+    "50–70 foizini"
+   ],
+   "x": "«har yili aholining 5–15 foizini kasallantiradi, jahonda yiliga 3–5 million og'ir holat va 290–650 ming o'lim.»"
+  },
+  {
+   "q": "Virus ajratish usulining afzalligi nima?",
+   "c": "Dorilarga sezgirlikni o'rganish",
+   "w": [
+    "Retrospektiv tashxis",
+    "Emlash samarasini baholash",
+    "Antigenni aniqlash"
+   ],
+   "x": "«Usul sekin, lekin virusni vaksina va dorilarga sezgirlikni o'rganishga imkon beradi.»"
+  },
+  {
+   "q": "Gripp B tipi qanday liniyalarga bo'linadi?",
+   "c": "Viktoriya va Yamagata",
+   "w": [
+    "Parigripp va adenovirus",
+    "H1N1 va H3N2 subtiplari",
+    "Gripp A va gripp C"
+   ],
+   "x": "«B tipi odamlarda, ikki liniya (Viktoriya, Yamagata).»"
+  },
+  {
+   "q": "RSV bolalarda qaysi holatni chaqiradi?",
+   "c": "Bronxiolit",
+   "w": [
+    "Shamollash",
+    "Pnevmoniya",
+    "Ensefalit"
+   ],
+   "x": "«Parigripp (1–4), RSV (bolalarda bronxiolit), adenoviruslar, rinoviruslar (shamollash)»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Dunyoda odam o'limining asosiy sababi qaysi hayvon?",
+   "c": "Kasal it",
+   "w": [
+    "Kasal tulki",
+    "Kasal bo'ri",
+    "Kasal ko'rshapalak"
+   ],
+   "x": "«Manba - kasal yovvoyi va uy hayvonlari. Dunyoda odam o'limining asosiy sababi it (taxminan 99 foiz).»"
+  },
+  {
+   "q": "Quturishning inkubatsiya davri odatda qancha?",
+   "c": "Odatda 1-3 oy",
+   "w": [
+    "2-10 kun",
+    "1-2 hafta",
+    "Bir yildan ortiq"
+   ],
+   "x": "«Odatda 1-3 oy, lekin bir haftadan bir yildan ortiq bo'lishi mumkin.»"
+  },
+  {
+   "q": "Virus nerv aksonlari bo'ylab qanday tezlikda ko'tariladi?",
+   "c": "3 mm/soat atrofida",
+   "w": [
+    "30 mm/soat atrofida",
+    "3 mm/kun atrofida",
+    "3 mm/oy atrofida"
+   ],
+   "x": "«Virus periferik nerv aksonlari bo'ylab orqa miya va miyaga sekin (3 mm/soat atrofida) ko'tariladi.»"
+  },
+  {
+   "q": "Negri tanachalari qaysi hujayralarda ko'p?",
+   "c": "Ammon shoxi, Purkinye hujayralari",
+   "w": [
+    "Tishlangan joyda mushak hujayralari",
+    "So'lak bezlari hujayralari",
+    "Periferik nerv aksonlari"
+   ],
+   "x": "«Ular ammon shoxi va Purkinye hujayralarida ko'p.»"
+  },
+  {
+   "q": "Qo'zg'alish davrida qaysi belgilar kuzatiladi?",
+   "c": "Gidrofobiya va aerofobiya",
+   "w": [
+    "Paralich va koma",
+    "Tishlangan joyda og'riq",
+    "Mushaklar falaji"
+   ],
+   "x": "«Qo'zg'alish davri: gidrofobiya (suvdan qo'rqish), aerofobiya, tutqanoq, gallyutsinatsiya.»"
+  },
+  {
+   "q": "Falaj shaklida mushaklar qaysi yo'nalishda falajlanadi?",
+   "c": "Pastdan yuqoriga qarab",
+   "w": [
+    "Teskari yo'nalishda",
+    "Tishlangan joydan miyaga",
+    "Miyadan periferiyaga"
+   ],
+   "x": "«Qo'zg'alish bo'lmay, bemorning mushaklari pastdan yuqoriga qarab falajlanadi (taxminan 20 foiz).»"
+  },
+  {
+   "q": "Jarohat sovun va suv bilan necha daqiqa yuviladi?",
+   "c": "15 daqiqa",
+   "w": [
+    "2 daqiqa",
+    "5 daqiqa",
+    "30 daqiqa"
+   ],
+   "x": "«Jarohat sovun va suv bilan 15 daqiqa yuviladi, antiseptik bilan ishlanadi.»"
+  },
+  {
+   "q": "Quturishga qarshi vaksina kursi qaysi kunlarda qo'llanadi?",
+   "c": "0, 3, 7, 14 kunlar",
+   "w": [
+    "0, 2, 10, 14 kunlar",
+    "0, 3, 10, 14 kunlar",
+    "0, 7, 14, 28 kunlar"
+   ],
+   "x": "«Jarohat toifasiga qarab quturishga qarshi vaksina kursi (0, 3, 7, 14 kunlar) va og'ir holatlarda quturish immunoglobulini yaraga va mushakka beriladi.»"
+  },
+  {
+   "q": "Odamni tishlagan it va mushuk necha kun kuzatiladi?",
+   "c": "10 kun",
+   "w": [
+    "3 kun",
+    "7 kun",
+    "14 kun"
+   ],
+   "x": "«Odamni tishlagan it va mushuk 10 kun kuzatiladi.»"
+  },
+  {
+   "q": "Odamdagi kasallikni kamaytirishning asosiy usuli qaysi?",
+   "c": "Itlarni ommaviy emlash",
+   "w": [
+    "Daydi itlarni ro'yxatga olish",
+    "Yovvoyi hayvonlarni kuzatish",
+    "Jarohatni yuvish"
+   ],
+   "x": "«Itlarni ommaviy emlash odamdagi kasallikni kamaytirishning asosiy usuli.»"
+  }
+ ],
+ "010": [
+  {
+   "q": "Quturish virusi qaysi shaklda uchraydi?",
+   "c": "O'qsimon shaklda",
+   "w": [
+    "Tikansimon shaklda",
+    "Segmentlangan shaklda",
+    "To'mtoq shaklda"
+   ],
+   "x": "«Quturish virusi o'qsimon shaklda, bir uchi to'mtoq, ikkinchisi yassi bo'lib, o'lchami taxminan 75×180 nm.»"
+  },
+  {
+   "q": "Emlash nima uchun barcha ko'cha shtammlariga qarshi himoya beradi?",
+   "c": "Virus bitta antigen variantga ega",
+   "w": [
+    "Virus segmentlangan genomga ega",
+    "Virus tashqi muhitda barqaror",
+    "Virus sitoplazmada ko'payadi"
+   ],
+   "x": "«Virus bitta antigen variantga ega, shuning uchun emlash barcha ko'cha shtammlariga qarshi himoya beradi.»"
+  },
+  {
+   "q": "Tiriklik davrida qaysi to'qimadan biopsiya olinadi?",
+   "c": "Bo'yin terisidan biopsiya",
+   "w": [
+    "Ammon shoxidan",
+    "Miyachadan",
+    "Bosh miya yarim sharlaridan"
+   ],
+   "x": "«Odamda tiriklik davrida bo'yin terisidan soch ildizi bilan biopsiya, so'lak, konyunktiva yoki shox parda surtmasi va orqa miya suyuqligi olinadi.»"
+  },
+  {
+   "q": "Hozirgi amaliyotda quturish tashxisining asosiy usuli qaysi?",
+   "c": "To'g'ridan-to'g'ri immunofluoressensiya",
+   "w": [
+    "Babesh-Negri tanachalarini topish",
+    "Sichqon miyasiga yuqtirish",
+    "Serologik tashxis"
+   ],
+   "x": "«Hozirgi amaliyotda sezgirligi va tezligi yuqori bo'lgan to'g'ridan-to'g'ri immunofluoressensiya usuli asosiy hisoblanadi.»"
+  },
+  {
+   "q": "Serologiya nima uchun hal qiluvchi usul emas?",
+   "c": "Antitelolar kech paydo bo'ladi",
+   "w": [
+    "Emlash natijasi bo'lishi mumkin",
+    "Antitelolar faqat miyada hosil bo'ladi",
+    "Zardobda virus RNKsi aniqlanadi"
+   ],
+   "x": "«Zardob va orqa miya suyuqligida neytrallovchi antitelolarni aniqlash tiriklik davrida tashxisni qo'llab-quvvatlashi mumkin, lekin antitelolar klinik belgilardan keyin, kech paydo bo'ladi.»"
+  },
+  {
+   "q": "Kulturada virusni ajratish qancha vaqtda natija beradi?",
+   "c": "Kunlar ichida",
+   "w": [
+    "Uch oygacha",
+    "Bir yilgacha",
+    "Bir oydan uch oygacha"
+   ],
+   "x": "«Kulturada ajratish kunlar ichida natija beradi va sichqon sinoviga muqobil bo'lib qolmoqda.»"
+  },
+  {
+   "q": "Hayvon necha kunda sog'lom qolsa, emlash kursi to'xtatilishi mumkin?",
+   "c": "10 kunda",
+   "w": [
+    "3 kunda",
+    "7 kunda",
+    "14 kunda"
+   ],
+   "x": "«Hayvon 10 kunda sog'lom qolsa, kurs to'xtatilishi mumkin.»"
+  },
+  {
+   "q": "Hozirgi vaksinalar nimadan tayyorlanadi?",
+   "c": "Inaktivatsiyalangan viruslardan",
+   "w": [
+    "Nerv to'qimasidan olingan viruslardan",
+    "Ajratilgan glikoproteindan",
+    "Sichqon miyasidan olingan viruslardan"
+   ],
+   "x": "«Hozirgi vaksinalar hujayra kulturasida o'stirilgan inaktivatsiyalangan viruslardan tayyorlanadi.»"
+  },
+  {
+   "q": "Yovvoyi hayvonlar qanday yo'l bilan emlanadi?",
+   "c": "Og'iz orqali",
+   "w": [
+    "Mushak ichiga",
+    "Jarohat atrofiga",
+    "Nerv orqali"
+   ],
+   "x": "«Quturishning oldini olish uchun uy hayvonlari majburiy emlanadi, daydi itlar sonini boshqarish va yovvoyi hayvonlarni og'iz orqali emlash qo'llanadi.»"
+  },
+  {
+   "q": "Jarohat boshga yaqin bo'lsa, yashirin davr qanday o'zgaradi?",
+   "c": "Qisqaradi",
+   "w": [
+    "Cho'ziladi",
+    "Bir yilgacha cho'ziladi",
+    "Uch oygacha cho'ziladi"
+   ],
+   "x": "«Yashirin davr bir oydan uch oygacha, ayrim hollarda bir yilgacha cho'ziladi, jarohat boshga yaqin bo'lsa qisqaradi.»"
+  },
+  {
+   "q": "Quturishda immunitet javobi qachon paydo bo'ladi?",
+   "c": "Kasallikning kech bosqichida",
+   "w": [
+    "Prodromal davrda",
+    "Yashirin davrda",
+    "Qo'zg'alish bosqichida"
+   ],
+   "x": "«Immunitetning javobi odatda kasallikning kech bosqichida paydo bo'ladi.»"
+  }
+ ]
+}

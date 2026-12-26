@@ -1,0 +1,562 @@
+{
+ "016": [
+  {
+   "q": "Suvchechakda antiviral dorilar qancha vaqt ichida eng samarali?",
+   "c": "Toshma boshlanishidan 24 soat ichida",
+   "w": [
+    "Toshma boshlanishidan 72 soat ichida",
+    "Kontaktdan keyin 4 kun ichida",
+    "Toshma qo'tirlagandan 5 kun keyin"
+   ],
+   "x": "«Ular kattalarda, o'smirlarda, immun tanqisligida, homiladorlarda va asoratli holatlarda toshma boshlanishidan 24 soat ichida eng samarali.»"
+  },
+  {
+   "q": "Suvchechakda aspirin qaysi holat xavfi tufayli berilmaydi?",
+   "c": "Reye sindromi",
+   "w": [
+    "Tug'ma varitsella sindromi",
+    "Postgerpetik nevralgiya",
+    "Immun tanqisligi sindromi"
+   ],
+   "x": "«Aspirin Reye sindromi xavfi tufayli berilmaydi.»"
+  },
+  {
+   "q": "Suvchechakka qarshi tirik vaksina bolalarga qaysi yoshlarda beriladi?",
+   "c": "12-15 oylikda va 4-6 yoshda",
+   "w": [
+    "4-6 oylikda va 12-15 yoshda",
+    "4-8 oylikda va 50 yoshda",
+    "12-15 yoshda va 50 yoshda"
+   ],
+   "x": "«Tirik susaytirilgan vaksina (Oka shtammi) 12-15 oylikda va 4-6 yoshda ikki dozada beriladi.»"
+  },
+  {
+   "q": "Varitsella-zoster immunoglobulini kontaktdan keyin qancha muddatgacha beriladi?",
+   "c": "10 kungacha",
+   "w": [
+    "3 kungacha",
+    "8 kungacha",
+    "21 kungacha"
+   ],
+   "x": "«Varitsella-zoster immunoglobulini kontaktdan keyin (10 kungacha, ideal 4 kun ichida) xavf guruhlariga beriladi»"
+  },
+  {
+   "q": "Homiladorlikning qaysi davrida suvchechak tug'ma varitsella sindromiga olib kelishi mumkin?",
+   "c": "Dastlabki 20 haftasida",
+   "w": [
+    "Tug'ruqdan 5 kun oldin",
+    "Tug'ruqdan 2 kun keyin",
+    "Dastlabki 5 haftasida"
+   ],
+   "x": "«Homiladorlikning dastlabki 20 haftasida infeksiya tug'ma varitsella sindromiga (teri chandiqlari, ko'z va miya nuqsoni) olib kelishi mumkin.»"
+  },
+  {
+   "q": "Zosterdan himoyalash uchun qo'llanadigan rekombinant glikoprotein E vaksinasining samaradorligi qanday?",
+   "c": "90 foiz atrofida",
+   "w": [
+    "50 foiz atrofida",
+    "70 foiz atrofida",
+    "99 foiz atrofida"
+   ],
+   "x": "«U ancha yuqori samaradorlikka (90 foiz atrofida) ega.»"
+  },
+  {
+   "q": "Suvchechak vaksinasi bilan emlash qamrovi qanchadan oshganda kasallanish keskin kamayadi?",
+   "c": "90 foizdan oshganda",
+   "w": [
+    "50 foizdan oshganda",
+    "60 foizdan oshganda",
+    "75 foizdan oshganda"
+   ],
+   "x": "«Emlash qamrovi 90 foizdan oshganda kasallanish keskin kamayadi.»"
+  },
+  {
+   "q": "Suvchechak bemori toshma boshlanishidan necha kun uyda saqlanadi?",
+   "c": "5-7 kun",
+   "w": [
+    "1-3 kun",
+    "10-12 kun",
+    "30-40 kun"
+   ],
+   "x": "«Kasal toshma boshlanishidan 5-7 kun yoki barcha pufaklar qo'tirlagunicha uyda saqlanadi.»"
+  },
+  {
+   "q": "Kontaktda bo'lgan emlanmagan kasalxona xodimlari necha kun ishdan chetlatiladi?",
+   "c": "8-21 kun",
+   "w": [
+    "3-5 kun",
+    "10-20 kun",
+    "30-40 kun"
+   ],
+   "x": "«Kontaktda bo'lgan emlanmagan xodimlar 8-21 kun ishdan chetlatiladi.»"
+  },
+  {
+   "q": "Zoster qancha vaqt ichida antiviral dori bilan davolanadi?",
+   "c": "72 soat ichida",
+   "w": [
+    "12 soat ichida",
+    "10 kun ichida",
+    "30 kun ichida"
+   ],
+   "x": "«Zoster 72 soat ichida antiviral dori (valasiklovir, famsiklovir) bilan davolanadi, og'riq qoldiruvchilar beriladi.»"
+  },
+  {
+   "q": "Postgerpetik nevralgiyada qaysi dorilar ishlatiladi?",
+   "c": "Gabapentin va pregabalin",
+   "w": [
+    "Asiklovir va valasiklovir",
+    "Paratsetamol va antigistaminlar",
+    "Brilliant yashil va xlorgeksidin"
+   ],
+   "x": "«Postgerpetik nevralgiyada gabapentin va pregabalin ishlatiladi.»"
+  }
+ ],
+ "017": [
+  {
+   "q": "Parotit virusining genomi qanday tuzilgan?",
+   "c": "Manfiy zanjirli bir ipli RNK",
+   "w": [
+    "Musbat zanjirli bir ipli RNK",
+    "Manfiy zanjirli ikki ipli RNK",
+    "Musbat zanjirli ikki ipli DNK"
+   ],
+   "x": "«Musbat bo'lmagan (manfiy) zanjirli bir ipli RNK genomli qobiqli virus.»"
+  },
+  {
+   "q": "Parotit virusining nechta genotipi farqlanadi?",
+   "c": "12 ta genotip",
+   "w": [
+    "8 ta genotip",
+    "16 ta genotip",
+    "1 ta genotip"
+   ],
+   "x": "«Faqat bitta serotipi bor, lekin 12 genotipi (A-N) farqlanadi.»"
+  },
+  {
+   "q": "Parotit virusi qaysi haroratlarda uzoq saqlanadi?",
+   "c": "-20 yoki -70 °C haroratda",
+   "w": [
+    "55-60 °C haroratda",
+    "Xona haroratida",
+    "-5 yoki -10 °C haroratda"
+   ],
+   "x": "«Past haroratda (-20 yoki -70 °C) uzoq saqlanadi. Xona haroratida bir necha soat yashaydi.»"
+  },
+  {
+   "q": "Parotit virusi natriy gipoxloritning necha foizli eritmasiga sezgir?",
+   "c": "0,5 foizli",
+   "w": [
+    "5 foizli",
+    "10 foizli",
+    "70 foizli"
+   ],
+   "x": "«Virus 70 foizli spirt, 0,5 foizli natriy gipoxlorit, formalin va sovunga sezgir.»"
+  },
+  {
+   "q": "Parotit virusi asosan qaysi yo'l bilan yuqadi?",
+   "c": "Havo-tomchi yo'li",
+   "w": [
+    "Kontakt yo'li",
+    "Ifloslangan buyumlar orqali",
+    "Siydik orqali"
+   ],
+   "x": "«Havo-tomchi yo'li asosiy: yo'talda va gaplashganda so'lak tomchilari bilan.»"
+  },
+  {
+   "q": "Parotit bemori kasallik boshlanishidan necha kun oldin yuqumli bo'ladi?",
+   "c": "2 kun oldin",
+   "w": [
+    "5 kun oldin",
+    "12 kun oldin",
+    "21 kun oldin"
+   ],
+   "x": "«Kasal bemor kasallikning boshlanishidan 2 kun oldin va 5 kun keyin yuqumli.»"
+  },
+  {
+   "q": "Parotitda inkubatsiya davri necha kun davom etadi?",
+   "c": "12-25 kun",
+   "w": [
+    "2-5 kun",
+    "7-10 kun",
+    "30-40 kun"
+   ],
+   "x": "«Inkubatsiya davri 12-25 kun (odatda 16-18). Aholi moyil, emlanmagan bolalar 5-15 yoshda ko'p kasallanadi.»"
+  },
+  {
+   "q": "Balog'atdan keyingi erkaklarda 20-30 foiz hollarda parotit qanday asorat beradi?",
+   "c": "Orxit",
+   "w": [
+    "Meningit",
+    "Pankreatit",
+    "Artrit"
+   ],
+   "x": "«Balog'atdan keyingi erkaklarda 20-30 foiz hollarda orxit (urug'don yallig'lanishi) kuzatiladi.»"
+  },
+  {
+   "q": "Parotit aseptik meningiti qancha kasallarda uchraydi?",
+   "c": "10 foizga yaqin",
+   "w": [
+    "1 foizga yaqin",
+    "30 foizga yaqin",
+    "88 foizga yaqin"
+   ],
+   "x": "«Parotit aseptik meningiti 10 foizga yaqin kasallarda uchraydi, odatda yaxshi tuzaladi.»"
+  },
+  {
+   "q": "Qizamiq-parotit-qizilcha vaksinasi qaysi yoshlarda ikki dozada beriladi?",
+   "c": "12 oylikda va 6 yoshda",
+   "w": [
+    "6 oylikda va 12 yoshda",
+    "5 oylikda va 15 yoshda",
+    "2 oylikda va 3 yoshda"
+   ],
+   "x": "«Qizamiq-parotit-qizilcha (KPK) tirik susaytirilgan vaksinasi 12 oylikda va 6 yoshda ikki dozada beriladi.»"
+  },
+  {
+   "q": "Ikki doza parotit vaksinasi himoyani necha foizga yetkazadi?",
+   "c": "88 foizga",
+   "w": [
+    "50 foizga",
+    "65 foizga",
+    "99 foizga"
+   ],
+   "x": "«Ikki doza himoyani 88 foizga yetkazadi. Emlash qamrovi yuqori bo'lgan joyda parotit kam.»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Parotit tashxisida eng yaxshi namuna qaysi?",
+   "c": "So'lak yoki yonoq surtmasi",
+   "w": [
+    "Siydik yoki zardob",
+    "Likvor yoki urug'don aspirati",
+    "Qon yoki siydik"
+   ],
+   "x": "«Eng yaxshi namuna so'lak yoki yonoq ichki yuzasidan olingan surtma.»"
+  },
+  {
+   "q": "Surtma kasallik belgilari boshlanishidan necha kun ichida olinishi lozim?",
+   "c": "3 kun ichida",
+   "w": [
+    "7 kun ichida",
+    "10 kun ichida",
+    "21 kun ichida"
+   ],
+   "x": "«Surtma kasallik belgilari boshlanishidan 3 kun ichida olinishi lozim.»"
+  },
+  {
+   "q": "Siydik namunasi kasallikning qaysi kunigacha olinadi?",
+   "c": "14 kunigacha",
+   "w": [
+    "2 kunigacha",
+    "5 kunigacha",
+    "30 kunigacha"
+   ],
+   "x": "«Siydik (10 ml) kasallikning 14 kunigacha, likvor meningit belgilarida, zardob IgM uchun 3-5 kundan keyin, juft zardob IgG uchun 2-3 haftadan keyin olinadi.»"
+  },
+  {
+   "q": "Surtma va siydik 2-8 °C da saqlanadi. 48 soatdan ortiq saqlash kerak bo'lsa, nima qilinadi?",
+   "c": "-70 °C da muzlatiladi",
+   "w": [
+    "-20 °C da muzlatiladi",
+    "4 °C da muzlatiladi",
+    "2-8 °C da saqlanadi"
+   ],
+   "x": "«Surtma va siydik 2-8 °C da, 48 soatdan ortiq saqlash kerak bo'lsa, -70 °C da muzlatiladi.»"
+  },
+  {
+   "q": "RT-PZR natijasi necha kunda tayyor bo'ladi?",
+   "c": "1-2 kunda",
+   "w": [
+    "4-6 kunda",
+    "7-10 kunda",
+    "14 kunda"
+   ],
+   "x": "«Bu hozirgi tashxisning asosiy usuli. Natija 1-2 kunda tayyor.»"
+  },
+  {
+   "q": "Virus ajratishda sitopatik ta'sir necha kunda paydo bo'ladi?",
+   "c": "3-10 kunda",
+   "w": [
+    "12-14 kunda",
+    "20-30 kunda",
+    "1 kunda"
+   ],
+   "x": "«sitopatik ta'sir (sinsitiy, yumaloq hujayralar) 3-10 kunda paydo bo'ladi.»"
+  },
+  {
+   "q": "Parotit IgM antitelolari kasallikning nechanchi kuniga paydo bo'ladi?",
+   "c": "3-5 kuniga",
+   "w": [
+    "1-2 kuniga",
+    "7-10 kuniga",
+    "14-21 kuniga"
+   ],
+   "x": "«Parotit IgM antitelolari kasallikning 3-5 kuniga paydo bo'ladi va 1-2 oy saqlanadi.»"
+  },
+  {
+   "q": "O'tkir parotit infeksiyasi tasdiqlanishi uchun IgG ikkinchi zardobda necha barobar oshishi kerak?",
+   "c": "4 barobar va undan ko'p",
+   "w": [
+    "2 barobar va undan ko'p",
+    "8 barobar va undan ko'p",
+    "10 barobar va undan ko'p"
+   ],
+   "x": "«IgG antitelolari ikkinchi zardobda 4 barobar va undan ko'p oshsa, o'tkir infeksiya tasdiqlanadi.»"
+  },
+  {
+   "q": "Emlangan parotit bemorlarida qaysi usul ustun?",
+   "c": "PZR usuli",
+   "w": [
+    "IgM serologiyasi",
+    "Virus ajratish",
+    "Amilaza aniqlash"
+   ],
+   "x": "«RT-PZR eng ishonchli, IgM/IgG serologiya yordamchi, virus ajratish va genotiplash kuzatuv uchun. Emlangan bemorlarda PZR ustun.»"
+  },
+  {
+   "q": "Parotit virusini genotiplash uchun asosan qaysi gen sekvenslanadi?",
+   "c": "SH gen",
+   "w": [
+    "N gen",
+    "F gen",
+    "L gen"
+   ],
+   "x": "«SH gen va ba'zan boshqa genlar sekvenslanadi va genotip aniqlanadi.»"
+  },
+  {
+   "q": "Parotit namunalari tashishda qanday qadoqda yuboriladi?",
+   "c": "Uch qatlamli qadoqda",
+   "w": [
+    "Bir qatlamli qadoqda",
+    "Sovutgichli qadoqda",
+    "Bir qatlamli sovutgichda"
+   ],
+   "x": "«Tashish uch qatlamli qadoqda, sovutgichda.»"
+  }
+ ],
+ "019": [
+  {
+   "q": "Poliovirusning qaysi serotipi eng ko'p falaj beradi?",
+   "c": "1-tipi",
+   "w": [
+    "2-tipi",
+    "3-tipi",
+    "2 va 3-tipi"
+   ],
+   "x": "«Uch serotipi bor (1, 2, 3), ularning 1-tipi eng ko'p falaj beradi.»"
+  },
+  {
+   "q": "Poliovirus qaysi omillar ta'sirida inaktivlanadi?",
+   "c": "Formalin, xlor va ultrabinafsha nur",
+   "w": [
+    "Efir, spirt va oshqozon kislotasi",
+    "Suv va oziq-ovqat",
+    "Sovuq va oshqozon kislotasi"
+   ],
+   "x": "«50 °C va undan yuqorida, formalin, xlor va ultrabinafsha nur bilan inaktivlanadi.»"
+  },
+  {
+   "q": "Poliovirus najas bilan qancha muddat ajraladi?",
+   "c": "6-8 hafta",
+   "w": [
+    "1-2 hafta",
+    "3-4 hafta",
+    "3-5 kun"
+   ],
+   "x": "«Virus najas bilan 6-8 hafta, tomoq ajratmasi bilan 1-2 hafta ajraladi.»"
+  },
+  {
+   "q": "Poliomielitning asosiy yuqish yo'li qaysi?",
+   "c": "Fekal-oral yo'li",
+   "w": [
+    "Havo-tomchi yo'li",
+    "Qon orqali yuqish",
+    "Hayvonlar orqali yuqish"
+   ],
+   "x": "«Asosiy yo'l - fekal-oral: ifloslangan suv, oziq-ovqat, qo'l va buyumlar orqali.»"
+  },
+  {
+   "q": "Poliomielitga eng moyil emlanmagan bolalar qaysi yoshgacha?",
+   "c": "5 yoshgacha",
+   "w": [
+    "1 yoshgacha",
+    "10 yoshgacha",
+    "12 yoshgacha"
+   ],
+   "x": "«Emlanmagan bolalar, ayniqsa 5 yoshgacha, eng moyil.»"
+  },
+  {
+   "q": "Poliomielitda inkubatsiya davri necha kun davom etadi?",
+   "c": "3-35 kun",
+   "w": [
+    "1-2 kun",
+    "40-60 kun",
+    "100-200 kun"
+   ],
+   "x": "«Inkubatsiya 3-35 kun (odatda 7-14), falajli shaklda ko'proq.»"
+  },
+  {
+   "q": "Poliovirus og'iz orqali kirgach, dastlab qayerda ko'payadi?",
+   "c": "Halqum va ichakning limfoid to'qimasida",
+   "w": [
+    "Orqa miyaning oldingi shoxlarida",
+    "Regionar limfa tugunlari to'qimasida",
+    "Qon-miya to'sig'i to'qimasida"
+   ],
+   "x": "«Virus og'iz orqali kirib, halqum va ichakning limfoid to'qimasida (bodomcha bezlar, Peyer pilakchalari) ko'payadi.»"
+  },
+  {
+   "q": "Poliomielitning bulbar shakli qaysi markazlarni zararlaydi?",
+   "c": "Nafas va yutish markazlarini",
+   "w": [
+    "Oyoq mushaklari markazlarini",
+    "Sezuvchanlik markazlarini",
+    "Ichak limfoid markazlarini"
+   ],
+   "x": "«Bulbar shakl nafas va yutish markazlarini zararlaydi: yutish, tovush, nafas buzilishi.»"
+  },
+  {
+   "q": "Falajli shakl poliomielit bemorlarining qancha qismida uchraydi?",
+   "c": "1 foizdan kam",
+   "w": [
+    "10 foizdan ko'p",
+    "50 foizdan ko'p",
+    "90 foizdan ko'p"
+   ],
+   "x": "«Falajli shakl 1 foizdan kam bemorda uchraydi. Shakllarning uchrashi virus miqdori va xo'jayin immunitetiga bog'liq.»"
+  },
+  {
+   "q": "Postpoliomielit sindromi kasallikdan necha yil o'tgach paydo bo'lishi mumkin?",
+   "c": "15-40 yil",
+   "w": [
+    "1-5 yil",
+    "5-10 yil",
+    "50-60 yil"
+   ],
+   "x": "«Kasallikdan 15-40 yil o'tgach, avval zararlangan mushaklarda yana holsizlik va charchoq paydo bo'lishi mumkin.»"
+  },
+  {
+   "q": "Poliomielit nazoratida najas namunalari necha yoshgacha bo'lgan falajli bolalardan olinadi?",
+   "c": "15 yoshgacha",
+   "w": [
+    "3 yoshgacha",
+    "9 yoshgacha",
+    "18 yoshgacha"
+   ],
+   "x": "«15 yoshgacha barcha o'tkir yumshoq falajli bolalardan ikki najas namunasi olinadi.»"
+  }
+ ],
+ "020": [
+  {
+   "q": "Poliovirus virionining diametri qancha?",
+   "c": "Taxminan 27 nm",
+   "w": [
+    "Taxminan 100 nm",
+    "15 nm atrofida",
+    "60 nm atrofida"
+   ],
+   "x": "«Virion qobiqsiz, ikosaedral, diametri taxminan 27 nm, genomi bitta musbat bir zanjirli RNK.»"
+  },
+  {
+   "q": "Falaj paydo bo'ladigan paralitik shakl qancha holatda rivojlanadi?",
+   "c": "Taxminan bir foiz",
+   "w": [
+    "Taxminan 10 foiz",
+    "50 foiz holatda",
+    "25 foiz holatda"
+   ],
+   "x": "«Paralitik shakl taxminan bir foiz holatda rivojlanadi, kasallikning uchinchi-beshinchi kunlarida falaj paydo bo'ladi.»"
+  },
+  {
+   "q": "Tashxis uchun axlat namunalari o'tkir falaj boshlangandan keyin necha kun ichida olinadi?",
+   "c": "14 kun ichida",
+   "w": [
+    "3 kun ichida",
+    "7 kun ichida",
+    "30 kun ichida"
+   ],
+   "x": "«Tashxis uchun ikki axlat namunasi olinadi, ular o'tkir falaj boshlangandan keyin 14 kun ichida, bir-biridan kamida 24 soat farq bilan olinadi.»"
+  },
+  {
+   "q": "Serologik tashxisda titr kamida necha marta oshishi yaqin infeksiyani ko'rsatadi?",
+   "c": "Kamida 4 marta",
+   "w": [
+    "Kamida 2 marta",
+    "Kamida 8 marta",
+    "Kamida 10 marta"
+   ],
+   "x": "«Titr kamida to'rt marta oshishi yaqin infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Poliomielit tashxisida eng sezgir va asosiy usul qaysi?",
+   "c": "Virusni ajratish",
+   "w": [
+    "Serologik tashxis",
+    "Neytrallash reaksiyasi",
+    "Rangli sinama usuli"
+   ],
+   "x": "«Virusni ajratish eng sezgir va asosiy usul bo'lib, maxsus polio laboratoriyalarida o'tkaziladi.»"
+  },
+  {
+   "q": "Ajratilgan virusning serotipi qaysi reaksiya bilan aniqlanadi?",
+   "c": "Neytrallash reaksiyasi",
+   "w": [
+    "Rangli sinama usuli",
+    "Sekvenirlash usuli",
+    "Polimeraza zanjir reaksiyasi"
+   ],
+   "x": "«Ajratilgan virus neytrallash reaksiyasi bilan serotipi bo'yicha aniqlanadi.»"
+  },
+  {
+   "q": "Molekulyar usullar virusning qaysi turlarini farqlashga imkon beradi?",
+   "c": "Yovvoyi va vaksina shtammlarini",
+   "w": [
+    "Abortiv va meningial shakllarni",
+    "Spinal va bulbar shakllarni",
+    "Pontin va bulbar shakllarni"
+   ],
+   "x": "«Molekulyar usullar, teskari transkripsiya polimeraza zanjir reaksiyasi va sekvenirlash, virusni yovvoyi, vaksina yoki vaksinadan kelib chiqqan shtammlar sifatida farqlashga imkon beradi.»"
+  },
+  {
+   "q": "Serologiya virusni ajratishga nisbatan nima uchun kam qo'llanadi?",
+   "c": "Antitelolar allaqachon yuqori bo'ladi",
+   "w": [
+    "Antitelolar kech paydo bo'ladi",
+    "Zardobda virus kamdan-kam topiladi",
+    "Zardobda virus topilmaydi"
+   ],
+   "x": "«Serologiya virusni ajratishga nisbatan kam qo'llanadi, chunki falaj boshlanganda antitelolar allaqachon yuqori bo'lishi mumkin.»"
+  },
+  {
+   "q": "Poliomielitni boshqa sust falajlardan ajratishda sust asimmetrik falaj va isitma fonida boshlanishi bilan qaysi belgi birga uchraydi?",
+   "c": "Sezuvchanlik saqlanishi",
+   "w": [
+    "Sezuvchanlik yo'qolishi",
+    "Mushak tonusining oshishi",
+    "Likvorda virus ko'p topilishi"
+   ],
+   "x": "«Sust asimmetrik falaj, isitma fonida boshlanishi va sezuvchanlik saqlanishi poliomielitni ko'rsatadi.»"
+  },
+  {
+   "q": "Poliomielitda nafas yetishmovchiligida nima qo'llanadi?",
+   "c": "Sun'iy nafas",
+   "w": [
+    "Fizioterapiya",
+    "Ortopedik yordam",
+    "Og'riqni kamaytirish"
+   ],
+   "x": "«Poliomielitning maxsus davosi yo'q, davolash qo'llab-quvvatlovchi: dam olish, og'riqni kamaytirish, nafas yetishmovchiligida sun'iy nafas.»"
+  },
+  {
+   "q": "Tuzalgan poliomielit bemorlarida yillar o'tgach qanday sindrom rivojlanishi mumkin?",
+   "c": "Poliodan keyingi sindrom",
+   "w": [
+    "Guillain-Barre sindromi",
+    "Ko'ndalang miyelit",
+    "Sust falaj sindromi"
+   ],
+   "x": "«Tuzalgan bemorlarda yillar o'tgach, poliodan keyingi sindrom, ya'ni yangi zaiflik va charchoq rivojlanishi mumkin.»"
+  }
+ ]
+}

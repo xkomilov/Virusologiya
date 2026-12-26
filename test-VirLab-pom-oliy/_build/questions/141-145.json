@@ -1,0 +1,562 @@
+{
+  "141": [
+    {
+      "q": "Shigella avlodi nechta turdan iborat?",
+      "c": "4 turdan",
+      "w": [
+        "6 turdan",
+        "15 turdan",
+        "19 turdan"
+      ],
+      "x": "«Shigella avlodi 4 turdan iborat: S. dysenteriae (A guruh, 15 serotip), S. flexneri (B, 6 serotip)»"
+    },
+    {
+      "q": "Shigella turlaridan qaysi biri eng og'ir kechadi?",
+      "c": "S. dysenteriae 1",
+      "w": [
+        "S. flexneri (B)",
+        "S. sonnei (D)",
+        "S. boydii (C)"
+      ],
+      "x": "«Rivojlangan mamlakatlarda S. sonnei, rivojlanayotganda S. flexneri ko'p; S. dysenteriae 1 (Grigoryev-Shiga) eng og'ir.»"
+    },
+    {
+      "q": "Shiga-toksin qaysi sindromni chaqirishi mumkin?",
+      "c": "Gemolitik-uremik sindrom",
+      "w": [
+        "Reyter sindromi",
+        "Toksik megakolon",
+        "Postdizenterik kolit"
+      ],
+      "x": "«U enterotoksik (diareya), sitotoksik va neyrotoksik. Gemolitik-uremik sindromni chaqirishi mumkin.»"
+    },
+    {
+      "q": "Shigellyoz uchun infeksion doza qancha?",
+      "c": "10-100 hujayra",
+      "w": [
+        "1-3 hujayra",
+        "2-3 hujayra",
+        "3-5 hujayra"
+      ],
+      "x": "«Kasallik uchun infeksion doza juda past (10-100 hujayra).»"
+    },
+    {
+      "q": "Shigellyozda inkubatsiya davri qancha davom etadi?",
+      "c": "1-3 kun",
+      "w": [
+        "3-5 kun",
+        "5-7 kun",
+        "7 kun"
+      ],
+      "x": "«Inkubatsiya 1-3 kun. Dastlab suvsimon diareya, qorin og'rig'i, isitma;»"
+    },
+    {
+      "q": "Shigella yo'g'on ichakda qaysi hujayralar orqali epiteliyga kiradi?",
+      "c": "M-hujayralari",
+      "w": [
+        "Epiteliy hujayralari",
+        "Sekretor hujayralari",
+        "Shilliq qavat hujayralari"
+      ],
+      "x": "«Shigella yo'g'on ichak M-hujayralari orqali epiteliyga kiradi, hujayra ichida ko'payadi»"
+    },
+    {
+      "q": "Shigellyozdan keyingi immunitet qanday turga xos?",
+      "c": "Serotip-spesifik immunitet",
+      "w": [
+        "Guruh-spesifik immunitet",
+        "Tur-spesifik immunitet",
+        "Hujayraviy immunitet"
+      ],
+      "x": "«Shigellyozdan keyin immunitet qisqa muddatli, serotip-spesifik, shilliq qavatdagi sekretor IgA va serum antitelolariga asoslanadi.»"
+    },
+    {
+      "q": "Shigellyozning asosiy davosi qaysi?",
+      "c": "Suyuqlik va elektrolitlarni tiklash",
+      "w": [
+        "Diareyaga qarshi dorilar",
+        "Shigella bakteriofagi",
+        "Antibiotik kimyoprofilaktikasi"
+      ],
+      "x": "«Asosiy davo - suyuqlik va elektrolitlarni tiklash (ORS).»"
+    },
+    {
+      "q": "Shigellyozda qaysi dori tavsiya etilmaydi?",
+      "c": "Loperamid",
+      "w": [
+        "Siprofloksatsin",
+        "Azitromitsin",
+        "Seftriakson"
+      ],
+      "x": "«Diareyaga qarshi dorilar (loperamid) tavsiya etilmaydi.»"
+    },
+    {
+      "q": "Shigellalarda aktin asosidagi harakatni ta'minlaydigan omil qaysi?",
+      "c": "IcsA",
+      "w": [
+        "ShET1",
+        "ShET2",
+        "IpaA-D"
+      ],
+      "x": "«enterotoksinlar ShET1 va ShET2, endotoksin (LPS), aktin asosidagi harakat (IcsA).»"
+    },
+    {
+      "q": "Oziq-ovqat xodimlari klinik tuzalgandan keyin necha marta manfiy ekishdan so'ng ishga qaytadi?",
+      "c": "2 marta",
+      "w": [
+        "1 marta",
+        "3 marta",
+        "5 marta"
+      ],
+      "x": "«Oziq-ovqat va bolalar muassasasi xodimlari klinik tuzalgandan keyin 2 marta manfiy ekishdan keyin ishga qaytadi.»"
+    }
+  ],
+  "142": [
+    {
+      "q": "Najas steril idishga qancha miqdorda olinadi?",
+      "c": "2-3 g najas",
+      "w": [
+        "4-5 g najas",
+        "6-8 g najas",
+        "1-2 g najas"
+      ],
+      "x": "«Najas kasallikning birinchi kunlarida, antibiotikdan oldin, steril idishga (2-3 g) yoki rektal tamponga olinadi.»"
+    },
+    {
+      "q": "Material laboratoriyaga necha soat ichida yetkaziladi?",
+      "c": "2 soat ichida",
+      "w": [
+        "6 soat ichida",
+        "8 soat ichida",
+        "24 soat ichida"
+      ],
+      "x": "«Material 2 soat ichida laboratoriyaga yetkaziladi. Kechikkanda transport muhitiga»"
+    },
+    {
+      "q": "Kechikkanda transport muhitidagi material qaysi haroratda saqlanadi?",
+      "c": "2-8 °C da 24 soat",
+      "w": [
+        "37 °C da 24 soat",
+        "4-5 °C da 24 soat",
+        "2-3 °C da 24 soat"
+      ],
+      "x": "«Kechikkanda transport muhitiga (glitserin aralashmasi, Kerri-Blair, buferlangan glitserin-sol) solinadi va 2-8 °C da 24 soat saqlanadi.»"
+    },
+    {
+      "q": "Gram surtmada nima sababli etiologik tashxis berilmaydi?",
+      "c": "Aralash flora ko'rinishi sababli",
+      "w": [
+        "Shigella harakatsiz bo'lgani sababli",
+        "Koloniyalar rangsiz bo'lgani sababli",
+        "Leykotsitlar sanalgani sababli"
+      ],
+      "x": "«Gram surtmada aralash flora ko'rinishi sababli etiologik tashxis berilmaydi. Metilen ko'ki bilan leykotsitlar sanaladi.»"
+    },
+    {
+      "q": "Boyitish uchun najas qaysi bulyonga ekiladi?",
+      "c": "Selenit F yoki GN",
+      "w": [
+        "Kligler bulyoniga",
+        "Endo bulyoniga",
+        "MakKonki bulyoniga"
+      ],
+      "x": "«Najas selektiv agarlarga (MakKonki, Endo, SS, XLD, Xektoen) to'g'ridan-to'g'ri ekiladi; boyitish uchun selenit F yoki GN (gramm manfiy) bulyoni (6-8 soat) qo'llanadi.»"
+    },
+    {
+      "q": "Kligler yoki TSI agarida shigella qiyalik qismi qanday rangda bo'ladi?",
+      "c": "Qizil",
+      "w": [
+        "Sariq",
+        "Pushti",
+        "Rangsiz"
+      ],
+      "x": "«Kligler yoki TSI agarida shigella: qiyalik qismi qizil (laktoza-manfiy), tubi sariq (glyukoza), gaz va H2S yo'q.»"
+    },
+    {
+      "q": "Dizenteriyada RNGA qanday reaksiya hisoblanadi?",
+      "c": "Passiv gemagglyutinatsiya",
+      "w": [
+        "Polivalent agglyutinatsiya",
+        "Disk-diffuziya",
+        "Real-vaqt PZR"
+      ],
+      "x": "«Dizenteriyada serologik usullar (RNGA - passiv gemagglyutinatsiya, ELISA) yordamchi, ayniqsa ekish manfiy bo'lganda.»"
+    },
+    {
+      "q": "Dizenteriyada antitelolar qachondan paydo bo'ladi?",
+      "c": "5-7 kundan",
+      "w": [
+        "1-2 kundan",
+        "2-3 kundan",
+        "2-8 kundan"
+      ],
+      "x": "«Antitelolar 5-7 kundan paydo bo'ladi, titr dinamikasi muhim.»"
+    },
+    {
+      "q": "Najas ekmasining sezgirligi qancha?",
+      "c": "50-70 foiz sezgirlik",
+      "w": [
+        "20-30 foiz sezgirlik",
+        "80-90 foiz sezgirlik",
+        "10-20 foiz sezgirlik"
+      ],
+      "x": "«Ekish manfiy bo'lishi dizenteriyani inkor qilmaydi (sezgirlik 50-70 foiz, kechikish, antibiotik).»"
+    },
+    {
+      "q": "S. sonnei uchun nazorat shtammi qaysi?",
+      "c": "ATCC 25931",
+      "w": [
+        "ATCC 12022",
+        "ATCC 25922",
+        "ATCC 15189"
+      ],
+      "x": "«Muhitlar nazorat shtammlari (S. flexneri ATCC 12022, S. sonnei ATCC 25931, E. coli ATCC 25922) bilan tekshiriladi.»"
+    },
+    {
+      "q": "S. sonnei koloniyalari ikkinchi kunda qanday rangda bo'ladi?",
+      "c": "Pushti",
+      "w": [
+        "Sariq",
+        "Qora",
+        "Rangsiz"
+      ],
+      "x": "«S. sonnei 2-kun pushti, yassi, noto'g'ri qirrali koloniyalar (I va II shakllar).»"
+    }
+  ],
+  "143": [
+    {
+      "q": "Stafilokokk enterotoksinidan zaharlanishda inkubatsiya davri qancha?",
+      "c": "1-6 soat",
+      "w": [
+        "8-16 soat",
+        "8-24 soat",
+        "1-5 soat"
+      ],
+      "x": "«Qaynatish toksinni yo'qotmaydi. Inkubatsiya 1-6 soat: qusish, qorin og'rig'i, diareya, isitmasiz.»"
+    },
+    {
+      "q": "B. cereus qusuvchi sindromida qaysi mahsulotlar xavfli?",
+      "c": "Guruch va makaron",
+      "w": [
+        "Go'sht va sabzavot",
+        "Sut va pishloq",
+        "Dengiz mahsulotlari"
+      ],
+      "x": "«qusuvchi (emetik, issiqlikka chidamli sereulid toksin, guruch va makaron, 1-5 soat)»"
+    },
+    {
+      "q": "C. perfringens sporasi qachon ko'payadi?",
+      "c": "Sovitilganda",
+      "w": [
+        "Qizdirishdan keyin",
+        "Pishirishdan keyin",
+        "Isitishda"
+      ],
+      "x": "«Spora qizdirishdan qoladi, sovitilganda ko'payadi.»"
+    },
+    {
+      "q": "Kasalxona ichidagi infeksiya yotqizilgandan keyin necha soatdan so'ng rivojlanadi?",
+      "c": "48 soatdan so'ng",
+      "w": [
+        "6 soatdan so'ng",
+        "24 soatdan so'ng",
+        "72 soatdan so'ng"
+      ],
+      "x": "«bemor kasalxonaga yotqizilgandan keyin 48 soatdan so'ng yoki chiqarilgandan keyin rivojlangan infeksiya»"
+    },
+    {
+      "q": "Kasalxona infeksiyalarining asosiy tarqalish yo'li qaysi?",
+      "c": "Kontakt",
+      "w": [
+        "Parenteral",
+        "Havo-tomchi",
+        "Oziq-ovqat"
+      ],
+      "x": "«Asosiy yo'l - kontakt (tibbiyot xodimining qo'li!), shuningdek havo-tomchi, parenteral»"
+    },
+    {
+      "q": "MRSA qaysi antibiotikka chidamli S. aureus hisoblanadi?",
+      "c": "Metitsillinga",
+      "w": [
+        "Vankomitsinga",
+        "Kolistinga",
+        "Tigetsiklinga"
+      ],
+      "x": "«MRSA (metitsillinga chidamli S. aureus), VRE (vankomitsinga chidamli enterokokk), ESBL ishlab chiqaruvchi enterobakteriyalar»"
+    },
+    {
+      "q": "CLABSI qaysi infeksiya shakli hisoblanadi?",
+      "c": "Qon oqimi infeksiyasi",
+      "w": [
+        "Jarrohlik yara infeksiyasi",
+        "Siydik yo'llari infeksiyasi",
+        "Ventilyator bilan pnevmoniya"
+      ],
+      "x": "«siydik yo'llari kateter-bog'liq infeksiya (CAUTI), qon oqimi (markaziy venoz kateter) infeksiyasi (CLABSI), ventilyator bilan bog'liq pnevmoniya (VAP)»"
+    },
+    {
+      "q": "Kasalxona infeksiyasining eng muhim to'sig'i qaysi?",
+      "c": "Qo'l gigienasi",
+      "w": [
+        "Izolyatsiya choralari",
+        "Asboblar sterilizatsiyasi",
+        "Atrof-muhit nazorati"
+      ],
+      "x": "«instrumentlar va yetarli sterilizatsiya qilinmagan asboblar, suv va oziq-ovqat. Qo'l gigienasi eng muhim to'siq.»"
+    },
+    {
+      "q": "C. difficile sporalari uchun qaysi dezinfektant qo'llanadi?",
+      "c": "Xlorli dezinfektant",
+      "w": [
+        "Spirtli antiseptik",
+        "Kvarter ammoniy",
+        "Spirt"
+      ],
+      "x": "«Sirtlar mos dezinfektant bilan (xlor, kvarter ammoniy, spirt). C. difficile sporalari uchun xlorli dezinfektant.»"
+    },
+    {
+      "q": "Sil va qizamiq bemorlari uchun qaysi izolyatsiya choralari qo'llanadi?",
+      "c": "Havo choralari",
+      "w": [
+        "Kontakt izolyatsiyasi",
+        "Tomchi choralari",
+        "Standart choralar"
+      ],
+      "x": "«Tomchi (meningokokk, gripp) va havo (sil, qizamiq) choralari.»"
+    },
+    {
+      "q": "Botulotoksin ovqatdan zaharlanishning qaysi guruhiga kiradi?",
+      "c": "Toksinli",
+      "w": [
+        "Infeksion",
+        "Infeksion-toksik",
+        "Aralash"
+      ],
+      "x": "«toksinli (stafilokokk enterotoksini, botulotoksin), infeksion-toksik (S. aureus, B. cereus, C. perfringens, salmonella, Vibrio parahaemolyticus)»"
+    }
+  ],
+  "144": [
+    {
+      "q": "Qaysi tur himoya kiyimi antichuma kostyumi hisoblanadi?",
+      "c": "I tur",
+      "w": [
+        "II tur",
+        "III tur",
+        "IV tur"
+      ],
+      "x": "«I tur (antichuma kostyumi: kombinezon, rezina etik, respirator, ko'zoynak, ro'molcha, qo'lqop - o'lat, vabo, gemorragik isitma uchun)»"
+    },
+    {
+      "q": "O'ta xavfli infeksiya bo'yicha shoshilinch xabar necha soat ichida beriladi?",
+      "c": "2 soat ichida",
+      "w": [
+        "4 soat ichida",
+        "12 soat ichida",
+        "24 soat ichida"
+      ],
+      "x": "«Ushbu infeksiyalar bo'yicha shoshilinch xabar beriladi (2 soat ichida), bemor izolyatsiya»"
+    },
+    {
+      "q": "Himoya kiyimida ishlash vaqti necha soat bilan cheklanadi?",
+      "c": "2-4 soat",
+      "w": [
+        "1-2 soat",
+        "5-6 soat",
+        "6-8 soat"
+      ],
+      "x": "«Himoya kiyimida ishlash vaqti cheklangan (2-4 soat), chunki issiqlik va charchoq xavfi, gidratatsiya.»"
+    },
+    {
+      "q": "Respirator qaysi zonada yechiladi?",
+      "c": "Toza zona",
+      "w": [
+        "Iflos zona",
+        "Dezinfeksiya zonasi",
+        "Yechish zonasi"
+      ],
+      "x": "«ko'zoynak (tasma orqali), respirator (oxirgi, toza zonada), ichki qo'lqop.»"
+    },
+    {
+      "q": "Kiyish tartibida birinchi qo'lqopdan keyin nima kiyiladi?",
+      "c": "Kombinezon",
+      "w": [
+        "Respirator",
+        "Bosh kiyim",
+        "Bahila"
+      ],
+      "x": "«ichki kiyim (pijama) va oyoq kiyim, birinchi qo'lqop, kombinezon (xalat), bosh kiyim (qalpoq), respirator (FFP2/FFP3)»"
+    },
+    {
+      "q": "O'lat va kuydirgida sirtlar uchun xlorning necha foizli eritmasi qo'llanadi?",
+      "c": "3-5 foiz",
+      "w": [
+        "0,5-1 foiz",
+        "1-5 foiz",
+        "0,5 foiz"
+      ],
+      "x": "«Vabo va gemorragik isitmalarda 0,5-1 foiz xlor, o'lat va kuydirgida 3-5 foiz xlor yoki 6 foiz vodorod peroksid.»"
+    },
+    {
+      "q": "Yechilgan kiyim dezinfektant eritmasida necha daqiqa saqlanadi?",
+      "c": "60-120 daqiqa",
+      "w": [
+        "20-30 daqiqa",
+        "30-40 daqiqa",
+        "3-5 daqiqa"
+      ],
+      "x": "«Yechilgan kiyim va qo'lqoplar dezinfektant eritmasiga botiriladi (kontakt vaqti 60-120 daqiqa) yoki to'g'ridan-to'g'ri avtoklavlanadi.»"
+    },
+    {
+      "q": "Ebola bo'yicha xodim inkubatsiya davri tugaguncha necha kun kuzatiladi?",
+      "c": "21 kun",
+      "w": [
+        "5 kun",
+        "6 kun",
+        "7 kun"
+      ],
+      "x": "«inkubatsiya davri tugaguncha (vabo - 5 kun, o'lat - 6 kun, Ebola - 21 kun).»"
+    },
+    {
+      "q": "Ebola, Marburg va Lassa bilan ishlash qaysi biologik xavfsizlik darajasini talab qiladi?",
+      "c": "BSL-4",
+      "w": [
+        "BSL-1",
+        "BSL-2",
+        "BSL-3"
+      ],
+      "x": "«BSL-4 (juda yuqori: Ebola, Marburg, Lassa, Qrim-Kongo; to'liq izolyatsiya, bosimli kostyum, havo filtri).»"
+    },
+    {
+      "q": "O'lat transmissiv yo'l bilan qaysi vosita orqali yuqadi?",
+      "c": "Burga",
+      "w": [
+        "Kana",
+        "Chivin",
+        "Kemiruvchi"
+      ],
+      "x": "«transmissiv (o'lat - burga, Qrim-Kongo - kana, sariq isitma - chivin)»"
+    },
+    {
+      "q": "Ishdan keyin xodimda termometriya kuniga necha marta o'tkaziladi?",
+      "c": "2 marta",
+      "w": [
+        "1 marta",
+        "4 marta",
+        "6 marta"
+      ],
+      "x": "«Ishdan keyin xodim sog'liq holati bilan kuzatiladi: termometriya kuniga 2 marta, inkubatsiya davri tugaguncha»"
+    }
+  ],
+  "145": [
+    {
+      "q": "Vabo vibrioni qanday muhitni yaxshi ko'radi?",
+      "c": "Ishqoriy muhit",
+      "w": [
+        "Kislotali muhit",
+        "Sho'r muhit",
+        "Sovuq muhit"
+      ],
+      "x": "«Fakultativ anaerob, ishqoriy muhitni yaxshi ko'radi (pH 8,5-9,0), 37 °C da o'sadi.»"
+    },
+    {
+      "q": "TCBS agarida vabo vibrioni qanday koloniyalar hosil qiladi?",
+      "c": "Sariq koloniyalar",
+      "w": [
+        "Qizil koloniyalar",
+        "Tiniq koloniyalar",
+        "Mayda koloniyalar"
+      ],
+      "x": "«TCBS agari (sariq koloniyalar, saxarozani parchalaydi) ishlatiladi.»"
+    },
+    {
+      "q": "Xolera toksinining B pentameri qaysi retseptorga bog'lanadi?",
+      "c": "GM1 gangliozid",
+      "w": [
+        "G-oqsil",
+        "Adenilatsiklaza",
+        "Neyraminidaza"
+      ],
+      "x": "«B pentameri GM1 gangliozid retseptoriga bog'lanadi, A subbirligi G-oqsilni ADP-ribozillab, adenilatsiklazani doimiy faollashtiradi.»"
+    },
+    {
+      "q": "El-Tor biotipi qaysi pandemiyani chaqirgan?",
+      "c": "7-pandemiya",
+      "w": [
+        "1-pandemiya",
+        "5-pandemiya",
+        "6-pandemiya"
+      ],
+      "x": "«El-Tor biotip (7-pandemiya, 1961 yildan): gemolitik, polimiksin B ga chidamli»"
+    },
+    {
+      "q": "Klassik biotip qaysi pandemiyalarga sabab bo'lgan?",
+      "c": "1-6 pandemiyalar",
+      "w": [
+        "1-3 pandemiyalar",
+        "2-4 pandemiyalar",
+        "5-7 pandemiyalar"
+      ],
+      "x": "«Klassik biotip (1-6 pandemiyalar): gemolizsiz, polimiksin B ga sezgir, Vogez-Proskauer manfiy.»"
+    },
+    {
+      "q": "IV darajali suvsizlanishda tana vaznining necha foizi yo'qoladi?",
+      "c": "10 foizdan ko'p",
+      "w": [
+        "1-3 foizi (I daraja)",
+        "4-6 foizi (II daraja)",
+        "7-9 foizi (III daraja)"
+      ],
+      "x": "«Suvsizlanish 4 darajada: I (tana vaznining 1-3 foizi), II (4-6), III (7-9), IV (10 foizdan ko'p: shok).»"
+    },
+    {
+      "q": "Vabo inkubatsiya davri qancha davom etadi?",
+      "c": "6 soatdan 5 kungacha",
+      "w": [
+        "1-3 kun inkubatsiya",
+        "6-8 soat inkubatsiya",
+        "5-7 kun inkubatsiya"
+      ],
+      "x": "«Inkubatsiya 6 soatdan 5 kungacha. Boshlanish: to'satdan suvsimon, ko'p miqdorli (guruch suvi) diareya»"
+    },
+    {
+      "q": "Vabo davosining asosi nima?",
+      "c": "Regidratatsiya va ORS",
+      "w": [
+        "Doksitsiklin yoki sink",
+        "Azitromitsin va sink",
+        "Og'iz vaksinasi"
+      ],
+      "x": "«yengil va o'rtacha suvsizlanishda ORS, og'ir holatda vena orqali Ringer-laktat.»"
+    },
+    {
+      "q": "Immunoxromatografik tez test O1 va O139 antigenlarini necha daqiqada aniqlaydi?",
+      "c": "15 daqiqa",
+      "w": [
+        "5 daqiqa",
+        "30 daqiqa",
+        "60 daqiqa"
+      ],
+      "x": "«Immunoxromatografik tez test (RDT) najasda O1 va O139 antigenlarini 15 daqiqada aniqlaydi, PZR (ctxA, tcpA, wbe, wbf) tasdiqlaydi.»"
+    },
+    {
+      "q": "Vabo vaksinalarining himoya samaradorligi qancha?",
+      "c": "60-85 foiz",
+      "w": [
+        "20-40 foiz",
+        "50-70 foiz",
+        "90-95 foiz"
+      ],
+      "x": "«Endemik hududlarda, epidemiyalarda, xavf guruhlariga 2 doza, himoya 60-85 foiz, 2-5 yil.»"
+    },
+    {
+      "q": "El-Tor biotipida belgisiz tashuvchilar necha foiz?",
+      "c": "90 foiz",
+      "w": [
+        "10 foiz",
+        "30 foiz",
+        "50 foiz"
+      ],
+      "x": "«Belgisiz tashuvchilar (El-Tor da 90 foiz) epidemiyani yashirin tarqatadi.»"
+    }
+  ]
+}

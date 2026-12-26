@@ -1,0 +1,562 @@
+{
+ "076": [
+  {
+   "q": "Epidemik jarayonning bo'g'inlari qaysilar?",
+   "c": "manba, yuqish mexanizmi va moyil aholi",
+   "w": [
+    "manba, vektor va immun aholi",
+    "yuqish mexanizmi, kuzatuv va nazorat",
+    "moyil aholi, landshaft va iqlim"
+   ],
+   "x": "«Uning uch bo'g'ini: manba, yuqish mexanizmi va moyil aholi.»"
+  },
+  {
+   "q": "Ma'lum hududda doimiy mavjud va kutiladigan kasallanish darajasi nima deyiladi?",
+   "c": "Endemiya",
+   "w": [
+    "Epidemiya",
+    "Sporadik kasallanish",
+    "Import holatlari"
+   ],
+   "x": "«Endemiya - ma'lum hududda doimiy mavjud va kutiladigan kasallanish darajasi»"
+  },
+  {
+   "q": "Epidemiyaning bir necha mamlakat va qit'alarga tarqalishi nima deyiladi?",
+   "c": "Pandemiya",
+   "w": [
+    "Mavsumiy kasallanish",
+    "Davriy kasallanish",
+    "Uzoq muddatli tendensiya"
+   ],
+   "x": "«Pandemiya - epidemiya bir necha mamlakat va qit'alarga tarqalishi, katta aholini qamrab olishi.»"
+  },
+  {
+   "q": "Cheklangan hududda qisqa muddatda kasallanishning keskin oshishi nima deyiladi?",
+   "c": "Epidemik chiqish",
+   "w": [
+    "Sporadik holat",
+    "Epidemik jarayon",
+    "Hududiy tarqalish"
+   ],
+   "x": "«Chiqish (vspishka) - cheklangan hududda yoki jamoada qisqa muddatda kasallanishning keskin oshishi, ko'pincha umumiy manba bilan bog'liq.»"
+  },
+  {
+   "q": "Umumiy manba va bir xil ta'sir bilan bog'liq chiqish turi qaysi?",
+   "c": "Bir martalik chiqish",
+   "w": [
+    "Cho'zilgan chiqish",
+    "Aralash chiqish",
+    "Mavsumiy chiqish"
+   ],
+   "x": "«Chiqish bir martalik (umumiy manba, bir xil ta'sir, masalan, ovqat zaharlanishi), cho'zilgan (omil bir necha kun-hafta davom etadi) yoki aralash bo'lishi mumkin.»"
+  },
+  {
+   "q": "Hayvonlar orasida infeksiyaning keng tarqalishi nima deyiladi?",
+   "c": "Epizootiya",
+   "w": [
+    "Panzootiya",
+    "Epidemik egri chiziq",
+    "Kasbiy infeksiya"
+   ],
+   "x": "«Epizootiya - hayvonlar orasida infeksiyaning keng tarqalishi, panzootiya - juda katta hududda.»"
+  },
+  {
+   "q": "Qizamiq uchun jamoaviy immunitet qancha foiz bo'lishi kerak?",
+   "c": "95 foiz",
+   "w": [
+    "80-85 foiz",
+    "12-18 foiz",
+    "2-3 foiz"
+   ],
+   "x": "«Qizamiq uchun 95 foiz, polio uchun 80-85 foiz kerak.»"
+  },
+  {
+   "q": "R0 qiymati nimani bildiradi?",
+   "c": "moyil aholida o'rtacha kishilar soni",
+   "w": [
+    "epidemik jarayon davomiyligi",
+    "kasallanish darajasi 100000 aholiga",
+    "jamoaviy immunitet qamrovi"
+   ],
+   "x": "«R0 - bitta kasal odam moyil aholida o'rtacha necha kishiga yuqtirishi.»"
+  },
+  {
+   "q": "Moyil aholiga qaratilgan epidemiyaga qarshi choralar qaysilar?",
+   "c": "emlash, kimyoprofilaktika",
+   "w": [
+    "izolyatsiya, davo",
+    "dezinfeksiya, sanitariya",
+    "kuzatuv, laboratoriya"
+   ],
+   "x": "«moyil aholiga (emlash, kimyoprofilaktika) choralar»"
+  },
+  {
+   "q": "Ichak infeksiyalari qaysi sharoitda ko'proq uchraydi?",
+   "c": "yozda issiqda",
+   "w": [
+    "qishda yopiq jamoalarda",
+    "vektor faol paytda",
+    "emlashgacha 2-3 yilda"
+   ],
+   "x": "«gripp - qishda yopiq jamoalarda, ichak infeksiyalari - yozda issiqda, transmissiv infeksiyalar - vektor faol paytda.»"
+  },
+  {
+   "q": "Veterinarlar qaysi infeksiyalar xavfi ostida?",
+   "c": "quturish, brutsellyoz",
+   "w": [
+    "kana ensefaliti",
+    "gepatit B, C, OIV",
+    "kuydirgi, Q-isitma"
+   ],
+   "x": "«veterinarlar (quturish, brutsellyoz), chorvadorlar (kuydirgi, Q-isitma), tibbiyot xodimlari (gepatit B, C, OIV, sil), o'rmon xodimlari (kana ensefaliti)»"
+  }
+ ],
+ "077": [
+  {
+   "q": "Klinik belgilar bor-yo'qligiga qarab infeksiya qanday shakllarga bo'linadi?",
+   "c": "manifest va inapparant",
+   "w": [
+    "mahalliy va tarqalgan",
+    "birlamchi va ikkilamchi",
+    "ekzogen va endogen"
+   ],
+   "x": "«klinik belgilar bor-yo'qligi (manifest va inapparant)»"
+  },
+  {
+   "q": "Belgisiz infeksiyada organizmda qanday o'zgarish bo'ladi?",
+   "c": "qo'zg'atuvchi ko'payadi, antitelolar paydo bo'ladi",
+   "w": [
+    "qo'zg'atuvchi yo'qoladi, belgilar paydo bo'ladi",
+    "qo'zg'atuvchi kirish joyida cheklanadi",
+    "qo'zg'atuvchi ajraladi, antitelolar yo'qoladi"
+   ],
+   "x": "«Belgisiz infeksiyada klinik belgilar yo'q, lekin qo'zg'atuvchi ko'payadi va immun javob (antitelolar) paydo bo'ladi.»"
+  },
+  {
+   "q": "Tashuvchilik qaysi turlarga bo'linadi?",
+   "c": "rekonvalessent, sog'lom, tranzitor, surunkali",
+   "w": [
+    "tipik, atipik, abortiv, fulminant",
+    "ekzogen, endogen, gospital, jamoatda",
+    "birlamchi, ikkilamchi, aralash, latent"
+   ],
+   "x": "«Tashuvchilik rekonvalessent (tuzalgandan keyin), sog'lom, tranzitor va surunkali turlarga bo'linadi.»"
+  },
+  {
+   "q": "Mahalliy infeksiyaga qaysi kasalliklar misol bo'ladi?",
+   "c": "furunkul, angina, sistit, konyunktivit",
+   "w": [
+    "sepsis, tarqalgan suvchechak, tifo",
+    "gripp, qizamiq, vabo, dizenteriya",
+    "sil, brutsellyoz, lepra, toksoplazmoz"
+   ],
+   "x": "«Mahalliy infeksiyada qo'zg'atuvchi kirish joyida yoki ma'lum a'zoda cheklanadi: furunkul, angina, sistit, konyunktivit.»"
+  },
+  {
+   "q": "Prionlar qanday tuzilishga ega?",
+   "c": "nuklein kislotasiz infeksion oqsil",
+   "w": [
+    "oqsilsiz nuklein kislota",
+    "nuklein kislotali bakteriya",
+    "oqsil va nuklein kislota"
+   ],
+   "x": "«Prionlar - infeksion oqsillar (PrPSc), nuklein kislotasiz»"
+  },
+  {
+   "q": "Sekin infeksiyalar qanday oqibatga olib keladi?",
+   "c": "muqarrar o'limga",
+   "w": [
+    "tuzalishga",
+    "surunkali tashuvchilikka",
+    "qaytalanishga"
+   ],
+   "x": "«Sekin (uzoq inkubatsiyali) infeksiyalar yillar davomida rivojlanadi va muqarrar o'limga olib keladi»"
+  },
+  {
+   "q": "Latent infeksiya qaysi holatlarda faollashadi?",
+   "c": "immunitet pasayishi, stress",
+   "w": [
+    "emlash, gigiyena, sanatsiya",
+    "davo, nazorat, profilaktika",
+    "yuqori viremiya, izolyatsiya"
+   ],
+   "x": "«Faollashish immunitet pasayishi, stress, kasallik yoki dori ta'sirida bo'ladi.»"
+  },
+  {
+   "q": "Tuzalgandan keyin o'sha qo'zg'atuvchi bilan qayta zararlanish nima deyiladi?",
+   "c": "Reinfeksiya",
+   "w": [
+    "Superinfeksiya",
+    "Koinfeksiya",
+    "Residiv"
+   ],
+   "x": "«Reinfeksiya - tuzalgandan keyin o'sha qo'zg'atuvchi bilan qayta zararlanish.»"
+  },
+  {
+   "q": "Superinfeksiyaga qaysi holat misol bo'ladi?",
+   "c": "HBV tashuvchisiga HDV yuqishi",
+   "w": [
+    "gripp fonida bakterial pnevmoniya",
+    "OIV fonida opportunistik infeksiyalar",
+    "tuzalgandan keyin qaytalama tifo"
+   ],
+   "x": "«Misol: HBV tashuvchisiga HDV yuqishi, bezgak.»"
+  },
+  {
+   "q": "Bir vaqtda bir necha qo'zg'atuvchi sabab bo'ladigan infeksiya qanday ataladi?",
+   "c": "Aralash infeksiya",
+   "w": [
+    "Ikkilamchi infeksiya",
+    "Latent infeksiya",
+    "Endogen infeksiya"
+   ],
+   "x": "«Aralash infeksiya - bir vaqtda bir necha qo'zg'atuvchi sabab bo'ladi»"
+  },
+  {
+   "q": "Endogen infeksiya qaysi manbadan paydo bo'ladi?",
+   "c": "organizmning o'z mikroflorasidan",
+   "w": [
+    "ekzogen qo'zg'atuvchi manbaidan",
+    "gospital qo'zg'atuvchilardan",
+    "jamoada orttirilgan infeksiyadan"
+   ],
+   "x": "«endogen (autoinfeksiya) organizmning o'z mikroflorasidan (shartli patogenlar) immun pasayganda paydo bo'ladi»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Tug'ma immunitetni qaysi omillar ta'minlaydi?",
+   "c": "teri, shilliq qavat, lizotsim, komplement",
+   "w": [
+    "antitelolar, T-limfotsitlar, CD4 hujayralar",
+    "immunoglobulin, zardob, antitelolar",
+    "vaksina, zardob, immunoglobulin"
+   ],
+   "x": "«Uni teri, shilliq qavat, lizotsim, komplement, interferon, fagotsitlar va tabiiy killerlar ta'minlaydi.»"
+  },
+  {
+   "q": "Orttirilgan immunitet nima natijasida shakllanadi?",
+   "c": "infeksiya yoki emlash natijasida",
+   "w": [
+    "irsiy berilish natijasida",
+    "ona suti orqali o'tishi natijasida",
+    "immunoglobulin yuborish natijasida"
+   ],
+   "x": "«Orttirilgan immunitet hayot davomida infeksiya yoki emlash natijasida shakllanadi.»"
+  },
+  {
+   "q": "Faol immunitet odatda qancha vaqtda rivojlanadi?",
+   "c": "bir-ikki haftada",
+   "w": [
+    "darhol ta'sir qiladi",
+    "ko'p yillar davomida",
+    "qisqa muddat davomida"
+   ],
+   "x": "«U sekin, odatda bir-ikki haftada rivojlanadi, lekin uzoq, ko'p yillar yoki umrbod saqlanadi.»"
+  },
+  {
+   "q": "Passiv immunitet qancha muddat davom etadi?",
+   "c": "bir necha hafta",
+   "w": [
+    "bir necha oy",
+    "ko'p yillar",
+    "umrbod"
+   ],
+   "x": "«U darhol ta'sir qiladi, lekin qisqa muddat, bir necha hafta davom etadi va xotira hosil qilmaydi.»"
+  },
+  {
+   "q": "Tabiiy passiv immunitet chaqaloqqa qaysi yo'l bilan o'tadi?",
+   "c": "onadan yo'ldosh orqali",
+   "w": [
+    "immunoglobulin yuborish orqali",
+    "kasallikdan keyin faol",
+    "emlashdan so'ng"
+   ],
+   "x": "«Tabiiy passiv immunitet onadan yo'ldosh orqali yoki ona suti bilan o'tadi»"
+  },
+  {
+   "q": "Gumoral immunitet qaysi omillar orqali amalga oshadi?",
+   "c": "antitelolar orqali",
+   "w": [
+    "T-limfotsitlar orqali",
+    "tabiiy killerlar orqali",
+    "makrofag va killerlar orqali"
+   ],
+   "x": "«Gumoral immunitet antitelolar orqali amalga oshadi»"
+  },
+  {
+   "q": "Steril immunitetda qo'zg'atuvchiga nima bo'ladi?",
+   "c": "organizmdan butunlay yo'qoladi",
+   "w": [
+    "organizmda persistensiya qiladi",
+    "organizmda saqlanib turganda",
+    "latentlik bilan bog'liq"
+   ],
+   "x": "«Steril immunitetda qo'zg'atuvchi organizmdan butunlay yo'qoladi»"
+  },
+  {
+   "q": "Steril immunitet qaysi infeksiyalardan keyin hosil bo'ladi?",
+   "c": "qizamiq, suvchechak, poliomielit",
+   "w": [
+    "gerpes, gepatit B, OIV",
+    "gerpes, OIV, suvchechak",
+    "gepatit B, poliomielit, OIV"
+   ],
+   "x": "«masalan qizamiq, suvchechak, poliomielitdan keyin.»"
+  },
+  {
+   "q": "Mahalliy immunitetda qaysi omil asosiy rol o'ynaydi?",
+   "c": "sekretor IgA",
+   "w": [
+    "umumiy IgG",
+    "tabiiy killerlar",
+    "komplement tizimi"
+   ],
+   "x": "«bunda sekretor IgA asosiy rol o'ynaydi»"
+  },
+  {
+   "q": "Guruh immuniteti kimlarni himoya qiladi?",
+   "c": "emlanmagan shaxslarni",
+   "w": [
+    "faqat emlangan shaxslarni",
+    "kasallangan shaxslarni",
+    "tug'ma immunitetli shaxslarni"
+   ],
+   "x": "«Guruh immuniteti aholining katta qismi immunitetga ega bo'lganda, emlanmagan shaxslarning ham himoyalanishidir.»"
+  },
+  {
+   "q": "Antitelo titri qaysi usullar yordamida aniqlanadi?",
+   "c": "immunoferment tahlili",
+   "w": [
+    "CD4 hujayralarini sanash",
+    "funksional sinov",
+    "davolash nazorati"
+   ],
+   "x": "«Immunoferment tahlili, neytrallash reaksiyasi va boshqa serologik usullar yordamida antitelo titri aniqlanadi.»"
+  }
+ ],
+ "079": [
+  {
+   "q": "Immunitet kelib chiqishiga ko'ra qanday turlarga bo'linadi?",
+   "c": "tug'ma va orttirilgan",
+   "w": [
+    "faol va passiv",
+    "tabiiy va sun'iy",
+    "gumoral va hujayraviy"
+   ],
+   "x": "«Immunitet kelib chiqishiga ko'ra tug'ma va orttirilgan, shakllanish usuliga ko'ra faol va passiv turlarga bo'linadi.»"
+  },
+  {
+   "q": "Immunitet so'zi lotincha qanday ma'noni bildiradi?",
+   "c": "ozod bo'lish",
+   "w": [
+    "himoyalanish qobiliyati",
+    "xotira hosil qilish",
+    "begona antigen"
+   ],
+   "x": "«Immunitet (lotincha immunitas - ozod bo'lish)»"
+  },
+  {
+   "q": "Tug'ma immunitet qanday xususiyatga ega?",
+   "c": "irsiy, tug'ilgandan beri mavjud",
+   "w": [
+    "hayot davomida shakllanadi",
+    "immun xotira bilan birga",
+    "tayyor antitelo kiritiladi"
+   ],
+   "x": "«Tug'ma (turga xos, konstitutsion) immunitet irsiy, tug'ilgandan beri mavjud, har bir tur uchun o'ziga xos.»"
+  },
+  {
+   "q": "Faol immunitet qancha vaqtda paydo bo'ladi?",
+   "c": "1-2 haftada",
+   "w": [
+    "soatlar ichida",
+    "2-4 hafta ichida",
+    "3-6 oy ichida"
+   ],
+   "x": "«U 1-2 haftada paydo bo'ladi, uzoq (yillar, umr bo'yi) saqlanadi, immun xotira bilan.»"
+  },
+  {
+   "q": "Passiv immunitet qancha muddat davom etadi?",
+   "c": "2-4 hafta davomida",
+   "w": [
+    "1-2 hafta davomida",
+    "3-6 oy davomida",
+    "10 yil davomida"
+   ],
+   "x": "«lekin qisqa (2-4 hafta, antitelo parchalanguncha) davom etadi»"
+  },
+  {
+   "q": "Tabiiy passiv immunitetda homila platsenta orqali qaysi antitelolarni oladi?",
+   "c": "ona IgG antitelolarini",
+   "w": [
+    "ona IgA antitelolarini",
+    "kolostrum antitelolarini",
+    "ona T-hujayralarini"
+   ],
+   "x": "«homila ona IgG antitelolarini platsenta orqali olishi»"
+  },
+  {
+   "q": "Sun'iy faol immunitet qanday yo'l bilan shakllanadi?",
+   "c": "emlash (vaksinatsiya) orqali",
+   "w": [
+    "immunoglobulin yuborish orqali",
+    "infeksion kasallikdan keyin",
+    "ona suti orqali"
+   ],
+   "x": "«Sun'iy faol immunitet emlash (vaksinatsiya) orqali shakllanadi»"
+  },
+  {
+   "q": "Kontaktdan keyin immunoglobulin va vaksina nima uchun birga beriladi?",
+   "c": "ham tezkor, ham uzoq himoya",
+   "w": [
+    "tezkor, lekin qisqa himoya",
+    "mahalliy shilliq qavat himoyasi",
+    "qisqa muddatli himoya"
+   ],
+   "x": "«Bu usul ham tezkor, ham uzoq muddatli himoya beradi.»"
+  },
+  {
+   "q": "Nosteril immunitet qachon mavjud bo'ladi?",
+   "c": "organizmda bo'lgan paytdagina",
+   "w": [
+    "mikrob yo'qolgandan keyin",
+    "emlashdan keyin umrbod",
+    "kasallikdan keyin yillar davomida"
+   ],
+   "x": "«Nosteril (infeksion) immunitet qo'zg'atuvchi organizmda bo'lgan paytdagina mavjud»"
+  },
+  {
+   "q": "Difteriya va qoqsholga qarshi immunitet davomiyligi qancha?",
+   "c": "10 yil (revaksinatsiya)",
+   "w": [
+    "umrbod saqlanadi",
+    "1 yil (antigen o'zgaradi)",
+    "qisqa (kokk infeksiyalari)"
+   ],
+   "x": "«difteriya, qoqshol - 10 yil (revaksinatsiya)»"
+  },
+  {
+   "q": "Hujayra ichidagi mikroblarga qarshi qaysi immunitet asosiy?",
+   "c": "hujayraviy immunitet",
+   "w": [
+    "gumoral immunitet",
+    "passiv immunitet",
+    "tug'ma immunitet"
+   ],
+   "x": "«Hujayra ichi mikroblar (sil, virus) ga qarshi hujayraviy immunitet asosiy, hujayradan tashqari mikroblarga qarshi gumoral.»"
+  }
+ ],
+ "080": [
+  {
+   "q": "Tabiiy immunitet qaysi yo'llar bilan hosil bo'ladi?",
+   "c": "infeksiya yoki onadan antitelo",
+   "w": [
+    "vaksina yoki zardob kiritish",
+    "immunoglobulin yoki zardob yuborish",
+    "emlash yoki seroterapiya"
+   ],
+   "x": "«Tabiiy immunitet tabiiy sharoitlarda, ya'ni infeksiya o'tkazish yoki onadan antitelo olish orqali hosil bo'ladi.»"
+  },
+  {
+   "q": "Sun'iy immunitet qanday hosil bo'ladi?",
+   "c": "vaksina yoki zardob kiritish orqali",
+   "w": [
+    "infeksiya o'tkazish orqali",
+    "onadan antitelo olish orqali",
+    "kasallikdan keyin tabiiy sharoitda"
+   ],
+   "x": "«Sun'iy immunitet tibbiy aralashuv - vaksina yoki zardob kiritish orqali hosil bo'ladi.»"
+  },
+  {
+   "q": "Hujayra ichida yashovchi bakteriyalarga qarshi qaysi hujayralar asosiy?",
+   "c": "T-limfotsitlar va makrofaglar",
+   "w": [
+    "B-limfotsitlar va eozinofillar",
+    "NK hujayralar va antitelolar",
+    "eozinofillar va IgE"
+   ],
+   "x": "«Hujayra ichida yashovchi bakteriyalarga (sil, brutsella, listeriya) qarshi T-limfotsitlar va makrofaglar asosiy.»"
+  },
+  {
+   "q": "Bakteriyalarga qarshi gumoral himoyada qaysi immunoglobulin asosiy?",
+   "c": "IgG asosiy",
+   "w": [
+    "IgM asosiy",
+    "sekretor IgA asosiy",
+    "IgE asosiy"
+   ],
+   "x": "«IgG asosiy, IgM erta, sekretor IgA shilliq qavatda.»"
+  },
+  {
+   "q": "Interferonlar qo'shni hujayralarda qanday holat hosil qiladi?",
+   "c": "antiviral holat",
+   "w": [
+    "antitoksik holat",
+    "antibakterial holat",
+    "antiparazitar holat"
+   ],
+   "x": "«qo'shni hujayralarda antiviral holat hosil qiladi»"
+  },
+  {
+   "q": "Neytrallovchi antitelolar virusni qanday to'xtatadi?",
+   "c": "hujayraga kirishini to'sadi",
+   "w": [
+    "zararlangan hujayralarni yo'qotadi",
+    "interferon ishlab chiqaradi",
+    "komplementni faollashtiradi"
+   ],
+   "x": "«virus yuzasidagi retseptor bilan bog'lanuvchi qismga yopishib, uning hujayraga kirishini to'sadi»"
+  },
+  {
+   "q": "Antitoksik antitelolar nima qiladi?",
+   "c": "toksinni neytrallaydi",
+   "w": [
+    "bakteriyani o'ldiradi",
+    "granuloma hosil qiladi",
+    "fagotsitozni kuchaytiradi"
+   ],
+   "x": "«Ular toksinni neytrallaydi, lekin bakteriyani o'ldirmaydi.»"
+  },
+  {
+   "q": "Difteriya va qoqshol vaksinalari qaysi turga kiradi?",
+   "c": "anatoksin vaksinasi",
+   "w": [
+    "tirik vaksina",
+    "rekombinant subbirlik",
+    "inaktivlangan vaksina"
+   ],
+   "x": "«difteriya, qoqshol - anatoksin; gepatit B, HPV - rekombinant subbirlik; COVID-19 - mRNK.»"
+  },
+  {
+   "q": "Qoqsholda kasallikdan keyin immunitet nima uchun hosil bo'lmaydi?",
+   "c": "toksin miqdori kam",
+   "w": [
+    "bakteriya tashuvchilik qiladi",
+    "antitoksin bakteriyani o'ldiradi",
+    "zardob allergiya beradi"
+   ],
+   "x": "«Qoqsholda kasallikdan keyin immunitet hosil bo'lmaydi (toksin miqdori kam)»"
+  },
+  {
+   "q": "Bezredka usulida dastlab nima kiritiladi?",
+   "c": "teri ichiga sinama",
+   "w": [
+    "0,1 ml doza",
+    "qolgan doza",
+    "epinefrin va kortikosteroid"
+   ],
+   "x": "«Bezredka usuli: dastlab teri ichiga sinama, so'ng 0,1 ml, 0,2 ml va qolgan doza 30-40 daqiqa oraliqda kiritiladi.»"
+  },
+  {
+   "q": "Chaqaloqda faol immunitet shakllanishi qachondan boshlanadi?",
+   "c": "6 oydan keyin",
+   "w": [
+    "emlashdan keyin",
+    "maktab yoshida",
+    "keksalikda"
+   ],
+   "x": "«Chaqaloqda passiv ona immuniteti, 6 oydan keyin faol shakllanish boshlanadi.»"
+  }
+ ]
+}

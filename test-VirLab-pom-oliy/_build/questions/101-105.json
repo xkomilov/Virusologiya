@@ -1,0 +1,532 @@
+{
+ "101": [
+  {
+   "q": "Mantu sinamasida papula diametri qancha bo'lsa, natija musbat deb baholanadi?",
+   "c": "5 mm va undan ko'p",
+   "w": [
+    "2-4 mm (shubhali)",
+    "17 mm va undan ko'p",
+    "papula yo'q"
+   ],
+   "x": "«5 mm va undan ko'p (musbat), 17 mm va undan ko'p (giperergik) deb baholanadi»"
+  },
+  {
+   "q": "Allergik sinamadan keyin bemor qancha vaqt kuzatiladi?",
+   "c": "30 daqiqa",
+   "w": [
+    "24-48 soatdan keyin",
+    "48-72 soatdan keyin",
+    "1-3 hafta"
+   ],
+   "x": "«Bemor 30 daqiqa kuzatiladi.»"
+  },
+  {
+   "q": "Brusellin yuborilgandan keyin infiltrat o'lchanadigan sinama qanday nomlanadi?",
+   "c": "Byurne sinamasi",
+   "w": [
+    "Mantu sinamasi",
+    "Burilish sinamasi",
+    "Patch sinamasi"
+   ],
+   "x": "«Brusellin (Byurne sinamasi) teri ichiga yuboriladi, 24-48 soatdan keyin infiltrat o'lchanadi.»"
+  },
+  {
+   "q": "Exinokokk allergenidan foydalanadigan teri sinamasi qanday nomlanadi?",
+   "c": "Kazoni sinamasi",
+   "w": [
+    "toksoplazmin sinamasi",
+    "kandidin sinamasi",
+    "trixofitin sinamasi"
+   ],
+   "x": "«Parazit (exinokokk - Kazoni sinamasi, askarida, toksoplazma - toksoplazmin) allergenlari teri sinamasida va serologiyada ishlatiladi.»"
+  },
+  {
+   "q": "Mikozlar tashxisida qaysi allergenlar ishlatiladi?",
+   "c": "kandidin va trixofitin",
+   "w": [
+    "tuberkulin va brusellin",
+    "tulyarin va antraksin",
+    "mallein va pestin"
+   ],
+   "x": "«Zamburug' allergenlari (kandidin, trixofitin) mikozlar tashxisida ishlatiladi.»"
+  },
+  {
+   "q": "Anergiya deb nimaga aytiladi?",
+   "c": "sinamalarning manfiy bo'lishi",
+   "w": [
+    "sinamalarning musbat bo'lishi",
+    "giperergik sinama natijasi",
+    "emlashdan keyingi reaksiya"
+   ],
+   "x": "«Anergiya - immun tanqislikda (OIV, og'ir sil, kimyoterapiya) allergik sinamalarning manfiy bo'lishi.»"
+  },
+  {
+   "q": "Revmatizmning asosini qanday jarayon tashkil qiladi?",
+   "c": "yurak to'qimasi kross-reaksiyasi",
+   "w": [
+    "immun komplekslar cho'kishi",
+    "gematuriya va gipertoniya",
+    "penitsillin profilaktikasi"
+   ],
+   "x": "«Streptokokk antigeni va yurak to'qimasi kross-reaksiyasi revmatizmning asosi.»"
+  },
+  {
+   "q": "Streptokokkdan keyingi o'tkir glomerulonefrit qaysi mexanizmdan kelib chiqadi?",
+   "c": "immun komplekslardan",
+   "w": [
+    "streptokokk M-oqsilidan",
+    "kross-reaksiyadan",
+    "glomerulalar shishidan"
+   ],
+   "x": "«Streptokokk infeksiyasidan keyingi o'tkir glomerulonefrit immun komplekslar (III tur) buyrak glomerulalarida cho'kishidan kelib chiqadi.»"
+  },
+  {
+   "q": "Infeksion allergenlar asosan qaysi tur reaksiyani chaqiradi?",
+   "c": "IV tur (kechikkan)",
+   "w": [
+    "I tur (anafilaksiya)",
+    "III tur (immun kompleks)",
+    "II tur (kross-reaksiya)"
+   ],
+   "x": "«Ular asosan IV tur (kechikkan) va ayrim hollarda I tur reaksiyaga olib keladi.»"
+  },
+  {
+   "q": "Infeksion allergenlar tarkibiga qaysi moddalar kiradi?",
+   "c": "oqsillar va polisaxaridlar",
+   "w": [
+    "changlar va polen",
+    "dorilar va kimyoviy moddalar",
+    "hasharot va epidermal moddalar"
+   ],
+   "x": "«Infeksion allergenlar - mikroorganizm tarkibidagi oqsillar, polisaxaridlar, toksinlar, ularning metabolitlari.»"
+  }
+ ],
+ "102": [
+  {
+   "q": "Kechikkan (IV tur) allergik reaksiyalar qancha vaqtda paydo bo'ladi?",
+   "c": "24-72 soatda",
+   "w": [
+    "4-8 soat",
+    "5-30 daqiqada",
+    "daqiqalar ichida"
+   ],
+   "x": "«Darhol turi daqiqalar ichida, asta-sekin turi 24-72 soatda paydo bo'ladi.»"
+  },
+  {
+   "q": "Jell va Kumbs tasnifida III tur reaksiya qanday nomlanadi?",
+   "c": "immun kompleks",
+   "w": [
+    "sitotoksik",
+    "anafilaktik",
+    "kechikkan"
+   ],
+   "x": "«I - anafilaktik (reaginli), II - sitotoksik, III - immun kompleks, IV - kechikkan (hujayraviy).»"
+  },
+  {
+   "q": "I tur reaksiyada IgE antitelolar qaysi hujayralar yuzasidagi retseptorlarga bog'langan?",
+   "c": "mast hujayra va bazofil",
+   "w": [
+    "makrofag va T-limfotsit",
+    "eozinofil va neytrofil",
+    "trombotsit va fagotsit"
+   ],
+   "x": "«IgE antitelolar mast hujayra va bazofil yuzasida Fc-retseptorlarga bog'langan.»"
+  },
+  {
+   "q": "Kechikkan reaksiya nima yordamida boshqa organizmga o'tkaziladi?",
+   "c": "limfotsitlar",
+   "w": [
+    "qon zardobi",
+    "IgE antitelolar",
+    "komplement"
+   ],
+   "x": "«Ular qon zardobi bilan o'tkazilmaydi, faqat limfotsitlar bilan o'tadi.»"
+  },
+  {
+   "q": "Artyus hodisasi qaysi tur reaksiyaning namunasi hisoblanadi?",
+   "c": "III tur (immun kompleks)",
+   "w": [
+    "I tur (anafilaktik)",
+    "II tur (sitotoksik)",
+    "IV tur (kechikkan)"
+   ],
+   "x": "«U III tur reaksiya (immun komplekslar) namunasi, lokal shakli.»"
+  },
+  {
+   "q": "Qaysi holat II tur (sitotoksik) reaksiyaga misol bo'ladi?",
+   "c": "rezus-konflikt",
+   "w": [
+    "zardob kasalligi",
+    "kontakt dermatit",
+    "Artyus hodisasi"
+   ],
+   "x": "«Misollar: mos kelmaydigan qon quyish, rezus-konflikt, dori gemolitik anemiyasi, trombotsitopeniya, Gudpascher sindromi.»"
+  },
+  {
+   "q": "IV tur mexanizmida CD4 Th1 hujayralar qaysi sitokinlarni ajratadi?",
+   "c": "IFN-gamma va TNF",
+   "w": [
+    "gistamin va leykotrien",
+    "IgE va IgG",
+    "serotonin va kininlar"
+   ],
+   "x": "«CD4 Th1 hujayralar IFN-gamma va TNF ajratib makrofaglarni faollashtiradi»"
+  },
+  {
+   "q": "Antigistaminlar qaysi mediator ta'sirini to'sadi?",
+   "c": "gistamin",
+   "w": [
+    "leykotrienlar",
+    "prostaglandinlar",
+    "serotonin"
+   ],
+   "x": "«Antigistaminlar gistamin ta'sirini to'sadi.»"
+  },
+  {
+   "q": "Darhol reaksiyalarda og'ir holatda qaysi dori qo'llanadi?",
+   "c": "adrenalin",
+   "w": [
+    "immunosupressantlar",
+    "namlovchi vositalar",
+    "penitsillin"
+   ],
+   "x": "«Darhol reaksiyalarda antigistaminlar, bronxodilatatorlar, glyukokortikoidlar, og'ir holatda adrenalin qo'llanadi.»"
+  },
+  {
+   "q": "Patch teri sinamasi qaysi tur reaksiyani aniqlashda ishlatiladi?",
+   "c": "IV tur",
+   "w": [
+    "I tur",
+    "II tur",
+    "III tur"
+   ],
+   "x": "«teri sinamalari (prik, intradermal - I tur; patch - IV tur)»"
+  },
+  {
+   "q": "Dori allergiyasida eng ko'p sababchi bo'luvchi dori qaysi?",
+   "c": "penitsillin",
+   "w": [
+    "adrenalin",
+    "glyukokortikoid",
+    "antigistamin"
+   ],
+   "x": "«Penitsillin eng ko'p sababchi.»"
+  }
+ ],
+ "103": [
+  {
+   "q": "Anafilaksiyada kattalarga adrenalin qanday yo'l bilan yuboriladi?",
+   "c": "mushak ichiga",
+   "w": [
+    "vena ichiga",
+    "teri ichiga",
+    "qorin ichiga"
+   ],
+   "x": "«0,1 foizli 0,3-0,5 ml mushak ichiga (son oldingi-tashqi yuzasiga) kattalarga»"
+  },
+  {
+   "q": "Yunoncha phylaxis so'zi nimani anglatadi?",
+   "c": "himoya",
+   "w": [
+    "qarshi",
+    "tizimli reaksiya",
+    "o'tkir shok"
+   ],
+   "x": "«Anafilaksiya (yunoncha ana - qarshi, phylaxis - himoya) - IgE vositasida mast hujayra va bazofillardan mediatorlar ajralishi bilan kechadigan o'tkir tizimli reaksiya.»"
+  },
+  {
+   "q": "Adrenalin qancha vaqtdan keyin takrorlanadi?",
+   "c": "5-15 daqiqa",
+   "w": [
+    "30-60 daqiqa",
+    "30 daqiqa",
+    "1-72 soat"
+   ],
+   "x": "«5-15 daqiqada takrorlanadi.»"
+  },
+  {
+   "q": "Anafilaksiyadan keyin bemor kamida qancha vaqt kuzatuv ostida qoladi?",
+   "c": "4-24 soat",
+   "w": [
+    "3-5 yil",
+    "30-60 daqiqada",
+    "sekundlar-daqiqalar"
+   ],
+   "x": "«Anafilaksiyadan keyin bemor kamida 4-24 soat kuzatuv ostida qoladi»"
+  },
+  {
+   "q": "Zaharga immunoterapiya keyingi anafilaksiya xavfini qancha kamaytiradi?",
+   "c": "90 foizdan ortiq",
+   "w": [
+    "30 foizdan ortiq",
+    "50 foizdan ortiq",
+    "10 foizdan ortiq"
+   ],
+   "x": "«Zaharga immunoterapiya (3-5 yil) keyingi anafilaksiya xavfini 90 foizdan ortiq kamaytiradi.»"
+  },
+  {
+   "q": "Anafilaktoid reaksiyada oldindan nima talab qilinmaydi?",
+   "c": "sensibilizatsiya",
+   "w": [
+    "shoshilinch yordam",
+    "kislorod",
+    "reanimatsiya"
+   ],
+   "x": "«Oldindan sensibilizatsiya talab qilinmaydi.»"
+  },
+  {
+   "q": "Shokning asfiksik variantida qaysi belgilar ustun bo'ladi?",
+   "c": "bronxospazm, halqum shishi",
+   "w": [
+    "tutqanoq, hushdan ketish",
+    "qorin og'rig'i, qusish",
+    "qon bosimi pasayishi"
+   ],
+   "x": "«Shokning gemodinamik (qon bosimi pasayishi, hushdan ketish), asfiksik (bronxospazm, halqum shishi), miya (tutqanoq, hushdan ketish) va abdominal (qorin og'rig'i, qusish) variantlari bor.»"
+  },
+  {
+   "q": "Adrenalin tomirlarga qanday ta'sir qiladi?",
+   "c": "toraytiradi",
+   "w": [
+    "kengaytiradi",
+    "o'tkazuvchanligini kamaytiradi",
+    "qon bosimini pasaytiradi"
+   ],
+   "x": "«Adrenalin tomirlarni toraytiradi, bronxlarni kengaytiradi.»"
+  },
+  {
+   "q": "Hasharot chaqqanda chaqqan joydan nima olib tashlanadi?",
+   "c": "nayza",
+   "w": [
+    "jgut",
+    "shprislar",
+    "tonometr"
+   ],
+   "x": "«Chaqqan joydan nayza olib tashlanadi, adrenalin kiritiladi, shoshilinch yordam chaqiriladi.»"
+  },
+  {
+   "q": "Anafilaktik shok anafilaksiyaning qanday shakli hisoblanadi?",
+   "c": "qon aylanishi buzilishi bilan og'irlashgan",
+   "w": [
+    "bronxospazm va xirillash bilan og'irlashgan",
+    "halqum shishi bilan og'irlashgan",
+    "nafas yo'llari shishi bilan og'irlashgan"
+   ],
+   "x": "«Anafilaktik shok - qon aylanishi buzilishi bilan og'irlashgan shakli.»"
+  }
+ ],
+ "104": [
+  {
+   "q": "Koch hodisasida silga chalingan hayvonga tuberkulin kiritilganda joyida nima paydo bo'ladi?",
+   "c": "yallig'lanish",
+   "w": [
+    "kazeoz nekroz",
+    "gigant hujayralar",
+    "epiteloid hujayralar"
+   ],
+   "x": "«Koch 1890 yilda silga chalingan hayvonga tuberkulin kiritilganda joyida yallig'lanish paydo bo'lishini ko'rdi»"
+  },
+  {
+   "q": "Mantu sinamasida qaysi ko'rsatkich lineyka bilan o'lchanadi?",
+   "c": "papula ko'ndalang diametri",
+   "w": [
+    "qizarish ko'ndalang diametri",
+    "vezikula ko'ndalang diametri",
+    "infiltrat ko'ndalang diametri"
+   ],
+   "x": "«72 soatda papula ko'ndalang diametri lineyka bilan o'lchanadi (qizarish emas).»"
+  },
+  {
+   "q": "IGRA testlari qaysi sitokin ajralishini o'lchaydi?",
+   "c": "IFN-gamma",
+   "w": [
+    "TNF-alfa",
+    "gistamin",
+    "xemokinlar"
+   ],
+   "x": "«IFN-gamma ajralish testlari (QuantiFERON, T-SPOT) silga xos antigenlarga T-hujayralarning javobini in vitro o'lchaydi.»"
+  },
+  {
+   "q": "Granuloma qancha vaqtda rivojlanadi?",
+   "c": "3-4 haftada",
+   "w": [
+    "24-72 soatda",
+    "1-3 oyda",
+    "1-3 kunda"
+   ],
+   "x": "«Bu 3-4 haftada rivojlanadi va surunkali yallig'lanish bilan kechadi.»"
+  },
+  {
+   "q": "Kontakt dermatit qaysi moddaga nisbatan kechikkan reaksiya hisoblanadi?",
+   "c": "gapten",
+   "w": [
+    "gistamin",
+    "IFN-gamma",
+    "xemokinlar"
+   ],
+   "x": "«Kontakt dermatit - teri bilan tegib turgan gapten (nikel, xrom, kauchuk, dori, kosmetika, o'simlik smolasi) ga kechikkan reaksiya.»"
+  },
+  {
+   "q": "Transplantatni rad etishni qaysi preparatlar guruhi oldini oladi?",
+   "c": "immunosupressorlar",
+   "w": [
+    "antigistaminlar",
+    "namlovchi vositalar",
+    "mahalliy mazlar"
+   ],
+   "x": "«Immunosupressorlar (siklosporin, takrolimus, steroidlar) rad etishni oldini oladi.»"
+  },
+  {
+   "q": "Koch hodisasini sil tashxisi uchun qaysi olimlar ishlatgan?",
+   "c": "Pirke va Mantu",
+   "w": [
+    "Koch va Langergans",
+    "Mantu va Koch",
+    "Pirke va Langergans"
+   ],
+   "x": "«Keyin Pirke va Mantu bu hodisani sil tashxisi uchun ishlatdi.»"
+  },
+  {
+   "q": "Sensibilizatsiya bosqichida xotira T-hujayralar qancha vaqtda hosil bo'ladi?",
+   "c": "1-2 hafta",
+   "w": [
+    "24-72 soat",
+    "3-4 hafta",
+    "1-3 oyda"
+   ],
+   "x": "«antigenga xos xotira T-hujayralar hosil bo'ladi (1-2 hafta).»"
+  },
+  {
+   "q": "Kechikkan reaksiyada makrofaglarni faollashtiruvchi hujayralar qaysilar?",
+   "c": "Th1 hujayralar",
+   "w": [
+    "CD8 hujayralar",
+    "Langergans hujayralari",
+    "epiteloid hujayralar"
+   ],
+   "x": "«Th1 makrofaglarni faollashtiradi, CD8 zararlangan hujayrani yo'qotadi.»"
+  },
+  {
+   "q": "Silga gumon bemor namunalari bilan ishlash qaysi biologik xavfsizlik darajasida o'tkaziladi?",
+   "c": "BSL-3",
+   "w": [
+    "BSL-1",
+    "BSL-2",
+    "BSL-4"
+   ],
+   "x": "«Silga gumon bemor namunalari bilan ishlash BSL-3 darajasida o'tkaziladi.»"
+  }
+ ],
+ "105": [
+  {
+   "q": "Kasbiy dermatitlarning qancha foizini irritant dermatit tashkil qiladi?",
+   "c": "80 foizi",
+   "w": [
+    "10-20 foiz",
+    "2-4 foiz",
+    "1-3 foiz"
+   ],
+   "x": "«Eng ko'p uchraydi (kasbiy dermatitlarning 80 foizi).»"
+  },
+  {
+   "q": "Eng ko'p tarqalgan kontakt allergen qaysi?",
+   "c": "nikel",
+   "w": [
+    "xrom",
+    "kobalt",
+    "neomitsin"
+   ],
+   "x": "«Nikel - eng ko'p tarqalgan kontakt allergen (ayollarda 10-20 foiz).»"
+  },
+  {
+   "q": "Kontakt dermatitda sensibilizatsiya bosqichi qancha davom etadi?",
+   "c": "10-14 kun",
+   "w": [
+    "24-72 soat",
+    "2-4 hafta",
+    "48 soat"
+   ],
+   "x": "«Natijada gaptenga xos xotira T-hujayralar hosil bo'ladi (10-14 kun).»"
+  },
+  {
+   "q": "Allergen aniqlansa va kontakt to'xtatilsa, dermatit qancha vaqtda o'tadi?",
+   "c": "2-4 haftada",
+   "w": [
+    "24-72 soatda",
+    "1-2 kun",
+    "48 soatda"
+   ],
+   "x": "«Allergen aniqlansa va kontakt to'xtatilsa, dermatit 2-4 haftada o'tadi.»"
+  },
+  {
+   "q": "Kontakt allergenlar (gaptenlar) qanday molekulalar hisoblanadi?",
+   "c": "kichik molekulalar",
+   "w": [
+    "oqsil molekulalari",
+    "immunogen molekulalar",
+    "irritant molekulalar"
+   ],
+   "x": "«Kontakt allergenlar kichik molekulalar (<500 Da), teri oqsillari bilan birikib immunogen bo'ladi (gapten-oqsil).»"
+  },
+  {
+   "q": "Patch-test qaysi davrda o'tkazilmaydi?",
+   "c": "kasallikning o'tkir davrida",
+   "w": [
+    "kasallikning surunkali davrida",
+    "sensibilizatsiya bosqichida",
+    "natija baholanayotganda"
+   ],
+   "x": "«Test kasallikning o'tkir davrida va steroidlar qabul qilinayotganda o'tkazilmaydi.»"
+  },
+  {
+   "q": "Lateksga allergiyasi bor tibbiyot xodimlari uchun qaysi qo'lqoplar xavfsizroq?",
+   "c": "nitril yoki vinil",
+   "w": [
+    "lateks qo'lqoplari",
+    "kauchuk qo'lqoplari",
+    "paxta qo'lqoplari"
+   ],
+   "x": "«Nitril yoki vinil qo'lqoplar xavfsizroq.»"
+  },
+  {
+   "q": "Zaharli o'simliklarda kuchli kontakt allergen vazifasini qaysi modda bajaradi?",
+   "c": "urushiol smolasi",
+   "w": [
+    "kauchuk qo'shimchalari",
+    "parafenilendiamin",
+    "neomitsin"
+   ],
+   "x": "«Zaharli o'simliklar (zaharli eman, sumak, primula) urushiol smolasi kuchli kontakt allergen.»"
+  },
+  {
+   "q": "Fotoallergik dermatitda kontaktant nima ta'sirida faollashadi?",
+   "c": "quyosh nuri",
+   "w": [
+    "issiqlik ta'siri",
+    "kislota ta'siri",
+    "ishqor ta'siri"
+   ],
+   "x": "«Fotoallergik va fototoksik dermatit kontaktant teriga tushib, quyosh nuri (UV) ta'sirida faollashganda paydo bo'ladi»"
+  },
+  {
+   "q": "Allergik kontakt dermatit qaysi odamlarda paydo bo'ladi?",
+   "c": "sensibilizatsiyalangan odamda",
+   "w": [
+    "har bir odamda",
+    "sensibilizatsiyasiz odamda",
+    "tibbiyot xodimlarida"
+   ],
+   "x": "«Faqat sensibilizatsiyalangan odamda paydo bo'ladi, kontakt joyidan tashqariga tarqalishi mumkin.»"
+  },
+  {
+   "q": "Surunkali kontakt dermatitda qaysi belgi xos?",
+   "c": "terining qalinlashishi",
+   "w": [
+    "vezikula va bulla",
+    "qobiq hosil bo'lishi",
+    "yig'lash va shish"
+   ],
+   "x": "«Surunkali kontakt dermatitda terining qalinlashishi (lixenifikatsiya), quruqlik, yoriqlar, qatlamlanish va pigmentatsiya, doimiy qichishish.»"
+  }
+ ]
+}

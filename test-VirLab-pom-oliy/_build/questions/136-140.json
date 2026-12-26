@@ -1,0 +1,552 @@
+{
+  "136": [
+    {
+      "q": "Gram surtma uchun likvor qanday rejimda sentrifugalanadi?",
+      "c": "2000 g, 10 daqiqa",
+      "w": [
+        "2000 g, 30 daqiqa",
+        "2000 g, 60 daqiqa",
+        "10 g, 10 daqiqa"
+      ],
+      "x": "«Gram surtma uchun likvor sentrifugalanadi (2000 g, 10 daqiqa), cho'kma ishlatiladi.»"
+    },
+    {
+      "q": "Meningokokk qaysi muhitda zaif o'sadi?",
+      "c": "Qonli agarda",
+      "w": [
+        "Shokolad agarda",
+        "Myuller-Xinton agarida",
+        "Selektiv muhitda"
+      ],
+      "x": "«Likvor cho'kmasi shokolad agar va qonli agarga (qonli agarda meningokokk zaif o'sadi), qon shishachalari avtomatik tizimga qo'yiladi.»"
+    },
+    {
+      "q": "Meningokokk ekmalari qanday sharoitda inkubatsiya qilinadi?",
+      "c": "35-37 °C, 5-10 foiz CO2 muhitida",
+      "w": [
+        "20-24 °C, 5-10 foiz CO2 muhitida",
+        "35-37 °C, 50 foiz CO2 muhitida",
+        "35-37 °C, 1 foiz CO2 muhitida"
+      ],
+      "x": "«35-37 °C, 5-10 foiz CO2, nam muhitda 48 soatgacha.»"
+    },
+    {
+      "q": "Meningokokkka xos koloniyalar qaysi testda musbat natija beradi?",
+      "c": "Oksidaza-musbat",
+      "w": [
+        "Oksidaza-manfiy",
+        "Katalaza-manfiy",
+        "Nitrat reduktaza-musbat"
+      ],
+      "x": "«Oksidaza-musbat grammanfiy diplokokklar keyingi identifikatsiyaga o'tkaziladi.»"
+    },
+    {
+      "q": "Identifikatsiya uchun qanday yoshdagi kulturadan foydalaniladi?",
+      "c": "Yosh, 18-24 soat kultura",
+      "w": [
+        "48 soat eski kultura",
+        "Autoliz bo'lgan kultura",
+        "10 soat eski kultura"
+      ],
+      "x": "«Yosh (18-24 soat) kulturadan identifikatsiya va serogruppa aniqlash uchun foydalaniladi.»"
+    },
+    {
+      "q": "CTA muhitida meningokokk kislota hosil qilib parchalaydigan shakarlar qaysilar?",
+      "c": "Glyukoza va maltoza",
+      "w": [
+        "Laktoza va saxaroza",
+        "Glyukoza va laktoza",
+        "Maltoza va saxaroza"
+      ],
+      "x": "«Shakar fermentatsiyasi (CTA muhitida glyukoza va maltoza kislota, laktoza va saxaroza manfiy), gamma-glutamiltransferaza, nitrat reduktaza manfiy.»"
+    },
+    {
+      "q": "Serogruppa aniqlashda nazorat uchun nima tekshiriladi?",
+      "c": "Fiziologik eritma bilan o'z-o'zidan agglyutinatsiya",
+      "w": [
+        "Fiziologik eritma bilan oksidaza natijasi",
+        "Polivalent zardob bilan o'z-o'zidan gemoliz",
+        "Shokolad agarda o'z-o'zidan agglyutinatsiya"
+      ],
+      "x": "«Nazorat: fiziologik eritma bilan o'z-o'zidan agglyutinatsiya tekshiriladi.»"
+    },
+    {
+      "q": "Antibiogramma uchun sof kulturadan qanday suspenziya tayyorlanadi?",
+      "c": "0,5 Makfarland suspenziya",
+      "w": [
+        "5 Makfarland suspenziya",
+        "10 Makfarland suspenziya",
+        "2000 Makfarland suspenziya"
+      ],
+      "x": "«Sof kulturadan 0,5 Makfarland suspenziya tayyorlanib, qonli (shokolad) Myuller-Xinton agariga ekiladi»"
+    },
+    {
+      "q": "Kontakt profilaktikasi uchun qaysi dorilarga chidamlilik alohida e'tibor beriladi?",
+      "c": "Siprofloksatsin va rifampitsin",
+      "w": [
+        "Seftriakson va sefotaksim",
+        "Meropenem va xloramfenikol",
+        "Penitsillin va seftriakson"
+      ],
+      "x": "«Penitsillinga oraliq sezgirlik, siprofloksatsin va rifampitsinga chidamlilik alohida e'tibor beriladi.»"
+    },
+    {
+      "q": "Shtammlar uzoq muddatli qanday saqlanadi?",
+      "c": "-80 °C da glitserinda",
+      "w": [
+        "-20 °C da shokolad agarda",
+        "37 °C da glitserinda",
+        "-80 °C da qonli agarda"
+      ],
+      "x": "«Shtammlar uzoq muddatli saqlanadi (-80 °C, glitserin).»"
+    },
+    {
+      "q": "Gram natijasi qancha vaqt ichida berilishi nazorat qilinadi?",
+      "c": "1 soat ichida",
+      "w": [
+        "24 soat ichida",
+        "2-4 soat ichida",
+        "48 soat ichida"
+      ],
+      "x": "«Gram natijasi 1 soat ichida, antigen va PZR 2-4 soat, ekish birinchi hisobot 24 soat.»"
+    }
+  ],
+  "137": [
+    {
+      "q": "Likvor laboratoriyaga qancha vaqt ichida yetkaziladi?",
+      "c": "15-30 daqiqada",
+      "w": [
+        "1 soatdan keyin",
+        "30-60 daqiqada",
+        "1-5 daqiqada"
+      ],
+      "x": "«Likvor 15-30 daqiqada (1 soatdan kechiktirmasdan) laboratoriyaga yetkaziladi.»"
+    },
+    {
+      "q": "Likvor qanday sharoitda tashiladi?",
+      "c": "Issiq konteynerda, 37 °C",
+      "w": [
+        "Sovutilgan konteynerda, 15 °C",
+        "Quritilgan holda, xona haroratida",
+        "Muzlatilgan konteynerda, -20 °C"
+      ],
+      "x": "«Issiq (termos, 37 °C) konteynerda tashiladi.»"
+    },
+    {
+      "q": "Kattalardan qancha hajmda qon olinadi?",
+      "c": "Kattalarga 8-10 ml",
+      "w": [
+        "Kattalarga 1-5 ml",
+        "Kattalarga 10-30 ml",
+        "Kattalarga 3-4 ml"
+      ],
+      "x": "«ikki joydan olinadi. Kattalarga 8-10 ml, bolalarga 1-5 ml.»"
+    },
+    {
+      "q": "Tomir teshish joyi antiseptik bilan necha soniya tozalanadi?",
+      "c": "30-60 soniya",
+      "w": [
+        "1-5 soniya",
+        "10 soniya",
+        "1-2 soniya"
+      ],
+      "x": "«Qon antibiotikdan oldin, tomir teshish joyini antiseptik bilan tozalab (30-60 soniya)»"
+    },
+    {
+      "q": "Burun-halqum surtmasi qanday tampon bilan olinadi?",
+      "c": "Steril dakron tamponi",
+      "w": [
+        "Quruq tampon",
+        "Steril skalpel",
+        "Steril shisha oynaga"
+      ],
+      "x": "«Surtma orqa halqum devori va burun-halqumdan, tilni shpatel bilan bosib, tegmasdan, steril dakron tamponi bilan olinadi.»"
+    },
+    {
+      "q": "Qon solingan shishachalar qaysi haroratga qo'yiladi?",
+      "c": "37 °C ga qo'yiladi",
+      "w": [
+        "20 °C ga qo'yiladi",
+        "4 °C ga qo'yiladi",
+        "-20 °C ga qo'yiladi"
+      ],
+      "x": "«Qon aerob va anaerob shishachalarga, sut sterillikka rioya qilib solinadi. Shishachalar 37 °C ga qo'yiladi.»"
+    },
+    {
+      "q": "Qanday namuna rad etilmaydi, balki tekshirilib natijaga izoh beriladi?",
+      "c": "Qaytarib bo'lmaydigan likvor",
+      "w": [
+        "Yorliqsiz namuna",
+        "Sizib chiqqan namuna",
+        "Noto'g'ri idishdagi namuna"
+      ],
+      "x": "«Biroq noyob va qaytarib bo'lmaydigan namuna (likvor) rad etilmaydi: tekshiriladi va natijaga izoh beriladi.»"
+    },
+    {
+      "q": "Tekshirilgandan keyin namunalar qaysi haroratda saqlanadi?",
+      "c": "-20 °C yoki -80 °C",
+      "w": [
+        "37 °C yoki xona haroratida",
+        "4 °C yoki 15 °C",
+        "Xona haroratida, muzlatilmasdan"
+      ],
+      "x": "«Tekshirilgandan keyin namunalar (likvor, qon, kultura) epidemiologik maqsadda qoldiq namuna sifatida -20 °C yoki -80 °C da saqlanadi.»"
+    },
+    {
+      "q": "Himoyasiz aerozol ta'siridan keyin xodim necha kun kuzatiladi?",
+      "c": "10 kun",
+      "w": [
+        "1 kun",
+        "3 kun",
+        "30 kun"
+      ],
+      "x": "«Voqea qayd etiladi va xodim 10 kun kuzatiladi.»"
+    },
+    {
+      "q": "Lumbal punksiyada likvor nechta probirkaga olinadi?",
+      "c": "3-4 probirkaga",
+      "w": [
+        "1-2 probirkaga",
+        "10 probirkaga",
+        "5-6 probirkaga"
+      ],
+      "x": "«Lumbal punksiya bilan 3-4 probirkaga 1-2 ml dan likvor olinadi (1-biokimyo, 2-bakteriologiya, 3-sitologiya).»"
+    },
+    {
+      "q": "Sentrifugada aerozol xavfini kamaytirish uchun qanday rotor ishlatiladi?",
+      "c": "Yopiq rotor",
+      "w": [
+        "Ochiq rotor",
+        "Sovutilgan rotor",
+        "Quritilgan rotor"
+      ],
+      "x": "«Sentrifuga yopiq rotor bilan, namuna himoya shkafida ochiladi.»"
+    }
+  ],
+  "138": [
+    {
+      "q": "E. coli Endo muhitida qanday koloniya hosil qiladi?",
+      "c": "Metalik yaltiroq qizil",
+      "w": [
+        "Metalik yaltiroq binafsha",
+        "Pushti silliq",
+        "Rangsiz tiniq"
+      ],
+      "x": "«Endo muhitida laktoza-musbat koloniyalar fuksin metalik yaltiroq qizil, Levin muhitida to'q binafsha (metalik) tusda, MakKonki agarida pushti.»"
+    },
+    {
+      "q": "Levin muhitida laktoza-musbat E. coli koloniyalari qanday tusda bo'ladi?",
+      "c": "To'q binafsha tusda",
+      "w": [
+        "Pushti tusda",
+        "Metalik qizil tusda",
+        "Rangsiz tusda"
+      ],
+      "x": "«Endo muhitida laktoza-musbat koloniyalar fuksin metalik yaltiroq qizil, Levin muhitida to'q binafsha (metalik) tusda, MakKonki agarida pushti.»"
+    },
+    {
+      "q": "E. coli xivchin antigeni qaysi harf bilan belgilanadi?",
+      "c": "H antigen",
+      "w": [
+        "O antigen",
+        "K antigen",
+        "F antigen"
+      ],
+      "x": "«E. coli antigenlari: O (somatik, lipopolisaxarid, 180 dan ortiq), H (xivchin, 50 dan ortiq), K (kapsula, 80 dan ortiq), F (fimbriya).»"
+    },
+    {
+      "q": "UPEC siydik yo'llari infeksiyalarining necha foizida sababchi bo'ladi?",
+      "c": "80 foiz",
+      "w": [
+        "20 foiz",
+        "50 foiz",
+        "100 foiz"
+      ],
+      "x": "«Uropatogen E. coli (UPEC) siydik yo'llari infeksiyalari (sistit, pielonefrit) eng ko'p sababchisi (80 foiz).»"
+    },
+    {
+      "q": "ETEC qaysi toksinlarni hosil qiladi?",
+      "c": "LT va ST toksin",
+      "w": [
+        "Shiga-toksin Stx",
+        "Gemolizin va intimin",
+        "Tir va intimin"
+      ],
+      "x": "«Ingichka ichakka fimbriyalar bilan yopishib, LT va ST toksin hosil qiladi (adenilat- va guanilatsiklazani faollashtiradi), suvsimon diareya, qusish chaqiradi.»"
+    },
+    {
+      "q": "EHEC keltirib chiqargan diareyada nima tavsiya etilmaydi?",
+      "c": "Antibiotik va diareyaga qarshi dorilar",
+      "w": [
+        "Og'iz orqali regidratatsiya",
+        "Suyuqlik va elektrolitlarni tiklash",
+        "Parhez"
+      ],
+      "x": "«EHEC da antibiotik va diareyaga qarshi dorilar tavsiya etilmaydi.»"
+    },
+    {
+      "q": "Gemolitik-uremik sindrom qonli diareyadan necha kun keyin rivojlanadi?",
+      "c": "5-10 kun keyin",
+      "w": [
+        "1-2 kun keyin",
+        "20-30 kun keyin",
+        "50-100 kun keyin"
+      ],
+      "x": "«Ayniqsa bolalarda qonli diareyadan 5-10 kun keyin rivojlanadi.»"
+    },
+    {
+      "q": "Siydikda ahamiyatli bakteriuriya chegarasi qanday?",
+      "c": "10 ni 5 darajasi KOE/ml dan ko'p",
+      "w": [
+        "10 ni 2 darajasi KOE/ml dan ko'p",
+        "10 ni 5 darajasi KOE/ml dan kam",
+        "10 ni 100 darajasi KOE/ml dan ko'p"
+      ],
+      "x": "«Siydik o'rta oqimdan olinib, miqdoriy ekiladi: 10 ni 5 darajasi KOE/ml dan ko'p - ahamiyatli bakteriuriya.»"
+    },
+    {
+      "q": "O157 serotipi sorbitol-MakKonki agarida qaysi moddani fermentlamaydi?",
+      "c": "Sorbitolni",
+      "w": [
+        "Laktozani",
+        "Glyukozani",
+        "Ureazani"
+      ],
+      "x": "«EHEC uchun Shiga-toksin aniqlash testlari va sorbitol-MakKonki agari (O157 sorbitolni fermentlamaydi) ishlatiladi.»"
+    },
+    {
+      "q": "Ichak esherixiozlarida asosiy davo nima?",
+      "c": "Suyuqlik va elektrolitlarni tiklash",
+      "w": [
+        "Antibiotik va parhez qo'llash",
+        "Diareyaga qarshi dorilar",
+        "Dializ va kuzatuv"
+      ],
+      "x": "«Ichak esherixiozlarida asosiy davo - suyuqlik va elektrolitlarni tiklash (og'iz orqali regidratatsiya, ORS), parhez.»"
+    },
+    {
+      "q": "Neonatal meningit sababchisi qaysi variant?",
+      "c": "NMEC (K1 kapsula)",
+      "w": [
+        "UPEC (pielonefrit)",
+        "EHEC (O157:H7)",
+        "ETEC (LT toksin)"
+      ],
+      "x": "«Neonatal meningit (K1 kapsula) sababchisi NMEC.»"
+    }
+  ],
+  "139": [
+    {
+      "q": "Salmonella avlodiga kiruvchi ikki tur qaysilar?",
+      "c": "S. enterica va S. bongori",
+      "w": [
+        "S. Typhi va S. Paratyphi",
+        "S. Enteritidis va S. Typhimurium",
+        "S. Choleraesuis va S. Dublin"
+      ],
+      "x": "«Salmonella avlodi ikki turdan iborat: S. enterica (6 kenja tur) va S. bongori.»"
+    },
+    {
+      "q": "Vismut-sulfit agarida salmonella koloniyalari qanday bo'ladi?",
+      "c": "Qora koloniyalar",
+      "w": [
+        "Rangsiz koloniyalar",
+        "Laktoza-musbat koloniyalar",
+        "Vismut koloniyalar"
+      ],
+      "x": "«Vismut-sulfit agarida qora (H2S) koloniyalar, SS-agar (salmonella-shigella) ham ishlatiladi.»"
+    },
+    {
+      "q": "Qorin tifida inkubatsiya davri qancha?",
+      "c": "10-14 kun",
+      "w": [
+        "6-10 kun",
+        "1-5 kun",
+        "30-40 kun"
+      ],
+      "x": "«Faqat odamda uchraydi. Inkubatsiya 10-14 kun.»"
+    },
+    {
+      "q": "Qorin tifida ichak teshilish xavfi qaysi haftada ortadi?",
+      "c": "3-hafta",
+      "w": [
+        "1-hafta",
+        "2-hafta",
+        "5-hafta"
+      ],
+      "x": "«roza dog'lar (toshma), gepatosplenomegaliya, bradikardiya, keyin ichak yarasi, qon ketishi va teshilish xavfi (3-hafta).»"
+    },
+    {
+      "q": "Nontifoid salmonellyozda belgilar qancha vaqtdan keyin boshlanadi?",
+      "c": "6-72 soatdan keyin",
+      "w": [
+        "10-14 kun keyin",
+        "6-10 kun keyin",
+        "1-3 kun keyin"
+      ],
+      "x": "«ovqat orqali yuqadi: 6-72 soatdan keyin qusish, qorin og'rig'i, suvsimon diareya, isitma.»"
+    },
+    {
+      "q": "Qorin tifidan keyin necha foiz bemorlarda surunkali tashuvchilik bo'ladi?",
+      "c": "1-5 foiz",
+      "w": [
+        "10-14 foiz",
+        "30-60 foiz",
+        "80-100 foiz"
+      ],
+      "x": "«Qorin tifidan keyin 1-5 foiz bemorlarda surunkali tashuvchilik (o't pufagida), 1 yildan ortiq.»"
+    },
+    {
+      "q": "Qorin tifi infeksiyasi manbai kim?",
+      "c": "Bemor va tashuvchi odam",
+      "w": [
+        "Parrandalar va tuxum",
+        "Qoramol va cho'chqa",
+        "Sudralib yuruvchilar"
+      ],
+      "x": "«Qorin tifi va paratif A, B faqat odamdan (bemor va tashuvchi).»"
+    },
+    {
+      "q": "Salmonellalarning makrofaglar ichida yashashini nima ta'minlaydi?",
+      "c": "SPI-2 tizimi",
+      "w": [
+        "SPI-1 tizimi",
+        "Fimbriya tizimi",
+        "Enterotoksin tizimi"
+      ],
+      "x": "«Adgeziya (fimbriya), invaziya (SPI-1 III turdagi sekretsiya tizimi), makrofaglar ichida yashash (SPI-2), endotoksin (LPS), Vi-kapsula (fagotsitozdan himoya)»"
+    },
+    {
+      "q": "Vidal reaksiyasi nimani aniqlaydi?",
+      "c": "O, H antitelolarni agglyutinatsiya",
+      "w": [
+        "O, H antigenlarni PZR orqali",
+        "Vi antigenni PZR orqali",
+        "DNK ni ELISA orqali"
+      ],
+      "x": "«Vidal reaksiyasi (O, H antitelolarni agglyutinatsiya bilan aniqlash) va Vi-ARGR, ELISA qorin tifining serologik tashxisi.»"
+    },
+    {
+      "q": "Qorin tifiga qarshi emlash kimlarga tavsiya etiladi?",
+      "c": "Endemik hududlarga va xavf guruhlariga",
+      "w": [
+        "Faqat tashuvchi bemorlarga",
+        "Nontifoid salmonellyozli bemorlarga",
+        "Hayvon tashuvchilarga"
+      ],
+      "x": "«qorin tifiga qarshi emlash (Vi-polisaxarid, konyugat, jonli Ty21a) endemik hududlarga va xavf guruhlariga»"
+    }
+  ],
+  "140": [
+    {
+      "q": "Qorin tifida qon qaysi muhitga solinadi?",
+      "c": "O't bulyoniga",
+      "w": [
+        "Selenit bulyoniga",
+        "Endo agariga",
+        "XLD agariga"
+      ],
+      "x": "«tomirdan 5-10 ml qon (bolalarda 2-5 ml) 50-100 ml o't bulyoniga (Rappoport) yoki 10 foizli o't-xolatli bulyonga solinadi.»"
+    },
+    {
+      "q": "Qon ekishda qon va muhit nisbati qanday bo'lishi kerak?",
+      "c": "Qon:muhit nisbati 1:10",
+      "w": [
+        "Qon:muhit nisbati 1:2",
+        "Qon:muhit nisbati 10:1",
+        "Qon:muhit nisbati 1:100"
+      ],
+      "x": "«Nisbat qon:muhit 1:10, shishachalar 37 °C ga qo'yiladi.»"
+    },
+    {
+      "q": "Najas necha soat ichida laboratoriyaga yetkaziladi?",
+      "c": "2 soat ichida",
+      "w": [
+        "10 soat ichida",
+        "24 soat ichida",
+        "5 soat ichida"
+      ],
+      "x": "«Najas steril idishga (3-5 g) yoki rektal surtma bilan olinadi, 2 soat ichida laboratoriyaga yetkaziladi yoki transport muhitiga (Kerri-Blair, glitserin aralashmasi) solinadi.»"
+    },
+    {
+      "q": "Tashuvchilikni aniqlashda qaysi namuna eng sezgir?",
+      "c": "O't (duodenal zond)",
+      "w": [
+        "Siydik (o'rta oqim)",
+        "Qusuq va yuvindi suv",
+        "Roza dog' aspirati"
+      ],
+      "x": "«O't (duodenal zond, B va C porsiya) tashuvchilarni aniqlash va rekonvalessentlarni tekshirish uchun ekiladi. O't - tashuvchilikda eng sezgir namuna.»"
+    },
+    {
+      "q": "Qaysi namuna antibiotik qabulidan keyin ham ijobiy bo'lishi mumkin?",
+      "c": "Ko'mik punksiyasi",
+      "w": [
+        "Rektal surtma",
+        "Siydik (o'rta oqim)",
+        "Qusuq va yuvindi suv"
+      ],
+      "x": "«Ko'mik punksiyasi (sternal) qorin tifining kech bosqichlarida va antibiotik qabulidan keyin ham ijobiy bo'lishi mumkin.»"
+    },
+    {
+      "q": "Oziq-ovqat namunasidan necha gramm (ml) olinadi?",
+      "c": "25 g steril namuna",
+      "w": [
+        "3-5 g steril namuna",
+        "50 g steril namuna",
+        "10 g steril namuna"
+      ],
+      "x": "«Oziq-ovqat (go'sht, tuxum, sut, qaymoqli shirinlik) va suv namunalari 25 g (ml) steril sharoitda olinib, oldindan boyitish (buferlangan peptonli suv) bilan salmonellaga tekshiriladi.»"
+    },
+    {
+      "q": "Najas yoki oziq-ovqat necha soat boyitiladi?",
+      "c": "8-24 soat",
+      "w": [
+        "4-8 soat",
+        "1-2 soat",
+        "50-100 soat"
+      ],
+      "x": "«Najas yoki oziq-ovqat 8-24 soat boyitiladi, keyin selektiv agarga ekiladi.»"
+    },
+    {
+      "q": "XLD agarida salmonella koloniyalari qanday bo'ladi?",
+      "c": "Qora markazli",
+      "w": [
+        "Qora metalik yaltiroq",
+        "Rangsiz tiniq",
+        "Laktoza-musbat"
+      ],
+      "x": "«SS agarida rangsiz, qora markazli; XLD agarida qora markazli.»"
+    },
+    {
+      "q": "Kligler agarida salmonella qiyalik qismi qanday rangda bo'ladi?",
+      "c": "Qizil (laktoza manfiy)",
+      "w": [
+        "Sariq (laktoza musbat)",
+        "Qora (H2S)",
+        "Rangsiz (laktoza)"
+      ],
+      "x": "«Kligler (TSI) agarida salmonella: qiyalik qismi qizil (laktoza manfiy), tubi sariq (glyukoza kislota), gaz va H2S (qorayish).»"
+    },
+    {
+      "q": "Vidal reaksiyasida O diagnostikum uchun yuqori titr qancha?",
+      "c": "O titr 1:100-1:200",
+      "w": [
+        "O titr 1:200-1:400",
+        "O titr 1:10-1:20",
+        "O titr 1:100-1:400"
+      ],
+      "x": "«titr dinamikada 4 baravar oshishi yoki yuqori titr (O 1:100-1:200, H 1:200-1:400).»"
+    },
+    {
+      "q": "Vidal reaksiyasi kasallikning nechanchi kunidan keyin musbat bo'ladi?",
+      "c": "7-10 kunidan keyin",
+      "w": [
+        "1-3 kunidan keyin",
+        "30-60 kunidan keyin",
+        "14-21 kunidan keyin"
+      ],
+      "x": "«Kasallikning 7-10 kunidan keyin musbat. Emlangan va oldin kasal bo'lganlarda yolg'on musbat.»"
+    }
+  ]
+}

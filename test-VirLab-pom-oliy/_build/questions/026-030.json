@@ -1,0 +1,522 @@
+{
+ "026": [
+  {
+   "q": "Adenovirus infeksiyasida dastlabki himoyani nima beradi?",
+   "c": "Interferon va killer hujayralar",
+   "w": [
+    "CD8 T-limfotsitlar va IgA",
+    "Neytrallovchi antitelolar",
+    "Virusga xos T-hujayralar"
+   ],
+   "x": "«Adenovirus infeksiyasida interferon va tabiiy killer hujayralar dastlabki himoyani beradi, so'ng CD8 T-limfotsitlar zararlangan hujayralarni yo'qotadi»"
+  },
+  {
+   "q": "Adenovirusga qarshi IgM antitelolar qancha vaqtda paydo bo'ladi?",
+   "c": "1-2 haftada",
+   "w": [
+    "3-4 haftada",
+    "10-14 kun",
+    "2-3 hafta"
+   ],
+   "x": "«IgM 1-2 haftada, IgG 3-4 haftada paydo bo'ladi.»"
+  },
+  {
+   "q": "Neytrallovchi antitelolar asosan qaysi oqsillarga qarshi hosil bo'ladi?",
+   "c": "Geksonga va fiberga",
+   "w": [
+    "Faqat geksonga",
+    "Shilliq qavatga",
+    "Zararlangan hujayralarga"
+   ],
+   "x": "«Neytrallovchi antitelolar asosan geksonga va fiberga qarshi hosil bo'ladi.»"
+  },
+  {
+   "q": "Immunokompetent bemorlarda adenovirus infeksiyasi davosi qanday?",
+   "c": "Simptomatik davo",
+   "w": [
+    "Antibiotiklar bilan davo",
+    "Antiviral dorilar",
+    "Hujayra terapiyasi"
+   ],
+   "x": "«Immunokompetent bemorlarda davo simptomatik: isitmani tushirish, suyuqlik, ko'z tomchilari (konyunktivit)»"
+  },
+  {
+   "q": "Immuniteti susaygan bemorlarda og'ir adenovirus infeksiyasi qaysi dori bilan davolanadi?",
+   "c": "Tsidofovir yoki brinsidofovir",
+   "w": [
+    "Spirtli vositalar yoki xlor",
+    "Antibiotiklar yoki tomchilar",
+    "Natriy gipoxlorit yoki spirt"
+   ],
+   "x": "«Og'ir adenovirus infeksiyasi (pnevmoniya, gepatit, diseminatsiyalangan) immuniteti susaygan bemorlarda tsidofovir yoki brinsidofovir bilan davolanadi.»"
+  },
+  {
+   "q": "Antiviral dorilar toksik bo'lgani uchun qaysi ko'rsatkichlar nazorat qilinadi?",
+   "c": "Buyrak va jigar",
+   "w": [
+    "Ko'z va tomoq",
+    "Nafas va ichak",
+    "Isitma va suyuqlik"
+   ],
+   "x": "«Buyrak va jigar ko'rsatkichlari nazorat qilinadi, chunki antiviral dorilar toksik.»"
+  },
+  {
+   "q": "Harbiy xizmatchilar uchun AQShda qaysi turlarga qarshi tirik vaksina qo'llanadi?",
+   "c": "4 va 7 tur",
+   "w": [
+    "3 va 5 tur",
+    "1 va 2 tur",
+    "14 va 21 tur"
+   ],
+   "x": "«Harbiy xizmatchilar uchun AQShda 4 va 7 tur tirik vaksina qo'llanadi.»"
+  },
+  {
+   "q": "Adenoviruslarga qarshi dezinfeksiyada natriy gipoxlorit qancha foizli ishlatiladi?",
+   "c": "0,5-1 foizli",
+   "w": [
+    "5-10 foizli",
+    "0,1-0,2 foizli",
+    "2-5 foizli"
+   ],
+   "x": "«0,5-1 foizli natriy gipoxlorit yoki boshqa virusga qarshi samarali dezinfektant ta'sir vaqti bilan ishlatiladi.»"
+  },
+  {
+   "q": "Epidemik keratokonyunktivitda bemorlar necha kun yuqumli bo'ladi?",
+   "c": "10-14 kun",
+   "w": [
+    "3-5 kun",
+    "20-30 kun",
+    "5-7 kun"
+   ],
+   "x": "«Asboblar sterillanadi, tomchi idishlar alohida, shifokor qo'lini yuvadi va qo'lqop kiyadi. Bemorlar 10-14 kun yuqumli.»"
+  },
+  {
+   "q": "Yangi tug'ilganlarni birinchi oylarda nima himoya qiladi?",
+   "c": "Ona antitelolari",
+   "w": [
+    "Shilliq qavat IgA",
+    "Tirik vaksina",
+    "Virusga xos T-hujayralar"
+   ],
+   "x": "«Ona antitelolari yangi tug'ilganlarni birinchi oylarda himoya qiladi.»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Lassa isitmasida ribavirin qancha vaqt ichida beriladi?",
+   "c": "6 kun ichida",
+   "w": [
+    "10 kun ichida",
+    "21 kun ichida",
+    "1-2 kun ichida"
+   ],
+   "x": "«Ribavirin Lassa isitmasida erta (6 kun ichida) beriladi va o'limni kamaytiradi.»"
+  },
+  {
+   "q": "Ebolada o'limni sezilarli kamaytirgan davo vositasi qaysi?",
+   "c": "Monoklonal antitelolar",
+   "w": [
+    "Remdesivir",
+    "Konvalessent plazma",
+    "Giperimmun immunoglobulin"
+   ],
+   "x": "«Ebolada monoklonal antitelolar (ansuvimab va atoltivimab/maftivimab/odesivimab) o'limni sezilarli kamaytirgan.»"
+  },
+  {
+   "q": "Dengue davosida qaysi dori ishlatiladi?",
+   "c": "Paratsetamol",
+   "w": [
+    "Aspirin",
+    "Ribavirin",
+    "Akaritsidlar"
+   ],
+   "x": "«Dengue davosi simptomatik, suyuqlik va qon bosimi nazorati; paratsetamol ishlatiladi, aspirin va NSAID berilmaydi.»"
+  },
+  {
+   "q": "Qrim-Kongo gemorragik isitmasi asosan qaysi vektor orqali tarqaladi?",
+   "c": "Hyalomma kanalari",
+   "w": [
+    "Kemiruvchilar chiqindisi",
+    "Chivin lichinkalari",
+    "Kasal qon quyilishi"
+   ],
+   "x": "«QKGI Nairovirus chaqiradi, asosan Hyalomma kanalari orqali, shuningdek kasal qoni va to'qimasi bilan kontakt orqali tarqaladi.»"
+  },
+  {
+   "q": "Gemorragik isitmada kontaktlar necha kun kuzatiladi?",
+   "c": "21 kun",
+   "w": [
+    "6 kun",
+    "14 kun",
+    "28 kun"
+   ],
+   "x": "«Kontaktlar ro'yxatga olinadi va 21 kun (infeksiyaga qarab) kuzatiladi, harorat har kuni o'lchanadi.»"
+  },
+  {
+   "q": "Qaysi infeksiyalar uchun ro'yxatdan o'tgan vaksina yo'q?",
+   "c": "Qrim-Kongo va Lassa",
+   "w": [
+    "Sariq isitma va Ebola",
+    "Dengue va sariq isitma",
+    "Argentina isitmasi va Ebola"
+   ],
+   "x": "«Dengue (TAK-003) vaksinalari mavjud. Qrim-Kongo va Lassa uchun ro'yxatdan o'tgan vaksina yo'q.»"
+  },
+  {
+   "q": "Xodimlar SHHV tarkibida qaysi respiratorni kiyadi?",
+   "c": "FFP2/FFP3",
+   "w": [
+    "Yuz qalqoni",
+    "Suv o'tkazmas xalat",
+    "Kombinezon"
+   ],
+   "x": "«Tibbiyot xodimlari to'liq SHHV (suv o'tkazmas xalat yoki kombinezon, ikki juft qo'lqop, yuz qalqoni, respirator FFP2/FFP3) kiyadi»"
+  },
+  {
+   "q": "Gemorragik isitma namunasi referens laboratoriyaga qanday qadoqda yuboriladi?",
+   "c": "A toifa uch qatlamli qadoq",
+   "w": [
+    "B toifa ikki qatlamli qadoq",
+    "A toifa ikki qatlamli qadoq",
+    "B toifa uch qatlamli qadoq"
+   ],
+   "x": "«Namuna faqat o'qitilgan xodim tomonidan to'liq himoyada olinadi, A toifa uch qatlamli qadoqda referens laboratoriyaga yuboriladi.»"
+  },
+  {
+   "q": "Qrim-Kongo gemorragik isitmasida o'lim qancha foizni tashkil qiladi?",
+   "c": "10-40 foiz",
+   "w": [
+    "1-15 foiz",
+    "50-60 foiz",
+    "5-10 foiz"
+   ],
+   "x": "«Chorvadorlar va tibbiyot xodimlari xavfda. O'lim 10-40 foiz.»"
+  },
+  {
+   "q": "Lassa isitmasini qo'zg'atuvchi virus qaysi oilaga kiradi?",
+   "c": "Arenaviridae",
+   "w": [
+    "Filoviridae",
+    "Flaviviridae",
+    "Bunyavirales"
+   ],
+   "x": "«Filoviridae (Ebola, Marburg), Arenaviridae (Lassa), Bunyavirales (Qrim-Kongo, Hantavirus, Rift Vodiysi)»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Sariq isitma virusining nechta genotipi farqlanadi?",
+   "c": "Yetti genotip",
+   "w": [
+    "Yetti serotip",
+    "Uch genotip",
+    "Bitta genotip"
+   ],
+   "x": "«Virion sharsimon, 40-60 nm, ikosaedral nukleokapsid va lipid qobiq bilan, genomi musbat zanjirli bir ipli RNK (taxminan 11 ming nukleotid). Bitta serotipi bor, yetti genotipi farqlanadi.»"
+  },
+  {
+   "q": "Sariq isitmaning o'rmon siklida virusning rezervuari kim?",
+   "c": "Maymunlar",
+   "w": [
+    "Odamlar",
+    "Chivinlar",
+    "Qishloq aholisi"
+   ],
+   "x": "«Virus maymunlar (rezervuar) va chivinlar (Haemagogus, Sabethes, Aedes) orasida aylanadi.»"
+  },
+  {
+   "q": "Sariq isitmaning shahar sikli qanday zanjirdan iborat?",
+   "c": "Odam-Aedes aegypti-odam",
+   "w": [
+    "Maymun-Haemagogus-maymun",
+    "Maymun-Aedes-odam",
+    "Odam-Sabethes-maymun"
+   ],
+   "x": "«Uch xil sikl farqlanadi: o'rmon, oraliq (savannadagi qishloqlar) va shahar (odam-Aedes aegypti-odam).»"
+  },
+  {
+   "q": "Sariq isitmada inkubatsiya davri qancha davom etadi?",
+   "c": "3-6 kun",
+   "w": [
+    "7-14 kun",
+    "1-2 kun",
+    "15-50 kun"
+   ],
+   "x": "«Inkubatsiya 3-6 kun. Bu davrda virus chivin chaqqan joydan limfa tugunlariga o'tib, ko'payadi.»"
+  },
+  {
+   "q": "Remissiyadan keyin bemorlarning qancha qismida zaharlanish davri boshlanadi?",
+   "c": "Taxminan 15 foizida",
+   "w": [
+    "Ko'p bemorlarda",
+    "Bolalar va sayyohlarda",
+    "Barcha bemorlarda"
+   ],
+   "x": "«Qisqa (24 soat) yaxshilanish davri. Ko'p bemorlar tuzaladi. Taxminan 15 foizida zaharlanish davri boshlanadi.»"
+  },
+  {
+   "q": "Zaharlanish davri o'limga qanchagacha olib keladi?",
+   "c": "50 foizgacha",
+   "w": [
+    "15 foizgacha",
+    "5 foizgacha",
+    "80 foizgacha"
+   ],
+   "x": "«Bu davr 50 foizgacha o'limga olib keladi. Bemor 7-10 kunda o'ladi yoki tuzaladi.»"
+  },
+  {
+   "q": "Sariq isitmadan tuzalgan bemorlarda jigar funksiyasi qanday bo'ladi?",
+   "c": "To'liq tiklanadi",
+   "w": [
+    "Sariqlik qoladi",
+    "Surunkali jigar kasalligi qoladi",
+    "Buyrak yetishmovchiligi qoladi"
+   ],
+   "x": "«Tuzalgan bemorlarda jigar funksiyasi to'liq tiklanadi, surunkali jigar kasalligi qolmaydi.»"
+  },
+  {
+   "q": "Virus RNK si qonda dastlabki 5 kunda qaysi usul bilan aniqlanadi?",
+   "c": "RT-PZR",
+   "w": [
+    "IFT",
+    "ELISA",
+    "Neytralizatsiya reaksiyasi"
+   ],
+   "x": "«Virus RNK si qonda kasallikning dastlabki 5 kunida RT-PZR bilan aniqlanadi. Keyinroq IgM antitelolar (IFT, ELISA) topiladi.»"
+  },
+  {
+   "q": "17D vaksinasi emlashdan necha kundan keyin ta'sir qiladi?",
+   "c": "10 kundan keyin",
+   "w": [
+    "3 kundan keyin",
+    "6 kundan keyin",
+    "10 kun oldin"
+   ],
+   "x": "«17D tirik susaytirilgan vaksina bir doza bilan umrbod himoya beradi va 10 kundan keyin ta'sir qiladi.»"
+  },
+  {
+   "q": "Qaysi holat sariq isitmaga qarshi emlashga qarshi ko'rsatma bo'ladi?",
+   "c": "Tuxum oqsiliga allergiya",
+   "w": [
+    "Endemik hududga borish",
+    "Oldingi emlash tarixi",
+    "Chivin chaqishi tarixi"
+   ],
+   "x": "«Yetti oygacha chaqaloqlar, tuxum oqsiliga og'ir allergiya, timus kasalligi, og'ir immun tanqisligi va homiladorlik (xavf hisobiga) emlashga qarshi holatlar.»"
+  },
+  {
+   "q": "17D vaksinasini kim yaratgan?",
+   "c": "Maks Tayler",
+   "w": [
+    "Uolter Rid",
+    "Rid guruhi",
+    "Kubadagi guruh"
+   ],
+   "x": "«Birinchi virus 1927 yilda ajratilgan, 17D vaksinasi 1937 yilda Maks Tayler tomonidan yaratilgan.»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Kana ensefaliti virusi (TBEV) qaysi yo'l bilan yuqadi?",
+   "c": "Kana chaqishi orqali",
+   "w": [
+    "Chivin chaqishi orqali",
+    "Odamdan odamga",
+    "Cho'chqa orqali"
+   ],
+   "x": "«Yapon ensefaliti va G'arbiy Nil chivin orqali, TBEV kana orqali yuqadi.»"
+  },
+  {
+   "q": "TBEV tabiiy o'choqda qaysi vositachining ichida rezervuar bo'ladi?",
+   "c": "Ixodes kanalari",
+   "w": [
+    "Suv qushlari",
+    "Cho'chqalar",
+    "Chivinlar"
+   ],
+   "x": "«TBEV ixodes kanalari va mayda kemiruvchilar orasida aylanadi, kanalar virusning rezervuari.»"
+  },
+  {
+   "q": "Kana ensefalitida inkubatsiya davri qancha?",
+   "c": "7-14 kun",
+   "w": [
+    "5-15 kun",
+    "2-14 kun",
+    "3-7 kun"
+   ],
+   "x": "«Kana ensefalitida inkubatsiya 7-14 kun (2-28), yapon ensefalitida 5-15 kun, G'arbiy Nilda 2-14 kun.»"
+  },
+  {
+   "q": "Kana ensefalitida ikkinchi to'lqinda nima rivojlanadi?",
+   "c": "Meningit yoki ensefalit",
+   "w": [
+    "3-7 kun virusli isitma",
+    "Remissiya va isitma",
+    "Nafas yordami va reabilitatsiya"
+   ],
+   "x": "«Kana ensefaliti ikki to'lqin bilan kechishi mumkin: birinchisi 3-7 kun virusli isitma, keyin remissiya, ikkinchisi meningit yoki ensefalit.»"
+  },
+  {
+   "q": "Yapon ensefalitining og'ir holatida o'lim qancha foizni tashkil qiladi?",
+   "c": "20-30 foiz",
+   "w": [
+    "1-2 foiz",
+    "10 foizgacha",
+    "40-50 foiz"
+   ],
+   "x": "«Og'ir holatda isitma, tutqanoq, falaj, ong buzilishi, o'lim 20-30 foiz, omon qolganlarning yarmida nevrologik nuqson.»"
+  },
+  {
+   "q": "Yapon ensefaliti va G'arbiy Nil qaysi mavsumda ko'p uchraydi?",
+   "c": "Yoz-kuzda",
+   "w": [
+    "Bahor-yoz oylarida",
+    "Bahor oylarida",
+    "Aprel oylarida"
+   ],
+   "x": "«Kana ensefaliti bahor-yoz oylarida (aprel-avgust) kanalar faol bo'lganda ko'p. Yapon ensefaliti va G'arbiy Nil yoz-kuzda chivinlar ko'payganda.»"
+  },
+  {
+   "q": "G'arbiy Nil infeksiyalarining necha foizi belgisiz kechadi?",
+   "c": "80 foiz",
+   "w": [
+    "20 foiz",
+    "50 foiz",
+    "1 foiz"
+   ],
+   "x": "«80 foiz infeksiyalar belgisiz, 20 foizi isitma, toshma, mushak og'rig'i, 1 foizdan kam bemorda ensefalit yoki falaj.»"
+  },
+  {
+   "q": "Kana ensefalitining eng yengil shakli qaysi?",
+   "c": "Meningeal shakl",
+   "w": [
+    "Ensefalitik shakl",
+    "Poliomielit shakl",
+    "Ikki to'lqinli shakl"
+   ],
+   "x": "«Likvorda limfotsitoz. Odatda to'liq tuzaladi. Bu eng yengil shakl va kasallarning ko'pida kuzatiladi.»"
+  },
+  {
+   "q": "Alimentar yo'l bilan yuqishni nima oldini oladi?",
+   "c": "Sutini pasterizatsiya qilish",
+   "w": [
+    "Kanani pinset bilan olish",
+    "Chorvani kanadan davolash",
+    "Chivinlarga qarshi to'rlar"
+   ],
+   "x": "«Endemik hududlarda xom echki va sigir sutini qaynatish yoki pasterizatsiya qilish alimentar yo'l bilan yuqishni oldini oladi.»"
+  },
+  {
+   "q": "Olib tashlangan kana bilan nima qilinadi?",
+   "c": "Laboratoriyaga yuboriladi",
+   "w": [
+    "Dezinfeksiya qilinadi",
+    "Avtoklavlanadi",
+    "Chiqindiga tashlanadi"
+   ],
+   "x": "«Kana chaqqanda uni dumidan emas, tanasi orqali pinset bilan tortib olinadi, joy dezinfeksiya qilinadi. Kana tekshirish uchun laboratoriyaga yuboriladi.»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Gepatit A virusi virioni qanday tuzilgan va qancha kattalikda?",
+   "c": "Qobiqsiz, 27-32 nm",
+   "w": [
+    "Qobiqli, 40-60 nm",
+    "Qobiqsiz, 40-60 nm",
+    "Qobiqli, 27-32 nm"
+   ],
+   "x": "«Virion qobiqsiz, ikosaedral, 27-32 nm. Genom musbat zanjirli bir ipli RNK, taxminan 7,5 ming nukleotid»"
+  },
+  {
+   "q": "Qaynatish (100 °C) gepatit A virusini necha daqiqada inaktivlaydi?",
+   "c": "1-5 daqiqada",
+   "w": [
+    "10-15 daqiqada",
+    "1 soat",
+    "30-60 daqiqada"
+   ],
+   "x": "«HAV issiqqa ancha chidamli: 60 °C da 1 soat saqlanadi, qaynatish (100 °C) 1-5 daqiqada inaktivlaydi.»"
+  },
+  {
+   "q": "Gepatit A virusini inaktivlash uchun xlor qanday miqdorda kerak?",
+   "c": "Xlor 2-2,5 mg/l",
+   "w": [
+    "Xlor 10-15 mg/l",
+    "Formalin 2-2,5 mg/l",
+    "20-25 mg/l xlor"
+   ],
+   "x": "«Xlor 2-2,5 mg/l, formalin va ultrabinafsha nur bilan inaktivlanadi.»"
+  },
+  {
+   "q": "Gepatit A virusi quruq yuzalarda qancha vaqt tirik qoladi?",
+   "c": "Bir necha hafta",
+   "w": [
+    "Bir necha soat",
+    "Bir necha kun",
+    "Yillab"
+   ],
+   "x": "«Virus efir, kislota (pH 1), yuvish vositalariga chidamli, suvda va tuproqda haftalab-oylab saqlanadi, quruq yuzalarda bir necha hafta tirik.»"
+  },
+  {
+   "q": "Gepatit A da jigar shikastlanishi asosan nima bilan bog'liq?",
+   "c": "Immun javob (CD8 T)",
+   "w": [
+    "Sitopatik ta'sir",
+    "Antitelolar yetishmasligi",
+    "Surunkali tashuvchilik"
+   ],
+   "x": "«U gepatotsitlarni zararlab ko'payadi, o'zi sitopatik emas, jigar shikastlanishi asosan immun javob (CD8 T) bilan bog'liq.»"
+  },
+  {
+   "q": "Gepatit A da inkubatsiya davri qancha davom etadi?",
+   "c": "15-50 kun",
+   "w": [
+    "3-6 kun",
+    "7-14 kun",
+    "2-28 kun"
+   ],
+   "x": "«Inkubatsiya davri 15-50 kun (o'rtacha 28). Bu davrda virus ko'payadi, lekin belgilar yo'q.»"
+  },
+  {
+   "q": "Gepatit A vaksinasi necha oylikdan boshlab beriladi?",
+   "c": "12 oylikdan",
+   "w": [
+    "6 oylikdan",
+    "7 oylikdan",
+    "24 oylikdan"
+   ],
+   "x": "«Inaktivlangan gepatit A vaksinasi 12 oylikdan boshlab ikki dozada (0 va 6-12 oy) beriladi va uzoq himoya beradi.»"
+  },
+  {
+   "q": "Immunoglobulin kontaktdan keyin qancha vaqt ichida beriladi?",
+   "c": "2 hafta ichida",
+   "w": [
+    "1 hafta ichida",
+    "28 kun ichida",
+    "50 kun ichida"
+   ],
+   "x": "«Immunoglobulin kontaktdan keyin 2 hafta ichida beriladi, himoyani 80-90 foiz oshiradi.»"
+  },
+  {
+   "q": "Gepatit A da fulminant gepatit qancha foizda uchraydi?",
+   "c": "0,1-0,5 foiz",
+   "w": [
+    "1-2 foiz",
+    "5-10 foiz",
+    "20-30 foiz"
+   ],
+   "x": "«Fulminant gepatit (0,1-0,5 foiz), jigar yetishmovchiligi, o't yo'llari kasalliklari, qaytalanuvchi gepatit.»"
+  },
+  {
+   "q": "Gepatit A dan keyin qaysi antitelo umrbod saqlanadi?",
+   "c": "Anti-HAV IgG",
+   "w": [
+    "Anti-HAV IgM",
+    "HBsAg",
+    "Anti-HCV"
+   ],
+   "x": "«Anti-HAV IgM kasallikning dastlabki davrida topiladi, IgG umrbod.»"
+  }
+ ]
+}

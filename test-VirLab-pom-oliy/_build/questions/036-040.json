@@ -1,0 +1,512 @@
+{
+ "036": [
+  {
+   "q": "Gepatit D virusi ko'payishi uchun qaysi antigenga muhtoj?",
+   "c": "HBV yuza antigeni (HBsAg)",
+   "w": [
+    "HDV ichki oqsili (HDAg)",
+    "HBV polimerazasi",
+    "HBV DNK si"
+   ],
+   "x": "«nuqsonli RNK virus bo'lib, ko'payishi uchun gepatit B virusining yuza antigeniga (HBsAg) muhtoj»"
+  },
+  {
+   "q": "HDV virionining kattaligi qancha?",
+   "c": "Virion 36 nm",
+   "w": [
+    "Virion 45-180 nm",
+    "Virion 1700 nm",
+    "Virion 70 nm"
+   ],
+   "x": "«Virion 36 nm, tashqi qobig'i HBV HBsAg dan, ichida HDAg oqsili bilan o'ralgan»"
+  },
+  {
+   "q": "HDV genomi qanday tuzilgan?",
+   "c": "Halqasimon bir ipli manfiy RNK",
+   "w": [
+    "Halqasimon bir ipli musbat RNK",
+    "Chiziqli bir ipli manfiy RNK",
+    "Halqasimon bir ipli DNK"
+   ],
+   "x": "«ichida HDAg oqsili bilan o'ralgan halqasimon bir ipli manfiy RNK (taxminan 1700 nukleotid)»"
+  },
+  {
+   "q": "HDV ko'payishi uchun qaysi fermentdan foydalanadi?",
+   "c": "Hujayra RNK-polimerazasi",
+   "w": [
+    "HBV polimerazasi",
+    "Hujayra DNK-polimerazasi",
+    "HBV RNK-polimerazasi"
+   ],
+   "x": "«Ko'payish uchun ham HBV polimerazasi kerak emas, hujayra RNK-polimerazasi ishlatiladi»"
+  },
+  {
+   "q": "HDV ning asosiy yuqish yo'li qaysi?",
+   "c": "Parenteral yo'l",
+   "w": [
+    "Fekal-oral yo'l",
+    "Havo-tomchi yo'li",
+    "Vertikal yo'l"
+   ],
+   "x": "«Parenteral yo'l asosiy: qon, in'ektsiya, tibbiy asboblar»"
+  },
+  {
+   "q": "Ustama infeksiyada inkubatsiya davri qancha davom etadi?",
+   "c": "2-8 hafta",
+   "w": [
+    "45-180 kun",
+    "12-72 hafta",
+    "48 hafta"
+   ],
+   "x": "«Birgalikda infeksiyada inkubatsiya HBV bilan o'xshash (45-180 kun), ustama infeksiyada qisqaroq (2-8 hafta)»"
+  },
+  {
+   "q": "HBV tashuvchisiga HDV yuqsa, surunkali infeksiya qancha foizda rivojlanadi?",
+   "c": "70-90 foizda",
+   "w": [
+    "2-20 foizda",
+    "5 foizda",
+    "10 foizda"
+   ],
+   "x": "«HBV tashuvchisiga HDV yuqsa, 70-90 foizda surunkali infeksiya»"
+  },
+  {
+   "q": "HDV ning hujayraga kirishini qaysi dori to'sadi?",
+   "c": "Bulevirtid",
+   "w": [
+    "Nukleozid analoglari",
+    "Pegilangan interferon-alfa",
+    "HBV vaksinasi"
+   ],
+   "x": "«Bulevirtid (kirishni to'sadi) bir qator mamlakatlarda qo'llanadi»"
+  },
+  {
+   "q": "HDV davosi samarasini qaysi tekshiruv baholaydi?",
+   "c": "HDV RNK si",
+   "w": [
+    "Anti-HDV IgM",
+    "HBsAg tashuvchilik",
+    "Jami anti-HDV"
+   ],
+   "x": "«HDV RNK faol ko'payishni tasdiqlaydi va davo samarasini baholaydi»"
+  },
+  {
+   "q": "HDV gepatit B virusi ko'payishiga qanday ta'sir qiladi?",
+   "c": "Ko'pincha bostiradi",
+   "w": [
+    "Ko'payishini kuchaytiradi",
+    "HBV DNK ni oshiradi",
+    "Ko'payishiga ta'sir qilmaydi"
+   ],
+   "x": "«HDV HBV ko'payishini ko'pincha bostiradi, lekin jigar zararlanishini kuchaytiradi»"
+  }
+ ],
+ "037": [
+  {
+   "q": "OIV-2 qaysi hududda tarqalgan?",
+   "c": "G'arbiy Afrikada",
+   "w": [
+    "Sahroi Afrikada",
+    "Sharqiy Yevropada",
+    "Markaziy Osiyoda"
+   ],
+   "x": "«Ikki tur: OIV-1 (butun dunyoda, M, N, O, P guruhlari) va OIV-2 (G'arbiy Afrikada, yengilroq)»"
+  },
+  {
+   "q": "OIV virioni qancha kattalikda?",
+   "c": "Virion 100-120 nm",
+   "w": [
+    "Virion 56 nm",
+    "Virion 10000 nm",
+    "Virion 630 nm"
+   ],
+   "x": "«Virion sharsimon, 100-120 nm, lipid qobig'ida gp120 va gp41 glikoproteinlari»"
+  },
+  {
+   "q": "gp41 glikoproteini qanday vazifani bajaradi?",
+   "c": "Qo'shilishni ta'minlaydi",
+   "w": [
+    "CD4 retseptori bilan bog'lanadi",
+    "Poliproteinni kesadi",
+    "DNK ni genomga kiritadi"
+   ],
+   "x": "«gp120 CD4 retseptori bilan bog'lanadi, gp41 qo'shilishni ta'minlaydi»"
+  },
+  {
+   "q": "Qaysi ferment DNK ni xo'jayin genomiga kiritadi?",
+   "c": "Integraza fermenti",
+   "w": [
+    "Proteaza fermenti",
+    "Teskari transkriptaza",
+    "Nef oqsili"
+   ],
+   "x": "«Integraza DNK ni xo'jayin genomiga kiritadi»"
+  },
+  {
+   "q": "OIV 56 °C da necha daqiqada halok bo'ladi?",
+   "c": "30 daqiqada",
+   "w": [
+    "Bir necha soat",
+    "10 daqiqada",
+    "15 daqiqada"
+   ],
+   "x": "«56 °C da 30 daqiqada, spirt, gipoxlorit, vodorod peroksid va sovun ta'sirida halok bo'ladi»"
+  },
+  {
+   "q": "OITS bosqichida CD4 miqdori qancha bo'ladi?",
+   "c": "CD4 < 200 hujayra/mkl",
+   "w": [
+    "CD4 < 100 hujayra/mkl",
+    "CD4 < 500 hujayra/mkl",
+    "CD4 < 50 hujayra/mkl"
+   ],
+   "x": "«OITS (CD4 < 200 hujayra/mkl, opportunistik infeksiyalar va o'smalar)»"
+  },
+  {
+   "q": "Bemor ichida OIV qanday populyatsiyalar hosil qiladi?",
+   "c": "Kvazituralar",
+   "w": [
+    "Provirus",
+    "Rekombinant shakllar",
+    "Latent rezervuar"
+   ],
+   "x": "«Bemor ichida virus kvazituralar hosil qiladi. Bu immun javobdan qochish va dori chidamliligi, vaksina yaratishning qiyinligi sababi»"
+  },
+  {
+   "q": "Infeksiyaning kech davrida qaysi viruslar ko'proq uchraydi?",
+   "c": "CXCR4 tropik (X4)",
+   "w": [
+    "CCR5 tropik (R5)",
+    "CCR5 mutatsiyasi (delta32)",
+    "Aylanuvchi rekombinant shakllar"
+   ],
+   "x": "«CCR5 tropik (R5) viruslar infeksiyaning dastlabki davrida, CXCR4 tropik (X4) viruslar kech davrda ko'proq uchraydi»"
+  },
+  {
+   "q": "OIV qaysi yo'l bilan yuqmaydi?",
+   "c": "Tupuk orqali",
+   "w": [
+    "Qon quyish orqali",
+    "Jinsiy aloqa orqali",
+    "Emizish orqali"
+   ],
+   "x": "«Tupuk, ter, yosh, hasharot, maishiy aloqa bilan yuqmaydi»"
+  },
+  {
+   "q": "Vif oqsili qaysi xo'jayin omilini parchalaydi?",
+   "c": "APOBEC3G",
+   "w": [
+    "Nef oqsili",
+    "MHC-I",
+    "CXCR4"
+   ],
+   "x": "«Virus Vif oqsili bilan APOBEC3G ni parchalaydi, Vpu bilan tetherinni susaytiradi, Nef bilan MHC-I ni kamaytiradi»"
+  }
+ ],
+ "038": [
+  {
+   "q": "OIV tashxisida asosiy namuna qaysi?",
+   "c": "Venadan olingan qon",
+   "w": [
+    "Qurigan qon dog'i",
+    "Og'iz suyuqligi",
+    "Likvor namunasi"
+   ],
+   "x": "«Asosiy namuna - venadan qon (zardob yoki plazma)»"
+  },
+  {
+   "q": "Tashxis uchun qon qancha hajmda olinadi?",
+   "c": "5-10 ml qon",
+   "w": [
+    "2-4 ml qon",
+    "1-3 ml qon",
+    "50 ml qon"
+   ],
+   "x": "«Qon steril sharoitda 5-10 ml olinadi, qo'lqop va xalat kiyiladi, nina bir martalik»"
+  },
+  {
+   "q": "Zardob uzoq saqlash uchun qaysi haroratda saqlanadi?",
+   "c": "Zardob -20 °C",
+   "w": [
+    "Zardob 2-8 °C",
+    "Zardob 56 °C",
+    "Zardob 10 °C"
+   ],
+   "x": "«Zardob 2-8 °C da bir hafta, uzoq saqlash -20 °C da»"
+  },
+  {
+   "q": "Tezkor testlar natijani qancha vaqtda beradi?",
+   "c": "15-30 daqiqada",
+   "w": [
+    "2-4 haftada",
+    "3-6 oyda",
+    "6 soat ichida"
+   ],
+   "x": "«Tezkor (ekspress) testlar 15-30 daqiqada natija beradi, qon, tupuk yoki zardobda»"
+  },
+  {
+   "q": "4-avlod testlar nimani bir vaqtda aniqlaydi?",
+   "c": "Antitelo va p24 antigenini",
+   "w": [
+    "Proviral DNK va viral yukni",
+    "Opportunistik infeksiyalar xavfini",
+    "Dori chidamliligi mutatsiyalarini"
+   ],
+   "x": "«Immunoferment va xemilyuminessent tahlillar antitelo (OIV-1/2) va p24 antigenini bir vaqtda aniqlaydi»"
+  },
+  {
+   "q": "OIV musbat onadan tug'ilgan bolada ona antitelolari qancha saqlanadi?",
+   "c": "18 oygacha",
+   "w": [
+    "6 oygacha",
+    "2 oygacha",
+    "12 oygacha"
+   ],
+   "x": "«OIV musbat onadan tug'ilgan bolada ona antitelolari 18 oygacha saqlanadi»"
+  },
+  {
+   "q": "Davodan keyin viral yuk qaysi darajadan past bo'lishi kerak?",
+   "c": "< 50 nusxa/ml",
+   "w": [
+    "< 200 nusxa/ml",
+    "< 10 nusxa/ml",
+    "< 30 nusxa/ml"
+   ],
+   "x": "«Davo boshlangach 3-6 oyda viral yuk aniqlanmaydigan darajaga tushishi kerak (< 50 nusxa/ml)»"
+  },
+  {
+   "q": "CD4 T-limfotsitlar soni qaysi usul bilan o'lchanadi?",
+   "c": "Oqim sitometriyasi",
+   "w": [
+    "RNK PZR usuli",
+    "Immunoferment tahlil",
+    "Vestern-blot usuli"
+   ],
+   "x": "«CD4 T-limfotsitlar soni oqim sitometriyasi bilan o'lchanadi, immun holati va opportunistik infeksiya xavfini ko'rsatadi»"
+  },
+  {
+   "q": "RNK PZR da deraza davri qancha davom etadi?",
+   "c": "10-14 kun",
+   "w": [
+    "4-6 haftada",
+    "2 soat ichida",
+    "2-4 hafta"
+   ],
+   "x": "«Infeksiyadan keyin tekshirishda manfiy natija beradigan davr (4-avlod testda 2-4 hafta, RNK PZR da 10-14 kun)»"
+  },
+  {
+   "q": "Yolg'on manfiy natija nima sababli uchrashi mumkin?",
+   "c": "Deraza davri",
+   "w": [
+    "Autoimmun kasalliklar",
+    "Homiladorlik",
+    "Emlash"
+   ],
+   "x": "«Yolg'on musbat (autoimmun kasalliklar, homiladorlik, emlash) va yolg'on manfiy (deraza davri, antiretrovirus davo) natijalar uchrashi mumkin»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Antiretrovirus davo tarkibida qaysi ingibitor bor?",
+   "c": "Integraza ingibitori",
+   "w": [
+    "Proteaza ingibitori",
+    "CCR5 ingibitori",
+    "Kirish ingibitori"
+   ],
+   "x": "«integraza ingibitori (dolutegravir) va ikki nukleozid analogi (tenofovir, emtritsitabin yoki lamivudin)»"
+  },
+  {
+   "q": "Kontaktdan keyingi profilaktika dorisi necha kunlik?",
+   "c": "28 kunlik",
+   "w": [
+    "72 kunlik",
+    "7 kunlik",
+    "14 kunlik"
+   ],
+   "x": "«yaxshisi 2 soatda, 28 kunlik antiretrovirus dori boshlanadi»"
+  },
+  {
+   "q": "PrEP yuqish xavfini qancha foizgacha kamaytiradi?",
+   "c": "99 foizgacha",
+   "w": [
+    "95 foizgacha",
+    "90 foizgacha",
+    "70 foizgacha"
+   ],
+   "x": "«tenofovir/emtritsitabin kombinatsiyasi (PrEP) yuqish xavfini 99 foizgacha kamaytiradi»"
+  },
+  {
+   "q": "OIV bilan yashovchilarning asosiy o'lim sababi qaysi kasallik?",
+   "c": "Sil kasalligi",
+   "w": [
+    "Kandidoz",
+    "Toksoplazmoz",
+    "Pnevmotsist pnevmoniya"
+   ],
+   "x": "«Sil OIV bilan yashovchilarning asosiy o'lim sababi»"
+  },
+  {
+   "q": "Kotrimoksazol qaysi kasallikdan himoya qiladi?",
+   "c": "Pnevmotsist pnevmoniyadan",
+   "w": [
+    "Silning faol shaklidan",
+    "Toksoplazmoz meningitidan",
+    "Kaposhi sarkomasidan"
+   ],
+   "x": "«CD4 pasayganda kotrimoksazol pnevmotsist pnevmoniyadan, izoniazid silning faol shaklidan himoya qiladi»"
+  },
+  {
+   "q": "Kaposhi sarkomasi qaysi virus bilan bog'liq?",
+   "c": "HHV-8 virusi",
+   "w": [
+    "HPV virusi",
+    "HBV virusi",
+    "OIV virusi"
+   ],
+   "x": "«Kaposhi sarkomasi (HHV-8), noxodjkin limfomalar, bachadon bo'yni saratoni (HPV) OITS da ko'p uchraydi»"
+  },
+  {
+   "q": "Davo olayotgan homilador ayolda vertikal yuqish xavfi qancha?",
+   "c": "1 foizdan past",
+   "w": [
+    "5 foizdan past",
+    "10 foizdan past",
+    "20 foizdan past"
+   ],
+   "x": "«viral yuk aniqlanmaydigan bo'lsa, yuqish xavfi 1 foizdan past»"
+  },
+  {
+   "q": "OITS birinchi marta qaysi yilda tasvirlangan?",
+   "c": "1981 yilda",
+   "w": [
+    "1996 yilda",
+    "1996 yildan",
+    "1981 yildan"
+   ],
+   "x": "«OITS birinchi marta 1981 yilda AQShda tasvirlangan»"
+  },
+  {
+   "q": "Immun tiklanish sindromi qaysi infeksiyalar bilan bog'liq?",
+   "c": "Sil va kriptokokkoz",
+   "w": [
+    "Toksoplazmoz va kandidoz",
+    "Sitomegalovirus va MAK",
+    "Kaposhi sarkomasi va limfoma"
+   ],
+   "x": "«avvalgi yashirin infeksiyalarga kuchli yallig'lanish javobi paydo bo'lishi mumkin. Bu sil va kriptokokkoz bilan bog'liq»"
+  },
+  {
+   "q": "OIV vaksinasi yaratilmaganining sabablaridan biri nima?",
+   "c": "Mos hayvon modeli yo'q",
+   "w": [
+    "Neytrallovchi antitelolar ko'p",
+    "Virus o'zgarmaydi",
+    "Provirus yashirinmaydi"
+   ],
+   "x": "«OIV vaksinasi yaratilmagan: virus o'zgaruvchan, neytrallovchi antitelolar kamdan-kam, provirus yashirinadi, mos hayvon modeli yo'q»"
+  }
+ ],
+ "040": [
+  {
+   "q": "HSV-1 qaysi nervning gangliyasida yashirin saqlanadi?",
+   "c": "Uchlik nerv",
+   "w": [
+    "Kuyruk nervi",
+    "Markaziy nerv tizimi",
+    "Ko'z nervi"
+   ],
+   "x": "«sezgir gangliyalarda (uchlik nerv - HSV-1, kuyruk nervi - HSV-2) yashirin saqlanadi»"
+  },
+  {
+   "q": "Gerpesvirus kapsidi nechta kapsomerdan iborat?",
+   "c": "162 kapsomer",
+   "w": [
+    "150 kapsomer",
+    "200 kapsomer",
+    "152 kapsomer"
+   ],
+   "x": "«Ikosaedral kapsid (162 kapsomer), tegument, lipid qobiq glikoproteinlari (gB, gC, gD, gG) bilan»"
+  },
+  {
+   "q": "Gerpesvirus genomi qanday tuzilgan?",
+   "c": "Ikki zanjirli chiziqli DNK",
+   "w": [
+    "Ikki zanjirli halqasimon DNK",
+    "Bir zanjirli chiziqli DNK",
+    "Ikki zanjirli chiziqli RNK"
+   ],
+   "x": "«Genom ikki zanjirli chiziqli DNK (taxminan 152 ming juft asos)»"
+  },
+  {
+   "q": "Gerpesviruslar qaysi haroratga sezgir?",
+   "c": "50 °C ga sezgir",
+   "w": [
+    "56 °C ga sezgir",
+    "37 °C ga sezgir",
+    "20 °C ga sezgir"
+   ],
+   "x": "«Gerpesviruslar efir, spirt, sovun, quritish va 50 °C ga sezgir»"
+  },
+  {
+   "q": "Virus qayta faollashganda qaysi yo'l bilan teriga qaytadi?",
+   "c": "Anterograd yo'l",
+   "w": [
+    "Retrograd yo'l",
+    "Kontakt yo'l",
+    "Vertikal yo'l"
+   ],
+   "x": "«Virus teri va shilliq qavatda ko'payadi, sezgir nerv uchlariga o'tib, gangliyada latent bo'ladi. Qayta faollashganda anterograd yo'l bilan teriga qaytadi»"
+  },
+  {
+   "q": "Aholining necha foizi HSV-1 ga antitelo tashuvchi?",
+   "c": "60-90 foizi",
+   "w": [
+    "10-20 foizi",
+    "2-20 foizi",
+    "5 foizi"
+   ],
+   "x": "«Aholining 60-90 foizi HSV-1 ga, 10-20 foizi HSV-2 ga antitelo tashuvchi»"
+  },
+  {
+   "q": "Gerpetik ensefalitda davo bilan o'lim necha foiz?",
+   "c": "20-30 foiz",
+   "w": [
+    "70 foiz",
+    "50-70 foiz",
+    "20-70 foiz"
+   ],
+   "x": "«Davolanmasa, o'lim 70 foiz, davo bilan 20-30 foiz»"
+  },
+  {
+   "q": "Asiklovirga chidamli HSV da qaysi dori qo'llanadi?",
+   "c": "Foskarnet",
+   "w": [
+    "Asiklovir",
+    "Valasiklovir",
+    "Famsiklovir"
+   ],
+   "x": "«jinsiy gerpesda 7-10 kun, ensefalitda tomir ichiga asiklovir. Chidamlilikda foskarnet»"
+  },
+  {
+   "q": "Tsank surtmasi nimani ko'rsatadi?",
+   "c": "Gigant hujayralarni",
+   "w": [
+    "Dendritik yaralarni",
+    "Lab atrofida pufakchalar",
+    "Skaf-temporal zararlanishni"
+   ],
+   "x": "«Virus kulturasi, antigen aniqlash (IFT) va serologiya (IgM, IgG) qo'shimcha. Tsank surtmasi gigant hujayralar ko'rsatadi»"
+  },
+  {
+   "q": "Kulturada HSV sitopatik ta'siri necha kunda paydo bo'ladi?",
+   "c": "1-3 kunda",
+   "w": [
+    "7-10 kunda",
+    "2-8 kunda",
+    "28 kunda"
+   ],
+   "x": "«HSV Vero, HEp-2 va odam fibroblastlarida 1-3 kunda sitopatik ta'sir (yumaloqlanish, sinsitiy) beradi»"
+  }
+ ]
+}
