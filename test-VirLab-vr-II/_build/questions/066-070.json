@@ -1,0 +1,512 @@
+{
+ "066": [
+  {
+   "q": "Adenovirus kapsidida uchlarni hosil qiluvchi pentonlar nechta?",
+   "c": "12 ta penton",
+   "w": [
+    "240 ta penton",
+    "252 ta penton",
+    "60 ta penton"
+   ],
+   "x": "«240 ta geksonlar qirralar va yoqlarni, 12 ta pentonlar uchlarni hosil qiladi»"
+  },
+  {
+   "q": "Adenovirus genomi qanday tuzilgan?",
+   "c": "Chiziqli ikki zanjirli DNK",
+   "w": [
+    "Halqasimon bir zanjirli DNK",
+    "Chiziqli bir zanjirli DNK",
+    "Qisman ikki zanjirli DNK"
+   ],
+   "x": "«Ichida chiziqli ikki zanjirli DNK oqsillar bilan bog'langan»"
+  },
+  {
+   "q": "Odam adenoviruslari nechta turga bo'linadi?",
+   "c": "Yetti turga",
+   "w": [
+    "Besh turga",
+    "Ellik turga",
+    "Ikki turga"
+   ],
+   "x": "«Mastadenovirus avlodiga kiradi va A dan G gacha yetti turga bo'linadi»"
+  },
+  {
+   "q": "Adenoviruslarning qaysi turi ko'z infeksiyalari bilan bog'liq?",
+   "c": "D turi",
+   "w": [
+    "F turi",
+    "E turi",
+    "B turi"
+   ],
+   "x": "«F turi ichak, D turi ko'z, B turi siydik yo'llari infeksiyalari bilan bog'liq»"
+  },
+  {
+   "q": "Adenovirus replikatsiyasi va yig'ilishi hujayraning qayerida kechadi?",
+   "c": "Hujayra yadrosida",
+   "w": [
+    "Endosomada",
+    "Kapsid ichida",
+    "Hujayra retseptorida"
+   ],
+   "x": "«Replikatsiya va yig'ilish yadroda kechadi»"
+  },
+  {
+   "q": "Immun tanqisligida og'ir adenovirus infeksiyasida qaysi dorilar qo'llanadi?",
+   "c": "Sidofovir yoki brinsidofovir",
+   "w": [
+    "Antibiotiklar yoki kompress",
+    "Sovuq kompress va antiviral tomchi",
+    "Kasallarni ajratish va xlorlash"
+   ],
+   "x": "«Immun tanqisligida og'ir infeksiyalarda sidofovir yoki brinsidofovir qo'llanadi»"
+  },
+  {
+   "q": "Harbiy xizmatchilarda adenovirusning qaysi turlariga qarshi tirik og'iz vaksinasi qo'llanadi?",
+   "c": "4 va 7 turlarga",
+   "w": [
+    "4 va 14 turlarga",
+    "7 va 14 turlarga",
+    "14 turga"
+   ],
+   "x": "«harbiy xizmatchilarda 4 va 7 turlarga qarshi tirik og'iz vaksinasi qo'llanadi»"
+  },
+  {
+   "q": "Adenovirus tashxisida eng sezgir usul qaysi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Immunofluoressensiya",
+    "Elektron mikroskopiya",
+    "Kompleksni bog'lash reaksiyasi"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi virus DNKsini aniqlaydi va eng sezgir usul»"
+  },
+  {
+   "q": "Adenoviruslar hujayra kulturasida qanday shaklda ko'payadi?",
+   "c": "Uzumsimon to'plamlar shaklida",
+   "w": [
+    "Bufa ko'zi shaklida",
+    "Ikosaedral zarracha shaklida",
+    "Yadro kiritmalari shaklida"
+   ],
+   "x": "«sitopatik ta'sir bilan, hujayralarning uzumsimon to'plamlari shaklida ko'payadi»"
+  },
+  {
+   "q": "Pentonlar va tolalar qaysi vazifani ta'minlaydi?",
+   "c": "Hujayra retseptoriga bog'lanishni",
+   "w": [
+    "Guruhga xos antigenni",
+    "Kapsid oqsillarini kodlashni",
+    "Hujayra siklini boshqarishni"
+   ],
+   "x": "«pentonlar va tolalar gemagglyutinatsiyalovchi xususiyat hamda turga xos antigen va hujayra retseptoriga bog'lanishni ta'minlaydi»"
+  }
+ ],
+ "067": [
+  {
+   "q": "Gepatit B virusi genomi qancha juft nukleotiddan iborat?",
+   "c": "3200 juft nukleotid",
+   "w": [
+    "120 juft nukleotid",
+    "100 juft nukleotid",
+    "50 juft nukleotid"
+   ],
+   "x": "«Gepatit B virusi genomi taxminan 3200 juft nukleotiddan iborat, halqasimon, qisman ikki zanjirli»"
+  },
+  {
+   "q": "Qaysi o'qish ramkasi teskari transkriptazani kodlaydi?",
+   "c": "P ramka",
+   "w": [
+    "S ramka",
+    "C ramka",
+    "X ramka"
+   ],
+   "x": "«P ramka DNK polimeraza, ya'ni teskari transkriptazani, X ramka regulyator X oqsilni kodlaydi»"
+  },
+  {
+   "q": "Yadro oqsilining nechta dimeri ikosaedral kapsid yig'adi?",
+   "c": "120 ta dimer",
+   "w": [
+    "50 ta dimer",
+    "100 ta dimer",
+    "8 ta dimer"
+   ],
+   "x": "«Yadro oqsili kapsidni hosil qiladi, 120 ta dimer ikosaedral kapsid yig'adi»"
+  },
+  {
+   "q": "Pre-yadro oqsilining qirqilishi qaysi markerni hosil qiladi?",
+   "c": "HBeAg markeri",
+   "w": [
+    "HBsAg markeri",
+    "Anti-HBc markeri",
+    "X oqsil markeri"
+   ],
+   "x": "«Pre-yadro oqsilining qirqilishi HBeAg ni hosil qiladi, u virus faolligining markeri»"
+  },
+  {
+   "q": "Gepatit B virusida kvazituriylar nima uchun hosil bo'ladi?",
+   "c": "Teskari transkriptaza xatolarni tuzatmaydi",
+   "w": [
+    "Ramkalar bir-birini qoplaydi",
+    "Genom nukleokapsid ichida joylashadi",
+    "Yuza oqsili glikozillanadi"
+   ],
+   "x": "«Teskari transkriptaza xatolarni tuzatmagani uchun virus ko'p variantlar, ya'ni kvazituriylar, shaklida mavjud»"
+  },
+  {
+   "q": "Kovalent yopiq halqasimon DNK virus uchun qanday vazifa bajaradi?",
+   "c": "Transkripsiya uchun qolip bo'ladi",
+   "w": [
+    "Xromosomaga qo'shilish nishoni",
+    "Kapsid oqsilini kodlaydi",
+    "Dori chidamliligini belgilaydi"
+   ],
+   "x": "«Bu molekula virus transkripsiyasi uchun qolip va infeksiya doimiyligining asosi»"
+  },
+  {
+   "q": "Gepatit B virusi genotiplarga bo'linishi uchun genom ketma-ketligi qancha farq qilishi kerak?",
+   "c": "8 foizdan ortiq",
+   "w": [
+    "50 foizdan ortiq",
+    "100 foizdan ortiq",
+    "8 foizdan kam"
+   ],
+   "x": "«Gepatit B virusi genomi ketma-ketligi 8 foizdan ortiq farq qilganda genotiplarga bo'linadi»"
+  },
+  {
+   "q": "Hujayra xromosomasiga qo'shilgan virus DNKsi nimani sintezlashi mumkin?",
+   "c": "Yuza oqsilini",
+   "w": [
+    "Yadro oqsilini",
+    "Teskari transkriptazani",
+    "Pre-yadro oqsilini"
+   ],
+   "x": "«Integratsiyalangan DNK yuza oqsilini sintezlashi mumkin»"
+  },
+  {
+   "q": "X oqsil qaysi jarayonda ishtirok etishi mumkin?",
+   "c": "Saraton rivojlanishida",
+   "w": [
+    "Kapsid yig'ilishida",
+    "Yuza oqsili sintezida",
+    "Dimer hosil bo'lishida"
+   ],
+   "x": "«U virus ko'payishi uchun kerak va hepatotsit saraton rivojlanishida ishtirok etishi mumkin»"
+  },
+  {
+   "q": "Teskari transkriptaza pregenom RNKdan avval qaysi zanjirni sintezlaydi?",
+   "c": "Manfiy DNK zanjirini",
+   "w": [
+    "Musbat DNK zanjirini",
+    "Pregenom RNK zanjirini",
+    "Kovalent yopiq zanjirni"
+   ],
+   "x": "«Teskari transkriptaza pregenom RNKdan manfiy DNK zanjirini, so'ng qisqa musbat zanjirni sintezlaydi»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Hozirgi gepatit B vaksinasi qaysi turga mansub?",
+   "c": "Rekombinant HBsAg vaksinasi",
+   "w": [
+    "Eski plazma vaksinasi",
+    "Qon mahsulotidan vaksina",
+    "Kombinatsiyalangan vaksina"
+   ],
+   "x": "«Hozirgi gepatit B vaksinasi rekombinant, ya'ni gen injeneriyasi bilan olingan yuza antigenidan iborat»"
+  },
+  {
+   "q": "Gepatit B emlash sxemasi nechta dozadan iborat?",
+   "c": "Uch dozadan",
+   "w": [
+    "Ikki dozadan",
+    "Bir dozadan",
+    "Yuqori dozadan"
+   ],
+   "x": "«sxema uch dozadan iborat: 0, 1 va 6 oy yoki bolalarda taqvimga mos»"
+  },
+  {
+   "q": "Yangi tug'ilgan bolaga birinchi doza qancha vaqt ichida beriladi?",
+   "c": "24 soat ichida",
+   "w": [
+    "6 soat ichida",
+    "10 soat ichida",
+    "90 soat ichida"
+   ],
+   "x": "«Tug'ruqdan keyin dastlabki 24 soat ichida birinchi dozaning berilishi onadan bolaga yuqishning oldini olishda hal qiluvchi»"
+  },
+  {
+   "q": "Gepatit B vaksinasi nima uchun muzlatilmaydi?",
+   "c": "Alyuminiy adyuvanti buziladi",
+   "w": [
+    "Sovuq zanjir buziladi",
+    "Harorat qayd etilmaydi",
+    "Muddati o'tgan flakon"
+   ],
+   "x": "«Vaksina 2–8 °C da saqlanadi, muzlatilmaydi, chunki alyuminiy adyuvanti buziladi va faolligi pasayadi»"
+  },
+  {
+   "q": "Emlanganlarning qancha qismi yetarli antitelo hosil qilmaydi?",
+   "c": "5–10 foizi",
+   "w": [
+    "90 foizi",
+    "2–8 foizi",
+    "24 foizi"
+   ],
+   "x": "«Emlanganlarning 5–10 foizi yetarli antitelo hosil qilmaydi»"
+  },
+  {
+   "q": "Himoya titri ko'pincha qancha miqdordan yuqori bo'ladi?",
+   "c": "10 xalqaro birlik/litr",
+   "w": [
+    "24 xalqaro birlik/litr",
+    "90 xalqaro birlik/litr",
+    "6 xalqaro birlik/litr"
+   ],
+   "x": "«Himoya titri ko'pincha 10 xalqaro birlik/litrdan yuqori»"
+  },
+  {
+   "q": "HBsAg musbat ona bolasiga vaksina bilan birga nima yuboriladi?",
+   "c": "Gepatit B immunoglobulini",
+   "w": [
+    "Kuchaytiruvchi doza vaksinasi",
+    "Pre-S antigenli vaksina",
+    "Alyuminiy adyuvantli vaksina"
+   ],
+   "x": "«HBsAg musbat ona bolasiga vaksina bilan birga maxsus gepatit B immunoglobulini ham yuboriladi»"
+  },
+  {
+   "q": "Dumba mushagiga yuborish nimaga olib keladi?",
+   "c": "Samaradorlikni pasaytiradi",
+   "w": [
+    "Antitelo hosil qiladi",
+    "Og'ir allergik reaksiya",
+    "Sxemani buzgan holat"
+   ],
+   "x": "«Dumba mushagiga yuborish samaradorlikni pasaytiradi»"
+  },
+  {
+   "q": "Gepatit B emlashiga qaysi holat qarshi ko'rsatma hisoblanadi?",
+   "c": "Oldingi dozaga og'ir allergiya",
+   "w": [
+    "Yengil shamollash",
+    "Surunkali jigar kasalligi",
+    "Immuniteti pasayganlik"
+   ],
+   "x": "«Qarshi ko'rsatmalar: oldingi dozaga yoki tarkibiga og'ir allergiya, o'tkir og'ir isitmali kasallik»"
+  },
+  {
+   "q": "Igna jarohatidan keyin emlanmagan odamga nima beriladi?",
+   "c": "Immunoglobulin va birinchi doza",
+   "w": [
+    "Faqat to'liq sxema takrori",
+    "Kuchaytiruvchi doza va titr",
+    "Yuqori doza va sxema takrori"
+   ],
+   "x": "«Emlanmagan yoki titri noma'lum odam xavfli kontaktdan keyin, ya'ni igna jarohati yoki jinsiy aloqa, gepatit B immunoglobulini va birinchi vaksina dozasini»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Onkogen viruslar nuklein kislota turiga qarab qanday guruhlarga bo'linadi?",
+   "c": "DNK va RNK saqlovchi viruslar",
+   "w": [
+    "Yuqori va past xavfli viruslar",
+    "Abortiv va latent viruslar",
+    "Papilloma va gerpes viruslari"
+   ],
+   "x": "«Onkogen viruslar nuklein kislota turiga qarab ikki guruhga bo'linadi: DNK saqlovchi onkoviruslar va RNK saqlovchi onkoviruslar»"
+  },
+  {
+   "q": "Papilloma virusining E6 va E7 oqsillari qaysi supressor oqsillarni faolsizlantiradi?",
+   "c": "p53 va Rb",
+   "w": [
+    "E1A va E1B",
+    "src va tax",
+    "p53 va src"
+   ],
+   "x": "«Papilloma virusining E6 va E7 oqsillari p53 va Rb supressor oqsillarini faolsizlantiradi»"
+  },
+  {
+   "q": "HTLV-1 hujayra gen ifodasini qaysi oqsil orqali o'zgartiradi?",
+   "c": "tax oqsili",
+   "w": [
+    "src oqsili",
+    "E6 oqsili",
+    "Katta T-antigen"
+   ],
+   "x": "«HTLV-1 virus tax oqsili orqali hujayra gen ifodasini o'zgartiradi»"
+  },
+  {
+   "q": "Rous sarkomasi virusi tarkibidagi virusli onkogen qaysi?",
+   "c": "src genli virus",
+   "w": [
+    "tax genli virus",
+    "p53 genli virus",
+    "Rb genli virus"
+   ],
+   "x": "«tarkibida virusli onkogen bor, masalan src genli Rous sarkomasi virusi»"
+  },
+  {
+   "q": "Sekin transformatsiyalovchi retroviruslar hujayrani qanday transformatsiyalaydi?",
+   "c": "Provirus protoonkogenni faollashtiradi",
+   "w": [
+    "Virusli onkogenni olib keladi",
+    "Supressor oqsillarni bog'laydi",
+    "Yallig'lanish va fibroz chaqiradi"
+   ],
+   "x": "«Sekin transformatsiyalovchi viruslarda onkogen yo'q, lekin provirus hujayra protoonkogeni yonida integratsiyalanib, uni faollashtiradi»"
+  },
+  {
+   "q": "Bachadon bo'yni saratonining ko'pchiligini papilloma virusining qaysi turlari chaqiradi?",
+   "c": "16 va 18 turlari",
+   "w": [
+    "6 va 11 turlari",
+    "16 va 6 turlari",
+    "18 va 11 turlari"
+   ],
+   "x": "«Yuqori xavfli turlar, ayniqsa 16 va 18, bachadon bo'yni saratonining ko'pchiligini chaqiradi»"
+  },
+  {
+   "q": "Gepatit C virusi jigar saratonini qanday mexanizm bilan chaqiradi?",
+   "c": "Surunkali yallig'lanish va fibroz orqali",
+   "w": [
+    "Xromosomaga integratsiya orqali",
+    "tax oqsili orqali",
+    "Protoonkogenni faollashtirish orqali"
+   ],
+   "x": "«xromosomaga qo'shilmaydi, jigar saratoni surunkali yallig'lanish va fibroz orqali rivojlanadi»"
+  },
+  {
+   "q": "Kaposi sarkomasi qaysi virus bilan bog'liq?",
+   "c": "Gerpesvirus 8",
+   "w": [
+    "Epshteyn-Barr virusi",
+    "HTLV-1 virusi",
+    "Gepatit C virusi"
+   ],
+   "x": "«Gerpesvirus 8, ya'ni Kaposi sarkomasi bilan bog'liq gerpesvirus, endoteliy hujayralarini zararlab, Kaposi sarkomasi va ba'zi limfomalarni chaqiradi»"
+  },
+  {
+   "q": "Burkitt limfomasi va nazofaringeal karsinoma qaysi virus bilan bog'liq?",
+   "c": "Epshteyn-Barr virusi",
+   "w": [
+    "Gerpesvirus 8",
+    "HTLV-1 virusi",
+    "Gepatit B virusi"
+   ],
+   "x": "«Epshteyn-Barr virusi B-limfotsitlarni zararlab, Burkitt limfomasi, Hodgkin limfomasi, nazofaringeal karsinoma»"
+  },
+  {
+   "q": "OIV qanday mexanizm bilan Kaposi sarkomasi xavfini oshiradi?",
+   "c": "Immun tanqisligi orqali",
+   "w": [
+    "To'g'ridan-to'g'ri onkogenlik orqali",
+    "Xromosomaga integratsiya orqali",
+    "Supressor genni bog'lash orqali"
+   ],
+   "x": "«OIV to'g'ridan-to'g'ri onkogen emas, lekin immun tanqisligi orqali Kaposi sarkomasi, limfoma va bachadon bo'yni saratoni xavfini oshiradi»"
+  }
+ ],
+ "070": [
+  {
+   "q": "Parvovirus B19 kapsidi qaysi oqsillardan tashkil topgan?",
+   "c": "VP1 va VP2 oqsillari",
+   "w": [
+    "NS1 va VP1 oqsillari",
+    "NS1 va VP2 oqsillari",
+    "P antigeni va NS1"
+   ],
+   "x": "«Kapsid VP1 va VP2 oqsillaridan tashkil topgan»"
+  },
+  {
+   "q": "Parvovirus B19 ning hujayra retseptori nima?",
+   "c": "P antigeni",
+   "w": [
+    "VP2 kapsid oqsili",
+    "Immun komplekslar",
+    "IgG antitelolari"
+   ],
+   "x": "«Retseptori eritrotsitlarning P antigeni, shuning uchun virus eritroid avlod hujayralariga tropik»"
+  },
+  {
+   "q": "Parvovirus B19 asosan qanday yo'l bilan yuqadi?",
+   "c": "Respirator tomchi orqali",
+   "w": [
+    "Qon mahsulotlari orqali",
+    "Onadan homilaga",
+    "Kontakt orqali"
+   ],
+   "x": "«Yuqish asosan respirator tomchi orqali, kamdan-kam hollarda qon va qon mahsulotlari»"
+  },
+  {
+   "q": "Parvovirus B19 bilan kasallangan bemor qaysi davrda yuqumli bo'ladi?",
+   "c": "Toshma paydo bo'lishidan oldin",
+   "w": [
+    "Toshma boshlangandan keyin",
+    "Aplastik inqiroz davrida",
+    "Antitelo paydo bo'lgandan keyin"
+   ],
+   "x": "«Bemor toshma paydo bo'lishidan oldin yuqumli, toshma boshlanganda esa yuqumlilik tugaydi»"
+  },
+  {
+   "q": "Qaysi holatda virus o'tkir aplastik inqirozga olib keladi?",
+   "c": "Gemolitik kasallikda",
+   "w": [
+    "Sog'lom odamda",
+    "Homiladorlikda",
+    "Yuqumli eritemada"
+   ],
+   "x": "«Sog'lom odamda bu e'tiborga olinmaydi, gemolitik kasallikda esa o'tkir aplastik inqirozga olib keladi»"
+  },
+  {
+   "q": "Kattalarda parvovirus infeksiyasi ko'pincha qaysi belgi bilan kechadi?",
+   "c": "Bo'g'im og'rig'i va shishi",
+   "w": [
+    "Yuz va tana qizilligi",
+    "To'rsimon toshma belgisi",
+    "Gemoglobin keskin tushishi"
+   ],
+   "x": "«Kattalarda ko'pincha bo'g'im og'rig'i va shishi, simmetrik, qo'l va tizza bo'g'imlari»"
+  },
+  {
+   "q": "IgM antitelolari toshma boshlangandan keyin qancha vaqtda paydo bo'ladi?",
+   "c": "Yetti-o'n kunda",
+   "w": [
+    "Bir-uch haftada",
+    "Bir-uch kunda",
+    "Yetti-o'n haftada"
+   ],
+   "x": "«IgM toshma boshlangandan keyin yetti-o'n kunda paydo bo'ladi va bir necha oy saqlanadi»"
+  },
+  {
+   "q": "IgM manfiy va IgG musbat bo'lsa, qanday xulosa qilinadi?",
+   "c": "Oldingi infeksiya",
+   "w": [
+    "Yaqin infeksiya",
+    "Aplastik inqiroz",
+    "Surunkali infeksiya"
+   ],
+   "x": "«IgM musbat bo'lsa, yaqin infeksiya; IgM manfiy va IgG musbat bo'lsa, oldingi infeksiya»"
+  },
+  {
+   "q": "Aplastik inqiroz va surunkali infeksiyada nima ishlatiladi?",
+   "c": "Immunoglobulin va qon quyish",
+   "w": [
+    "Maxsus vaksina",
+    "Yallig'lanishga qarshi vositalar",
+    "Simptomatik davolash"
+   ],
+   "x": "«Aplastik inqiroz va surunkali infeksiyada intravenoz immunoglobulin va qon quyish ishlatiladi»"
+  },
+  {
+   "q": "Homiladorlikdagi infeksiya homilada qaysi holatga olib kelishi mumkin?",
+   "c": "Umumiy shish va o'lim",
+   "w": [
+    "Ko'p tug'ma nuqsonlar",
+    "Surunkali artropatiya",
+    "Eritrotsitlar aplaziyasi"
+   ],
+   "x": "«Homiladorlikda zararlanish homila anemiyasi, umumiy shish, ya'ni hydrops fetalis, va intrauterin o'limga olib kelishi mumkin»"
+  }
+ ]
+}

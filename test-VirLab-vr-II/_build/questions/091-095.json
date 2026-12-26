@@ -1,0 +1,532 @@
+{
+ "091": [
+  {
+   "q": "RNK viruslari genomini qaysi ferment ko'paytiradi?",
+   "c": "RNK-bog'liq RNK polimerazasi",
+   "w": [
+    "DNK-bog'liq DNK polimerazasi",
+    "hujayra DNK-polimerazasi",
+    "integraza fermenti"
+   ],
+   "x": "«RNK viruslari genomini o'z RNK-bog'liq RNK polimerazasi (retroviruslarda teskari transkriptaza) bilan ko'paytiradi.»"
+  },
+  {
+   "q": "RNK viruslari genomining o'lchami qancha?",
+   "c": "7–32 ming nukleotid",
+   "w": [
+    "8–11 ming nukleotid",
+    "3–5 ming nukleotid",
+    "11–12 ming nukleotid"
+   ],
+   "x": "«Genom o'lchami 7–32 ming nukleotid. RNK polimeraza xatolarni deyarli tuzatmaydi, mutatsiya tezligi yuqori (10^-3–10^-5).»"
+  },
+  {
+   "q": "Rotavirus genomi nechta segmentdan iborat?",
+   "c": "11 segment",
+   "w": [
+    "8 segment",
+    "10 segment",
+    "12 segment"
+   ],
+   "x": "«Ikki zanjirli RNK viruslari (Reoviridae: rotavirus, reovirus, Colorado kana isitmasi virusi) segmentlangan genomga (rotavirusda 11 segment) va ikki qavatli kapsidga ega.»"
+  },
+  {
+   "q": "Musbat qutbli bir zanjirli RNK viruslari Baltimor tasnifining qaysi sinfiga kiradi?",
+   "c": "IV sinf: pikorna, flavi",
+   "w": [
+    "III sinf: reo, rotavirus",
+    "V sinf: ortomikso, paramikso",
+    "VI sinf: retroviruslar"
+   ],
+   "x": "«IV – musbat qutbli bir zanjirli RNK (pikorna, flavi, korona, toga, kalici)»"
+  },
+  {
+   "q": "Manfiy qutbli viruslar virion bilan birga nimani olib keladi?",
+   "c": "RNK-bog'liq RNK polimerazani",
+   "w": [
+    "teskari transkriptazani",
+    "integrazani",
+    "neyraminidazani"
+   ],
+   "x": "«Manfiy qutbli viruslar genomi mRNK ga komplementar, shuning uchun virion RNK-bog'liq RNK polimerazani olib keladi.»"
+  },
+  {
+   "q": "Koronaviruslarda mutatsiya tezligini nima kamaytiradi?",
+   "c": "korreksiyalovchi ekzonukleaza",
+   "w": [
+    "teskari transkriptaza fermenti",
+    "virus proteazasi fermenti",
+    "neyraminidaza fermenti"
+   ],
+   "x": "«Koronaviruslarda korreksiyalovchi ekzonukleaza mutatsiya tezligini kamaytiradi.»"
+  },
+  {
+   "q": "Retroviruslar DNK nusxasi hujayra genomiga qo'shilgach nima deb ataladi?",
+   "c": "provirus",
+   "w": [
+    "kvazitur",
+    "poliprotein",
+    "reassortant"
+   ],
+   "x": "«Retroviruslar musbat qutbli bir zanjirli RNK saqlaydi, lekin teskari transkriptaza yordamida DNK hosil qilib, uni hujayra genomiga qo'shadi (provirus).»"
+  },
+  {
+   "q": "RNK viruslarini aniqlashning asosiy usuli qaysi?",
+   "c": "real vaqtli RT-PZR",
+   "w": [
+    "elektron mikroskopiya",
+    "virus ajratish",
+    "serologiya (IgM, IgG)"
+   ],
+   "x": "«RNK viruslarini aniqlashning asosiy usuli RT-PZR (real vaqtli).»"
+  },
+  {
+   "q": "Ebola, Lassa va Qrim-Kongo viruslari bilan ishlash qaysi xavf darajasiga mos?",
+   "c": "to'rtinchi daraja",
+   "w": [
+    "ikkinchi daraja",
+    "uchinchi daraja",
+    "ikkinchi–uchinchi daraja"
+   ],
+   "x": "«gemorragik isitma viruslari (Ebola, Lassa, Qrim-Kongo) to'rtinchi daraja, SARS-CoV-2 ko'paytirish uchinchi daraja.»"
+  },
+  {
+   "q": "Qaysi viruslar dezinfektantlarga chidamli?",
+   "c": "pikorna, kalici, rotavirus",
+   "w": [
+    "ortomikso, paramikso, rabdo",
+    "flavi, korona, toga",
+    "filo, bunya, arena"
+   ],
+   "x": "«Qobiqli viruslar dezinfektantlarga sezgir, qobiqsiz (pikorna, kalici, rotavirus) chidamli.»"
+  },
+  {
+   "q": "Rotavirus bolalarda qanday kasallikni chaqiradi?",
+   "c": "og'ir ich ketishi",
+   "w": [
+    "leykemiya va miyelopatiya",
+    "orttirilgan immun tanqisligi",
+    "og'ir nafas kasalligi"
+   ],
+   "x": "«Rotavirus bolalarda og'ir ich ketishi sababchisi.»"
+  }
+ ],
+ "092": [
+  {
+   "q": "SARS-CoV-2 hujayra yuzasidagi qaysi retseptorga bog'lanadi?",
+   "c": "ACE2",
+   "w": [
+    "CD155",
+    "NTCP",
+    "sialik kislota"
+   ],
+   "x": "«gripp (sialik kislota), OIV (CD4, CCR5/CXCR4), SARS-CoV-2 (ACE2), poliovirus (CD155), HBV (NTCP).»"
+  },
+  {
+   "q": "Qaysi dorilar virusning hujayraga kirish bosqichini to'sadi?",
+   "c": "enfuvirtid, maravirok",
+   "w": [
+    "asiklovir, sofosbuvir",
+    "amantadin, oseltamivir",
+    "integraza, proteaza"
+   ],
+   "x": "«Kirish ingibitorlari (enfuvirtid, maravirok) shu bosqichni to'sadi.»"
+  },
+  {
+   "q": "Amantadin gripp virusining qaysi tuzilmasini to'sadi?",
+   "c": "M2 kanalini",
+   "w": [
+    "neyraminidazani",
+    "integrazani",
+    "proteazani"
+   ],
+   "x": "«Gripp M2 kanali orqali kislota virus ichiga kirib, ribonukleoproteinni ozod qiladi (amantadin M2 ni to'sadi).»"
+  },
+  {
+   "q": "Poks viruslar hujayraning qayerida ko'payadi?",
+   "c": "sitoplazmada",
+   "w": [
+    "yadroda",
+    "Golji apparatida",
+    "hujayra membranasida"
+   ],
+   "x": "«Poks viruslar sitoplazmada ko'payadi.»"
+  },
+  {
+   "q": "Poliprotein qaysi ferment ta'sirida bo'laklanadi?",
+   "c": "virus proteazasi",
+   "w": [
+    "teskari transkriptaza",
+    "integraza fermenti",
+    "neyraminidaza fermenti"
+   ],
+   "x": "«Ko'p RNK viruslarida bitta poliprotein hosil bo'lib, virus proteazasi bilan bo'laklanadi (picornavirus, flavivirus, OIV).»"
+  },
+  {
+   "q": "Qobiqsiz viruslar hujayradan ko'pincha qaysi jarayon natijasida chiqadi?",
+   "c": "hujayra lizisi",
+   "w": [
+    "kurtaklanish (budding)",
+    "retseptor endotsitozi",
+    "hujayra apoptozi"
+   ],
+   "x": "«Qobiqsiz viruslar ko'pincha hujayra lizisi bilan, qobiqli viruslar kurtaklanish (budding) bilan chiqadi»"
+  },
+  {
+   "q": "Poliovirus replikatsiya sikli qancha davom etadi?",
+   "c": "6–8 soat",
+   "w": [
+    "8–12 soat",
+    "18–24 soat",
+    "bir necha kun"
+   ],
+   "x": "«poliovirus 6–8 soat, gripp 8–12 soat, gerpes 18–24 soat, gepatit B bir necha kun.»"
+  },
+  {
+   "q": "Bitta hujayra qancha virion chiqarishi mumkin?",
+   "c": "100–10000 virion",
+   "w": [
+    "10–100 virion",
+    "8–12 virion",
+    "18–24 virion"
+   ],
+   "x": "«Bitta hujayra 100–10000 virion chiqarishi mumkin.»"
+  },
+  {
+   "q": "Quturish virusi qaysi hujayralarga tropizm namoyon qiladi?",
+   "c": "neyronlarga",
+   "w": [
+    "gepatotsitlarga",
+    "CD4 hujayralarga",
+    "sinsitiy hujayralarga"
+   ],
+   "x": "«gepatit B virusi gepatotsitlarga, OIV CD4 hujayralarga, quturish virusi neyronlarga.»"
+  },
+  {
+   "q": "Qaysi viruslar replikatsiyasini to'xtatib, hujayrada yashirinadi?",
+   "c": "gerpes viruslari",
+   "w": [
+    "poks viruslar",
+    "gripp viruslari",
+    "poliovirus"
+   ],
+   "x": "«Ayrim viruslar (gerpes) replikatsiyasini to'xtatib, hujayrada yashirinadi, immunitet susayganda qayta faollashadi.»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Hayotda quturish tashxisi uchun so'lak necha marta olinadi?",
+   "c": "3–4 marta",
+   "w": [
+    "1–2 marta",
+    "5–6 marta",
+    "7–10 marta"
+   ],
+   "x": "«so'lak (3–4 marta, turli kunlarda), bo'yin terisi biopsiyasi (soch follikulalari asosida nervlar)»"
+  },
+  {
+   "q": "Bo'yin terisi namunasi taxminan qanday o'lchamda olinadi?",
+   "c": "taxminan 5–6 mm",
+   "w": [
+    "kamida 10 mm",
+    "taxminan 3 mm",
+    "kamida 1 mm"
+   ],
+   "x": "«Ensa va bo'yin chegarasidan taxminan 5–6 mm li teri namunasi (kamida 10 ta soch follikulasi bilan) olinadi.»"
+  },
+  {
+   "q": "Qon PZR uchun yaroqsizligining sababi nima?",
+   "c": "qonda virus aniqlanmaydi",
+   "w": [
+    "so'lakda virus aniqlanadi",
+    "miyada virus ko'payadi",
+    "nervlarda virus aniqlanadi"
+   ],
+   "x": "«Virus qonda deyarli aniqlanmaydi (viremiya yo'q)»"
+  },
+  {
+   "q": "Antitelolar kasallikning qaysi haftasida paydo bo'ladi?",
+   "c": "ikkinchi haftasida",
+   "w": [
+    "birinchi haftasida",
+    "kasallikning davrida",
+    "o'limdan keyin"
+   ],
+   "x": "«Antitelolar kasallikning ikkinchi haftasida paydo bo'ladi»"
+  },
+  {
+   "q": "O'limdan keyin eng ishonchli namuna qaysi?",
+   "c": "bosh miya to'qimasi",
+   "w": [
+    "orqa miya suyuqligi",
+    "bo'yin terisi biopsiyasi",
+    "so'lak namunasi"
+   ],
+   "x": "«O'limdan keyin eng ishonchli namuna bosh miya to'qimasi: ammon shoxi (hippocampus), miyacha, miya poyasi»"
+  },
+  {
+   "q": "Gistologiyaning Negri tanachalarini aniqlashdagi kamchiligi nima?",
+   "c": "sezgirligi past",
+   "w": [
+    "aerozol xavfi yuqori",
+    "antitelolar kech rivojlanadi",
+    "namuna yaroqsiz bo'ladi"
+   ],
+   "x": "«Gistologiya Negri tanachalarini ko'rsatadi, lekin sezgirligi past.»"
+  },
+  {
+   "q": "Tishlagan hayvon tirik bo'lsa, necha kun kuzatiladi?",
+   "c": "10 kun",
+   "w": [
+    "7 kun",
+    "14 kun",
+    "30 kun"
+   ],
+   "x": "«Tishlagan hayvon tirik bo'lsa, 10 kun kuzatiladi»"
+  },
+  {
+   "q": "Miya to'qimasi uzoq saqlashda qaysi muhitda saqlanadi?",
+   "c": "50 foizli glitserinda",
+   "w": [
+    "10 foizli formalinda",
+    "tuzli eritmada",
+    "maxsus muhitda"
+   ],
+   "x": "«Miya to'qimasi 2–8 °C da yuboriladi, uzoq saqlashda muzlatiladi yoki 50 foizli glitserinda.»"
+  },
+  {
+   "q": "Juft zardob namunalari orasidagi interval qancha bo'ladi?",
+   "c": "7–10 kun",
+   "w": [
+    "1–2 kun",
+    "3–4 kun",
+    "14–21 kun"
+   ],
+   "x": "«Juft zardob (7–10 kun oralig'ida) antitelo oshishini ko'rsatadi.»"
+  },
+  {
+   "q": "Immunofluoressensiya kerak bo'lsa, biopsiya namunasi nimaga solinmaydi?",
+   "c": "formalinga",
+   "w": [
+    "tuzli eritmaga",
+    "maxsus muhitga",
+    "glitseringa"
+   ],
+   "x": "«Namuna steril tuzli eritmada namlangan salfetkada yoki maxsus muhitda 2–8 °C da yuboriladi (formalinga solinmaydi, agar immunofluoressensiya kerak bo'lsa).»"
+  }
+ ],
+ "094": [
+  {
+   "q": "QKGI da o'lim darajasi qancha foizgacha yetadi?",
+   "c": "10–40 foizgacha",
+   "w": [
+    "1–5 foizgacha",
+    "50–70 foizgacha",
+    "60–90 foizgacha"
+   ],
+   "x": "«Qrim-Kongo gemorragik isitmasi (QKGI) og'ir, o'lim darajasi 10–40 foizgacha yetadigan virusli infeksiya»"
+  },
+  {
+   "q": "Bemor bilan kontakt bo'lganlar necha kun kuzatiladi?",
+   "c": "14 kun",
+   "w": [
+    "7 kun",
+    "21 kun",
+    "10 kun"
+   ],
+   "x": "«Bemor bilan kontakt bo'lgan oila a'zolari, tibbiyot xodimlari, laborantlar ro'yxatga olinadi va 14 kun davomida kuzatiladi (harorat har kuni).»"
+  },
+  {
+   "q": "Laborator tasdiq uchun qancha qon yoki zardob olinadi?",
+   "c": "zardob 5 ml",
+   "w": [
+    "zardob 1 ml",
+    "qon 10 ml",
+    "qon 2 ml"
+   ],
+   "x": "«Namuna (qon yoki zardob, 5 ml) to'liq himoyada, o'tkir buyumsiz usulda olinadi.»"
+  },
+  {
+   "q": "Xona sirtlariga qaysi konsentratsiyali dezinfektant qo'llanadi?",
+   "c": "0,5–1 foiz natriy gipoxlorit",
+   "w": [
+    "5–10 foiz natriy gipoxlorit",
+    "10–40 foiz natriy gipoxlorit",
+    "1–5 foiz natriy gipoxlorit"
+   ],
+   "x": "«Xona sirtlari, jihozlar, polga dezinfektant (natriy gipoxlorit 0,5–1 foiz) bilan ishlov beriladi»"
+  },
+  {
+   "q": "Namuna qaysi toifadagi uch qatlamli qadoqqa solinadi?",
+   "c": "A toifa",
+   "w": [
+    "B toifa",
+    "II toifa",
+    "III toifa"
+   ],
+   "x": "«uch qatlamli qadoqqa (A toifa) solinadi va referens laboratoriyaga yuboriladi»"
+  },
+  {
+   "q": "Shubhali bemor qabul bo'limida birinchi navbatda nima qilinadi?",
+   "c": "darhol ajratiladi",
+   "w": [
+    "qon olinadi",
+    "davolash boshlanadi",
+    "tomir ichiga suyuqlik yuboriladi"
+   ],
+   "x": "«Shubhali bemor kasalxonaga kirganda qabul bo'limida boshqalardan darhol ajratiladi, alohida xonaga o'tkaziladi»"
+  },
+  {
+   "q": "Bemor qanday xonada yotqiziladi?",
+   "c": "manfiy bosimli xona",
+   "w": [
+    "umumiy ventilyatsiyali xona",
+    "qabul bo'limi",
+    "boshqa bo'limlar"
+   ],
+   "x": "«Bemor imkon bo'lsa alohida, ventilyatsiyalangan xonada (yaxshisi manfiy bosimli) yotqiziladi»"
+  },
+  {
+   "q": "Qaysi holat eng xavfli muolajalar qatoriga kiradi?",
+   "c": "o'tkir buyum jarohati",
+   "w": [
+    "tomir ichiga suyuqlik",
+    "simptomatik davo",
+    "hayotiy ko'rsatkichlarni baholash"
+   ],
+   "x": "«Eng xavfli: o'tkir buyum jarohati, qon va siydik bilan teriga tegish, intubatsiya, aspiratsiya, suyuqlik sachrashi.»"
+  },
+  {
+   "q": "QKGI bemorida asosiy davo qaysi?",
+   "c": "qo'llab-quvvatlovchi terapiya",
+   "w": [
+    "maxsus terapiya",
+    "ribavirin terapiyasi",
+    "kombinatsiyalangan terapiya"
+   ],
+   "x": "«Maxsus davo cheklangan: qo'llab-quvvatlovchi terapiya (suyuqlik, elektrolitlar, qon mahsulotlari, trombotsit, tuzatish)»"
+  },
+  {
+   "q": "Kana chaqishi so'nggi necha haftada so'raladi?",
+   "c": "so'nggi 2 haftada",
+   "w": [
+    "so'nggi 6 haftada",
+    "so'nggi 8 haftada",
+    "so'nggi 3 haftada"
+   ],
+   "x": "«Epidemiologik anamnez hal qiluvchi: so'nggi 2 haftada kana chaqishi, chorva so'yish, qurbonlik»"
+  }
+ ],
+ "095": [
+  {
+   "q": "SHHV kiyishda birinchi qadam nima?",
+   "c": "qo'l gigienasi",
+   "w": [
+    "xalat kiyish",
+    "qo'lqop kiyish",
+    "niqob kiyish"
+   ],
+   "x": "«Umumiy tavsiya etilgan kiyish tartibi: 1) qo'l gigienasi; 2) xalat yoki kombinezon;»"
+  },
+  {
+   "q": "Qo'lqop xalat yenglariga nisbatan qanday kiyiladi?",
+   "c": "yenglar ustidan",
+   "w": [
+    "yenglar ichidan",
+    "bilak ustidan",
+    "yenglar bilan birga"
+   ],
+   "x": "«Qo'lqop xalat yenglarining ustidan kiyiladi, bilak ochiq qolmaydi.»"
+  },
+  {
+   "q": "SHHV yechishda birinchi bo'lib nima yechiladi?",
+   "c": "qo'lqop",
+   "w": [
+    "xalat",
+    "niqob yoki respirator",
+    "ko'zoynak yoki qalqon"
+   ],
+   "x": "«yechish tartibi esa qo'lqop, qo'l gigienasi, ko'z himoyasi, xalat, niqob va yana qo'l gigienasidan iborat.»"
+  },
+  {
+   "q": "Qaysi bosqich eng xavfli hisoblanadi?",
+   "c": "yechish bosqichi",
+   "w": [
+    "kiyish bosqichi",
+    "tanlash bosqichi",
+    "o'qitish bosqichi"
+   ],
+   "x": "«Yechish eng xavfli bosqich, chunki ifloslangan yuza teriga tegishi mumkin.»"
+  },
+  {
+   "q": "Sovun va suv bilan qo'l yuvish qancha davom etadi?",
+   "c": "40–60 soniya",
+   "w": [
+    "20–30 soniya",
+    "10–15 soniya",
+    "10–20 soniya"
+   ],
+   "x": "«Sovun va suv bilan yuvish (40–60 soniya) yoki spirtli antiseptik (20–30 soniya) ishlatiladi.»"
+  },
+  {
+   "q": "Respirator o'lchamini topish uchun xodim qaysi testdan o'tadi?",
+   "c": "moslik testi",
+   "w": [
+    "bosim testi",
+    "aerozol testi",
+    "zichlik testi"
+   ],
+   "x": "«Har bir xodim o'ziga mos o'lchamni topish uchun moslik testidan (fit-test) o'tadi.»"
+  },
+  {
+   "q": "Ikki juft qo'lqopda tashqi qo'lqop ifloslangach, qaysi qo'lqop himoya qiladi?",
+   "c": "ichki qo'lqop",
+   "w": [
+    "tashqi qo'lqop",
+    "xalat yenglari",
+    "bir martalik bahila"
+   ],
+   "x": "«tashqi qo'lqop ifloslanganda yechilib, ichki qo'lqop himoya qiladi.»"
+  },
+  {
+   "q": "Ishlatilgan bir martalik SHHV qanday chiqindi hisoblanadi?",
+   "c": "xavfli tibbiy chiqindi",
+   "w": [
+    "umumiy chiqindi",
+    "qayta ishlanadigan material",
+    "dezinfeksiyalangan buyum"
+   ],
+   "x": "«Ishlatilgan bir martalik SHHV xavfli tibbiy chiqindi sifatida maxsus idish (sariq paket) ga tashlanadi, avtoklavlanadi yoki yoqiladi.»"
+  },
+  {
+   "q": "To'rtinchi darajali laboratoriyada qanday kiyim ishlatiladi?",
+   "c": "to'liq berk kostyum",
+   "w": [
+    "suv o'tkazmaydigan xalat",
+    "ikki juft qo'lqop",
+    "bosh qopqog'i"
+   ],
+   "x": "«To'rtinchi darajali laboratoriyada to'liq berk kostyum bosimli, dushdan o'tish bilan.»"
+  },
+  {
+   "q": "Xavfsizlikda birinchi navbatda qaysi choralar qo'llanadi?",
+   "c": "muhandislik choralari",
+   "w": [
+    "shaxsiy himoya vositalari",
+    "qo'l gigienasi",
+    "dezinfeksiya choralari"
+   ],
+   "x": "«birinchi navbatda muhandislik choralari (biologik xavfsizlik shkafi, ventilyatsiya) va to'g'ri ish texnikasi»"
+  },
+  {
+   "q": "Aerozol xavfi bo'lsa qaysi himoya vositasi tanlanadi?",
+   "c": "respirator",
+   "w": [
+    "xalat",
+    "ko'zoynak",
+    "bosh qopqog'i"
+   ],
+   "x": "«aerozol xavfi bo'lsa respirator, sachrash xavfi bo'lsa ko'z va yuz himoyasi»"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+  "011": [
+    {
+      "q": "Birinchi ilmiy vaksinatsiya qaysi yilda o'tkazilgan?",
+      "c": "1796 yilda",
+      "w": [
+        "1885 yilda",
+        "1892 yilda",
+        "1898 yilda"
+      ],
+      "x": "«1796 yilda Edvard Jenner sigir chechagi bilan zararlanganlarning chechakdan himoyalanishini kuzatib, bolaga sigir chechagi materialini kiritdi.»"
+    },
+    {
+      "q": "Chechakka qarshi ommaviy emlash kasallikni butunlay yo'q qilishga qaysi yilda olib keldi?",
+      "c": "1980 yilda",
+      "w": [
+        "1983 yilda",
+        "1933 yilda",
+        "1957 yilda"
+      ],
+      "x": "«Keyinchalik chechakka qarshi ommaviy emlash 1980 yilda kasallikni butunlay yo'q qilishga olib keldi, bu inson tarixidagi yagona holat.»"
+    },
+    {
+      "q": "Paster quturishga qarshi vaksinada nimadan foydalangan?",
+      "c": "Quritilgan quyon orqa miyasi",
+      "w": [
+        "Sigir chechagi materiali",
+        "Tovuq embrioni kulturasi",
+        "Susaytirilgan sariq isitma virusi"
+      ],
+      "x": "«1885 yilda quturishga qarshi vaksinani (quritilgan quyon orqa miyasi bilan susaytirilgan virus) odamga qo'lladi.»"
+    },
+    {
+      "q": "Ivanovskiy tamaki mozaika qo'zg'atuvchisining qaysi xususiyatini ko'rsatdi?",
+      "c": "Bakteriyani ushlovchi filtrdan o'tishini",
+      "w": [
+        "Hujayra kulturasida ko'payishini",
+        "Elektron mikroskopda ko'rinishini",
+        "Bakteriyalarni yo'q qilishini"
+      ],
+      "x": "«1892 yilda Dmitriy Ivanovskiy tamaki mozaika kasalligining qo'zg'atuvchisi bakteriyani ushlovchi filtrdan o'tishini ko'rsatdi.»"
+    },
+    {
+      "q": "Tuort va d'Erell 1915–1917 yillarda nimani kashf etdi?",
+      "c": "Bakteriyalarni yo'q qiluvchi viruslarni",
+      "w": [
+        "Odam virusini birinchi marta",
+        "Poliovirusni kulturada o'stirishni",
+        "Oyoq-og'iz kasalligi virusini"
+      ],
+      "x": "«1915–1917 yillarda Tuort va d'Erell bakteriyalarni yo'q qiluvchi viruslar (bakteriofaglar) ni kashf etdi.»"
+    },
+    {
+      "q": "Teskari transkriptazani 1970 yilda kimlar kashf etdi?",
+      "c": "Baltimor va Temin",
+      "w": [
+        "Xershi va Chase",
+        "Enders va Robbins",
+        "Leffler va Frosh"
+      ],
+      "x": "«Baltimor va Temin teskari transkriptazani kashf etdi (1970), markaziy dogma kengaydi.»"
+    },
+    {
+      "q": "Tovuq embrionida virus o'stirish usuli kim tomonidan 1931 yilda ishlab chiqilgan?",
+      "c": "Gudpasteur",
+      "w": [
+        "Stenli va Teyler",
+        "Mullis va Sabin",
+        "Beyerink va Rid"
+      ],
+      "x": "«Tovuq embrionida virus o'stirish (Gudpasteur, 1931) va hujayra kulturasi usullari (Enders, Uoller, Robbins, 1949) viruslarni laboratoriyada ko'paytirish va o'rganishga imkon berdi.»"
+    },
+    {
+      "q": "Gepatit C hozir qancha holatda davolanadi?",
+      "c": "95 foizdan yuqori holatlarda",
+      "w": [
+        "50 foizdan yuqori holatlarda",
+        "75 foizdan yuqori holatlarda",
+        "85 foizdan yuqori holatlarda"
+      ],
+      "x": "«Gepatit C hozir 95 foizdan yuqori holatlarda davolanadi.»"
+    },
+    {
+      "q": "1977 yilda yaratilgan asiklovir qaysi infeksiyaga qarshi qo'llanadi?",
+      "c": "Gerpes",
+      "w": [
+        "Gepatit C",
+        "Gripp",
+        "Poliomielit"
+      ],
+      "x": "«1960-yillarda birinchi antiviral dorilar (idoksuridin), 1977 yilda asiklovir (gerpes) yaratildi.»"
+    },
+    {
+      "q": "Biologik xavfsizlik darajalari (BSL-1–4) tizimi qaysi davrda shakllandi?",
+      "c": "XX asrning ikkinchi yarmida",
+      "w": [
+        "XIX asr oxirida",
+        "XX asrning boshlarida",
+        "2020 yildan keyin"
+      ],
+      "x": "«Biologik xavfsizlik shkaflari, xavf guruhlari va xavfsizlik darajalari (BSL-1–4) tizimi XX asrning ikkinchi yarmida shakllandi.»"
+    },
+    {
+      "q": "Tamaki mozaika virusi elektron mikroskopda birinchi marta qaysi yilda ko'rindi?",
+      "c": "1939 yilda",
+      "w": [
+        "1935 yilda",
+        "1931 yilda",
+        "1949 yilda"
+      ],
+      "x": "«1930-yillarda elektron mikroskop yaratildi, 1939 yilda tamaki mozaika virusi birinchi marta ko'rindi.»"
+    }
+  ],
+  "012": [
+    {
+      "q": "Qizamiq virusi qaysi avlodga mansub?",
+      "c": "Morbillivirus avlodiga",
+      "w": [
+        "Parvovirus avlodiga",
+        "Enterovirus avlodiga",
+        "Paramiksovirus avlodiga"
+      ],
+      "x": "«Qizamiq virusi Morbillivirus avlodiga mansub, genomi bir zanjirli manfiy RNKdan iborat.»"
+    },
+    {
+      "q": "Qizamiqdan keyin hosil bo'lgan immunitet nima uchun umrbod saqlanadi?",
+      "c": "Bitta serotipga ega bo'lgani",
+      "w": [
+        "Antitelolar kesishmagani",
+        "Qobiqsiz virus bo'lgani",
+        "Beqaror virus bo'lgani"
+      ],
+      "x": "«Bitta serotipga ega bo'lgani sababli emlash yoki kasallikdan keyin hosil bo'lgan immunitet umrbod saqlanadi.»"
+    },
+    {
+      "q": "Bemor toshma chiqishidan taxminan necha kun oldin yuqumli bo'ladi?",
+      "c": "To'rt kun",
+      "w": [
+        "Besh kun",
+        "Yetti kun",
+        "28 kun"
+      ],
+      "x": "«Bemor toshma chiqishidan taxminan to'rt kun oldin va to'rt kun keyin yuqumli bo'ladi.»"
+    },
+    {
+      "q": "Qizamiqni tasdiqlash uchun qaysi tahlil oltin standart hisoblanadi?",
+      "c": "IgM antitelolarni aniqlash",
+      "w": [
+        "IgG antitelolarni aniqlash",
+        "Virusni kulturada ajratish",
+        "Gemagglyutinatsiyani to'xtatish"
+      ],
+      "x": "«Immunoferment tahlilida IgM antitelolarni aniqlash tasdiqlash uchun oltin standart hisoblanadi.»"
+    },
+    {
+      "q": "IgM natijasi ishonchliroq bo'lishi uchun qon qachon olinadi?",
+      "c": "Toshma chiqqandan keyin 4 kundan 28 kungacha",
+      "w": [
+        "Toshma chiqqandan keyin 1 kundan 3 kungacha",
+        "Toshma chiqqandan keyin 7 kundan 14 kungacha",
+        "Toshma chiqqandan keyin 28 kundan 60 kungacha"
+      ],
+      "x": "«Qon toshma chiqqandan keyin 4 kundan 28 kungacha olinsa, natija ishonchliroq bo'ladi.»"
+    },
+    {
+      "q": "Zardob muz elementi ustida qancha muddatgacha saqlanishi mumkin?",
+      "c": "48 soatgacha",
+      "w": [
+        "24 soatgacha",
+        "Yetti kungacha",
+        "Besh soatgacha"
+      ],
+      "x": "«Zardob muz elementi ustida 48 soatgacha, sovutgichda yetti kungacha saqlanishi mumkin, uzoq muddat uchun esa muzlatiladi.»"
+    },
+    {
+      "q": "Siydikdan virus ajratish qachon muvaffaqiyatli bo'ladi?",
+      "c": "Toshma boshlanganidan keyingi besh kunigacha",
+      "w": [
+        "Toshma boshlanganidan keyingi yetti kunigacha",
+        "Toshma boshlanganidan keyingi 28 kunigacha",
+        "Toshma boshlanishidan oldingi besh kunda"
+      ],
+      "x": "«Siydik kasallikning dastlabki, toshma boshlanganidan keyingi besh kunigacha olinganda ajratish muvaffaqiyatli bo'ladi.»"
+    },
+    {
+      "q": "Siydik suspenziyasi uzoqroq saqlash uchun qanday haroratda muzlatiladi?",
+      "c": "Minus 70 darajada",
+      "w": [
+        "Minus 20 darajada",
+        "4–8 darajada",
+        "37 darajada"
+      ],
+      "x": "«Suspenziya 48 soatgacha sovutgichda saqlanadi yoki minus 70 darajada muzlatilib, quruq muzda yuboriladi.»"
+    },
+    {
+      "q": "Genotiplash uchun qizamiq virusining qaysi gen qismi sekvenlanadi?",
+      "c": "Nukleoprotein geni",
+      "w": [
+        "Qobiq oqsili geni",
+        "Polimeraza geni",
+        "Qo'shuvchi oqsil geni"
+      ],
+      "x": "«Musbat namunalar genotiplash uchun nukleoprotein geni qismini sekvenirlashga yuboriladi.»"
+    },
+    {
+      "q": "Toshmali kasalliklarda qizamiq bilan birga qaysi infeksiya uchun tekshiruv o'tkaziladi?",
+      "c": "Qizilcha",
+      "w": [
+        "Denge",
+        "Parvovirus B19",
+        "Enterovirus infeksiyasi"
+      ],
+      "x": "«Toshmali kasalliklarda qizamiq va qizilcha uchun birga tekshiruv o'tkaziladi, bu noto'g'ri tashxis xavfini kamaytiradi.»"
+    }
+  ],
+  "013": [
+    {
+      "q": "Virion nima?",
+      "c": "Hujayradan tashqaridagi yuqumli zarracha",
+      "w": [
+        "Hujayra ichidagi replikatsiya shakli",
+        "Xo'jayin DNKsiga qo'shilgan shakl",
+        "Genomsiz bo'sh kapsid"
+      ],
+      "x": "«Virion virusning hujayradan tashqaridagi to'liq shakllangan, yuqumli zarrachasi bo'lib, nuklein kislota va uni o'rovchi oqsil qavatidan iborat.»"
+    },
+    {
+      "q": "Nukleokapsid nimadan iborat?",
+      "c": "Genom va kapsid birgalikda",
+      "w": [
+        "Kapsid va lipid qobiq birgalikda",
+        "Genom va lipid qavat birgalikda",
+        "Kapsomerlar va glikoproteinlar birgalikda"
+      ],
+      "x": "«Kapsid kapsomerlardan hosil bo'ladi va genomni himoya qiladi. Nukleokapsid — genom va kapsid birgalikda.»"
+    },
+    {
+      "q": "Qobiqli viruslarda lipid qavat qayerdan olinadi?",
+      "c": "Xo'jayin membranasidan",
+      "w": [
+        "Virus genomidan",
+        "Kapsid oqsillaridan",
+        "Virion glikoproteinlaridan"
+      ],
+      "x": "«Qobiqli viruslarda lipid qavat xo'jayin membranasidan olinadi va virus glikoproteinlari bilan to'ldiriladi.»"
+    },
+    {
+      "q": "Ba'zi gigant viruslarning o'lchami qancha?",
+      "c": "1 mikrometrdan katta",
+      "w": [
+        "200–400 nm gacha",
+        "20–30 nm gacha",
+        "1 mikrometrdan kichik"
+      ],
+      "x": "«O'lchami 20–30 nm (parvovirus) dan 200–400 nm gacha, ba'zi gigant viruslarda 1 mikrometrdan katta.»"
+    },
+    {
+      "q": "Hujayrada virion ko'rinishi yo'qoladigan bosqich qanday ataladi?",
+      "c": "Eclipse fazasi",
+      "w": [
+        "Replikatsiya fazasi",
+        "Yig'ilish fazasi",
+        "Kurtaklanish fazasi"
+      ],
+      "x": "«Hujayrada virion ko'rinishi yo'qoladi (eclipse fazasi): kapsid ajraladi va genom replikatsiya qiladi.»"
+    },
+    {
+      "q": "Virion hujayradan qaysi usullar bilan chiqadi?",
+      "c": "Kurtaklanish yoki hujayra lizisi",
+      "w": [
+        "Endotsitoz yoki qo'shilish",
+        "Bog'lanish yoki yig'ilish",
+        "Sedimentatsiya yoki filtrlash"
+      ],
+      "x": "«Virion hayot sikli: bog'lanish retseptorga, kirish (endotsitoz yoki qo'shilish), kapsiddan ajralish, genom replikatsiyasi va ifodasi, yig'ilish, chiqish (kurtaklanish yoki hujayra lizisi).»"
+    },
+    {
+      "q": "Virus o'xshash zarrachalar (VLP) qaysi vaksinalar uchun ishlatiladi?",
+      "c": "Papilloma, gepatit B",
+      "w": [
+        "Gripp, gerpes, adeno",
+        "OIV, gripp, pikorna",
+        "Pikorna, adeno, gerpes"
+      ],
+      "x": "«VLP vaksinalar (papilloma, gepatit B) uchun ishlatiladi: ular yuqumli emas, lekin immunogen.»"
+    },
+    {
+      "q": "Quritish va issiqlikka sezgir viruslar qaysilar?",
+      "c": "Qobiqli viruslar",
+      "w": [
+        "Qobiqsiz viruslar",
+        "Gigant viruslar",
+        "Defektiv zarrachalar"
+      ],
+      "x": "«Virionlar tashqi muhitda har xil chidamlilikka ega: qobiqsiz viruslar (pikorna, adeno) chidamli, qobiqli viruslar (gripp, gerpes) quritish, issiqlik va dezinfektantlarga sezgir.»"
+    },
+    {
+      "q": "Yuqumli virion faqat qaysi usulda aniqlanadi?",
+      "c": "Hujayra kulturasida",
+      "w": [
+        "Elektron mikroskopiyada",
+        "PZR yordamida",
+        "Antigen testlarida"
+      ],
+      "x": "«Yuqumli virion faqat hujayra kulturasida aniqlanadi, PZR esa nuklein kislotani (virion yoki hujayra ichidagi genomni) ko'rsatadi.»"
+    },
+    {
+      "q": "Viroid nimadan iborat?",
+      "c": "Yalang'och halqasimon RNK",
+      "w": [
+        "Nuklein kislotasiz oqsil",
+        "Genom va kapsid",
+        "Lipid qobiq va DNK"
+      ],
+      "x": "«Viroidlar va prionlar virion hosil qilmaydi: viroid yalang'och halqasimon RNK, prion — nuklein kislotasiz oqsil.»"
+    }
+  ],
+  "014": [
+    {
+      "q": "Provirus DNK hujayrada qayerga qo'shiladi?",
+      "c": "Hujayra xromosomasiga",
+      "w": [
+        "Antitelo zanjiriga",
+        "Virus genomiga",
+        "Virus yuklamasiga"
+      ],
+      "x": "«Teskari transkripsiya natijasida provirus DNK hujayra xromosomasiga qo'shilib, umrbod saqlanadi.»"
+    },
+    {
+      "q": "Retrovirus virioni qanday RNK genomiga ega?",
+      "c": "Ikkita bir xil musbat RNK zanjiri",
+      "w": [
+        "Ikkita bir xil manfiy RNK zanjiri",
+        "Bitta musbat RNK zanjiri",
+        "Ikkita bir xil DNK zanjiri"
+      ],
+      "x": "«Virion qobiqli, ikkita bir xil musbat RNK zanjiri, teskari transkriptaza, integraza va proteazani saqlaydi.»"
+    },
+    {
+      "q": "Zararlanishdan keyin birinchi bo'lib nima aniqlanadi?",
+      "c": "Virus RNKsi",
+      "w": [
+        "p24 antigeni",
+        "Antitelolar",
+        "CD4 hujayralar soni"
+      ],
+      "x": "«Zararlanishdan keyin avval virus RNKsi, keyin p24 antigeni, undan keyin antitelolar aniqlanadi.»"
+    },
+    {
+      "q": "To'rtinchi avlod tizimlari nimalarni birga aniqlaydi?",
+      "c": "Antitelo va p24 antigenini",
+      "w": [
+        "Antitelo va virus RNKsini",
+        "Antigen va provirus DNKsini",
+        "CD4 va virus yuklamasini"
+      ],
+      "x": "«Hozirgi to'rtinchi avlod tizimlari antitelo va p24 antigenini birga aniqlab, deraza davrini qisqartiradi.»"
+    },
+    {
+      "q": "Ikki marta gumonli natijada qon qaysi usul bilan tekshiriladi?",
+      "c": "Polimeraza zanjir reaksiyasi",
+      "w": [
+        "Immunoferment tahlilini takrorlash",
+        "Immunoblot usulini takrorlash",
+        "Sekvenirlash tekshiruvini o'tkazish"
+      ],
+      "x": "«Ikki marta gumonli natija olinganda qon polimeraza zanjir reaksiyasi bilan tekshiriladi.»"
+    },
+    {
+      "q": "Onadan o'tgan antitelolar bolada necha oygacha saqlanishi mumkin?",
+      "c": "18 oygacha",
+      "w": [
+        "6 oygacha",
+        "12 oygacha",
+        "24 oygacha"
+      ],
+      "x": "«Onasi OIV bilan zararlangan bolalarda tashxis virusni to'g'ridan-to'g'ri aniqlovchi molekulyar usul bilan qo'yiladi. Antitelolar 18 oygacha onadan o'tgan bo'lishi mumkin.»"
+    },
+    {
+      "q": "Yangi tug'ilgan chaqaloqda antitelo testi nima uchun tashxis bera olmaydi?",
+      "c": "Antitelolar onadan o'tgani",
+      "w": [
+        "Virus RNKsi aniqlanmagani",
+        "Virus yuklamasi kamayganidan",
+        "CD4 hujayralar kamayganidan"
+      ],
+      "x": "«Onadan antitelolar bolaga homila davrida o'tgani uchun yangi tug'ilgan chaqaloqda antitelo testi tashxis bera olmaydi.»"
+    },
+    {
+      "q": "Donor qoni qanday tizimda skrining qilinadi?",
+      "c": "To'rtinchi avlod tizimida",
+      "w": [
+        "Immunoblot tizimida",
+        "Immunoximiluminessent tizimida",
+        "Molekulyar tahlil tizimida"
+      ],
+      "x": "«Donor qoni to'rtinchi avlod immunoferment tizimida skrining qilinadi. Natija manfiy bo'lsa, qon ishlatishga yaroqli deb baholanadi.»"
+    },
+    {
+      "q": "Zardoblar yakuniy natija chiqquncha qanday haroratda saqlanadi?",
+      "c": "Minus 20 darajada",
+      "w": [
+        "Minus 70 darajada",
+        "4–8 darajada",
+        "37 darajada"
+      ],
+      "x": "«Zardoblar yakuniy natija chiqquncha minus 20 darajada saqlanadi.»"
+    },
+    {
+      "q": "Soxta musbat natija nimadan kelib chiqishi mumkin?",
+      "c": "Autoimmun kasallik",
+      "w": [
+        "Deraza davri",
+        "Yuqori virus yuklamasi",
+        "Chidamlilik mutatsiyalari"
+      ],
+      "x": "«Soxta musbat natija autoimmun kasallik, homiladorlik, qayta emlashdan keyin yoki test tizimi xususiyatidan kelib chiqishi mumkin.»"
+    },
+    {
+      "q": "Immunoblotda faqat bitta zaif chiziq bo'lsa, natija qanday baholanadi?",
+      "c": "Gumonli",
+      "w": [
+        "Musbat",
+        "Manfiy",
+        "Tasdiqlangan"
+      ],
+      "x": "«Faqat bitta zaif chiziq bo'lsa, natija gumonli deb baholanadi va qayta tekshiruv rejalashtiriladi.»"
+    }
+  ],
+  "015": [
+    {
+      "q": "IFT to'plami qanday haroratda saqlanadi?",
+      "c": "2–8 °C haroratda",
+      "w": [
+        "Minus 20 °C haroratda",
+        "Minus 70 °C haroratda",
+        "37 °C haroratda"
+      ],
+      "x": "«To'plam kelganda qadoq butunligi, haroratlar, yaroqlilik muddati, partiya raqami va tarkib tekshiriladi. Odatda 2–8 °C da saqlanadi, muzlatilmaydi.»"
+    },
+    {
+      "q": "Plastinka ishlatishdan oldin qaysi haroratga keltiriladi?",
+      "c": "18–25 °C haroratga",
+      "w": [
+        "10–15 °C haroratga",
+        "30–35 °C haroratga",
+        "40–45 °C haroratga"
+      ],
+      "x": "«Plastinka quruq, germetik paketda saqlanadi, ishlatishdan oldin xona haroratiga (18–25 °C) keltiriladi, namlik kondensatsiyasidan saqlanadi.»"
+    },
+    {
+      "q": "Plastinka o'quvchi qaysi asosiy to'lqin uzunligida o'qiydi?",
+      "c": "450 nm",
+      "w": [
+        "620–630 nm",
+        "450–630 nm",
+        "450–620 nm"
+      ],
+      "x": "«Plastinka o'quvchi to'lqin uzunliklari (450 nm, ba'zan 620–630 nm referens) tekshiriladi.»"
+    },
+    {
+      "q": "Substrat qo'shilgach yorug'siz inkubatsiya qancha davom etadi?",
+      "c": "10–30 daqiqa",
+      "w": [
+        "15–30 daqiqa",
+        "3–5 daqiqa",
+        "40–60 daqiqa"
+      ],
+      "x": "«Yana yuvilgach, substrat qo'shiladi (yorug'siz inkubatsiya, odatda 10–30 daqiqa), reaksiya to'xtatuvchi eritma bilan to'xtatiladi va 15–30 daqiqa ichida o'qiladi.»"
+    },
+    {
+      "q": "Yuvish odatda necha marta o'tkaziladi?",
+      "c": "3–5 marta",
+      "w": [
+        "1–2 marta",
+        "8–10 marta",
+        "6–7 marta"
+      ],
+      "x": "«Yuvish bog'lanmagan komponentlarni olib tashlaydi va fon signalini kamaytiradi. Yuvish soni va hajmi ko'rsatma bo'yicha (odatda 3–5 marta).»"
+    },
+    {
+      "q": "Har bir plastinkada kamida qaysi nazoratlar ishlatiladi?",
+      "c": "Manfiy va musbat nazorat",
+      "w": [
+        "Kalibrator va konyugat",
+        "Substrat va yuvish eritmasi",
+        "Plyonka va to'xtatuvchi eritma"
+      ],
+      "x": "«Har bir plastinkada kamida manfiy va musbat nazorat, ba'zan kalibrator va kesish nuqtasi nazorati ishlatiladi.»"
+    },
+    {
+      "q": "Chegara natijalar bilan nima qilinadi?",
+      "c": "Takrorlanadi yoki tasdiqlanadi",
+      "w": [
+        "Musbat natija deb hisoblanadi",
+        "Manfiy natija deb baholanadi",
+        "Tahlil yaroqsiz deb qaytariladi"
+      ],
+      "x": "«Chegara natijalar takrorlanadi yoki boshqa usul bilan tasdiqlanadi.»"
+    },
+    {
+      "q": "Natriy azid metall quvurlar bilan qanday birikma hosil qilishi mumkin?",
+      "c": "Portlovchi birikma",
+      "w": [
+        "Kislota eritmasi",
+        "Kristall cho'kma",
+        "Inaktivlangan zardob"
+      ],
+      "x": "«Reagent tarkibidagi kimyoviy moddalar (TMB, kislota, natriy azid) ehtiyot bilan ishlatiladi: natriy azid metall quvurlar bilan portlovchi birikma hosil qilishi mumkin.»"
+    },
+    {
+      "q": "Kontaminatsiyadan saqlanish uchun har namuna uchun nima alohida ishlatiladi?",
+      "c": "Alohida uch",
+      "w": [
+        "Alohida lunka",
+        "Alohida plyonka",
+        "Alohida konyugat"
+      ],
+      "x": "«Musbat namuna va konyugat boshqa lunkalarga tushmasligi uchun har namuna uchun alohida uch ishlatiladi, plastinka yopiladi, sachramaslikka e'tibor beriladi.»"
+    },
+    {
+      "q": "IFT natijasi nima yordamida hisoblanadi?",
+      "c": "Kesish nuqtasi (cut-off)",
+      "w": [
+        "Plastinka o'quvchi indeksi",
+        "Yuvish eritmasi konsentrati",
+        "Konyugat optik zichligi"
+      ],
+      "x": "«Natija kesish nuqtasi (cut-off) yordamida hisoblanadi: namuna optik zichligi kesish nuqtasiga nisbati (indeks) bilan baholanadi, musbat, manfiy yoki chegara.»"
+    }
+  ]
+}

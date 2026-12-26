@@ -1,0 +1,562 @@
+{
+ "026": [
+  {
+   "q": "Tashkilotchi laboratoriyalarga bir xil namunalar to'plamini yuborib, qatnashuvchilarga baho beradigan dastur qanday nomlanadi?",
+   "c": "Malaka sinovi",
+   "w": [
+    "Akkreditatsiya dasturi",
+    "Attestatsiya jarayoni",
+    "Qayta tekshirish usuli"
+   ],
+   "x": "«Malaka sinovi tashkilotchi laboratoriyalarga bir xil namunalar to'plamini yuborib, natijalarni yig'ib, umumlashtiradi va qatnashuvchilarga baho beradigan dasturdir.»"
+  },
+  {
+   "q": "Dastur mavjud bo'lmaganda laboratoriyalar o'zaro namunalar almashadi. Bu usul qanday nomlanadi?",
+   "c": "Laboratoriyalararo taqqoslash",
+   "w": [
+    "Namuna to'plamini tayyorlash",
+    "Hisobot va tahlil",
+    "Tuzatuvchi chora"
+   ],
+   "x": "«Dastur mavjud bo'lmaganda laboratoriyalar o'zaro namunalar almashadi.»"
+  },
+  {
+   "q": "Qayta tekshirishda laboratoriya o'z namunalarining bir qismini qayerga yuboradi?",
+   "c": "Referens laboratoriyaga",
+   "w": [
+    "Tashkilotchi laboratoriyaga",
+    "Hamkor laboratoriyaga",
+    "Mijoz laboratoriyasiga"
+   ],
+   "x": "«Qayta tekshirishda laboratoriya o'z namunalarining bir qismini boshqa, ko'pincha yuqori darajadagi yoki referens laboratoriyaga yuboradi.»"
+  },
+  {
+   "q": "Genotiplash va sekvenirlash kabi murakkab tekshiruvlar qayerda bajariladi?",
+   "c": "Referens laboratoriyada",
+   "w": [
+    "Mijoz laboratoriyasida",
+    "Hamkor laboratoriyada",
+    "Ichki nazorat bo'limida"
+   ],
+   "x": "«Genotiplash va sekvenirlash kabi murakkab tekshiruvlar referens laboratoriyada bajariladi.»"
+  },
+  {
+   "q": "Tashqi baholash namunalari laboratoriyada qanday ishlanadi?",
+   "c": "Bemor namunasi kabi tekshiriladi",
+   "w": [
+    "Alohida tartibda tekshiriladi",
+    "Boshqa laboratoriyada tekshiriladi",
+    "Referens usulda tekshiriladi"
+   ],
+   "x": "«Namunalar bemor namunasi kabi tekshiriladi va natijalar belgilangan muddatda yuboriladi.»"
+  },
+  {
+   "q": "Miqdoriy natijalar uchun qaysi ko'rsatkich hisoblanadi?",
+   "c": "Og'ish ko'rsatkichi",
+   "w": [
+    "Maqsadli qiymat",
+    "Konsensus qiymati",
+    "Tizimli siljish"
+   ],
+   "x": "«Miqdoriy natijalar uchun og'ish ko'rsatkichi, ya'ni laboratoriya qiymati va maqsadli qiymat farqining qabul qilingan standart og'ishga nisbati hisoblanadi.»"
+  },
+  {
+   "q": "Baholash natijasi qanday toifalarga bo'linadi?",
+   "c": "Qoniqarli, gumonli, qoniqarsiz",
+   "w": [
+    "Ijobiy, manfiy, gumonli",
+    "Musbat, manfiy, qoniqarsiz",
+    "Mos, nisbiy, qoniqarli"
+   ],
+   "x": "«Baholash natijasi qoniqarli, gumonli va qoniqarsiz toifalarga bo'linadi.»"
+  },
+  {
+   "q": "Qoniqarsiz natija nima sifatida qayd etiladi?",
+   "c": "Nomuvofiqlik",
+   "w": [
+    "Tizimli siljish",
+    "Qayta tekshiruv",
+    "Tuzatuvchi chora"
+   ],
+   "x": "«Qoniqarsiz natija nomuvofiqlik sifatida qayd etiladi va sabab qidiriladi.»"
+  },
+  {
+   "q": "Qoniqarsiz natijaning eng ko'p sabablaridan biri qaysi?",
+   "c": "Transkripsion xato",
+   "w": [
+    "Namuna aliquotlarga bo'linishi",
+    "Hisobot tahlil qilinishi",
+    "Mas'ul xodim tayinlanishi"
+   ],
+   "x": "«Eng ko'p sabablar: transkripsion xato, noto'g'ri namuna ishlov, reagent yoki jihoz nosozligi, usulning cheklovi.»"
+  },
+  {
+   "q": "Ichki nazorat ijobiy, tashqi baholash qoniqarsiz bo'lsa, nima mavjudligini ko'rsatadi?",
+   "c": "Tizimli muammo yoki noto'g'ri kalibrlash",
+   "w": [
+    "Namunalarning yuqori barqarorligi",
+    "Laboratoriya natijalarining mosligi",
+    "Xodim malakasining yetarliligi"
+   ],
+   "x": "«Ichki nazorat ijobiy bo'lib, tashqi baholash qoniqarsiz bo'lsa, tizimli muammo yoki to'g'ri bo'lmagan kalibrlash mavjudligini ko'rsatadi.»"
+  },
+  {
+   "q": "Namuna to'plamini tayyorlashda tashkilotchi nimani tekshiradi?",
+   "c": "Namunalarning bir xilligi va barqarorligi",
+   "w": [
+    "Natijalarning nisbiy bahosini",
+    "Xodimlarning qayta o'qitilishini",
+    "Maqsadli qiymat konsensusini"
+   ],
+   "x": "«Tashkilotchi namunalarning bir xilligi va barqarorligini tekshiradi. Namunalar yetarli miqdorda tayyorlanib, aliquotlarga bo'linadi»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Quturish virusi nukleokapsidi tarkibida qaysi oqsil va ferment bor?",
+   "c": "Nukleoprotein va transkriptaza",
+   "w": [
+    "Glikoprotein va transkriptaza",
+    "Nukleoprotein va glikoprotein",
+    "Antigen va polimeraza"
+   ],
+   "x": "«Genomi segmentlanmagan bir zanjirli manfiy RNKdan iborat, nukleokapsid tarkibida nukleoprotein va transkriptaza fermenti bor.»"
+  },
+  {
+   "q": "Hayvon qancha vaqt sog'lom qolsa, emlash kursi to'xtatilishi mumkin?",
+   "c": "10 kunda",
+   "w": [
+    "Bir oydan keyin",
+    "Uch oydan keyin",
+    "Uch kunda"
+   ],
+   "x": "«Hayvon 10 kunda sog'lom qolsa, kurs to'xtatilishi mumkin.»"
+  },
+  {
+   "q": "Quturishning yashirin davri qancha davom etadi?",
+   "c": "Bir oydan uch oygacha",
+   "w": [
+    "10 kundan bir oygacha",
+    "Uch oydan bir yilgacha",
+    "Bir yildan uch yilgacha"
+   ],
+   "x": "«Yashirin davr bir oydan uch oygacha, ayrim hollarda bir yilgacha cho'ziladi, jarohat boshga yaqin bo'lsa qisqaradi.»"
+  },
+  {
+   "q": "Babesh-Negri tanachalari qayerda hosil bo'ladi?",
+   "c": "Neyronlarda",
+   "w": [
+    "So'lak bezlarida",
+    "Mushak to'qimasida",
+    "Soch ildizida"
+   ],
+   "x": "«Neyronlarda qo'zg'atuvchining ko'payishi natijasida eozinofil kiritmalar, ya'ni Babesh-Negri tanachalari hosil bo'ladi.»"
+  },
+  {
+   "q": "Quturishning shahar turida asosiy manba kim?",
+   "c": "Kasal it va mushuk",
+   "w": [
+    "Tulki, bo'ri va shakal",
+    "Ko'rshapalaklar va yirtqichlar",
+    "Kasal odam va tulki"
+   ],
+   "x": "«Shahar turida asosiy manba kasal it va mushuk, yovvoyi turida tulki, bo'ri, shakal, ko'rshapalaklar va boshqa yirtqichlar.»"
+  },
+  {
+   "q": "Virus tishlash joyidan markaziy asab tizimiga qaysi yo'l bilan o'tadi?",
+   "c": "Periferik nerv aksonlari bo'ylab",
+   "w": [
+    "Kulrang modda bo'ylab",
+    "So'lak bezlari bo'ylab",
+    "Orqa miya suyuqligi orqali"
+   ],
+   "x": "«so'ng periferik nerv aksonlari bo'ylab markaziy asab tizimiga o'tadi.»"
+  },
+  {
+   "q": "Qo'zg'alish bosqichida qanday belgilar rivojlanadi?",
+   "c": "Gidrofobiya, aerofobiya va tutqanoq",
+   "w": [
+    "Qichishish, bezovtalik va isitma",
+    "Nafas va yurak faoliyati to'xtashi",
+    "Tishlash joyidagi og'riq"
+   ],
+   "x": "«Qo'zg'alish bosqichida gidrofobiya, aerofobiya va tutqanoq xurujlari rivojlanadi.»"
+  },
+  {
+   "q": "Hozirgi amaliyotda quturish tashxisining asosiy usuli qaysi?",
+   "c": "To'g'ridan-to'g'ri immunofluoressensiya",
+   "w": [
+    "Babesh-Negri tanachalarini topish",
+    "Sichqon miyasiga yuqtirish",
+    "Neytrallash reaksiyasi"
+   ],
+   "x": "«Hozirgi amaliyotda sezgirligi va tezligi yuqori bo'lgan to'g'ridan-to'g'ri immunofluoressensiya usuli asosiy hisoblanadi.»"
+  },
+  {
+   "q": "Serologik tekshiruvda neytrallovchi antitelolar qachon paydo bo'ladi?",
+   "c": "Klinik belgilardan keyin, kech",
+   "w": [
+    "Yashirin davrda, erta",
+    "Tishlashdan darhol keyin",
+    "Prodromal davrda, erta"
+   ],
+   "x": "«Zardob va orqa miya suyuqligida neytrallovchi antitelolarni aniqlash tiriklik davrida tashxisni qo'llab-quvvatlashi mumkin, lekin antitelolar klinik belgilardan keyin, kech paydo bo'ladi.»"
+  },
+  {
+   "q": "Hozirgi quturishga qarshi vaksinalar qanday viruslardan tayyorlanadi?",
+   "c": "Inaktivatsiyalangan viruslardan",
+   "w": [
+    "Nerv to'qimasidan olingan viruslardan",
+    "Sichqon miyasida o'stirilgan viruslardan",
+    "Zararlangan hayvon so'lagidan"
+   ],
+   "x": "«Hozirgi vaksinalar hujayra kulturasida o'stirilgan inaktivatsiyalangan viruslardan tayyorlanadi.»"
+  },
+  {
+   "q": "Tishlangan joy darhol nima bilan yuviladi?",
+   "c": "Sovunli suv",
+   "w": [
+    "Sovuq suv",
+    "Antiseptik",
+    "Dezinfektant"
+   ],
+   "x": "«Tishlangan yoki so'lak tekkan joy darhol sovunli suv bilan yuviladi va antiseptik bilan ishlanadi.»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Gepadnaviruslar genomi qanday tuzilgan?",
+   "c": "Qisman ikki zanjirli halqasimon DNK",
+   "w": [
+    "Segmentlangan ikki zanjirli RNK",
+    "Bir zanjirli manfiy RNK",
+    "To'liq ikki zanjirli DNK"
+   ],
+   "x": "«Gepadnaviruslar jigar hujayralarini tanlab zararlaydigan, qisman ikki zanjirli halqasimon DNK saqlovchi qobiqli viruslar oilasidir.»"
+  },
+  {
+   "q": "Gepadnaviruslar oilasi genomi hajmi qancha?",
+   "c": "3200 juft nukleotid",
+   "w": [
+    "42 juft nukleotid",
+    "180 juft nukleotid",
+    "40 juft nukleotid"
+   ],
+   "x": "«Oila a'zolari genomi kichik, taxminan 3200 juft nukleotid.»"
+  },
+  {
+   "q": "Gepatit B ning yashirin davri qancha davom etadi?",
+   "c": "40 dan 180 kungacha",
+   "w": [
+    "10 dan 40 kungacha",
+    "6 dan 42 kungacha",
+    "3 dan 6 kungacha"
+   ],
+   "x": "«Yashirin davr 40 dan 180 kungacha.»"
+  },
+  {
+   "q": "HBsAg yuza antigeni nimaning asosiy markeri hisoblanadi?",
+   "c": "Infeksiya borligi",
+   "w": [
+    "Virus faol ko'payishi",
+    "Jigar hujayralari transformatsiyasi",
+    "Emlash natijasi"
+   ],
+   "x": "«HBsAg yuza antigeni infeksiya borligining asosiy markeri. HBcAg yadro antigeni qonda erkin aniqlanmaydi, uning o'rniga unga antitelolar topiladi.»"
+  },
+  {
+   "q": "Qaysi antigen virus faol ko'payayotganini va yuqumlilik yuqori ekanini ko'rsatadi?",
+   "c": "HBeAg",
+   "w": [
+    "HBsAg",
+    "HBcAg",
+    "HBxAg"
+   ],
+   "x": "«HBeAg esa yadro oqsilining eriydigan shakli bo'lib, virus faol ko'payayotganini va yuqumlilik darajasi yuqori ekanini ko'rsatadi.»"
+  },
+  {
+   "q": "Virus RNKlari uchun qolip bo'lib xizmat qiladigan molekula qanday?",
+   "c": "Kovalent yopiq halqasimon DNK",
+   "w": [
+    "Qisman ikki zanjirli DNK",
+    "Pregenom RNK",
+    "Virus nukleokapsidi"
+   ],
+   "x": "«Nukleokapsid yadroga o'tib, qisman ikki zanjirli DNK kovalent yopiq halqasimon DNKga aylanadi. Bu molekula virus RNKlari uchun qolip bo'lib xizmat qiladi va yadroda uzoq muddat saqlanadi.»"
+  },
+  {
+   "q": "Pregenom RNK DNKga qaysi ferment yordamida ko'chiriladi?",
+   "c": "Teskari transkriptaza",
+   "w": [
+    "DNK polimeraza",
+    "Virus polimerazasi",
+    "Nukleokapsid fermenti"
+   ],
+   "x": "«Pregenom RNK sitoplazmada kapsidga o'raladi va teskari transkriptaza yordamida DNKga ko'chiriladi.»"
+  },
+  {
+   "q": "Surunkali shaklga o'tish ehtimoli kimlarda yuqori?",
+   "c": "Bolalikda zararlanganlarda",
+   "w": [
+    "Kattalarda",
+    "Yangi emlanganlarda",
+    "Tibbiyot xodimlarida"
+   ],
+   "x": "«Bolalikda zararlanganlarda surunkali shaklga o'tish ehtimoli kattalarga nisbatan ancha yuqori.»"
+  },
+  {
+   "q": "HBsAg qancha muddatdan ortiq saqlansa, surunkali infeksiya bildiriladi?",
+   "c": "Olti oydan",
+   "w": [
+    "Bir oydan",
+    "Uch oydan",
+    "Ikki oydan"
+   ],
+   "x": "«HBsAg ning olti oydan ortiq saqlanishi surunkali infeksiyani bildiradi.»"
+  },
+  {
+   "q": "Surunkali gepatit B da virus polimerazasini to'xtatuvchi preparatlar qaysilar?",
+   "c": "Entekavir va tenofovir",
+   "w": [
+    "Peginterferon",
+    "Immunoglobulin",
+    "Rekombinant vaksina"
+   ],
+   "x": "«Surunkali gepatit B da nukleozid va nukleotid analoglari, masalan entekavir va tenofovir, virus polimerazasini to'xtatadi.»"
+  },
+  {
+   "q": "Gepatit B vaksinasi qanday sxemada qo'llanadi?",
+   "c": "Uch dozali sxema",
+   "w": [
+    "Bir dozali sxema",
+    "Ikki dozali sxema",
+    "Olti dozali sxema"
+   ],
+   "x": "«Rekombinant vaksina yuza antigeni asosida tayyorlanadi va bolalar emlash taqvimiga kiritilgan. Uch dozali sxema yuqori himoya beradi.»"
+  }
+ ],
+ "029": [
+  {
+   "q": "94–95 °C haroratda PZRning qaysi bosqichi o'tadi?",
+   "c": "Denaturatsiya",
+   "w": [
+    "Primerlar bog'lanishi",
+    "Elongatsiya",
+    "Amplifikatsiya"
+   ],
+   "x": "«PZR har siklda uch bosqichdan iborat: denaturatsiya (DNK ikki zanjirini ajratish, 94–95 °C), primerlar bog'lanishi (50–65 °C) va elongatsiya (DNK-polimeraza yordamida zanjirni uzaytirish, 72 °C).»"
+  },
+  {
+   "q": "PZR laboratoriyasida ish qaysi yo'nalishda olib boriladi?",
+   "c": "Toza xonadan iflos tomonga",
+   "w": [
+    "Iflos xonadan toza tomonga",
+    "Amplifikatsiya xonasidan namuna qabuliga",
+    "Reagent xonasidan namuna qabuliga"
+   ],
+   "x": "«Ish faqat toza xonadan iflos tomonga, hech qachon teskari yo'nalishda.»"
+  },
+  {
+   "q": "Amplifikatsiya xonasida qanday bosim saqlanishi mumkin?",
+   "c": "Manfiy bosim",
+   "w": [
+    "Musbat bosim",
+    "Yuqori bosim",
+    "Doimiy bosim"
+   ],
+   "x": "«Toza xonada musbat, amplifikatsiya xonasida manfiy bosim saqlanishi mumkin»"
+  },
+  {
+   "q": "Termosikler va kompyuter qaysi xonada joylashadi?",
+   "c": "Faqat amplifikatsiya xonasida",
+   "w": [
+    "Reagent tayyorlash xonasida",
+    "Namuna qabul qilish xonasida",
+    "Nuklein kislota ajratish xonasida"
+   ],
+   "x": "«Jihozlar belgilanadi (rang bilan) va boshqa xonaga olib o'tilmaydi. Termosikler va kompyuter faqat amplifikatsiya xonasida.»"
+  },
+  {
+   "q": "Zonaga o'tishda xodim nimani almashtiradi?",
+   "c": "Xalat va qo'lqop",
+   "w": [
+    "Pipetka va uchlar",
+    "Primerlar va zondlar",
+    "Termosikler va kompyuter"
+   ],
+   "x": "«Zonaga o'tishda xalat va qo'lqop almashtiriladi. Amplifikatsiya zonasidan toza zonaga qaytish mumkin emas.»"
+  },
+  {
+   "q": "Manfiy nazorat nimani tekshiradi?",
+   "c": "Reagentlar kontaminatsiyasini",
+   "w": [
+    "Reaksiya ishlashini",
+    "Ingibitorlar ta'sirini",
+    "Kalibrovka egri chizig'ini"
+   ],
+   "x": "«Har seriyada: manfiy nazorat (reagentlar kontaminatsiyasini tekshiradi), musbat nazorat (reaksiya ishlashini tasdiqlaydi), ichki nazorat (ingibitorlar va ajratish xatosini topadi), ekstraksion nazorat.»"
+  },
+  {
+   "q": "PZRda kontaminatsiyaning eng katta xavfi qanday?",
+   "c": "Amplikonlar bilan ifloslanish",
+   "w": [
+    "Reagentlar bilan ifloslanish",
+    "Namuna ajratish xatosi",
+    "Ingibitorlar ta'siri"
+   ],
+   "x": "«Eng katta xavf amplikonlar bilan ifloslanish. Chora: zonalash, bir yo'nalishli oqim, filtrli uchlar»"
+  },
+  {
+   "q": "Real vaqtli PZRda kichik Ct qiymati nimani bildiradi?",
+   "c": "Ko'p virusni",
+   "w": [
+    "Kam virusni",
+    "Manfiy natijani",
+    "Kontaminatsiyani"
+   ],
+   "x": "«Real vaqtli PZRda Ct qiymati sikl soniga mutanosib: kichik Ct ko'p virusni bildiradi.»"
+  },
+  {
+   "q": "Musbat PZR natijasi nimani bildirishi shart emas?",
+   "c": "Faol infeksiyani",
+   "w": [
+    "Nazorat to'g'riligini",
+    "Kontaminatsiya xavfini",
+    "Xodim malakasini"
+   ],
+   "x": "«Musbat natija faol infeksiyani bildirishi shart emas (o'lik virus RNKsi ham aniqlanadi).»"
+  },
+  {
+   "q": "Qaysi PZR turi kontaminatsiyaga eng moyil?",
+   "c": "Ichki o'rnatilgan PZR",
+   "w": [
+    "Real vaqtli yopiq PZR",
+    "Oddiy PZR usuli",
+    "Yopiq tizimli PZR"
+   ],
+   "x": "«musbat nazorat va yuqori konsentratsiyali namunalar kontaminatsiya manbai bo'lishi mumkin. Ichki o'rnatilgan (nested) PZR kontaminatsiyaga eng moyil.»"
+  },
+  {
+   "q": "Yuqori musbat ehtimolli namunalar ish tartibida qachon ishlanadi?",
+   "c": "Eng oxirida",
+   "w": [
+    "Namunalar orasida",
+    "Nazoratdan oldin",
+    "Reagentdan keyin"
+   ],
+   "x": "«Yuqori musbat ehtimolli namunalar oxirida ishlanadi, nazorat namunalari esa plastinkada namunalar orasida joylashtiriladi.»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Rotavirus genomi nechta bo'lakka bo'lingan?",
+   "c": "11 bo'lakka",
+   "w": [
+    "Uch bo'lakka",
+    "Ikki bo'lakka",
+    "Bir bo'lakka"
+   ],
+   "x": "«Genomi 11 bo'lakka bo'lingan ikki zanjirli RNK, kapsid uch qavatli.»"
+  },
+  {
+   "q": "Rotavirusning qaysi zarrachalari yuqumlilikka ega?",
+   "c": "To'liq uch qavatli zarrachalar",
+   "w": [
+    "Ikki qavatli zarrachalar",
+    "Tashqi kapsid oqsillari",
+    "Segmentlangan RNK bo'laklari"
+   ],
+   "x": "«Faqat to'liq, uch qavatli zarrachalar yuqumlilikka ega. Birinchi bo'lib 1973-yilda Bishop ajratgan.»"
+  },
+  {
+   "q": "Genotiplash va neytrallovchi antitelolar uchun asosiy nishon bo'lgan tashqi kapsid oqsillari qaysilar?",
+   "c": "VP7 va VP4 oqsillari",
+   "w": [
+    "NSP4 va enterotoksin",
+    "Neytrallovchi antitelolar",
+    "Genom segmentlari"
+   ],
+   "x": "«Tashqi kapsid oqsillari VP7 va VP4 genotiplash va neytrallovchi antitelolar uchun asosiy nishon.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasi kimlarda kam uchraydi va yengil kechadi?",
+   "c": "Kattalarda",
+   "w": [
+    "Bir yoshgacha bolalarda",
+    "Bir-uch yoshli bolalarda",
+    "Immun tanqisligi bor bolalarda"
+   ],
+   "x": "«Bir yoshgacha bolalardagi gastroenteritning katta qismini, ayniqsa bir-uch yoshli bolalarda ancha ko'p ulushini tashkil qiladi. Kattalarda kam uchraydi va yengil kechadi.»"
+  },
+  {
+   "q": "Qaysi virus oqsili enterotoksin kabi ham ta'sir qiladi?",
+   "c": "NSP4",
+   "w": [
+    "VP7",
+    "VP4",
+    "Kapsid"
+   ],
+   "x": "«Natijada oziq moddalarni so'rish buziladi, disaxaridazalar yetishmaydi va osmotik diareya rivojlanadi. Virus oqsili NSP4 enterotoksin kabi ham ta'sir qiladi.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasida diareya qancha davom etadi?",
+   "c": "Taxminan bir hafta",
+   "w": [
+    "Bir-ikki kun",
+    "Taxminan bir oy",
+    "Bir-to'rt kun"
+   ],
+   "x": "«Qusish bir-ikki kundan so'ng to'xtaydi, diareya taxminan bir hafta davom etadi.»"
+  },
+  {
+   "q": "Tuzalgandan keyin qayta kasallanish qanday kechadi?",
+   "c": "Yengilroq",
+   "w": [
+    "Og'irroq",
+    "Uzoq davom etadi",
+    "Bakterial infeksiya bilan murakkablashadi"
+   ],
+   "x": "«Tuzalgandan keyin qisman immunitet qoladi va qayta kasallanish yengilroq kechadi.»"
+  },
+  {
+   "q": "Axlat namunasi laboratoriyaga qancha vaqt ichida yetkaziladi?",
+   "c": "24–48 soat ichida",
+   "w": [
+    "Bir-to'rt kun ichida",
+    "Bir hafta ichida",
+    "Bir oy ichida"
+   ],
+   "x": "«Axlat toza, dezinfektant qoldiqlarisiz idishga olinadi, sovutgichda saqlanadi va 24–48 soat ichida laboratoriyaga yetkaziladi.»"
+  },
+  {
+   "q": "Antitelo bilan virionlarni yig'ib, sezgirlikni oshiradigan usul qaysi?",
+   "c": "Immuno-elektron mikroskopiya",
+   "w": [
+    "Immunoferment tahlili",
+    "Neytrallash reaksiyasi",
+    "Kompleksni bog'lash"
+   ],
+   "x": "«Immuno-elektron mikroskopiya antitelo bilan virionlarni yig'ib, sezgirlikni oshiradi.»"
+  },
+  {
+   "q": "Emlangan bolalarda antigen testi qanday natija berishi mumkin?",
+   "c": "Soxta musbat natija",
+   "w": [
+    "Soxta manfiy natija",
+    "Qonli axlat",
+    "Kapsid zarrachalari"
+   ],
+   "x": "«Emlangan bolalarda vaksina virusi qisqa muddat ajralib, soxta musbat natijani chalkashtirishi mumkin, shuning uchun emlash sanasi hisobga olinadi.»"
+  },
+  {
+   "q": "Qaysi usul RNK segmentlarining xarakterli naqshini ko'rsatadi?",
+   "c": "Polyakrilamid gel elektroforezi",
+   "w": [
+    "Elektron mikroskopiya",
+    "Sekvenirlash",
+    "Teskari transkripsiya reaksiyasi"
+   ],
+   "x": "«Polyakrilamid gel elektroforezi RNK segmentlarining xarakterli naqshini ko'rsatadi, bu epidemik o'choqda shtammlarni solishtirish uchun qadimdan qo'llanadi.»"
+  }
+ ]
+}
