@@ -1,0 +1,132 @@
+{
+ "number": 106,
+ "title": "106. Laboratoriyalarni bioxavfsizlik mezonlari bo'yicha baholash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriyalarni bioxavfsizlik mezonlari bo'yicha baholash laboratoriya xodimlarni, jamoatni va atrof-muhitni yuqumli agentlardan himoya qilish darajasini tizimli tekshirishdir. Baholash xavf baholash, jihoz, bino, amaliyot, xodimlar va hujjatlashtirish jihatlarini qamrab oladi. Natijada tuzatish choralari belgilanadi. [1, 2]",
+    "Ushbu mavzuda baholash maqsadi, turlari, mezonlar guruhlari, xavf baholash, bino va ventilyatsiya, jihoz, amaliyot, xodimlar, avariya tayyorgarligi, hujjatlar, tekshiruv usullari, baholash natijalari va doimiy nazorat ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Baholash maqsadi",
+   "content": [
+    "Baholash laboratoriya o'z xavfsizlik darajasiga mos ekanligini tekshiradi: patogenlar xavfi bilan himoya choralari o'rtasida muvofiqlik bormi. Bu hodisalarni oldini oladi, xodimlar ishonchini oshiradi va ruxsat berish uchun asos bo'ladi. [1, 4]",
+    "Baholash yangi laboratoriya ochilganda, ish turi o'zgarganda, hodisadan keyin va muntazam ravishda o'tkaziladi. Natijalar rahbariyatga taqdim etiladi. Ular ishchi xavfsizlik rejasini yangilashga imkon beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Baholash turlari",
+   "content": [
+    "Ichki baholash laboratoriyaning o'z xavfsizlik xodimlari yoki auditorlari tomonidan o'tkaziladi. Tashqi baholash mustaqil ekspertlar, nazorat organlari yoki akkreditatsiya organlari tomonidan. Ikkalasi bir-birini to'ldiradi. [1, 5]",
+    "Rasmiy tekshiruvlar tayyorgarlik sifatini baholaydi, ishga tushirishdan oldingi sinovlar esa yangi jihoz va bino ishlashini tasdiqlaydi. Shuningdek o'z-o'zini baholash ro'yxatlari qo'llanadi, ular zaif joylarni oldindan topishga imkon beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mezonlar guruhlari",
+   "content": [
+    "Mezonlar odatda guruhlarga bo'linadi: xavf baholash, bino va infratuzilma, ventilyatsiya, jihoz (shkaflar, avtoklav), mikrobiologik amaliyot, xodimlar va o'qitish, tibbiy kuzatuv, chiqindi, avariya tayyorgarligi, hujjatlar va yozuvlar. [1, 3]",
+    "Har bir guruh bo'yicha aniq ko'rsatkichlar bor: masalan, shkaf sertifikati amalda, manfiy bosim ko'rsatkichi saqlanayotgani, xodimlar o'qitilganligi. Ko'rsatkichlarning bajarilishi «mos», «qisman mos» yoki «mos emas» deb baholanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xavf baholash mezoni",
+   "content": [
+    "Baholashda birinchi navbatda laboratoriyaning xavf baholashi tekshiriladi: patogenlar ro'yxati, ularning xavf guruhi, ish turlari, hajm, aerozol hosil bo'lishi ehtimoli, xodim omillari. Xavf baholash yozma, yangilangan va tasdiqlangan bo'lishi kerak. [1, 2]",
+    "Tanlangan xavfsizlik darajasi xavf baholashga mos kelishi tekshiriladi. Past baholangan xavf nosozlik, ortiqcha baholash esa resurs yo'qotilishi. Natijalar asosida zarur choralar belgilanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Bino va ventilyatsiya",
+   "content": [
+    "Bino mezoni: laboratoriya zonalari (toza va iflos) ajratilgani, eshiklar yopiladi, devor va pol oson tozalanadi, kirish nazorati bor, ko'z yuvish va dush o'rnatilgan. Yuqori darajalarda ikki eshikli o'tish joyi va yopiq tuzilish. [1, 3]",
+    "Ventilyatsiya mezoni: havo oqimi toza zonadan iflos zonaga, manfiy bosim, chiqarish havosi filtrlanishi, signalizatsiya, rezerv energiya. Bosim va oqim o'lchanadi, jurnalga yoziladi. Nosozlik bartaraf etiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Jihoz mezoni",
+   "content": [
+    "Biologik xavfsizlik shkaflari sertifikatlangan, to'g'ri joylashtirilgan va to'g'ri ishlatilishi tekshiriladi. Avtoklavlar ish qobiliyati biologik va kimyoviy indikatorlar bilan tasdiqlanadi. Markazdan qochirma jihozlar yopiq stakanlarga ega. Himoya vositalari yetarli. [1, 2]",
+    "Kalibrlash va texnik xizmat jadvallari yuritiladi. Jihoz xavfsizligiga zarar yetkazadigan nosozliklar tezda bartaraf etiladi. Yuqori darajalarda qo'shimcha jihozlar, ya'ni dush va suyuq chiqindi tizimi, baholanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Amaliyot mezoni",
+   "content": [
+    "Amaliyotni baholash xodimlar harakatini kuzatish orqali o'tkaziladi: qo'l gigienasi, himoya kiyimini to'g'ri kiyish va yechish, namuna bilan ishlash, aerozolning oldini olish, o'tkir asboblar bilan ehtiyot, dezinfeksiya, chiqindi. [1, 2]",
+    "Standart ish yo'riqnomalari mavjud va ularga rioya qilinishi tekshiriladi. Yo'riqnomalar amaliyotga mos, yangilangan va xodimlar uchun tushunarli bo'lishi kerak. Kuzatuv noto'g'ri odatlarni aniqlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xodimlar mezoni",
+   "content": [
+    "Xodimlar malakasi, o'qitish yozuvlari, emlash holati (masalan gepatit B), tibbiy kuzatuv va xavfsizlik bo'yicha mas'ul shaxs mavjudligi tekshiriladi. Yangi xodimlar uchun kirish o'qitishi va nazorat ostida ishlash davri bor. [1, 2]",
+    "Xodimlarning xavf haqida bilimi so'rovlar va amaliy mashqlar bilan baholanadi. Immuniteti susaygan yoki homilador xodimlar uchun alohida xavf baholash. Salomatlik ma'lumotlari maxfiy saqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Chiqindi va dezinfeksiya",
+   "content": [
+    "Chiqindi yig'ish, markirovka, inaktivatsiya (avtoklav yoki kimyoviy), tashish va yo'q qilish jarayoni baholanadi. O'tkir chiqindilar maxsus idishda. Suyuq chiqindi yo'q qilishdan oldin zararsizlantiriladi. [1, 3]",
+    "Dezinfektantlar tanlangan patogenlarga mos, konsentratsiya va ta'sir vaqti bajarilgani, eskirgan eritmalar ishlatilmasligi tekshiriladi. Dezinfeksiya samaradorligi nazorat qilinadi. Tushgan to'kilmalar tartibi mavjud. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Avariyaga tayyorgarlik",
+   "content": [
+    "Avariya rejalari mavjudligi, ular real vaziyatga mosligi va xodimlar bilishi baholanadi: to'kilish, jarohat, aerozol chiqishi, yong'in, elektr o'chishi, evakuatsiya. Birinchi yordam to'plami, ko'z yuvish va dush ishlaydi. [1, 3]",
+    "Mashqlar o'tkazilganligi va natijalari tahlil qilinganligi tekshiriladi. Hodisalar qayd etilib, sabablari o'rganiladi. Kontaktdan keyingi profilaktika (OIV, gepatit B) rejasi mavjud. Aloqa tizimi va mas'ul shaxslar ro'yxati yangilangan. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Hujjatlar va yozuvlar",
+   "content": [
+    "Hujjatlar: xavfsizlik qo'llanmasi, xavf baholash, ish yo'riqnomalari, o'qitish jurnallari, hodisa yozuvlari, jihoz sertifikatlari, chiqindi hisobi. Ular to'liq, yangilangan va saqlanadi. Hujjatlar bilan haqiqiy ahvol mos kelishi kerak. [2, 5]",
+    "Namuna aylanishi, shtamm zahiralari va ularga kirish nazorati ro'yxatga olinadi. Bu biologik xavfsizlik va xavfsizlik, ya'ni noqonuniy foydalanishning oldini olish, uchun muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tekshiruv usullari",
+   "content": [
+    "Baholash hujjatlarni o'rganish, joyida kuzatish, xodimlar bilan suhbat va o'lchash (bosim, oqim, shkaf sertifikati) orqali o'tkaziladi. Nazorat ro'yxati mezonlarni ketma-ket tekshirishga imkon beradi. Fotosuratlar va yozuvlar dalil bo'ladi. [1, 2]",
+    "Baholash shaffof va xolis o'tkaziladi. Baholovchilar malakali bo'lishi, laboratoriya xodimlari esa ochiq muloqot qilishi kerak. Yakuniy yig'ilishda topilmalar muhokama qilinadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Natijalarni baholash",
+   "content": [
+    "Topilmalar jiddiyligiga qarab tasniflanadi: jiddiy (darhol xavf), muhim va kichik. Jiddiy nomuvofiqlik bo'lsa, ish to'xtatiladi yoki cheklanadi. Har bir topilma uchun tuzatish muddati va mas'ul shaxs belgilanadi. [1, 2]",
+    "Natijalar balllar yoki foizlar bilan ifodalanishi mumkin. Laboratoriyalar o'rtasida taqqoslash taraqqiyotni ko'rsatadi. Tuzatishlar bajarilganda qayta tekshiruv o'tkaziladi va natija hujjatlashtiriladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Doimiy nazorat",
+   "content": [
+    "Bir martalik baholash yetarli emas: xavfsizlik doimiy nazoratni talab qiladi. Muntazam ichki tekshiruvlar, hodisalar tahlili, ko'rsatkichlar kuzatuvi va xodimlar fikri tizimni yaxshilaydi. Rahbariyat natijalarni ko'rib chiqadi. [1, 2]",
+    "Yangi patogen, usul yoki jihoz kiritilganda xavf qayta baholanadi. Xavfsizlik madaniyati xodimlar o'rtasida mustahkamlanadi. Bu laboratoriyani ishonchli va xavfsiz saqlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xalqaro va milliy asoslar",
+   "content": [
+    "Baholashda xalqaro biologik xavfsizlik qo'llanmasi va milliy sanitariya qoidalari birgalikda ishlatiladi. Milliy qoidalar majburiy, xalqaro amaliyot qo'shimcha tayanch. Ikkalasi o'rtasida farq bo'lsa, qat'iyroq talab tanlanadi. [1, 4]",
+    "Akkreditatsiya mezonlari, ya'ni ISO 15189, biologik xavfsizlik talablarini ham qamrab oladi. Shu sababli akkreditatsiya baholashi bioxavfsizlik jihatini ham tekshiradi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriyalarni bioxavfsizlik mezonlari bo'yicha baholash xavf baholash, bino va ventilyatsiya, jihoz, amaliyot, xodimlar, chiqindi, avariya tayyorgarligi va hujjatlarni tizimli tekshiradi. Natijalar jiddiyligiga qarab tuzatiladi va doimiy nazorat xavfsizlikni saqlaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024."
+ ]
+}

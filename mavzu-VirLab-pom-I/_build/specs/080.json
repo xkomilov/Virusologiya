@@ -1,0 +1,160 @@
+{
+ "number": 80,
+ "title": "80. Tabiiy va sun'iy bakteriyalarga, viruslarga, toksinlarga qarshi immunitet.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunitetning turlari qo'zg'atuvchiga qarab ham farqlanadi: bakteriyalarga qarshi (antibakterial), viruslarga qarshi (antiviral) va toksinlarga qarshi (antitoksik) immunitet. Ular tabiiy yoki sun'iy yo'l bilan hosil bo'ladi. Har bir turda asosiy himoya mexanizmi va amaliy qo'llanishi o'ziga xos. [1, 2]",
+    "Ushbu mavzuda tabiiy va sun'iy immunitet, antibakterial, antiviral va antitoksik himoya, ularning mexanizmlari va amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tabiiy immunitet",
+   "content": [
+    "Tabiiy immunitet tabiiy sharoitlarda, ya'ni infeksiya o'tkazish yoki onadan antitelo olish orqali hosil bo'ladi. U tabiiy faol (kasallikdan keyin) va tabiiy passiv (ona antitelosi) turlarga bo'linadi. Aholining ko'p qismi shu yo'l bilan himoya oladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sun'iy immunitet",
+   "content": [
+    "Sun'iy immunitet tibbiy aralashuv - vaksina yoki zardob kiritish orqali hosil bo'ladi. Sun'iy faol (vaksinatsiya) va sun'iy passiv (immunoglobulin, zardob) farqlanadi. Maqsad infeksiyaning oldini olish yoki davolash. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antibakterial immunitet",
+   "content": [
+    "Bakteriyalarga qarshi immunitet fagotsitoz, komplement, antitelolar (opsonizatsiya, agglyutinatsiya, bakteriolizis) va T-hujayralar orqali ta'minlanadi. Hujayradan tashqari bakteriyalarga qarshi gumoral, hujayra ichidagilarga (sil, listeriya, salmonella) qarshi hujayraviy immunitet kuchli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bakteriyalarga qarshi gumoral himoya",
+   "content": [
+    "Antitelolar bakteriya yuzasidagi antigenlarga bog'lanib, ularni agglyutinatsiya qiladi, opsonizatsiya (fagotsitlar yutishini osonlashtirish) va komplementni faollashtirib, lizisga olib keladi. IgG asosiy, IgM erta, sekretor IgA shilliq qavatda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bakteriyalarga qarshi hujayraviy himoya",
+   "content": [
+    "Hujayra ichida yashovchi bakteriyalarga (sil, brutsella, listeriya) qarshi T-limfotsitlar va makrofaglar asosiy. Th1 hujayralar IFN-gamma ishlab chiqarib, makrofaglarni faollashtiradi. Granuloma hosil bo'ladi (silda). Kechikkan turdagi o'ta sezgirlik bilan bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antiviral immunitet",
+   "content": [
+    "Viruslarga qarshi immunitet interferonlar, NK hujayralar, sitotoksik T-limfotsitlar (CD8) va antitelolar bilan amalga oshadi. Antitelolar virusni hujayradan tashqarida neytrallaydi, T-hujayralar zararlangan hujayralarni yo'qotadi. Interferon virus ko'payishini hujayrada to'xtatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Interferonlar",
+   "content": [
+    "Interferonlar (alfa, beta, gamma) virus bilan zararlangan hujayralar chiqaradigan oqsillar bo'lib, qo'shni hujayralarda antiviral holat hosil qiladi. Ular tur-xos, virusga xos emas. Interferon preparatlari gepatit B, C va ba'zi o'smalarni davolashda ishlatiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Neytrallovchi antitelolar",
+   "content": [
+    "Neytrallovchi antitelolar virus yuzasidagi retseptor bilan bog'lanuvchi qismga yopishib, uning hujayraga kirishini to'sadi. Vaksina shu antitelolarni hosil qilishga mo'ljallangan. Virus o'zgaruvchan bo'lsa (gripp, OIV), neytralizatsiya qiyinlashadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antitoksik immunitet",
+   "content": [
+    "Toksinlarga qarshi immunitet antitoksik antitelolar bilan ta'minlanadi. Ular toksinni neytrallaydi, lekin bakteriyani o'ldirmaydi. Difteriya, qoqshol, botulizm kasalliklarida hal qiluvchi. Anatoksin vaksinasi shu immunitetni hosil qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antitoksik immunitetning xossalari",
+   "content": [
+    "Antitoksik immunitet shartli steril emas: antitoksin toksinni neytrallaydi, lekin bakteriya qolishi mumkin. Difteriyadan keyin ham tashuvchilik bo'lishi mumkin. Qoqsholda kasallikdan keyin immunitet hosil bo'lmaydi (toksin miqdori kam), shu sababli emlash zarur. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antiparazitar immunitet",
+   "content": [
+    "Zamburug'lar, protozoa va gelmintlarga qarshi immunitet murakkab: eozinofillar va IgE (gelmintlar), makrofaglar va T-hujayralar (leyshmanioz), antitelolar (bezgak). Bu infeksiyalarda ko'pincha immunitet nosteril va nomukammal. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Steril va nosteril immunitet",
+   "content": [
+    "Steril immunitetda qo'zg'atuvchi yo'qoladi, himoya saqlanadi (qizamiq, difteriya). Nosteril immunitetda mikrob organizmda bor ekan himoya bor (sil, brutsellyoz, zaxm, bezgak), mikrob yo'qolsa immunitet yo'qoladi. Nosteril immunitet qayta zararlanishdan himoyalaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tabiiy faol immunitetning misollari",
+   "content": [
+    "Qizamiq, qizilcha, parotit, suvchechak, gepatit A kasalligidan keyin umrbod immunitet. Gripp, parotit, dizenteriyadan keyin qisqa. Ayrim infeksiyalardan (zaxm, gonoreya, sil) keyin deyarli immunitet hosil bo'lmaydi yoki nosteril. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sun'iy faol immunitetning misollari",
+   "content": [
+    "Qizamiq, parotit, qizilcha, BCG - tirik vaksinalar; poliomielit (IPV), gepatit A - inaktivlangan; difteriya, qoqshol - anatoksin; gepatit B, HPV - rekombinant subbirlik; COVID-19 - mRNK. Har bir turning o'ziga xos immunitet turini hosil qilishi bor. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Sun'iy passiv immunitetning misollari",
+   "content": [
+    "Qoqshol va difteriya antitoksik zardobi, quturish immunoglobulini, gepatit B immunoglobulini, botulizm antitoksini, kuydirgi antitoksini, zaharli ilon va o'rgimchak antizardobi. Ular zarur holatlarda tezkor himoya beradi. Allergiya xavfi bor. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Seroterapiya va seroprofilaktika",
+   "content": [
+    "Seroterapiya - tayyor immun zardob yoki immunoglobulin bilan davolash (difteriya, botulizm). Seroprofilaktika - kontaktdan keyin oldini olish (qoqshol, quturish, gepatit B). Gomologik (odam) va geterologik (hayvon) zardob farqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zardob kasalligi va anafilaksiya",
+   "content": [
+    "Geterologik zardob kiritish zardob kasalligi (toshma, isitma, bo'g'im og'rig'i) yoki anafilaktik shokni chaqirishi mumkin. Shu sababli Bezredka bo'yicha oldindan kichik doza kiritish (desensibilizatsiya) va shoshilinch yordam tayyor bo'lishi talab etiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bezredka usuli",
+   "content": [
+    "Bezredka usuli: dastlab teri ichiga sinama, so'ng 0,1 ml, 0,2 ml va qolgan doza 30-40 daqiqa oraliqda kiritiladi. Bu organizmni sekin desensibilizatsiya qiladi va anafilaksiyani oldini oladi. Epinefrin va kortikosteroid tayyor turadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunitetni boshqarish",
+   "content": [
+    "Immunitetni kuchaytirish (vaksina, immunostimulyatorlar), susaytirish (transplantatsiya, autoimmun) yoki passiv himoya berish orqali boshqarish mumkin. Maqsad kasallikning oldini olish, immun javobni kerakli yo'nalishga moslash. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Immunitet turlarining laborator tekshiruvi",
+   "content": [
+    "Faol immunitet antitelo miqdori (ELISA), toksinga neytralizatsiya, Shik sinamasi (difteriya), Shick; Mantu sinamasi (sil hujayraviy immuniteti) bilan, hujayraviy immunitet T-limfotsit soni va funksiyasi bilan tekshiriladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Immunitet va yosh",
+   "content": [
+    "Chaqaloqda passiv ona immuniteti, 6 oydan keyin faol shakllanish boshlanadi. Maktab yoshida immunitet kuchli, keksalikda susayadi (immunosenessensiya). Emlash va revaksinatsiya yosh xususiyatlarini hisobga oladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Immun zardob va vaksinalarni saqlash va qo'llashda sovutish zanjirini saqlash, steril in'ektsiya, allergiya anamnezini yig'ish va shoshilinch yordam vositalarini tayyor tutish zarur. Muddati o'tgan preparat ishlatilmaydi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunitet qo'zg'atuvchiga qarab antibakterial, antiviral, antitoksik, antiparazitar, hosil bo'lish yo'liga qarab tabiiy va sun'iy bo'ladi. Har tur o'ziga xos mexanizmga ega. Vaksinalar faol, zardob va immunoglobulinlar passiv sun'iy immunitet beradi. Bu bilim emlash va seroterapiyaning asosi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Emlashdan keyingi nojo'ya oqibatlar ustidan epidemiologik nazorat bo'yicha qo'llanma, № 012-3/328. Toshkent; xayrullokomilov.uz/kutubxona, material ID 1487, 2018.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

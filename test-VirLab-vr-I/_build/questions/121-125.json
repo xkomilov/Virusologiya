@@ -1,0 +1,542 @@
+{
+  "121": [
+    {
+      "q": "Nukleotid qaysi uch qismdan iborat?",
+      "c": "Azotli asos, pentoza shakar, fosfat guruhi",
+      "w": [
+        "Azotli asos, aminokislota, fosfat guruhi",
+        "Purin, pirimidin, pentoza shakar",
+        "Pentoza shakar, nukleozid, fosfat guruhi"
+      ],
+      "x": "«har bir nukleotid azotli asos, pentoza shakar va fosfat guruhidan iborat»"
+    },
+    {
+      "q": "Timin uratsildan qaysi guruh borligi bilan farq qiladi?",
+      "c": "Metil guruhi",
+      "w": [
+        "Gidroksil guruhi",
+        "Fosfat guruhi",
+        "Pentoza guruhi"
+      ],
+      "x": "«Timin uratsildan metil guruhi bilan farq qiladi.»"
+    },
+    {
+      "q": "RNK ni DNK dan kam barqaror qiladigan guruh qaysi?",
+      "c": "2'-OH guruh",
+      "w": [
+        "5' fosfat guruhi",
+        "3' gidroksil guruhi",
+        "N-glikozid bog'"
+      ],
+      "x": "«2'-OH guruh RNK ni kimyoviy jihatdan reaktiv va gidrolizga moyil qiladi»"
+    },
+    {
+      "q": "Fosfodiefir bog'ida bir nukleotidning 3' gidroksil guruhi keyingi nukleotidning qaysi guruhi bilan bog'lanadi?",
+      "c": "5' fosfat guruhi",
+      "w": [
+        "3' fosfat guruhi",
+        "5' gidroksil guruhi",
+        "2' gidroksil guruhi"
+      ],
+      "x": "«bir nukleotid 3' gidroksil guruhi keyingi nukleotidning 5' fosfat guruhi bilan bog'lanadi»"
+    },
+    {
+      "q": "DNK spiralining bir buramida nechta juft asos bor?",
+      "c": "10 juft asos",
+      "w": [
+        "2 juft asos",
+        "5 juft asos",
+        "50 juft asos"
+      ],
+      "x": "«Spiral bir burami 10 juft asos, diametri 2 nm.»"
+    },
+    {
+      "q": "Adenin timin bilan nechta vodorod bog'i orqali juftlashadi?",
+      "c": "Ikki bog'",
+      "w": [
+        "Uch bog'",
+        "Besh bog'",
+        "Bir bog'"
+      ],
+      "x": "«adenin timin bilan (A=T, ikki bog'), guanin sitozin bilan (G≡C, uch bog')»"
+    },
+    {
+      "q": "Qaysi azotli asoslar purinlar guruhiga kiradi?",
+      "c": "Adenin va guanin",
+      "w": [
+        "Sitozin va timin",
+        "Timin va uratsil",
+        "Adenin va uratsil"
+      ],
+      "x": "«purinlar (adenin A, guanin G; ikki halqali)»"
+    },
+    {
+      "q": "Virusdan farqli ravishda hujayra qanday nuklein kislotalarni saqlaydi?",
+      "c": "Ham DNK, ham RNK",
+      "w": [
+        "Bir zanjirli DNK",
+        "Faqat RNK",
+        "Ikki zanjirli RNK"
+      ],
+      "x": "«Virus faqat bitta turdagi nuklein kislota saqlaydi (DNK yoki RNK), hujayra esa ikkalasini.»"
+    },
+    {
+      "q": "Gripp, qizamiq va quturish viruslari genomi qanday?",
+      "c": "Manfiy qutbli RNK",
+      "w": [
+        "Musbat qutbli RNK",
+        "Ikki zanjirli RNK",
+        "Bir zanjirli DNK"
+      ],
+      "x": "«manfiy qutbli RNK (gripp, qizamiq, quturish)»"
+    },
+    {
+      "q": "DNK tozaligini ko'rsatuvchi A260/A280 nisbati qancha?",
+      "c": "taxminan 1,8",
+      "w": [
+        "taxminan 2,0",
+        "taxminan 28",
+        "taxminan 260"
+      ],
+      "x": "«A260/A280 nisbati tozalikni ko'rsatadi (DNK uchun taxminan 1,8, RNK uchun 2,0)»"
+    },
+    {
+      "q": "Elektroforez nuklein kislotalarning nimasini ko'rsatadi?",
+      "c": "Butunlik va o'lcham",
+      "w": [
+        "Tozalik va miqdor",
+        "Erish harorati",
+        "Komplementarlik va gibridizatsiya"
+      ],
+      "x": "«Elektroforez butunlikni (RNK ning 28S/18S bandlari) va o'lchamni ko'rsatadi.»"
+    }
+  ],
+  "122": [
+    {
+      "q": "Kultural usulda virus ko'payishi va sitopatik ta'sir paydo bo'lishi uchun qancha vaqt kerak?",
+      "c": "Kunlar va haftalar",
+      "w": [
+        "Soatlarda yoki bir kunda",
+        "Bir soatda",
+        "Bir kunda"
+      ],
+      "x": "«Eng katta kamchilik vaqt: virus ko'payishi va sitopatik ta'sir paydo bo'lishi uchun kunlar va haftalar kerak»"
+    },
+    {
+      "q": "Sitomegalovirusni kulturada ajratish uchun qancha vaqt kerak?",
+      "c": "2–4 hafta",
+      "w": [
+        "1–5 kun",
+        "3–10 kun",
+        "2–4 kun"
+      ],
+      "x": "«(gerpes 1–5 kun, sitomegalovirus 2–4 hafta, adenovirus va enteroviruslar 3–10 kun)»"
+    },
+    {
+      "q": "Qaysi viruslar hujayra kulturasida o'smaydi?",
+      "c": "Norovirus va papilloma",
+      "w": [
+        "Gerpes va adenovirus",
+        "Enteroviruslar va gerpes",
+        "Sitomegalovirus va adenovirus"
+      ],
+      "x": "«norovirus, gepatit B va C, papilloma, ko'p korona va boshqalar»"
+    },
+    {
+      "q": "Ebola va Qrim-Kongo viruslarini ajratishda qaysi xavfsizlik darajasi kerak?",
+      "c": "3–4 daraja",
+      "w": [
+        "1–2 daraja",
+        "2–3 daraja",
+        "4–5 daraja"
+      ],
+      "x": "«Yuqori xavfli viruslar (Ebola, Qrim-Kongo, SARS-CoV-2, qush grippi) uchun yuqori xavfsizlik darajasi (3–4) kerak.»"
+    },
+    {
+      "q": "Kultural usul qaysi maqsadlar uchun hamon saqlanib qoladi?",
+      "c": "Antiviral sezgirlik, vaksina",
+      "w": [
+        "Rutin tashxis, PZR nazorati",
+        "Hayvon tajribalari, serologiya",
+        "Mehnat va xarajat"
+      ],
+      "x": "«Biroq kultural usul antiviral sezgirlik, tirik virus olish, yangi viruslar va vaksina uchun saqlanib qoladi.»"
+    },
+    {
+      "q": "Kultural usul kamchiliklarini kamaytirish uchun qaysi chora qo'llanadi?",
+      "c": "Standartlashgan liniyalar",
+      "w": [
+        "Hayvonlarda virus ajratish",
+        "Namuna muzlatish va eritish",
+        "Qo'shimcha antibiotiklar qo'llash"
+      ],
+      "x": "«aralash hujayra kulturalari, standartlashgan liniyalar, avtomatlashtirish, namuna sifatini nazorat qilish»"
+    },
+    {
+      "q": "Sitopatik ta'sir virusdan tashqari qaysi sabab tufayli ham paydo bo'lishi mumkin?",
+      "c": "Hujayralarning qarishi",
+      "w": [
+        "Hujayralarning ko'payishi",
+        "Viruslar chidamliligi",
+        "Namunani muzlatish"
+      ],
+      "x": "«Sitopatik ta'sir boshqa sabablardan (toksiklik, kontaminatsiya, hujayralarning qarishi) ham bo'lishi mumkin.»"
+    },
+    {
+      "q": "Laboratoriyalar o'rtasida standartlashtirishni qiyinlashtiradigan omillar qaysilar?",
+      "c": "Passaj soni va muhit",
+      "w": [
+        "Namuna transporti va sovuq zanjir",
+        "Biologik xavfsizlik darajasi",
+        "Kontaminatsiya xavfi"
+      ],
+      "x": "«Usul laboratoriyalar o'rtasida standartlashtirish qiyin: hujayra liniyalari, passaj soni, muhit, sharoitlar, kuzatuvchi farq qiladi.»"
+    },
+    {
+      "q": "Kultural usul natijasi qaysi omilga bog'liq bo'lgani uchun sub'ektiv hisoblanadi?",
+      "c": "Kuzatuvchi tajribasiga",
+      "w": [
+        "Qimmat reagentlarga",
+        "Muhit sharoitlariga",
+        "Hujayra liniyalariga"
+      ],
+      "x": "«Kam resursli laboratoriyalar uchun amaliy emas. Natija kuzatuvchi tajribasiga bog'liq (sub'ektiv).»"
+    },
+    {
+      "q": "Ajratilgan virus qaysi holatda kasallik qo'zg'atuvchisi bo'lmasligi mumkin?",
+      "c": "Tashuvchilik yoki latent virus",
+      "w": [
+        "Sitopatik ta'sir bo'lmaganda",
+        "Namuna muzlatilganda",
+        "Hujayra liniyasi mos kelganda"
+      ],
+      "x": "«Ajratilgan virus kasallik qo'zg'atuvchisi bo'lmasligi ham mumkin (tashuvchilik, latent virus).»"
+    }
+  ],
+  "123": [
+    {
+      "q": "Odam bokavirusi qaysi avlodga mansub?",
+      "c": "Bocaparvovirus avlodiga",
+      "w": [
+        "Parvovirinae avlodiga",
+        "Parvoviridae avlodiga",
+        "Bokavirus avlodiga"
+      ],
+      "x": "«Parvoviridae oilasi, Parvovirinae kenja oilasi, Bocaparvovirus avlodiga mansub kichik qobiqsiz DNK virusi»"
+    },
+    {
+      "q": "Bokavirus genomi hajmi qancha?",
+      "c": "taxminan 5,3 ming nukleotid",
+      "w": [
+        "taxminan 22 ming nukleotid",
+        "taxminan 53 ming nukleotid",
+        "taxminan 2,6 ming nukleotid"
+      ],
+      "x": "«bir zanjirli chiziqli DNK (taxminan 5,3 ming nukleotid)»"
+    },
+    {
+      "q": "Bokavirus kapsidi qaysi oqsillardan hosil bo'ladi?",
+      "c": "VP1 va VP2",
+      "w": [
+        "NS1 va NP1",
+        "NS1 va VP1",
+        "NP1 va VP2"
+      ],
+      "x": "«Kapsid VP1 va VP2 oqsillaridan hosil bo'ladi.»"
+    },
+    {
+      "q": "Odam bokaviruslarining qaysi turi nafas yo'llari infeksiyasi bilan bog'liq?",
+      "c": "HBoV1 turi",
+      "w": [
+        "HBoV2 turi",
+        "HBoV3 turi",
+        "HBoV4 turi"
+      ],
+      "x": "«HBoV1 (nafas yo'llari infeksiyasi bilan bog'liq)»"
+    },
+    {
+      "q": "Kattalarda bokavirusga seroprevalentlik qancha?",
+      "c": "90 foizdan yuqori",
+      "w": [
+        "50 foizdan yuqori",
+        "90 foizdan past",
+        "20 foizdan past"
+      ],
+      "x": "«kattalarda seroprevalentlik 90 foizdan yuqori»"
+    },
+    {
+      "q": "Bokavirus infeksiyasi eng ko'p qaysi yosh oralig'ida uchraydi?",
+      "c": "6 oy–2 yosh",
+      "w": [
+        "5–10 yosh",
+        "2–5 yosh",
+        "5 yoshgacha"
+      ],
+      "x": "«Infeksiya eng ko'p 6 oy–2 yosh oralig'ida, ona antitelolari kamayganda.»"
+    },
+    {
+      "q": "Bokavirus asosan qaysi yo'llar bilan yuqadi?",
+      "c": "Havo-tomchi va kontakt yo'li",
+      "w": [
+        "Qon va transplantatsiya orqali",
+        "Platsenta orqali va qon",
+        "Faqat fekal-oral yo'l"
+      ],
+      "x": "«Virus nafas yo'llari ajratmalari orqali havo-tomchi yo'li va ifloslangan sirtlar bilan kontaktdan yuqadi.»"
+    },
+    {
+      "q": "Qaysi topilma HBoV1 ning kasallik bilan bog'liqligini ko'rsatadi?",
+      "c": "Qon zardobida virus DNK si",
+      "w": [
+        "Najasda virus DNK si",
+        "Nafas namunasida past miqdor",
+        "Bir martalik IgG natijasi"
+      ],
+      "x": "«HBoV1 DNK qon zardobida aniqlansa, kasallik bilan bog'liq deb hisoblanadi.»"
+    },
+    {
+      "q": "Bokavirus tashxisining asosiy usuli qaysi?",
+      "c": "Real vaqtli PZR",
+      "w": [
+        "Elektron mikroskopiya",
+        "Immunoferment tahlili",
+        "Hujayra kulturasida ajratish"
+      ],
+      "x": "«Asosiy tashxis usuli real vaqtli PZR (NP1 yoki VP1 geni nishon).»"
+    },
+    {
+      "q": "Bokavirus infeksiyasini davolash qanday?",
+      "c": "Qo'llab-quvvatlovchi davo",
+      "w": [
+        "Maxsus antiviral davo",
+        "Vaksina bilan emlash",
+        "Faqat antibiotiklar"
+      ],
+      "x": "«Bokavirusga maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, bronxodilatatorlar astma yoki xirillash bo'lsa, kerak bo'lsa sun'iy nafas.»"
+    }
+  ],
+  "124": [
+    {
+      "q": "Mavsumiy epidemiyalarda virusli zotiljamning asosiy sababi qaysi virus?",
+      "c": "Gripp A va B viruslari",
+      "w": [
+        "Parainfluenza viruslari",
+        "Rinovirus va adenovirus",
+        "Qizamiq virusi"
+      ],
+      "x": "«Gripp A va B viruslari mavsumiy epidemiyalarda va pandemiyalarda virusli zotiljamning asosiy sababi.»"
+    },
+    {
+      "q": "Chaqaloqlar va yosh bolalarda bronxiolit va zotiljamning asosiy sababi qaysi virus?",
+      "c": "RSV virusi",
+      "w": [
+        "Gripp A virusi",
+        "Rinovirus",
+        "Parainfluenza virusi"
+      ],
+      "x": "«RSV chaqaloqlar va yosh bolalarda bronxiolit va zotiljamning asosiy sababi, ayniqsa sovuq mavsumda.»"
+    },
+    {
+      "q": "Adenoviruslarning qaysi turlari bolalarda og'ir pnevmoniya chaqiradi?",
+      "c": "3, 7, 14, 21 turlar",
+      "w": [
+        "1–4 turlar",
+        "3, 7, 68 turlar",
+        "14, 21, 68 turlar"
+      ],
+      "x": "«Adenoviruslar (ayniqsa 3, 7, 14, 21 turlar) bolalarda og'ir pnevmoniya»"
+    },
+    {
+      "q": "RSV profilaktikasi uchun qaysi monoklonal antitelolar mavjud?",
+      "c": "Palivizumab va nirsevimab",
+      "w": [
+        "Oseltamivir va baloksavir",
+        "Sidofovir va asiklovir",
+        "Gansiklovir va remdesivir"
+      ],
+      "x": "«monoklonal antitelolar (palivizumab, nirsevimab)»"
+    },
+    {
+      "q": "Gerpesvirusli pnevmoniyada qaysi antiviral dorilar qo'llanadi?",
+      "c": "Gansiklovir va asiklovir",
+      "w": [
+        "Baloksavir va sidofovir",
+        "Palivizumab va oseltamivir",
+        "Nirsevimab va remdesivir"
+      ],
+      "x": "«Davolash antiviral dorilar (gansiklovir, asiklovir).»"
+    },
+    {
+      "q": "Qizamiq bilan kasallangan bolalarda o'limni qaysi vitamin kamaytiradi?",
+      "c": "A vitamini",
+      "w": [
+        "B vitamini",
+        "C vitamini",
+        "D vitamini"
+      ],
+      "x": "«A vitamini qizamiq bilan kasallangan bolalarda o'limni kamaytiradi.»"
+    },
+    {
+      "q": "Xantavirus o'pka sindromi odamga qaysi yo'l bilan yuqadi?",
+      "c": "Kemiruvchilar bilan aloqa orqali",
+      "w": [
+        "Odamdan odamga havo orqali",
+        "Aerozol hosil qiluvchi protseduralar orqali",
+        "Ikkilamchi bakterial infeksiya orqali"
+      ],
+      "x": "«Kemiruvchilar bilan aloqa orqali.»"
+    },
+    {
+      "q": "Virusli pnevmoniyada eng sezgir tashxis usuli qaysi?",
+      "c": "Real vaqtli RT-PZR",
+      "w": [
+        "Antigen testlari",
+        "Serologiya",
+        "Kompyuter tomografiya"
+      ],
+      "x": "«Eng sezgir usul multipleks real vaqtli RT-PZR, ko'p virusni bir vaqtda aniqlaydi.»"
+    },
+    {
+      "q": "Bakterial qo'shilishni baholashga qaysi qon ko'rsatkichlari yordam beradi?",
+      "c": "S-reaktiv oqsil, prokalsitonin",
+      "w": [
+        "Quruq yo'tal va isitma",
+        "Gipoksemiya va infiltratlar",
+        "Rentgen va tomografiya"
+      ],
+      "x": "«Qon tahlili: leykotsit, S-reaktiv oqsil, prokalsitonin bakterial qo'shilishni baholashga yordam beradi.»"
+    },
+    {
+      "q": "COVID-19 pnevmoniyasida qaysi antiviral dorilar qo'llanadi?",
+      "c": "Nirmatrelvir va remdesivir",
+      "w": [
+        "Oseltamivir va gansiklovir",
+        "Baloksavir va asiklovir",
+        "Palivizumab va remdesivir"
+      ],
+      "x": "«COVID-19 (nirmatrelvir, remdesivir)»"
+    },
+    {
+      "q": "Qaysi protseduralar aerozol hosil qilib xavfli hisoblanadi?",
+      "c": "Intubatsiya va bronxoskopiya",
+      "w": [
+        "Burun-halqum surtmasi olish",
+        "Namunani qadoqlash",
+        "Sovuq zanjirda yuborish"
+      ],
+      "x": "«Aerozol hosil qiluvchi protseduralar (intubatsiya, bronxoskopiya) xavfli.»"
+    }
+  ],
+  "125": [
+    {
+      "q": "Metapnevmovirus genomi taxminan necha nukleotiddan iborat?",
+      "c": "taxminan 13 ming nukleotid",
+      "w": [
+        "taxminan 5,3 ming nukleotid",
+        "taxminan 22 ming nukleotid",
+        "taxminan 2 ming nukleotid"
+      ],
+      "x": "«bir zanjirli RNK viruslari (genomi taxminan 13 ming nukleotid), sakkizta gen kodlaydi»"
+    },
+    {
+      "q": "Metapnevmovirus nechta gen kodlaydi?",
+      "c": "Sakkizta gen",
+      "w": [
+        "To'rtta gen",
+        "Ikki gen",
+        "Ikki asosiy gen"
+      ],
+      "x": "«sakkizta gen kodlaydi: N, P, M, F, M2, SH, G va L»"
+    },
+    {
+      "q": "Qaysi oqsil hujayra membranasi bilan birlashishni ta'minlaydi?",
+      "c": "F oqsili",
+      "w": [
+        "G oqsili",
+        "SH oqsili",
+        "M2 oqsili"
+      ],
+      "x": "«F oqsili hujayra membranasi bilan birlashishni, G va SH esa bog'lanishni ta'minlaydi.»"
+    },
+    {
+      "q": "Metapnevmovirus nechta kenja guruhga bo'linadi?",
+      "c": "To'rtta kenja guruh",
+      "w": [
+        "Ikki kenja guruh",
+        "Sakkizta kenja guruh",
+        "Ikki asosiy guruh"
+      ],
+      "x": "«ikki asosiy genetik guruh (A va B) va to'rtta kenja guruhga (A1, A2, B1, B2)»"
+    },
+    {
+      "q": "Metapnevmovirus infeksiyasida inkubatsiya davri qancha?",
+      "c": "3–6 kun",
+      "w": [
+        "5–10 kun",
+        "1–2 kun",
+        "8–12 kun"
+      ],
+      "x": "«Yuqori yuqumlilik oilada va bolalar muassasalarida. Inkubatsiya davri 3–6 kun.»"
+    },
+    {
+      "q": "Metapnevmovirus qobiqli bo'lgani uchun nimaga sezgir?",
+      "c": "Spirtli antiseptiklar va sovunga",
+      "w": [
+        "Antibiotiklar va interferonga",
+        "Immunoglobulin va ribaviringa",
+        "Bronxodilatatorlar va kislorodga"
+      ],
+      "x": "«Qobiqli bo'lgani uchun virus spirtli antiseptiklar va sovunga sezgir.»"
+    },
+    {
+      "q": "Xavf guruhiga qaysi yoshdan katta kattalar kiradi?",
+      "c": "65 yoshdan",
+      "w": [
+        "5 yoshdan",
+        "50 yoshdan",
+        "60 yoshdan"
+      ],
+      "x": "«Xavf guruhlariga 5 yoshgacha, ayniqsa chala tug'ilgan bolalar, 65 yoshdan kattalar, surunkali o'pka va yurak kasalligi bor odamlar»"
+    },
+    {
+      "q": "Metapnevmovirus uchun eng yaxshi namuna qaysi?",
+      "c": "Burun-halqum surtmasi yoki aspirati",
+      "w": [
+        "Qon zardobi",
+        "Balg'am yoki trakeal aspirat",
+        "Bronxoalveolyar yuvindi"
+      ],
+      "x": "«Eng yaxshi namuna burun-halqum surtmasi yoki aspirati, kasallikning dastlabki kunlarida olinadi.»"
+    },
+    {
+      "q": "RT-PZR metapnevmovirusning qaysi genlariga yo'naltiriladi?",
+      "c": "N, F yoki L genlariga",
+      "w": [
+        "M, G yoki SH genlariga",
+        "P, M yoki SH genlariga",
+        "G, SH yoki M2 genlariga"
+      ],
+      "x": "«U N, F yoki L genlariga yo'naltiriladi va guruh A va B ni aniqlaydi.»"
+    },
+    {
+      "q": "Metapnevmovirus kulturada sitopatik ta'sir paydo bo'lishi uchun qancha vaqt kerak?",
+      "c": "7–14 kun",
+      "w": [
+        "1–3 kun",
+        "4–6 kun",
+        "2–3 hafta"
+      ],
+      "x": "«Virus ajratish uchun maxsus hujayra kulturasi (LLC-MK2, Vero) va tripsin talab qilinadi, sitopatik ta'sir sekin (7–14 kun).»"
+    },
+    {
+      "q": "Og'ir immunosupressiyada qaysi dorilar qo'llanilgan?",
+      "c": "Ribavirin va immunoglobulin",
+      "w": [
+        "Antibiotiklar va bronxodilatatorlar",
+        "Kislorod va suyuqlik",
+        "Monoklonal antitelolar va vaksina"
+      ],
+      "x": "«Ribavirin va immunoglobulin og'ir immunosupressiya holatlarida qo'llanilgan, samarasi isbotlanmagan.»"
+    }
+  ]
+}

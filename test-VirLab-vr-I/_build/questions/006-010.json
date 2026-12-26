@@ -1,0 +1,512 @@
+{
+ "006": [
+  {
+   "q": "Gepadnaviruslar genomi qanday tuzilgan?",
+   "c": "Qisman ikki zanjirli halqasimon DNK",
+   "w": [
+    "To'liq ikki zanjirli chiziqli DNK",
+    "Segmentlangan ikki zanjirli RNK",
+    "Bir zanjirli halqasimon RNK"
+   ],
+   "x": "«jigar hujayralarini tanlab zararlaydigan, qisman ikki zanjirli halqasimon DNK saqlovchi qobiqli viruslar oilasidir»"
+  },
+  {
+   "q": "Deyn zarrachasining diametri qancha?",
+   "c": "taxminan 42 nm",
+   "w": [
+    "taxminan 40 nm",
+    "taxminan 180 nm",
+    "taxminan 3200 nm"
+   ],
+   "x": "«Gepatit B virusi to'liq virioni, ya'ni Deyn zarrachasi, diametri taxminan 42 nm.»"
+  },
+  {
+   "q": "Hepadnaviridae oilasi genomi taxminan necha juft nukleotid?",
+   "c": "taxminan 3200 juft nukleotid",
+   "w": [
+    "taxminan 40 juft nukleotid",
+    "taxminan 42 juft nukleotid",
+    "taxminan 180 juft nukleotid"
+   ],
+   "x": "«Oila a'zolari genomi kichik, taxminan 3200 juft nukleotid.»"
+  },
+  {
+   "q": "HBeAg musbat bo'lishi nimani ko'rsatadi?",
+   "c": "Virus faol ko'payayotganini",
+   "w": [
+    "Emlashdan keyingi himoyani",
+    "Surunkali tashuvchilikni",
+    "Virus faolligining pasayishini"
+   ],
+   "x": "«HBeAg esa yadro oqsilining eriydigan shakli bo'lib, virus faol ko'payayotganini va yuqumlilik darajasi yuqori ekanini ko'rsatadi.»"
+  },
+  {
+   "q": "Vaksinadan keyin qaysi marker aniqlanadi?",
+   "c": "Yuza antigeniga antitelolar",
+   "w": [
+    "Yadro antigeniga IgG antitelolar",
+    "Yadro antigeniga IgM antitelolar",
+    "HBsAg va HBeAg antigenlari"
+   ],
+   "x": "«Vaksinadan keyin faqat yuza antigeniga antitelolar aniqlanadi.»"
+  },
+  {
+   "q": "Virus RNKlari uchun qolip bo'lib xizmat qiladigan molekula qaysi?",
+   "c": "Kovalent yopiq halqasimon DNK",
+   "w": [
+    "Pregenom RNK",
+    "Virus oqsili HBxAg",
+    "Yadro oqsilli nukleokapsid"
+   ],
+   "x": "«Nukleokapsid yadroga o'tib, qisman ikki zanjirli DNK kovalent yopiq halqasimon DNKga aylanadi. Bu molekula virus RNKlari uchun qolip bo'lib xizmat qiladi va yadroda uzoq muddat saqlanadi.»"
+  },
+  {
+   "q": "Pregenom RNK qaysi ferment yordamida DNKga ko'chiriladi?",
+   "c": "Teskari transkriptaza",
+   "w": [
+    "DNK polimeraza fermenti",
+    "Yadro oqsili HBcAg",
+    "Yuza antigeni HBsAg"
+   ],
+   "x": "«Pregenom RNK sitoplazmada kapsidga o'raladi va teskari transkriptaza yordamida DNKga ko'chiriladi.»"
+  },
+  {
+   "q": "Gepatit B da hujayra shikastlanishi nima tufayli rivojlanadi?",
+   "c": "Immun javob tufayli",
+   "w": [
+    "Virus ta'siri tufayli",
+    "Jigar fermentlari oshishi tufayli",
+    "Tashqi muhit ta'siri tufayli"
+   ],
+   "x": "«Hujayra shikastlanishi virusning to'g'ridan-to'g'ri ta'siridan ko'ra immun javob tufayli rivojlanadi»"
+  },
+  {
+   "q": "Surunkali gepatit B da entekavir va tenofovir qaysi guruhga kiradi?",
+   "c": "Nukleozid va nukleotid analoglari",
+   "w": [
+    "Peginterferon preparatlari",
+    "Maxsus immunoglobulinlar",
+    "Rekombinant vaksinalar"
+   ],
+   "x": "«Surunkali gepatit B da nukleozid va nukleotid analoglari, masalan entekavir va tenofovir, virus polimerazasini to'xtatadi.»"
+  },
+  {
+   "q": "HBsAg musbat onadan tug'ilgan chaqaloqqa vaksinadan tashqari nima yuboriladi?",
+   "c": "Maxsus immunoglobulin",
+   "w": [
+    "Peginterferon preparati",
+    "Entekavir preparati",
+    "Tenofovir preparati"
+   ],
+   "x": "«HBsAg musbat onadan tug'ilgan chaqaloqqa vaksinadan tashqari maxsus immunoglobulin yuboriladi.»"
+  }
+ ],
+ "007": [
+  {
+   "q": "Rotavirusning qaysi zarrachalari yuqumlilikka ega?",
+   "c": "To'liq uch qavatli zarrachalar",
+   "w": [
+    "Bo'sh ikki qavatli zarrachalar",
+    "Faqat tashqi kapsid oqsillari",
+    "Ikki qavatli genom segmentlari"
+   ],
+   "x": "«Faqat to'liq, uch qavatli zarrachalar yuqumlilikka ega.»"
+  },
+  {
+   "q": "Rotavirusning genotiplash uchun asosiy nishon bo'lgan tashqi kapsid oqsillari qaysilar?",
+   "c": "VP7 va VP4 oqsillari",
+   "w": [
+    "NSP4 enterotoksin oqsili",
+    "Disaxaridaza fermentlari",
+    "Genom segmentlari oqsillari"
+   ],
+   "x": "«Tashqi kapsid oqsillari VP7 va VP4 genotiplash va neytrallovchi antitelolar uchun asosiy nishon.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasida yashirin davr qancha davom etadi?",
+   "c": "Bir-to'rt kun",
+   "w": [
+    "Bir-uch kun",
+    "Bir-ikki kun",
+    "Taxminan bir hafta"
+   ],
+   "x": "«Yashirin davr bir-to'rt kun.»"
+  },
+  {
+   "q": "Rotavirus antigeni axlatda qaysi usul bilan aniqlanadi?",
+   "c": "Immunoferment tahlili",
+   "w": [
+    "Elektron mikroskopiya",
+    "Polyakrilamid gel elektroforezi",
+    "Hujayra kulturasida ajratish"
+   ],
+   "x": "«Immunoferment tahlili yoki immunoxromatografik tezkor test axlatda virus antigenini aniqlaydi.»"
+  },
+  {
+   "q": "Rotavirus RNKsini aniqlaydigan eng sezgir usul qaysi?",
+   "c": "Teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "Polyakrilamid gel elektroforezi usuli",
+    "Immunoferment tahlili va neytrallash reaksiyasi",
+    "Elektron mikroskopiya va immunofluoressensiya"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir usul bo'lib, virus RNKsini aniqlaydi va genotipni belgilaydi.»"
+  },
+  {
+   "q": "Elektron mikroskopiyada axlat suspenziyasida nima bevosita ko'rinadi?",
+   "c": "G'ildirak shaklidagi virionlar",
+   "w": [
+    "Axlatdagi antigen miqdori",
+    "RNK segmentlarining naqshi",
+    "Ichak vorsinkalarining qisqarishi"
+   ],
+   "x": "«Elektron mikroskopiyada axlat suspenziyasida g'ildirak shaklidagi virionlar bevosita ko'rinadi.»"
+  },
+  {
+   "q": "Polyakrilamid gel elektroforezi nimani ko'rsatadi?",
+   "c": "RNK segmentlarining xarakterli naqshini",
+   "w": [
+    "VP7 va VP4 genotiplarini",
+    "Virus yuklamasini miqdoriy baholashni",
+    "Juft zardoblarda titr oshishini"
+   ],
+   "x": "«Polyakrilamid gel elektroforezi RNK segmentlarining xarakterli naqshini ko'rsatadi, bu epidemik o'choqda shtammlarni solishtirish uchun qadimdan qo'llanadi.»"
+  },
+  {
+   "q": "Rotavirus infeksiyasida asosiy davo chorasi nima?",
+   "c": "Suyuqlik va elektrolitlarni qaytarish",
+   "w": [
+    "Antibiotiklar bilan davolash",
+    "Etiotrop virusga qarshi davo",
+    "Sirtlarni dezinfeksiya qilish"
+   ],
+   "x": "«Asosiy chora og'iz orqali yoki vena ichiga suyuqlik va elektrolitlarni qaytarish, ya'ni degidratatsiyaning oldini olish.»"
+  },
+  {
+   "q": "Rotavirusni hujayra kulturasida ajratish uchun nima kerak?",
+   "c": "Fermentlar bilan ishlov berilgan virus",
+   "w": [
+    "Sovutgichda saqlangan axlat suspenziyasi",
+    "Immuno-elektron mikroskopiya",
+    "Juft zardoblar"
+   ],
+   "x": "«Rotavirusni hujayra kulturasida ajratish qiyin, fermentlar bilan ishlov berilgan virus va maxsus hujayralar kerak.»"
+  },
+  {
+   "q": "Qonli axlat qanday sababni ko'rsatadi?",
+   "c": "Bakterial sababni",
+   "w": [
+    "Virusli sababni",
+    "Kimyoviy sababni",
+    "Toksin sababini"
+   ],
+   "x": "«Suvli diareya, qusish va qon aralashmasiz axlat virusli sababni ko'rsatadi, qonli axlat bakterial sababni.»"
+  }
+ ],
+ "008": [
+  {
+   "q": "Qon aralashmagan bo'lsa, qaysi suyuqlikda OIV yuqish xavfi past?",
+   "c": "So'lak",
+   "w": [
+    "Sperma",
+    "Amnion suyuqligi",
+    "Qin ajralmasi"
+   ],
+   "x": "«Siydik, axlat, so'lak, ter, ko'z yoshi va balg'am, agar qon aralashmagan bo'lsa, odatda yuqish xavfi past yoki yo'q deb baholanadi.»"
+  },
+  {
+   "q": "Igna jarohati bo'lsa, birinchi yordamda nima qilinadi?",
+   "c": "Suv va sovun bilan yuviladi",
+   "w": [
+    "Qon bosib chiqariladi",
+    "Jarohat kesiladi",
+    "Jarohat kuydiriladi"
+   ],
+   "x": "«Jarohat oqayotgan suv va sovun bilan yuviladi, qon bosib chiqarilmaydi, jarohat kesilmaydi yoki kuydirilmaydi.»"
+  },
+  {
+   "q": "Antiretrovirus profilaktika ideal tarzda qancha vaqt ichida boshlanadi?",
+   "c": "24 soat ichida",
+   "w": [
+    "72 soat ichida",
+    "28 soat ichida",
+    "28 kun ichida"
+   ],
+   "x": "«Antiretrovirus profilaktika ekspozitsiyadan keyin iloji boricha tezroq, ideal tarzda 24 soat ichida, lekin 72 soatdan kechiktirmay boshlanadi.»"
+  },
+  {
+   "q": "Muloqotdan keyingi profilaktik davolash necha kun davom etadi?",
+   "c": "28 kun davom etadi",
+   "w": [
+    "24 kun davom etadi",
+    "72 kun davom etadi",
+    "14 kun davom etadi"
+   ],
+   "x": "«Davolash 28 kun davom etadi. Uch preparatli sxema afzal, ikki preparatli sxema ham samarali bo'lishi mumkin.»"
+  },
+  {
+   "q": "Gepatit C uchun qaysi profilaktika choralari mavjud emas?",
+   "c": "Profilaktik emlash",
+   "w": [
+    "Erta davolash",
+    "Laborator kuzatuv",
+    "Gepatit B vaksinasi"
+   ],
+   "x": "«Gepatit C uchun profilaktik emlash yo'q, shuning uchun kuzatuv va erta davolash asosiy chora.»"
+  },
+  {
+   "q": "Qaysi ekspozitsiya OIV yuqish xavfi eng yuqori?",
+   "c": "Igna bilan chuqur jarohat",
+   "w": [
+    "Shilliq qavat bilan kontakt",
+    "Shikastlangan teri bilan kontakt",
+    "Butun teri bilan kontakt"
+   ],
+   "x": "«Xavf ekspozitsiya turiga bog'liq: igna bilan chuqur jarohat, ichi bo'sh igna, ko'rinadigan qonli asbob, katta hajmli qon va bevosita tomirga tushishi eng xavfli.»"
+  },
+  {
+   "q": "Xodimda gripp o'xshash kasallik paydo bo'lsa, nima tekshiriladi?",
+   "c": "Qonda virus RNKsi",
+   "w": [
+    "Qonda gepatit antitelolari",
+    "Qonda OIV antitelolari",
+    "Siydikda virus antigeni"
+   ],
+   "x": "«Xodimda bir necha haftada gripp o'xshash kasallik paydo bo'lsa, qonda virus RNKsi tekshiriladi.»"
+  },
+  {
+   "q": "Ekspozitsiyadan eng samarali himoya nima?",
+   "c": "Umumiy ehtiyot choralariga rioya qilish",
+   "w": [
+    "Maslahat va yozma rozilik",
+    "Laborator kuzatuvni davom ettirish",
+    "Gepatit B vaksinasini yuborish"
+   ],
+   "x": "«Eng samarali himoya umumiy ehtiyot choralariga rioya qilish: o'tkir buyumlarni xavfsiz yig'ish, igna qopqog'ini qayta kiydirmaslik, qo'lqop va himoya ko'zoynagi ishlatish, xavfsiz konteynerlar.»"
+  },
+  {
+   "q": "Ixtiyoriy tekshiruv va davolash uchun nima olinadi?",
+   "c": "Yozma rozilik",
+   "w": [
+    "Maslahat va ma'lumot maxfiyligi",
+    "Mutaxassis tomonidan yozma tayinlash",
+    "Ekspozitsiya haqida yozma xabar"
+   ],
+   "x": "«Profilaktik davolashning foydasi, nojo'ya ta'sirlari va davolashni oxirigacha qabul qilish zarurligi tushuntiriladi. Ixtiyoriy tekshiruv va davolash uchun yozma rozilik olinadi.»"
+  },
+  {
+   "q": "Bazaviy tekshiruvda ta'sirlangan shaxsda nima aniqlanadi?",
+   "c": "OIV antitelolari va antigeni",
+   "w": [
+    "Virus RNKsi va yuklamasi",
+    "Gepatit antitelolari va emlash holati",
+    "Qon donorligi va homiladorlik"
+   ],
+   "x": "«Bazaviy tekshiruvda ta'sirlangan shaxsda OIV antitelolari va antigeni aniqlanadi, zarur bo'lsa gepatit B va C ham tekshiriladi.»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Gamma interferon qaysi hujayralar tomonidan hosil bo'ladi?",
+   "c": "T-limfotsit va tabiiy killerlar",
+   "w": [
+    "Deyarli barcha hujayralar",
+    "Makrofaglar va B-limfotsitlar",
+    "Zararlangan epiteliy hujayralari"
+   ],
+   "x": "«Birinchi tip, alfa va beta, deyarli barcha hujayralarda virus ta'sirida ishlab chiqariladi, ikkinchi tip, gamma, T-limfotsit va tabiiy killerlar tomonidan hosil bo'ladi.»"
+  },
+  {
+   "q": "Antitelo qaysi virusga ta'sir qiladi?",
+   "c": "Hujayra tashqarisidagi virusga",
+   "w": [
+    "Hujayra ichidagi virusga",
+    "Latent holatdagi virusga",
+    "Makrofagda ko'payayotgan virusga"
+   ],
+   "x": "«Antitelo faqat hujayra tashqarisidagi virusga ta'sir qiladi, hujayra ichidagi virus esa hujayraviy javob bilan yo'q qilinadi.»"
+  },
+  {
+   "q": "Yo'ldosh orqali bolaga o'tadigan antitelo qaysi?",
+   "c": "IgG antitelolari",
+   "w": [
+    "IgM antitelolari",
+    "Sekretor IgA antitelolari",
+    "Gamma interferon oqsili"
+   ],
+   "x": "«IgG esa uzoq saqlanadi va yo'ldosh orqali bolaga o'tadi.»"
+  },
+  {
+   "q": "Virusni hujayra ichida yo'q qilishning asosiy usuli qaysi?",
+   "c": "Sitotoksik T-limfotsitlar javobi",
+   "w": [
+    "Neytrallovchi antitelolar javobi",
+    "Komplement va fagotsitoz",
+    "Sekretor IgA himoyasi"
+   ],
+   "x": "«Sitotoksik T-limfotsitlar virus peptidini bosh gistomoslik kompleksi bilan taniydi va zararlangan hujayrani parchalaydi. Bu javob virusni hujayra ichida yo'q qilishning asosiy usuli, ayniqsa gerpes, gripp va OIV infeksiyasida.»"
+  },
+  {
+   "q": "Gepatit B da jigar hujayralari nima sababli shikastlanadi?",
+   "c": "T-hujayra javobi sabab",
+   "w": [
+    "Sitokin to'foni sabab",
+    "Immun komplekslar sabab",
+    "Virus ko'payishi sabab"
+   ],
+   "x": "«Gepatit B da jigar hujayralari virus tufayli emas, T-hujayra javobi sabab shikastlanadi.»"
+  },
+  {
+   "q": "Denge isitmasida qaysi immunopatologik jarayon ahamiyatga ega?",
+   "c": "Antitelo bilan bog'liq kuchayish",
+   "w": [
+    "Sitokin to'foni",
+    "Glomerulonefrit rivojlanishi",
+    "Vaskulit rivojlanishi"
+   ],
+   "x": "«Antitelo bilan bog'liq kuchayish denge isitmasida, immun komplekslar esa glomerulonefrit va vaskulit rivojlanishida ahamiyatga ega.»"
+  },
+  {
+   "q": "Quturish ekspozitsiyasida immunoglobulin qanday vazifani bajaradi?",
+   "c": "Darhol himoya beradi",
+   "w": [
+    "Uzoq muddatli immunitetni shakllantiradi",
+    "Xotira hujayralarini hosil qiladi",
+    "Hujayraviy javobni faollashtiradi"
+   ],
+   "x": "«immunoglobulin darhol himoya beradi, vaksina esa uzoq muddatli immunitetni shakllantiradi.»"
+  },
+  {
+   "q": "Qaysi infeksiyalarda immunitet umrbod saqlanadi?",
+   "c": "Qizamiq va suvchechak",
+   "w": [
+    "Gripp va respirator sinsitial virus",
+    "Gerpes va OIV infeksiyasi",
+    "Denge isitmasi va koronavirus"
+   ],
+   "x": "«Ba'zi infeksiyalarda, masalan qizamiq, suvchechak, immunitet umrbod saqlanadi.»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloq immunitet hisobiga qanday himoyalanadi?",
+   "c": "Onadan o'tgan IgG va sekretor IgA",
+   "w": [
+    "O'z IgM antitelolari va xotira hujayralari",
+    "Interferon va yallig'lanish sitokinlari",
+    "Tabiiy killerlar va makrofaglar"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqda immunitet onadan o'tgan IgG va ona sutidagi sekretor IgA hisobiga himoyalanadi, o'zining javobi esa hali to'liq emas.»"
+  },
+  {
+   "q": "Immunosupressiv davolash olayotgan bemorlarda nima cheklanadi?",
+   "c": "Tirik vaksinalar cheklanadi",
+   "w": [
+    "Passiv himoya cheklanadi",
+    "Immunoglobulin yuborish cheklanadi",
+    "Antitelolarni tekshirish cheklanadi"
+   ],
+   "x": "«Immunosupressiv davolash olayotgan bemorlarda tirik vaksinalar cheklanadi, passiv himoya yoki qo'shimcha profilaktika vositalari ishlatiladi.»"
+  }
+ ],
+ "010": [
+  {
+   "q": "Poliovirus tashqi muhitda ayniqsa qayerda uzoq saqlanadi?",
+   "c": "Suv va oziq-ovqatda",
+   "w": [
+    "Hujayra kulturalarida",
+    "Ichak limfa to'qimasida",
+    "Asab hujayralarida"
+   ],
+   "x": "«Tashqi muhitda, ayniqsa suv va oziq-ovqatda, uzoq saqlanadi, formalin va xlorli dezinfektantlar uni faolsizlantiradi.»"
+  },
+  {
+   "q": "Poliovirus asosan qaysi yo'l bilan yuqadi?",
+   "c": "Fekal-oral yo'l",
+   "w": [
+    "Havo-tomchi yo'l",
+    "Orqa miya orqali yo'l",
+    "Halqum surtmasi orqali yo'l"
+   ],
+   "x": "«Virus asosan fekal-oral yo'l bilan, kamroq havo-tomchi orqali yuqadi va ichakda ko'payib, axlat bilan ajraladi.»"
+  },
+  {
+   "q": "Paralitik shakl qancha holatda rivojlanadi?",
+   "c": "Taxminan bir foiz",
+   "w": [
+    "Taxminan 27 foiz",
+    "Taxminan 14 foiz",
+    "Taxminan 24 foiz"
+   ],
+   "x": "«Paralitik shakl taxminan bir foiz holatda rivojlanadi, kasallikning uchinchi-beshinchi kunlarida falaj paydo bo'ladi.»"
+  },
+  {
+   "q": "Poliomielitning spinal shakli qanday belgi bilan kechadi?",
+   "c": "Asimmetrik oyoq falaji",
+   "w": [
+    "Nafas va yutish buzilishi",
+    "Yuz nervi falaji",
+    "Meningit belgilari"
+   ],
+   "x": "«Spinal shakl asimmetrik oyoq falaji bilan, bulbar shakl nafas va yutish buzilishi bilan, pontin shakl yuz nervi falaji bilan kechadi.»"
+  },
+  {
+   "q": "Axlat namunasi falaj boshlangandan keyin qancha vaqt ichida olinadi?",
+   "c": "14 kun ichida",
+   "w": [
+    "24 soat ichida",
+    "2–3 hafta ichida",
+    "Uchinchi-beshinchi kun ichida"
+   ],
+   "x": "«Tashxis uchun ikki axlat namunasi olinadi, ular o'tkir falaj boshlangandan keyin 14 kun ichida, bir-biridan kamida 24 soat farq bilan olinadi.»"
+  },
+  {
+   "q": "Virusni ajratishda axlat suspenziyasi nima bilan ishlanadi?",
+   "c": "Xlorofom bilan ishlanadi",
+   "w": [
+    "Formalin bilan ishlanadi",
+    "Xlorli dezinfektant bilan ishlanadi",
+    "Antizardob bilan ishlanadi"
+   ],
+   "x": "«Virusni ajratish uchun axlat suspenziyasi, xlorofom bilan ishlanib, bir necha hujayra kulturalarida o'stiriladi.»"
+  },
+  {
+   "q": "Ajratilgan virus serotipi qaysi reaksiya bilan aniqlanadi?",
+   "c": "Neytrallash reaksiyasi",
+   "w": [
+    "Rangli sinama usuli",
+    "Sekvenirlash usuli",
+    "Polimeraza zanjir reaksiyasi"
+   ],
+   "x": "«Ajratilgan virus neytrallash reaksiyasi bilan serotipi bo'yicha aniqlanadi.»"
+  },
+  {
+   "q": "Zardobda titr necha marta oshishi yaqin infeksiyani ko'rsatadi?",
+   "c": "Kamida to'rt marta",
+   "w": [
+    "Kamida ikki marta",
+    "Kamida uch marta",
+    "Kamida besh marta"
+   ],
+   "x": "«Titr kamida to'rt marta oshishi yaqin infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Molekulyar usullar nimani farqlashga imkon beradi?",
+   "c": "Yovvoyi va vaksina shtammlarini",
+   "w": [
+    "Abortiv va meningial shaklni",
+    "Axlat va zardob namunasini",
+    "Spinal va bulbar shaklni"
+   ],
+   "x": "«Molekulyar usullar, teskari transkripsiya polimeraza zanjir reaksiyasi va sekvenirlash, virusni yovvoyi, vaksina yoki vaksinadan kelib chiqqan shtammlar sifatida farqlashga imkon beradi.»"
+  },
+  {
+   "q": "Poliomielit davosi qanday xarakterga ega?",
+   "c": "Qo'llab-quvvatlovchi davolash",
+   "w": [
+    "Maxsus davolash",
+    "Emlash orqali davolash",
+    "Dezinfeksiya orqali davolash"
+   ],
+   "x": "«Poliomielitning maxsus davosi yo'q, davolash qo'llab-quvvatlovchi: dam olish, og'riqni kamaytirish, nafas yetishmovchiligida sun'iy nafas.»"
+  }
+ ]
+}

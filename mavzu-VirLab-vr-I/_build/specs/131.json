@@ -1,0 +1,131 @@
+{
+ "number": 131,
+ "title": "131. PZR variantlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Polimeraza zanjirli reaksiya (PZR) nishon DNK ketma-ketligini in vitro ko'paytiruvchi usul bo'lib, turli maqsadlar uchun ko'plab variantlari ishlab chiqilgan. Ular sezgirlik, o'ziga xoslik, tezlik, miqdoriy o'lchash va ko'p nishon aniqlash imkoniyatlarini oshiradi. Virusologiyada PZR variantlari tashxisning asosiy vositasi. [1, 2]",
+    "Ushbu mavzuda klassik PZR, teskari transkripsiyali PZR (RT-PZR), real vaqtli PZR, miqdoriy PZR, multipleks, ichma-ich (nested), assimmetrik, digital, izotermik usullar (LAMP), PZR-RFLP, PZR-sekvenslash, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Klassik PZR tamoyili",
+   "content": [
+    "PZR uch bosqichdan iborat sikllarni takrorlaydi: denaturatsiya (94–95 °C, ikki zanjirning ajralishi), primerlarning birikishi (50–65 °C) va cho'zilish (72 °C, termostabil DNK polimeraza bilan). 25–40 siklda nishon ketma-ketligi million marta ko'payadi. [1, 2]",
+    "Reaksiya aralashmasi DNK matritsa, ikki primer, dNTP, polimeraza (Taq), bufer va Mg²⁺ dan iborat. Natija agaroza gel elektroforezida bandlar sifatida ko'rinadi. Usul sifatli (bor-yo'q) javob beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "RT-PZR",
+   "content": [
+    "RT-PZR da RNK avval teskari transkriptaza bilan komplementar DNK (cDNK) ga aylantiriladi, so'ng PZR bilan kuchaytiriladi. U RNK viruslarini (gripp, SARS-CoV-2, OIV, gepatit C, enteroviruslar) aniqlash uchun zarur. Bir bosqichli va ikki bosqichli variantlari bor. [1, 4]",
+    "Bir bosqichli RT-PZR bitta probirkada o'tadi (tez, kontaminatsiya kam), ikki bosqichli ko'proq moslashuvchan. RNK sifati (RNKaza dan himoya) muhim. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Real vaqtli PZR",
+   "content": [
+    "Real vaqtli PZR (qPZR) kuchaytirish jarayonini har sikl oxirida floresensiya orqali kuzatadi, gel kerak emas va yopiq probirkada o'tadi (kontaminatsiya kamayadi). Floresensiya DNK bilan bog'lanuvchi bo'yoq (SYBR Green) yoki maxsus probalar (TaqMan, molekulyar mayoq) orqali beriladi. [1, 4]",
+    "Natija Ct (threshold cycle) qiymati: nishon qancha ko'p bo'lsa, Ct shuncha kam. Erish egri chizig'i (SYBR) mahsulot o'ziga xosligini ko'rsatadi. Usul tezkor (1–2 soat) va keng qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Miqdoriy PZR",
+   "content": [
+    "Miqdoriy PZR (qPZR) namunadagi nishon nusxalari sonini standart egri chizig'i yoki nisbiy usul yordamida aniqlaydi. Virus yuklamasini o'lchash (OIV RNK, gepatit B DNK, gepatit C RNK, sitomegalovirus) davolash monitoringi uchun muhim. [1, 5]",
+    "Natija xalqaro birliklarda (IU/ml) beriladi, standartlar (JSST) bilan kalibrovka qilinadi. Aniqlik, chiziqlilik va aniqlash chegarasi baholanadi. Ichki nazorat ingibitorlarni aniqlaydi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Multipleks PZR",
+   "content": [
+    "Multipleks PZR bitta reaksiyada bir necha nishonni turli primer juftlari va floresent bo'yoqlar bilan aniqlaydi. Nafas yo'llari (gripp A/B, RSV, SARS-CoV-2) va ichak infeksiyalari panellari keng qo'llanadi. Vaqt, namuna va reagent tejaladi. [1, 7]",
+    "Primerlar raqobati sezgirlikni kamaytirishi mumkin, shu sababli optimallashtirish va validatsiya zarur. Floresent kanallar soni cheklangan. Ichki nazorat odatda qo'shiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ichma-ich (nested) PZR",
+   "content": [
+    "Nested PZR ikki bosqichli: birinchi PZR tashqi primerlar bilan, ikkinchisi birinchi mahsulot ichidagi ichki primerlar bilan. Bu sezgirlik va o'ziga xoslikni oshiradi. Past miqdordagi nishonlar uchun (masalan, sil, ba'zi viruslar) ishlatilgan. [1, 2]",
+    "Asosiy kamchilik: ochiq probirka bilan o'tkazish kontaminatsiyaga katta xavf tug'diradi. Shu sababli rutin tashxisda kamroq, real vaqtli PZR yoki yopiq tizimlar afzal. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Digital PZR",
+   "content": [
+    "Digital PZR namuna minglab mayda bo'limlarga (tomchi yoki kameralar) bo'linadi, har birida nishon bor yoki yo'q; musbat bo'limlarni sanash orqali mutlaq miqdor aniqlanadi, standart egri chiziq kerak emas. Sezgirlik va aniqlik yuqori, ingibitorlarga chidamli. [1, 8]",
+    "Past virus yuklamasi, noyob variantlar, mutatsiya va standart materiallar kalibrovkasi uchun foydali. Narxi yuqori va ish unumdorligi pastroq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Izotermik kuchaytirish (LAMP)",
+   "content": [
+    "LAMP (loop-mediated isothermal amplification) 60–65 °C doimiy haroratda ishlaydi, termosikler kerak emas, 4–6 primer va strand siljituvchi polimeraza ishlatiladi. Natija rangi yoki loyqaligi bilan ko'rinadi. Oddiy sharoitda va dala sharoitida qo'llanadi. [1, 4]",
+    "Boshqa izotermik usullar: NASBA, RPA, CRISPR-asosli tashxis (SHERLOCK, DETECTR). Ular tezkor va arzon, lekin primerlarni loyihalash murakkab va o'ziga xoslik masalalari bor. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Assimmetrik va maxsus variantlar",
+   "content": [
+    "Assimmetrik PZR bir primer ko'p bo'lgani uchun bir zanjirli DNK ni hosil qiladi (sekvenslash, probalar uchun). Qayta teskari PZR, allelga xos PZR (mutatsiyalarni aniqlash), LA-PZR (uzun mahsulot), qoplama (touchdown) va issiq start PZR o'ziga xoslikni oshiradi. [2, 4]",
+    "Inversion PZR noma'lum qo'shni ketma-ketliklarni kuchaytiradi (virus integratsiya joylari). Hot-start polimerazalar nospesifik mahsulotlarni kamaytiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "PZR va keyingi tahlillar",
+   "content": [
+    "PZR mahsulotlari keyin tahlil qilinadi: restriksiya fragmentlari uzunligi polimorfizmi (PZR-RFLP) genotiplash uchun, gibridizatsiya (reverse line blot, HPV genotiplash), erish egri chizig'i (HRM), Sanger yoki keyingi avlod sekvenslash (genotip va mutatsiyalar). [1, 4]",
+    "Bu kombinatsiyalar tashxis va epidemiologik kuzatuvni chuqurlashtiradi. Tasdiqlash uchun sekvenslash eng ishonchli. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Primerlar va probalar",
+   "content": [
+    "Primerlar nishonga o'ziga xos (18–25 nukleotid), erish harorati yaqin (±2 °C), GC tarkibi 40–60 foiz, 3' uchida o'z-o'zidan juftlashish va dimer hosil qilishsiz loyihalanadi. Saqlangan hududlar tanlanadi, virus o'zgaruvchanligi hisobga olinadi. [2, 3]",
+    "Primerlarni baholash uchun ma'lumotlar bazalari bilan (BLAST) solishtirish o'tkaziladi. Virus mutatsiyalari primer birikishini buzishi mumkin (noto'g'ri manfiy), shu sababli bir necha nishon ishlatiladi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir PZR da musbat nazorat, manfiy (suv) nazorat, ichki nazorat (ekstraksiya va ingibitorlarni tekshirish) va ekstraksiya nazorati bo'lishi kerak. Kontaminatsiya amplikonlar bilan eng katta xavf: ish zonalari ajratiladi, uratsil-N-glikozilaza ishlatiladi. [6, 10]",
+    "Validatsiya (sezgirlik, o'ziga xoslik, takrorlanuvchanlik), tashqi sifat baholash, xodimlar malakasi va hujjatlar talab qilinadi. Natijalar aniqlash chegarasi bilan baholanadi. [6, 10]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "Cheklovlar: o'ziga xoslik primer sifatiga bog'liq, kontaminatsiya, ingibitorlar, noto'g'ri manfiy natija mutatsiya tufayli, tirik va o'lik virusni ajratmaslik, musbat natija kasallikni emas faqat nuklein kislota mavjudligini bildirishi. Natija klinika bilan talqin qilinadi. [1, 3]",
+    "Qimmat uskunalar va malakali xodim talab qilinadi. Ko'p variantlar mavjud, mos variant maqsadga qarab tanlanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "PZR uchun namuna odatda lizis bufer bilan inaktivlanadi, lekin namuna olish va ekstraksiya yuqumli material bilan ishlashni talab qiladi: biologik xavfsizlik shkafi va himoya vositalari. Ish zonalari (namuna, tayyorlash, amplifikatsiya) ajratilgan. [11, 12]",
+    "Amplikon kontaminatsiyasini oldini olish uchun mahsulot probirkalar ochilmaydi, chiqindi dezinfeksiya qilinadi. Etidiy bromid (mutagen) o'rniga xavfsiz bo'yoqlar. [6, 11]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "PZR variantlari klassik PZR, RT-PZR, real vaqtli va miqdoriy PZR, multipleks, nested, digital va izotermik (LAMP) usullarni o'z ichiga oladi. Ular sezgirlik, tezlik, miqdoriy o'lchash va ko'p nishon aniqlash imkonini beradi; tanlov maqsad, resurs va sifat nazoratiga bog'liq. [1, 3, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

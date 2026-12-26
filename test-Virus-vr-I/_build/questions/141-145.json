@@ -1,0 +1,542 @@
+{
+ "141": [
+  {
+   "q": "Aniqlash chegarasi (LoD) namunalarning necha foizida musbat natija beradigan eng kam konsentratsiyadir?",
+   "c": "95 foizida",
+   "w": [
+    "50 foizida",
+    "10–15 foizida",
+    "72 foizida"
+   ],
+   "x": "«namunalarning 95 foizida musbat natija beradigan eng kam konsentratsiya»"
+  },
+  {
+   "q": "Testning eng kam miqdordagi nishonni aniqlash qobiliyati qaysi mezon hisoblanadi?",
+   "c": "Analitik sezgirlik",
+   "w": [
+    "Analitik o'ziga xoslik",
+    "Diagnostik sezgirlik",
+    "Diagnostik o'ziga xoslik"
+   ],
+   "x": "«Analitik sezgirlik testning eng kam miqdordagi nishonni (antigen, nuklein kislota, antitelo) aniqlash qobiliyati.»"
+  },
+  {
+   "q": "Skrining testlari uchun qaysi xususiyat zarur?",
+   "c": "Yuqori sezgirlik",
+   "w": [
+    "Yuqori o'ziga xoslik",
+    "Past aniqlash chegarasi",
+    "Yuqori bashoratli qiymat"
+   ],
+   "x": "«Skrining testlari uchun yuqori sezgirlik zarur: kasalni o'tkazib yubormaslik.»"
+  },
+  {
+   "q": "Noto'g'ri musbat natijaning sabablaridan biri qaysi?",
+   "c": "Geterofil antitelolar",
+   "w": [
+    "Primer mos kelmasligi",
+    "Past virus yuklamasi",
+    "Oyna davri"
+   ],
+   "x": "«Noto'g'ri musbat sabablari: o'zaro reaksiya, kontaminatsiya, geterofil antitelolar.»"
+  },
+  {
+   "q": "Primer mos kelmasligi qanday natijaga olib keladi?",
+   "c": "Noto'g'ri manfiy natija",
+   "w": [
+    "Noto'g'ri musbat natija",
+    "Past takrorlanuvchanlik",
+    "Yuqori sezgirlik"
+   ],
+   "x": "«Primer mos kelmasligi noto'g'ri manfiy natija beradi.»"
+  },
+  {
+   "q": "Kam tarqalgan kasallikda musbat bashoratli qiymat qanday bo'ladi?",
+   "c": "Past",
+   "w": [
+    "Yuqori",
+    "Doimiy",
+    "Chiziqli"
+   ],
+   "x": "«Kam tarqalgan kasallikda musbat bashoratli qiymat past, hatto yuqori o'ziga xoslikda ham.»"
+  },
+  {
+   "q": "Takrorlanuvchanlik qaysi ko'rsatkich bilan baholanadi?",
+   "c": "Variatsiya koeffitsienti",
+   "w": [
+    "Kappa koeffitsienti",
+    "Ishonch oralig'i",
+    "Aniqlash chegarasi"
+   ],
+   "x": "«Ular variatsiya koeffitsienti (CV) bilan baholanadi: past CV yaxshi.»"
+  },
+  {
+   "q": "Chiziqlilik qaysi usul bilan tekshiriladi?",
+   "c": "Suyultirish seriyasi",
+   "w": [
+    "Laboratoriyalararo taqqoslash",
+    "Standart materiallar",
+    "Ichki nazorat"
+   ],
+   "x": "«to'g'ri proportsionalligi, suyultirish seriyasi bilan tekshiriladi»"
+  },
+  {
+   "q": "PZR da ingibitorlarni nima aniqlaydi?",
+   "c": "Ichki nazorat",
+   "w": [
+    "Tashqi nazorat",
+    "Referens panel",
+    "Suyultirish seriyasi"
+   ],
+   "x": "«Ichki nazorat ingibitorlarni aniqlaydi (PZR). Namuna turi va qadoqlash ko'rsatmada belgilangan bo'lishi kerak.»"
+  },
+  {
+   "q": "Bland-Altman tahlili nima uchun qo'llanadi?",
+   "c": "Miqdoriy usullarni solishtirish",
+   "w": [
+    "Chegara tanlash",
+    "Referens usul bilan kelishuv",
+    "Ishonch oralig'ini hisoblash"
+   ],
+   "x": "«ROC egri chizig'i chegara tanlash uchun, Bland-Altman tahlili miqdoriy usullarni solishtirish uchun»"
+  }
+ ],
+ "142": [
+  {
+   "q": "Aerozol cho'kishi uchun xonada necha vaqt kutiladi?",
+   "c": "Kamida 30 daqiqa",
+   "w": [
+    "Kamida 2 soat",
+    "Kamida 72 soat",
+    "Kamida 6 hafta"
+   ],
+   "x": "«xonadan chiqiladi, eshik yopiladi va aerozol cho'kishi uchun kamida 30 daqiqa kutiladi»"
+  },
+  {
+   "q": "Ko'zga virus saqlovchi material tushsa, ko'z necha vaqt oqar suv bilan yuviladi?",
+   "c": "15 daqiqa",
+   "w": [
+    "30 daqiqa",
+    "2 soat",
+    "6 soat"
+   ],
+   "x": "«Ko'zga tushsa, ko'z yuvish vositasi yoki oqar suv bilan 15 daqiqa yuviladi, kontakt linzalar olib tashlanadi.»"
+  },
+  {
+   "q": "Aerozol xavfi bo'lganda tozalovchi xodim uchun qaysi vosita majburiy?",
+   "c": "Respirator",
+   "w": [
+    "Bahila",
+    "Yuz qalqoni",
+    "Ko'zoynak"
+   ],
+   "x": "«Aerozol xavfi bo'lsa, respirator (N95/FFP2 yoki FFP3) majburiy.»"
+  },
+  {
+   "q": "Natriy gipoxlorit dezinfektant sifatida qanday konsentratsiyada qo'llanadi?",
+   "c": "0,5–1 foiz",
+   "w": [
+    "10–15 foiz",
+    "30–72 foiz",
+    "2–8 foiz"
+   ],
+   "x": "«natriy gipoxlorit (0,5–1 foiz, qon bo'lsa yuqoriroq)»"
+  },
+  {
+   "q": "Tozalashda o'tkir parchalar qaysi asbob bilan olinadi?",
+   "c": "Qisqich yoki cho'tka",
+   "w": [
+    "Qo'lqop yoki salfetka",
+    "Xalat yoki bahila",
+    "Respirator yoki qalqon"
+   ],
+   "x": "«o'tkir parchalar qisqich yoki cho'tka bilan olinadi (qo'l bilan emas)»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkafi ichida sachrash bo'lsa, shkaf qanday holatda qoladi?",
+   "c": "Ishlashda qoladi",
+   "w": [
+    "To'xtatiladi",
+    "Dezinfeksiya qilinadi",
+    "Avtoklavlanadi"
+   ],
+   "x": "«Shkaf ichida sachrash bo'lsa, shkaf ishlashda qoladi (to'xtatilmaydi), to'kilgan joy dezinfektant bilan yopiladi»"
+  },
+  {
+   "q": "Markazdan qochirmada qaysi vosita sachrash xavfini kamaytiradi?",
+   "c": "Germetik stakanlar",
+   "w": [
+    "Filtrli uchlar",
+    "Sekin pipetkalash",
+    "Shoshilinch dush"
+   ],
+   "x": "«Germetik stakanlar xavfni kamaytiradi. Sinik shishalar va to'kilgan material shkafda ishlanadi.»"
+  },
+  {
+   "q": "OIV ga qarshi postekspozitsion profilaktika qachongacha boshlanadi?",
+   "c": "72 soatgacha",
+   "w": [
+    "24 soatgacha",
+    "6 haftagacha",
+    "30 daqiqagacha"
+   ],
+   "x": "«OIV ga qarshi postekspozitsion profilaktika imkon qadar tezroq (ideal 2 soat, 72 soatgacha) boshlanadi.»"
+  },
+  {
+   "q": "Gepatit B ga qarshi emlash holati tekshirilganda, kerak bo'lsa nima beriladi?",
+   "c": "Vaksina va immunoglobulin",
+   "w": [
+    "Antiseptik va dezinfektant",
+    "Ko'z yuvish vositasi",
+    "Xavfli chiqindi idishi"
+   ],
+   "x": "«kerak bo'lsa vaksina va immunoglobulin beriladi»"
+  },
+  {
+   "q": "Tozalash paytida xavfsizlik uchun yordam beruvchi kim?",
+   "c": "Ikkinchi shaxs (kuzatuvchi)",
+   "w": [
+    "Laboratoriya rahbari",
+    "Biologik xavfsizlik mas'uli",
+    "Ish xavfsizligi xizmati"
+   ],
+   "x": "«Tozalovchi xodim ham o'qitilgan bo'lishi kerak. Ikkinchi shaxs (kuzatuvchi) xavfsizlik uchun yordam beradi.»"
+  }
+ ],
+ "143": [
+  {
+   "q": "Virusni topish uchun namuna qachon olinadi?",
+   "c": "Kasallikning birinchi kunlarida",
+   "w": [
+    "Kasallikning keyingi davrida",
+    "Toshma paydo bo'lgandan keyin",
+    "Titr to'rt barobar oshganda"
+   ],
+   "x": "«Virusni topish uchun namuna kasallikning birinchi kunlarida, simptomlar boshlangandan keyin imkon qadar erta, olinadi»"
+  },
+  {
+   "q": "Titrning kamida necha barobar oshishi yaqinda infeksiyani tasdiqlaydi?",
+   "c": "To'rt barobar",
+   "w": [
+    "Ikki barobar",
+    "Uch barobar",
+    "Bir barobar"
+   ],
+   "x": "«Titrning kamida to'rt barobar oshishi yaqinda infeksiyani tasdiqlaydi.»"
+  },
+  {
+   "q": "Gripp uchun burun-halqum surtmasi kasallikning qaysi davrida olinadi?",
+   "c": "Birinchi 3–5 kunida",
+   "w": [
+    "Birinchi 10 kunida",
+    "Birinchi 14 kunida",
+    "10–21 kundan keyin"
+   ],
+   "x": "«Gripp va boshqa nafas viruslari uchun burun-halqum surtmasi yoki yuvindisi kasallikning birinchi 3–5 kunida olinadi.»"
+  },
+  {
+   "q": "Poliomielitga gumon qilinganda ikki najas namunasi falaj boshlanishidan keyin qancha vaqt ichida olinadi?",
+   "c": "14 kun ichida",
+   "w": [
+    "28 kun ichida",
+    "5 kun ichida",
+    "72 soat ichida"
+   ],
+   "x": "«falaj boshlanishidan keyin 14 kun ichida 24–48 soat oraliqda ikki najas namunasi olinadi»"
+  },
+  {
+   "q": "Quturishda o'limdan keyin qaysi namuna tekshiriladi?",
+   "c": "Miya to'qimasi",
+   "w": [
+    "Orqa miya suyuqligi",
+    "Ensa terisi biopsiyasi",
+    "So'lak namunasi"
+   ],
+   "x": "«Quturishda tiriklik davrida so'lak, ensa terisi biopsiyasi va orqa miya suyuqligi, o'limdan keyin miya to'qimasi tekshiriladi.»"
+  },
+  {
+   "q": "Qizamiq va qizilchada IgM uchun optimal vaqt toshmadan keyin qachon?",
+   "c": "4–10 kunlar",
+   "w": [
+    "5–7 kunlar",
+    "2–3 hafta",
+    "1–2 hafta"
+   ],
+   "x": "«toshma paydo bo'lgandan keyin 4-kundan 28-kungacha aniqlanadi, optimal vaqt 4–10 kunlar»"
+  },
+  {
+   "q": "Surtma olishda qanday uchli cho'p ishlatiladi?",
+   "c": "Sintetik uchli",
+   "w": [
+    "Paxta uchli",
+    "Steril uchli",
+    "Quruq uchli"
+   ],
+   "x": "«Surtma uchun sintetik uchli cho'p ishlatiladi: paxta virus faolligini kamaytirishi mumkin.»"
+  },
+  {
+   "q": "Virus namunalari laboratoriyaga qancha vaqt ichida yetkaziladi?",
+   "c": "24–72 soat ichida",
+   "w": [
+    "5–7 kun ichida",
+    "14 kun ichida",
+    "2–3 hafta ichida"
+   ],
+   "x": "«Virus namunalari 2–8 °C da, muzli sovutgich bilan, 24–72 soat ichida laboratoriyaga yetkaziladi.»"
+  },
+  {
+   "q": "Tashish qaysi qadoqlash tizimida o'tkaziladi?",
+   "c": "Uch qavatli",
+   "w": [
+    "Ikki qavatli",
+    "Bir qavatli",
+    "To'rt qavatli"
+   ],
+   "x": "«Tashish uch qavatli qadoqlash tizimida, ya'ni birlamchi idish, ikkilamchi idish va tashqi qadoq, o'tkaziladi.»"
+  },
+  {
+   "q": "Denge va Zika uchun zardob virus RNK ni aniqlash maqsadida kasallikning qaysi davrida olinadi?",
+   "c": "5–7 kunida",
+   "w": [
+    "2–3 haftada",
+    "14 kunda",
+    "4–28 kunda"
+   ],
+   "x": "«zardob yoki qon virus RNK ni aniqlash uchun kasallikning birinchi 5–7 kunida olinadi»"
+  },
+  {
+   "q": "Tug'ma sitomegalovirusda siydik va so'lak hayotning qaysi davrida tekshiriladi?",
+   "c": "Dastlabki 2–3 haftasida",
+   "w": [
+    "Dastlabki 5–7 kunida",
+    "Dastlabki 14 kunida",
+    "Dastlabki 2–3 kunida"
+   ],
+   "x": "«Tug'ma sitomegalovirusda siydik va so'lak hayotning dastlabki 2–3 haftasida tekshiriladi»"
+  }
+ ],
+ "144": [
+  {
+   "q": "Namuna qabul qilinganda qadoq qayerda ochiladi?",
+   "c": "Biologik xavfsizlik shkafida",
+   "w": [
+    "Namuna qabuli zonasida",
+    "Avtoklav zonasida",
+    "Chiqindi zonasida"
+   ],
+   "x": "«Qadoq biologik xavfsizlik shkafida ochiladi. Qabul qilish himoya vositalarida o'tkaziladi.»"
+  },
+  {
+   "q": "Namuna aralashishini qaysi belgilash usuli kamaytiradi?",
+   "c": "Shtrix-kod",
+   "w": [
+    "Rang kodlari",
+    "Plastinka xaritasi",
+    "Alikvot jurnali"
+   ],
+   "x": "«Shtrix-kod namuna aralashishini kamaytiradi.»"
+  },
+  {
+   "q": "Laboratoriyada harakat qaysi yo'nalishda bo'ladi?",
+   "c": "Toza tomondan iflos tomonga",
+   "w": [
+    "Iflos tomondan toza tomonga",
+    "Amplifikatsiyadan namuna qabuliga",
+    "Chiqindi zonasidan qabulga"
+   ],
+   "x": "«Harakat bir yo'nalishda: toza tomondan iflos tomonga, mahsulot (amplikon) zonalaridan qaytish yo'q.»"
+  },
+  {
+   "q": "Namunalar laboratoriya ichida qaysi idishda tashiladi?",
+   "c": "Sizmaydigan ikkilamchi idishda",
+   "w": [
+    "Alohida saqlash idishida",
+    "Sizmaydigan tashqi qadoqda",
+    "Yopiq muzlatgich ichida"
+   ],
+   "x": "«Qabul qilingan namunalar laboratoriya ichida sizmaydigan ikkilamchi idishda, yopiq aravachada yoki konteynerda tashiladi.»"
+  },
+  {
+   "q": "Saqlash joylarida haroratni nazorat qilish uchun nima qo'llanadi?",
+   "c": "Datchik va signalizatsiya",
+   "w": [
+    "Rang kodlari va xarita",
+    "Shtrix-kod va jurnal",
+    "Zaxira quvvat va xarita"
+   ],
+   "x": "«Saqlash joylari belgilangan, qulflanadigan, harorat nazorat qilinadi (datchik, signalizatsiya).»"
+  },
+  {
+   "q": "Inaktivatsiya qaysi usullar bilan amalga oshiriladi?",
+   "c": "Lizis bufer yoki qizdirish",
+   "w": [
+    "Markazdan qochirish yoki alikvotlash",
+    "Suyultirish yoki muzlatish",
+    "Dezinfeksiya yoki avtoklavlash"
+   ],
+   "x": "«Inaktivatsiya (lizis bufer, qizdirish) keyingi ishlarni xavfsizlashtiradi, lekin uni samaradorligi tasdiqlangan bo'lishi kerak.»"
+  },
+  {
+   "q": "Amplikon qaysi zonaga qaytarilmaydi?",
+   "c": "Tayyor namunalar zonasiga",
+   "w": [
+    "Chiqindi zonasiga",
+    "Avtoklav zonasiga",
+    "Namuna qabuli zonasiga"
+   ],
+   "x": "«Amplikon (PZR mahsuloti) tayyor namunalar zonasiga qaytarilmaydi.»"
+  },
+  {
+   "q": "Hujjatlardagi tuzatishlarga nima qo'yiladi?",
+   "c": "Sana va imzo",
+   "w": [
+    "Shtrix-kod va raqam",
+    "Rang kodlari va xarita",
+    "Nusxa va jurnal"
+   ],
+   "x": "«Hujjatlar o'chirilmaydi, tuzatishlar sana va imzo bilan.»"
+  },
+  {
+   "q": "Chiqindini tashqariga chiqarish qachon mumkin?",
+   "c": "Inaktivatsiya tasdiqlangandan keyin",
+   "w": [
+    "Natija berilgandan keyin",
+    "Hujjat tasdiqlangandan keyin",
+    "Arxivlangandan keyin"
+   ],
+   "x": "«Tashqariga chiqarish faqat inaktivatsiya tasdiqlangandan keyin.»"
+  },
+  {
+   "q": "Yuqumli namunalar bilan ishlaydigan joylarda nima taqiqlanadi?",
+   "c": "Ovqatlanish va chekish",
+   "w": [
+    "Qo'l gigienasi",
+    "Universal ehtiyot choralari",
+    "Biologik xavfsizlik shkafi"
+   ],
+   "x": "«Yuqumli namunalar bilan ishlaydigan joylarda ovqatlanish va chekish taqiqlanadi.»"
+  },
+  {
+   "q": "Natija hisoboti nimalarni o'z ichiga oladi?",
+   "c": "Natija, usul va cheklovlarni",
+   "w": [
+    "Natija, jurnal va xodimni",
+    "Usul, jurnal va arxivni",
+    "Natija, jurnal va arxivni"
+   ],
+   "x": "«Hisobot natija, usul va cheklovlarni o'z ichiga oladi.»"
+  }
+ ],
+ "145": [
+  {
+   "q": "Enteroviruslarning genomi qanday tuzilgan?",
+   "c": "Musbat qutbli bir zanjirli RNK",
+   "w": [
+    "Manfiy qutbli bir zanjirli RNK",
+    "Musbat qutbli ikki zanjirli DNK",
+    "Manfiy qutbli ikki zanjirli RNK"
+   ],
+   "x": "«kichik qobiqsiz, musbat qutbli bir zanjirli RNK viruslari»"
+  },
+  {
+   "q": "Enterovirus kapsidi VP1–VP4 oqsillarining necha nusxasidan iborat?",
+   "c": "60 nusxa",
+   "w": [
+    "27 nusxa",
+    "30 nusxa",
+    "100 nusxa"
+   ],
+   "x": "«ikosaedral kapsid (diametri 27–30 nm), 60 nusxa VP1–VP4 oqsillaridan iborat»"
+  },
+  {
+   "q": "Enterovirus genomining 3' uchida nima bor?",
+   "c": "Poli(A) dumi",
+   "w": [
+    "VPg oqsili",
+    "Ochiq o'qish ramkasi",
+    "Polimeraza 3D"
+   ],
+   "x": "«5' uchida VPg oqsili, 3' uchida poli(A) dumi bor.»"
+  },
+  {
+   "q": "Enterovirus replikatsiyasi sikli qancha davom etadi?",
+   "c": "6–8 soat",
+   "w": [
+    "24–48 soat",
+    "27–30 soat",
+    "60 soat"
+   ],
+   "x": "«Yangi zarrachalar hujayra lizisi bilan chiqadi. Sikl 6–8 soat.»"
+  },
+  {
+   "q": "Poliomielitda orqa miya motoneyronlari zararlanishidan qanday holat rivojlanadi?",
+   "c": "Bo'shashgan falaj",
+   "w": [
+    "Aseptik meningit",
+    "Gerpangina",
+    "Miokardit"
+   ],
+   "x": "«orqa miya oldingi shoxlari motoneyronlari zararlanib, bo'shashgan falaj rivojlanadi»"
+  },
+  {
+   "q": "Koksaki B viruslari qaysi kasalliklarni chaqiradi?",
+   "c": "Miokardit va perikardit",
+   "w": [
+    "Gerpangina va konyunktivit",
+    "Qo'l-oyoq-og'iz kasalligi",
+    "Toshmali isitma"
+   ],
+   "x": "«Koksaki B: miokardit va perikardit, plevrodiniya (epidemik miozit), aseptik meningit»"
+  },
+  {
+   "q": "EV-D70 qaysi kasallikni chaqiradi?",
+   "c": "O'tkir gemorragik konyunktivit",
+   "w": [
+    "Qo'l-oyoq-og'iz kasalligi",
+    "O'tkir bo'shashgan miyelit",
+    "Og'ir ensefalit"
+   ],
+   "x": "«EV-D68 bolalarda og'ir nafas kasalligi va o'tkir bo'shashgan miyelit bilan bog'liq. EV-D70 o'tkir gemorragik konyunktivit.»"
+  },
+  {
+   "q": "Virus kirgandan keyin dastlab qayerda ko'payadi?",
+   "c": "Ichak limfoid to'qimasida",
+   "w": [
+    "Markaziy asab tizimida",
+    "Yurak mushaklarida",
+    "Teri to'qimasida"
+   ],
+   "x": "«halqum va ichak limfoid to'qimasida ko'payadi, birlamchi viremiya hosil qiladi»"
+  },
+  {
+   "q": "Enterovirus tashxisida eng sezgir usul qaysi?",
+   "c": "RT-PZR (panenterovirus)",
+   "w": [
+    "Serologiya (IgM)",
+    "Neytralizatsiya (IgM)",
+    "Virus ajratish (HeLa)"
+   ],
+   "x": "«Eng sezgir usul RT-PZR (panenterovirus PZR va genotiplash).»"
+  },
+  {
+   "q": "Enteroviruslarning dezinfektantlarga chidamliligi nima bilan bog'liq?",
+   "c": "Qobiqsiz tuzilish",
+   "w": [
+    "Yuqori mutatsiya tezligi",
+    "Qobiqli tuzilish",
+    "Replikatsiya fermentlari"
+   ],
+   "x": "«Qobiqsizlik ularni kislota, ichak sharoiti va dezinfektantlarga chidamli qiladi.»"
+  },
+  {
+   "q": "Ko'p enterovirus infeksiyalarida davolash qanday?",
+   "c": "Simptomatik davolash",
+   "w": [
+    "Antibiotik bilan davolash",
+    "Pleconaril bilan davolash",
+    "Vaksina bilan davolash"
+   ],
+   "x": "«Ko'p enterovirus infeksiyalari uchun maxsus davolash yo'q, davolash simptomatik.»"
+  }
+ ]
+}

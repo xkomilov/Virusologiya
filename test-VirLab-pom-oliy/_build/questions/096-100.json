@@ -1,0 +1,512 @@
+{
+ "096": [
+  {
+   "q": "Tirik attenuatsiyalangan vaksinalarning asosiy kamchiligi nima?",
+   "c": "Qaytib virulent bo'lishi mumkin",
+   "w": [
+    "Zaifroq hujayraviy javob",
+    "Yordamchi modda talabi",
+    "Ko'p dozali sxema"
+   ],
+   "x": "«Kamchiligi: kuchsizlangan virus kamdan-kam hollarda qaytib virulent bo'lishi mumkin, immun tanqisligi va homiladorlarda qo'llab bo'lmaydi»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksinalar qaysi javobni kuchli hosil qiladi?",
+   "c": "Antitelo javobini",
+   "w": [
+    "Hujayraviy javobni",
+    "Kuchli hujayraviy javobni",
+    "Uzoq muddatli javobni"
+   ],
+   "x": "«Faqat antitelo javobini kuchli hosil qiladi, hujayraviy javob zaifroq.»"
+  },
+  {
+   "q": "Rekombinant gepatit B vaksinasining yuza antigeni nimada ishlab chiqariladi?",
+   "c": "Achitqida",
+   "w": [
+    "O'ldirilgan virusda",
+    "Bakteriya toksinida",
+    "Tozalangan polisaxaridda"
+   ],
+   "x": "«Rekombinant gepatit B vaksinasi yuza antigenini achitqida ishlab chiqaradi.»"
+  },
+  {
+   "q": "Virus o'xshash zarrachalar nimadan yig'ilgan?",
+   "c": "Virus kapsid oqsilidan",
+   "w": [
+    "Virus genomidan",
+    "Bakteriya toksinidan",
+    "Polisaxarid antigenidan"
+   ],
+   "x": "«Virus o'xshash zarrachalar virus kapsid oqsilidan yig'ilgan, genomsiz bo'sh tuzilmalardir.»"
+  },
+  {
+   "q": "Konyugat vaksinalarda polisaxarid antigeni nimaga bog'lanadi?",
+   "c": "Oqsil tashuvchiga",
+   "w": [
+    "Alyuminiy tuzlariga",
+    "Lipid nanozarrachalarga",
+    "Bakteriya toksiniga"
+   ],
+   "x": "«Konyugat vaksinalar polisaxarid antigenini oqsil tashuvchiga bog'laydi, bu bolalarda immunitetni kuchaytiradi.»"
+  },
+  {
+   "q": "Vektorli vaksinalarda tashuvchi sifatida qaysi virus ishlatilishi mumkin?",
+   "c": "Vaksina virusi",
+   "w": [
+    "Qizamiq virusi",
+    "Papilloma virusi",
+    "Gepatit B virusi"
+   ],
+   "x": "«Vektorli vaksinalar zararsiz virusni, masalan adenovirus, vesikulyar stomatit virusi yoki vaksina virusini tashuvchi sifatida ishlatib»"
+  },
+  {
+   "q": "Vektorli vaksinalar samarasini nima pasaytirishi mumkin?",
+   "c": "Oldindan vektorga qarshi immunitet",
+   "w": [
+    "Kuchli gumoral va hujayraviy javob",
+    "Kuchli hujayraviy javob",
+    "Kam nojo'ya ta'sir"
+   ],
+   "x": "«Cheklovi: oldindan vektorga qarshi immunitet samarani pasaytirishi mumkin.»"
+  },
+  {
+   "q": "mRNK vaksinalari qanday zarrachalarda beriladi?",
+   "c": "Lipid nanozarrachalarda",
+   "w": [
+    "Alyuminiy tuzlarida",
+    "Virus kapsidlarida",
+    "Emulsiyalarda"
+   ],
+   "x": "«mRNK vaksinalari lipid nanozarrachalarda beriladi va COVID-19 pandemiyasida keng ishlatilgan.»"
+  },
+  {
+   "q": "Terapevtik vaksinalar qachon ishlatiladi?",
+   "c": "Kasallik boshlangandan keyin",
+   "w": [
+    "Seriya tasdiqlangandan keyin",
+    "Immun tanqisligi bo'lganda",
+    "Emlash joyigacha saqlanganda"
+   ],
+   "x": "«Terapevtik vaksinalar kasallik boshlangandan keyin immun javobni kuchaytirish uchun ishlatiladi: o'sma, surunkali virusli infeksiyalar.»"
+  },
+  {
+   "q": "Immun javobni kuchaytiruvchi adyuvantlarga qaysi moddalar kiradi?",
+   "c": "Alyuminiy tuzlari",
+   "w": [
+    "Barqarorlashtiruvchi moddalar",
+    "Konservantlar",
+    "Polisaxarid antigenlar"
+   ],
+   "x": "«Adyuvantlar immun javobni kuchaytiradi: alyuminiy tuzlari, emulsiyalar, lipid yoki nuklein kislota asosidagi stimulyatorlar.»"
+  }
+ ],
+ "097": [
+  {
+   "q": "Immun zardoblar qaysi turdagi immunitetni hosil qiladi?",
+   "c": "Passiv immunitetni",
+   "w": [
+    "Faol immunitetni",
+    "Hujayraviy immunitetni",
+    "Xotira immunitetini"
+   ],
+   "x": "«Immun zardoblar - tayyor antitelolar saqlovchi, passiv immunitet hosil qiluvchi biopreparatlar.»"
+  },
+  {
+   "q": "Behring va Kitasato qaysi infeksiyalar antitoksinlarini topdi?",
+   "c": "Difteriya va qoqshol",
+   "w": [
+    "Botulizm va kuydirgi",
+    "Quturish va gripp",
+    "Vabo va qizamiq"
+   ],
+   "x": "«Behring va Kitasato 1890 yilda difteriya va qoqshol antitoksinlarini topdilar.»"
+  },
+  {
+   "q": "Gomologik zardoblar nimadan olinadi?",
+   "c": "Odam donorlar qonidan",
+   "w": [
+    "Giperimmunlangan ot qonidan",
+    "Immunizatsiyalangan quyon qonidan",
+    "O'ldirilgan bakteriyadan"
+   ],
+   "x": "«Odam donorlar qonidan (immunizatsiyalangan yoki tuzalgan) olingan immunoglobulinlar»"
+  },
+  {
+   "q": "Zardob kasalligi qaysi tur allergik reaksiya hisoblanadi?",
+   "c": "III tur",
+   "w": [
+    "I tur",
+    "II tur",
+    "IV tur"
+   ],
+   "x": "«Zardob kasalligi (III tur allergik reaksiya) 7-12 kunda isitma, toshma, bo'g'im og'rig'i»"
+  },
+  {
+   "q": "Zardob kasalligi qaysi sabab bilan rivojlanadi?",
+   "c": "Immun komplekslar hosil bo'lishi",
+   "w": [
+    "Anafilaktik shok rivojlanishi",
+    "Hujayraga bog'langan toksin",
+    "Toksinni neytrallash"
+   ],
+   "x": "«U immun komplekslar hosil bo'lishi sababli rivojlanadi.»"
+  },
+  {
+   "q": "Bezredka usulida suyultirilgan zardob qayerga yuboriladi?",
+   "c": "Teri ostiga",
+   "w": [
+    "Mushak ichiga",
+    "Vena ichiga",
+    "Jarohat atrofiga"
+   ],
+   "x": "«Bezredka bo'yicha dastlab 0,1 ml suyultirilgan zardob teri ostiga yuboriladi, 30 daqiqadan keyin 0,1 ml suyultirilmagan»"
+  },
+  {
+   "q": "Ot zardobini tozalashda antitelolarni bo'lakchalarga qaysi ferment bo'ladi?",
+   "c": "Pepsin ferment",
+   "w": [
+    "Ammoniy sulfat",
+    "Adrenalin ferment",
+    "Glyukokortikoid"
+   ],
+   "x": "«ferment (pepsin) bilan antitelolar F(ab')2 bo'lakchalarga bo'linadi, so'ng ammoniy sulfat bilan cho'ktiriladi»"
+  },
+  {
+   "q": "Anafilaktik shokning oldini olish qaysi usul bilan amalga oshiriladi?",
+   "c": "Sinama va Bezredka usuli",
+   "w": [
+    "Antigistamin va steroidlar",
+    "Adrenalin va kislorod",
+    "Infuziya va glyukokortikoid"
+   ],
+   "x": "«Oldini olish - sinama va Bezredka usuli.»"
+  },
+  {
+   "q": "Monoklonal antitelolar nimaga qaratilgan?",
+   "c": "Aniq epitopga",
+   "w": [
+    "Balast oqsillarga",
+    "Donor plazmasiga",
+    "Zardob kasalligiga"
+   ],
+   "x": "«Monoklonal antitelolar zardoblarning zamonaviy muqobili: aniq epitopga qaratilgan, standart, kamroq nojo'ya ta'sirli.»"
+  },
+  {
+   "q": "Zardob qo'llangandan keyin bemor qancha vaqt kuzatuvda bo'ladi?",
+   "c": "30-60 daqiqa",
+   "w": [
+    "7-12 kunda",
+    "2-4 hafta davom",
+    "1-2 kun ichida"
+   ],
+   "x": "«Allergiya anamnezi (otning mahsulotiga, oldingi zardobga), dori ishlatish yo'li, shoshilinch yordam vositalari, kuzatuv (30-60 daqiqa) zarur.»"
+  }
+ ],
+ "098": [
+  {
+   "q": "Anatoksin tozalangandan keyin nimaga adsorbsiyalanadi?",
+   "c": "Alyuminiy gidroksidga",
+   "w": [
+    "Lipid nanozarrachalarga",
+    "Jelatin va saxarozaga",
+    "Termoindikatorga"
+   ],
+   "x": "«toksin 0,3-0,4 foiz formalin bilan 37-40 °C da 3-4 hafta zararsizlantiriladi (Ramon usuli). Anatoksin tozalanib, alyuminiy gidroksidga adsorbsiyalanadi.»"
+  },
+  {
+   "q": "Donor plazmasi qaysi usulda fraksiyalanadi?",
+   "c": "Kon usuli",
+   "w": [
+    "Ramon usuli",
+    "Aseptik usul",
+    "Himoya sinovi"
+   ],
+   "x": "«Donor plazmasi (yoki immunizatsiyalangan odam) etanol bilan fraksiyalanadi (Kon usuli), IgG ajratiladi»"
+  },
+  {
+   "q": "Qaysi vaksinalar muzlashga sezgir?",
+   "c": "Adsorbsiyalangan vaksinalar",
+   "w": [
+    "Tirik vaksinalar",
+    "Rekombinant vaksinalar",
+    "Liofil vaksinalar"
+   ],
+   "x": "«Tirik vaksinalar (qizamiq, polio, BCG) issiqlik va yorug'likka, adsorbsiyalangan vaksinalar muzlashga (alyuminiy cho'kadi) sezgir.»"
+  },
+  {
+   "q": "Parenteral preparatlar sterilligi necha kun kuzatiladi?",
+   "c": "14 kun",
+   "w": [
+    "3-4 hafta",
+    "30 daqiqa",
+    "6 soat"
+   ],
+   "x": "«Namuna suyuq tioglikollat va soya-kazein muhitlariga ekilib, 14 kun kuzatiladi.»"
+  },
+  {
+   "q": "Pirogenlik qaysi test bilan aniqlanadi?",
+   "c": "LAL-testi",
+   "w": [
+    "Himoya sinovi",
+    "Tioglikollat muhiti",
+    "Kon usuli"
+   ],
+   "x": "«Pirogenlik (isitma chaqirish) quyonlarda yoki LAL-testi (endotoksin) bilan aniqlanadi.»"
+  },
+  {
+   "q": "BCG vaksinasi qaysi muhitda ko'paytiriladi?",
+   "c": "Oziq muhitda",
+   "w": [
+    "Tovuq embrionida",
+    "Hujayra kulturasida",
+    "Suyuq tioglikollatda"
+   ],
+   "x": "«bakteriya (BCG) oziq muhitda, virus (qizamiq, qizilcha) hujayra kulturasida yoki tovuq embrionida ko'paytiriladi.»"
+  },
+  {
+   "q": "Gepatit B vaksinasi uchun HBsAg geni qaysi hujayraga kiritiladi?",
+   "c": "Xamirturush hujayrasiga",
+   "w": [
+    "Bakteriya hujayrasiga",
+    "Tovuq embrioniga",
+    "Sichqon hujayrasiga"
+   ],
+   "x": "«Gepatit B vaksinasi uchun HBsAg geni xamirturush hujayrasiga kiritilib, hujayra kulturasida oqsil ishlab chiqariladi»"
+  },
+  {
+   "q": "Emlash qamrovi nima bilan baholanadi?",
+   "c": "Aholining emlangan ulushi",
+   "w": [
+    "Seriya raqamlari soni",
+    "Nojo'ya ta'sir soni",
+    "Serologik tekshiruvlar soni"
+   ],
+   "x": "«Emlash qamrovi aholining emlangan ulushi (95 foiz qizamiq uchun) bilan baholanadi.»"
+  },
+  {
+   "q": "Zararsizlik qaysi hayvonlarda sinaladi?",
+   "c": "Dengiz cho'chqasi va sichqon",
+   "w": [
+    "Quyon va tovuq embrioni",
+    "Ot va tovuq embrioni",
+    "Quyon va ot zardobi"
+   ],
+   "x": "«Zararsizlik hayvonlarda (dengiz cho'chqasi, sichqon) sinalib, preparat zaharli emasligi tekshiriladi.»"
+  },
+  {
+   "q": "Xavfli tibbiy chiqindi sifatida shpris va ampulalar qanday zararsizlantiriladi?",
+   "c": "Avtoklav, dezinfeksiya, kuydirish",
+   "w": [
+    "Liofillash, inaktivatsiya, stabilizatsiya",
+    "Kultivatsiya, tozalash, inaktivatsiya",
+    "Tozalash, stabilizatsiya, nazorat"
+   ],
+   "x": "«Foydalanilgan shpris, ampula va ochilgan flakonlar xavfli tibbiy chiqindi sifatida zararsizlantiriladi (avtoklav, dezinfeksiya, kuydirish).»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Allergiya atamasini 1906 yilda kim kiritgan?",
+   "c": "Fon Pirke",
+   "w": [
+    "Jell va Kumbs",
+    "Kvinke",
+    "Fon Kumbs"
+   ],
+   "x": "«takroriy kontaktda allergik reaksiya paydo bo'ladi. Fon Pirke (1906) atamani kiritgan.»"
+  },
+  {
+   "q": "Allergik reaksiyalar tasnifida sitotoksik reaksiya nechanchi tur?",
+   "c": "II tur",
+   "w": [
+    "I tur",
+    "III tur",
+    "IV tur"
+   ],
+   "x": "«I tur - anafilaktik (IgE), II tur - sitotoksik (IgG, IgM), III tur - immun kompleks, IV tur - kechikkan (T-hujayra).»"
+  },
+  {
+   "q": "IV tur reaksiya qancha vaqtda paydo bo'ladi?",
+   "c": "24-72 soatda",
+   "w": [
+    "Daqiqalar ichida",
+    "Bir necha kun-hafta",
+    "15-20 daqiqada"
+   ],
+   "x": "«IV tur 24-72 soatda paydo bo'ladi, antitelolarga emas, T-hujayralarga bog'liq (Th1, CD8).»"
+  },
+  {
+   "q": "I tur reaksiyada allergen kirganda qaysi moddalar ajraladi?",
+   "c": "Gistamin va boshqa mediatorlar",
+   "w": [
+    "IgG va IgM antitelolar",
+    "Adrenalin va bronxodilatator",
+    "Komplement va immun komplekslar"
+   ],
+   "x": "«Allergen kirganda gistamin va boshqa mediatorlar ajralib, daqiqalar ichida bronxospazm, shish, qichishish, qon bosimining tushishi paydo bo'ladi.»"
+  },
+  {
+   "q": "Atopiya nimaga irsiy moyillik hisoblanadi?",
+   "c": "IgE ishlab chiqarishga",
+   "w": [
+    "IgG ishlab chiqarishga",
+    "Mast hujayra ishlab chiqarishga",
+    "Mediator ishlab chiqarishga"
+   ],
+   "x": "«Atopiya - IgE ishlab chiqarishga irsiy moyillik. Atopik kasalliklar: allergik rinit, bronxial astma, atopik dermatit, oziq-ovqat allergiyasi.»"
+  },
+  {
+   "q": "Qaysi teri sinamasi kechikkan reaksiyada ishlatiladi?",
+   "c": "Patch-test",
+   "w": [
+    "Prik-test",
+    "Intradermal sinama",
+    "Bazofil testi"
+   ],
+   "x": "«Intradermal sinama sezgirroq, lekin xavfliroq. Patch-test kechikkan reaksiyada.»"
+  },
+  {
+   "q": "Allergen-spesifik immunoterapiyada tolerantlik qanday hosil qilinadi?",
+   "c": "Allergenning ortib boruvchi dozasi",
+   "w": [
+    "Glyukokortikoid dozasi",
+    "Antigistamin va adrenalin dozasi",
+    "Omalizumab dozasi"
+   ],
+   "x": "«Allergenning ortib boruvchi dozasi (teri ostiga yoki til ostiga) yuborilib, tolerantlik hosil qilinadi.»"
+  },
+  {
+   "q": "Dori allergiyasida dori immun javobni qaysi sifatda chaqiradi?",
+   "c": "Gapten sifatida",
+   "w": [
+    "Mediator sifatida",
+    "Antitelo sifatida",
+    "Komplement sifatida"
+   ],
+   "x": "«Dori gapten sifatida immun javobni chaqiradi.»"
+  },
+  {
+   "q": "Oziq-ovqat allergiyasida shoshilinch dori nima?",
+   "c": "Adrenalin ruchkasi",
+   "w": [
+    "Antigistamin dori",
+    "Bronxodilatator dori",
+    "Glyukokortikoid dori"
+   ],
+   "x": "«Davo - allergenni ratsiondan chiqarish, belgilarni o'qish, shoshilinch dori (adrenalin ruchkasi).»"
+  },
+  {
+   "q": "Allergen qaysi javobni chaqiradi?",
+   "c": "Th2 javobni",
+   "w": [
+    "Th1 javobni",
+    "CD8 javobni",
+    "IgM javobni"
+   ],
+   "x": "«Allergen odatda mayda (10-70 kDa), eruvchan, oqsil tabiatli, kuchli immunogen bo'lib, Th2 javobni chaqiradi.»"
+  }
+ ],
+ "100": [
+  {
+   "q": "Allergenlar kelib chiqishiga ko'ra qanday guruhlarga bo'linadi?",
+   "c": "Ekzoallergenlar va endoallergenlar",
+   "w": [
+    "Infeksion va infeksion bo'lmagan allergenlar",
+    "Ingalyatsion va kontakt allergenlar",
+    "Birlamchi va ikkilamchi allergenlar"
+   ],
+   "x": "«Allergenlar kelib chiqishiga ko'ra ekzoallergenlar (tashqaridan kiruvchi) va endoallergenlar (organizmning o'zida hosil bo'luvchi) guruhlarga bo'linadi.»"
+  },
+  {
+   "q": "Mushuk allergeni Fel d1 qayerdan ajraladi?",
+   "c": "Tuk va teri bezlaridan",
+   "w": [
+    "Hasharot ajratmalaridan",
+    "So'lak oqsillaridan",
+    "Siydik oqsillaridan"
+   ],
+   "x": "«Mushuk allergeni Fel d1 tuk va teri bezlaridan ajraladi, juda uchuvchan va uzoq saqlanadi.»"
+  },
+  {
+   "q": "Ari zahari qaysi moddalarni saqlaydi?",
+   "c": "Fosfolipaza, gialuronidaza",
+   "w": [
+    "Izotsianat, epoksid, nikel",
+    "Nikel, xrom, izotsianat",
+    "Lateks, kauchuk, epoksid"
+   ],
+   "x": "«Ari zahari (fosfolipaza, gialuronidaza) kuchli anafilaksiya chaqiradi.»"
+  },
+  {
+   "q": "Tibbiy qo'lqopda uchraydigan kasbiy allergen qaysi?",
+   "c": "Tabiiy kauchuk lateksi",
+   "w": [
+    "Nitril qo'lqop",
+    "Nikel va xrom",
+    "Izotsianat birikmalari"
+   ],
+   "x": "«Tabiiy kauchuk lateksi (qo'lqop, kateter, shpris) oqsillari tibbiyot xodimlarida va ko'p operatsiya qilingan bemorlarda I tur reaksiya chaqiradi.»"
+  },
+  {
+   "q": "Qaysi to'qima birlamchi endoallergen hisoblanadi?",
+   "c": "Ko'z gavhari",
+   "w": [
+    "Hayvon epiteliysi",
+    "Cho'chqa zardobi",
+    "Hasharot zahari"
+   ],
+   "x": "«antigenlar: ko'z gavhari, miya to'qimasi, sperma, qalqonsimon bez tireoglobulini.»"
+  },
+  {
+   "q": "Ikkilamchi endoallergenlar qanday paydo bo'ladi?",
+   "c": "O'z to'qimalari o'zgarishidan",
+   "w": [
+    "Tashqaridan kirishidan",
+    "Hasharot chaqishidan",
+    "Oziq-ovqat orqali kirishidan"
+   ],
+   "x": "«Ikkilamchi endoallergenlar - o'z to'qimalari ta'sir (kuyish, sovuq, nurlanish, infeksiya, dori) natijasida o'zgarib, begona deb tan olinadi.»"
+  },
+  {
+   "q": "Autoimmun kasalliklarga qaysi kasallik kiradi?",
+   "c": "Revmatoid artrit",
+   "w": [
+    "Allergik rinit",
+    "Bronxial astma",
+    "Pichan isitmasi"
+   ],
+   "x": "«Autoimmun kasalliklar (qizil yugurik, revmatoid artrit, Xashimoto tireoiditi, 1-tur diabet, ko'p skleroz) o'z antigenlariga qarshi javob natijasida paydo bo'ladi.»"
+  },
+  {
+   "q": "Allergik mavsum nimaga qarab o'zgaradi?",
+   "c": "Hududga qarab",
+   "w": [
+    "Kirish yo'liga qarab",
+    "Kelib chiqishiga qarab",
+    "Mavsum davomiyligiga qarab"
+   ],
+   "x": "«Yo'ng'ichqa, qayin, shuvoq, ambroziya, javdar o't polenlari muhim. Allergik mavsum hududga qarab o'zgaradi.»"
+  },
+  {
+   "q": "Aspergillus qaysi kasallikni ham chaqiradi?",
+   "c": "Bronxopulmonar aspergillyoz",
+   "w": [
+    "Simpatik oftalmiya va orxit",
+    "Kuyish va nurlanish kasalligi",
+    "Revmatoid artrit va astma"
+   ],
+   "x": "«Nam binolar, vannalar, bog' chiqindilari manba. Aspergillus allergik bronxopulmonar aspergillyoz ham chaqiradi.»"
+  },
+  {
+   "q": "Endoallergen holatida davo nimaga qaratiladi?",
+   "c": "Immun tizimiga",
+   "w": [
+    "Allergenni chiqarishga",
+    "Kontaktni kamaytirishga",
+    "Parhezga"
+   ],
+   "x": "«dori (ro'yxatdan chiqarish). Endoallergen holda davo immun tizimiga qaratiladi.»"
+  }
+ ]
+}

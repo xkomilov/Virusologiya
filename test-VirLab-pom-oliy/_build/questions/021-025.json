@@ -1,0 +1,552 @@
+{
+ "021": [
+  {
+   "q": "Qizamiq bemori toshma paydo bo'lishidan necha kun oldin yuqumli bo'ladi?",
+   "c": "4 kun oldin",
+   "w": [
+    "1-2 kun oldin",
+    "7 kun oldin",
+    "14 kun oldin"
+   ],
+   "x": "«Bemor toshma paydo bo'lishidan 4 kun oldin va 4 kun keyin yuqumli.»"
+  },
+  {
+   "q": "Qizamiq virusi havoda va yuzalarda qancha vaqtgacha yuqumli bo'lib qolishi mumkin?",
+   "c": "2 soatgacha",
+   "w": [
+    "6 soatgacha",
+    "24 soatgacha",
+    "72 soatgacha"
+   ],
+   "x": "«Havoda va yuzalarda 2 soatgacha yuqumli bo'lib qolishi mumkin.»"
+  },
+  {
+   "q": "Qizamiqdagi toshma necha kun turadi?",
+   "c": "4-7 kun turadi",
+   "w": [
+    "1-2 kun turadi",
+    "3-4 kun turadi",
+    "14 kun turadi"
+   ],
+   "x": "«Toshma 4-7 kun turadi, qo'ng'ir tusga kirib, kepaksimon qipiqlanadi.»"
+  },
+  {
+   "q": "Qizamiqning inkubatsiya davri necha kun davom etadi?",
+   "c": "7-14 kun",
+   "w": [
+    "2-6 kun",
+    "3-4 kun",
+    "21 kun"
+   ],
+   "x": "«Inkubatsiya davri 7-14 kun (o'rtacha 10), toshmagacha 14 kun.»"
+  },
+  {
+   "q": "Qizamiq virusi hujayrada qaysi retseptorlar bilan bog'lanadi?",
+   "c": "SLAM (CD150) va nektin-4",
+   "w": [
+    "H va F oqsillari",
+    "CD8 T-hujayralar",
+    "Filatov-Koplik dog'lari"
+   ],
+   "x": "«Hujayra retseptori SLAM (CD150) va nektin-4 bilan bog'lanadi.»"
+  },
+  {
+   "q": "Immunologik amneziya natijasida bola boshqa infeksiyalarga qancha vaqt moyil bo'lib qoladi?",
+   "c": "2-3 yil",
+   "w": [
+    "6-9 oygacha",
+    "7-14 kun",
+    "21 kun"
+   ],
+   "x": "«buning natijasida bola boshqa infeksiyalarga 2-3 yil moyil bo'lib qoladi.»"
+  },
+  {
+   "q": "Filatov-Koplik dog'lari og'iz bo'shlig'ining qaysi joyida paydo bo'ladi?",
+   "c": "Yonoq shilliq qavatida",
+   "w": [
+    "Quloq orqasida va yuzda",
+    "Burun-halqum shilliq qavatida",
+    "Qizil halqa ichida"
+   ],
+   "x": "«Yonoq shilliq qavatida, oldingi katta tishlar qarshisida oqish-kulrang dog'lar qizil halqa bilan.»"
+  },
+  {
+   "q": "Jamoaviy immunitet uchun emlash qamrovi kamida qancha bo'lishi kerak?",
+   "c": "95 foiz",
+   "w": [
+    "97 foiz",
+    "30 foiz",
+    "12 foiz"
+   ],
+   "x": "«Jamoaviy immunitet uchun qamrov kamida 95 foiz bo'lishi kerak.»"
+  },
+  {
+   "q": "Qizamiq kontaktidan keyin emlanmaganlarga vaksina qancha vaqt ichida beriladi?",
+   "c": "72 soat ichida",
+   "w": [
+    "6 kun ichida",
+    "2 soat ichida",
+    "14 kun ichida"
+   ],
+   "x": "«emlanmaganlarga 72 soat ichida vaksina yoki 6 kun ichida immunoglobulin beriladi.»"
+  },
+  {
+   "q": "Qizamiqdagi maklopapulyoz toshma tananing qaysi qismidan boshlanadi?",
+   "c": "Quloq orqasi va yuzdan",
+   "w": [
+    "Oyoq-qo'llardan",
+    "Yonoq shilliq qavatidan",
+    "Oldingi katta tishlardan"
+   ],
+   "x": "«Maklopapulyoz toshma quloq orqasi va yuzdan boshlanib, 3 kun ichida tanaga va oyoq-qo'llarga tushadi.»"
+  },
+  {
+   "q": "Qizamiqda viremiya qaysi kunlarda eng yuqori bo'ladi?",
+   "c": "5-7 kunda",
+   "w": [
+    "7-14 kunda",
+    "3-4 kunda",
+    "1-2 kunda"
+   ],
+   "x": "«Viremiya 5-7 kunda eng yuqori, toshma paydo bo'lishi bilan antitelolar viremiyani kamaytiradi.»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Qizilcha virusida qaysi oqsillar replikatsiyani boshlaydi?",
+   "c": "Noturktural oqsillar",
+   "w": [
+    "Strukturaviy oqsillar",
+    "Kapsid oqsili",
+    "Qobiq glikoproteinlari"
+   ],
+   "x": "«genom sitoplazmada translyatsiya qilinadi, noturktural oqsillar replikatsiyani boshlaydi.»"
+  },
+  {
+   "q": "Qizilcha virusida qaysi oqsil hujayra immunitetini rag'batlantiradi?",
+   "c": "Kapsid oqsili",
+   "w": [
+    "E1 glikoproteini",
+    "E2 glikoproteini",
+    "p150 oqsili"
+   ],
+   "x": "«Kapsid oqsili hujayra immunitetini rag'batlantiradi.»"
+  },
+  {
+   "q": "Qizilcha virusining necha genotipi farqlanadi?",
+   "c": "13 ga yaqin",
+   "w": [
+    "4 ga yaqin",
+    "60 ga yaqin",
+    "30 ga yaqin"
+   ],
+   "x": "«Bitta serotipi bor, ikki genetik guruh (1 va 2) va 13 ga yaqin genotip farqlanadi.»"
+  },
+  {
+   "q": "IgG avidlik testi nimani farqlaydi?",
+   "c": "Birlamchi va eski infeksiya",
+   "w": [
+    "Qizilcha va qizamiq infeksiyasi",
+    "Homila va chaqaloq infeksiyasi",
+    "Yengil va og'ir infeksiya"
+   ],
+   "x": "«IgG avidlik testi birlamchi va eski infeksiyani farqlaydi.»"
+  },
+  {
+   "q": "Qizilcha virusi hujayra kulturasida qaysi usul bilan aniqlanadi?",
+   "c": "Interferensiya yoki immunofluoressensiya",
+   "w": [
+    "Sitopatik ta'sirni kuzatish usuli",
+    "Gemagglyutinatsiyani to'xtatish reaksiyasi",
+    "Sekvenslash va RT-PZR"
+   ],
+   "x": "«interferensiya (boshqa virusning sitopatik ta'sirini to'sish) yoki immunofluoressensiya bilan aniqlanadi.»"
+  },
+  {
+   "q": "Infeksiyadan keyin hosil bo'ladigan IgG antitelolar qancha muddat saqlanadi?",
+   "c": "Umrbod saqlanadi",
+   "w": [
+    "4-5 hafta saqlanadi",
+    "12 hafta saqlanadi",
+    "1 yilgacha saqlanadi"
+   ],
+   "x": "«Infeksiyadan va emlashdan keyin IgM (4-5 hafta), IgG (umrbod) antitelolar hosil bo'ladi.»"
+  },
+  {
+   "q": "Homiladorlikning birinchi 12 haftasida qizilcha infeksiyasi necha foiz holatda homilaga o'tadi?",
+   "c": "80-90 foiz",
+   "w": [
+    "30-50 foiz",
+    "60-70 foiz",
+    "1-3 foiz"
+   ],
+   "x": "«Homiladorlikning birinchi 12 haftasida infeksiya 80-90 foiz holatda homilaga o'tadi.»"
+  },
+  {
+   "q": "Quyidagi holatlardan qaysi biri tug'ma qizilcha sindromiga xos?",
+   "c": "Karlik",
+   "w": [
+    "Artralgiya",
+    "Yengil toshma",
+    "Limfa tugunlari kattalashishi"
+   ],
+   "x": "«Homilada tug'ma qizilcha sindromi: katarakta, karlik, yurak nuqsonlari (ochiq arterial yo'l), mikrosefaliya, jigar-taloq kattalashishi, rivojlanish orqada qolishi.»"
+  },
+  {
+   "q": "Qizilcha bemori toshmadan qancha oldin yuqumli bo'ladi?",
+   "c": "1 hafta oldin",
+   "w": [
+    "4-5 hafta oldin",
+    "3 hafta oldin",
+    "2 hafta oldin"
+   ],
+   "x": "«Kasal toshmadan 1 hafta oldin va 1 hafta keyin yuqumli.»"
+  },
+  {
+   "q": "RA 27/3 vaksina shtammi qaysi hujayralar kulturasida olingan?",
+   "c": "Odam diploid hujayralari",
+   "w": [
+    "Vero va RK-13 hujayralari",
+    "BHK-21 hujayralari",
+    "RK-13 hujayralari"
+   ],
+   "x": "«Tirik susaytirilgan RA 27/3 shtammi odam diploid hujayralarida olingan.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Qizilchaga qarshi himoyaning laborator ko'rsatkichi qaysi IgG miqdori hisoblanadi?",
+   "c": "10 IU/ml va undan yuqori",
+   "w": [
+    "2 IU/ml va undan yuqori",
+    "3 IU/ml va undan yuqori",
+    "12 IU/ml va undan yuqori"
+   ],
+   "x": "«Himoyaning laborator ko'rsatkichi - IgG 10 IU/ml va undan yuqori.»"
+  },
+  {
+   "q": "Qizilchada IgM antitelolar qancha muddat saqlanadi?",
+   "c": "4-8 hafta",
+   "w": [
+    "1-2 hafta",
+    "20 yil",
+    "3-7 kun"
+   ],
+   "x": "«IgM 4-8 hafta saqlanadi, keyin yo'qoladi, IgG umrbod qoladi.»"
+  },
+  {
+   "q": "Immuniteti bo'lmagan ayolga emlash homiladorlikdan qancha oldin beriladi?",
+   "c": "1 oy oldin",
+   "w": [
+    "2 oy oldin",
+    "3 oy oldin",
+    "12 hafta oldin"
+   ],
+   "x": "«Immunitet bo'lmasa, emlash homiladorlikdan 1 oy oldin yoki tug'ruqdan keyin beriladi.»"
+  },
+  {
+   "q": "Qizilchani davolashda qaysi yondashuv qo'llanadi?",
+   "c": "Simptomatik davo",
+   "w": [
+    "Maxsus antiviral davo",
+    "Antibiotiklar bilan davo",
+    "Immunoglobulin davosi"
+   ],
+   "x": "«Qizilchaning maxsus davosi yo'q. Simptomatik: isitmani tushirish, dam olish, artralgiyada og'riq qoldiruvchilar.»"
+  },
+  {
+   "q": "Homiladorlikning birinchi 12 haftasida infeksiya necha foiz hollarda nuqsonlarga olib keladi?",
+   "c": "85 foiz",
+   "w": [
+    "95 foiz",
+    "10 foiz",
+    "3 foiz"
+   ],
+   "x": "«Homiladorlikning birinchi 12 haftasida infeksiya 85 foiz hollarda nuqsonlarga olib keladi»"
+  },
+  {
+   "q": "Qizilchaga qarshi KPK vaksinasi qaysi yoshda beriladi?",
+   "c": "12 oylikda va 6 yoshda",
+   "w": [
+    "6 oylikda va 12 yoshda",
+    "1 oylikda va 6 yoshda",
+    "12 oylikda va 12 yoshda"
+   ],
+   "x": "«Qizilchaga qarshi tirik vaksina (RA 27/3) qizamiq va parotit bilan KPK tarkibida 12 oylikda va 6 yoshda beriladi.»"
+  },
+  {
+   "q": "Qizilchaga qarshi emlash uchun qaysi holat qarshi ko'rsatma hisoblanadi?",
+   "c": "Homiladorlik",
+   "w": [
+    "Tug'ruqdan keyingi emlash",
+    "Reproduktiv yoshdagi ayol",
+    "Yengil artralgiya"
+   ],
+   "x": "«Homiladorlik, og'ir immun tanqisligi, vaksina komponentlariga og'ir allergiya, uzoq immunosupressiv davo qarshi ko'rsatma.»"
+  },
+  {
+   "q": "Emlashdan keyin kamida qancha muddat homilador bo'lish rejalashtirilmaydi?",
+   "c": "Bir oy",
+   "w": [
+    "Bir yil",
+    "12 hafta",
+    "Bir hafta"
+   ],
+   "x": "«emlashdan keyin kamida bir oy homilador bo'lish rejalashtirilmaydi.»"
+  },
+  {
+   "q": "Qizilchadan himoyalashda qaysi vosita ishonchli emas?",
+   "c": "Immunoglobulin",
+   "w": [
+    "Tirik vaksina (KPK)",
+    "Emlash qamrovi",
+    "Immunitetni tekshirish"
+   ],
+   "x": "«Immunoglobulin qizilchadan himoyalashda ishonchli emas, homilador ayolga faqat jiddiy istisno holatlarda ko'riladi.»"
+  },
+  {
+   "q": "Virus tarqalishi to'xtashi uchun emlash qamrovi qancha bo'lishi kerak?",
+   "c": "95 foizdan yuqori",
+   "w": [
+    "85 foizdan yuqori",
+    "99 foizdan yuqori",
+    "10 foizdan yuqori"
+   ],
+   "x": "«Qamrov 95 foizdan yuqori bo'lsa, virus tarqalishi to'xtaydi va tug'ma sindromning oldi olinadi.»"
+  },
+  {
+   "q": "Qizilcha yo'q qilingan hisoblanishi uchun endemik tarqalish kamida qancha to'xtashi kerak?",
+   "c": "3 yil",
+   "w": [
+    "5 yil",
+    "20 yil",
+    "1 yil"
+   ],
+   "x": "«endemik tarqalish kamida 3 yil to'xtashi, yuqori sifatli kuzatuv va emlash qamrovi yuqori bo'lishi talab qilinadi.»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Paragripp infeksiyasining inkubatsiya davri qancha?",
+   "c": "2-6 kun",
+   "w": [
+    "3-7 kun",
+    "5-10 kun",
+    "2-6 hafta"
+   ],
+   "x": "«Inkubatsiya davri 2-6 kun.»"
+  },
+  {
+   "q": "Paragripp bemorlari belgilar boshlangandan keyin qancha muddat virus ajratadi?",
+   "c": "1-2 hafta",
+   "w": [
+    "1-2 kun",
+    "3-7 hafta",
+    "4-8 hafta"
+   ],
+   "x": "«Kasallar belgilar boshlanishidan 1-2 kun oldin va 1-2 hafta keyin virus ajratadi.»"
+  },
+  {
+   "q": "Pastki yo'llar zararlanishini (bronxiolit, pnevmoniya) ko'proq qaysi tur beradi?",
+   "c": "HPIV-3",
+   "w": [
+    "HPIV-1",
+    "HPIV-2",
+    "HPIV-4"
+   ],
+   "x": "«Chaqaloqlarda va immuniteti susaygan bemorlarda pastki yo'llarning zararlanishi (bronxiolit, pnevmoniya) bo'lishi mumkin. HPIV-3 bu holatni ko'proq beradi.»"
+  },
+  {
+   "q": "Qaysi turlar kuz va qishda ko'proq uchraydi?",
+   "c": "HPIV-1 va 2",
+   "w": [
+    "HPIV-3 va 4",
+    "HPIV-2 va 3",
+    "HPIV-1 va 4"
+   ],
+   "x": "«HPIV-1 va 2 kuz va qishda (juft yillarda krup chiqishlari), HPIV-3 bahor-yozda, HPIV-4 yil davomida kam uchraydi.»"
+  },
+  {
+   "q": "Paragripp virusida F oqsili qanday vazifani bajaradi?",
+   "c": "Membranalarni qo'shadi",
+   "w": [
+    "Retseptorga bog'lanadi",
+    "Genom replikatsiya qilinadi",
+    "Membranadan kurtaklanib chiqadi"
+   ],
+   "x": "«Virus HN oqsili bilan sialik kislotali retseptorga bog'lanadi, F oqsili membranalarni qo'shadi, genom sitoplazmada transkripsiya va replikatsiya qilinadi.»"
+  },
+  {
+   "q": "Krup qaysi yoshdagi bolalarda paydo bo'ladi?",
+   "c": "6 oy-3 yosh",
+   "w": [
+    "5 yoshgacha",
+    "6 yoshgacha",
+    "3-5 yosh"
+   ],
+   "x": "«Kichik bolalarda (6 oy-3 yosh) hiqildoq-traxeit (krup) paydo bo'ladi»"
+  },
+  {
+   "q": "Paragripp bilan kasallangan bolalarda krupda qaysi vosita qo'llanadi?",
+   "c": "Deksametazon",
+   "w": [
+    "Maxsus antiviral dori",
+    "Maxsus vaksina",
+    "Qo'l yuvish va niqob"
+   ],
+   "x": "«Davo simptomatik: namlangan havo, isitmani tushirish, krupda glyukokortikoid (deksametazon) va nebulayzer adrenalin, kislorod.»"
+  },
+  {
+   "q": "Paragripp tashxisida qaysi usul eng sezgir hisoblanadi?",
+   "c": "RT-PZR",
+   "w": [
+    "Antigenni aniqlash",
+    "Juft zardob serologiyasi",
+    "Gemadsorbsiya"
+   ],
+   "x": "«Burun-halqum surtmasi yoki aspiratdan RT-PZR eng sezgir.»"
+  },
+  {
+   "q": "Paragripp infeksiyasidan keyingi immunitet qanday xususiyatga ega?",
+   "c": "Qisqa muddatli va serotipga xos",
+   "w": [
+    "Uzoq muddatli va serotipga xos",
+    "Qisqa muddatli, serotipga xos emas",
+    "Hujayra immuniteti uzoq saqlanadi"
+   ],
+   "x": "«Infeksiyadan keyin shilliq qavat IgA va qon IgG antitelolari hosil bo'ladi, ammo ular qisqa muddatli va serotipga xos.»"
+  },
+  {
+   "q": "Kasalxona ichi tarqalishining oldini olish uchun bemor qayerda saqlanadi?",
+   "c": "Alohida xonada",
+   "w": [
+    "Bolalar muassasasida",
+    "Transplantatsiya bo'limida",
+    "Yangi tug'ilganlar bo'limida"
+   ],
+   "x": "«bemor alohida xonada, kontakt va tomchi ehtiyot choralari qo'llanadi.»"
+  },
+  {
+   "q": "Paragripp bolalarda respirator kasalliklarning necha foizini tashkil qiladi?",
+   "c": "5-10 foizi",
+   "w": [
+    "1-2 foizi",
+    "3-7 foizi",
+    "2-6 foizi"
+   ],
+   "x": "«Paragripp bolalarda respirator kasalliklarning 5-10 foizi, krup holatlarining ko'pchiligi sababchisi.»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Adenovirus genomi qancha juft asosdan iborat?",
+   "c": "36 ming juft asos",
+   "w": [
+    "70 ming juft asos",
+    "100 ming juft asos",
+    "240 ming juft asos"
+   ],
+   "x": "«Genom ikki zanjirli chiziqli DNK, taxminan 36 ming juft asos»"
+  },
+  {
+   "q": "Adenovirus kapsidida nechta penton bor?",
+   "c": "12 ta penton",
+   "w": [
+    "240 ta penton",
+    "252 ta penton",
+    "36 ta penton"
+   ],
+   "x": "«Virion qobiqsiz, ikosaedral, 70-90 nm, 252 kapsomerdan: 240 geksonlar va 12 pentonlar.»"
+  },
+  {
+   "q": "Adenovirusda tip-xos antigen qaysi tuzilmada joylashgan?",
+   "c": "Fiberda",
+   "w": [
+    "Geksonda",
+    "Pentonda",
+    "Hujayra yadrosida"
+   ],
+   "x": "«Adenovirus uchta antigen guruhiga ega: guruh-xos (geksonda), tur-xos (geksonda va fiberda) va tip-xos antigenlar (fiberda).»"
+  },
+  {
+   "q": "Adenoviruslar 56 °C da qancha vaqtda halok bo'ladi?",
+   "c": "30 daqiqada",
+   "w": [
+    "12 daqiqada",
+    "24 daqiqada",
+    "36 daqiqada"
+   ],
+   "x": "«56 °C da 30 daqiqada halok bo'ladi.»"
+  },
+  {
+   "q": "Adenoviruslarning ko'payish sikli qancha davom etadi?",
+   "c": "24-36 soat",
+   "w": [
+    "12-24 soat",
+    "30-40 soat",
+    "4-7 soat"
+   ],
+   "x": "«Hujayra lizisi bilan chiqadi. Sikl 24-36 soat.»"
+  },
+  {
+   "q": "Qaysi adenovirus turi yangi tug'ilgan hayvonlarda o'sma beradi?",
+   "c": "12-tur",
+   "w": [
+    "3-tur",
+    "7-tur",
+    "40-tur"
+   ],
+   "x": "«Odamda adenoviruslar o'sma chaqirmaydi, lekin 12-tur yangi tug'ilgan hayvonlarda o'sma beradi.»"
+  },
+  {
+   "q": "Adenovirusning qaysi oqsillari p53 va Rb ni bloklaydi?",
+   "c": "E1A va E1B",
+   "w": [
+    "E3 va VA-RNK",
+    "Geksonlar va pentonlar",
+    "L1-L5 oqsillari"
+   ],
+   "x": "«E1A va E1B oqsillari p53 va Rb ni bloklaydi.»"
+  },
+  {
+   "q": "Adenovirusning hujayradagi retseptorlari qaysilar?",
+   "c": "CAR va integrinlar",
+   "w": [
+    "MHC va integrinlar",
+    "Fiber va penton",
+    "CAR va p53"
+   ],
+   "x": "«Retseptor CAR (koksaki-adenovirus retseptori) va integrinlar.»"
+  },
+  {
+   "q": "Harbiy xodimlar uchun og'iz orqali tirik vaksina qaysi serotiplarga qarshi ishlatiladi?",
+   "c": "4 va 7 serotiplar",
+   "w": [
+    "3 va 8 serotiplar",
+    "11 va 19 serotiplar",
+    "37 va 40 serotiplar"
+   ],
+   "x": "«Harbiy xodimlar uchun 4 va 7 serotiplarga qarshi og'iz orqali tirik vaksina (AQShda) ishlatiladi.»"
+  },
+  {
+   "q": "Qaysi serotiplar epidemik keratokonyunktivit bilan bog'liq?",
+   "c": "8, 19, 37 serotiplar",
+   "w": [
+    "3, 4, 7 serotiplar",
+    "40 va 41 serotiplar",
+    "4, 7, 11 serotiplar"
+   ],
+   "x": "«3, 4, 7 serotiplar nafas yo'li kasalligi va faringokonyunktival isitma, 8, 19, 37 epidemik keratokonyunktivit, 11 gemorragik sistit, 40 va 41 bolalar gastroenteriti bilan bog'liq.»"
+  },
+  {
+   "q": "Adenoviruslar qaysi to'qimada latent holatda saqlanadi?",
+   "c": "Bodomcha bezlar va limfoid to'qima",
+   "w": [
+    "Siydik pufagi va jigar to'qimasi",
+    "Nafas yo'llari to'qimasi",
+    "Konyunktiva va ichak to'qimasi"
+   ],
+   "x": "«Adenoviruslar bodomcha bezlar va limfoid to'qimada yashirin (latent) saqlanadi»"
+  }
+ ]
+}

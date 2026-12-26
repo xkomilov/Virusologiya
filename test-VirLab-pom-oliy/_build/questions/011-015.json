@@ -1,0 +1,552 @@
+{
+ "011": [
+  {
+   "q": "Koksaki viruslarining asosiy yuqish yo'li qaysi?",
+   "c": "Fekal-oral yo'l",
+   "w": [
+    "Havo-tomchi yo'li",
+    "Onadan homilaga o'tish",
+    "Teri va shilliq qavat orqali"
+   ],
+   "x": "«Asosiy yo'l - fekal-oral: ifloslangan qo'l, suv, ovqat va maishiy buyumlar orqali.»"
+  },
+  {
+   "q": "Koksaki A guruhi nechta serotipdan iborat?",
+   "c": "24 serotip",
+   "w": [
+    "6 serotip",
+    "30 serotip",
+    "9 serotip"
+   ],
+   "x": "«Ular A (24 serotip) va B (6 serotip) guruhlariga bo'linadi»"
+  },
+  {
+   "q": "Virus tomoq ajratmasi bilan qancha vaqt ajraladi?",
+   "c": "1-2 hafta",
+   "w": [
+    "5-7 kun",
+    "7-10 kun",
+    "1-2 kun"
+   ],
+   "x": "«Virus najas bilan bir necha hafta, tomoq ajratmasi bilan 1-2 hafta ajraladi.»"
+  },
+  {
+   "q": "Qaysi yoshdagi bolalar eng ko'p kasallanadi?",
+   "c": "1-9 yoshli bolalar",
+   "w": [
+    "5-7 yoshli bolalar",
+    "7-10 yoshli bolalar",
+    "1-2 yoshli bolalar"
+   ],
+   "x": "«Eng ko'p 1-9 yoshli bolalar kasallanadi, chunki ularda immunitet hali shakllanmagan.»"
+  },
+  {
+   "q": "Tropiklarda Koksaki infeksiyasi qachon uchraydi?",
+   "c": "Yil bo'yi",
+   "w": [
+    "Yoz oylarida",
+    "Kuz oylarida",
+    "Iyuldan oktyabrgacha"
+   ],
+   "x": "«Tropiklarda yil bo'yi uchraydi.»"
+  },
+  {
+   "q": "Virus qaysi to'qimada birlamchi ko'payadi?",
+   "c": "Ichak va limfoid to'qimada",
+   "w": [
+    "Yurak mushagi va jigarda",
+    "Miya pardalari va mushaklarda",
+    "Teri va shilliq qavatda"
+   ],
+   "x": "«Virus og'iz va halqum shilliq qavati orqali kiradi, ichak va limfoid to'qimada (bodomcha bezlar, Peyer pilakchalari) ko'payadi.»"
+  },
+  {
+   "q": "Viremiya bosqichida qanday belgi kuzatiladi?",
+   "c": "Yuqori isitma",
+   "w": [
+    "Vezikulyar toshma",
+    "Mushak og'rig'i",
+    "Nafas qisishi"
+   ],
+   "x": "«Bu bosqich isitma bilan namoyon bo'ladi.»"
+  },
+  {
+   "q": "Gerpanginani qaysi viruslar chaqiradi?",
+   "c": "A guruh viruslari",
+   "w": [
+    "B guruh viruslari",
+    "A16 viruslari",
+    "Bornxolm viruslari"
+   ],
+   "x": "«Gerpangina A guruh viruslari chaqiradi: to'satdan isitma, tomoq og'rig'i, yumshoq tanglay va bodomcha bezlarda vezikulalar va yarachalar.»"
+  },
+  {
+   "q": "Bornxolm kasalligida qanday belgi kuzatiladi?",
+   "c": "Kuchli mushak og'rig'i",
+   "w": [
+    "Yarachalar paydo bo'lishi",
+    "Vezikulyar toshmalar",
+    "Ensa mushaklari qattiqligi"
+   ],
+   "x": "«Bornxolm kasalligi B guruh virusi bilan bog'liq: to'satdan ko'krak yoki qorin yuqori qismida kuchli mushak og'rig'i va isitma.»"
+  },
+  {
+   "q": "Enterovirus 71 qanday asoratlar chaqiradi?",
+   "c": "Ensefalit va falaj",
+   "w": [
+    "Miokardit va perikardit",
+    "Sepsis va gepatit",
+    "Pnevmoniya va konyunktivit"
+   ],
+   "x": "«Enterovirus 71 nerv tizimi asoratlari (ensefalit, falaj) bilan og'ir o'tishi mumkin.»"
+  },
+  {
+   "q": "Koksaki A viruslari sichqon bolasiga yuborilganda nima chaqiradi?",
+   "c": "Yumshoq falaj",
+   "w": [
+    "Aseptik meningit",
+    "Sitopatik ta'sir",
+    "Miokardit rivojlanishi"
+   ],
+   "x": "«Koksaki A viruslarining ko'pi hujayra kulturasida yomon o'sadi va sichqon bolasiga yuborilganda yumshoq falaj chaqiradi.»"
+  }
+ ],
+ "012": [
+  {
+   "q": "O'lgan bemorda qaysi to'qimalar tekshiriladi?",
+   "c": "Miya, yurak va jigar to'qimasi",
+   "w": [
+    "Likvor va zardob",
+    "Najas yoki rektal surtma",
+    "Tomoq va burun-halqum surtmasi"
+   ],
+   "x": "«qon va zardob, o'lgan bemorning miya, yurak va jigar to'qimasi.»"
+  },
+  {
+   "q": "Virus ajratish uchun namuna kasallikning qaysi kunlarida olinadi?",
+   "c": "Dastlabki 3-5 kunida",
+   "w": [
+    "Dastlabki 14 kunida",
+    "Dastlabki 2-7 kunida",
+    "Dastlabki 1-2 kunida"
+   ],
+   "x": "«Virus ajratish uchun namuna kasallikning dastlabki 3-5 kunida olinadi.»"
+  },
+  {
+   "q": "Namuna 2-8 °C da qancha vaqt saqlanadi?",
+   "c": "48 soatgacha",
+   "w": [
+    "14 kungacha",
+    "7 kungacha",
+    "2-3 haftagacha"
+   ],
+   "x": "«Namuna 2-8 °C da 48 soatgacha saqlanadi, undan keyin -20 yoki -70 °C da muzlatiladi.»"
+  },
+  {
+   "q": "Emizikli sichqonlarda B viruslari qanday falaj chaqiradi?",
+   "c": "Spastik falaj",
+   "w": [
+    "Yumshoq falaj",
+    "Sitopatik ta'sir",
+    "Mushaklar yallig'lanishi"
+   ],
+   "x": "«Koksaki A viruslari emizikli sichqonlarda yumshoq falaj (mushaklar yallig'lanishi), B viruslari esa spastik falaj chaqiradi.»"
+  },
+  {
+   "q": "Serotipni aniq belgilaydigan sekvenslash qaysi genda o'tkaziladi?",
+   "c": "VP1 genida",
+   "w": [
+    "5'-UTR hududida",
+    "Nuklein kislotada",
+    "Neytralizatsiya genida"
+   ],
+   "x": "«Sekvenslash enterovirus VP1 genida serotipni aniq belgilaydi va epidemiologik tahlilda ishlatiladi.»"
+  },
+  {
+   "q": "RT-PZR ayniqsa qaysi kasallik tashxisida afzal?",
+   "c": "Meningit tashxisida",
+   "w": [
+    "Miokardit tashxisida",
+    "Gerpangina tashxisida",
+    "Differensial tashxisda"
+   ],
+   "x": "«Usul tez (bir necha soat), sezgir va kulturadan afzal, ayniqsa likvorda meningit tashxisida.»"
+  },
+  {
+   "q": "Juft zardobda titr necha marta oshsa tashxis tasdiqlanadi?",
+   "c": "4 va undan ko'p marta",
+   "w": [
+    "2 va undan ko'p marta",
+    "10 va undan ko'p marta",
+    "3 va undan ko'p marta"
+   ],
+   "x": "«Juft zardobda titr 4 va undan ko'p marta oshsa, tashxis tasdiqlanadi.»"
+  },
+  {
+   "q": "Meningitda likvorda qanday o'zgarish kuzatiladi?",
+   "c": "Limfotsitoz, normal glyukoza",
+   "w": [
+    "Past glyukoza, ko'p oqsil",
+    "Hujayra yo'q, oqsil normal",
+    "Shaffof emas, limfotsitoz"
+   ],
+   "x": "«Meningitda likvor shaffof, limfotsitoz (10-500 hujayra), oqsil biroz ko'tarilgan, glyukoza normal.»"
+  },
+  {
+   "q": "Miokardit tashxisida qonda qaysi ko'rsatkichlar ko'tariladi?",
+   "c": "Kreatinfosfokinaza va troponin",
+   "w": [
+    "Limfotsitoz va oqsil ko'tarilishi",
+    "Glyukoza va oqsil ko'tarilishi",
+    "Sitopatik ta'sir va IgM"
+   ],
+   "x": "«Qon kreatinfosfokinaza va troponin ko'tariladi, EKG o'zgaradi, exokardiografiyada qisqarish buziladi.»"
+  },
+  {
+   "q": "Najasda virus topilishi nima uchun sababchini isbotlamaydi?",
+   "c": "Belgisiz tashuvchilar ko'p",
+   "w": [
+    "Virus ajralishi qisqa",
+    "Serotip aniqlanmaydi",
+    "Tomoq surtmasi manfiy"
+   ],
+   "x": "«Najasda virus topilishi infeksiya sababchisi ekanini isbotlamaydi, chunki belgisiz tashuvchilar ko'p.»"
+  },
+  {
+   "q": "Sitopatik ta'sir odatda necha kunda ko'rinadi?",
+   "c": "2-7 kunda",
+   "w": [
+    "14 kunda",
+    "1-2 kunda",
+    "2-3 haftada"
+   ],
+   "x": "«Hujayralar yumaloqlanadi, qisqaradi va qatlamdan ajraladi, odatda 2-7 kunda.»"
+  }
+ ],
+ "013": [
+  {
+   "q": "ECHO viruslari nechta serotipga ega?",
+   "c": "30 dan ortiq",
+   "w": [
+    "24 dan ortiq",
+    "6 dan ortiq",
+    "50 dan ortiq"
+   ],
+   "x": "«Ular B guruhiga kiradi, 30 dan ortiq serotipga ega.»"
+  },
+  {
+   "q": "Virus najas bilan qancha vaqt ajraladi?",
+   "c": "3-6 hafta",
+   "w": [
+    "1-2 hafta",
+    "2-10 kun",
+    "3-5 kun"
+   ],
+   "x": "«Virus najas bilan 3-6 hafta, burun-halqum ajratmasi bilan 1-2 hafta ajraladi.»"
+  },
+  {
+   "q": "Qaysi yoshgacha bolalar ko'pincha kasallanadi?",
+   "c": "5 yoshgacha",
+   "w": [
+    "3 yoshgacha",
+    "10 yoshgacha",
+    "1 yoshgacha"
+   ],
+   "x": "«Aholi moyil, ko'pincha 5 yoshgacha bolalar kasallanadi.»"
+  },
+  {
+   "q": "ECHO infeksiyasida inkubatsiya davri qancha?",
+   "c": "2-10 kun",
+   "w": [
+    "7-17 kun",
+    "1-3 kun",
+    "14 kun"
+   ],
+   "x": "«Inkubatsiya davri 2-10 kun, odatda 3-5 kun.»"
+  },
+  {
+   "q": "ECHO viruslari qaysi kasallikning eng ko'p uchraydigan sababi?",
+   "c": "Aseptik meningit",
+   "w": [
+    "Surunkali meningoensefalit",
+    "Sepsisga o'xshash kasallik",
+    "Yozgi gripp"
+   ],
+   "x": "«ECHO viruslari aseptik meningitning eng ko'p uchraydigan sababi.»"
+  },
+  {
+   "q": "ECHO toshmasi necha kun turadi?",
+   "c": "1-5 kun",
+   "w": [
+    "2-7 kun",
+    "1-3 kun",
+    "3-5 kun"
+   ],
+   "x": "«Toshma 1-5 kun turadi va izsiz o'tadi.»"
+  },
+  {
+   "q": "ECHO viruslari hozir qaysi tur sifatida tasniflanadi?",
+   "c": "Enterovirus B turi",
+   "w": [
+    "Enterovirus A turi",
+    "Enterovirus C turi",
+    "Enterovirus D turi"
+   ],
+   "x": "«Hozir ularni Enterovirus B turi sifatida tasniflaydi.»"
+  },
+  {
+   "q": "Chaqaloqlarda ECHO viruslari qanday og'ir kasallik chaqiradi?",
+   "c": "Sepsisga o'xshash kasallik",
+   "w": [
+    "Qizamiqsimon toshma",
+    "Yengil isitmali kasallik",
+    "Bronxit va krup"
+   ],
+   "x": "«Chaqaloqlarda ECHO viruslari sepsisga o'xshash kasallik, gepatit, miokardit, ensefalit chaqiradi, o'lim darajasi yuqori.»"
+  },
+  {
+   "q": "ECHO infeksiyasini davolash qanday olib boriladi?",
+   "c": "Simptomatik davo",
+   "w": [
+    "Maxsus antiviral dori",
+    "Maxsus vaksina qo'llash",
+    "Pleconaril sinov bosqichida"
+   ],
+   "x": "«Maxsus antiviral dori yo'q, davo simptomatik: isitmani tushirish, suyuqlik, dam olish.»"
+  },
+  {
+   "q": "Chaqaloqlar nima hisobiga bir necha oy himoyalangan?",
+   "c": "Onadan o'tgan antitelolar",
+   "w": [
+    "Maxsus vaksina",
+    "Serotipga xos immunitet",
+    "Shilliq qavat IgA"
+   ],
+   "x": "«Chaqaloqlar onadan o'tgan antitelolar bilan bir necha oy himoyalangan.»"
+  }
+ ],
+ "014": [
+  {
+   "q": "Variola minor (alastrim) shtammida o'lim darajasi qancha?",
+   "c": "1 foiz",
+   "w": [
+    "20 foiz",
+    "30 foiz",
+    "3 foiz"
+   ],
+   "x": "«Variola major (o'lim 20-30 foiz) va variola minor (alastrim, o'lim 1 foiz) shtammlari farqlanadi.»"
+  },
+  {
+   "q": "Variola genomi necha juft asosdan iborat?",
+   "c": "186 ming juft asos",
+   "w": [
+    "125 ming juft asos",
+    "300 ming juft asos",
+    "250 ming juft asos"
+   ],
+   "x": "«Ichida ikki zanjirli chiziqli DNK (186 ming juft asos), lateral tanachalar va yadro bor.»"
+  },
+  {
+   "q": "Virus qurigan holatda qancha saqlanadi?",
+   "c": "Bir necha oy-yil",
+   "w": [
+    "Bir necha kun",
+    "Bir necha daqiqa",
+    "10 daqiqagacha"
+   ],
+   "x": "«Virus qurigan holatda (qo'tir po'stlog'ida, kiyim-kechakda) bir necha oy-yil saqlanadi.»"
+  },
+  {
+   "q": "Virus qaysi moddalarga chidamli?",
+   "c": "Efir va glitserin",
+   "w": [
+    "Fenol va formalin",
+    "Xloramin va gipoxlorit",
+    "Quyosh nuri va quritish"
+   ],
+   "x": "«Virus 3 foizli fenol, formalin, xloraminga sezgir, lekin efir va glitseringa chidamli.»"
+  },
+  {
+   "q": "Chin chechakning tabiiy xo'jayini kim?",
+   "c": "Faqat odam",
+   "w": [
+    "Odam va sigir",
+    "Odam va maymun",
+    "Hasharot vositachi"
+   ],
+   "x": "«Chin chechak odam uchun juda patogen, boshqa tabiiy xo'jayini yo'q (faqat odam).»"
+  },
+  {
+   "q": "Chin chechakda inkubatsiya davri qancha?",
+   "c": "7-17 kun",
+   "w": [
+    "2-4 kun",
+    "3-4 kun",
+    "10 kun"
+   ],
+   "x": "«Inkubatsiya 7-17 kun (o'rtacha 12).»"
+  },
+  {
+   "q": "Chin chechak toshmasi avval qayerda paydo bo'ladi?",
+   "c": "Yuz va qo'llarda",
+   "w": [
+    "Tanada va ichki a'zolarda",
+    "Qo'tir po'stlog'ida",
+    "Tomoq ajratmalarida"
+   ],
+   "x": "«Toshma avval yuz va qo'llarda, keyin tanada paydo bo'ladi.»"
+  },
+  {
+   "q": "Variola virusi qayerda saqlanadi?",
+   "c": "Ikkita maxsus laboratoriyada",
+   "w": [
+    "Mahalliy laboratoriyalarda",
+    "Referens laboratoriyada",
+    "Barcha laboratoriyalarda"
+   ],
+   "x": "«Virus faqat ikkita maxsus laboratoriyada saqlanadi.»"
+  },
+  {
+   "q": "Kontaktlar necha kun karantinda saqlanadi?",
+   "c": "17 kun",
+   "w": [
+    "7 kun",
+    "12 kun",
+    "3-4 kun"
+   ],
+   "x": "«Kasal qattiq izolyatsiyada saqlanadi (manfiy bosimli xona), xodimlar to'liq SHHV kiyadi, kontaktlar 17 kun karantinda.»"
+  },
+  {
+   "q": "Jenner qaysi usulni kashf etdi?",
+   "c": "Sigir chechagi bilan emlash",
+   "w": [
+    "Qo'tir bilan variolyatsiya",
+    "Kontaktlarni halqali emlash",
+    "Ommaviy emlash dasturi"
+   ],
+   "x": "«XVIII asrda Jenner sigir chechagi bilan emlash usulini kashf etdi, bu vaksinologiyaning boshlanishi bo'ldi.»"
+  },
+  {
+   "q": "Variola bilan ishlash qaysi daraja laboratoriyani talab qiladi?",
+   "c": "4-daraja laboratoriyani",
+   "w": [
+    "2-daraja laboratoriyani",
+    "3-daraja laboratoriyani",
+    "1-daraja laboratoriyani"
+   ],
+   "x": "«Variola virusi bilan ishlash eng yuqori (4-daraja) laboratoriyani, emlangan xodimni va qat'iy nazoratni talab qiladi.»"
+  }
+ ],
+ "015": [
+  {
+   "q": "VZV qaysi kenja oilaga mansub?",
+   "c": "Alphaherpesvirinae kenja oilasi",
+   "w": [
+    "Herpesviridae kenja oilasi",
+    "Varicellovirus kenja oilasi",
+    "Gerpes simpleks kenja oilasi"
+   ],
+   "x": "«VZV Herpesviridae oilasi, Alphaherpesvirinae kenja oilasi, Varicellovirus avlodiga mansub.»"
+  },
+  {
+   "q": "Nukleokapsidda nechta kapsomer bor?",
+   "c": "162 kapsomer",
+   "w": [
+    "125 kapsomer",
+    "70 kapsomer",
+    "200 kapsomer"
+   ],
+   "x": "«Virion 150-200 nm, ikosaedral nukleokapsid (162 kapsomer), tegument oqsillari va lipid qobiq glikoproteinlar bilan.»"
+  },
+  {
+   "q": "VZV genomi taxminan necha juft asosdan iborat?",
+   "c": "125 ming juft asos",
+   "w": [
+    "70 ming juft asos",
+    "162 ming juft asos",
+    "200 ming juft asos"
+   ],
+   "x": "«Genomi ikki zanjirli chiziqli DNK, taxminan 125 ming juft asos.»"
+  },
+  {
+   "q": "Qaysi ferment asiklovirni faollashtiradi?",
+   "c": "Timidinkinaza (ORF36)",
+   "w": [
+    "Kapsid oqsili ORF40",
+    "Tegument oqsili ORF62",
+    "Glikoprotein gB, gH"
+   ],
+   "x": "«Timidinkinaza (ORF36) asiklovirni faollashtiradi.»"
+  },
+  {
+   "q": "VZV latent holatda qayerda yashirinadi?",
+   "c": "Nerv gangliyalarida",
+   "w": [
+    "B-limfotsitlarda",
+    "Monositlarda",
+    "Teri epiteliysida"
+   ],
+   "x": "«VZV nerv gangliyalarida, EBV B-limfotsitlarda, CMV monositlarda yashirinadi.»"
+  },
+  {
+   "q": "Hujayra kulturasida sitopatik ta'sir necha kunda ko'rinadi?",
+   "c": "5-10 kunda",
+   "w": [
+    "1-2 kunda",
+    "3-5 kunda",
+    "14 kunda"
+   ],
+   "x": "«sitopatik ta'sir (sinsitiy, ballon hujayralar) 5-10 kunda ko'rinadi.»"
+  },
+  {
+   "q": "Kasal toshmadan qancha oldin virus tarqata boshlaydi?",
+   "c": "1-2 kun oldin",
+   "w": [
+    "5-7 kun oldin",
+    "5-10 kun oldin",
+    "90 kun oldin"
+   ],
+   "x": "«Kasal toshma boshlanishidan 1-2 kun oldin va barcha pufaklar qo'tirlagunicha (5-7 kun) virus tarqatadi.»"
+  },
+  {
+   "q": "Emlanmagan oila a'zolarining necha foizi kontaktdan kasallanadi?",
+   "c": "90 foizi",
+   "w": [
+    "30 foizi",
+    "70 foizi",
+    "50 foizi"
+   ],
+   "x": "«O'ta yuqumli: emlanmagan oila a'zolarining 90 foizi kontaktdan kasallanadi.»"
+  },
+  {
+   "q": "Timidinkinaza mutatsiyalari nimani beradi?",
+   "c": "Chidamlilik beradi",
+   "w": [
+    "Sezgirlik beradi",
+    "Latentlik beradi",
+    "Immunitet beradi"
+   ],
+   "x": "«Timidinkinaza mutatsiyalari chidamlilik beradi, bu immuniteti susaygan kishilarda uchraydi.»"
+  },
+  {
+   "q": "Teri toshmasida yadroda qanday inklyuziyalar topiladi?",
+   "c": "Kauderi A tipidagi inklyuziyalar",
+   "w": [
+    "Kauderi B tipidagi inklyuziyalar",
+    "Ko'p yadroli gigant hujayralar",
+    "Ballonlarsimon degeneratsiya"
+   ],
+   "x": "«yadroda Kauderi A tipidagi inklyuziyalar topiladi.»"
+  },
+  {
+   "q": "Glikoproteinlar nimani ta'minlaydi?",
+   "c": "Hujayraga kirish va tarqalish",
+   "w": [
+    "Asiklovirni faollashtirish",
+    "Kapsid yig'ilishi",
+    "Transkripsiyani boshlash"
+   ],
+   "x": "«Glikoproteinlar (gE, gB, gH, gI) hujayraga kirish va hujayradan-hujayraga tarqalishni ta'minlaydi.»"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "number": 128,
+ "title": "128. SARS-CoV virusining SARS-CoV-2 virusidan farqi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "SARS-CoV va SARS-CoV-2 Coronaviridae oilasi, Betacoronavirus avlodi, Sarbecovirus kenja avlodiga mansub yaqin qarindosh viruslar. Ikkalasi ham ACE2 retseptoriga bog'lanadi va og'ir nafas kasalligini chaqiradi, lekin ular genetik tuzilishi, yuqumliligi, klinik kechishi va epidemik xususiyatlari bilan farq qiladi. [1, 2]",
+    "Ushbu mavzuda ikki virus tavsifi, genom o'xshashligi, spayk oqsili farqlari, retseptor bog'lanishi, yuqumlilik, kasallik kechishi, letallik, epidemik ko'rsatkichlar, tashxis, davolash, immunitet va nazorat jihatlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy xususiyatlar",
+   "content": [
+    "Ikkala virus qobiqli, musbat qutbli bir zanjirli RNK viruslari, genomi taxminan 30 ming nukleotid. Ular ko'rshapalak koronaviruslari bilan qarindosh. Genom tuzilishi o'xshash: ORF1ab, spayk (S), qobiq (E), membrana (M), nukleokapsid (N) va yordamchi oqsil genlari. [1, 2]",
+    "SARS-CoV 2002–2003 yillarda paydo bo'lgan, SARS-CoV-2 2019-yil oxirida. Ularning genomi taxminan 79–80 foiz o'xshash. Shu sababli bir kasallik nomi (SARS) ishlatilgan, lekin ular alohida turlar. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Genom va oqsil farqlari",
+   "content": [
+    "Genom o'xshashligiga qaramay, SARS-CoV-2 da yordamchi gen ORF3b, ORF8 va boshqa joylarda farqlar bor. Spayk oqsilining o'xshashligi taxminan 76 foiz, retseptor bog'lanish domeni esa ancha farq qiladi. Bu xususiyatlar virus xossalarini belgilaydi. [1, 3]",
+    "SARS-CoV-2 da spayk oqsilida furin qirqilish joyi bor (S1/S2 chegarasida, ko'p asosli qoldiqlar), SARS-CoV da yo'q. Bu virusning hujayraga kirishini va yuqumliligini oshiradi. Bu farq SARS-CoV-2 ning muhim xususiyati. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Spayk oqsili va retseptor",
+   "content": [
+    "Ikkala virus ham ACE2 ga bog'lanadi, lekin SARS-CoV-2 spayk oqsili ACE2 ga yuqoriroq yaqinlik (taxminan 10–20 barobar) bilan bog'lanadi. Bu yuqumlilikni oshiradi. Hujayraga kirish TMPRSS2 yoki katepsin L orqali amalga oshadi. [1, 3]",
+    "SARS-CoV-2 spaykining furin bilan oldindan qirqilishi hujayra yuzasida kirishni osonlashtiradi. Bu farq virusning to'qima tropizmi va yuqori nafas yo'llarida samarali ko'payishiga ta'sir qiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Yuqumlilik",
+   "content": [
+    "SARS-CoV-2 ning bazaviy reproduksiya soni (R0) taxminan 2–3 (variantlarda yuqori), SARS-CoV niki 2–3 atrofida deb baholangan, lekin SARS-CoV-2 haqiqatda ancha tez tarqaldi. Asosiy sabab: belgilarsiz va belgilari boshlanishidan oldingi yuqumlilik. [1, 3]",
+    "SARS-CoV da yuqumlilik asosan kasallik belgilari boshlangandan keyin, avj davrida (7–10-kun) edi, shu sababli bemorlarni ajratish bilan epidemiya to'xtatildi. SARS-CoV-2 da virus yuqori nafas yo'llarida erta ko'payadi va belgisiz tashuvchilar tarqatadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Kasallik kechishi",
+   "content": [
+    "SARS-CoV da asosan pastki nafas yo'llari zararlanadi, zotiljam va o'tkir respirator distress sindromi ko'p, kasallik yuqori isitma, quruq yo'tal, nafas qisilishi bilan. SARS-CoV-2 da belgisizdan yengil, o'rta og'irlikkacha ko'pchilik, og'ir kasallik kamroq. [1, 5]",
+    "COVID-19 da hid va ta'm yo'qolishi, tomir shikastlanishi, uzoq COVID keng tarqalgan. SARS da ich ketishi ham kuzatilgan. Ikkalasida ham keksalar va surunkali kasalligi borlar xavf ostida. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Letallik va tarqalish",
+   "content": [
+    "SARS-CoV bo'yicha umumiy letallik taxminan 10 foiz (keksalarda 50 foizdan ortiq), jami taxminan 8000 holat, taxminan 800 o'lim, 29 mamlakatda. SARS-CoV-2 letalligi umumiy 1 foiz atrofida (yoshga va davrga bog'liq), lekin yuz millionlab holat. [1, 5]",
+    "Shu sababli SARS-CoV-2 absolyut o'lim soni jihatidan ancha ko'p. SARS-CoV epidemiyasi 2003-yilda to'xtatilgan va 2004-yildan keyin yangi holat yo'q. SARS-CoV-2 esa endemik holatga o'tdi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Kelib chiqishi",
+   "content": [
+    "Ikkala virus ko'rshapalak koronaviruslaridan paydo bo'lgan. SARS-CoV uchun oraliq xo'jayin palma mushugi (Himalay), SARS-CoV-2 uchun oraliq xo'jayin va yo'l hali aniq emas. Ko'rshapalak koronaviruslari bilan genetik yaqinlik yuqori. [1, 7]",
+    "Kelib chiqishi ilmiy tadqiqot va muhokama predmeti. Ma'lumotlar yangilanadi. Muhimi, ikkala hodisa ham hayvondan odamga o'tish xavfini ko'rsatadi va zoonoz viruslar kuzatuvi zarurligini tasdiqlaydi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Ikkala virus RT-PZR bilan aniqlanadi, lekin nishon genlar va praymerlar farq qiladi, shu sababli SARS-CoV-2 testi SARS-CoV ni (ko'pincha) aniqlamaydi, aksincha ham. Sarbekovirus uchun umumiy nishonlar ham mavjud. Sekvenirlash aniq tur aniqlaydi. [7, 9]",
+    "Antigen testlari va serologiya o'zaro reaksiya berishi mumkin. SARS-CoV hozir aylanmaydi, shu sababli klinik tashxisda SARS-CoV-2 asosiy. SARS-CoV zahiralari faqat yuqori xavfsizlik laboratoriyalarida. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "SARS uchun maxsus davolash bo'lmagan: qo'llab-quvvatlovchi parvarish, kortikosteroidlar, ribavirin va interferon qo'llanilgan, samarasi isbotlanmagan. SARS-CoV-2 uchun antiviral dorilar (nirmatrelvir, remdesivir, molnupiravir), kortikosteroidlar, monoklonal antitelolar mavjud. [1, 11]",
+    "Farq SARS-CoV-2 ning keng tarqalishi tufayli tadqiqot hajmi katta bo'lganligidan. Ba'zi dorilar (3CLpro ingibitorlari) koronaviruslar uchun umumiy nishonga ega. Davolash amaldagi klinik ko'rsatmalarga muvofiq tanlanadi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Immunitet va vaksina",
+   "content": [
+    "SARS-CoV-2 uchun bir necha tasdiqlangan vaksina yaratilgan va keng qo'llanilgan. SARS-CoV uchun vaksina ishlab chiqilgan, lekin epidemiya tugagani sababli keng sinovdan o'tmagan. Ikkala virus orasida qisman o'zaro neytralizatsiya bor. [1, 12]",
+    "SARS-CoV-2 ga immunitet vaqt o'tishi bilan kamayadi, variantlar qayta infeksiyaga olib keladi. SARS-CoV ga antitelolar bir necha yil saqlangan, lekin hozir deyarli aholida yo'q. Keng spektrli sarbekovirus vaksinalari tadqiqotda. [4, 12]"
+   ]
+  },
+  {
+   "heading": "Epidemik nazorat",
+   "content": [
+    "SARS-CoV epidemiyasi bemorlarni aniqlash, izolyatsiya, kontaktlarni kuzatish va sayohat cheklovlari bilan to'xtatildi, chunki yuqumlilik belgilar paydo bo'lgandan keyin. SARS-CoV-2 uchun bu choralar yetarli bo'lmadi, belgisiz tarqalish tufayli. [1, 5]",
+    "SARS-CoV-2 pandemiyasida emlash, niqob, testlash, shamollatish va boshqa choralar birgalikda qo'llangan. Ikkala voqea ham tez laboratoriya tashxisi, kuzatuv va xalqaro hamkorlik ahamiyatini ko'rsatdi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "SARS-CoV ko'paytirish uchinchi daraja (xavf guruhi 3, ba'zi hududlarda 4) laboratoriyasini talab qiladi, SARS-CoV-2 ham ko'paytirish uchun uchinchi daraja, klinik namunalar uchun ikkinchi daraja. Laboratoriya infeksiyalari SARS-CoV da bir necha marta qayd etilgan. [10, 13]",
+    "Namunalar qadoqlanib, yuborilishi qoidalarga muvofiq. Tirik virus zahiralari qat'iy nazoratda. Xodimlar tayyorgarlik va emlashdan o'tadi. [10, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "SARS-CoV va SARS-CoV-2 yaqin qarindosh sarbekoviruslar, ikkalasi ACE2 ga bog'lanadi. SARS-CoV-2 spayk oqsilida furin qirqilish joyi bor, ACE2 ga kuchliroq bog'lanadi va belgisiz davrda yuqadi, natijada tez tarqalib pandemiya chaqirdi; SARS-CoV esa letalligi yuqori, ammo nazorat qilingan epidemiya edi. [1, 3, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

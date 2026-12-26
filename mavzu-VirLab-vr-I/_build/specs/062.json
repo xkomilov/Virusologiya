@@ -1,0 +1,149 @@
+{
+ "number": 62,
+ "title": "62. Laboratoriya hayvonlarini zararlash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriya hayvonlarini zararlash virusologiyada virusni ajratish, patogenezini o'rganish, immun javobni tekshirish, vaksina va dorilarni sinash uchun ishlatiladigan usul. Hozirda hujayra kulturasi ustun bo'lsa ham, ayrim viruslar (quturish, arboviruslar) va tadqiqotlar uchun hayvon modeli zarur. Ish etika va xavfsizlik qoidalariga qat'iy amal qilishni talab qiladi. [1, 2]",
+    "Ushbu mavzuda hayvon tanlash, zararlash yo'llari (intranazal, intraserebral, teri ostiga, qorin bo'shlig'iga, venaga, tovuq embrioni), namuna tayyorlash, kuzatuv, natijani baholash, etik tamoyillar, biologik xavfsizlik, hayvonlar bilan ishlash va chiqindi utilizatsiyasi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Maqsad va qo'llanilishi",
+   "content": [
+    "Hayvonlar virusni ajratish (emizikli sichqon, arboviruslar), virulentlikni baholash, patogenez va immun javobni o'rganish, vaksina va antiviral dori samaradorligi va xavfsizligini sinash uchun ishlatiladi. Quturishda sichqonlarda virus ajratish usuli hali ham qo'llanishi mumkin. [1, 3]",
+    "Hujayra kulturasi, organoidlar va kompyuter modellari ko'p hollarda hayvonlarning o'rnini bosadi. Hayvon faqat boshqa alternativa bo'lmaganda va ilmiy asoslanganda qo'llanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Hayvon turlari",
+   "content": [
+    "Eng ko'p sichqonlar (emizikli va katta yoshli, chiziqli), kalamushlar, dengiz cho'chqalari, quyonlar, xomyaklar, ferretlar (gripp) va primatlar (OIV, Ebola, vaksina sinovi) ishlatiladi. Tanlov virusning sezgirlik spektriga bog'liq. [1, 2]",
+    "Emizikli sichqonlar Koksaki, arboviruslar va quturishga sezgir. Ferretlar gripp virusiga odamga o'xshash javob beradi. Quyonlar immun zardob olishda ishlatiladi. Transgen sichqonlar odam retseptorlari bilan (ACE2) tadqiqotlarni kengaytiradi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Hayvonlarni tayyorlash",
+   "content": [
+    "Hayvonlar sertifikatlangan viviariydan olinadi, sog'lom, bir xil yoshdagi va og'irlikdagi, patogenlardan tozalangan (SPF) bo'ladi. Ular karantin va moslashuv davridan o'tadi, qafaslarga joylashtiriladi, ovqat va suv bilan ta'minlanadi. Har bir hayvon raqamlanadi. [7, 8]",
+    "Tajribadan oldin hayvonlarning salomatligi tekshiriladi, nazorat guruhi shakllantiriladi. Xona harorati, namlik va yorug'lik rejimi nazorat qilinadi. Xodimlar hayvonlar bilan ishlashga o'qitiladi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Zararlash yo'llari: umumiy",
+   "content": [
+    "Zararlash yo'li virus tropizmi va tadqiqot maqsadiga mos tanlanadi: nafas yo'llari (intranazal), miya ichiga (intraserebral), teri ostiga yoki teri ichiga, qorin bo'shlig'iga, vena ichiga, mushak ichiga, og'iz orqali. Inokulyum hajmi hayvon o'lchamiga mos. [1, 2]",
+    "Zararlash steril asboblar bilan, ba'zan yengil narkoz ostida bajariladi. Har bir hayvon nazoratda belgilanadi. Inokulyum titrlanadi va sovuq saqlanadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Intranazal zararlash",
+   "content": [
+    "Intranazal usul nafas viruslari (gripp, RSV, SARS-CoV-2, paramikso) uchun ishlatiladi. Yengil narkoz qilingan hayvonning burun teshigiga virus tomchilari tomiziladi, virus nafas yo'llariga o'tadi. Zararlanish yo'li tabiiy infeksiyaga yaqin. [5, 6]",
+    "Aerozol bilan zararlash maxsus kameralarda o'tkaziladi, xavfi yuqori. Natijada nafas yo'llarida virus ko'payishi, o'pka shikastlanishi, vazn yo'qotish va o'lim kuzatiladi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Intraserebral zararlash",
+   "content": [
+    "Neyrotrop viruslar (quturish, arboviruslar, kana ensefaliti, gerpes, yapon ensefaliti) uchun miya ichiga inokulyum kiritiladi, ayniqsa emizikli sichqonlarda. Usul virusni ajratishda eng sezgir. Kichik hajm (0,02–0,03 ml) steril ignada kiritiladi. [3, 11]",
+    "Belgilar: titroq, falaj, qo'zg'aluvchanlik, o'lim. Miya to'qimasi virus uchun tekshiriladi. Usul og'riqli bo'lishi mumkin, shu sababli anesteziya, etik ruxsat va gumanizm qoidalari qo'llanadi. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Teri ostiga, teri ichiga va qorin bo'shlig'iga",
+   "content": [
+    "Teri ostiga (subkutan) usul arboviruslar, teri viruslari uchun, teri ichiga (intradermal) poksviruslar, gerpes uchun, qorin bo'shlig'iga (intraperitoneal) Koksaki, gripp va boshqa viruslar uchun ishlatiladi. Inokulyum hajmi 0,1–0,5 ml (sichqonlarda). [1, 2]",
+    "Bu usullar oddiy va xavfsiz, tizimli infeksiya hosil qiladi. Virus qon va a'zolarda keyin aniqlanadi. Teri jarohatlari va tashqi belgilari kuzatiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Vena ichiga va mushak ichiga zararlash",
+   "content": [
+    "Vena ichiga (dum venasi) virusni tezda qonga kiritib, tizimli infeksiya yoki viremiya hosil qiladi (Ebola, flaviviruslar). Mushak ichiga zararlash vaksinalar va ba'zi viruslar uchun. Narkoz va mexanik fiksatsiya zarur. [11, 12]",
+    "Bu usullarda ignaga jarohat xavfi yuqori, shu sababli yopiq tizimlar, xavfsiz asboblar va tajribali xodim talab qilinadi. Hayvon o'zini himoya qilganda kuzatish xavfsizligi muhim. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Tovuq embrionini zararlash",
+   "content": [
+    "Tovuq embrioni (9–12 kunlik) gripp, parotit, Nyukasl kasalligi va boshqa viruslar uchun ishlatiladi. Zararlash joylari: allantois bo'shlig'i (gripp), amnion (gripp birlamchi ajratish), sariq xalta (xlamidiya, rikketsiya), xorioallantois qobig'i (poksvirus, gerpes). [2, 5]",
+    "Inkubatsiya 33–37 °C da 2–3 kun, so'ng allantois suyuqligi yig'iladi va gemagglyutinatsiya bilan virus aniqlanadi. Usul vaksina ishlab chiqarishda ham ishlatiladi. Embrion hayvon hisoblanmaydi yoki cheklangan qoidalar bilan. [5, 13]"
+   ]
+  },
+  {
+   "heading": "Natijani kuzatish va baholash",
+   "content": [
+    "Zararlangan hayvonlar har kuni kuzatiladi: salomatlik, vazn, haroratlar, klinik belgilar, harakat, ovqatlanish. Og'riq yoki azob oshganda yumshoq o'ldirish (evtanaziya) qo'llanadi. Kuzatuv jurnalga yoziladi. [7, 8]",
+    "Tajriba oxirida a'zolar (miya, o'pka, jigar, taloq) virus uchun tekshiriladi: titrlash, PZR, gistologiya. Zardobda antitelolar o'lchanadi. Natijalar nazorat guruhi bilan solishtiriladi. LD50 yoki virus titri hisoblanadi. [2, 14]"
+   ]
+  },
+  {
+   "heading": "Virus titrini aniqlash",
+   "content": [
+    "Hayvonlarda virus miqdori LD50 (50 foiz o'limga olib keluvchi doza), ID50 (50 foiz zararlovchi doza) bilan baholanadi. Virus suyultmalari guruh hayvonlarga kiritilib, natija Rid-Myunx usuli bilan hisoblanadi. Bu usul hujayra kulturasidagi TCID50 ga o'xshash. [2, 4]",
+    "Hozirgi kunda titrlash ko'pincha hujayra kulturasida (blyashka usuli) amalga oshiriladi, hayvon usuli faqat zarur bo'lganda. Titr vaksina, neytralizatsiya va dori tajribalarida standart sifatida ishlatiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Etik tamoyillar",
+   "content": [
+    "Hayvon tajribalari «3R» tamoyiliga bo'ysunadi: almashtirish (iloji bo'lsa, hujayra kulturasi), kamaytirish (minimal hayvon soni), takomillashtirish (azobni kamaytirish). Har bir tajriba etik qo'mita ruxsati bilan o'tkaziladi. [8, 9]",
+    "Hayvonlarga gumanist munosabat, anesteziya, og'riqsiz evtanaziya, to'g'ri parvarish majburiy. Tajriba maqsadi ilmiy asoslangan va natija foydasi azobdan yuqori bo'lishi kerak. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Zararlangan hayvonlar bilan ishlash yuqori xavfli: tishlash, tirnash, siydik va najas, aerozol, ignalar. Xavf guruhiga mos hayvon laboratoriyasi darajasi (ABSL-2 – ABSL-4) talab qilinadi. Qafaslar HEPA filtrli yoki ventilyatsiyalangan, himoya vositalari to'liq. [9, 10]",
+    "Hayvonlar qaytarilmaydigan sharoitda saqlanadi. Xodimlar emlanadi (quturish, gepatit B), jarohatda profilaktika oladi. Hayvonlarni transport qilish mahkam yopiq idishlarda. [3, 9]"
+   ]
+  },
+  {
+   "heading": "Chiqindi va jasadlarni utilizatsiya qilish",
+   "content": [
+    "Hayvon jasadlari, to'shama va chiqindi avtoklavlanadi yoki yoqiladi, shaxsiy himoya vositalari bilan. Qafaslar va jihozlar dezinfeksiya qilinadi. Chiqindi paketlari belgilanadi va tashishda ehtiyot qilinadi. [8, 9]",
+    "Hayvon ishlaydigan joy tozalanadi va dezinfeksiya qilinadi. Inaktivatsiya samarasi tekshiriladi. Atrof-muhitga zararli material chiqmasligi nazorat qilinadi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Alternativ usullar",
+   "content": [
+    "Hayvon tajribalariga alternativlar: hujayra kulturalari (organoidlar, ikki va uch o'lchamli), tovuq embrioni, kompyuter modellari, in vitro neytralizatsiya va psevdovirus tizimlari. Ular xarajat va azobni kamaytiradi, takrorlanuvchanlikni oshiradi. [4, 9]",
+    "Biroq murakkab patogenez, immun javob va vaksina xavfsizligi to'liq tizimli organizmda o'rganilishi kerak, shu sababli hayvon modellari saqlanib qoladi. Zamonaviy yondashuv usullarni birgalikda ishlatadi. [13, 15]"
+   ]
+  },
+  {
+   "heading": "Sifat va hujjatlashtirish",
+   "content": [
+    "Har bir tajriba protokoli yoziladi: maqsad, hayvon soni, usul, kuzatuv, evtanaziya mezonlari. Hayvonlar jurnali, ma'lumotlar va natijalar saqlanadi. Reagentlar (inokulyum) va hayvon sifati nazorat qilinadi. [7, 16]",
+    "Xodimlar o'qitiladi, malakasi tasdiqlangan. Tajriba oxirida hisobot tuziladi. Ma'lumotlar maxfiy saqlanadi. Ilmiy nashrlarda hayvon tajribalari bo'yicha xalqaro talablar (ARRIVE) hisobga olinadi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya hayvonlarini zararlash usullari (intranazal, intraserebral, teri ostiga, qorin bo'shlig'iga, vena ichiga, tovuq embrionida) virusni ajratish, patogenez va vaksinani o'rganish uchun qo'llanadi. U etik «3R» tamoyiliga, yuqori biologik xavfsizlik darajasiga va jasadlarni to'g'ri utilizatsiya qilishga amal qilishni talab qiladi, imkon bo'lsa alternativ usullar afzal. [1, 2, 9]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015."
+ ]
+}

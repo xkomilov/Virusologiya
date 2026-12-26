@@ -1,0 +1,151 @@
+{
+ "number": 150,
+ "title": "150. SARS-CoV-2 S1 oqsilining RBD domeniga qarshi IgG antitanalar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "SARS-CoV-2 ning spayk (S) oqsili S1 va S2 subbirliklardan iborat. S1 tarkibidagi retseptor-bog'lovchi domen (RBD) hujayra retseptori ACE2 ga bog'lanadi va asosiy neytrallovchi antitelolar nishoni. RBD ga qarshi IgG antitelolar infeksiya yoki emlashdan keyingi immun javobni baholashda eng ko'p ishlatiladigan serologik marker. [1, 2]",
+    "Ushbu mavzuda S oqsili va RBD tuzilishi, antitelo hosil bo'lishi, neytralizatsiya, aniqlash usullari (IFT, xemilyuminessent, tezkor test), birliklar (BAU/ml), talqin, emlashdan keyin kinetika, variantlar, cheklovlar, namuna olish va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Spayk oqsili va RBD",
+   "content": [
+    "SARS-CoV-2 virioni yuzasida trimer shaklidagi spayk oqsili joylashgan. S1 subbirligi hujayra bilan bog'lanishga, S2 membrana qo'shilishiga javob beradi. RBD (taxminan 220 aminokislota, 319–541 pozitsiyalar) ACE2 retseptorini tanib, virus kirishini belgilaydi. RBD ga qarshi antitelolar kirishni to'sadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antitelo javobi",
+   "content": [
+    "Infeksiyadan 5–14 kun o'tgach IgM, IgA va IgG antitelolar paydo bo'ladi. IgG kech paydo bo'ladi, lekin uzoq saqlanadi (oylar). Emlashdan keyin ham RBD ga qarshi IgG ko'tariladi. Javob darajasi yosh, kasallik og'irligi, immunitet holati va vaksina turiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "RBD IgG va neytralizatsiya",
+   "content": [
+    "RBD ga qarshi IgG ning ko'p qismi neytrallovchi, shu sababli uning miqdori virusni neytrallash titri bilan yaxshi bog'liq. Lekin barcha RBD antitelolari neytrallamaydi, shu sababli to'g'ridan-to'g'ri neytralizatsiya testi (PRNT, psevdovirus) oltin standart. Anti-RBD IgG qulay o'rinbosar. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Anti-RBD IgG IFT (ELISA), xemilyuminessent (CLIA/ECLIA), fluoressent immunotest, lateral oqim tezkor testlar bilan aniqlanadi. Antigen sifatida rekombinant RBD yoki S1 ishlatiladi. Avtomatlashtirilgan CLIA yuqori o'tkazuvchanlik va yaxshi takrorlanuvchanlikka ega. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sifat va miqdoriy test",
+   "content": [
+    "Sifat testlari antitelo bor-yo'qligini ko'rsatadi, miqdoriy testlar konsentratsiyani o'lchaydi. Miqdoriy natija emlashdan keyingi javobni, antitelo pasayishini va revaksinatsiya zaruratini baholashga yordam beradi. Tezkor testlar sifat, laborator CLIA miqdoriy. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Natija birliklari",
+   "content": [
+    "Natijalar ishlab chiqaruvchiga xos birliklarda (AU/ml, U/ml) chiqadi, solishtirish uchun xalqaro standart asosida BAU/ml (bog'lovchi antitelo birliklari) ga o'tkaziladi. Standartlashtirish turli test natijalarini bir-biriga qiyoslash va yo'l qo'yilgan chegara qiymatlarni belgilash uchun zarur. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Test xususiyatlari",
+   "content": [
+    "Sezgirlik va o'ziga xoslik testga bog'liq, odatda IgG uchun 95–99 foiz. Erta davrda (7 kundan oldin) sezgirlik past. Boshqa koronaviruslar (shamollash) bilan o'zaro reaksiya kam, chunki RBD farqli. Yolg'on musbat natija kam, lekin mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Infeksiya va emlashni farqlash",
+   "content": [
+    "mRNK va vektorli vaksinalar faqat S oqsiliga (RBD ni ham) javob beradi, shu sababli anti-RBD IgG emlangan va kasallangan ikkalasida ham musbat. Infeksiyani emlashdan ajratish uchun nukleokapsid (N) oqsiliga antitelolar aniqlanadi (vaksinada paydo bo'lmaydi). [1, 5]"
+   ]
+  },
+  {
+   "heading": "Emlashdan keyingi kinetika",
+   "content": [
+    "Vaksinadan keyin anti-RBD IgG 2–4 haftada eng yuqori bo'ladi, keyin 3–6 oy davomida sekin pasayadi. Revaksinatsiya (booster) darajani yana ko'taradi. Antitelo pasayishi himoyaning to'liq yo'qolishini bildirmaydi, chunki hujayra immuniteti saqlanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Gibrid immunitet",
+   "content": [
+    "Avval kasallangan va keyin emlangan shaxslarda anti-RBD IgG juda yuqori va kengroq neytralizatsiya hosil bo'ladi (gibrid immunitet). Bu odamlar emlanmagan yoki faqat emlangan kishilarga nisbatan yaxshiroq himoyalangan bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Variantlar va RBD mutatsiyalari",
+   "content": [
+    "Delta, Omikron va boshqa variantlarda RBD da mutatsiyalar (N501Y, E484K, K417N va boshqalar) neytrallovchi antitelolardan qochishga imkon beradi. Asl shtamm RBD antigeni bilan o'lchangan anti-RBD IgG variantlarga qarshi himoyani to'liq aks ettirmaydi. Neytralizatsiya variantlar bo'yicha pasayadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Himoya korrelyati",
+   "content": [
+    "Antitelo darajasi va himoya o'rtasida bog'liqlik bor: yuqori neytrallovchi titr og'ir kasallikdan yaxshiroq himoya qiladi. Lekin aniq chegara qiymati (himoya korrelyati) variant va populyatsiyaga bog'liq, bitta shaxs uchun kafolat emas. Hujayra immuniteti ham muhim. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Qo'llanilishi",
+   "content": [
+    "Anti-RBD IgG epidemiologik tadqiqotlar (seroprevalentlik), vaksina immunogenligini baholash, immuniteti susaygan bemorlarda javobni kuzatish, konvalessent plazma donorlarini tanlashda ishlatiladi. Individual himoya uchun qaror qabul qilishda ehtiyotkorlik bilan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "Test faol infeksiyani aniqlamaydi (PZR kerak). Immun tanqislikda antitelo bo'lmasligi mumkin. Antitelo bo'lishi himoyani kafolatlamaydi. Test ishlab chiqaruvchilar orasida farq qiladi, natijalar solishtirilmaydi. Tashxis qo'yishda klinik ma'lumot bilan birga baholanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Zardob yoki plazma venoz qondan olinadi, markazdan qochiriladi, 2–8 °C da yuboriladi (3–7 kun) yoki muzlatiladi. Gemoliz, lipemiya va uzoq saqlash natijaga ta'sir qiladi. Bir bemorda dinamikani kuzatishda bir xil test ishlatiladi. Namuna belgilanishi va yo'llanma to'liq. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Tahlilda musbat, manfiy va kalibrator nazorat namunalari, tashqi sifat baholash va reagent seriyasi kuzatiladi. Chegara qiymat ishlab chiqaruvchi va laboratoriya tomonidan tasdiqlanadi. Natija jurnalga yoziladi va ma'lumotlar izlanuvchanligi saqlanadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Zardob namunalari yuqumli bo'lishi mumkin (viremiya davrida), shu sababli ular bilan qo'lqop, xalat, ko'zoynakda, aerozol xavfini kamaytirib ishlanadi. Ishlov bergandan keyin sirtlar dezinfeksiya qilinadi, chiqindi avtoklavlanadi. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Antitelo avidligi va isitma",
+   "content": [
+    "Infeksiyadan keyin antitelolar vaqt o'tishi bilan bog'lanish kuchini oshiradi (avidlik yetilishi). Past avidlikli IgG yaqinda bo'lgan infeksiyani ko'rsatishi mumkin. Avidlik testi amaliyotda kam ishlatiladi, lekin immun javobning sifatini baholashga imkon beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bolalar va keksalarda javob",
+   "content": [
+    "Bolalarda anti-RBD IgG ko'pincha yuqori, keksalarda va immuniteti susaygan bemorlarda past bo'lishi mumkin, shu sababli keksalar uchun qo'shimcha dozalar tavsiya etiladi. Javobning yoshga bog'liq farqini bilish natijani to'g'ri talqin qilishga yordam beradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Konvalessent plazma",
+   "content": [
+    "Kasallikdan tuzalgan donorlar plazmasi yuqori titrli anti-RBD IgG saqlaydi va davo uchun sinalgan. Donor tanlashda antitelo titri aniqlanadi. Samaradorligi cheklangan, shu sababli hozir monoklonal antitelolar va antiviral dorilar afzal. Plazma donorligi qat'iy xavfsizlik nazoratida. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "RBD ga qarshi IgG antitelolar SARS-CoV-2 infeksiyasi va emlashdan keyin hosil bo'ladigan, neytrallovchi antitelolarning asosiy qismini aks ettiruvchi serologik marker. U IFT va CLIA bilan aniqlanadi, BAU/ml birligida baholanadi, lekin variantlar, hujayra immuniteti va test farqlari talqinni cheklaydi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016."
+ ]
+}

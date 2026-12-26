@@ -1,0 +1,156 @@
+{
+ "number": 41,
+ "title": "41. Grippning A, B va C tiplari. Tashxisot usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gripp viruslari Orthomyxoviridae oilasiga kiradi va to'rt tipga (A, B, C, D) bo'linadi. Odamda A, B va C tiplari kasallik chaqiradi: A va B mavsumiy epidemiyalar sababi, A shuningdek pandemiyalar sababchisi, C esa yengil nafas kasalligi beradi. Tiplarni farqlash tashxis va epidemiologik nazorat uchun muhim. [1, 2]",
+    "Ushbu mavzuda gripp viruslarining tuzilishi, A, B va C tiplarining farqi, kasallik kechishi, namuna olish, tezkor antigen testlari, RT-PZR, virus ajratish, serologiya, subtiplash, differensial tashxis, davolash, profilaktika va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virus tuzilishi",
+   "content": [
+    "Gripp viruslari qobiqli, plevromorf, manfiy qutbli segmentlangan bir zanjirli RNK saqlaydi: A va B tiplarida 8 segment, C tipida 7 segment. Qobiq yuzasida gemagglyutinin (HA) va neyraminidaza (NA), C tipida bitta gemagglyutinin-esteraza-fuziya oqsili. [1, 2]",
+    "Ichki oqsillar (NP va M1) tip bo'yicha antigen xususiyat belgilaydi: A, B va C tiplari NP va M oqsillari bo'yicha farqlanadi. Ular tashxis nishoni. Genom segmentlari polimeraza kompleksi (PB1, PB2, PA), NS va M oqsillarini kodlaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Gripp A virusi",
+   "content": [
+    "Gripp A odam, qushlar, cho'chqalar, otlar va boshqa hayvonlarni zararlaydi. Subtiplar HA (H1–H18) va NA (N1–N11) bo'yicha ajratiladi. Odamda hozir H1N1pdm09 va H3N2 aylanadi. U antigen dreyfi va shiftiga uchraydi, pandemiyalar sababchisi. [1, 2]",
+    "Qushlar tabiiy rezervuar. Yuqori patogen qush grippi (H5N1, H7N9) odamda og'ir kasallik chaqirishi mumkin, lekin odamdan odamga cheklangan yuqadi. Kasallik o'rtacha va og'ir kechadi, xavf guruhlarida asoratlar ko'p. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Gripp B virusi",
+   "content": [
+    "Gripp B asosan odamlarda aylanadi (kam hollarda muhrlar). Subtiplarga bo'linmaydi, lekin ikki avlod (Viktoriya va Yamagata) ma'lum; Yamagata avlodi so'nggi yillarda qayd etilmagan. Antigen dreyfi A ga qaraganda sekin, shift yo'q. [1, 2]",
+    "Gripp B kichik bolalarda og'ir bo'lishi mumkin, mavsum oxirida ko'proq uchraydi. Klinik ko'rinishi A ga o'xshash. Epidemiyalar odatda A epidemiyasidan kichikroq. Vaksinalar tarkibiga A va B shtammlari kiradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Gripp C virusi",
+   "content": [
+    "Gripp C odamlar va cho'chqalarda uchraydi, asosan yengil nafas kasalligi (ayniqsa bolalarda) chaqiradi, epidemiyalar chaqirmaydi. Virus 7 segmentli va yuza oqsili retseptorni bog'lovchi hamda parchalovchi vazifani birlashtiradi. Aksar bolalarda 5–10 yoshgacha antitelolar paydo bo'ladi. [1, 2]",
+    "Gripp C klinik amaliyotda kam aniqlanadi, chunki oddiy testlar uni qamrab olmaydi. Tashxis maxsus RT-PZR yoki serologiya bilan qo'yiladi. Vaksina va antiviral davo ishlab chiqilmagan. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Tiplar farqi",
+   "content": [
+    "Farqlar: A tipi keng xo'jayin diapazoni, subtiplari, shift va pandemiyalar; B faqat odamga xos, dreyf, epidemiyalar; C yengil kasallik, epidemiyalar yo'q. Segmentlar soni A va B da 8, C da 7. Tip NP va M oqsillarining antigenligiga ko'ra belgilanadi. [1, 2]",
+    "Klinik jihatdan A va B bir-biriga yaqin, C yengilroq. Tip aniqlash antiviral davo va vaksina bilan bevosita bog'liq emas, lekin epidemiologik kuzatuv va vaksina shtammlarini tanlash uchun muhim. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Kasallik kechishi",
+   "content": [
+    "Gripp to'satdan boshlanadi: yuqori isitma, titroq, bosh va mushak og'rig'i, holsizlik, quruq yo'tal, tomoq og'rig'i. Inkubatsiya 1–4 kun. Kasallik 5–7 kun davom etadi. Bolalarda qusish, ich ketishi bo'lishi mumkin. Yengil shakllar va belgisiz holatlar ham uchraydi. [1, 3]",
+    "Asoratlar: virusli va bakterial pnevmoniya, bronxit, miokardit, ensefalit, o'rta otit, astma va surunkali kasalliklar kuchayishi. Xavf guruhi: 65 yoshdan katta, 5 yoshgacha, homilador, surunkali kasalligi bor va immuniteti susaygan odamlar. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Namuna kasallikning dastlabki 3–4 kunida burun-halqum surtmasi yoki aspirati, og'iz-halqum surtmasi sifatida olinadi, og'ir holatlarda pastki nafas yo'li namunalari (balg'am, trakeal aspirat, bronxoalveolyar yuvindi). Dakron yoki sintetik uchli cho'p ishlatiladi. [1, 7]",
+    "Namuna virus transport muhitida 2–8 °C da tez yuboriladi, 72 soatdan ortiq saqlansa, muzlatiladi (minus 70 °C). Namuna etiketlanadi, kasallik boshlanish sanasi va emlash tarixi ko'rsatiladi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Tezkor antigen testlari",
+   "content": [
+    "Tezkor immunoxromatografik testlar A va B tiplarining NP antigenini 10–30 daqiqada aniqlaydi. Ular amaliyotda qulay, lekin sezgirligi o'rtacha (50–70 foiz, bolalarda yuqoriroq), o'ziga xosligi yuqori. Manfiy natija grippni istisno qilmaydi. [1, 7]",
+    "Zamonaviy raqamli ridder bilan testlar sezgirlikni yaxshilaydi. Musbat natija tasdiq beradi. Mavsum davomida qulay, lekin epidemik davrdan tashqarida noto'g'ri musbat natija ehtimoli oshadi. Tip A va B ni ajratadi, subtipni emas. [7, 9]"
+   ]
+  },
+  {
+   "heading": "RT-PZR",
+   "content": [
+    "Real vaqtli RT-PZR eng sezgir va o'ziga xos usul. U M, NP yoki NS genlari bo'yicha A va B ni, HA genlari bo'yicha subtiplarni (H1pdm09, H3, B/Viktoriya) aniqlaydi. Natija 2–4 soatda. Multipleks panellar grippni boshqa viruslar (RSV, SARS-CoV-2) bilan bir vaqtda tekshiradi. [1, 7]",
+    "Subtip nishonlari qush grippi (H5, H7) ni aniqlashda ham ishlatiladi. Molekulyar tashxis kasalxonada, og'ir holatda va epidemiologik kuzatuvda asosiy. Kontaminatsiya nazorati va ichki nazorat shart. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Virus ajratish",
+   "content": [
+    "Virus MDCK hujayra kulturasida yoki tovuq embrionida ajratiladi, sitopatik ta'sir yoki gemadsorbsiya bilan aniqlanadi. Usul sekin (3–10 kun) va tashxis uchun rutin emas, lekin vaksina shtammlarini tanlash va antigen tahlil uchun zarur. [1, 4]",
+    "Ajratilgan viruslar milliy gripp markazlari va JSST hamkorlik markazlariga yuboriladi. Antigenlik gemagglyutinatsiyani to'sish reaksiyasi bilan, antiviral sezgirlik neyraminidaza tahlili bilan baholanadi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Serologiya",
+   "content": [
+    "Serologiya (gemagglyutinatsiyani to'sish, neytralizatsiya, immunoferment tahlili) juft zardobda antitelolar titrining to'rt barobar oshishini aniqlaydi. U retrospektiv tashxis, epidemiologik tadqiqot va vaksina samaradorligini baholash uchun, klinik tashxisda esa kam ishlatiladi. [1, 7]",
+    "Avvalgi emlash yoki infeksiya natijaga ta'sir qiladi. Serologiya tip va subtipni aniqlashga yordam beradi. Standartlashgan reagentlar ahamiyatli. [7, 12]"
+   ]
+  },
+  {
+   "heading": "Subtiplash va sekvenirlash",
+   "content": [
+    "Subtiplash gripp A uchun muhim: HA va NA genlari subtiplarini aniqlaydi. Sekvenirlash antigen o'zgarishlar, antiviral chidamlilik mutatsiyalari va filogenetik aloqalarni aniqlaydi. Ma'lumotlar xalqaro bazalarga yuboriladi. [1, 11]",
+    "Yangi subtip aniqlansa, darhol referens markazga xabar beriladi va xalqaro huquqiy tartib bo'yicha yoritiladi. Bu pandemik xavfni erta ogohlantirish tizimining asosi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Differensial tashxis",
+   "content": [
+    "Gripp boshqa nafas infeksiyalari (RSV, SARS-CoV-2, parainfluenza, rinovirus, adenovirus, metapnevmovirus), mikoplazma, pnevmokokk va boshqa isitmali kasalliklardan farqlanadi. Klinik belgilar o'xshash, shu sababli laborator tasdiq muhim. [1, 3]",
+    "COVID-19 va gripp bir vaqtda aylanadi, multipleks test ikkalasini aniqlaydi. Aralash infeksiya og'irroq kechadi. Natijalar epidemik vaziyat va klinika bilan baholanadi. [7, 13]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "Antiviral dorilar: neyraminidaza ingibitorlari (oseltamivir, zanamivir), polimeraza ingibitori baloksavir. Ular kasallik boshlanganidan 48 soat ichida samaraliroq, lekin og'ir va xavf guruhidagi bemorlarda keyinroq ham tayinlanadi. Davolash qo'llab-quvvatlovchi (dam, suyuqlik, isitma tushirish) bilan birga. [1, 8]",
+    "Aspirin bolalarda Reye sindromi xavfi tufayli ishlatilmaydi. Antibiotiklar faqat bakterial asoratlarda. Antiviral chidamlilik kuzatuvi olib boriladi. Davolash shifokor tomonidan amaldagi klinik ko'rsatmalarga muvofiq. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Eng samarali profilaktika har yilgi emlash (inaktivlangan, rekombinant yoki burun orqali tirik vaksina). Vaksina tarkibi A (H1N1, H3N2) va B shtammlarini o'z ichiga oladi va har yili yangilanadi. Xavf guruhlari va sog'liqni saqlash xodimlari ustuvor. [1, 6]",
+    "Qo'shimcha choralar: qo'l gigienasi, niqob, shamollatish, bemorlarni ajratish, kontaktdan keyin antiviral profilaktika (xavf guruhlari). Epidemik mavsumda kasalxonada tomchi va kontakt ehtiyot choralari qo'llanadi. [12, 14]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik kuzatuv",
+   "content": [
+    "JSST Global gripp kuzatuv tizimi sentinel nuqtalar va milliy markazlar orqali tip, subtip va antigen o'zgarishlarni kuzatadi. Ma'lumotlar vaksina tarkibini tanlash, pandemik xavfni baholash va resurslarni rejalashtirish uchun ishlatiladi. [1, 11]",
+    "Laboratoriya natijalari kasallanish va o'lim ma'lumotlari bilan birga tahlil qilinadi. Yangi subtip yoki g'ayrioddiy holat darhol xabar qilinadi. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Mavsumiy gripp namunalari bilan ishlash ikkinchi darajada, biologik xavfsizlik shkafida. Yuqori patogen qush grippi gumon qilinsa, yuqori daraja (3 va undan yuqori), respirator va maxsus ruxsat zarur. Namunalar sovuq zanjirda va qadoqlanib yuboriladi. [14, 15]",
+    "Chiqindi avtoklavlanadi. Xodimlar emlangan, kerak bo'lsa, profilaktik antiviral dori oladi. Qobiqli virus dezinfektantlarga sezgir, shuning uchun sirtlar spirt yoki gipoxlorit bilan tozalanadi. [14, 16]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gripp A, B va C tiplari Orthomyxoviridae oilasiga mansub: A subtiplarga ega, o'zgaruvchan va pandemik, B epidemik, C yengil kechadi. Tashxis namunada tezkor antigen testi va real vaqtli RT-PZR bilan qo'yiladi, virus ajratish va serologiya kuzatuv va tadqiqot uchun, davolash antiviral dorilar va qo'llab-quvvatlovchi chora, profilaktika yillik emlashdir. [1, 7, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

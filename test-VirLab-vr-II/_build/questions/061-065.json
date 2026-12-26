@@ -1,0 +1,562 @@
+{
+ "061": [
+  {
+   "q": "Paragripp viruslarining genomi qanday tuzilgan?",
+   "c": "Bir zanjirli manfiy RNK",
+   "w": [
+    "Ikki zanjirli RNK",
+    "Bir zanjirli musbat RNK",
+    "Bir zanjirli qobiqli RNK"
+   ],
+   "x": "«genomi bir zanjirli manfiy RNK»"
+  },
+  {
+   "q": "Fuziya oqsili qanday vazifani bajaradi?",
+   "c": "Qobiqni hujayra membranasi bilan birlashtiradi",
+   "w": [
+    "Hujayra retseptoriga bog'lanadi",
+    "Nafas yo'llari epiteliysini shikastlaydi",
+    "Dezinfektantlarga sezgir bo'ladi"
+   ],
+   "x": "«fuziya oqsili qobiqni hujayra membranasi bilan birlashtiradi»"
+  },
+  {
+   "q": "Qaysi tur yil davomida uchraydi?",
+   "c": "Uchinchi tur",
+   "w": [
+    "Birinchi tur",
+    "Ikkinchi tur",
+    "Birinchi va ikkinchi turlar"
+   ],
+   "x": "«Uchinchi tur yil davomida, birinchi va ikkinchi turlar kuz oylarida ko'proq uchraydi»"
+  },
+  {
+   "q": "Birinchi va ikkinchi turlar krup chaqirishda qaysi a'zolarni shikastlaydi?",
+   "c": "Hiqildoq va traxeyani",
+   "w": [
+    "Pastki nafas yo'llarini",
+    "Burun va halqumni",
+    "Bronxoalveolyar yuvindini"
+   ],
+   "x": "«Birinchi va ikkinchi turlar hiqildoq va traxeyani shikastlab, krup chaqiradi»"
+  },
+  {
+   "q": "Paragripp kasalligining yashirin davri qancha davom etadi?",
+   "c": "Bir-besh kun",
+   "w": [
+    "Bir-ikki soatda",
+    "Bir necha hafta",
+    "Bir hafta"
+   ],
+   "x": "«Yashirin davr bir-besh kun. Kasallik burun oqishi, tomoq og'rig'i, yo'tal va uncha yuqori bo'lmagan isitma bilan boshlanadi»"
+  },
+  {
+   "q": "Paragripp tashxisi uchun material qachon olinadi?",
+   "c": "Dastlabki kunlarida",
+   "w": [
+    "Virus ajralishi kam bo'lganda",
+    "Natija tayyor bo'lganda",
+    "Bakterial qo'shilish bo'lganda"
+   ],
+   "x": "«Kasallikning dastlabki kunlarida, virus ajralishi ko'p bo'lganda olinadi»"
+  },
+  {
+   "q": "To'g'ridan-to'g'ri immunofluoressensiya natijasi qancha vaqtda tayyor bo'ladi?",
+   "c": "Bir-ikki soatda",
+   "w": [
+    "Bir necha haftada",
+    "Bir hafta ichida",
+    "Bir-besh hafta"
+   ],
+   "x": "«Natija bir-ikki soatda tayyor bo'ladi»"
+  },
+  {
+   "q": "Real vaqtli teskari transkripsiya PZR varianti qaysi ko'rsatkichni ham beradi?",
+   "c": "Virus yuklamasini",
+   "w": [
+    "Virus antigenini",
+    "Antitelo titrini",
+    "Sitopatik ta'sirni"
+   ],
+   "x": "«Real vaqtli variant virus yuklamasini ham beradi»"
+  },
+  {
+   "q": "Antitelo titrining qancha barobar oshishi yaqinda infeksiyani ko'rsatadi?",
+   "c": "To'rt barobar",
+   "w": [
+    "Ikki barobar",
+    "Besh barobar",
+    "Bir barobar"
+   ],
+   "x": "«Titrning to'rt barobar oshishi yaqinda infeksiyani ko'rsatadi»"
+  },
+  {
+   "q": "Paragripp profilaktikasi nimalardan iborat?",
+   "c": "Gigiyena va kasallarni ajratish",
+   "w": [
+    "Ribavirin va boshqa antivirallar",
+    "Suyuqlik va nafas yo'lini namlash",
+    "Glyukokortikoidlar va adrenalin"
+   ],
+   "x": "«Profilaktika qo'l gigiyenasi, kasallarni ajratish, bolalar muassasalarida sirtlarni dezinfeksiya qilish va kasalxonada kontakt ehtiyot choralaridan iborat»"
+  },
+  {
+   "q": "Difteriya krupida qaysi belgilar bo'ladi?",
+   "c": "Yopishgan parda va yuqori zaharlanish",
+   "w": [
+    "Qichqiriqsimon yo'tal va stridor",
+    "Ovozning bo'g'iqligi",
+    "Burun oqishi va tomoq og'rig'i"
+   ],
+   "x": "«Krup uchun xarakterli yo'tal va stridor, lekin difteriyada yopishgan parda va yuqori zaharlanish bo'ladi»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Qaysi vaksina tirik attenuatsiyalangan turga kiradi?",
+   "c": "Qizamiq vaksinasi",
+   "w": [
+    "Quturish vaksinasi",
+    "Gepatit A vaksinasi",
+    "Difteriya vaksinasi"
+   ],
+   "x": "«Qizamiq, qizilcha, parotit, suvchechak, sariq isitma va og'iz poliomielit vaksinalari shunday»"
+  },
+  {
+   "q": "Tirik vaksinaning kamdan-kam uchraydigan kamchiligi nima?",
+   "c": "Qaytib virulent bo'lishi",
+   "w": [
+    "Immunitetning qisqaligi",
+    "Yordamchi modda kerakligi",
+    "Qayta emlash zarurati"
+   ],
+   "x": "«kuchsizlangan virus kamdan-kam hollarda qaytib virulent bo'lishi mumkin»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksina qaysi javobni kuchli hosil qiladi?",
+   "c": "Antitelo javobini",
+   "w": [
+    "Hujayraviy javobni",
+    "Uzoq muddatli immunitetni",
+    "Mahalliy reaksiyani"
+   ],
+   "x": "«Faqat antitelo javobini kuchli hosil qiladi, hujayraviy javob zaifroq»"
+  },
+  {
+   "q": "Rekombinant gepatit B vaksinasi yuza antigenini qayerda ishlab chiqaradi?",
+   "c": "Achitqida",
+   "w": [
+    "Bakteriya toksinida",
+    "Kuchsizlangan virusda",
+    "Lipid nanozarrachada"
+   ],
+   "x": "«Rekombinant gepatit B vaksinasi yuza antigenini achitqida ishlab chiqaradi»"
+  },
+  {
+   "q": "Virus o'xshash zarrachalar nimadan yig'iladi?",
+   "c": "Virus kapsid oqsilidan",
+   "w": [
+    "Virus genomidan",
+    "Bakteriya toksinidan",
+    "Polisaxarid antigenidan"
+   ],
+   "x": "«Virus o'xshash zarrachalar virus kapsid oqsilidan yig'ilgan, genomsiz bo'sh tuzilmalardir»"
+  },
+  {
+   "q": "Konyugat vaksinalarda polisaxarid antigeni qaysi tashuvchiga bog'lanadi?",
+   "c": "Oqsil tashuvchiga",
+   "w": [
+    "Lipid tashuvchiga",
+    "Virus tashuvchiga",
+    "Bakteriya tashuvchiga"
+   ],
+   "x": "«Konyugat vaksinalar polisaxarid antigenini oqsil tashuvchiga bog'laydi»"
+  },
+  {
+   "q": "Vektorli vaksinalarda qaysi virus tashuvchi sifatida ishlatiladi?",
+   "c": "Adenovirus",
+   "w": [
+    "Qizamiq virusi",
+    "Quturish virusi",
+    "Papilloma virusi"
+   ],
+   "x": "«Vektorli vaksinalar zararsiz virusni, masalan adenovirus, vesikulyar stomatit virusi yoki vaksina virusini tashuvchi sifatida ishlatib»"
+  },
+  {
+   "q": "mRNK vaksinalari nimada beriladi?",
+   "c": "Lipid nanozarrachalarda",
+   "w": [
+    "Alyuminiy tuzlarida",
+    "Achitqi hujayralarida",
+    "Emulsiyalarda"
+   ],
+   "x": "«mRNK vaksinalari lipid nanozarrachalarda beriladi va COVID-19 pandemiyasida keng ishlatilgan»"
+  },
+  {
+   "q": "Adyuvantlar qaysi vaksinalarda zarur?",
+   "c": "O'ldirilgan va subbirlik vaksinalarda",
+   "w": [
+    "Tirik attenuatsiyalangan vaksinalarda",
+    "Vektorli vaksinalarda",
+    "DNK vaksinalarda"
+   ],
+   "x": "«Ular o'ldirilgan va subbirlik vaksinalarda zarur, chunki bu preparatlar o'zi kuchsiz immunogen»"
+  },
+  {
+   "q": "Terapevtik vaksinalar qanday maqsadda ishlatiladi?",
+   "c": "Boshlangan kasallikda immun javobni kuchaytirish",
+   "w": [
+    "Kasallikning oldini olish va emlash",
+    "Antigenlarni bitta preparatda birlashtirish",
+    "Bakteriya toksinini zararsizlantirish"
+   ],
+   "x": "«Terapevtik vaksinalar kasallik boshlangandan keyin immun javobni kuchaytirish uchun ishlatiladi»"
+  },
+  {
+   "q": "Polivalent vaksinalar nimani qoplaydi?",
+   "c": "Bir kasallikning bir necha turini",
+   "w": [
+    "Bir necha infeksiyaga qarshi antigenlarni",
+    "Faqat bakterial infeksiyalarni",
+    "Bitta virusning genomini"
+   ],
+   "x": "«Polivalent vaksinalar bir kasallikning bir necha turini qoplaydi: poliomielitning uch turi, grippning bir necha shtammi»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Immunoxromatografik testda natija chiziqlar sifatida qancha vaqtda ko'rinadi?",
+   "c": "10–30 daqiqada",
+   "w": [
+    "15–60 daqiqada",
+    "1–2 soat ichida",
+    "2–8 soat ichida"
+   ],
+   "x": "«natija chiziqlar sifatida 10–30 daqiqada ko'rinadi»"
+  },
+  {
+   "q": "Izotermik usullar (LAMP) qanday uskuna bilan ishlaydi?",
+   "c": "Oddiy uskuna",
+   "w": [
+    "Qimmat uskuna",
+    "Murakkab jihoz",
+    "Tajribali xodim"
+   ],
+   "x": "«Izotermik usullar (LAMP) oddiy uskuna bilan ishlaydi»"
+  },
+  {
+   "q": "Immunoxromatografik testda antitelolar nima bilan belgilanadi?",
+   "c": "Oltin nanozarrachalar",
+   "w": [
+    "Floressent belgi",
+    "Kapillyar oqim",
+    "Ekstraksion bufer"
+   ],
+   "x": "«kapillyar oqim orqali oltin nanozarrachalar bilan belgilangan antitelolarni o'tkazadi»"
+  },
+  {
+   "q": "Elektron mikroskopiya qaysi namunalardagi viruslarni ko'rsatadi?",
+   "c": "Najas yoki pufakcha suyuqligidagi",
+   "w": [
+    "Nafas yo'li surtmasidagi hujayralar",
+    "Burun-halqum surtmasidagi hujayralar",
+    "Kartridjli tizimdagi namunalar"
+   ],
+   "x": "«Najas yoki pufakcha suyuqligidagi viruslarni darhol ko'rishga imkon beradi»"
+  },
+  {
+   "q": "To'g'ridan-to'g'ri immunofluoressensiya uchun qaysi uskuna kerak?",
+   "c": "Floressent mikroskop",
+   "w": [
+    "Elektron mikroskop",
+    "Test kassetasi",
+    "Kartridjli tizim"
+   ],
+   "x": "«Floressent mikroskop va tajribali xodim kerak»"
+  },
+  {
+   "q": "Antigen testlari qaysi holatda sezgirligi ayniqsa past bo'ladi?",
+   "c": "Virus miqdori kam bo'lganda",
+   "w": [
+    "Virus miqdori ko'p bo'lganda",
+    "Test chizig'i xira bo'lganda",
+    "Nazorat chizig'i ko'ringanda"
+   ],
+   "x": "«Antigen testlari PZRga nisbatan sezgirligi past, ayniqsa virus miqdori kam bo'lganda va kechroq davrda»"
+  },
+  {
+   "q": "Ekspress test qachon yaroqsiz hisoblanadi?",
+   "c": "Nazorat chizig'i ko'rinmasa",
+   "w": [
+    "Test chizig'i xira bo'lsa",
+    "Test chizig'i ko'rinsa",
+    "Natija vaqtida o'qilsa"
+   ],
+   "x": "«Nazorat chizig'i ko'rinishi shart, aks holda test yaroqsiz»"
+  },
+  {
+   "q": "Kech olingan yoki kam virusli namunada natija qanday bo'ladi?",
+   "c": "Noto'g'ri manfiy",
+   "w": [
+    "Noto'g'ri musbat",
+    "Yaroqsiz",
+    "Ishonchli musbat"
+   ],
+   "x": "«Kech olingan yoki kam virusli namunada natija noto'g'ri manfiy bo'ladi»"
+  },
+  {
+   "q": "Ishlatilgan kassetalar qanday utilizatsiya qilinadi?",
+   "c": "Xavfli chiqindi sifatida",
+   "w": [
+    "Oddiy chiqindi sifatida",
+    "Jurnalga yoziladi",
+    "Dezinfeksiyasiz saqlanadi"
+   ],
+   "x": "«Ishlatilgan kassetalar, surtmalar va ekstraksion bufer xavfli chiqindi sifatida utilizatsiya qilinadi»"
+  },
+  {
+   "q": "Tezkor antitelo testida musbat natija qanday tekshiriladi?",
+   "c": "Tasdiqlovchi test orqali",
+   "w": [
+    "Takroriy surtma orqali",
+    "Nazorat chizig'i orqali",
+    "Tashqi nazorat orqali"
+   ],
+   "x": "«Musbat natija tasdiqlovchi test bilan tekshiriladi»"
+  },
+  {
+   "q": "Kelajakda qaysi texnologiya asosidagi testlar rivojlanishi kutiladi?",
+   "c": "CRISPR asosidagi testlar",
+   "w": [
+    "Elektron mikroskopiya",
+    "Floressent mikroskopiya",
+    "Izotermik usullar"
+   ],
+   "x": "«multipleks tezkor molekulyar panellar va CRISPR asosidagi testlar bilan rivojlanishi kutiladi»"
+  }
+ ],
+ "064": [
+  {
+   "q": "Qaysi antikoagulyant PZRni to'sadi?",
+   "c": "Geparin",
+   "w": [
+    "EDTA",
+    "Zardob",
+    "Formalin"
+   ],
+   "x": "«EDTA plazma virus yuklamasi va PZR uchun mos, geparin PZRni to'sadi»"
+  },
+  {
+   "q": "Qon qancha vaqt ichida markazdan qochiriladi?",
+   "c": "2–4 soat ichida",
+   "w": [
+    "1–2 soat ichida",
+    "3–5 soat ichida",
+    "5–10 soat ichida"
+   ],
+   "x": "«Qon 2–4 soat ichida markazdan qochiriladi»"
+  },
+  {
+   "q": "Nafas yo'li namunasi kasallikning qaysi davrida olinsa eng samarali?",
+   "c": "Birinchi 3–5 kunida",
+   "w": [
+    "Birinchi 5–10 kunida",
+    "Birinchi 2 haftada",
+    "Tuzalish davrida"
+   ],
+   "x": "«Kasallikning birinchi 3–5 kunida olish eng samarali»"
+  },
+  {
+   "q": "Orqa miya suyuqligi qaysi infeksiyalarda tekshiriladi?",
+   "c": "Asab tizimi infeksiyalarida",
+   "w": [
+    "Nafas yo'li infeksiyalarida",
+    "Ichak infeksiyalarida",
+    "Jinsiy yo'l infeksiyalarida"
+   ],
+   "x": "«Lyumbal punksiya bilan shifokor tomonidan olinadi, asab tizimi infeksiyalarida (meningit, ensefalit: enteroviruslar, gerpes, kana ensefaliti, quturish, G'arbiy Nil) PZR va antitelolar uchun»"
+  },
+  {
+   "q": "Najas qaysi viruslarni aniqlashda asosiy material?",
+   "c": "Ichak viruslarini",
+   "w": [
+    "Nafas viruslarini",
+    "Qon bilan yuqadigan viruslarni",
+    "Jinsiy yo'l viruslarini"
+   ],
+   "x": "«Najas ichak viruslari (rotavirus, norovirus, enterovirus, adenovirus, gepatit A va E) va poliovirus kuzatuvi uchun asosiy material»"
+  },
+  {
+   "q": "Siydik namunasi qaysi infeksiya tashxisida ishlatiladi?",
+   "c": "Qizilcha",
+   "w": [
+    "Quturish",
+    "Gepatit A",
+    "Parotit"
+   ],
+   "x": "«Siydik sitomegalovirus (yangi tug'ilganlarda tug'ma infeksiya), polioma (BK, JC), adenovirus va qizilcha tashxisida ishlatiladi»"
+  },
+  {
+   "q": "Maymun chechagida pufakchadan tashqari yana nima tekshiriladi?",
+   "c": "Qoraqo'tir qopqog'i",
+   "w": [
+    "Orqa miya suyuqligi",
+    "Konyunktiva surtmasi",
+    "Siydik o'rta porsiyasi"
+   ],
+   "x": "«Maymun chechagida pufakcha va qoraqo'tir qopqog'i ham tekshiriladi»"
+  },
+  {
+   "q": "Parotit tashxisida Stenson yo'lidan qaysi material olinadi?",
+   "c": "So'lak",
+   "w": [
+    "Siydik",
+    "Najas",
+    "Balg'am"
+   ],
+   "x": "«So'lak quturish (hayotda tashxis), parotit (Stenson yo'li), sitomegalovirus va SARS-CoV-2 uchun ishlatiladi»"
+  },
+  {
+   "q": "Konyunktiva surtmasi qaysi virusni aniqlash uchun olinadi?",
+   "c": "Adenovirus",
+   "w": [
+    "Rotavirus",
+    "Quturish virusi",
+    "Poliovirus"
+   ],
+   "x": "«Konyunktiva surtmasi adenovirus, gerpes, enterovirus 70 uchun»"
+  },
+  {
+   "q": "Namunalarni tashishda qaysi qadoq talabi bajariladi?",
+   "c": "Uch qatlamli qadoq",
+   "w": [
+    "Bir qatlamli qadoq",
+    "Qayta muzlatish",
+    "Bir qatlamli idish"
+   ],
+   "x": "«Sovuq zanjir uzilmasligi, qayta muzlatishdan saqlanish, uch qatlamli qadoq talablari bajariladi»"
+  },
+  {
+   "q": "Tuzalish davri namunasi o'tkir davrdan qancha keyin olinadi?",
+   "c": "2–3 hafta keyin",
+   "w": [
+    "1–2 hafta keyin",
+    "4–5 hafta keyin",
+    "3–4 hafta keyin"
+   ],
+   "x": "«o'tkir davr va tuzalish davri (2–3 hafta keyin) namunalari birga tekshiriladi»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Antroponoz infeksiyalarda manba kim bo'ladi?",
+   "c": "Kasal odam yoki tashuvchi",
+   "w": [
+    "Kasal hayvon yoki tashuvchi",
+    "Kasal odam yoki hayvon",
+    "Hayvon rezervuari yoki tashuvchi"
+   ],
+   "x": "«Antroponozlarda manba faqat kasal odam yoki tashuvchi, zoonozlarda esa hayvon»"
+  },
+  {
+   "q": "Chin chechak qaysi xususiyati tufayli yo'q qilindi?",
+   "c": "Antroponoz bo'lishi",
+   "w": [
+    "Zoonoz bo'lishi",
+    "Surunkali tashuvchilik",
+    "Hayvon rezervuari"
+   ],
+   "x": "«Chin chechak antroponoz bo'lgani uchun yo'q qilindi»"
+  },
+  {
+   "q": "Qaysi infeksiya fekal-oral yo'l orqali yuqadi?",
+   "c": "Gepatit A",
+   "w": [
+    "Suvchechak",
+    "Qizamiq",
+    "Sitomegalovirus"
+   ],
+   "x": "«fekal-oral (poliomielit, gepatit A, rotavirus), kontakt-maishiy (gerpes, papilloma)»"
+  },
+  {
+   "q": "Qizamiq uchun emlash qamrovi qancha bo'lishi kerak?",
+   "c": "95 foizdan oshishi",
+   "w": [
+    "75 foizdan oshishi",
+    "50 foizdan oshishi",
+    "85 foizdan oshishi"
+   ],
+   "x": "«Qizamiq eng yuqumli virus infeksiyalaridan biri bo'lib, emlash qamrovi 95 foizdan oshishi kerak»"
+  },
+  {
+   "q": "Fekal-oral viruslar tashqi muhitda nima sababdan uzoq saqlanadi?",
+   "c": "Qobiqsiz bo'lgani",
+   "w": [
+    "Qobiqli bo'lgani",
+    "Surunkali bo'lgani",
+    "Latent bo'lgani"
+   ],
+   "x": "«Qobiqsiz bo'lgani uchun viruslar tashqi muhitda uzoq saqlanadi»"
+  },
+  {
+   "q": "Parenteral infeksiyalar nazoratida qaysi virusga qarshi emlash qo'llanadi?",
+   "c": "Gepatit B",
+   "w": [
+    "Gepatit C",
+    "Poliomielit",
+    "Papilloma"
+   ],
+   "x": "«emlash (gepatit B), ekspozitsiyadan keyingi va oldingi profilaktika»"
+  },
+  {
+   "q": "Vertikal yuqish qaysi yo'llar orqali amalga oshadi?",
+   "c": "Yo'ldosh, tug'ruq yoki emizish",
+   "w": [
+    "Havo-tomchi, kontakt yoki oziq",
+    "Qon quyish, in'ektsiya yoki jinsiy aloqa",
+    "Suv, oziq yoki qo'l"
+   ],
+   "x": "«onadan homilaga yo'ldosh, tug'ruq yoki emizish orqali o'tishi mumkin»"
+  },
+  {
+   "q": "Qaysi infeksiyalar kichik populyatsiyada ham saqlanadi?",
+   "c": "Surunkali va latent infeksiyalar",
+   "w": [
+    "Qisqa aerogen infeksiyalar",
+    "Aerogen va fekal-oral infeksiyalar",
+    "Fekal-oral va parenteral infeksiyalar"
+   ],
+   "x": "«Surunkali va latent infeksiyalar, masalan gerpes, OIV, gepatit B, kichik populyatsiyada ham saqlanadi»"
+  },
+  {
+   "q": "Genotiplash va sekvenirlash nimani aniqlaydi?",
+   "c": "Virus manbasini",
+   "w": [
+    "Emlash qamrovini",
+    "Immunitet davomiyligini",
+    "Tashuvchilik muddatini"
+   ],
+   "x": "«genotiplash va sekvenirlash esa virus manbasini aniqlaydi»"
+  },
+  {
+   "q": "Qaysi infeksiyadan keyin immunitet umrbod saqlanadi?",
+   "c": "Qizamiq",
+   "w": [
+    "Gripp",
+    "Rinovirus",
+    "Respirator sinsitial virus"
+   ],
+   "x": "«qizamiq, suvchechak va parotitdan keyin umrbod, gripp, rinovirus va respirator sinsitial virusdan keyin qisqa»"
+  },
+  {
+   "q": "Gerpes va gepatit B qachon qayta faollashadi?",
+   "c": "Immun pasayganda",
+   "w": [
+    "Virus aylanishi kuzatilganda",
+    "Kontakt kuzatilganda",
+    "Qon tekshirilganda"
+   ],
+   "x": "«virus immun tizim nazorati ostida saqlanadi va immun pasayganda qayta faollashadi»"
+  }
+ ]
+}

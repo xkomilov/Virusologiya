@@ -1,0 +1,192 @@
+{
+ "number": 5,
+ "title": "5. Viruslarni to'qima kulturalarida undirish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar hujayrasiz tuzilgan, mutlaq hujayra ichi parazitlari bo'lgani uchun sun'iy oziq muhitida ko'paymaydi. Ularni laboratoriyada o'stirishning eng keng qo'llanadigan usuli - to'qima kulturalari, ya'ni tirik hayvon yoki odam hujayralarini probirka va flakonlarda ko'paytirish. Bu usul virusni ajratish, tashxis qo'yish va vaksina tayyorlashda asosiy hisoblanadi. [1, 2]",
+    "Ushbu mavzuda hujayra kulturalarining turlari, tayyorlash, zararlash, virus ko'payishini aniqlash usullari, qo'llanilishi va xavfsizlik masalalari ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tushuncha",
+   "content": [
+    "To'qima (hujayra) kulturasi - organizmdan tashqarida, oziq muhitida va nazorat qilinadigan sharoitda o'stiriladigan hujayralar yig'indisi. Virus nishon hujayraga kirib, uning mexanizmlaridan foydalanib ko'payadi. Shu sababli kultura virusga sezgir bo'lishi shart. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tarixiy rivojlanish",
+   "content": [
+    "1949 yilda Enders, Veller va Robbins poliomielit virusini inson embrion to'qimalari kulturasida o'stirishga erishdi va bu kashfiyot uchun Nobel mukofotini oldi. Shundan keyin vaksinalar (poliomielit, qizamiq, qizilcha) hujayra kulturasida ishlab chiqarila boshlandi. Virusologiya tezda rivojlandi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Kultura turlari",
+   "content": [
+    "Hujayra kulturalari uch asosiy guruhga bo'linadi: birlamchi (primar) kulturalar, diploid hujayra shtammlari va doimiy (transformatsiyalangan) hujayra liniyalari. Har bir guruhning hayot davomiyligi, sezgirligi va qo'llanilish sohasi har xil. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Birlamchi kulturalar",
+   "content": [
+    "Birlamchi kultura to'qimadan (maymun buyragi, embrion, tovuq embrioni fibroblastlari) tripsin bilan ajratilgan hujayralardan olinadi. Ular virusga yuqori sezgir, ammo bir-ikki marta pasajdan keyin o'sishi sekinlashadi. Yangi to'qima doim kerak, ifloslanish xavfi bor. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Diploid hujayra shtammlari",
+   "content": [
+    "Diploid shtammlar (WI-38, MRC-5 inson embrion o'pka fibroblastlari) normal xromosoma to'plamiga ega, 40-60 marta bo'linadi, so'ng qariydi. Ular vaksina ishlab chiqarishda xavfsiz hisoblanadi, chunki o'smaga aylanmagan. Qizilcha, suvchechak va gepatit A vaksinalarida ishlatiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Doimiy hujayra liniyalari",
+   "content": [
+    "Doimiy liniyalar (HeLa, HEp-2, Vero, BHK-21, MDCK, RD) cheksiz ko'payadi, chunki transformatsiyalangan yoki o'smadan olingan. Ular saqlash va ko'paytirish uchun qulay, sezgirligi turlicha. Masalan, MDCK gripp uchun, Vero ko'p viruslar va vaksinalar uchun ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Oziq muhitlari",
+   "content": [
+    "Hujayra kulturasi uchun oziq muhiti: Igl muhitining o'zgartirilgan turi (DMEM, MEM), RPMI-1640, 199 muhiti. Tarkibida aminokislotalar, vitaminlar, tuzlar, glyukoza, pH indikatori (fenol qizili) va 5-10 foiz buzoq embrioni zardobi bor. Antibiotiklar (penitsillin, streptomitsin) bakteriyalardan himoya qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Muhit turlari",
+   "content": [
+    "Ikki turdagi muhit ishlatiladi: o'stiruvchi muhit (10 foiz zardob, hujayra ko'payishi uchun) va ushlab turuvchi muhit (1-2 foiz zardob, virus ko'payishi davrida hujayra o'sishini sekinlashtirish uchun). Virus bilan zararlangandan keyin ushlab turuvchi muhit qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Monosloy tayyorlash",
+   "content": [
+    "Hujayralar tripsin yoki versen bilan flakon yuzasidan ajratilib, oziq muhitida suspenziya qilinadi, hujayra soni sanaladi (1-2 million/ml), probirka yoki flakonga solinadi va 37 °C termostatda 24-48 soat saqlanadi. Natijada shisha ostida bir qavatli hujayra qatlami (monosloy) hosil bo'ladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Steril sharoit",
+   "content": [
+    "Hujayra kulturasi bilan ishlash steril bokslarda (II sinf biologik xavfsizlik shkafi) bajariladi. Asboblar, muhit va idishlar sterilizatsiya qilinadi. Kulturalar bakteriya, zamburug' va mikoplazma ifloslanishiga sezgir, shu sababli muntazam tekshiriladi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Mikoplazma ifloslanishi",
+   "content": [
+    "Mikoplazmalar hujayra kulturasining keng tarqalgan ifloslantiruvchisi: sitopatik ta'sir bermaydi, ammo hujayra metabolizmini va virus ko'payishini o'zgartiradi. Ularni PZR, DNK bo'yash (Hoechst) va ekma bilan aniqlash mumkin. Ifloslangan kultura yo'q qilinadi yoki davolanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virus bilan zararlash",
+   "content": [
+    "Monosloy muhitdan yuviladi, virus saqlovchi material (surtma filtrati, zardob, to'qima suspenziyasi) 0,1-0,2 ml hajmda qo'shiladi. 30-60 daqiqa 37 °C da adsorbsiya qilinadi, so'ng ushlab turuvchi muhit solinadi. Namuna oldin antibiotik bilan ishlanadi, filtrlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sezuvchanlik va tanlash",
+   "content": [
+    "Har bir virus ma'lum hujayralarda yaxshi ko'payadi: poliovirus - Vero va HeLa, gripp - MDCK, gerpes - Vero va HEp-2, RSV - HEp-2, qizamiq - Vero, entero- va rinoviruslar - RD va inson diploid hujayralari. Noto'g'ri tanlangan kultura virusni ajratmaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sitopatik ta'sir",
+   "content": [
+    "Virus ko'payishining asosiy belgisi - sitopatik ta'sir (SPT): hujayralar yumaloqlanadi, qisqaradi, shishadi, monoslodan ajraladi, sinsitiy yoki ulkan hujayralar hosil bo'ladi, yadroda yoki sitoplazmada qo'shilmalar paydo bo'ladi. Mikroskop ostida kuzatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "SPT turlari",
+   "content": [
+    "SPT turlari: enteroviruslarda hujayralarning yumaloqlanishi va so'ngra parchalanishi, qizamiq va RSV da sinsitiy hosil bo'lishi, gerpes va adenovirusda uzumsimon klasterlar, sitomegalovirusda yirik «boyqush ko'zi» hujayralar. SPT turi virusni taxminan aniqlashga yordam beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "SPT bermaydigan viruslar",
+   "content": [
+    "Ayrim viruslar sitopatik ta'sir bermaydi: qizilcha, paragripp, gripp, ba'zi kulturalarda ko'p viruslar. Ularni boshqa usullar aniqlaydi: gemadsorbsiya reaksiyasi, interferensiya, immunofluoressensiya, PZR. Shu sababli faqat SPT ga tayanish yetarli emas. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Gemadsorbsiya",
+   "content": [
+    "Gemadsorbsiya - zararlangan hujayra sirtidagi gemagglyutininga eritrotsitlarning yopishishi. Gripp, paragripp, parotit va qizamiq viruslari bilan zararlangan monoslada 0,5-1 foiz eritrotsit qo'shilganda yopishish ko'rinadi. Bu virus ko'payishining sodda belgisi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Rangli sinama",
+   "content": [
+    "Rangli sinama (kolorimetrik) - muhit rangining o'zgarishiga asoslanadi. Virus hujayra metabolizmini to'xtatsa, fenol qizili rangi o'zgarmaydi (qizil qoladi), sog'lom hujayrada kislota hosil bo'lib muhit sarg'ayadi. Bu usul poliovirus va boshqa viruslarni titrlashda qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Blyashka usuli",
+   "content": [
+    "Blyashka usulida monosloy agar yoki metilsellyuloza qatlami bilan yopiladi, virus faqat qo'shni hujayralarga tarqaladi, natijada zararlangan hujayralarning aniq doirasi (blyashka) hosil bo'ladi. Blyashkalar soni infeksion virus miqdorini ko'rsatadi (BHB/ml). Usul aniq va miqdoriy. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Titrlash",
+   "content": [
+    "Virus titri tajriba hujayralarining 50 foizida SPT chaqiradigan eng yuqori suyultirish bilan (TSID50) yoki blyashka hosil qiluvchi birliklar bilan (BHB) ifodalanadi. Virus 10 baravar suyultirib, har bir suyultirmadan bir necha probirkaga ekiladi, Rid-Menx yoki Kerber usulida hisoblanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunofluoressensiya",
+   "content": [
+    "Zararlangan hujayralarda virus antigenlari fluoressent antitelolar bilan aniqlanadi. Usul tez (soatlar ichida), virusni SPT bo'lmasa ham aniqlaydi, turni tasdiqlaydi. Shell-vial kulturasi (markazdan qochirma ekish) bilan birga ishlatilsa, tashxis 1-2 kunga qisqaradi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Molekulyar tasdiqlash",
+   "content": [
+    "Kultura suyuqligi yoki hujayralarda virus nuklein kislotasi PZR bilan aniqlanadi, ketma-ketlik (sekvenslash) turni va genotipni belgilaydi. Bu usul kulturaning sezgirligini oshiradi va virus ajratishni tasdiqlashda hal qiluvchi. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Neytralizatsiya reaksiyasi",
+   "content": [
+    "Noma'lum virus aniq antizardob bilan aralashtirib, kulturaga ekiladi. Virus ko'payishining to'xtashi turni aniqlaydi (neytralizatsiya reaksiyasi). Shuningdek bemor zardobidagi antitelolar titri aniqlanadi. Reaksiya aniq, ammo vaqt talab qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Passaj va saqlash",
+   "content": [
+    "Virus kulturadan kulturaga passaj qilinadi: 3-5 kun SPT kuzatiladi, kultura muzlatib-eritib hujayradan virus ajratib olinadi, markazdan qochiriladi. Virus -70 °C da yoki suyuq azotda saqlanadi. Takroriy muzlatish-erish virus titrini pasaytiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Amaliy qo'llanilishi",
+   "content": [
+    "To'qima kulturasi virus ajratish, tashxis, antitelolarni titrlash, antivirus dorilarni sinash, viruslarni biologiya va genetikasini o'rganish, hamda vaksina (poliomielit, qizamiq, parotit, qizilcha, gepatit A, quturish) va interferon ishlab chiqarish uchun ishlatiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari va kamchiliklari",
+   "content": [
+    "Kultura usuli hayvonga qaraganda arzon, tez, takrorlanuvchan va axloqiy jihatdan qulay. Kamchiliklari: ifloslanish xavfi, ba'zi viruslar o'smaydi, mutaxassis va jihozlar kerak, natija kutish kunlar sarflaydi. Zamonaviy PZR usullari kultura bilan to'ldiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Virus kulturasi bilan ishlash BSL-2 yoki viruslar xavfiga qarab BSL-3 darajasini talab qiladi. Himoya vositalari, steril shkaf, chiqindini avtoklavlash, sirtlarni dezinfeksiya qilish zarur. Inson kulturalari ham infeksion bo'lishi mumkin (OIV, gepatit B). [6, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "To'qima kulturasi viruslarni laboratoriyada o'stirishning asosiy usuli: birlamchi, diploid va doimiy liniyalar oziq muhitida monosloy hosil qiladi. Virus ko'payishi SPT, gemadsorbsiya, blyashka, immunofluoressensiya va PZR bilan aniqlanadi. Usul tashxis, antitelo titrlash va vaksina ishlab chiqarishda qo'llanadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

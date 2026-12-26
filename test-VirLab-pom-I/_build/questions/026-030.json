@@ -1,0 +1,512 @@
+{
+ "026": [
+  {
+   "q": "Viral gemorragik isitma qo'zg'atuvchilari nechta oilaga mansub?",
+   "c": "To'rt oilaga",
+   "w": [
+    "Uch oilaga",
+    "Ikki oilaga",
+    "Bir oilaga"
+   ],
+   "x": "«VGI qo'zg'atuvchilari to'rt oilaga mansub: Filoviridae (Ebola, Marburg), Arenaviridae (Lassa, Junin, Machupo)»"
+  },
+  {
+   "q": "Filoviruslarning uzunligi qancha?",
+   "c": "Uzunligi 800-1000 nm",
+   "w": [
+    "Uzunligi 80-120 nm",
+    "Uzunligi 40-60 nm",
+    "Uzunligi 20-30 nm"
+   ],
+   "x": "«Filoviruslar (Ebola, Marburg) ipsimon, uzunligi 800-1000 nm, bir zanjirli manfiy RNK»"
+  },
+  {
+   "q": "Ebola va Marburg viruslarining rezervuari qaysi hayvonlar?",
+   "c": "Yarasalar",
+   "w": [
+    "Kemiruvchilar",
+    "Kanalar",
+    "Chivinlar"
+   ],
+   "x": "«Rezervuar - yarasalar (Ebola, Marburg), kemiruvchilar (Lassa, xantavirus), uy hayvonlari va yovvoyi hayvonlar»"
+  },
+  {
+   "q": "Lassa isitmasida erta qaysi dori qo'llanadi?",
+   "c": "Ribavirin",
+   "w": [
+    "Remdesivir",
+    "Inmazeb",
+    "Ebanga"
+   ],
+   "x": "«o'lim 1-15 foiz (kasalxonada 15-20 foiz), eshitish buzilishi asorati. Davo ribavirin (erta).»"
+  },
+  {
+   "q": "Sariq isitmaga qarshi qaysi vaksina bor?",
+   "c": "Jonli 17D",
+   "w": [
+    "rVSV-ZEBOV",
+    "Candid-1",
+    "Ervebo"
+   ],
+   "x": "«Sariq isitma (jonli 17D), Ebola (rVSV-ZEBOV, Ervebo), Junin (Candid-1, Argentina)»"
+  },
+  {
+   "q": "Gemorragik isitma viruslari dezinfektantga nima sababdan sezgir?",
+   "c": "Lipid o'ram tufayli",
+   "w": [
+    "Bo'lakli genom tufayli",
+    "Manfiy qutbli RNK tufayli",
+    "Glikoprotein yo'qligi tufayli"
+   ],
+   "x": "«flaviviruslar - sharsimon (40-60 nm). Barchasi lipid o'ram tufayli dezinfektantga sezgir.»"
+  },
+  {
+   "q": "Interferon javobining to'silishi nimani kuchaytiradi?",
+   "c": "Viremiyani",
+   "w": [
+    "Koagulopatiyani",
+    "Qusishni",
+    "Diareyani"
+   ],
+   "x": "«jigar nekrozi va shokni chaqiradi. Interferon javobining to'silishi viremiyani kuchaytiradi.»"
+  },
+  {
+   "q": "Laboratoriya diagnostikasida qaysi usul eng tezkor va sezgir?",
+   "c": "RT-PZR",
+   "w": [
+    "Antigen ELISA",
+    "Elektron mikroskopiya",
+    "Virus ajratish"
+   ],
+   "x": "«Usullar: RT-PZR (eng tezkor va sezgir), antigen ELISA, IgM va IgG, virus ajratish (faqat BSL-4), elektron mikroskopiya.»"
+  },
+  {
+   "q": "Sariq isitmada inkubatsiya davri qancha?",
+   "c": "3-6 kun",
+   "w": [
+    "2-21 kun",
+    "1-9 kun",
+    "6-21 kun"
+   ],
+   "x": "«Inkubatsiya turiga qarab 2-21 kun (Ebola 2-21, Qrim-Kongo 1-9, Lassa 6-21, sariq isitma 3-6).»"
+  },
+  {
+   "q": "Gumon qilingan gemorragik isitma bilan kontaktda bo'lganlar necha kun kuzatiladi?",
+   "c": "21 kun",
+   "w": [
+    "9 kun",
+    "6 kun",
+    "3 kun"
+   ],
+   "x": "«VGI gumon qilinsa, bemor darhol izolyatsiya qilinadi, shoshilinch xabar beriladi (XTSQ ga ko'ra), kontaktlar 21 kun kuzatiladi»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Qrim-Kongo gemorragik isitmasi virusi qaysi oilaga mansub?",
+   "c": "Nairoviridae",
+   "w": [
+    "Bunyavirales",
+    "Orthonairovirus",
+    "Hyalomma"
+   ],
+   "x": "«QKGI virusi Bunyavirales tartibining Nairoviridae oilasi, Orthonairovirus avlodiga mansub.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasining asosiy rezervuari va vektori nima?",
+   "c": "Hyalomma kanalari",
+   "w": [
+    "Qoramol va qo'y",
+    "Quyonlar va qushlar",
+    "Qo'y va echki"
+   ],
+   "x": "«Asosiy rezervuar va vektor - Hyalomma avlodi kanalari (H. marginatum, H. asiaticum).»"
+  },
+  {
+   "q": "Virusning genetik xilma-xilligi nechta genogruppani tashkil etadi?",
+   "c": "Kamida 6",
+   "w": [
+    "Kamida 3",
+    "Kamida 9",
+    "Kamida 14"
+   ],
+   "x": "«Glikoproteinlar Gn va Gc hujayraga kirishni ta'minlaydi. Genetik jihatdan xilma-xil (kamida 6 genogruppa).»"
+  },
+  {
+   "q": "Kana chaqqandan keyin inkubatsiya davri qancha davom etadi?",
+   "c": "1-3 kun",
+   "w": [
+    "5-6 kun",
+    "13 kun",
+    "9 kun"
+   ],
+   "x": "«Inkubatsiya davri kana chaqqandan keyin 1-3 kun (maksimum 9), qon yoki to'qima bilan kontaktdan keyin 5-6 kun (maksimum 13).»"
+  },
+  {
+   "q": "Prodromal davr necha kun davom etadi?",
+   "c": "3-7 kun",
+   "w": [
+    "2-3 kun",
+    "9-10 kun",
+    "14 kun"
+   ],
+   "x": "«QKGI to'rt davrga bo'linadi: inkubatsion, prodromal (preagemorragik, 3-7 kun), gemorragik (2-3 kun)»"
+  },
+  {
+   "q": "RT-PZR qaysi muddatda eng sezgir?",
+   "c": "Birinchi 5-7 kunda",
+   "w": [
+    "5 kundan keyin",
+    "9-10 kundan keyin",
+    "Tuzalish davrida"
+   ],
+   "x": "«Usullar: RT-PZR (birinchi 5-7 kunda eng sezgir), IgM va IgG ELISA (5 kundan keyin)»"
+  },
+  {
+   "q": "Ribavirinning yuklama dozasi qancha?",
+   "c": "Yuklama 20-30 mg/kg",
+   "w": [
+    "Yuklama 15 mg/kg",
+    "Yuklama 6 mg/kg",
+    "Yuklama 50 mg/kg"
+   ],
+   "x": "«Ribavirin (20-30 mg/kg yuklama, so'ng 15 mg/kg 6 soatda) erta berilsa samarali bo'lishi mumkin»"
+  },
+  {
+   "q": "Bolgariyada qaysi vaksina ishlatilgan?",
+   "c": "Inaktivlangan miya vaksinasi",
+   "w": [
+    "Tadqiqot DNK vaksinasi",
+    "Vektorli mRNK vaksinasi",
+    "Litsenziyalangan vaksina"
+   ],
+   "x": "«Bolgariyada inaktivlangan miya vaksinasi ishlatilgan (cheklangan), Rossiya va boshqa joylarda tadqiqot.»"
+  },
+  {
+   "q": "Odam Qrim-Kongo virusi uchun qanday xo'jayin hisoblanadi?",
+   "c": "Tasodifiy xo'jayin",
+   "w": [
+    "Asosiy xo'jayin",
+    "Rezervuar xo'jayin",
+    "Vektor xo'jayin"
+   ],
+   "x": "«viremiya hosil qiladi, ammo kasal bo'lmaydi. Odam tasodifiy xo'jayin.»"
+  },
+  {
+   "q": "Kongoda virus qaysi yilda ajratilgan?",
+   "c": "1956 yilda",
+   "w": [
+    "1944 yilda",
+    "1945 yilda",
+    "1944-1945 yillarda"
+   ],
+   "x": "«1956 yilda Kongoda virus ajratilgan va ikkalasi bir virus ekanligi aniqlangan»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Toscana virusi qaysi asoratni chaqiradi?",
+   "c": "Aseptik meningit",
+   "w": [
+    "Yorug'likdan qo'rqish",
+    "Leykopeniya",
+    "Bradikardiya"
+   ],
+   "x": "«Toscana virusi o'rta dengiz mintaqasida aseptik meningit va meningoensefalit ham chaqiradi.»"
+  },
+  {
+   "q": "Virus chivinda avloddan avlodga qaysi yo'l bilan yuqadi?",
+   "c": "Transovarial",
+   "w": [
+    "Transmissiv",
+    "Transfuziya",
+    "Transplatsentar"
+   ],
+   "x": "«Virus chivinda transovarial (avloddan avlodga) yuqadi, chivin hayotining oxirigacha yuqumli.»"
+  },
+  {
+   "q": "Papatachi isitmasida inkubatsiya davri qancha?",
+   "c": "3-6 kun",
+   "w": [
+    "2-3 kun",
+    "1 kun",
+    "5 kun"
+   ],
+   "x": "«Inkubatsiya davri 3-6 kun (2-9 kun). Bu davrda belgi yo'q.»"
+  },
+  {
+   "q": "Papatachi isitmasida isitma necha kun davom etadi?",
+   "c": "2-4 kun",
+   "w": [
+    "2-3 kun",
+    "2-9 kun",
+    "3 kun"
+   ],
+   "x": "«qusish, yuz qizarishi, bradikardiya. Isitma 2-4 kun, so'ng tushadi.»"
+  },
+  {
+   "q": "Papatachi isitmasini davolashda qaysi yondashuv qo'llanadi?",
+   "c": "Simptomatik davo",
+   "w": [
+    "Ribavirin",
+    "Antibiotik",
+    "Maxsus vaksina"
+   ],
+   "x": "«Maxsus davo yo'q. Davo simptomatik: isitma tushiruvchi (parasetamol), og'riq qoldiruvchi, suyuqlik, dam olish.»"
+  },
+  {
+   "q": "Papatachi isitmasidan himoyaning yagona vositasi nima?",
+   "c": "Vektor nazorati va shaxsiy himoya",
+   "w": [
+    "Vaksina va kimyoprofilaktika",
+    "Ribavirin bilan profilaktika",
+    "Antibiotik davo"
+   ],
+   "x": "«Vaksina tadqiqotlar bosqichida. Himoyaning yagona vositasi - vektor nazorati va shaxsiy himoya.»"
+  },
+  {
+   "q": "Dezinsektsiya qachon o'tkaziladi?",
+   "c": "Epidemik mavsum oldidan",
+   "w": [
+    "Epidemik mavsumdan keyin",
+    "Viremiya paytida",
+    "Inkubatsiya davrida"
+   ],
+   "x": "«to'rlar va paranjalarni insektitsid bilan shimdirish, ultrafiltr to'rlari. Dezinsektsiya epidemik mavsum oldidan o'tkaziladi.»"
+  },
+  {
+   "q": "Phlebotomus chivinlari qaysi kasallikni ham yuqtiradi?",
+   "c": "Leyshmanioz",
+   "w": [
+    "Qaytalanuvchi tif",
+    "Bezgak",
+    "Leptospiroz"
+   ],
+   "x": "«Phlebotomus chivinlari leyshmaniozni ham yuqtiradi»"
+  },
+  {
+   "q": "Napoli, Sitsiliya, Toscana va Turkiya viruslari o'rtasida kross-himoya qanday?",
+   "c": "Kam",
+   "w": [
+    "To'liq",
+    "Uzoq muddatli",
+    "Yuqori"
+   ],
+   "x": "«Napoli, Sitsiliya, Toscana va Turkiya viruslari antigen jihatdan farqlanadi va kross-himoya kam.»"
+  },
+  {
+   "q": "Papatachi viremiyasi odamda necha kun davom etadi?",
+   "c": "2-3 kun",
+   "w": [
+    "3-6 kun",
+    "1 kun",
+    "2-4 kun"
+   ],
+   "x": "«Viremiya odamda (2-3 kun) va ehtimol kemiruvchilarda bo'ladi.»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Oqsim virusi nechta serotipga ega?",
+   "c": "7 serotip",
+   "w": [
+    "3 serotip",
+    "5 serotip",
+    "2 serotip"
+   ],
+   "x": "«Yettita serotip: O, A, C, Asia 1, SAT 1, SAT 2, SAT 3.»"
+  },
+  {
+   "q": "Tuzalgan qoramol qancha vaqtgacha tashuvchi bo'ladi?",
+   "c": "2-3 yilgacha",
+   "w": [
+    "Isitma 3-5 kun",
+    "Karantin 2-6 kun",
+    "Viremiya 5 kun"
+   ],
+   "x": "«Tuzalgan qoramol 2-3 yilgacha tashuvchi (qizilo'ngach-halqum sohasida).»"
+  },
+  {
+   "q": "Oqsim vaksinasidan keyingi immunitet qancha davom etadi?",
+   "c": "Immunitet 4-6 oy",
+   "w": [
+    "Immunitet 2-3 yilgacha",
+    "Tashuvchilik 3-5 kun",
+    "Inkubatsiya 2-14 kun"
+   ],
+   "x": "«Immunitet 4-6 oy, takroriy emlash zarur.»"
+  },
+  {
+   "q": "Hayvonlarda oqsimning inkubatsiya davri qancha?",
+   "c": "2-14 kun",
+   "w": [
+    "2-6 kun",
+    "3-5 kun",
+    "5-6 kun"
+   ],
+   "x": "«Hayvonlarda inkubatsiya 2-14 kun. Isitma (40-41 °C), ishtahaning yo'qolishi»"
+  },
+  {
+   "q": "Oqsim virusiga qarshi qaysi dezinfektant samarali?",
+   "c": "Natriy gidroksid",
+   "w": [
+    "Spirt",
+    "Mineral yog'",
+    "Alyuminiy gidroksid"
+   ],
+   "x": "«Samarali dezinfektant: 2 foizli natriy gidroksid, 4 foizli natriy karbonat, 0,2 foizli limon kislotasi»"
+  },
+  {
+   "q": "Sut qaysi sharoitda pasterizatsiya qilinadi?",
+   "c": "72 °C, 15 soniya",
+   "w": [
+    "56 °C, 30 daqiqa",
+    "72 °C, 30 daqiqa",
+    "56 °C, 15 soniya"
+   ],
+   "x": "«Sut pasterizatsiya (72 °C, 15 soniya) yoki qaynatish bilan zararsizlanadi»"
+  },
+  {
+   "q": "Hipersalivatsiya hayvonda qanday belgi?",
+   "c": "Ko'p so'lak oqishi",
+   "w": [
+    "Ishtahaning yo'qolishi",
+    "Tuyoq oralig'idagi pufakchalar",
+    "Oqsash"
+   ],
+   "x": "«ishtahaning yo'qolishi, hipersalivatsiya (ko'p so'lak oqishi), og'iz bo'shlig'i, til, burun, tuyoq oralig'i va elinda pufakchalar.»"
+  },
+  {
+   "q": "Odamdagi qo'l-oyoq-og'iz kasalligini qaysi viruslar chaqiradi?",
+   "c": "Koksaki viruslari",
+   "w": [
+    "Mol vabosi virusi",
+    "Kataral isitma virusi",
+    "Vezikulyar stomatit virusi"
+   ],
+   "x": "«Koksaki viruslaridagi qo'l-oyoq-og'iz kasalligi bilan aralashtirilmasligi kerak (u boshqa virus).»"
+  },
+  {
+   "q": "Emlangan va kasallangan hayvonni farqlash uchun qaysi antitelolar aniqlanadi?",
+   "c": "NSP antitelolari",
+   "w": [
+    "Strukturaviy antitelolar",
+    "Serotipga xos antitelolar",
+    "Antigen antitelolari"
+   ],
+   "x": "«Immunitet 4-6 oy, takroriy emlash zarur. Vaksinalangan va kasallangan hayvonlarni farqlash uchun NSP antitelolari.»"
+  },
+  {
+   "q": "Odamda oqsim qancha vaqtda tuzaladi?",
+   "c": "1-2 haftada",
+   "w": [
+    "Viremiya 3-5 kun",
+    "Inkubatsiya 2-6 kun",
+    "Karantin 5 kun"
+   ],
+   "x": "«1-2 haftada tuzaladi, o'lim yo'q.»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Gepatit A virusi nechta genotipga ega?",
+   "c": "6 genotip",
+   "w": [
+    "3 genotip",
+    "1 genotip",
+    "2 genotip"
+   ],
+   "x": "«Bitta serotip, 6 genotip (I-VI, odamda I-III).»"
+  },
+  {
+   "q": "Gepatit A da manba qaysi davrda eng yuqumli?",
+   "c": "Sariqlikdan oldin",
+   "w": [
+    "Sariqlikdan keyin",
+    "Tuzalish davrida",
+    "Ikterik davrida"
+   ],
+   "x": "«Manba - kasal odam (ayniqsa inkubatsiya oxiri va kasallikning dastlabki 1-2 haftasida, sariqlikdan oldin eng yuqumli).»"
+  },
+  {
+   "q": "Bolalarda virus najas bilan qancha vaqtgacha ajraladi?",
+   "c": "6 oygacha",
+   "w": [
+    "2-4 hafta",
+    "5 hafta",
+    "1-2 hafta"
+   ],
+   "x": "«Virus najas bilan 2-4 hafta, bolalarda 6 oygacha ajraladi.»"
+  },
+  {
+   "q": "Gepatit A ning asosiy yuqish omili nima?",
+   "c": "Ifloslangan suv",
+   "w": [
+    "Xom sabzavot",
+    "Dengiz mahsulotlari",
+    "Maishiy buyum"
+   ],
+   "x": "«Yuqish fekal-oral: ifloslangan suv (asosiy), oziq-ovqat (xom sabzavot, mevalar, dengiz mahsulotlari - mollyuskalar)»"
+  },
+  {
+   "q": "Gepatit A da jigar zararlanishi nimaning natijasi?",
+   "c": "Immun javob natijasi",
+   "w": [
+    "Bevosita sitopatik ta'sir",
+    "Viremiya natijasi",
+    "Interferon yetishmovchiligi"
+   ],
+   "x": "«Jigar zararlanishi virusning bevosita sitopatik ta'siri emas, asosan immun javob (CD8 T-hujayralar, NK, interferon gamma) natijasi.»"
+  },
+  {
+   "q": "Gepatit A da inkubatsiya davri qancha?",
+   "c": "15-50 kun",
+   "w": [
+    "2-8 hafta",
+    "50 kun",
+    "14 kun"
+   ],
+   "x": "«Inkubatsiya 15-50 kun (o'rtacha 28-30).»"
+  },
+  {
+   "q": "Inaktivlangan gepatit A vaksinasi qanday jadvalda qilinadi?",
+   "c": "2 doza, 0 va 6-12 oy",
+   "w": [
+    "2 doza, 0 va 14 kun",
+    "1 doza, 0 va 6 oy",
+    "3 doza, 0 va 6-12 oy"
+   ],
+   "x": "«Inaktivlangan gepatit A vaksinasi (2 doza, 0 va 6-12 oy) mushak ichiga, himoya 95-100 foiz, 20 yildan ortiq.»"
+  },
+  {
+   "q": "Kontaktdan keyin vaksina yoki immunoglobulin necha kun ichida beriladi?",
+   "c": "14 kun ichida",
+   "w": [
+    "50 kun ichida",
+    "6 oy ichida",
+    "28-30 kun ichida"
+   ],
+   "x": "«Kontaktdan keyin 14 kun ichida vaksina (12 oydan 40 yoshgacha sog'lom) yoki immunoglobulin»"
+  },
+  {
+   "q": "Fulminant jigar yetishmovchiligi necha foizda uchraydi?",
+   "c": "0,1-0,3 foiz",
+   "w": [
+    "10 foiz",
+    "95-100 foiz",
+    "40 foiz"
+   ],
+   "x": "«Asoratlar kam: fulminant jigar yetishmovchiligi (0,1-0,3 foiz), qaytalanuvchi (relaps) gepatit (10 foiz, 6 oy ichida)»"
+  },
+  {
+   "q": "6 yoshgacha bolalarda necha foiz holat belgisiz kechadi?",
+   "c": "70 foiz",
+   "w": [
+    "90 foiz",
+    "20 foiz",
+    "50 foiz"
+   ],
+   "x": "«Bolalarda (6 yoshgacha) 70 foiz belgisiz yoki sariqliksiz, yengil. Kattalarda 70-80 foiz belgilar, sariqlik, og'irroq.»"
+  }
+ ]
+}

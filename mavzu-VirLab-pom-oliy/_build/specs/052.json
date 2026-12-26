@@ -1,0 +1,168 @@
+{
+ "number": 52,
+ "title": "52. Mikroblarning bo'linib ko'payish turlari va fazalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Bakteriyalar asosan oddiy ikkiga bo'linish yo'li bilan ko'payadi, shuningdek boshqa usullar mavjud. Ko'payish tezligi tashxis, o'stirish muddati va infeksiyaning tarqalishini belgilaydi. Bakteriya populyatsiyasining o'sishi muayyan fazalardan o'tadi. [1, 2]",
+    "Ushbu mavzuda ko'payish turlari, bo'linish mexanizmi, avlod davri, o'sish egri chizig'i fazalari, ularning amaliy ahamiyati va nazorat qilish usullari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'payish turlari",
+   "content": [
+    "Bakteriyalar asosan ikkiga bo'linadi (binar bo'linish). Ayrimlari kurtaklanish (Hyphomicrobium), fragmentatsiya (aktinomisetlar, mikobakteriyalar), sporalar orqali (aktinomisetlar konidiyalari) yoki elementar tanachalar (xlamidiya) orqali ko'payadi. Jinsiy ko'payish yo'q, genetik almashinuv alohida. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Binar bo'linish",
+   "content": [
+    "Bakteriya DNK si replikatsiya qilinadi, hujayra uzayadi, ikki xromosoma ajraladi, o'rtada to'siq (septa) hosil bo'ladi va ikki bir xil qiz hujayra paydo bo'ladi. Jarayonda FtsZ oqsili halqa hosil qilib bo'linishni boshqaradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bo'linish yo'nalishi",
+   "content": [
+    "Bo'linish tekisligi hujayra joylashuvini belgilaydi: diplokokk (bir tekislik, juft), streptokokk (bir tekislik, zanjir), stafilokokk (ko'p tekislik, uzum shingili), tetrakokk (ikki tekislik), sarsina (uch tekislik). Bu tasnif va mikroskopik tashxis asosi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Avlod davri",
+   "content": [
+    "Avlod davri (generatsiya vaqti) - populyatsiya soni ikki baravar bo'lishi uchun ketadigan vaqt. Ichak tayoqchasida 20 daqiqa, stafilokokkda 30, silda 18-24 soat. Qisqa davr tez o'sishga olib keladi va infeksiya tez rivojlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Eksponensial o'sish",
+   "content": [
+    "Qulay sharoitda bakteriya soni geometrik progressiya bilan oshadi: 1, 2, 4, 8, 16... Bitta ichak tayoqchasi 24 soatda 10 ga yaqin avlod berib, millionlab hujayra hosil qiladi. Shu sababli oziq-ovqat va yarada mikroblar tez ko'payadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'sish egri chizig'i",
+   "content": [
+    "Statik (suyuq) muhitda bakteriyalar o'sishi to'rt faza bilan tavsiflanadi: lag-faza (moslashish), logarifmik (eksponensial), statsionar va o'lish (susayish) fazalari. Egri chiziq vaqt va hujayra soni logarifmi o'rtasidagi bog'liqlikni ko'rsatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Lag-faza",
+   "content": [
+    "Lag-fazada bakteriyalar yangi muhitga moslashadi, hujayralar hajmi oshadi, fermentlar sintezlanadi, lekin soni oshmaydi. Davomiyligi 1-2 soatdan bir necha soatgacha. Muhit tarkibi, hujayra holati va harorat unga ta'sir qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Logarifmik faza",
+   "content": [
+    "Eksponensial (log) fazada hujayralar maksimal tezlikda bo'linadi, ularning fiziologik holati bir xil. Bu fazadagi bakteriyalar antibiotiklarga, nurga eng sezgir. Tadqiqotlarda va vaksina ishlab chiqarishda shu fazadagi kulturalar ishlatiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Statsionar faza",
+   "content": [
+    "Statsionar fazada ozuqa tugaydi, toksik mahsulotlar to'planadi, bo'linish va o'lim tezligi tenglashadi, hujayra soni barqaror. Bu fazada spora hosil bo'lishi, toksin va ikkilamchi metabolitlar (antibiotiklar) sintezi kuchayadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'lish fazasi",
+   "content": [
+    "O'lish (susayish) fazasida hujayralar nobud bo'lishi ko'payishdan ustun bo'lib, tirik hujayra soni kamayadi. Avtoliz va toksik moddalar ta'sirida hujayralar parchalanadi. Davomiyligi turga bog'liq, spora hosil qiluvchilar uzoq saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Davriy va uzluksiz kultura",
+   "content": [
+    "Davriy kulturada oziq muhit yangilanmaydi, o'sish yuqoridagi fazalardan o'tadi. Uzluksiz (xemostat) kulturada muhit doimo yangilanib, hujayralar log-fazada ushlab turiladi. Bu sanoatda keng qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Mikrobiologik ekishda ko'payish",
+   "content": [
+    "Qattiq muhitda bitta hujayradan koloniya hosil bo'ladi (taxminan 10 million hujayra). Ekish 18-24 soat inkubatsiya qilinadi, sekin o'suvchilar (sil - 4-6 hafta) uzoqroq. Koloniya shakli, rangi, hajmi turni aniqlashga yordam beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Koloniya turlari",
+   "content": [
+    "Koloniyalar S-shakl (silliq, yaltiroq, bir tekis), R-shakl (g'adir-budir, tartibsiz), mukoid (shilimshiq) bo'ladi. Virulent shtammlar ko'pincha S-shakl, R-shakl sil, kuydirgi tayoqchasida ko'rinadi. Dissotsiatsiya (S-R o'tishi) virulentlik o'zgarishi bilan bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mikrob sonini aniqlash",
+   "content": [
+    "Tirik hujayralar koloniya hosil qiluvchi birliklar (KHB) soni bilan, umumiy hujayra soni kamerada sanash, turbidimetriya (optik zichlik), jonli sinov yoki PZR bilan aniqlanadi. Sanitariya va dori nazoratida KHB/ml ko'rsatkichi ishlatiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ko'payishga ta'sir qiluvchi omillar",
+   "content": [
+    "Harorat, pH, namlik, oziq muhit, kislorod, osmotik bosim va ingibitorlar ko'payish tezligiga ta'sir qiladi. Har bir tur uchun optimal sharoit bor. Bu sharoitlarni boshqarish dezinfeksiya, sterilizatsiya va oziq-ovqat saqlashga asos. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Optimal sharoit",
+   "content": [
+    "Ko'p patogenlar 37 °C, pH 7,2-7,6 da eng yaxshi ko'payadi. Shu sababli laboratoriya termostatlari 37 °C ga sozlanadi. Psixrofillar past (0-20 °C), termofillar yuqori (45-80 °C) haroratda o'sadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'payish va infeksiya",
+   "content": [
+    "Bakteriya organizmga tushgach, lag-faza davomida moslashadi, keyin ko'payib, inkubatsiya davrini belgilaydi. Tez ko'payuvchi bakteriyalar qisqa inkubatsiya beradi. Immun tizimi ko'payishni cheklaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'payishni to'xtatish",
+   "content": [
+    "Bakteriostatik moddalar (tetratsiklin, makrolid) ko'payishni to'xtatadi, bakteritsid (penitsillin, aminoglikozid) o'ldiradi. Bakteriya bo'linishi faol bo'lganda beta-laktamlar samarali, tinch holatdagi hujayralarga kam. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Boshqa ko'payish usullari",
+   "content": [
+    "Mikobakteriyalar, aktinomisetlar shoxlanib fragmentatsiya bilan, xlamidiyalar elementar va retikulyar tanachalar bilan hujayra ichida ko'payadi. Mikoplazmalar bo'linish va kurtaklanish orqali. Bu xususiyatlar davo va tashxisda ahamiyatli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ko'payish va genetik o'zgarish",
+   "content": [
+    "Har bir bo'linishda mutatsiya ehtimoli (taxminan 10 ning minus 7 – minus 9 darajasi) bor, ommaviy ko'payish chidamli shtammlar tez paydo bo'lishiga olib keladi. Gorizontal gen almashinuvi bu jarayonni tezlashtiradi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Ko'paygan kulturalar yuqumli, ular bilan ishlash qoidalariga rioya qilinadi. Kolonialarni sanash, o'tkir ekish, aerozolni oldini olish choralari. Eskirgan kulturalar avtoklavlanadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Ko'payish va tashxis muddatlari",
+   "content": [
+    "Ko'payish tezligi tashxis muddatini belgilaydi: ichak tayoqchasi 18-24 soatda, silning mikobakteriyasi 4-8 haftada koloniya beradi. Tezkor molekulyar usullar sekin o'suvchi patogenlarni tashxislashni qisqartiradi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Ko'payish va dezinfeksiya",
+   "content": [
+    "Bakteriya soni qancha ko'p bo'lsa, dezinfeksiya shuncha qiyin. Yuza dastlab tozalanadi, keyin dezinfeksiya qilinadi. Tez ko'payish sababli tozalash muntazam bo'lishi kerak, aks holda mikrob soni tez tiklanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Bakteriyalar ikkiga bo'linish yo'li bilan ko'payadi, o'sish egri chizig'i lag, log, statsionar va o'lish fazalarini o'z ichiga oladi. Avlod davri turga bog'liq. Ko'payish nazorati sterilizatsiya, dezinfeksiya va davolashning asosi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

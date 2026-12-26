@@ -1,0 +1,143 @@
+{
+ "number": 136,
+ "title": "136. Immunoxemilyuminessent tahlil usulining tamoyillari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunoxemilyuminissent tahlil (IXLT) antigen-antitelo bog'lanishini kimyoviy reaksiya natijasida hosil bo'ladigan yorug'lik nurlanishi orqali o'lchaydigan yuqori sezgir immunologik usul. U immunoferment tahlilining rivojlangan varianti bo'lib, virusli infeksiyalar serologiyasi va antigenlarni aniqlashda avtomatlashtirilgan tizimlarda keng qo'llanadi. [1, 2]",
+    "Ushbu mavzuda usulning umumiy tamoyili, xemilyuminessensiya mexanizmi, belgilar va substratlar, tahlil formatlari, magnit mikrozarrachalar, avtomatlashtirish, sezgirlik, virusologik qo'llanish, talqin, cheklovlar, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tamoyil",
+   "content": [
+    "Usul immunoferment tahlili kabi immunologik reaksiyaga asoslanadi: antigen va antitelo o'ziga xos bog'lanadi, bog'langan kompleks belgi bilan aniqlanadi. Farqi shundaki, o'lchanadigan signal rang emas, balki xemilyuminessensiya, ya'ni kimyoviy reaksiyada hosil bo'ladigan yorug'lik. [1, 3]",
+    "Yorug'lik luminometr yordamida nisbiy yorug'lik birliklarida (RLU) o'lchanadi. Signal namunadagi analit miqdoriga mutanosib yoki teskari mutanosib. Natija kalibrovka egri chizig'i bilan konsentratsiyaga yoki indeksga o'tkaziladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xemilyuminessensiya",
+   "content": [
+    "Xemilyuminessensiya kimyoviy reaksiya energiyasi yorug'lik sifatida chiqarilishi. Molekula oksidlanganda qo'zg'algan holatga o'tadi, asosiy holatga qaytishda foton chiqaradi. Bu hodisa tashqi yorug'lik manbaini talab qilmaydi, shu sababli fon signal past. [1, 3]",
+    "Fon signalning pastligi usul sezgirligini keskin oshiradi. Floresensiyadan farqli, qo'zg'atuvchi nur kerak emas, shuning uchun nur sochilishi va avtofloresensiya xalaqit bermaydi. Signal vaqt bo'yicha yaltirash yoki uzoq davom etuvchi (glow) bo'lishi mumkin. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Belgilar va substratlar",
+   "content": [
+    "Belgi sifatida bevosita xemilyuminessent molekulalar (akridinium efirlari) yoki ferment belgilar (gorchitsa peroksidazasi, ishqoriy fosfataza) ishlatiladi. Akridinium efiri ishqoriy peroksid ta'sirida yorug'lik chiqaradi, bu tez (soniyalar) signal. [1, 3]",
+    "Ferment belgilari substrat bilan (masalan, luminol hosilalari, adamantil-dioksetanlar) yorug'lik beradi. Kuchaytiruvchilar signal yorqinligi va davomiyligini oshiradi. Tanlov formatga va asbobga bog'liq. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Magnit mikrozarrachalar",
+   "content": [
+    "Zamonaviy tizimlarda qattiq faza sifatida paramagnit mikrozarrachalar ishlatiladi. Ularga antigen yoki antitelo biriktirilgan. Magnit maydon zarrachalarni ushlab, ortiqcha reagentlarni yuvishga imkon beradi. Reaksiya yuzasi katta, bog'lanish tez. [1, 3]",
+    "Mikrozarrachalar tez reaksiya kinetikasini, yaxshi aralashishni va avtomatik yuvishni ta'minlaydi. Bu plastinkali immunoferment tahliliga nisbatan tahlil vaqtini (30–40 daqiqa) qisqartiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tahlil formatlari: sendvich",
+   "content": [
+    "Sendvich format antigenni (masalan, p24, HBsAg) aniqlash uchun ishlatiladi. Qattiq faza ustidagi ushlovchi antitelo antigenni bog'laydi, so'ng belgilangan ikkinchi antitelo unga bog'lanadi. Signal antigen miqdoriga to'g'ri mutanosib. [1, 7]",
+    "Bu format yuqori o'ziga xoslikni beradi, chunki antigen ikki xil antitelo bilan tanilishi kerak. Kombinatsiyalangan testlar (OIV antigen/antitelo) bir vaqtda ikkala markerni aniqlaydi. Yuqori dozali «hook» effekti kam hollarda xato beradi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Tahlil formatlari: bilvosita va IgM",
+   "content": [
+    "Bilvosita format zardobdagi antitelolarni aniqlaydi: antigen qattiq fazada, namunadagi antitelo unga bog'lanadi, so'ng belgilangan anti-immunoglobulin antitelo bilan aniqlanadi. IgG va IgM alohida aniqlanadi. [1, 2]",
+    "IgM aniqlashda antitelo-ushlash (m-capture) formati ishlatiladi: qattiq fazadagi anti-IgM antitelo namunadagi IgM ni ushlaydi, so'ng belgilangan antigen bilan aniqlanadi. Bu IgG ning xalaqitini kamaytiradi va yaqinda infeksiyani aniqlaydi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Tahlil formatlari: raqobatli",
+   "content": [
+    "Raqobatli format kichik molekulalar yoki bitta epitopli analitlar uchun ishlatiladi (masalan, anti-HBc, anti-HBs ba'zi variantlari, gormonlar). Namunadagi analit belgilangan analog bilan antitelo uchun raqobatlashadi. Signal analit miqdoriga teskari mutanosib. [1, 9]",
+    "Neytrallovchi antitelolarni aniqlovchi raqobatli testlar (surrogate neytralizatsiya) retseptor bilan antitelo bog'lanishini to'sishni o'lchaydi. Ular tirik virus ishlatmaydi va xavfsiz. Natija kuchli korrelyatsiya bilan neytralizatsiya testlariga mos keladi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Avtomatlashtirish",
+   "content": [
+    "IXLT asosan to'liq avtomatlashtirilgan analizatorlarda bajariladi: namuna dozalash, reagent qo'shish, inkubatsiya, magnit yuvish, signal o'lchash, natija hisoblash. Bir soatda yuzlab namuna tahlil qilinadi. Tasodifiy kirish rejimi shoshilinch namunalarga imkon beradi. [1, 4]",
+    "Avtomatlashtirish inson xatosini va kontaminatsiyani kamaytiradi, takrorlanuvchanlikni oshiradi. Reagentlar tayyor kartridjlarda, shtrixkod bilan. Laboratoriya axborot tizimi bilan ulanadi. Texnik xizmat va kalibrovka muntazam o'tkaziladi. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Sezgirlik va diapazon",
+   "content": [
+    "Xemilyuminessensiya signali keng dinamik diapazonni (4–6 tartib) beradi. Usul immunoferment tahliliga nisbatan sezgirroq, namunani suyultirmasdan ko'proq konsentratsiyani o'lchaydi. Aniqlash chegarasi past (pikogramm/ml darajasi). [1, 3]",
+    "Yuqori sezgirlik OIV, gepatit B va C diagnostikasida «oyna davri»ni qisqartirdi: antigen va antitelolar erta aniqlanadi. Bu qon donorligi skriningi va erta tashxis uchun muhim. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Virusologiyada qo'llanishi",
+   "content": [
+    "IXLT ko'plab viruslarga serologik tashxis uchun ishlatiladi: OIV (antigen/antitelo), gepatit B (HBsAg, anti-HBc, anti-HBs, HBeAg), gepatit C, gepatit A, sitomegalovirus, qizilcha, EBV, gerpes, qizamiq, parotit, SARS-CoV-2 (antigen, antitelolar). [1, 12]",
+    "U immunitet holatini baholashda (emlashdan keyingi titr), TORCH skriningida va qon donorligi skriningida ishlatiladi. Natijalar miqdoriy (IU/ml, indeks) yoki sifat (musbat/manfiy) shaklda beriladi. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Natijani talqin qilish",
+   "content": [
+    "Natija kesish nuqtasi (cut-off) bilan solishtiriladi: signal/kesish nisbati (indeks) musbat, manfiy yoki chegara zonasi. Chegara natijalar takroriy yoki tasdiqlovchi testlar bilan baholanadi. Tasdiqlash uchun boshqa usul (immunoblot, PZR) ishlatiladi. [1, 4]",
+    "Noto'g'ri musbat natija o'zaro reaksiya, revmatoid omil, geterofil antitelolar va autoantitelolar tufayli bo'lishi mumkin. Noto'g'ri manfiy natija erta infeksiya yoki hook effekti. Klinik holat va boshqa natijalar hisobga olinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Boshqa usullar bilan taqqoslash",
+   "content": [
+    "Immunoferment tahlili kolorimetrik, arzon, oddiy, lekin sezgirligi va diapazoni pastroq. Floresent usullar (immunofluoressensiya) subyektiv. Radioimmun tahlil sezgir, lekin radioaktiv. IXLT sezgirlik, tezlik, avtomatlashtirish bo'yicha afzal. [1, 3]",
+    "Kamchiligi: asbob va reagentlar qimmat, reagentlar ko'pincha yopiq tizimli (bitta ishlab chiqaruvchi). Kichik laboratoriyalar uchun immunoferment tahlili qulay bo'lishi mumkin. Tanlov ish hajmi va xarajatga bog'liq. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "Cheklovlar: reagentlar va asbob narxi, platformalar orasidagi natijalarni to'g'ridan-to'g'ri solishtirish qiyin (turli kalibratorlar), xalaqitlar (biotin yuqori dozalari biotin-streptavidin tizimlarida), hook effekti va geterofil antitelolar. [1, 4]",
+    "Biotin qo'shimchalarini qabul qilgan bemorlarda natija buzilishi mumkin. Bunday holatlarda namuna olishdan oldin vaqt o'tishi yoki boshqa usul qo'llanadi. Laboratoriya bunday xalaqitlar haqida ma'lumotga ega bo'lishi kerak. [1, 14]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir seriyada kalibratorlar va ichki nazorat namunalari (past, o'rta, yuqori musbat va manfiy) ishlatiladi. Natijalar Levi-Jennings diagrammalarida kuzatiladi. Tashqi sifat baholash dasturlarida ishtirok etiladi. Reagentlar muddati va saqlash sharoitlari nazorat qilinadi. [4, 11]",
+    "Asbob kalibrovkasi va profilaktik xizmat jadval bo'yicha. Reagent partiyalari almashganda sifat nazorati o'tkaziladi. Noto'g'ri natijalar tahlil qilinadi va tuzatuvchi harakatlar qayd etiladi. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Namunalar (zardob, plazma) potentsial yuqumli: OIV, gepatit B va C va boshqa qon orqali yuqadigan viruslar. Barcha namunalar universal ehtiyot choralari bilan ishlanadi: qo'lqop, xalat, himoya vositasi, aerozol hosil bo'lishining oldini olish. [15, 16]",
+    "Chiqindi (naychalar, uchlar, reagentlar) dezinfeksiya qilinadi yoki avtoklavlanadi. Asbob sirtlari muntazam dezinfeksiya qilinadi. Xodimlar gepatit B ga qarshi emlanadi. Jarohat holatida profilaktika choralari. [15, 17]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunoxemilyuminissent tahlil antigen-antitelo kompleksini xemilyuminessensiya orqali o'lchaydigan, magnit mikrozarrachalar va avtomatlashtirishga asoslangan yuqori sezgir usul. U sendvich, bilvosita, IgM va raqobatli formatlarda virusli infeksiyalarni serologik aniqlash, immunitetni baholash va skriningda keng qo'llanadi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

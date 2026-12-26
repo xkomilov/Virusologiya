@@ -1,0 +1,552 @@
+{
+ "121": [
+  {
+   "q": "Nukleotid qaysi qismlardan iborat?",
+   "c": "azotli asos, pentoza, fosfat",
+   "w": [
+    "azotli asos, aminokislota, fosfat",
+    "nukleozid, pentoza, oqsil qoldig'i",
+    "pentoza, fosfat, vodorod bog'i"
+   ],
+   "x": "«har bir nukleotid azotli asos, pentoza shakar va fosfat guruhidan iborat»"
+  },
+  {
+   "q": "Azotli asos shakarning qaysi uglerodiga birikadi?",
+   "c": "1' uglerodiga",
+   "w": [
+    "2' uglerodiga",
+    "3' uglerodiga",
+    "5' uglerodiga"
+   ],
+   "x": "«Azotli asos shakarning 1' uglerodiga (N-glikozid bog'), fosfat 5' uglerodiga (efir bog') birikadi.»"
+  },
+  {
+   "q": "Qaysi asoslar purinlar guruhiga kiradi?",
+   "c": "adenin va guanin",
+   "w": [
+    "sitozin va timin",
+    "timin va uratsil",
+    "adenin va uratsil"
+   ],
+   "x": "«purinlar (adenin A, guanin G; ikki halqali)»"
+  },
+  {
+   "q": "Asos va shakardan iborat birikma nima deyiladi?",
+   "c": "nukleozid",
+   "w": [
+    "nukleotid",
+    "pentoza",
+    "fosfodiefir"
+   ],
+   "x": "«Asos va shakardan iborat birikma nukleozid deyiladi.»"
+  },
+  {
+   "q": "Qaysi guruh RNK ni gidrolizga moyil qiladi?",
+   "c": "2'-OH guruh",
+   "w": [
+    "3' fosfat guruhi",
+    "5' fosfat guruhi",
+    "metil guruhi"
+   ],
+   "x": "«2'-OH guruh RNK ni kimyoviy jihatdan reaktiv va gidrolizga moyil qiladi»"
+  },
+  {
+   "q": "Fosfodiefir bog'ida bir nukleotidning 3' gidroksil guruhi nima bilan bog'lanadi?",
+   "c": "keyingi nukleotidning 5' fosfat guruhi",
+   "w": [
+    "keyingi nukleotidning 1' uglerodi",
+    "keyingi nukleotidning azotli asosi",
+    "keyingi nukleotidning 2' gidroksil guruhi"
+   ],
+   "x": "«bir nukleotid 3' gidroksil guruhi keyingi nukleotidning 5' fosfat guruhi bilan bog'lanadi»"
+  },
+  {
+   "q": "RNK da uratsil qaysi asos bilan juftlashadi?",
+   "c": "adenin asosi",
+   "w": [
+    "guanin asosi",
+    "sitozin asosi",
+    "timin asosi"
+   ],
+   "x": "«Uratsil adenin bilan juftlashadi.»"
+  },
+  {
+   "q": "DNK spiralining bir buramida necha juft asos bor?",
+   "c": "10 juft asos",
+   "w": [
+    "2 juft asos",
+    "5 juft asos",
+    "20 juft asos"
+   ],
+   "x": "«Spiral bir burami 10 juft asos, diametri 2 nm.»"
+  },
+  {
+   "q": "Adenin timin bilan nechta vodorod bog'i hosil qiladi?",
+   "c": "ikki bog'",
+   "w": [
+    "uch bog'",
+    "bitta bog'",
+    "besh bog'"
+   ],
+   "x": "«adenin timin bilan (A=T, ikki bog'), guanin sitozin bilan (G≡C, uch bog')»"
+  },
+  {
+   "q": "Parvovirus genomi qanday tuzilishga ega?",
+   "c": "bir zanjirli DNK",
+   "w": [
+    "ikki zanjirli DNK",
+    "musbat qutbli RNK",
+    "ikki zanjirli RNK"
+   ],
+   "x": "«bir zanjirli DNK (parvovirus), ikki zanjirli DNK (adeno, gerpes, pokks, papilloma)»"
+  },
+  {
+   "q": "DNK uchun A260/A280 nisbati qancha bo'lsa, tozalikni ko'rsatadi?",
+   "c": "taxminan 1,8",
+   "w": [
+    "taxminan 2,0",
+    "taxminan 1,0",
+    "taxminan 50"
+   ],
+   "x": "«A260/A280 nisbati tozalikni ko'rsatadi (DNK uchun taxminan 1,8, RNK uchun 2,0)»"
+  }
+ ],
+ "122": [
+  {
+   "q": "Kultural usulning eng katta kamchiligi nima?",
+   "c": "vaqt",
+   "w": [
+    "narx",
+    "xavfsizlik",
+    "sezgirlik"
+   ],
+   "x": "«Eng katta kamchilik vaqt: virus ko'payishi va sitopatik ta'sir paydo bo'lishi uchun kunlar va haftalar kerak»"
+  },
+  {
+   "q": "Sitomegalovirusni kulturada ajratish uchun qancha vaqt kerak?",
+   "c": "2–4 hafta",
+   "w": [
+    "1–5 kun",
+    "3–10 kun",
+    "2–4 kun"
+   ],
+   "x": "«gerpes 1–5 kun, sitomegalovirus 2–4 hafta, adenovirus va enteroviruslar 3–10 kun»"
+  },
+  {
+   "q": "Qaysi virus hujayra kulturasida o'smaydi?",
+   "c": "norovirus",
+   "w": [
+    "adenovirus",
+    "gerpes",
+    "sitomegalovirus"
+   ],
+   "x": "«Kulturada o'smaydigan viruslar bor: norovirus, gepatit B va C, papilloma, ko'p korona va boshqalar.»"
+  },
+  {
+   "q": "Hujayra liniyalarining o'zaro kontaminatsiyasi qanday choralar bilan nazorat qilinadi?",
+   "c": "liniyalar autentifikatsiyasi va mikoplazma testlari",
+   "w": [
+    "gemadsorbsiya va immunofluoressensiya testlari",
+    "sitopatik ta'sir va neytralizatsiya testlari",
+    "santrifugalash va interferensiya testlari"
+   ],
+   "x": "«Liniyalar autentifikatsiyasi va mikoplazma testlari o'tkaziladi.»"
+  },
+  {
+   "q": "Yuqori xavfli viruslar uchun qaysi xavfsizlik darajasi kerak?",
+   "c": "3–4 daraja",
+   "w": [
+    "1–2 daraja",
+    "2–3 daraja",
+    "4–5 daraja"
+   ],
+   "x": "«yuqori xavfsizlik darajasi (3–4) kerak»"
+  },
+  {
+   "q": "Hujayra kulturasida qaysi ifloslantiruvchi sezilmasligi mumkin?",
+   "c": "mikoplazma",
+   "w": [
+    "bakteriya",
+    "zamburug'",
+    "boshqa virus"
+   ],
+   "x": "«Mikoplazma sezilmasligi mumkin.»"
+  },
+  {
+   "q": "Shell-vial usuli nima bilan tezlashtiriladi?",
+   "c": "santrifugalash",
+   "w": [
+    "muzlatish",
+    "inkubatsiya",
+    "gemadsorbsiya"
+   ],
+   "x": "«shell-vial usuli (santrifugalash bilan tezlashtirilgan, erta antigen aniqlash)»"
+  },
+  {
+   "q": "Hayvonlarda virus ajratish qanday muammolarni tug'diradi?",
+   "c": "etik muammolarni",
+   "w": [
+    "xavfsizlik muammolarini",
+    "standartlashtirish muammolarini",
+    "kontaminatsiya muammolarini"
+   ],
+   "x": "«Hayvonlarda virus ajratish etik muammolarni tug'diradi»"
+  },
+  {
+   "q": "Qaysi vosita biologik xavfsizlik uskunasiga kiradi?",
+   "c": "avtoklav",
+   "w": [
+    "CO2 inkubatorlari",
+    "mikroskoplar",
+    "steril muhit"
+   ],
+   "x": "«Xavfsizlik uskunasi (biologik xavfsizlik shkafi, avtoklav, maxsus bino)»"
+  },
+  {
+   "q": "Kultural usul natijasi qaysi usullar bilan tasdiqlanadi?",
+   "c": "PZR yoki immunofluoressensiya",
+   "w": [
+    "serologiya yoki sekvenslash",
+    "gemadsorbsiya yoki interferensiya",
+    "antigen testlari yoki serologiya"
+   ],
+   "x": "«Natija PZR yoki immunofluoressensiya bilan tasdiqlanadi.»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Odam bokavirusi qaysi kenja oilaga mansub?",
+   "c": "Parvovirinae",
+   "w": [
+    "Parvoviridae",
+    "Bocaparvovirus",
+    "HBoV1"
+   ],
+   "x": "«Parvoviridae oilasi, Parvovirinae kenja oilasi, Bocaparvovirus avlodiga mansub»"
+  },
+  {
+   "q": "Kattalarda bokavirusga seroprevalentlik qancha?",
+   "c": "90 foizdan yuqori",
+   "w": [
+    "20 foizdan yuqori",
+    "5 foizdan yuqori",
+    "2 foizdan yuqori"
+   ],
+   "x": "«kattalarda seroprevalentlik 90 foizdan yuqori»"
+  },
+  {
+   "q": "Bokavirus genomi qanday tuzilishga ega?",
+   "c": "bir zanjirli chiziqli DNK",
+   "w": [
+    "bir zanjirli aylana DNK",
+    "bir zanjirli ikosaedral DNK",
+    "bir zanjirli chiziqli RNK"
+   ],
+   "x": "«bir zanjirli chiziqli DNK (taxminan 5,3 ming nukleotid) saqlaydi»"
+  },
+  {
+   "q": "Bokavirus diametri qancha?",
+   "c": "taxminan 22–26 nm",
+   "w": [
+    "taxminan 2–6 nm",
+    "taxminan 52–60 nm",
+    "taxminan 2–20 nm"
+   ],
+   "x": "«diametri taxminan 22–26 nm»"
+  },
+  {
+   "q": "Bokavirus kapsidi qaysi oqsillardan hosil bo'ladi?",
+   "c": "VP1 va VP2",
+   "w": [
+    "NS1 va NP1",
+    "NS1 va VP1",
+    "NP1 va VP2"
+   ],
+   "x": "«Kapsid VP1 va VP2 oqsillaridan hosil bo'ladi.»"
+  },
+  {
+   "q": "Qaysi tur nafas yo'llari infeksiyasi bilan bog'liq?",
+   "c": "HBoV1",
+   "w": [
+    "HBoV2",
+    "HBoV3",
+    "HBoV4"
+   ],
+   "x": "«HBoV1 (nafas yo'llari infeksiyasi bilan bog'liq)»"
+  },
+  {
+   "q": "Bokavirus infeksiyasi eng ko'p qaysi yosh oralig'ida uchraydi?",
+   "c": "6 oy–2 yosh",
+   "w": [
+    "2–5 yosh",
+    "5–10 yosh",
+    "10–15 yosh"
+   ],
+   "x": "«Infeksiya eng ko'p 6 oy–2 yosh oralig'ida, ona antitelolari kamayganda.»"
+  },
+  {
+   "q": "Fekal-oral yo'l qaysi turlar uchun muhim bo'lishi mumkin?",
+   "c": "HBoV2–4",
+   "w": [
+    "HBoV1",
+    "HBoV1–2",
+    "HBoV1–3"
+   ],
+   "x": "«Fekal-oral yo'l HBoV2–4 uchun muhim bo'lishi mumkin.»"
+  },
+  {
+   "q": "Bokavirusning asosiy tashxis usuli qaysi?",
+   "c": "real vaqtli PZR",
+   "w": [
+    "serologiya",
+    "virus ajratish",
+    "elektron mikroskopiya"
+   ],
+   "x": "«Asosiy tashxis usuli real vaqtli PZR (NP1 yoki VP1 geni nishon).»"
+  },
+  {
+   "q": "Bokavirus infeksiyasida davolash qanday xarakterga ega?",
+   "c": "qo'llab-quvvatlovchi davo",
+   "w": [
+    "maxsus antiviral davo",
+    "antibiotik bilan davo",
+    "emlash orqali davo"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, bronxodilatatorlar astma yoki xirillash bo'lsa»"
+  },
+  {
+   "q": "HBoV1 DNK si qaysi namunada aniqlansa, kasallik bilan bog'liq hisoblanadi?",
+   "c": "qon zardobida",
+   "w": [
+    "najasda",
+    "balg'amda",
+    "burun-halqum surtmasida"
+   ],
+   "x": "«HBoV1 DNK qon zardobida aniqlansa, kasallik bilan bog'liq deb hisoblanadi.»"
+  }
+ ],
+ "124": [
+  {
+   "q": "Mavsumiy epidemiyalarda virusli zotiljamning asosiy sababi qaysi virus?",
+   "c": "gripp A va B viruslari",
+   "w": [
+    "adenovirus va rinovirus",
+    "RSV va metapnevmovirus",
+    "parainfluenza viruslari"
+   ],
+   "x": "«Gripp A va B viruslari mavsumiy epidemiyalarda va pandemiyalarda virusli zotiljamning asosiy sababi.»"
+  },
+  {
+   "q": "Chaqaloqlarda bronxiolit va zotiljamning asosiy sababi qaysi virus?",
+   "c": "RSV",
+   "w": [
+    "adenovirus",
+    "xantavirus",
+    "sitomegalovirus"
+   ],
+   "x": "«RSV chaqaloqlar va yosh bolalarda bronxiolit va zotiljamning asosiy sababi»"
+  },
+  {
+   "q": "Adenovirus qaysi guruhda epidemik chiqishlar chaqiradi?",
+   "c": "harbiy yangi chaqirilganlarda",
+   "w": [
+    "chaqaloqlar va keksalarda",
+    "keksalar va homiladorlarda",
+    "surunkali kasalligi borlarda"
+   ],
+   "x": "«bolalarda og'ir pnevmoniya va harbiy yangi chaqirilganlarda epidemik chiqishlar chaqiradi»"
+  },
+  {
+   "q": "Sitomegalovirus qaysi odamlarda og'ir pnevmoniya chaqiradi?",
+   "c": "immuniteti susaygan odamlarda",
+   "w": [
+    "bolalar va homiladorlarda",
+    "sog'lom odamlarda va keksalarda",
+    "bolalarda va keksalarda"
+   ],
+   "x": "«Sitomegalovirus immuniteti susaygan odamlarda (transplantatsiya, OIV) og'ir pnevmoniya chaqiradi.»"
+  },
+  {
+   "q": "Qizamiq bilan kasallangan bolalarda o'limni qaysi vitamin kamaytiradi?",
+   "c": "A vitamini",
+   "w": [
+    "C vitamini",
+    "D vitamini",
+    "B vitamini"
+   ],
+   "x": "«A vitamini qizamiq bilan kasallangan bolalarda o'limni kamaytiradi.»"
+  },
+  {
+   "q": "Xantavirus o'pka sindromi qanday yuqadi?",
+   "c": "kemiruvchilar bilan aloqa orqali",
+   "w": [
+    "kontakt va aerozol orqali",
+    "qush bilan aloqa orqali",
+    "hayvon chaqishi orqali"
+   ],
+   "x": "«Kemiruvchilar bilan aloqa orqali.»"
+  },
+  {
+   "q": "Virusli zotiljamda eng sezgir tashxis usuli qaysi?",
+   "c": "multipleks RT-PZR",
+   "w": [
+    "antigen testlari",
+    "serologiya tahlili",
+    "qon tahlili"
+   ],
+   "x": "«Eng sezgir usul multipleks real vaqtli RT-PZR, ko'p virusni bir vaqtda aniqlaydi.»"
+  },
+  {
+   "q": "Gripp uchun qaysi antiviral dori ishlatiladi?",
+   "c": "oseltamivir",
+   "w": [
+    "gansiklovir",
+    "remdesivir",
+    "nirmatrelvir"
+   ],
+   "x": "«gripp (oseltamivir, baloksavir), COVID-19 (nirmatrelvir, remdesivir), sitomegalovirus (gansiklovir)»"
+  },
+  {
+   "q": "Qaysi ko'rsatkich bakterial qo'shilishni baholashga yordam beradi?",
+   "c": "prokalsitonin",
+   "w": [
+    "virus DNK si",
+    "rentgen",
+    "kompyuter tomografiya"
+   ],
+   "x": "«leykotsit, S-reaktiv oqsil, prokalsitonin bakterial qo'shilishni baholashga yordam beradi»"
+  },
+  {
+   "q": "Virusli pnevmoniyada bakterial zotiljamdan farqli nima kam bo'ladi?",
+   "c": "balg'am",
+   "w": [
+    "isitma",
+    "nafas qisilishi",
+    "gipoksemiya"
+   ],
+   "x": "«Bakterial zotiljamdan farqli, balg'am kam, leykotsitoz kam.»"
+  },
+  {
+   "q": "Qaysi protseduralar aerozol hosil qilib, xavfli hisoblanadi?",
+   "c": "intubatsiya, bronxoskopiya",
+   "w": [
+    "burun-halqum surtmasi",
+    "qon tahlili",
+    "kislorod terapiyasi"
+   ],
+   "x": "«Aerozol hosil qiluvchi protseduralar (intubatsiya, bronxoskopiya) xavfli.»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Metapnevmovirus qaysi virus bilan qarindosh?",
+   "c": "RSV",
+   "w": [
+    "rinovirus",
+    "adenovirus",
+    "parainfluenza"
+   ],
+   "x": "«Virus RSV bilan qarindosh, lekin alohida avlodga kiradi.»"
+  },
+  {
+   "q": "Metapnevmovirus genomi taxminan necha nukleotiddan iborat?",
+   "c": "taxminan 13 ming",
+   "w": [
+    "taxminan 2 ming",
+    "taxminan 26 ming",
+    "taxminan 5 ming"
+   ],
+   "x": "«genomi taxminan 13 ming nukleotid»"
+  },
+  {
+   "q": "F oqsili qanday vazifani bajaradi?",
+   "c": "hujayra membranasi bilan birlashish",
+   "w": [
+    "hujayraga bog'lanish",
+    "interferon javobini bostirish",
+    "kipriklarni yo'qotish"
+   ],
+   "x": "«F oqsili hujayra membranasi bilan birlashishni, G va SH esa bog'lanishni ta'minlaydi.»"
+  },
+  {
+   "q": "Metapnevmovirus inkubatsiya davri qancha?",
+   "c": "3–6 kun",
+   "w": [
+    "1–2 kun",
+    "8–9 kun",
+    "20–30 kun"
+   ],
+   "x": "«Inkubatsiya davri 3–6 kun.»"
+  },
+  {
+   "q": "Qaysi yoshdan katta kattalar xavf guruhiga kiradi?",
+   "c": "65 yoshdan",
+   "w": [
+    "5 yoshdan",
+    "50 yoshdan",
+    "45 yoshdan"
+   ],
+   "x": "«65 yoshdan kattalar, surunkali o'pka va yurak kasalligi bor odamlar»"
+  },
+  {
+   "q": "Eng yaxshi namuna qaysi?",
+   "c": "burun-halqum surtmasi",
+   "w": [
+    "qon zardobi",
+    "trakeal aspirat",
+    "bronxoalveolyar yuvindi"
+   ],
+   "x": "«Eng yaxshi namuna burun-halqum surtmasi yoki aspirati, kasallikning dastlabki kunlarida olinadi.»"
+  },
+  {
+   "q": "RT-PZR qaysi genlarga yo'naltiriladi?",
+   "c": "N, F yoki L genlariga",
+   "w": [
+    "G, SH yoki M2 genlariga",
+    "P, M yoki SH genlariga",
+    "M2, P yoki G genlariga"
+   ],
+   "x": "«U N, F yoki L genlariga yo'naltiriladi va guruh A va B ni aniqlaydi.»"
+  },
+  {
+   "q": "Virusning sitopatik ta'siri necha kunda paydo bo'ladi?",
+   "c": "7–14 kun",
+   "w": [
+    "2–3 kun",
+    "4–5 kun",
+    "1–3 kun"
+   ],
+   "x": "«sitopatik ta'sir sekin (7–14 kun)»"
+  },
+  {
+   "q": "Antibiotiklar qachon beriladi?",
+   "c": "bakterial asorat bo'lganda",
+   "w": [
+    "gipoksemiya bo'lganda",
+    "astma xuruji bo'lganda",
+    "bronxiolit bo'lganda"
+   ],
+   "x": "«Antibiotiklar faqat bakterial asorat bo'lganda.»"
+  },
+  {
+   "q": "Vaksina nishoni qaysi oqsil?",
+   "c": "F oqsili",
+   "w": [
+    "G oqsili",
+    "SH oqsili",
+    "L oqsili"
+   ],
+   "x": "«Vaksina nishoni F oqsili.»"
+  },
+  {
+   "q": "Metapnevmovirus infeksiyasi qaysi bakterial infeksiyalardan farqlanadi?",
+   "c": "mikoplazma va pnevmokokk",
+   "w": [
+    "gripp va parainfluenza",
+    "rinovirus va adenovirus",
+    "bokavirus va koronaviruslar"
+   ],
+   "x": "«bakterial infeksiyalar (mikoplazma, pnevmokokk) dan farqlanadi»"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "number": 108,
+ "title": "108. Qobiqli viruslarning morfogenezi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Qobiqli viruslarning morfogenezi nuklein kislota va oqsillardan virion hosil bo'lishi, uning lipid membranani o'rab olishi va hujayradan chiqishini ifodalaydi. Bu jarayon hujayra membranalarida va hujayra tashish tizimlarida sodir bo'ladi va virus oqsillarining aniq joylashuvini talab qiladi. [1, 2]",
+    "Ushbu mavzuda qobiq manbalari, glikoproteinlarning joylashuvi, nukleokapsid yig'ilishi, matriks oqsili vazifasi, kurtaklanish, ESCRT, yetilish, har xil viruslar misollari, lipid sallari, hujayra ichida yig'ilish va dori nishonlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qobiq manbalari",
+   "content": [
+    "Qobiqli viruslar lipid qobig'ini hujayradan oladi: plazmatik membrana (gripp, OIV, qizamiq), endoplazmatik to'r va Golji (koronavirus, flavivirus), yadro membranasi (gerpesviruslar). Qobiq tarkibidagi lipidlar hujayranikidek, oqsillar esa viruslarniki. [1, 2]",
+    "Qobiq manbai virusning tashqi xossalarini belgilaydi: ichki membranalardan olingan virion hujayra ichida shakllanadi va ekzotsitoz bilan chiqadi, plazmatik membranadan olingan virion tashqariga to'g'ridan-to'g'ri kurtaklanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Glikoproteinlarning joylashuvi",
+   "content": [
+    "Glikoproteinlar endoplazmatik to'rda sintezlanadi, glikozillanadi, Golji apparati orqali qayta ishlanib, qobiq tutadigan membranaga o'tadi. Ular membranaga transmembrana qismi bilan mahkamlanadi, tashqi qismi virion yuzasida qoladi. [1, 2]",
+    "Glikoproteinlar membranada klasterlar hosil qiladi va bo'lajak kurtaklanish joyiga to'planadi. Bu virion tikanlarini hosil qiladi. Ularning qismi hujayra yuzasida, ya'ni gemadsorbsiya reaksiyasida, ko'rinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nukleokapsidning yig'ilishi",
+   "content": [
+    "Nukleokapsid nuklein kislota va nukleoprotein o'rtasidagi bog'lanishdan hosil bo'ladi. Gripp, qizamiq va quturish viruslarida u spiral. Koronavirus nukleokapsidi RNK ni o'raydi. U yadroda yoki sitoplazmada yig'iladi va membrana tomon yo'naltiriladi. [1, 3]",
+    "Gerpesviruslarda kapsid yadroda yig'iladi va yadro membranasidan kurtaklanib sitoplazmaga chiqadi. Retroviruslarda gag oqsili membranada nukleokapsidni yig'adi. Nukleokapsid yig'ilishi qobiq hosil bo'lishiga qadar yoki u bilan birga bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Matriks oqsili",
+   "content": [
+    "Matriks oqsili qobiqning ichki yuzasida joylashib, nukleokapsid va glikoproteinlar o'rtasida ko'prik hosil qiladi. U membranaga lipid bilan bog'lanadi va kurtaklanishni boshqaradi. Gripp M1, Ebola VP40, qizamiq M oqsili misollar. [1, 2]",
+    "Matriks oqsili ko'pincha o'zi virus o'xshash zarrachalarni hosil qilishga qodir, ya'ni boshqa oqsilsiz ham membrana egilib kurtaklanadi. Bu uning virus yig'ilishidagi markaziy rolini ko'rsatadi. Matriksga qarshi dorilar tadqiqot bosqichida. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Yig'ilish joyi",
+   "content": [
+    "Yig'ilish joyi hujayra membranasining maxsus qismlarida, ya'ni lipid sallarida, bo'ladi. Bu xolesterin va sfingolipidga boy mikrodomenlar bo'lib, virus oqsillarini to'playdi. Gripp va OIV yig'ilishi shunday joylarda. [2, 4]",
+    "Epiteliy hujayralarida yig'ilish qutblangan: gripp apikal tomonda, ba'zi viruslar bazolateral. Bu virusning to'qimada tarqalishini belgilaydi. Qutblangan yig'ilish virus oqsillaridagi signal ketma-ketliklariga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kurtaklanish",
+   "content": [
+    "Kurtaklanish membrananing virus oqsillari atrofida bukilishi, kurtak shakllanishi va uzilishi. Nukleokapsid membranaga yaqinlashadi, glikoproteinlar bilan o'zaro ta'sirlashadi va qobiq bilan o'raladi. Oxirida membrana yopilib, virion hujayradan ajraladi. [1, 2]",
+    "Jarayon virion hosil bo'lgan joyda hujayra membranasi bir qismini o'zi bilan olib chiqadi. Hujayra odatda darhol o'lmaydi, shu sababli kurtaklanuvchi viruslar hujayradan uzoq vaqt virus chiqarishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "ESCRT tizimi",
+   "content": [
+    "Ko'p qobiqli viruslar membrana uzilishi uchun hujayra ESCRT mexanizmidan foydalanadi. Virus oqsillaridagi «kech domenlar» (PTAP, YPXL) ESCRT oqsillarini jalb qiladi. ESCRT kurtak bo'yinchasini yig'ib, uzilishni ta'minlaydi. [2, 4]",
+    "OIV, Ebola va ko'p boshqalar shu usuldan foydalanadi. ESCRT ni to'sish virus chiqishini kamaytiradi. Bu hujayra mexanizmi virus ko'payishi uchun hal qiluvchi, lekin nishon sifatida ishlatish qiyin, chunki u hujayra uchun ham zarur. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Neyraminidaza va ajralish",
+   "content": [
+    "Gripp virusi kurtaklangandan keyin hujayra yuzasiga sialik kislota bilan bog'lanib qoladi. Neyraminidaza bu bog'lanishlarni uzib, virionni hujayradan ajratadi. Shu sababli neyraminidaza ingibitorlari virus chiqishini to'sadi. [1, 6]",
+    "Boshqa viruslar boshqa ajralish mexanizmlariga ega: OIV da tetherin oqsili virionni ushlaydi, Vpu bu ta'sirni yo'qotadi. Virion ajralishi virus tarqalishi uchun muhim bosqich. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Yetilish",
+   "content": [
+    "Yangi virion ko'pincha yetilmagan bo'ladi va yuqumliligi uchun proteoliz talab qiladi. OIV da proteaza gag poliproteinini kesib, kapsid hosil bo'lishini ta'minlaydi, gripp va flavivirus glikoproteinlari furin bilan faollashadi. [1, 8]",
+    "Yetilish virionning ichki tuzilishini o'zgartiradi: kapsid, ya'ni OIV da konus shaklida, hosil bo'ladi. Yetilmagan zarrachalar yuqumli emas. Proteaza ingibitorlari yetilishni to'sadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Gerpesvirus morfogenezi",
+   "content": [
+    "Gerpesvirus kapsidi yadroda yig'iladi, DNK qadoqlanadi. Nukleokapsid yadro membranasidan kurtaklanib, perinuklear bo'shliqda qobiq oladi, so'ng uni yo'qotib, sitoplazmada tegument oqsillarini oladi. Oxirida Golji membranasidan qayta qobiq oladi. [1, 2]",
+    "Bu murakkab, ko'p bosqichli jarayon gerpesviruslarning kattaligi va murakkabligini aks ettiradi. Virion pufakcha ichida hujayra yuzasiga tashiladi va ekzotsitoz bilan chiqadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Koronavirus morfogenezi",
+   "content": [
+    "Koronaviruslar endoplazmatik to'r va Golji oralig'ida, ERGIC, yig'iladi. Membrana oqsili M asosiy tashkilotchi, nukleokapsid N va spayk S unga qo'shiladi. Virion pufakcha ichida hosil bo'ladi va ekzotsitoz bilan chiqariladi. [2, 9]",
+    "E oqsili yig'ilish va chiqishda ishtirok etadi. Spayk oqsili virion yuzasida furin joyida qirqiladi. Bu usul viruslarning ichki membranalarda yig'ilishiga misol. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Gripp virusi morfogenezi",
+   "content": [
+    "Gripp virusi apikal membranada yig'iladi. Gemagglyutinin va neyraminidaza lipid sallariga o'tadi, M1 matriks oqsili bilan birga sakkiz segmentli ribonukleoprotein to'planadi. Segmentlar maxsus signal bilan tanlanib, har virionga bittadan yig'iladi. [1, 6]",
+    "Kurtaklanish M2 oqsili ishtirokida membrana uzilishi bilan tugaydi. Chiqarilgan virion neyraminidaza bilan ajralib, yangi hujayralarni zararlaydi. Morfogenez segmentlar almashinuvi, ya'ni reassortatsiya, uchun asosdir. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator o'rganish",
+   "content": [
+    "Morfogenez elektron mikroskopiya, ayniqsa transmission va tomografiya, bilan o'rganiladi. Floresent belgilangan oqsillar yig'ilish va kurtaklanishni tirik hujayrada ko'rsatadi. Biokimyoviy usullar virion tarkibini ochadi. [2, 4]",
+    "Mutantlar, ya'ni matriks yoki glikoprotein o'zgargan, yig'ilish bosqichlarini aniqlashga yordam beradi. Virus o'xshash zarrachalar morfogenez minimal talablarini ko'rsatadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Morfogenezni bilish dori yaratishda nishonlarni topishga yordam beradi: proteaza ingibitorlari (yetilish), neyraminidaza ingibitorlari (ajralish), kapsid ingibitorlari. Yangi dorilar yig'ilishni to'sishi mumkin. [6, 8]",
+    "Virus o'xshash zarrachali vaksinalar qobiqli viruslar oqsillaridan yig'iladi. Qobiqli viruslarning lipid qobig'i tufayli ular dezinfektantlarga sezgir, shu sababli profilaktika choralari samarali. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Qobiqli viruslar morfogenezi glikoproteinlar va nukleokapsidning hujayra membranasi yaqinida to'planishi, matriks oqsili vositasida o'zaro bog'lanishi, kurtaklanish va ESCRT yordamida uzilishi hamda yetilishidan iborat. Jarayon virusga xos joyda, ya'ni plazmatik membrana yoki ichki membranalarda, sodir bo'lib, dori va vaksina nishonlarini beradi. [1, 2, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

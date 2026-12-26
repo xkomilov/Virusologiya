@@ -1,0 +1,562 @@
+{
+ "051": [
+  {
+   "q": "Poksviruslarning o'lchami qancha?",
+   "c": "200–300 nm",
+   "w": [
+    "150–200 nm",
+    "taxminan 100 nm",
+    "162 nm"
+   ],
+   "x": "«Poksviruslar eng yirik va murakkab odam viruslari bo'lib, g'ishtsimon shaklda, o'lchami 200–300 nm.»"
+  },
+  {
+   "q": "Lipid qobig'i qaysi jarayon bilan hosil bo'ladi?",
+   "c": "kurtaklanib chiqish",
+   "w": [
+    "hujayra lizisi",
+    "tegument oqsili",
+    "kapsid yig'ilishi"
+   ],
+   "x": "«Lipid qobig'i hujayra membranasidan kurtaklanib chiqish natijasida hosil bo'ladi va virus glikoproteinlarini saqlaydi.»"
+  },
+  {
+   "q": "Matriks oqsili nukleokapsidni qayerga yo'naltiradi?",
+   "c": "membranaga",
+   "w": [
+    "yadroga",
+    "sitoplazmaga",
+    "lipid qobiqqa"
+   ],
+   "x": "«U nukleokapsidni membranaga yo'naltiradi, glikoproteinlar bilan bog'lanadi va zarrachaning kurtaklanishini boshqaradi.»"
+  },
+  {
+   "q": "Poksviruslar ko'payishi hujayraning qayerida kechadi?",
+   "c": "butunlay sitoplazmada",
+   "w": [
+    "butunlay yadroda",
+    "yadroda va sitoplazmada",
+    "kapsid ichida"
+   ],
+   "x": "«Virion o'z DNK-bog'liq RNK polimerazasini va boshqa fermentlarini olib yuradi, shuning uchun ko'payishi butunlay sitoplazmada kechadi.»"
+  },
+  {
+   "q": "Poksviruslar hujayra ichida qaysi tanachalarni hosil qiladi?",
+   "c": "Guarnieri tanachalarini",
+   "w": [
+    "lateral tanachalarni",
+    "gantelsimon tanachalarni",
+    "tegument tanachalarini"
+   ],
+   "x": "«Ular hujayra ichida xarakterli kiritmalar, ya'ni Guarnieri tanachalarini hosil qiladi.»"
+  },
+  {
+   "q": "Gerpesvirus kapsidi nechta kapsomerdan tashkil topgan?",
+   "c": "162 kapsomerdan",
+   "w": [
+    "200 kapsomerdan",
+    "100 kapsomerdan",
+    "150 kapsomerdan"
+   ],
+   "x": "«Kapsid 162 kapsomerdan tashkil topgan, diametri taxminan 100 nm, butun virion 150–200 nm.»"
+  },
+  {
+   "q": "Gerpesvirus virioni qaysi qismlardan iborat?",
+   "c": "kapsid, DNK, tegument va qobiq",
+   "w": [
+    "kapsid, DNK, matriks va o'zak",
+    "kapsid, DNK, dum va bo'yin",
+    "kapsid, tegument, o'zak va dum"
+   ],
+   "x": "«Gerpesvirus virioni to'rt qismdan iborat: ikosaedral kapsidi ichida chiziqli ikki zanjirli DNK, uni o'rab turuvchi tegument oqsillar qatlami va lipid qobiq.»"
+  },
+  {
+   "q": "T-juft bakteriofaglarda DNK qayerda joylashgan?",
+   "c": "ikosaedral boshcha",
+   "w": [
+    "spiral dum",
+    "dum tolalari",
+    "bakteriya devori"
+   ],
+   "x": "«Boshchada DNK joylashgan, dum bakteriya devoriga yopishib, DNKni kiritish uchun qisqaradi.»"
+  },
+  {
+   "q": "Poksviruslar qaysi fermentni olib yuradi?",
+   "c": "DNK-bog'liq RNK polimeraza",
+   "w": [
+    "RNK-bog'liq RNK polimeraza",
+    "teskari transkriptaza",
+    "neyraminidaza"
+   ],
+   "x": "«Murakkab viruslar o'z fermentlarini olib yuradi: poksviruslarda DNK-bog'liq RNK polimeraza, manfiy RNK viruslarida RNK-bog'liq RNK polimeraza, retroviruslarda teskari transkriptaza, integraza va proteaza.»"
+  },
+  {
+   "q": "Qobiqli bo'lsa-da, quruq sirtlarda uzoq saqlanadigan viruslar qaysilar?",
+   "c": "poksviruslar va gepatit B",
+   "w": [
+    "gripp va qizamiq",
+    "quturish va retroviruslar",
+    "gerpesviruslar va koronaviruslar"
+   ],
+   "x": "«Biroq poksviruslar va gepatit B virusi qobiqli bo'lsa-da, quruq sirtlarda uzoq saqlanadi.»"
+  },
+  {
+   "q": "Elektron mikroskopiyada koronaviruslar qanday shaklda ko'rinadi?",
+   "c": "toj shaklida",
+   "w": [
+    "o'qsimon shaklda",
+    "g'ishtsimon shaklda",
+    "ipsimon shaklda"
+   ],
+   "x": "«Murakkab viruslar elektron mikroskopiyada o'zlarining morfologiyasi bilan ajraladi: poksviruslar g'ishtsimon, gerpesviruslar ikosaedral nukleokapsid va qobiq bilan, koronaviruslar toj shaklida, gripp sharsimon yoki ipsimon, quturish o'qsimon.»"
+  }
+ ],
+ "052": [
+  {
+   "q": "Antigen shifti nimaga olib keladi?",
+   "c": "yangi subtip paydo bo'lishiga",
+   "w": [
+    "sekin o'zgarishga",
+    "mavsumiy epidemiyalarga",
+    "antigen dreyfi paydo bo'lishiga"
+   ],
+   "x": "«Antigen shifti gripp A virusida gemagglyutinin yoki neyraminidaza antigenlarining keskin o'zgarishi bo'lib, aholida immunitet bo'lmagan yangi subtip paydo bo'lishiga olib keladi.»"
+  },
+  {
+   "q": "Gripp A virusi genomi nechta segmentdan iborat?",
+   "c": "sakkiz segment",
+   "w": [
+    "ikki segment",
+    "bir segment",
+    "ikki zanjirli segment"
+   ],
+   "x": "«Gripp A virusi segmentlangan genomga ega: sakkiz segment bir zanjirli manfiy RNK.»"
+  },
+  {
+   "q": "Antigen shifti qanday jarayon natijasida paydo bo'ladi?",
+   "c": "reassortatsiya natijasida",
+   "w": [
+    "nuqtali mutatsiya natijasida",
+    "gemagglyutinatsiya natijasida",
+    "sekvenirlash natijasida"
+   ],
+   "x": "«Antigen shifti ikki xil gripp virusi bir hujayrani birgalikda zararlaganda segmentlar almashinuvi, ya'ni reassortatsiya natijasida paydo bo'ladi.»"
+  },
+  {
+   "q": "Gripp A subtiplarining tabiiy rezervuari qaysi?",
+   "c": "yovvoyi suv qushlari",
+   "w": [
+    "uy qushlari va cho'chqa",
+    "cho'chqa va ot orqali",
+    "odam va cho'chqa"
+   ],
+   "x": "«Yovvoyi suv qushlari barcha gripp A subtiplarining tabiiy rezervuari.»"
+  },
+  {
+   "q": "Antigen dreyfi nimaga olib keladi?",
+   "c": "har yili mavsumiy epidemiyalarga",
+   "w": [
+    "kamdan-kam pandemiyaga",
+    "yangi segment almashinuviga",
+    "aholida immunitet bo'lmagan subtipga"
+   ],
+   "x": "«Dreyf har yili mavsumiy epidemiyalarga, shift esa kamdan-kam pandemiyaga olib keladi.»"
+  },
+  {
+   "q": "2009-yilda qaysi virus pandemiya chaqirgan?",
+   "c": "yangi H1N1 virusi",
+   "w": [
+    "H2N2 osiyo virusi",
+    "H3N2 Gonkong virusi",
+    "H5N1 qush virusi"
+   ],
+   "x": "«2009-yilda yangi H1N1 pandemiya virusi tarqalgan.»"
+  },
+  {
+   "q": "Gripp kuzatuv tarmog'i qaysi markazlar orqali ishlaydi?",
+   "c": "milliy va hamkorlik markazlari",
+   "w": [
+    "sentinel va epizootik markazlar",
+    "diagnostik va vaksina markazlari",
+    "antiviral va himoya markazlari"
+   ],
+   "x": "«Jahon sog'liqni saqlash tashkiloti gripp kuzatuv tarmog'i milliy gripp markazlari va hamkorlik markazlari orqali aylanayotgan viruslarni to'xtovsiz tekshiradi.»"
+  },
+  {
+   "q": "Antigen shifti qaysi usullar orqali tasdiqlanadi?",
+   "c": "polimeraza zanjir reaksiyasi va sekvenirlash",
+   "w": [
+    "kuzatuv va vaksina yangilanishi",
+    "sentinel kuzatuv va tayyorgarlik rejasi",
+    "antiviral zaxira va vaksina ishlab chiqarish"
+   ],
+   "x": "«Antigen shifti real vaqtli polimeraza zanjir reaksiyasi bilan gemagglyutinin va neyraminidaza subtipini aniqlash va sekvenirlash orqali tasdiqlanadi.»"
+  },
+  {
+   "q": "Mavsumiy gripp vaksinasi tarkibi nimaga asoslanib yangilanadi?",
+   "c": "kuzatuv natijalariga",
+   "w": [
+    "antiviral zaxiraga",
+    "laborator imkoniyatga",
+    "aholi tarkibiga"
+   ],
+   "x": "«Mavsumiy gripp vaksinasining tarkibi har yili kuzatuv natijalariga asoslanib yangilanadi.»"
+  },
+  {
+   "q": "Universal gripp vaksinasi qaysi qismlarga yo'naltirilgan?",
+   "c": "konservativ qismlarga",
+   "w": [
+    "o'zgaruvchan qismlarga",
+    "ichki segmentlarga",
+    "yuza antigenlarga"
+   ],
+   "x": "«Universal gripp vaksinasi, ya'ni konservativ qismlarga, masalan gemagglyutinin poyasiga yo'naltirilgan, ustida tadqiqotlar olib borilmoqda.»"
+  },
+  {
+   "q": "Qush grippi viruslariga qaysi subtiplar misol bo'ladi?",
+   "c": "H5N1 va H7N9",
+   "w": [
+    "H1N1 va H3N2",
+    "H2N2 va H3N2",
+    "H1N1 va H2N2"
+   ],
+   "x": "«Qush grippi viruslari, masalan H5N1 va H7N9, odamga o'tganda yangi gemagglyutinin saqlaydi va aholida immunitet yo'q.»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Antroponoz infeksiyalarda qo'zg'atuvchining rezervuari kim?",
+   "c": "odamning o'zi",
+   "w": [
+    "kasal hayvonlar",
+    "uy hayvonlari",
+    "tashuvchi hayvon"
+   ],
+   "x": "«Antroponoz infeksiyalar faqat odamga xos bo'lib, qo'zg'atuvchining manbai va rezervuari odamning o'zi.»"
+  },
+  {
+   "q": "Qaysi holatda kasallikni yo'q qilish osonlashadi?",
+   "c": "hayvon rezervuari bo'lmaganda",
+   "w": [
+    "belgisiz tashuvchilik bo'lganda",
+    "vaksina qamrovi past bo'lganda",
+    "zoonoz bo'lganda"
+   ],
+   "x": "«Qo'shimcha hayvon rezervuari yo'q bo'lsa, kasallikni yo'q qilish osonlashadi.»"
+  },
+  {
+   "q": "Virus onadan homilaga qaysi yo'llar bilan o'tadi?",
+   "c": "yo'ldosh, tug'ruq yoki emizish",
+   "w": [
+    "havo-tomchi yoki kontakt",
+    "ifloslangan suv yoki oziq",
+    "qon yoki jinsiy aloqa"
+   ],
+   "x": "«Sitomegalovirus, qizilcha, gepatit B, OIV, gerpes, Zika virusi onadan homilaga yo'ldosh, tug'ruq yoki emizish orqali o'tishi mumkin.»"
+  },
+  {
+   "q": "Fekal-oral yo'l bilan qaysi viruslar tarqaladi?",
+   "c": "poliomielit, gepatit A va rotavirus",
+   "w": [
+    "qizamiq, suvchechak va gripp",
+    "OIV, gepatit B va C",
+    "gerpes va papilloma"
+   ],
+   "x": "«Poliomielit, gepatit A va E, rotavirus, norovirus, enteroviruslar ifloslangan suv, oziq, qo'l va buyumlar orqali tarqaladi.»"
+  },
+  {
+   "q": "Qaysi viruslar tashqi muhitda uzoq saqlanadi?",
+   "c": "qobiqsiz viruslar",
+   "w": [
+    "qobiqli viruslar",
+    "hayvon viruslari",
+    "latent viruslar"
+   ],
+   "x": "«Qobiqsiz bo'lgani uchun viruslar tashqi muhitda uzoq saqlanadi.»"
+  },
+  {
+   "q": "OIV va gepatit B viruslari qaysi yo'llar orqali tarqaladi?",
+   "c": "qon va jinsiy aloqa",
+   "w": [
+    "havo-tomchi va aerozol",
+    "ifloslangan suv va oziq",
+    "kontakt-maishiy va fekal-oral"
+   ],
+   "x": "«OIV, gepatit B, C va D viruslari qon, tana suyuqliklari va jinsiy aloqa orqali tarqaladi.»"
+  },
+  {
+   "q": "Aerogen infeksiyalarda nazorat choralari qaysilar?",
+   "c": "emlash, ajratish, ventilyatsiya, niqob",
+   "w": [
+    "suv sifati, kanalizatsiya, xlorlash",
+    "donor qonini tekshirish, xavfsiz injeksiya",
+    "qo'l gigiyenasi, oziq xavfsizligi"
+   ],
+   "x": "«Nazorat: emlash, kasallarni ajratish, ventilyatsiya, niqob va aloqada bo'lganlarni kuzatish.»"
+  },
+  {
+   "q": "Qaysi infeksiyalardan keyin immunitet umrbod saqlanadi?",
+   "c": "qizamiq, suvchechak va parotit",
+   "w": [
+    "gripp va rinovirus",
+    "gerpes va gepatit B",
+    "respirator sinsitial virus va gripp"
+   ],
+   "x": "«Antroponoz infeksiyalardan keyin immunitet xususiyati har xil: qizamiq, suvchechak va parotitdan keyin umrbod, gripp, rinovirus va respirator sinsitial virusdan keyin qisqa.»"
+  },
+  {
+   "q": "Qaysi infeksiyalar kichik populyatsiyada ham saqlanadi?",
+   "c": "surunkali va latent infeksiyalar",
+   "w": [
+    "qizamiq va suvchechak kabi infeksiyalar",
+    "aerogen va fekal-oral infeksiyalar",
+    "qisqa va aerogen infeksiyalar"
+   ],
+   "x": "«Surunkali va latent infeksiyalar, masalan gerpes, OIV, gepatit B, kichik populyatsiyada ham saqlanadi.»"
+  },
+  {
+   "q": "Qaysi infeksiya yo'q qilish arafasida?",
+   "c": "poliomielit infeksiyasi",
+   "w": [
+    "suvchechak infeksiyasi",
+    "gripp infeksiyasi",
+    "OIV infeksiyasi"
+   ],
+   "x": "«Chin chechak yo'q qilindi, poliomielit yo'q qilish arafasida, qizamiq uchun ham global maqsad mavjud.»"
+  },
+  {
+   "q": "Poliomielit tashxisida nima ishlatiladi?",
+   "c": "axlatdan virusni ajratish",
+   "w": [
+    "IgM aniqlash",
+    "serologik markerlar",
+    "genotiplash va sekvenirlash"
+   ],
+   "x": "«Qizamiq va qizilchada IgM, poliomielitda axlatdan virusni ajratish, gepatitda serologik va molekulyar markerlar ishlatiladi.»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Adenoviruslar genomi qanday tuzilgan?",
+   "c": "ikki zanjirli DNK",
+   "w": [
+    "bir zanjirli DNK",
+    "qobiqli ikki zanjirli DNK",
+    "bir zanjirli qobiqli DNK"
+   ],
+   "x": "«Adenoviruslar Adenoviridae oilasiga kiradigan, ikki zanjirli DNK saqlovchi, qobiqsiz viruslardir.»"
+  },
+  {
+   "q": "Adenovirus kapsidida uchlarni qaysi kapsomerlar hosil qiladi?",
+   "c": "12 ta pentonlar",
+   "w": [
+    "240 ta geksonlar",
+    "12 ta geksonlar",
+    "240 ta pentonlar"
+   ],
+   "x": "«Kapsid 252 kapsomerdan iborat: 240 ta geksonlar qirralar va yoqlarni, 12 ta pentonlar uchlarni hosil qiladi.»"
+  },
+  {
+   "q": "Odam adenoviruslari nechta turga bo'linadi?",
+   "c": "yetti turga",
+   "w": [
+    "ikki turga",
+    "ellik turga",
+    "14 turga"
+   ],
+   "x": "«Odam adenoviruslari Mastadenovirus avlodiga kiradi va A dan G gacha yetti turga bo'linadi.»"
+  },
+  {
+   "q": "Qaysi tur ichak infeksiyalari bilan bog'liq?",
+   "c": "F turi",
+   "w": [
+    "D turi",
+    "E turi",
+    "A turi"
+   ],
+   "x": "«Har bir tur ma'lum to'qimalarga yaqin: B va E turlar nafas yo'llari, F turi ichak, D turi ko'z, B turi siydik yo'llari infeksiyalari bilan bog'liq.»"
+  },
+  {
+   "q": "Adenovirus hujayraga qaysi mexanizm orqali kiradi?",
+   "c": "endotsitoz orqali kiradi",
+   "w": [
+    "hujayra lizisi orqali kiradi",
+    "pentonlar orqali kiradi",
+    "yadro orqali kiradi"
+   ],
+   "x": "«Adenovirus hujayra retseptoriga, ya'ni koksaki-adenovirus retseptoriga va integrinlarga bog'lanadi, endotsitoz bilan kiradi.»"
+  },
+  {
+   "q": "Immun tanqisligida virus tarqalganda qanday og'ir kasalliklar chaqiradi?",
+   "c": "zotiljam, gepatit, ensefalit",
+   "w": [
+    "faringit, tonsillit, bronxit",
+    "konyunktivit, diareya, sistit",
+    "bronxit, konyunktivit, diareya"
+   ],
+   "x": "«Sog'lom odamda infeksiya o'z-o'zidan tuzaladi, lekin immun tanqisligi, ayniqsa transplantatsiya yoki OIV infeksiyasida virus tarqalib og'ir kasallik, ya'ni zotiljam, gepatit, ensefalit keltirib chiqaradi.»"
+  },
+  {
+   "q": "Faringokonyunktival isitma qanday belgilar bilan o'tadi?",
+   "c": "tomoq og'rig'i, konyunktivit va isitma",
+   "w": [
+    "diareya, sistit va isitma",
+    "zotiljam, gepatit va ensefalit",
+    "bronxit, diareya va konyunktivit"
+   ],
+   "x": "«Adenovirus isitma bilan kechadigan faringokonyunktival isitma deb ataladigan shaklda tomoq og'rig'i, konyunktivit va isitma bilan o'tadi.»"
+  },
+  {
+   "q": "Adenovirus tashxisida eng sezgir usul qaysi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "immunoferment tahlili",
+    "elektron mikroskopiya",
+    "gemagglyutinatsiyani to'xtatish reaksiyasi"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi virus DNKsini aniqlaydi va eng sezgir usul.»"
+  },
+  {
+   "q": "Immun tanqisligida og'ir infeksiyada qaysi dori qo'llanadi?",
+   "c": "sidofovir yoki brinsidofovir",
+   "w": [
+    "antibiotiklar yoki sovuq kompress",
+    "antiviral ko'z tomchilari",
+    "simptomatik davolash yoki kompress"
+   ],
+   "x": "«Immun tanqisligida og'ir infeksiyalarda sidofovir yoki brinsidofovir qo'llanadi, ba'zan adenovirusga xos T-hujayra terapiyasi.»"
+  },
+  {
+   "q": "Harbiy xizmatchilarda qaysi turlarga qarshi vaksina qo'llanadi?",
+   "c": "4 va 7 turlarga",
+   "w": [
+    "4 va 14 turlarga",
+    "7 va 14 turlarga",
+    "A va G turlarga"
+   ],
+   "x": "«Adenovirus uchun harbiy xizmatchilarda 4 va 7 turlarga qarshi tirik og'iz vaksinasi qo'llanadi, aholi uchun keng emlash yo'q.»"
+  },
+  {
+   "q": "Adenovirus vektorlarining kamchiligi nima?",
+   "c": "oldindan mavjud antitelolar samarani pasaytiradi",
+   "w": [
+    "katta DNK bo'lak sig'maydi",
+    "bo'linmaydigan hujayralarni zararlamaydi",
+    "replikatsiyaga layoqatli bo'ladi"
+   ],
+   "x": "«Kamchiligi: oldindan mavjud antitelolar samarani pasaytiradi, immun reaksiya kuchli bo'ladi.»"
+  }
+ ],
+ "055": [
+  {
+   "q": "Pikornaviruslar genomi qanday RNK?",
+   "c": "bir zanjirli musbat RNK",
+   "w": [
+    "bir zanjirli manfiy RNK",
+    "ikki zanjirli musbat RNK",
+    "ikki zanjirli manfiy RNK"
+   ],
+   "x": "«Pikornaviruslar Picornaviridae oilasiga kiradigan, kichik, qobiqsiz, bir zanjirli musbat RNK saqlovchi viruslardir.»"
+  },
+  {
+   "q": "Pikornavirus kapsidida ichki qismda qaysi oqsil joylashgan?",
+   "c": "VP4 oqsili",
+   "w": [
+    "VP1 oqsili",
+    "VP2 oqsili",
+    "VP3 oqsili"
+   ],
+   "x": "«Kapsid to'rtta oqsildan tashkil topgan: VP1, VP2, VP3 tashqi yuzada, VP4 ichki qismda joylashgan.»"
+  },
+  {
+   "q": "Pikornavirus genomining 3' uchida nima bor?",
+   "c": "poli-A ketma-ketligi",
+   "w": [
+    "VPg oqsili",
+    "poliprotein ketma-ketligi",
+    "kapsid ketma-ketligi"
+   ],
+   "x": "«U 5' uchida VPg oqsiliga bog'langan, 3' uchida poli-A ketma-ketligi bor.»"
+  },
+  {
+   "q": "Poliprotein qaysi fermentlar yordamida bo'laklanadi?",
+   "c": "proteazalar yordamida",
+   "w": [
+    "polimerazalar yordamida",
+    "ribosoma yordamida",
+    "transkriptaza yordamida"
+   ],
+   "x": "«Bir ochiq o'qish ramkasi poliproteinni kodlaydi va u proteazalar yordamida bo'laklanadi.»"
+  },
+  {
+   "q": "Rinoviruslarda nechta serotip bor?",
+   "c": "100 dan ortiq serotipi bor",
+   "w": [
+    "uch serotipi bor",
+    "100 dan kam serotipi bor",
+    "bir serotipi bor"
+   ],
+   "x": "«Rinoviruslar eng keng tarqalgan shamollash qo'zg'atuvchilari, 100 dan ortiq serotipi bor.»"
+  },
+  {
+   "q": "Poliovirus qaysi retseptorga bog'lanadi?",
+   "c": "CD155 retseptoriga",
+   "w": [
+    "ICAM-1 retseptoriga",
+    "CAR retseptoriga",
+    "VPg retseptoriga"
+   ],
+   "x": "«Virus hujayra retseptoriga bog'lanadi: poliovirus CD155, ko'p rinoviruslar ICAM-1, ba'zi Koksaki viruslar CAR.»"
+  },
+  {
+   "q": "Pikornavirus replikatsiyasi qaysi ferment yordamida bo'ladi?",
+   "c": "RNK-bog'liq RNK polimeraza",
+   "w": [
+    "RNK-bog'liq DNK polimeraza",
+    "DNK-bog'liq RNK polimeraza",
+    "teskari transkriptaza"
+   ],
+   "x": "«Replikatsiya sitoplazmada RNK-bog'liq RNK polimeraza yordamida, manfiy zanjir orqali bo'ladi.»"
+  },
+  {
+   "q": "Pikornaviruslarni qaysi vositalar faolsizlantiradi?",
+   "c": "qizdirish, formalin, xlor",
+   "w": [
+    "efir va spirt",
+    "kislotali pH va efir",
+    "spirt va dezinfektantlar"
+   ],
+   "x": "«Qizdirish, formalin, xlor va ultrabinafsha nurlari ularni faolsizlantiradi.»"
+  },
+  {
+   "q": "Poliovirus qaysi neyronlarni zararlaydi?",
+   "c": "orqa miya old shoxi neyronlarini",
+   "w": [
+    "orqa miya orqa shoxi neyronlarini",
+    "markaziy asab tizimi neyronlarini",
+    "orqa miya suyuqligi neyronlarini"
+   ],
+   "x": "«Poliovirus uch serotipi bor va markaziy asab tizimida orqa miya old shoxi neyronlarini zararlab, sust falaj chaqiradi.»"
+  },
+  {
+   "q": "Koksaki B guruhi qanday kasalliklar chaqiradi?",
+   "c": "miokardit, perikardit, plevrodiniya",
+   "w": [
+    "gerpangina va qo'l-oyoq-og'iz kasalligi",
+    "burun oqishi va aksirish",
+    "sust falaj va tomoq og'rig'i"
+   ],
+   "x": "«A guruhi gerpangina, qo'l-oyoq-og'iz kasalligi, B guruhi miokardit, perikardit, plevrodiniya va aseptik meningit chaqiradi.»"
+  },
+  {
+   "q": "Gepatit A virusi qaysi avlodga kiradi?",
+   "c": "Hepatovirus avlodiga",
+   "w": [
+    "Enterovirus avlodiga",
+    "Parechovirus avlodiga",
+    "Aphthovirus avlodiga"
+   ],
+   "x": "«Gepatit A virusi Hepatovirus avlodiga kiradi, fekal-oral yo'l bilan, ifloslangan suv va oziq orqali yuqadi.»"
+  }
+ ]
+}

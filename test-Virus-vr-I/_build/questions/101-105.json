@@ -1,0 +1,522 @@
+{
+  "101": [
+    {
+      "q": "Rabdoviruslar genomi qanday tuzilgan?",
+      "c": "Manfiy qutbli segmentlanmagan RNK",
+      "w": [
+        "Musbat qutbli segmentlanmagan RNK",
+        "Manfiy qutbli segmentlangan RNK",
+        "Manfiy qutbli aylana RNK"
+      ],
+      "x": "«Genom bir zanjirli, manfiy qutbli, segmentlanmagan RNK bo'lib, taxminan 11–12 ming nukleotid.»"
+    },
+    {
+      "q": "Qaysi oqsil retseptorga bog'lanishni va neytrallovchi antitelo hosil bo'lishini ta'minlaydi?",
+      "c": "G glikoprotein",
+      "w": [
+        "N nukleoprotein",
+        "M matriks oqsili",
+        "L katta polimeraza"
+      ],
+      "x": "«Glikoprotein hujayra retseptoriga bog'lanishni va neytrallovchi antitelo hosil bo'lishini ta'minlaydi, shuning uchun vaksina antigeni sifatida asosiy ahamiyatga ega.»"
+    },
+    {
+      "q": "Matriks oqsili virionda qanday vazifani bajaradi?",
+      "c": "Yig'ilishni boshqaradi",
+      "w": [
+        "Genomni transkripsiya qiladi",
+        "Retseptorga bog'lanishni ta'minlaydi",
+        "Nukleokapsidni spiral o'raydi"
+      ],
+      "x": "«Matriks oqsili qobiq va nukleokapsid o'rtasida joylashgan va yig'ilishni boshqaradi.»"
+    },
+    {
+      "q": "Rabdoviruslar hujayraning qayerida ko'payadi?",
+      "c": "Sitoplazmada",
+      "w": [
+        "Yadroda",
+        "Endosomada",
+        "Hujayra membranasida"
+      ],
+      "x": "«Ko'payish butunlay sitoplazmada, hujayra yadrosiz kechadi.»"
+    },
+    {
+      "q": "Virus hujayraga kirishda qaysi jarayon qo'llanadi?",
+      "c": "G oqsil orqali endotsitoz",
+      "w": [
+        "G oqsil orqali kurtaklanish",
+        "Genom orqali transkripsiya",
+        "Endosoma birlashishi orqali"
+      ],
+      "x": "«Virus hujayra retseptoriga G oqsil orqali bog'lanib, endotsitoz bilan hujayraga kiradi.»"
+    },
+    {
+      "q": "Yig'ilgan nukleokapsidlar hujayradan qanday chiqadi?",
+      "c": "Membranadan kurtaklanib",
+      "w": [
+        "Endosoma orqali chiqib",
+        "Yadro orqali chiqib",
+        "Transkripsiya orqali chiqib"
+      ],
+      "x": "«Yig'ilgan nukleokapsidlar hujayra membranasidan kurtaklanib chiqadi.»"
+    },
+    {
+      "q": "Quturish virusi odamga qanday yo'l bilan o'tadi?",
+      "c": "Hayvon so'lagi bilan tishlash orqali",
+      "w": [
+        "Hasharotlar orqali tarqalish",
+        "Zararlangan hasharot orqali",
+        "Odamdan odamga yuqish orqali"
+      ],
+      "x": "«U zararlangan hayvonning so'lagi bilan tishlash orqali o'tadi, nerv bo'ylab markaziy asab tizimiga boradi.»"
+    },
+    {
+      "q": "Neyronlarda hosil bo'ladigan eozinofil kiritmalar nima deb ataladi?",
+      "c": "Babesh-Negri tanachalari",
+      "w": [
+        "Lider RNK tanachalari",
+        "Endosoma tanachalari",
+        "Nukleokapsid tanachalari"
+      ],
+      "x": "«Neyronlarda eozinofil kiritmalar, Babesh-Negri tanachalari hosil bo'ladi.»"
+    },
+    {
+      "q": "Veziqulyar stomatit virusi odamda qanday kasallik beradi?",
+      "c": "Grippga o'xshash yengil kasallik",
+      "w": [
+        "Og'ir ensefalit",
+        "Quturishga o'xshash kasallik",
+        "Oyoq-og'iz kasalligi"
+      ],
+      "x": "«Veziqulyar stomatit virusi qoramol, ot va cho'chqa og'zi, tuyoq va emchagida pufakchalar keltirib chiqaradi, odamda grippga o'xshash yengil kasallik beradi.»"
+    },
+    {
+      "q": "Efemer isitma virusi qaysi avlodga kiradi?",
+      "c": "Ephemerovirus avlodiga",
+      "w": [
+        "Lyssavirus avlodiga",
+        "Vesiculovirus avlodiga",
+        "Rhabdoviridae avlodiga"
+      ],
+      "x": "«Ephemerovirus avlodi efemer isitma virusini o'z ichiga oladi.»"
+    },
+    {
+      "q": "Quturish tarqalishida asosiy manba qaysi hayvonlar?",
+      "c": "Daydi itlar",
+      "w": [
+        "Qoramol va ot",
+        "Ot va cho'chqa",
+        "Qoramol va cho'chqa"
+      ],
+      "x": "«Quturish yer yuzida yiliga o'n minglab odamning o'limiga sabab bo'ladi, asosan Osiyo va Afrikada, itlar manba.»"
+    }
+  ],
+  "102": [
+    {
+      "q": "OPV genomi qanday tuzilgan?",
+      "c": "Aylana ikki zanjirli DNK",
+      "w": [
+        "Chiziqli bir zanjirli DNK",
+        "Manfiy bir zanjirli RNK",
+        "Manfiy ikki zanjirli RNK"
+      ],
+      "x": "«OPV genomi aylana ikki zanjirli DNK (taxminan 8 ming nukleotid), erta (E1–E7) va kech (L1, L2) genlar.»"
+    },
+    {
+      "q": "Qaysi OPV turlari yuqori xavfli hisoblanadi?",
+      "c": "16 va 18 turlar",
+      "w": [
+        "6 va 11 turlar",
+        "2 va 4 turlar",
+        "9 va 11 turlar"
+      ],
+      "x": "«yuqori xavfli turlar (16, 18 va boshqalar) bachadon bo'yni va boshqa saraton turlarini chaqiradi.»"
+    },
+    {
+      "q": "Yuqori xavfli turlar E6 va E7 oqsillari bilan qaysi oqsillarni faolsizlantiradi?",
+      "c": "p53 va Rb oqsillarini",
+      "w": [
+        "p16 va Rb oqsillarini",
+        "p53 va L1 oqsillarini",
+        "E7 va L1 oqsillarini"
+      ],
+      "x": "«Yuqori xavfli turlar E6 va E7 oqsillari bilan p53 va Rb ni faolsizlantiradi.»"
+    },
+    {
+      "q": "Papanikolau testining sezgirligi taxminan qancha?",
+      "c": "Taxminan 50–70 foiz",
+      "w": [
+        "90 foizdan yuqori",
+        "Taxminan 25–30 foiz",
+        "Taxminan 24–48 foiz"
+      ],
+      "x": "«Usul arzon va keng qo'llanadi, lekin sezgirligi (taxminan 50–70 foiz) OPV DNK testidan past va natija sub'ektiv.»"
+    },
+    {
+      "q": "Qaysi usul OPV DNK ni aniqlaydigan molekulyar usul hisoblanadi?",
+      "c": "Real vaqtli PZR",
+      "w": [
+        "Suyuq sitologiya",
+        "Kolposkopiya",
+        "Immunogistokimyo"
+      ],
+      "x": "«Usullar: gibridizatsiya bilan signalni kuchaytirish (Hybrid Capture), real vaqtli PZR, kartridj PZR.»"
+    },
+    {
+      "q": "OPV musbat (16/18) bo'lsa, keyingi qadam nima?",
+      "c": "Kolposkopiya",
+      "w": [
+        "Serologiya",
+        "Virus ajratish",
+        "Konizatsiya"
+      ],
+      "x": "«OPV musbat (16/18): kolposkopiya.»"
+    },
+    {
+      "q": "E6/E7 mRNK testlari nimani ko'rsatadi?",
+      "c": "Onkogen faolligini",
+      "w": [
+        "Genotiplash natijasini",
+        "Namuna yetarliligini",
+        "Virus ajratilishini"
+      ],
+      "x": "«E6/E7 mRNK testlari onkogen faolligini ko'rsatadi, shuning uchun o'ziga xosligi DNK testlaridan yuqori, vaqtinchalik infeksiyalarni kamroq aniqlaydi.»"
+    },
+    {
+      "q": "OPV tashxisida serologiya nima uchun tavsiya etilmaydi?",
+      "c": "Antitelolar past titrda paydo bo'ladi",
+      "w": [
+        "Antitelolar barcha odamlarda hosil bo'ladi",
+        "Antitelolar virusni hujayra kulturasida ko'paytiradi",
+        "Antitelolar faqat erkaklarda hosil bo'ladi"
+      ],
+      "x": "«OPV ga qarshi antitelolarni aniqlash faol infeksiyani yoki tashxisni tasdiqlamaydi, chunki antitelolar sekin va past titrda paydo bo'ladi, ko'pchilik zararlangan odamlarda hosil bo'lmaydi.»"
+    },
+    {
+      "q": "OPV testi bilan skrining necha yilda o'tkaziladi?",
+      "c": "Har 5 yilda",
+      "w": [
+        "Har 3 yilda",
+        "Har 2 yilda",
+        "Har 20 yilda"
+      ],
+      "x": "«Skrining strategiyalari: faqat sitologiya (har 3 yilda), OPV testi (har 5 yilda), birgalikda test (kotesting).»"
+    },
+    {
+      "q": "Saraton oldi o'zgarishlar davolangandan keyin qancha vaqtda nazorat qilinadi?",
+      "c": "6–12 oyda",
+      "w": [
+        "12 oydan keyin",
+        "20 yilgacha",
+        "3 yilda"
+      ],
+      "x": "«Saraton oldi o'zgarishlarni davolagandan keyin (konizatsiya, LEEP) 6–12 oyda sitologiya va OPV testi bilan nazorat qilinadi.»"
+    }
+  ],
+  "103": [
+    {
+      "q": "Qushlarda gemagglyutinin subtiplari qaysi oraliqda aniqlangan?",
+      "c": "H1–H16 subtiplari",
+      "w": [
+        "H17 va H18 subtiplari",
+        "N1–N9 subtiplari",
+        "H5 va H7 subtiplari"
+      ],
+      "x": "«Yuza glikoproteinlari gemagglyutinin va neyraminidaza subtiplarni belgilaydi: H1–H16 va N1–N9 qushlarda, H17, H18 ko'rshapalaklarda aniqlangan.»"
+    },
+    {
+      "q": "Gripp virusining tabiiy rezervuari qaysi qushlar?",
+      "c": "Yovvoyi suv qushlari",
+      "w": [
+        "Tovuq va kurka qushlari",
+        "Uy xo'jaliklaridagi qushlar",
+        "Ko'rshapalak turlari"
+      ],
+      "x": "«Yovvoyi suv qushlari virusning tabiiy rezervuari, ular odatda belgisiz tashuvchi.»"
+    },
+    {
+      "q": "Qush virusining yuqori patogenligi nimaga bog'liq?",
+      "c": "Asosiy aminokislotalar soniga",
+      "w": [
+        "Neyraminidaza subtipiga",
+        "Genom segmentlari soniga",
+        "Sialik kislota retseptorlari soniga"
+      ],
+      "x": "«Qushlar virusi yuqori yoki past patogen bo'lishi gemagglyutinin qirqilish joyidagi asosiy aminokislotalar soniga bog'liq.»"
+    },
+    {
+      "q": "Odam parranda grippi bilan asosan qanday zararlanadi?",
+      "c": "Kasal qush bilan yaqin kontakt orqali",
+      "w": [
+        "Pishirilgan go'sht va tuxum orqali",
+        "Odamdan odamga yuqish orqali",
+        "Ko'rshapalaklar bilan aloqa orqali"
+      ],
+      "x": "«Odam asosan kasal yoki o'lgan qush, ularning ajralmalari va ifloslangan muhit bilan yaqin kontakt orqali zararlanadi.»"
+    },
+    {
+      "q": "Serologik tashxisda juft zardoblarda titr kamida necha marta ko'tarilishi kerak?",
+      "c": "To'rt marta",
+      "w": [
+        "Bir marta",
+        "Besh marta",
+        "Sakkiz marta"
+      ],
+      "x": "«Juft zardoblarda titrning kamida to'rt marta ko'tarilishi kerak.»"
+    },
+    {
+      "q": "Antigen tezkor testlarining asosiy kamchiligi nima?",
+      "c": "Sezgirligi past",
+      "w": [
+        "Usul sekin",
+        "Tashuvchi muhit talab qilinadi",
+        "Xavfsizlik darajasi talab qilinadi"
+      ],
+      "x": "«Antigen tezkor testlari sodda va arzon, lekin sezgirligi past.»"
+    },
+    {
+      "q": "Parranda grippini aniqlashda eng sezgir usul qaysi?",
+      "c": "Real vaqtli polimeraza zanjir reaksiyasi",
+      "w": [
+        "Immunofluoressensiya",
+        "Gemagglyutinatsiyani to'xtatish reaksiyasi",
+        "Mikroneytrallash reaksiyasi"
+      ],
+      "x": "«Real vaqtli teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir va asosiy usul.»"
+    },
+    {
+      "q": "Virus tovuq embrionining qaysi qismida o'stiriladi?",
+      "c": "Allantois bo'shlig'ida",
+      "w": [
+        "Halqum surtmasida",
+        "Traxeya aspiratida",
+        "Bronxoalveolyar yuvindida"
+      ],
+      "x": "«Virusni tovuq embrioni allantois bo'shlig'ida yoki MDCK hujayra kulturasida o'stirish mumkin.»"
+    },
+    {
+      "q": "Parranda grippida kasallikning boshida qaysi dori tayinlanadi?",
+      "c": "Oseltamivir",
+      "w": [
+        "Antibiotiklar",
+        "Kimyoprofilaktika",
+        "Kislorod"
+      ],
+      "x": "«Neyraminidaza ingibitori, ya'ni oseltamivir, kasallikning boshida, imkon qadar erta tayinlanadi.»"
+    },
+    {
+      "q": "Odam va hayvon salomatligini birgalikda nazorat qilish yondashuvi nima deb ataladi?",
+      "c": "Bitta salomatlik",
+      "w": [
+        "Epidemik nazorat",
+        "Qush salomatligi",
+        "Sanitariya xizmati"
+      ],
+      "x": "«Odam va hayvon salomatligi birgalikda nazorat qilinadi, bu yondashuv bitta salomatlik deb nomlanadi.»"
+    }
+  ],
+  "104": [
+    {
+      "q": "Bolalarda og'ir ich ketishining asosiy sababi qaysi virus?",
+      "c": "Rotavirus",
+      "w": [
+        "Norovirus",
+        "Astrovirus",
+        "Sapovirus"
+      ],
+      "x": "«Rotavirus (Reoviridae) bolalarda og'ir ich ketishining asosiy sababi»"
+    },
+    {
+      "q": "Epidemik gastroenteritning asosiy sababi qaysi virus?",
+      "c": "Norovirus",
+      "w": [
+        "Adenovirus",
+        "Rotavirus",
+        "Astrovirus"
+      ],
+      "x": "«Norovirus (Caliciviridae) epidemik gastroenteritning asosiy sababi, kasalxona, kema va maktablarda tarqaladi.»"
+    },
+    {
+      "q": "Ichak viruslari tashxisi uchun asosiy namuna nima?",
+      "c": "Najas",
+      "w": [
+        "Qon",
+        "Tupurik",
+        "Rektal surtma"
+      ],
+      "x": "«Asosiy namuna najas (suyuq yoki yumshoq, kasallikning 3–5 kuni ichida, 5–10 g yoki 3–5 ml) toza, sizmaydigan idishda.»"
+    },
+    {
+      "q": "Namuna 2–8 °C da necha soatdan ortiq saqlanmaydi?",
+      "c": "48 soatdan",
+      "w": [
+        "24 soatdan",
+        "72 soatdan",
+        "12 soatdan"
+      ],
+      "x": "«Namuna 2–8 °C da 48 soatdan ortiq saqlanmaydi, ko'proq muddatda muzlatiladi.»"
+    },
+    {
+      "q": "Immunoxromatografik testlarda natija qancha vaqtda chiqadi?",
+      "c": "10–30 daqiqada",
+      "w": [
+        "3–8 kun ichida",
+        "24–72 soat ichida",
+        "1–3 kun ichida"
+      ],
+      "x": "«Rotavirus va adenovirus 40/41 antigenini najasda aniqlash uchun immunoxromatografik va lateks agglyutinatsiya testlari ishlatiladi. Natija 10–30 daqiqada.»"
+    },
+    {
+      "q": "Qaysi usul rotavirus va norovirus zarrachalarini morfologiyasi bo'yicha ko'rsatadi?",
+      "c": "Elektron mikroskopiya",
+      "w": [
+        "Virus ajratish",
+        "Bakteriologik tekshiruv",
+        "Parazitologik tekshiruv"
+      ],
+      "x": "«Najasning elektron mikroskopiyasi (salbiy kontrast) rotavirus, norovirus, adenovirus, astrovirus zarrachalarini morfologiyasi bo'yicha ko'rsatadi.»"
+    },
+    {
+      "q": "Ichak viruslarini aniqlashda eng sezgir va o'ziga xos usul qaysi?",
+      "c": "Real vaqtli RT-PZR",
+      "w": [
+        "Immunoferment tahlili",
+        "Tezkor antigen testlari",
+        "Serologiya"
+      ],
+      "x": "«Real vaqtli RT-PZR ichak viruslarini aniqlashda eng sezgir va o'ziga xos usul, ayniqsa norovirus (GI va GII genogruppalari) uchun.»"
+    },
+    {
+      "q": "Qaysi viruslar oddiy hujayra kulturasida o'smaydi?",
+      "c": "Norovirus va astrovirus",
+      "w": [
+        "Rotavirus va adenovirus",
+        "Adenovirus va enteroviruslar",
+        "Rotavirus va sapovirus"
+      ],
+      "x": "«Norovirus va astrovirus oddiy kulturada o'smaydi (yangi organoid tizimlar tadqiqotda).»"
+    },
+    {
+      "q": "Qusuq to'kilishi qanday xavf tug'diradi?",
+      "c": "Aerozol xavfi",
+      "w": [
+        "Suvsizlanish xavfi",
+        "Kontaminatsiya xavfi",
+        "Yuqumlilik xavfi"
+      ],
+      "x": "«Chiqindi avtoklavlanadi, sirtlar dezinfeksiya qilinadi. Qusuq to'kilishi maxsus tozalanadi (aerozol xavfi).»"
+    },
+    {
+      "q": "Rotavirus infeksiyasi qaysi yoshdagi bolalarda og'ir kechadi?",
+      "c": "6–24 oylik",
+      "w": [
+        "1–3 oylik",
+        "3–8 oylik",
+        "12–48 oylik"
+      ],
+      "x": "«Rotavirus infeksiyasi 6–24 oylik bolalarda og'ir: suvli ich ketishi, qusish, isitma, suvsizlanish, 3–8 kun.»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Parvovirus B19 qanday genomga ega?",
+      "c": "Bir zanjirli chiziqli DNK",
+      "w": [
+        "Ikki zanjirli chiziqli DNK",
+        "Bir zanjirli chiziqli RNK",
+        "Bir zanjirli aylana DNK"
+      ],
+      "x": "«Parvovirus B19 (Parvoviridae, Erythroparvovirus) eng kichik DNK viruslardan biri bo'lib, bir zanjirli chiziqli DNK saqlaydi.»"
+    },
+    {
+      "q": "IgM manfiy va IgG musbat natija nimani bildiradi?",
+      "c": "O'tgan infeksiya yoki immunitet",
+      "w": [
+        "Yangi infeksiya yoki viremiya",
+        "Surunkali qizil hujayra aplaziyasi",
+        "Aplastik inqiroz yoki gidrops"
+      ],
+      "x": "«IgM manfiy va IgG musbat o'tgan infeksiya yoki immunitetni bildiradi.»"
+    },
+    {
+      "q": "Homila uchun xavf asosan homiladorlikning qaysi haftalarida yuqori?",
+      "c": "9–20 hafta",
+      "w": [
+        "2–4 hafta",
+        "4–14 hafta",
+        "7–10 hafta"
+      ],
+      "x": "«Homiladorlikda virus homilaga o'tib, anemiya, homila gidropsi (suyuqlik to'planishi) va tushishga olib kelishi mumkin (xavf asosan 9–20 hafta).»"
+    },
+    {
+      "q": "Anti-B19 IgM kasallanishdan qancha keyin paydo bo'ladi?",
+      "c": "7–10 kun keyin",
+      "w": [
+        "4–14 kun keyin",
+        "2–3 oy keyin",
+        "2–3 hafta keyin"
+      ],
+      "x": "«Anti-B19 IgM yangi infeksiyaning asosiy markeri: kasallanishdan 7–10 kun keyin paydo bo'ladi, 2–3 oy (ba'zan uzoqroq) saqlanadi.»"
+    },
+    {
+      "q": "Antitelolar hosil bo'lmagan immunodefitsitli bemorlarda qaysi usul tashxis uchun asosiy?",
+      "c": "PZR",
+      "w": [
+        "IgM serologiyasi",
+        "IgG serologiyasi",
+        "Qon surtmasi"
+      ],
+      "x": "«Parvovirus B19 DNK PZR (sifatli, miqdoriy real vaqtli) zardob, qon, suyak ko'migi, amniotik suyuqlik va to'qimada aniqlanadi. U antitelolar hosil bo'lmagan immunodefitsitli bemorlarda va homilada tashxis uchun asosiy.»"
+    },
+    {
+      "q": "Surunkali infeksiyada suyak ko'migida qanday hujayralar topiladi?",
+      "c": "Gigant pronormoblastlar",
+      "w": [
+        "Eritroid prekursorlar",
+        "Retikulotsitlar",
+        "Qizil hujayralar"
+      ],
+      "x": "«Immunodefitsitli bemorlarda (OIV, kimyoterapiya, transplantatsiya, tug'ma) surunkali infeksiya va qizil hujayra aplaziyasi rivojlanadi: serologiya manfiy, PZR musbat va yuqori virus yuklamasi. Suyak ko'migida gigant pronormoblastlar topiladi.»"
+    },
+    {
+      "q": "Immunodefitsitli bemorlarda surunkali infeksiya qanday davolanadi?",
+      "c": "Tomir ichiga immunoglobulin",
+      "w": [
+        "Simptomatik davolash choralari",
+        "Tomir ichiga vaksina",
+        "Tomir ichiga qon quyish"
+      ],
+      "x": "«Davolash: tomir ichiga immunoglobulin. Tashxis PZR va morfologiya bilan.»"
+    },
+    {
+      "q": "IgG va IgM manfiy bo'lsa, qancha vaqtdan keyin takror tekshiriladi?",
+      "c": "2–4 haftadan keyin",
+      "w": [
+        "9–20 haftadan keyin",
+        "2–3 oy keyin",
+        "12 oy keyin"
+      ],
+      "x": "«IgG va IgM manfiy bo'lsa, sezgir, 2–4 haftadan keyin takror tekshiriladi»"
+    },
+    {
+      "q": "Parvovirus B19 homilaga qaysi yo'l bilan yuqadi?",
+      "c": "Platsenta orqali",
+      "w": [
+        "Qon mahsulotlari orqali",
+        "Nafas tomchilari orqali",
+        "Zardob orqali"
+      ],
+      "x": "«U nafas tomchilari, qon va qon mahsulotlari va homilaga platsenta orqali yuqadi.»"
+    },
+    {
+      "q": "Epidemik chiqishlarda ajratish nima uchun ko'pincha foydasiz?",
+      "c": "Yuqumli davrda toshma hali yo'q",
+      "w": [
+        "Inkubatsiya davri 4–14 kun",
+        "Antitelolar umr bo'yi saqlanadi",
+        "Virus qobiqsiz va chidamli"
+      ],
+      "x": "«Epidemik chiqishlarda ajratish ko'pincha foydasiz, chunki bemor yuqumli davrida toshma hali yo'q.»"
+    }
+  ]
+}

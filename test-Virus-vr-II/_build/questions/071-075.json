@@ -1,0 +1,562 @@
+{
+ "071": [
+  {
+   "q": "HPV genomi qanday tuzilgan?",
+   "c": "Halqasimon ikki zanjirli DNK",
+   "w": [
+    "Halqasimon bir zanjirli DNK",
+    "Chiziqli ikki zanjirli DNK",
+    "Chiziqli bir zanjirli DNK"
+   ],
+   "x": "«Genomi halqasimon ikki zanjirli DNK (taxminan 8 ming nukleotid).»"
+  },
+  {
+   "q": "HPV kapsid oqsillarini qaysi genlar kodlaydi?",
+   "c": "L1 va L2 genlari",
+   "w": [
+    "E1–E7 erta genlar",
+    "E6 va E7 genlari",
+    "p53 va Rb genlari"
+   ],
+   "x": "«kech genlar (L1, L2) kapsid oqsillarini kodlaydi.»"
+  },
+  {
+   "q": "Past xavfli HPV turlari qaysi kasallikni chaqiradi?",
+   "c": "Jinsiy a'zolar so'gallari",
+   "w": [
+    "Bachadon bo'yni saratoni",
+    "Anus saratoni",
+    "Og'iz-halqum saratoni"
+   ],
+   "x": "«HPV turlari past xavfli (6, 11: jinsiy a'zolar so'gallari, hiqildoq papillomatozi)»"
+  },
+  {
+   "q": "16 va 18 tiplar bachadon bo'yni saratonining qancha qismini chaqiradi?",
+   "c": "Taxminan 70 foizini",
+   "w": [
+    "Taxminan 50 foizini",
+    "Taxminan 90 foizini",
+    "Taxminan 30 foizini"
+   ],
+   "x": "«16 va 18 tiplar bachadon bo'yni saratonining taxminan 70 foizini chaqiradi.»"
+  },
+  {
+   "q": "E6 va E7 oqsillari qaysi oqsillarni inaktivlaydi?",
+   "c": "p53 va Rb oqsillari",
+   "w": [
+    "L1 va L2 oqsillari",
+    "Ki-67 va p16 oqsillari",
+    "E1 va E7 oqsillari"
+   ],
+   "x": "«E6 va E7 oqsillari hujayraning o'sma bostiruvchi oqsillari p53 va Rb ni inaktivlaydi»"
+  },
+  {
+   "q": "HPV bilan bog'liq saraton necha yil davomida rivojlanadi?",
+   "c": "Yillar davomida (10–20)",
+   "w": [
+    "Yillar davomida (1–2)",
+    "Yillar davomida (9–14)",
+    "Yillar davomida (45–55)"
+   ],
+   "x": "«Saraton yillar davomida (10–20) rivojlanadi.»"
+  },
+  {
+   "q": "Sitologiyadan sezgirroq bo'lgan test qaysi?",
+   "c": "HPV DNK testi",
+   "w": [
+    "Pap-test",
+    "Kolposkopiya",
+    "Biopsiya"
+   ],
+   "x": "«HPV DNK testi (PZR yoki gibrid ushlash) yuqori xavfli turlarni aniqlaydi, sitologiyadan sezgirroq.»"
+  },
+  {
+   "q": "HPV infeksiyasining o'ziga qaysi davo mavjud emas?",
+   "c": "Maxsus antiviral davo",
+   "w": [
+    "Konizatsiya yoki LEEP",
+    "Lazer va krioterapiya",
+    "Nur terapiyasi va kimyoterapiya"
+   ],
+   "x": "«HPV infeksiyasiga maxsus antiviral davo yo'q.»"
+  },
+  {
+   "q": "Ikki doza HPV vaksinasi qaysi yoshda yuboriladi?",
+   "c": "9–14 yoshda",
+   "w": [
+    "45–55 yoshda",
+    "10–20 yoshda",
+    "1–2 yoshda"
+   ],
+   "x": "«9–14 yoshda (ikki doza) yoki katta yoshda (uch doza) yuboriladi.»"
+  },
+  {
+   "q": "HPV vaksinalari qaysi turdagi zarrachalardan tayyorlanadi?",
+   "c": "L1 virus o'xshash zarrachalar",
+   "w": [
+    "E6 virus o'xshash zarrachalar",
+    "L2 virus o'xshash zarrachalar",
+    "E7 virus o'xshash zarrachalar"
+   ],
+   "x": "«HPV vaksinalari (ikki, to'rt va to'qqiz valentli) L1 virus o'xshash zarrachalaridan tayyorlanadi»"
+  },
+  {
+   "q": "Birlamchi HPV test musbat bo'lsa, keyin nima o'tkaziladi?",
+   "c": "Tiplash va sitologiya",
+   "w": [
+    "Konizatsiya va LEEP",
+    "Krioterapiya va lazer",
+    "Nur terapiyasi"
+   ],
+   "x": "«Hozirgi skrining algoritmlarida birlamchi HPV test tavsiya etiladi, musbat bo'lsa, tiplash (16, 18) va sitologiya.»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Zoonozda odam ko'pincha qanday xo'jayin bo'ladi?",
+   "c": "Tasodifiy xo'jayin",
+   "w": [
+    "Oraliq xo'jayin",
+    "Doimiy rezervuar",
+    "Asosiy manba"
+   ],
+   "x": "«odam ko'pincha tasodifiy xo'jayin, ya'ni boshi berk zanjir.»"
+  },
+  {
+   "q": "Ebola, Marburg va Nipah viruslarining rezervuari qaysi hayvonlar?",
+   "c": "Ko'rshapalaklar",
+   "w": [
+    "Kemiruvchilar",
+    "Primatlar",
+    "Chorva hayvonlari"
+   ],
+   "x": "«ko'rshapalaklar (quturish, Ebola, Marburg, Nipah, koronaviruslar)»"
+  },
+  {
+   "q": "Xantavirus odamga qaysi yo'l bilan yuqadi?",
+   "c": "Kemiruvchi chiqindisi aerozoli",
+   "w": [
+    "Artropod chaqishi orqali",
+    "Zararlangan oziq-ovqat va suv",
+    "Hayvon tishlashi orqali"
+   ],
+   "x": "«kemiruvchi chiqindisi aerozoli (xantavirus)»"
+  },
+  {
+   "q": "Quturishni nazorat qilishning eng samarali chorasi qaysi?",
+   "c": "Hayvonlarni emlash",
+   "w": [
+    "Tashuvchilar sonini kamaytirish",
+    "Bemorni ajratish",
+    "Repellentlar ishlatish"
+   ],
+   "x": "«Hayvonlarni emlash eng samarali nazorat chorasi.»"
+  },
+  {
+   "q": "Quturishning asosiy manbai qaysi hayvonlar?",
+   "c": "Itlar",
+   "w": [
+    "Qushlar",
+    "Cho'chqalar",
+    "Kanalar"
+   ],
+   "x": "«kasal hayvon so'lagi bilan tishlash orqali yuqadi, o'lim deyarli doimiy. Itlar asosiy manba.»"
+  },
+  {
+   "q": "Maymun chechagi virusi odamdan odamga qanday tarqaladi?",
+   "c": "Kontakt orqali",
+   "w": [
+    "Havo-tomchi orqali",
+    "Artropod chaqishi orqali",
+    "Oziq-ovqat orqali"
+   ],
+   "x": "«Maymun chechagi virusi kemiruvchilar va primatlardan odamga o'tadi, keyin kontakt orqali odamdan odamga tarqaladi.»"
+  },
+  {
+   "q": "Gripp A viruslari odamga qaysi hayvonlardan o'tadi?",
+   "c": "Qushlar va cho'chqalardan",
+   "w": [
+    "Kemiruvchilar va primatlardan",
+    "Ko'rshapalaklar va kanalardan",
+    "Chorva va kemiruvchilardan"
+   ],
+   "x": "«Gripp A viruslari qushlar va cho'chqalardan odamga o'tadi, pandemik potentsial bor.»"
+  },
+  {
+   "q": "Zoonoz viruslarining odamga o'tish ehtimolini qaysi omil oshiradi?",
+   "c": "O'rmonlarning kesilishi",
+   "w": [
+    "Hayvonlarni emlash",
+    "Tashuvchilarga qarshi kurash",
+    "Oziq-ovqat xavfsizligi"
+   ],
+   "x": "«Zoonoz viruslarining odamga o'tish ehtimoli o'rmonlarning kesilishi, shaharlashuv, yovvoyi hayvon savdosi, intensiv chorvachilik, iqlim o'zgarishi, sayohat va savdo bilan oshadi.»"
+  },
+  {
+   "q": "Bitta salomatlik yondashuvi qaysi salomatliklarni birga ko'radi?",
+   "c": "Odam, hayvon va atrof-muhit",
+   "w": [
+    "Odam, hayvon va oziq-ovqat",
+    "Odam, qush va atrof-muhit",
+    "Hayvon, kana va atrof-muhit"
+   ],
+   "x": "«Bitta salomatlik yondashuvi odam, hayvon va atrof-muhit salomatligini birga ko'radi.»"
+  },
+  {
+   "q": "Arbovirus infeksiyalari qaysi tashuvchilar orqali tarqaladi?",
+   "c": "Chivin va kana",
+   "w": [
+    "Kemiruvchi va chorva",
+    "Ko'rshapalak va cho'chqa",
+    "Primat va chorva"
+   ],
+   "x": "«Kana ensefaliti, G'arbiy Nil isitmasi, Qrim-Kongo isitmasi, sariq isitma, denge va Zika arbovirus infeksiyalari bo'lib, chivin va kana orqali tarqaladi.»"
+  },
+  {
+   "q": "Sigir chechagi kimlarda mahalliy toshma chaqiradi?",
+   "c": "Sut sog'uvchilar va chorvadorlarda",
+   "w": [
+    "Qassoblar va veterinarlarda",
+    "O'rmon ishchilarida",
+    "Laboratoriya xodimlarida"
+   ],
+   "x": "«Boshqa poksviruslar, masalan sigir chechagi va psevdochechak, sut sog'uvchilar va chorvadorlarda mahalliy toshma chaqiradi.»"
+  }
+ ],
+ "073": [
+  {
+   "q": "O'tkir infeksiyada HBsAg necha oyda yo'qoladi?",
+   "c": "4–6 oyda",
+   "w": [
+    "1–2 oyda",
+    "6 oydan ortiq",
+    "1–10 hafta"
+   ],
+   "x": "«U inkubatsiya oxirida (1–10 hafta) qonda paydo bo'ladi, o'tkir infeksiyada 4–6 oyda yo'qoladi.»"
+  },
+  {
+   "q": "Anti-HBs himoya darajasi qanday ko'rsatkichda bo'ladi?",
+   "c": "10 mIU/ml dan yuqori",
+   "w": [
+    "4–6 mIU/ml dan yuqori",
+    "1–10 mIU/ml dan yuqori",
+    "0,5 mIU/ml dan yuqori"
+   ],
+   "x": "«Himoya darajasi odatda 10 mIU/ml dan yuqori.»"
+  },
+  {
+   "q": "Qaysi marker o'tkir infeksiyani ko'rsatadi?",
+   "c": "IgM anti-HBc",
+   "w": [
+    "Anti-HBs",
+    "Anti-HBe",
+    "Umumiy anti-HBc"
+   ],
+   "x": "«IgM anti-HBc o'tkir infeksiyani ko'rsatadi»"
+  },
+  {
+   "q": "Anti-HBs qanday marker hisoblanadi?",
+   "c": "Immunitet markeri",
+   "w": [
+    "Yuqumlilik markeri",
+    "Faol ko'payish markeri",
+    "Yashirin infeksiya markeri"
+   ],
+   "x": "«Anti-HBs HBsAg ga qarshi neytrallovchi antitelo, immunitet markeri.»"
+  },
+  {
+   "q": "HBeAg nimaning markeri hisoblanadi?",
+   "c": "Faol ko'payish va yuqumlilik",
+   "w": [
+    "Emlash samarasi va immunitet",
+    "Yashirin infeksiya va DNK",
+    "O'tgan infeksiya va tuzalish"
+   ],
+   "x": "«HBeAg virusning faol ko'payishi va yuqori yuqumlilik markeri.»"
+  },
+  {
+   "q": "HBV DNK qanday usul bilan o'lchanadi?",
+   "c": "Real vaqtli PZR",
+   "w": [
+    "Immunoferment tahlil",
+    "Xemilyuminessent tahlil",
+    "Neytralizatsiya"
+   ],
+   "x": "«HBV DNK (virus yuklamasi) real vaqtli PZR bilan o'lchanadi.»"
+  },
+  {
+   "q": "Yashirin infeksiyada qanday holat kuzatiladi?",
+   "c": "HBsAg manfiy, HBV DNK musbat",
+   "w": [
+    "HBsAg musbat, HBV DNK manfiy",
+    "HBsAg musbat, anti-HBs musbat",
+    "HBsAg manfiy, HBV DNK manfiy"
+   ],
+   "x": "«Yashirin infeksiya: HBsAg manfiy, lekin jigar yoki qonda HBV DNK aniqlanadi (ko'pincha past miqdor).»"
+  },
+  {
+   "q": "Barcha markerlar manfiy bo'lsa, qanday xulosa chiqariladi?",
+   "c": "Sezgir, emlash kerak",
+   "w": [
+    "O'tgan infeksiya, tuzalgan",
+    "Emlangan holat",
+    "Yashirin infeksiya"
+   ],
+   "x": "«Faqat anti-HBs+: emlangan. Hammasi manfiy: sezgir, emlash kerak.»"
+  },
+  {
+   "q": "Noaktiv tashuvchilikda qanday ko'rsatkichlar bo'ladi?",
+   "c": "HBeAg manfiy, past DNK, normal ALT",
+   "w": [
+    "HBeAg musbat, yuqori DNK, normal ALT",
+    "HBeAg musbat, ALT yuqori",
+    "HBeAg manfiy, DNK va ALT yuqori"
+   ],
+   "x": "«noaktiv tashuvchilik (HBeAg−, past DNK, normal ALT)»"
+  },
+  {
+   "q": "Skrining uchun qaysi marker asosiy hisoblanadi?",
+   "c": "HBsAg",
+   "w": [
+    "Anti-HBc",
+    "HBeAg",
+    "HBV DNK"
+   ],
+   "x": "«Skrining uchun HBsAg (asosiy), anti-HBc va anti-HBs uchtalikda ishlatiladi.»"
+  },
+  {
+   "q": "Sirtlarni dezinfeksiya qilishda natriy gipoxlorit necha foizli bo'ladi?",
+   "c": "0,5 foizli",
+   "w": [
+    "10 foizli",
+    "1–10 foizli",
+    "4–6 foizli"
+   ],
+   "x": "«Sirtlarni 0,5 foizli natriy gipoxlorit bilan dezinfeksiya qilish HBV ni inaktivlaydi.»"
+  }
+ ],
+ "074": [
+  {
+   "q": "Teskari transkripsiya bilan ko'payuvchi DNK viruslari qaysilar?",
+   "c": "Gepadnaviruslar",
+   "w": [
+    "Parvoviruslar",
+    "Anelloviruslar",
+    "Poliomavirus"
+   ],
+   "x": "«teskari transkripsiya bilan ko'payuvchi (gepadnaviruslar, ko'prik: DNK-RNK)»"
+  },
+  {
+   "q": "Bir zanjirli DNK viruslariga qaysilar kiradi?",
+   "c": "Parvovirus va anelloviruslar",
+   "w": [
+    "Gerpes va adenovirus",
+    "Papilloma va poliomavirus",
+    "Poks va bakteriofaglar"
+   ],
+   "x": "«bir zanjirli (ssDNA: parvovirus, anelloviruslar)»"
+  },
+  {
+   "q": "Adenovirus genomi qancha juft asosdan iborat?",
+   "c": "Taxminan 36 ming",
+   "w": [
+    "Taxminan 8 ming",
+    "Taxminan 200 ming",
+    "Taxminan 125 ming"
+   ],
+   "x": "«papillomavirus 8 ming, adenovirus 36 ming, gerpes viruslari 125–240 ming»"
+  },
+  {
+   "q": "Qaysi DNK viruslari sitoplazmada ko'payadi?",
+   "c": "Poks viruslar",
+   "w": [
+    "Gerpes viruslar",
+    "Adenoviruslar",
+    "Papillomaviruslar"
+   ],
+   "x": "«Ko'pchilik DNK viruslari hujayra yadrosida ko'payadi va hujayra DNK-polimerazasidan foydalanadi (gerpes, adeno, papilloma, parvo). Poks viruslar sitoplazmada ko'payadi,»"
+  },
+  {
+   "q": "HSV va CMV da dori chidamliligi qaysi genlardagi mutatsiyaga bog'liq?",
+   "c": "Polimeraza yoki timidinkinaza genlari",
+   "w": [
+    "Kapsid oqsillarini kodlovchi genlar",
+    "Erta regulyator va ferment genlari",
+    "Kech strukturaviy oqsil genlari"
+   ],
+   "x": "«DNK-polimerazaning tuzatish faolligi tufayli mutatsiya kam, lekin antiviral davoda polimeraza yoki timidinkinaza genlarida mutatsiyalar chidamlilik beradi (HSV, CMV).»"
+  },
+  {
+   "q": "Latent gerpes DNKsi qaysi shaklda saqlanadi?",
+   "c": "Yadroda epizom shaklda",
+   "w": [
+    "Sitoplazmada epizom shaklda",
+    "Genomga qo'shilgan shaklda",
+    "Yadroda superspiral shaklda"
+   ],
+   "x": "«Latent DNK epizom shaklda yadroda saqlanadi, aktiv ekspressiyasi cheklangan.»"
+  },
+  {
+   "q": "Kaposhi sarkomasini qaysi virus chaqiradi?",
+   "c": "HHV-8 virusi",
+   "w": [
+    "EBV virusi",
+    "HBV virusi",
+    "HPV virusi"
+   ],
+   "x": "«HPV (bachadon bo'yni), EBV (Burkitt limfomasi, nazofaringeal karsinoma), HBV (jigar saratoni), HHV-8 (Kaposhi sarkomasi), poliomavirus (Merkel hujayrali).»"
+  },
+  {
+   "q": "Qobiqsiz DNK viruslariga qaysilar kiradi?",
+   "c": "Adeno, parvo, papilloma, poliomavirus",
+   "w": [
+    "Gerpes, poks, gepadnavirus",
+    "Adeno, gerpes, papilloma, poliomavirus",
+    "Poks, parvo, papilloma, poliomavirus"
+   ],
+   "x": "«Qobiqsiz DNK viruslari (adeno, parvo, papilloma, poliomavirus) juda chidamli, dezinfektantlar va quritishga bardosh beradi.»"
+  },
+  {
+   "q": "Gepatit B virusi tashqi muhitda qancha yuqumli qoladi?",
+   "c": "Bir hafta",
+   "w": [
+    "24–36 soat",
+    "Bir soat",
+    "8 soat"
+   ],
+   "x": "«gepatit B virusi tashqi muhitda bir hafta yuqumli qoladi»"
+  },
+  {
+   "q": "Gerpes viruslari hujayradan qanday chiqadi?",
+   "c": "Yadro membranasidan kurtaklanadi",
+   "w": [
+    "Sitoplazma membranasidan kurtaklanadi",
+    "Apoptoz orqali chiqadi",
+    "Hujayra yadrosiga kiradi"
+   ],
+   "x": "«zarrachalar yig'iladi va hujayradan chiqadi. Gerpes viruslari yadro membranasidan kurtaklanadi.»"
+  },
+  {
+   "q": "Gerpes viruslari qaysi molekulalar miqdorini kamaytiradi?",
+   "c": "MHC-I molekulalarini",
+   "w": [
+    "Interferon molekulalarini",
+    "Antigen molekulalarini",
+    "Kapsid molekulalarini"
+   ],
+   "x": "«Gerpes viruslari MHC-I molekulalarini kamaytiradi, sitokinlarga o'xshash oqsillar ishlab chiqaradi, komplementni to'sadi va latentlikda immun tizimga ko'rinmaydi.»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Immunoxromatografiya natijani qanday ko'rinishda beradi?",
+   "c": "Test tasmasida rangli chiziq",
+   "w": [
+    "Kassetada miqdoriy ko'rsatkich",
+    "Test tasmasida qizil nuqta",
+    "Test tasmasida rangli eritma"
+   ],
+   "x": "«Natija test tasmasida rangli chiziq ko'rinishida beriladi.»"
+  },
+  {
+   "q": "Test chizig'ida kompleksni nima ushlaydi?",
+   "c": "Qo'zg'almas antitelo",
+   "w": [
+    "Oltin nanozarracha",
+    "Ekstraksion bufer",
+    "Yutuvchi yostiq"
+   ],
+   "x": "«kompleks test chizig'idagi qo'zg'almas antitelo tomonidan ushlanadi»"
+  },
+  {
+   "q": "Oltin zarrachali antitelo qaysi yostiqda joylashgan?",
+   "c": "Konyugat yostig'ida",
+   "w": [
+    "Namuna yostig'ida",
+    "Yutuvchi yostiqda",
+    "Plastik kassetada"
+   ],
+   "x": "«konyugat yostig'i (oltin zarrachalar bilan antitelo)»"
+  },
+  {
+   "q": "Antitelolarni aniqlaydigan test formati qaysi?",
+   "c": "Bilvosita format",
+   "w": [
+    "Sendvich format",
+    "Raqobatli format",
+    "Kombinatsiyalangan format"
+   ],
+   "x": "«Sendvich format antigenni (SARS-CoV-2, gripp, HBsAg) aniqlaydi, raqobatli format kichik molekulalarni aniqlaydi, bilvosita format antitelolarni (OIV, dengi, sifilis) aniqlaydi.»"
+  },
+  {
+   "q": "Muddati o'tgan test bilan nima qilinadi?",
+   "c": "Ishlatilmaydi",
+   "w": [
+    "Test kassetasi bilan almashtiriladi",
+    "Bufer qo'shib ishlatiladi",
+    "Muzlatib qo'yiladi"
+   ],
+   "x": "«Muddati o'tgan test ishlatilmaydi, partiya raqami yozib qo'yiladi.»"
+  },
+  {
+   "q": "Xira test chizig'i qanday natija hisoblanadi?",
+   "c": "Musbat",
+   "w": [
+    "Manfiy",
+    "Yaroqsiz",
+    "Shubhali"
+   ],
+   "x": "«Xira test chizig'i ham musbat hisoblanadi.»"
+  },
+  {
+   "q": "Qaysi holatda test yaroqsiz hisoblanadi?",
+   "c": "Nazorat chizig'i yo'q bo'lsa",
+   "w": [
+    "Test chizig'i xira bo'lsa",
+    "Faqat nazorat chizig'i ko'ringanda",
+    "Ikkala chiziq ham ko'rinsa"
+   ],
+   "x": "«Test chizig'i bilan nazorat chizig'i musbat natija, faqat nazorat chizig'i manfiy, nazorat yo'q bo'lsa yaroqsiz.»"
+  },
+  {
+   "q": "Oltin nanozarrachalar taxminan qancha o'lchamda bo'ladi?",
+   "c": "Taxminan 20–40 nm",
+   "w": [
+    "Taxminan 45–55 nm",
+    "Taxminan 10–20 nm",
+    "Taxminan 8–10 nm"
+   ],
+   "x": "«Oltin nanozarrachalar (taxminan 20–40 nm) antitelolarga bog'lanib, to'planganda qizil-binafsha rang beradi»"
+  },
+  {
+   "q": "Testlar qaysi sharoitda saqlanadi?",
+   "c": "Quruq joyda, 2–30 °C haroratda",
+   "w": [
+    "Nam joyda, xona haroratida",
+    "Muzlatib, quruq joyda",
+    "Quruq joyda, 36–37 °C haroratda"
+   ],
+   "x": "«ishlab chiqaruvchi ko'rsatgan haroratda (odatda 2–30 °C) quruq joyda saqlanadi.»"
+  },
+  {
+   "q": "Uyda tekshirishning afzalligi nima?",
+   "c": "Skrining qamrovini oshiradi",
+   "w": [
+    "Sezgirlikni oshiradi",
+    "Tashxisni tasdiqlaydi",
+    "Natijani miqdoriy qiladi"
+   ],
+   "x": "«Uyda tekshirish (SARS-CoV-2, OIV so'lak testlari) skrining qamrovini oshiradi, stigmani kamaytiradi.»"
+  },
+  {
+   "q": "Multipleks testlar nimani aniqlaydi?",
+   "c": "Bir namunadan bir nechta virusni",
+   "w": [
+    "Bir virusning bir nechta turini",
+    "Bir nechta namunadan bitta virusni",
+    "Bir namunadagi bitta antigenni"
+   ],
+   "x": "«Multipleks testlar bir namunadan bir nechta virusni aniqlaydi»"
+  }
+ ]
+}

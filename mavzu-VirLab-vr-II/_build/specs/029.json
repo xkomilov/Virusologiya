@@ -1,0 +1,134 @@
+{
+ "number": 29,
+ "title": "29. PZRni amalga oshirishning asosiy tamoyillari (xonalar, jihozlar, xodimlar va boshqalar).",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Polimeraza zanjirli reaksiya (PZR) nuklein kislotaning ma'lum bo'lagini bir necha soat ichida million martalab ko'paytiradigan usul. U juda sezgir, shu sababli kontaminatsiyaga ham juda moyil. Natija to'g'riligi xonalar, jihozlar, xodimlar va ish usuli tamoyillariga qat'iy amal qilishga bog'liq. [1, 2]",
+    "Ushbu mavzuda PZR mohiyati, xonalar tashkiloti, oqim yo'nalishi, jihozlar, xodimlar, namuna, reagentlar, nazorat, kontaminatsiyani oldini olish, natijani talqin qilish, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "PZR mohiyati",
+   "content": [
+    "PZR har siklda uch bosqichdan iborat: denaturatsiya (DNK ikki zanjirini ajratish, 94–95 °C), primerlar bog'lanishi (50–65 °C) va elongatsiya (DNK-polimeraza yordamida zanjirni uzaytirish, 72 °C). 30–40 siklda nishon bo'lak eksponensial ko'payadi. [1, 3]",
+    "RNK viruslari uchun avval teskari transkriptaza RNKdan komplementar DNK (kDNK) hosil qiladi (RT-PZR). Real vaqtli PZR fluoressensiya orqali ko'payishni kuzatadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xonalar tashkiloti",
+   "content": [
+    "PZR laboratoriyasi bir yo'nalishli oqim tamoyiliga qurilgan: alohida xonalar namunani qabul qilish va nuklein kislota ajratish, reagent aralashmasini tayyorlash va amplifikatsiya (tahlil) uchun. Ish faqat toza xonadan iflos tomonga, hech qachon teskari yo'nalishda. [1, 5]",
+    "Real vaqtli PZR yopiq tizim bo'lgani uchun amplikon bilan kontakt kamroq, lekin zonalash saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Havo oqimi va ventilyatsiya",
+   "content": [
+    "Toza xonada musbat, amplifikatsiya xonasida manfiy bosim saqlanishi mumkin, shu bilan havo toza zonadan chiqib ketmaydi. Eshiklar yopiq, shamollatish tizimi zonalar orasida havo almashtirmaydi. Kondensatsiya va chang kamaytiriladi. [2, 5]",
+    "UV lampa va HEPA filtr havoni tozalaydi. Xonalarda tozalik doimiy nazorat qilinadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Jihozlar",
+   "content": [
+    "Har xonaning o'z jihozlari bo'lishi kerak: pipetkalar, markazdan qochirgich, vorteks, muzlatgich, shkaf yoki boks, xalat, qo'lqop. Jihozlar belgilanadi (rang bilan) va boshqa xonaga olib o'tilmaydi. Termosikler va kompyuter faqat amplifikatsiya xonasida. [1, 2]",
+    "Jihozlar muntazam kalibrovka va tozalashdan o'tadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Xodimlar",
+   "content": [
+    "PZRda ishlovchi xodim maxsus tayyorlangan bo'ladi: usulni biladi, kontaminatsiya xavfini tushunadi, biologik xavfsizlikka amal qiladi. Malaka muntazam baholanadi. Bir kunda avval toza zonada, keyin iflos zonada ishlash tartibi saqlanadi, teskarisi taqiqlanadi. [1, 2]",
+    "Zonaga o'tishda xalat va qo'lqop almashtiriladi. Amplifikatsiya zonasidan toza zonaga qaytish mumkin emas. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Namuna va nuklein kislota ajratish",
+   "content": [
+    "Namuna tegishli idishda, sovuq zanjirda keladi, ikki marta identifikatsiya qilinadi. Nuklein kislota ajratish usullari: kolonka, magnit zarrachalar, avtomatik stansiyalar. Ajratish sifati nuklein kislota tozaligi va miqdorini belgilaydi. Ingibitorlar (geparin, gemoglobin) olib tashlanishi kerak. [1, 2]",
+    "RNK nukleazalarga juda sezgir, shu sababli RNaza-erkin muhitda ishlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Reagentlar va ularni tayyorlash",
+   "content": [
+    "Reagentlar yuqori sifatli, DNaza/RNaza-free bo'ladi. Aralashma muz ustida toza zonada tayyorlanadi, alikvotlanadi, ko'p marta eritilmaydi. Primerlar va zondlar o'ziga xos va validatsiyalangan bo'lishi kerak. Ichki nazorat har namunaga qo'shiladi. [1, 2]",
+    "Reagent seriyasi o'zgarganda sifati tekshiriladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Nazorat namunalari",
+   "content": [
+    "Har seriyada: manfiy nazorat (reagentlar kontaminatsiyasini tekshiradi), musbat nazorat (reaksiya ishlashini tasdiqlaydi), ichki nazorat (ingibitorlar va ajratish xatosini topadi), ekstraksion nazorat. Real vaqtli PZRda kalibrovka egri chizig'i miqdoriy tahlilga kerak. [1, 2]",
+    "Nazorat natijasi kutilganidek bo'lmasa, seriya natijalari qabul qilinmaydi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Kontaminatsiyani oldini olish",
+   "content": [
+    "Eng katta xavf amplikonlar bilan ifloslanish. Chora: zonalash, bir yo'nalishli oqim, filtrli uchlar, har namuna uchun yangi uch, naychalarni ehtiyotkorlik bilan ochish, ish yuzasini gipoxlorit bilan artish, UV nurlantirish, uratsil-DNK-glikozilaza tizimi. Amplikon zonasidan hech narsa chiqarilmaydi. [1, 5]",
+    "Kontaminatsiya aniqlanganda ishlash to'xtatiladi, zona tozalanadi va sabab topiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Natijani talqin qilish",
+   "content": [
+    "Natija nazorat to'g'ri o'tgandagina baholanadi. Real vaqtli PZRda Ct qiymati sikl soniga mutanosib: kichik Ct ko'p virusni bildiradi. Ichki nazorat yo'q bo'lsa, manfiy natija qabul qilinmaydi. Chegara yaqinidagi natija takrorlanadi. [1, 4]",
+    "Musbat natija faol infeksiyani bildirishi shart emas (o'lik virus RNKsi ham aniqlanadi). Klinika bilan taqqoslanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Ichki nazorat va tashqi sifat baholash (raund testlari) ishtirok etish, validatsiya (sezgirlik, o'ziga xoslik, aniqlash chegarasi), jurnallar, audit va xodim malakasini baholash PZR laboratoriyasi sifat tizimi tarkibiga kiradi. Natijalar va nazorat tendensiyalari kuzatiladi. [2, 6]",
+    "Nomuvofiqlik va tuzatuvchi harakatlar yozib boriladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Namuna bilan ishlash biologik xavfsizlik shkafida, himoya vositalarida o'tkaziladi. Nuklein kislota ajratishda lizis yuqumlilikni kamaytiradi, lekin tasdiqlangan inaktivatsiya kerak. Chiqindi dezinfeksiya qilinadi. [5, 8]",
+    "Xodimlar emlanadi va avariya tartibini biladi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "PZR turlari va ularning xonalarga ta'siri",
+   "content": [
+    "Oddiy PZR amplikonni gel elektroforezda aniqlaydi, shu sababli naychalarni ochish xavfi yuqori va amplifikatsiya zonasi qat'iy ajratilgan bo'ladi. Real vaqtli PZR yopiq tizimda ishlaydi, amplikon bilan kontakt kam, lekin musbat nazorat va yuqori konsentratsiyali namunalar kontaminatsiya manbai bo'lishi mumkin. [1, 2]",
+    "Ichki o'rnatilgan (nested) PZR kontaminatsiyaga eng moyil. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Validatsiya va verifikatsiya",
+   "content": [
+    "Yangi test yoki reagent ishlatishdan oldin sezgirlik, o'ziga xoslik, aniqlash chegarasi, takrorlanuvchanlik tekshiriladi. Natijalar yozib qo'yiladi. Reagent seriyasi o'zgarganda verifikatsiya takrorlanadi. Validatsiya o'tmagan test tashxis uchun ishlatilmaydi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Namuna oqimi va ishni rejalashtirish",
+   "content": [
+    "Ishni rejalashtirishda bir kunda toza zonadan boshlab, namunalar ketma-ket o'tadi. Yuqori musbat ehtimolli namunalar oxirida ishlanadi, nazorat namunalari esa plastinkada namunalar orasida joylashtiriladi. Jarayon har bosqichda qayd etiladi va ishlov vaqti kuzatiladi. [1, 2]",
+    "Katta partiyalarda avtomatik tizimlar xodimning qo'l mehnatini va xatoni kamaytiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "PZR sezgir usul bo'lib, uning tamoyillari: zonalarga ajratilgan xonalar va bir yo'nalishli oqim, har zonaga alohida jihozlar, o'qitilgan xodimlar, sifatli reagentlar va nazorat namunalari, kontaminatsiyani oldini olish, to'g'ri talqin, sifat nazorati va xavfsizlik. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Sanger F., Nicklen S., Coulson A.R. DNA sequencing with chain-terminating inhibitors. Proceedings of the National Academy of Sciences, 74(12): 5463-5467. DOI: 10.1073/pnas.74.12.5463, 1977.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

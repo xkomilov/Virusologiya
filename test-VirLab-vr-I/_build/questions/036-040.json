@@ -1,0 +1,562 @@
+{
+ "036": [
+  {
+   "q": "Antroponoz infeksiyalarda qo'zg'atuvchining manbai va rezervuari kim?",
+   "c": "odamning o'zi",
+   "w": [
+    "kasal hayvonlar",
+    "tashuvchi hayvonlar",
+    "bolalar muassasasi"
+   ],
+   "x": "«Antroponoz infeksiyalar faqat odamga xos bo'lib, qo'zg'atuvchining manbai va rezervuari odamning o'zi»"
+  },
+  {
+   "q": "Poliomielit qaysi yuqish yo'li bilan tarqaladi?",
+   "c": "fekal-oral yo'l",
+   "w": [
+    "aerogen yo'l",
+    "parenteral yo'l",
+    "vertikal yo'l"
+   ],
+   "x": "«Antroponoz virusli infeksiyalar yuqish mexanizmiga qarab ajratiladi: aerogen yo'l (gripp, qizamiq, suvchechak), fekal-oral (poliomielit, gepatit A, rotavirus)»"
+  },
+  {
+   "q": "Qizamiqni nazorat qilish uchun emlash qamrovi qanchadan oshishi kerak?",
+   "c": "95 foizdan oshishi",
+   "w": [
+    "50 foizdan oshishi",
+    "75 foizdan oshishi",
+    "85 foizdan oshishi"
+   ],
+   "x": "«Qizamiq eng yuqumli virus infeksiyalaridan biri bo'lib, emlash qamrovi 95 foizdan oshishi kerak»"
+  },
+  {
+   "q": "Chin chechak qanday infeksiya bo'lgani sababli yo'q qilindi?",
+   "c": "antroponoz infeksiya",
+   "w": [
+    "zoonoz infeksiya",
+    "latent infeksiya",
+    "vertikal infeksiya"
+   ],
+   "x": "«Chin chechak antroponoz bo'lgani uchun yo'q qilindi. Qo'shimcha hayvon rezervuari yo'q bo'lsa, kasallikni yo'q qilish osonlashadi»"
+  },
+  {
+   "q": "Fekal-oral viruslarning qaysi xususiyati ularni tashqi muhitda uzoq saqlaydi?",
+   "c": "qobiqsiz bo'lgani",
+   "w": [
+    "belgisiz bo'lgani",
+    "latent bo'lgani",
+    "mavsumiy bo'lgani"
+   ],
+   "x": "«Qobiqsiz bo'lgani uchun viruslar tashqi muhitda uzoq saqlanadi»"
+  },
+  {
+   "q": "Qaysi infeksiyalar kichik populyatsiyada ham saqlanadi?",
+   "c": "surunkali va latent infeksiyalar",
+   "w": [
+    "qisqa aerogen infeksiyalar",
+    "vertikal va parenteral infeksiyalar",
+    "fekal-oral infeksiyalar"
+   ],
+   "x": "«Surunkali va latent infeksiyalar, masalan gerpes, OIV, gepatit B, kichik populyatsiyada ham saqlanadi»"
+  },
+  {
+   "q": "Qaysi viruslardan keyin immunitet qisqa bo'ladi?",
+   "c": "gripp va rinovirus",
+   "w": [
+    "qizamiq va parotit",
+    "suvchechak va parotit",
+    "gepatit B va gerpes"
+   ],
+   "x": "«qizamiq, suvchechak va parotitdan keyin umrbod, gripp, rinovirus va respirator sinsitial virusdan keyin qisqa»"
+  },
+  {
+   "q": "Poliomielitda laborator tashxis uchun nima ishlatiladi?",
+   "c": "axlatdan virusni ajratish",
+   "w": [
+    "serologik va molekulyar markerlar",
+    "IgM antitelo aniqlash",
+    "genotiplash va sekvenirlash"
+   ],
+   "x": "«Qizamiq va qizilchada IgM, poliomielitda axlatdan virusni ajratish, gepatitda serologik va molekulyar markerlar ishlatiladi»"
+  },
+  {
+   "q": "Qaysi infeksiyalar yo'q qilishga eng mos?",
+   "c": "antroponoz infeksiyalar",
+   "w": [
+    "zoonoz infeksiyalar",
+    "vertikal infeksiyalar",
+    "surunkali infeksiyalar"
+   ],
+   "x": "«Antroponoz infeksiyalar yo'q qilishga eng mos: hayvon rezervuari bo'lmaydi, samarali vaksina bor, belgilar aniq va tashxis oson bo'lsa»"
+  },
+  {
+   "q": "Yo'q qilish dasturlarida qaysi omil to'siq bo'ladi?",
+   "c": "belgisiz tashuvchilik",
+   "w": [
+    "aniq belgilar mavjud",
+    "samarali vaksina bor",
+    "tashxis oson bo'lsa"
+   ],
+   "x": "«To'siqlar: belgisiz tashuvchilik, vaksina qamrovining pastligi, siyosiy va ijtimoiy omillar»"
+  },
+  {
+   "q": "Parenteral infeksiyalarda qaysi nazorat choralari qo'llanadi?",
+   "c": "xavfsiz injeksiya va qon nazorati",
+   "w": [
+    "emlash va kasallarni ajratish",
+    "gigiyena va ichimlik suvi sifati",
+    "ventilyatsiya, niqob va kuzatish"
+   ],
+   "x": "«aerogenda emlash va ajratish, fekal-oralda gigiyena va suv sifati, parenteralda xavfsiz injeksiya va qon nazorati»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Adenovirus kapsidi nechta kapsomerdan iborat?",
+   "c": "252 ta kapsomerdan",
+   "w": [
+    "240 ta kapsomerdan",
+    "12 ta kapsomerdan",
+    "60 ta kapsomerdan"
+   ],
+   "x": "«Kapsid 252 kapsomerdan iborat: 240 ta geksonlar qirralar va yoqlarni, 12 ta pentonlar uchlarni hosil qiladi»"
+  },
+  {
+   "q": "Adenovirus kapsidining uchlarini qaysi tuzilmalar hosil qiladi?",
+   "c": "12 ta pentonlar",
+   "w": [
+    "240 ta geksonlar",
+    "252 ta kapsomerlar",
+    "tashqi tolalar"
+   ],
+   "x": "«12 ta pentonlar uchlarni hosil qiladi. Har bir pentonga tola chiqib turadi. Ichida chiziqli ikki zanjirli DNK oqsillar bilan bog'langan»"
+  },
+  {
+   "q": "Geksonlar nimani belgilaydi?",
+   "c": "guruhga xos antigenni",
+   "w": [
+    "turga xos antigenni",
+    "hujayra retseptorini",
+    "gemagglyutinatsiyalovchi xususiyatni"
+   ],
+   "x": "«Geksonlar guruhga xos antigen va toksik ta'sirni belgilaydi, pentonlar va tolalar gemagglyutinatsiyalovchi xususiyat hamda turga xos antigen»"
+  },
+  {
+   "q": "Odam adenoviruslari nechta turga bo'linadi?",
+   "c": "yetti turga",
+   "w": [
+    "ikki turga",
+    "besh turga",
+    "ellik turga"
+   ],
+   "x": "«Odam adenoviruslari Mastadenovirus avlodiga kiradi va A dan G gacha yetti turga bo'linadi»"
+  },
+  {
+   "q": "Qaysi tur ichak infeksiyalari bilan bog'liq?",
+   "c": "F turi",
+   "w": [
+    "D turi",
+    "E turi",
+    "A turi"
+   ],
+   "x": "«B va E turlar nafas yo'llari, F turi ichak, D turi ko'z, B turi siydik yo'llari infeksiyalari bilan bog'liq»"
+  },
+  {
+   "q": "Adenoviruslar hujayra kulturasida qanday shaklda ko'payadi?",
+   "c": "uzumsimon to'plamlar shaklida",
+   "w": [
+    "yadroda kiritmalar shaklida",
+    "qirralar va yoqlar shaklida",
+    "tolalar shaklida"
+   ],
+   "x": "«Adenoviruslar odam hujayra kulturalarida, masalan HEp-2 va HeLa, sitopatik ta'sir bilan, hujayralarning uzumsimon to'plamlari shaklida ko'payadi»"
+  },
+  {
+   "q": "Latent adenovirus infeksiyasi qayerda saqlanishi mumkin?",
+   "c": "bodomcha bezi va limfa to'qimasida",
+   "w": [
+    "ichak va siydik yo'llarida",
+    "nafas yo'llari shilliq qavatida",
+    "ko'z konyunktivasida"
+   ],
+   "x": "«Latent infeksiya bodomcha bezi va limfa to'qimasida saqlanishi mumkin»"
+  },
+  {
+   "q": "Immun tanqisligida og'ir adenovirus infeksiyasida qaysi dori qo'llanadi?",
+   "c": "sidofovir yoki brinsidofovir",
+   "w": [
+    "antiviral ko'z tomchilari",
+    "sovuq kompress, antibiotiklar",
+    "simptomatik davolash"
+   ],
+   "x": "«Immun tanqisligida og'ir infeksiyalarda sidofovir yoki brinsidofovir qo'llanadi, ba'zan adenovirusga xos T-hujayra terapiyasi»"
+  },
+  {
+   "q": "Harbiy xizmatchilarda qaysi turlarga qarshi tirik og'iz vaksinasi qo'llanadi?",
+   "c": "4 va 7 turlarga qarshi",
+   "w": [
+    "B va E turlarga qarshi",
+    "1 va 2 turlarga qarshi",
+    "F va D turlarga qarshi"
+   ],
+   "x": "«Adenovirus uchun harbiy xizmatchilarda 4 va 7 turlarga qarshi tirik og'iz vaksinasi qo'llanadi, aholi uchun keng emlash yo'q»"
+  },
+  {
+   "q": "Adenovirus vektorlarining qaysi kamchiligi samarani pasaytiradi?",
+   "c": "oldindan mavjud antitelolar",
+   "w": [
+    "genomi o'zgartiriladi",
+    "oson ko'payadi va tarqaladi",
+    "bo'linmaydigan hujayralarni zararlaydi"
+   ],
+   "x": "«Kamchiligi: oldindan mavjud antitelolar samarani pasaytiradi, immun reaksiya kuchli bo'ladi»"
+  },
+  {
+   "q": "Adenovirus DNKsini eng sezgir aniqlaydigan usul qaysi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "immunoferment tahlili",
+    "gemagglyutinatsiyani to'xtatish",
+    "serotip bo'yicha neytrallash"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi virus DNKsini aniqlaydi va eng sezgir usul»"
+  }
+ ],
+ "038": [
+  {
+   "q": "OIV qaysi oilaga kiradi?",
+   "c": "Retroviridae oilasiga",
+   "w": [
+    "Lentivirus oilasiga",
+    "Orthoretrovirinae oilasiga",
+    "SIV oilasiga"
+   ],
+   "x": "«OIV Retroviridae oilasi, Orthoretrovirinae kenja oilasi, Lentivirus avlodiga kiradi»"
+  },
+  {
+   "q": "OIV-1 qaysi virusdan kelib chiqqan?",
+   "c": "shimpanze virusidan",
+   "w": [
+    "qorakuya maymun virusidan",
+    "mushuk lentivirusidan",
+    "echki lentivirusidan"
+   ],
+   "x": "«OIV-1 shimpanze (SIVcpz), OIV-2 qorakuya maymun (SIVsmm) virusidan kelib chiqqan»"
+  },
+  {
+   "q": "OIV-2 asosan qayerda uchraydi?",
+   "c": "G'arbiy Afrikada",
+   "w": [
+    "Janubiy Afrikada",
+    "Sharqiy Afrikada",
+    "Janubi-Sharqiy Osiyoda"
+   ],
+   "x": "«OIV-2 asosan G'arbiy Afrikada uchraydi, kam yuqumli, kasallik sekinroq rivojlanadi»"
+  },
+  {
+   "q": "Pandemiyaning 90 foizdan ortiq qismini qaysi guruh keltirib chiqaradi?",
+   "c": "M guruhi",
+   "w": [
+    "N guruhi",
+    "O guruhi",
+    "P guruhi"
+   ],
+   "x": "«M guruhi pandemiyaning 90 foizdan ortiq qismini keltirib chiqaradi»"
+  },
+  {
+   "q": "Subtip C qaysi hududlarda eng ko'p uchraydi?",
+   "c": "Janubiy Afrika va Hindistonda",
+   "w": [
+    "Shimoliy Amerika va Yevropada",
+    "Sharqiy Afrikada",
+    "G'arbiy Afrikada"
+   ],
+   "x": "«Subtip B Shimoliy Amerika va Yevropada, C Janubiy Afrika va Hindistonda eng ko'p, A va D Sharqiy Afrikada»"
+  },
+  {
+   "q": "Aylanuvchi rekombinant shakl kamida nechta bog'liq bo'lmagan holatda aniqlanishi kerak?",
+   "c": "kamida uch holatda",
+   "w": [
+    "kamida ikki holatda",
+    "kamida to'rt holatda",
+    "kamida 25 holatda"
+   ],
+   "x": "«CRF kamida uch bog'liq bo'lmagan holatda aniqlanishi kerak»"
+  },
+  {
+   "q": "Tropizm testi qaysi dorilarni tayinlashdan oldin o'tkaziladi?",
+   "c": "CCR5 antagonistlari",
+   "w": [
+    "proteaza ingibitorlari",
+    "integraza ingibitorlari",
+    "teskari transkriptaza ingibitorlari"
+   ],
+   "x": "«Tropizm testi CCR5 antagonistlari (maravirok) tayinlashdan oldin o'tkaziladi»"
+  },
+  {
+   "q": "OITS bosqichida CD4 limfotsitlar soni qancha bo'ladi?",
+   "c": "200 hujayra/mkl dan past",
+   "w": [
+    "500 hujayra/mkl dan yuqori",
+    "200–499 hujayra/mkl",
+    "300 hujayra/mkl dan past"
+   ],
+   "x": "«OITS bosqichida CD4 limfotsitlar soni 200 hujayra/mkl dan past yoki OITS-indikator kasalliklar paydo bo'ladi»"
+  },
+  {
+   "q": "JSST klinik tasnifining 3-bosqichiga qaysi holatlar kiradi?",
+   "c": "sil va surunkali diareya",
+   "w": [
+    "herpes zoster",
+    "umumiy limfadenopatiya",
+    "OITS indikator kasalliklari"
+   ],
+   "x": "«3-bosqich (o'rta og'irlikdagi: sil, og'ir bakterial infeksiyalar, surunkali diareya)»"
+  },
+  {
+   "q": "CDC tasnifida C kategoriyasi nimani bildiradi?",
+   "c": "OITS indikator holatlari",
+   "w": [
+    "belgisiz yoki o'tkir",
+    "simptomatik, OITS bo'lmagan",
+    "CD4 500 dan yuqori"
+   ],
+   "x": "«klinik kategoriyalar A (belgisiz yoki o'tkir), B (simptomatik, OITS bo'lmagan), C (OITS indikator holatlari)»"
+  },
+  {
+   "q": "Virus yuklamasi aniqlanmaydigan darajada bo'lsa, yuqish xavfi qanday?",
+   "c": "yuqish xavfi yo'q",
+   "w": [
+    "yuqish xavfi yuqori",
+    "yuqish xavfi past",
+    "xavf guruhi 3"
+   ],
+   "x": "«Virus yuklamasi aniqlanmaydigan darajada bo'lsa, yuqish xavfi yo'q (U=U)»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Tirik vaksinalarda qaysi antigen ko'payadi?",
+   "c": "susaytirilgan virus",
+   "w": [
+    "o'ldirilgan virus",
+    "tozalangan antigen",
+    "adjuvant"
+   ],
+   "x": "«Tirik vaksinalarda susaytirilgan virus ko'payadi, inaktivlangan vaksinalarda esa o'ldirilgan yoki tozalangan antigen ishlatiladi»"
+  },
+  {
+   "q": "Inaktivlangan vaksinalarda ko'payish qobiliyati qaysi moddalar bilan yo'qotiladi?",
+   "c": "formalin va beta-propiolakton",
+   "w": [
+    "alyuminiy tuzlari",
+    "immunoglobulin va steroid",
+    "past harorat va passaj"
+   ],
+   "x": "«kimyoviy (formalin, beta-propiolakton) yoki fizik usulda ko'payish qobiliyati yo'qotilgan, lekin antigenligi saqlangan zarrachalardan iborat»"
+  },
+  {
+   "q": "Inaktivlangan vaksinalarda qaysi adjuvant ishlatiladi?",
+   "c": "alyuminiy tuzlari",
+   "w": [
+    "formalin",
+    "beta-propiolakton",
+    "immunoglobulin"
+   ],
+   "x": "«Immunitetni uzoq saqlash uchun bir necha doza va adjuvant (alyuminiy tuzlari) kerak»"
+  },
+  {
+   "q": "Tirik vaksina virusi qanday usullar bilan susaytiriladi?",
+   "c": "passaj yoki genetik usul",
+   "w": [
+    "formalin yoki fizik usul",
+    "adjuvant yoki alyuminiy tuzlari",
+    "immunoglobulin yoki sovuq zanjir"
+   ],
+   "x": "«Susaytirish hujayra kulturasida ketma-ket passaj (past haroratda, begona hujayrada) yoki genetik usul bilan amalga oshiriladi»"
+  },
+  {
+   "q": "Cutter hodisasi (1955) qaysi sababdan kasallik chaqirgan?",
+   "c": "inaktivlash to'liq bo'lmagan",
+   "w": [
+    "virulentlik qayta tiklangan",
+    "sovuq zanjir buzilgan",
+    "homiladorlikda berilgan"
+   ],
+   "x": "«Tarixda inaktivlash to'liq bo'lmagan vaksinalar (Cutter hodisasi, 1955) kasallik chaqirgan»"
+  },
+  {
+   "q": "Ikki tirik vaksina bir kunda berilmasa, oraliq qancha saqlanadi?",
+   "c": "kamida 4 hafta",
+   "w": [
+    "kamida 1 hafta",
+    "kamida 2 hafta",
+    "kamida 8 hafta"
+   ],
+   "x": "«Bir vaqtda ikki tirik vaksina bir kunda beriladi yoki kamida 4 hafta oraliq saqlanadi»"
+  },
+  {
+   "q": "Adjuvantli vaksinalar nima sababdan muzlatilmaydi?",
+   "c": "muzlatilganda buziladi",
+   "w": [
+    "yorug'likka sezgir",
+    "virulentlik tiklanadi",
+    "sovuq zanjir kerak emas"
+   ],
+   "x": "«Inaktivlangan vaksinalar 2–8 °C da saqlanadi, muzlatilmaydi (adjuvantli vaksinalar muzlatilganda buziladi)»"
+  },
+  {
+   "q": "Og'iz poliomielit vaksinasi virusi atrofdagilarga tarqalsa, qanday himoya yuzaga keladi?",
+   "c": "jamoaviy himoya",
+   "w": [
+    "shilliq qavat immuniteti",
+    "gumoral immunitet",
+    "hujayraviy immunitet"
+   ],
+   "x": "«ba'zan atrofdagilarga vaksina virusi tarqalib, jamoaviy himoya (og'iz poliomielit vaksinasi)»"
+  },
+  {
+   "q": "Qaysi vaksina turi rekombinant oqsil asosida tayyorlanadi?",
+   "c": "subbirlik vaksinalar",
+   "w": [
+    "konyugat vaksinalar",
+    "vektorli vaksinalar",
+    "mRNK vaksinalar"
+   ],
+   "x": "«Zamonaviy vaksinalar subbirlik (rekombinant oqsil: gepatit B, papilloma), konyugat (pnevmokokk), vektorli (Ebola, COVID-19), mRNK va DNK vaksinalar»"
+  },
+  {
+   "q": "Qaysi vaksinada virulentlikni qayta tiklash xavfi mavjud?",
+   "c": "og'iz poliomielit vaksinasi",
+   "w": [
+    "Salk poliomielit vaksinasi",
+    "gepatit A vaksinasi",
+    "quturish vaksinasi"
+   ],
+   "x": "«Kamchiliklari: virulentlikni qayta tiklash xavfi (og'iz poliomielit vaksinasi, aylanuvchi vaksina kelib chiqishli virus)»"
+  },
+  {
+   "q": "Qaysi vaksina tabiiy infeksiyaga yaqin immun javob beradi?",
+   "c": "tirik vaksina",
+   "w": [
+    "inaktivlangan vaksina",
+    "subbirlik vaksina",
+    "konyugat vaksina"
+   ],
+   "x": "«Tirik vaksina tabiiy infeksiyaga yaqin immun javob beradi: gumoral (antitelolar) va hujayraviy (CD8 T-hujayralar) javob»"
+  }
+ ],
+ "040": [
+  {
+   "q": "RSV genomi qanday tuzilgan?",
+   "c": "manfiy qutbli bir zanjirli RNK",
+   "w": [
+    "manfiy qutbli ikki zanjirli RNK",
+    "manfiy qutbli bir zanjirli DNK",
+    "manfiy qutbli ikki zanjirli DNK"
+   ],
+   "x": "«RSV qobiqli, plevromorf, diametri 100–350 nm, manfiy qutbli bir zanjirli RNK (taxminan 15,2 ming nukleotid) saqlaydi»"
+  },
+  {
+   "q": "RSV genomi nechta oqsil hosil qiladi?",
+   "c": "11 ta oqsil",
+   "w": [
+    "10 ta oqsil",
+    "15 ta oqsil",
+    "3 ta oqsil"
+   ],
+   "x": "«Genom 10 gen kodlab, 11 oqsil hosil qiladi: NS1, NS2, N, P, M, SH, G, F, M2-1, M2-2, L»"
+  },
+  {
+   "q": "Neytrallovchi antitelolar uchun asosiy nishon qaysi oqsil?",
+   "c": "F oqsili",
+   "w": [
+    "G oqsili",
+    "N oqsili",
+    "L oqsili"
+   ],
+   "x": "«F oqsili saqlangan va neytrallovchi antitelolar uchun asosiy nishon, G oqsili o'zgaruvchan»"
+  },
+  {
+   "q": "RSV inkubatsiya davri qancha davom etadi?",
+   "c": "4–6 kun",
+   "w": [
+    "3–8 kun",
+    "1–3 kun",
+    "1–2 hafta"
+   ],
+   "x": "«Ko'z va burun shilliq qavatiga tegish yuqishni osonlashtiradi. Inkubatsiya 4–6 kun»"
+  },
+  {
+   "q": "RSV tashxisi uchun eng yaxshi namuna qaysi?",
+   "c": "burun-halqum aspirati yoki surtmasi",
+   "w": [
+    "balg'am yoki bronxoalveolyar yuvindi",
+    "hujayra kulturasi",
+    "virus transport muhiti"
+   ],
+   "x": "«Eng yaxshi namuna burun-halqum aspirati yoki surtmasi, kasallikning dastlabki kunlarida olinadi, chunki virus miqdori yuqori»"
+  },
+  {
+   "q": "Tezkor antigen testlari natijani qancha vaqtda beradi?",
+   "c": "15–30 daqiqada",
+   "w": [
+    "bir necha soatda",
+    "3–7 kunda",
+    "1–2 haftada"
+   ],
+   "x": "«Tezkor antigen testlari (immunoxromatografiya va immunofluoressensiya) burun-halqum namunasida RSV antigenini 15–30 daqiqada aniqlaydi»"
+  },
+  {
+   "q": "RSV tashxisida qaysi usul eng sezgir va o'ziga xos?",
+   "c": "real vaqtli RT-PZR",
+   "w": [
+    "tezkor antigen testi",
+    "virus ajratish",
+    "serologiya"
+   ],
+   "x": "«Real vaqtli RT-PZR eng sezgir va o'ziga xos usul, A va B kenja guruhlarini ajratadi»"
+  },
+  {
+   "q": "RSV serologiyasi qanday tashxis hisoblanadi?",
+   "c": "retrospektiv tashxis",
+   "w": [
+    "tezkor tashxis",
+    "real vaqtli tashxis",
+    "kulturali tashxis"
+   ],
+   "x": "«Serologiya (IgM, IgG, neytralizatsiya) retrospektiv, juft zardob bilan»"
+  },
+  {
+   "q": "RSV infeksiyasini davolash qanday bo'ladi?",
+   "c": "qo'llab-quvvatlovchi davolash",
+   "w": [
+    "bronxodilatatorlar va kortikosteroidlar",
+    "maxsus antiviral davo",
+    "antibiotiklar va ribavirin"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, burun tozalash, isitma tushirish, kerak bo'lsa yuqori oqimli kislorod yoki sun'iy nafas»"
+  },
+  {
+   "q": "Uzoq ta'sirli nirsevimab qanday dozada beriladi?",
+   "c": "bir mavsumga bitta doza",
+   "w": [
+    "oylik inyeksiya",
+    "haftalab bitta doza",
+    "bir mavsumga ikki doza"
+   ],
+   "x": "«Palivizumab (xavf ostidagi chaqaloqlar uchun oylik inyeksiya) va uzoq ta'sirli nirsevimab (bir mavsumga bitta doza) RSV ga qarshi passiv himoya beradi»"
+  },
+  {
+   "q": "Homilador ayollar uchun qaysi vaksina qo'llanadi?",
+   "c": "RSVpreF vaksinasi",
+   "w": [
+    "palivizumab inyeksiya",
+    "nirsevimab bitta doza",
+    "ribavirin davolash"
+   ],
+   "x": "«RSV ga qarshi vaksinalar 60 yosh va undan kattalar uchun (rekombinant F oqsili asosidagi, mRNK) hamda homilador ayollar uchun (RSVpreF)»"
+  }
+ ]
+}

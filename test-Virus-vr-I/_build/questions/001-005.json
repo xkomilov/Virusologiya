@@ -1,0 +1,552 @@
+{
+ "001": [
+  {
+   "q": "Baltimor tasnifi viruslarni qaysi belgiga qarab sinflarga ajratadi?",
+   "c": "mRNK hosil qilish usuliga qarab",
+   "w": [
+    "kapsid simmetriyasiga qarab",
+    "xo'jayin diapazoniga qarab",
+    "kasallik tizimiga qarab"
+   ],
+   "x": "«Baltimor tasnifi viruslarni mRNK hosil qilish usuliga qarab ettita sinfga ajratadi»"
+  },
+  {
+   "q": "ICTV taksonomiyasida eng yuqori daraja qaysi?",
+   "c": "soha darajasi",
+   "w": [
+    "shox darajasi",
+    "sinf darajasi",
+    "tartib darajasi"
+   ],
+   "x": "«ICTV tasnifi darajalar tizimiga ega: soha (realm), olam, shox, sinf, tartib, oila, kenja oila, avlod va tur»"
+  },
+  {
+   "q": "Riboviria sohasi qaysi viruslarni birlashtiradi?",
+   "c": "RNK viruslarini",
+   "w": [
+    "DNK viruslarini",
+    "bakteriofaglarni",
+    "o'simlik viruslarini"
+   ],
+   "x": "«Masalan Riboviria sohasi RNK viruslarini birlashtiradi»"
+  },
+  {
+   "q": "Gepadnaviruslar Baltimor tasnifi bo'yicha qaysi guruhga kiradi?",
+   "c": "teskari transkripsiyali DNK viruslari",
+   "w": [
+    "ikki zanjirli DNK viruslari",
+    "bir zanjirli DNK viruslari",
+    "teskari transkripsiyali RNK viruslari"
+   ],
+   "x": "«Gepadnaviruslar teskari transkripsiyali DNK viruslari»"
+  },
+  {
+   "q": "Qobiqsiz viruslar qaysi yo'l orqali yuqadi?",
+   "c": "ichak yo'li",
+   "w": [
+    "havo-tomchi yo'li",
+    "jinsiy yo'llar",
+    "transmissiv yo'llar"
+   ],
+   "x": "«qobiqsiz viruslar (pikorna, adeno, noro) chidamli va ichak yo'li bilan yuqadi»"
+  },
+  {
+   "q": "Viroidlar qanday tuzilishga ega?",
+   "c": "kapsidsiz halqasimon kichik RNK",
+   "w": [
+    "nuklein kislotasiz yuqumli oqsil",
+    "qobiqli ikki zanjirli DNK",
+    "yordamchi virusga muhtoj RNK"
+   ],
+   "x": "«Viroidlar kapsidsiz, halqasimon kichik RNK bo'lib, o'simliklarda kasallik chaqiradi»"
+  },
+  {
+   "q": "Genom ketma-ketligi nima uchun eng muhim mezon hisoblanadi?",
+   "c": "evolyutsion qarindoshlikni ko'rsatadi",
+   "w": [
+    "kasallik belgilarini ko'rsatadi",
+    "yuqish yo'lini ko'rsatadi",
+    "xo'jayin diapazonini ko'rsatadi"
+   ],
+   "x": "«Hozirgi vaqtda genom ketma-ketligi eng muhim mezon, chunki u evolyutsion qarindoshlikni ko'rsatadi»"
+  },
+  {
+   "q": "Hepatit D virusi nimaga muhtoj?",
+   "c": "gepatit B qobig'iga",
+   "w": [
+    "gerpes virusi qobig'iga",
+    "gripp virusi qobig'iga",
+    "adenovirus kapsidiga"
+   ],
+   "x": "«Hepatit D virusi virusoid kabi gepatit B qobig'iga muhtoj»"
+  },
+  {
+   "q": "Viruslarni nomlashda stigmani oldini olish uchun nimalar ishlatilmaydi?",
+   "c": "joy va shaxs nomlari",
+   "w": [
+    "kasallik va tashuvchi nomlari",
+    "xarakterli belgi nomlari",
+    "tur va avlod nomlari"
+   ],
+   "x": "«Hozir joy va shaxs nomlari ishlatilmaydi, stigmani oldini olish uchun»"
+  },
+  {
+   "q": "COVID-19 nimaning nomi hisoblanadi?",
+   "c": "kasallik nomi",
+   "w": [
+    "virus nomi",
+    "serotip nomi",
+    "shtamm nomi"
+   ],
+   "x": "«SARS-CoV-2 virus, COVID-19 kasallik»"
+  },
+  {
+   "q": "Laboratoriyada RNK viruslari uchun qaysi usul kerak?",
+   "c": "RT-PZR usuli",
+   "w": [
+    "PZR usuli",
+    "filogenetik tahlil",
+    "genotiplash usuli"
+   ],
+   "x": "«RNK viruslari uchun RT-PZR, DNK viruslari uchun PZR, qobiqsizlari uchun xlorli dezinfektantlar kerak»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Musbat nazorat nimani ko'rsatadi?",
+   "c": "reaksiya ishlayotganini",
+   "w": [
+    "kontaminatsiya yo'qligini",
+    "reagent muddatini",
+    "namuna barqarorligini"
+   ],
+   "x": "«Musbat nazorat reaksiya ishlayotganini, manfiy esa kontaminatsiya yo'qligini ko'rsatadi»"
+  },
+  {
+   "q": "Chegaraviy nazorat nimani tekshiradi?",
+   "c": "kuchsiz musbat natijani aniqlash",
+   "w": [
+    "reaksiya ishlayotganini ko'rsatish",
+    "kontaminatsiya yo'qligini aniqlash",
+    "ichki nazorat barqarorligini kuzatish"
+   ],
+   "x": "«Chegaraviy nazorat kuchsiz musbat natijani aniqlash qobiliyatini tekshiradi»"
+  },
+  {
+   "q": "Levi-Jennings diagrammasida vertikal o'qda nima joylashadi?",
+   "c": "nazorat qiymati",
+   "w": [
+    "sana yoki tahlil raqami",
+    "o'rtacha qiymat",
+    "standart og'ish"
+   ],
+   "x": "«Diagrammada vertikal o'qda nazorat qiymati, gorizontal o'qda sana yoki tahlil raqami joylashadi»"
+  },
+  {
+   "q": "Bitta nazorat qiymati qaysi chegaradan chiqsa, tahlil rad etiladi?",
+   "c": "uch standart og'ishdan",
+   "w": [
+    "ikki standart og'ishdan",
+    "bir standart og'ishdan",
+    "o'rtacha qiymatdan"
+   ],
+   "x": "«Bitta nazorat qiymati uch standart og'ishdan chiqsa, tahlil rad etiladi»"
+  },
+  {
+   "q": "PZRda ichki nazorat nimani tasdiqlaydi?",
+   "c": "jarayon muvaffaqiyatli o'tganini",
+   "w": [
+    "reagent muddati o'tganini",
+    "kontaminatsiya mavjudligini",
+    "natijalar chiqqanini"
+   ],
+   "x": "«Ichki nazorat har bir namunada ajratish va amplifikatsiya jarayoni muvaffaqiyatli o'tganini tasdiqlaydi»"
+  },
+  {
+   "q": "Qiymatlar ketma-ket o'rtacha chiziqdan bir tomonga chiqsa, nimani bildiradi?",
+   "c": "tizimli xatoni",
+   "w": [
+    "tasodifiy xatoni",
+    "kontaminatsiya manbaini",
+    "tashqi baholashni"
+   ],
+   "x": "«Qiymatlar ketma-ket o'rtacha chiziqdan bir tomonga chiqishi tizimli xatoni, tarqoqlik oshishi tasodifiy xatoni bildiradi»"
+  },
+  {
+   "q": "Nazorat chegaralarini hisoblash uchun odatda kamida nechta o'lchov kerak?",
+   "c": "kamida yigirmata o'lchov",
+   "w": [
+    "kamida bitta o'lchov",
+    "kamida ikki o'lchov",
+    "kamida uch o'lchov"
+   ],
+   "x": "«Odatda kamida yigirmata o'lchov bilan o'rtacha qiymat va standart og'ish topiladi»"
+  },
+  {
+   "q": "Variatsiya koeffitsienti nimani foizda ifodalaydi?",
+   "c": "jarayonning tarqoqligini",
+   "w": [
+    "o'rtacha qiymatni",
+    "standart og'ishni",
+    "kontaminatsiya miqdorini"
+   ],
+   "x": "«Variatsiya koeffitsienti jarayonning tarqoqligini foizda ifodalaydi»"
+  },
+  {
+   "q": "Mustaqil nazorat nimani yaxshiroq aniqlaydi?",
+   "c": "to'plamning ishdan chiqishini",
+   "w": [
+    "jihozdagi tasodifiy xatolarni",
+    "kalibrlash xatosini",
+    "tizimli siljish xatosini"
+   ],
+   "x": "«Mustaqil nazorat to'plamning ishdan chiqishini yaxshiroq aniqlaydi»"
+  },
+  {
+   "q": "Nazorat chegaradan chiqsa, avval nimalar tekshiriladi?",
+   "c": "oddiy sabablar",
+   "w": [
+    "oldingi seriyalar",
+    "bemor natijalari",
+    "mijozga xabar"
+   ],
+   "x": "«Nazorat chegaradan chiqsa, avval oddiy sabablar tekshiriladi»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Hyalomma kanalari qaysi infeksiyani tarqatadi?",
+   "c": "Qrim-Kongo isitmasini",
+   "w": [
+    "kana ensefalitini",
+    "denge isitmasini",
+    "yapon ensefalitini"
+   ],
+   "x": "«Hyalomma kanalari Qrim-Kongo isitmasini tarqatadi»"
+  },
+  {
+   "q": "Culex chivinlari qaysi infeksiyalarni tarqatadi?",
+   "c": "G'arbiy Nil va yapon ensefalitini",
+   "w": [
+    "denge va sariq isitmani",
+    "kana ensefaliti va dengeni",
+    "Qrim-Kongo va moskit isitmasini"
+   ],
+   "x": "«Culex chivinlari G'arbiy Nil va yapon ensefalitini»"
+  },
+  {
+   "q": "Kanalarda virus qaysi yo'l bilan saqlanadi?",
+   "c": "transfaza va transovarial yo'l",
+   "w": [
+    "ichakda ko'payish",
+    "xom sut orqali yuqish",
+    "qushlar orasida aylanish"
+   ],
+   "x": "«Kanalarda virus transfaza va transovarial yo'l bilan saqlanadi»"
+  },
+  {
+   "q": "Sariq isitmaga qarshi qanday vaksina samarali himoya beradi?",
+   "c": "tirik attenuatsiyalangan vaksina",
+   "w": [
+    "inaktivatsiyalangan vaksina",
+    "odam vaksinasi",
+    "maxsus vaksina"
+   ],
+   "x": "«Tirik attenuatsiyalangan vaksina (17D shtammi) bilan emlash samarali himoya beradi»"
+  },
+  {
+   "q": "Kana ensefalitida yashirin davr qancha davom etadi?",
+   "c": "bir kundan bir oygacha",
+   "w": [
+    "bir oydan ikki oygacha",
+    "ikki kundan ikki oygacha",
+    "bir kundan ikki oygacha"
+   ],
+   "x": "«Yashirin davr bir kundan bir oygacha»"
+  },
+  {
+   "q": "Zika homiladorlikda qanday holat bilan bog'liq?",
+   "c": "tug'ma nuqsonlar",
+   "w": [
+    "o'tkir meningoensefalit",
+    "toshmali-bo'g'imli isitma",
+    "og'ir gemorragik shakl"
+   ],
+   "x": "«Zika homiladorlikda tug'ma nuqsonlar bilan bog'liq»"
+  },
+  {
+   "q": "Dengeda qayta zararlanishda qanday xavf oshadi?",
+   "c": "og'ir gemorragik shakl xavfi",
+   "w": [
+    "meningoensefalit xavfi",
+    "tug'ma nuqsonlar xavfi",
+    "nevrologik asorat xavfi"
+   ],
+   "x": "«qayta zararlanishda og'ir gemorragik shakl xavfi oshadi»"
+  },
+  {
+   "q": "Arbovirusli infeksiyada erta davrda virus RNKsi qanday reaksiya bilan aniqlanadi?",
+   "c": "teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "immunoferment tahlilida IgM antitelolari topilishi",
+    "juft zardoblarda antitelo titri o'sishi",
+    "hujayra kulturasida virusni ajratish usuli"
+   ],
+   "x": "«Erta davrda qon va zardobda virus RNKsi teskari transkripsiya polimeraza zanjir reaksiyasi bilan aniqlanadi»"
+  },
+  {
+   "q": "Arbovirusga qarshi nomaxsus profilaktika nimalar bilan olib boriladi?",
+   "c": "tashuvchilar sonini kamaytirish",
+   "w": [
+    "vaksina bilan emlash",
+    "immun tanqisligini davolash",
+    "zardobda antitelo aniqlash"
+   ],
+   "x": "«nomaxsus esa tashuvchilar sonini kamaytirish, repellent, himoya kiyimi va to'rli to'siqlar bilan olib boriladi»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasi bilan laboratoriya ishi qanday sharoitni talab qiladi?",
+   "c": "yuqori biologik xavfsizlik sharoiti",
+   "w": [
+    "tabiiy o'choq va endemik sharoit",
+    "tropik va subtropik hudud sharoiti",
+    "qushlar va kemiruvchilar zahirasi sharoiti"
+   ],
+   "x": "«Laboratoriya ishi yuqori biologik xavfsizlik sharoiti talab qiladi»"
+  },
+  {
+   "q": "Yapon ensefalitida zahira vazifasini kimlar bajaradi?",
+   "c": "cho'chqalar va qushlar",
+   "w": [
+    "mol va mayda mollar",
+    "kemiruvchilar va kanalar",
+    "odam va chivinlar"
+   ],
+   "x": "«Yapon ensefaliti Osiyoda tarqalgan, cho'chqalar va qushlar zahira, tashuvchi Culex chivinlari»"
+  }
+ ],
+ "004": [
+  {
+   "q": "Malaka sinovida tashkilotchi laboratoriyalarga nimani yuboradi?",
+   "c": "bir xil namunalar to'plamini",
+   "w": [
+    "bemor namunasining bir qismini",
+    "manfiy namunalar ulushini",
+    "tasdiqlovchi markaz natijalarini"
+   ],
+   "x": "«Malaka sinovi tashkilotchi laboratoriyalarga bir xil namunalar to'plamini yuborib»"
+  },
+  {
+   "q": "Qayta tekshirishda laboratoriya o'z namunalarini qayerga yuboradi?",
+   "c": "referens laboratoriyaga",
+   "w": [
+    "hamkor laboratoriyaga",
+    "sanitariya laboratoriyasiga",
+    "tasdiqlovchi markazga"
+   ],
+   "x": "«laboratoriya o'z namunalarining bir qismini boshqa, ko'pincha yuqori darajadagi yoki referens laboratoriyaga yuboradi»"
+  },
+  {
+   "q": "Laboratoriyalararo taqqoslashda baho qanday bo'ladi?",
+   "c": "nisbiy baho",
+   "w": [
+    "qoniqarli baho",
+    "gumonli baho",
+    "qoniqarsiz baho"
+   ],
+   "x": "«Natijalarni solishtirishda aniq maqsadli qiymat bo'lmagani sababli baho nisbiy»"
+  },
+  {
+   "q": "Og'ish ko'rsatkichi qaysi farqning standart og'ishga nisbati?",
+   "c": "laboratoriya va maqsadli qiymat farqi",
+   "w": [
+    "ikki davr natijalari farqi",
+    "bemor va nazorat namunasi farqi",
+    "ichki va tashqi nazorat farqi"
+   ],
+   "x": "«og'ish ko'rsatkichi, ya'ni laboratoriya qiymati va maqsadli qiymat farqining qabul qilingan standart og'ishga nisbati»"
+  },
+  {
+   "q": "Baholash natijasi qanday toifalarga bo'linadi?",
+   "c": "qoniqarli, gumonli va qoniqarsiz",
+   "w": [
+    "musbat, manfiy va chegaraviy",
+    "sifatli, miqdoriy va yarim miqdoriy",
+    "ichki, tashqi va referens"
+   ],
+   "x": "«Baholash natijasi qoniqarli, gumonli va qoniqarsiz toifalarga bo'linadi»"
+  },
+  {
+   "q": "Qoniqarsiz natijaning eng ko'p sabablaridan biri nima?",
+   "c": "transkripsion xato",
+   "w": [
+    "xodimni qayta o'qitish",
+    "malaka sinovi",
+    "tashqi nazorat"
+   ],
+   "x": "«Eng ko'p sabablar: transkripsion xato, noto'g'ri namuna ishlov, reagent yoki jihoz nosozligi, usulning cheklovi»"
+  },
+  {
+   "q": "Virusologiyada tashqi baholash namunalari ko'pincha qanday bo'ladi?",
+   "c": "inaktivatsiyalangan material",
+   "w": [
+    "yuqumli virus namunasi",
+    "kodlangan bemor namunasi",
+    "tasodifiy tanlangan zardob"
+   ],
+   "x": "«Virusologiyada namunalar ko'pincha inaktivatsiyalangan material bo'lib, yuqumli virus xavfi yo'q»"
+  },
+  {
+   "q": "Malaka sinovi namunalari qaysi namuna kabi tekshiriladi?",
+   "c": "bemor namunasi",
+   "w": [
+    "nazorat namunasi",
+    "kodlangan namuna",
+    "referens namuna"
+   ],
+   "x": "«Namunalar bemor namunasi kabi tekshiriladi va natijalar belgilangan muddatda yuboriladi»"
+  },
+  {
+   "q": "Genotiplash va sekvenirlash qayerda bajariladi?",
+   "c": "referens laboratoriyada",
+   "w": [
+    "hamkor laboratoriyada",
+    "tashkilotchi laboratoriyada",
+    "mijoz laboratoriyasida"
+   ],
+   "x": "«Genotiplash va sekvenirlash kabi murakkab tekshiruvlar referens laboratoriyada bajariladi»"
+  },
+  {
+   "q": "Ichki nazorat ijobiy, tashqi baholash qoniqarsiz bo'lsa, nima mavjud?",
+   "c": "tizimli muammo",
+   "w": [
+    "tasodifiy muammo",
+    "jihoz nosozligi",
+    "usulning cheklovi"
+   ],
+   "x": "«Ichki nazorat ijobiy bo'lib, tashqi baholash qoniqarsiz bo'lsa, tizimli muammo yoki to'g'ri bo'lmagan kalibrlash mavjudligini ko'rsatadi»"
+  },
+  {
+   "q": "Malaka sinovi dasturi natijalarni nima bilan solishtiradi?",
+   "c": "maqsadli qiymat yoki konsensus qiymati",
+   "w": [
+    "o'rtacha qiymat va standart og'ish",
+    "chegaraviy qiymat yoki nazorat qiymati",
+    "laboratoriya qiymati yoki bemor natijasi"
+   ],
+   "x": "«Dastur natijalarni maqsadli qiymat yoki konsensus qiymati bilan solishtiradi»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Quturish virusi nukleokapsidida qaysi ferment bor?",
+   "c": "transkriptaza fermenti",
+   "w": [
+    "polimeraza fermenti",
+    "nukleoprotein fermenti",
+    "glikoprotein fermenti"
+   ],
+   "x": "«nukleokapsid tarkibida nukleoprotein va transkriptaza fermenti bor»"
+  },
+  {
+   "q": "Babesh-Negri tanachalari tashxisda qanday ahamiyatga ega?",
+   "c": "morfologik belgi sifatida",
+   "w": [
+    "serologik belgi sifatida",
+    "molekulyar belgi sifatida",
+    "klinik belgi sifatida"
+   ],
+   "x": "«Ular tashxisda morfologik belgi sifatida ahamiyatga ega, ammo ularning yo'qligi quturishni inkor etmaydi»"
+  },
+  {
+   "q": "Quturishda yashirin davr qancha davom etadi?",
+   "c": "bir oydan uch oygacha",
+   "w": [
+    "bir kundan bir oygacha",
+    "bir kundan uch oygacha",
+    "uch oydan bir oygacha"
+   ],
+   "x": "«Yashirin davr bir oydan uch oygacha, ayrim hollarda bir yilgacha cho'ziladi»"
+  },
+  {
+   "q": "Immunofluoressensiya usuli virusning qaysi antigenini aniqlaydi?",
+   "c": "nukleoprotein antigenini",
+   "w": [
+    "glikoprotein antigenini",
+    "qobiq antigenini",
+    "virus antigenini"
+   ],
+   "x": "«U virus nukleoprotein antigenini maxsus belgilangan antitelolar bilan aniqlaydi»"
+  },
+  {
+   "q": "Birinchi quturishga qarshi emlash kimga qo'llangan?",
+   "c": "qutirgan it tishlagan bolaga",
+   "w": [
+    "xavfli kasb egalariga",
+    "oldin emlangan shaxsga",
+    "veterinar va laborantlarga"
+   ],
+   "x": "«Birinchi emlash 1885-yilda Paster tomonidan qutirgan it tishlagan bolaga qo'llangan»"
+  },
+  {
+   "q": "Hozirgi quturishga qarshi vaksinalar nimadan tayyorlanadi?",
+   "c": "hujayra kulturasida o'stirilgan viruslar",
+   "w": [
+    "nerv to'qimasidan olingan viruslar",
+    "sichqon miyasidan olingan viruslar",
+    "hayvon miyasidan olingan viruslar"
+   ],
+   "x": "«Hozirgi vaksinalar hujayra kulturasida o'stirilgan inaktivatsiyalangan viruslardan tayyorlanadi»"
+  },
+  {
+   "q": "Tishlangan joy darhol qanday ishlanadi?",
+   "c": "sovunli suv bilan yuviladi",
+   "w": [
+    "jarohat chuqur tikiladi",
+    "immunoglobulin yuboriladi",
+    "kurs to'xtatiladi"
+   ],
+   "x": "«Tishlangan yoki so'lak tekkan joy darhol sovunli suv bilan yuviladi va antiseptik bilan ishlanadi»"
+  },
+  {
+   "q": "Hayvon necha kunda sog'lom qolsa, emlash kursi to'xtatilishi mumkin?",
+   "c": "10 kunda",
+   "w": [
+    "5 kunda",
+    "30 kunda",
+    "90 kunda"
+   ],
+   "x": "«Hayvon 10 kunda sog'lom qolsa, kurs to'xtatilishi mumkin»"
+  },
+  {
+   "q": "Tiriklik davrida quturishga tashxis uchun qaysi namuna biopsiya bilan olinadi?",
+   "c": "bo'yin terisidan soch ildizi",
+   "w": [
+    "konyunktiva va shox parda surtmasi",
+    "orqa miya suyuqligi va so'lak",
+    "miyaning qo'y shoxi va miyacha"
+   ],
+   "x": "«Odamda tiriklik davrida bo'yin terisidan soch ildizi bilan biopsiya, so'lak, konyunktiva yoki shox parda surtmasi va orqa miya suyuqligi olinadi»"
+  },
+  {
+   "q": "Virus markaziy asab tizimiga qanday o'tadi?",
+   "c": "periferik nerv aksonlari bo'ylab",
+   "w": [
+    "mushak to'qimasi bo'ylab",
+    "biriktiruvchi to'qima orqali",
+    "orqa miya suyuqligi orqali"
+   ],
+   "x": "«so'ng periferik nerv aksonlari bo'ylab markaziy asab tizimiga o'tadi»"
+  },
+  {
+   "q": "Yovvoyi hayvonlar qanday yo'l bilan emlanadi?",
+   "c": "og'iz orqali",
+   "w": [
+    "mushak ichiga",
+    "jarohat atrofiga",
+    "bo'yin terisiga"
+   ],
+   "x": "«yovvoyi hayvonlarni og'iz orqali emlash qo'llanadi»"
+  }
+ ]
+}

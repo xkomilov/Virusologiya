@@ -1,0 +1,121 @@
+{
+ "number": 78,
+ "title": "78. Ikkinchi tipdagi interferonning virusga qarshi ta'sir qilish mexanizmi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ikkinchi tip interferon, ya'ni interferon-gamma, immun hujayralar, asosan T-xelperlar, sitotoksik T-limfotsitlar va tabiiy killerlar tomonidan ishlab chiqariladi. U antiviral, immunomodulyator va yallig'lanishga oid vazifalarni bajaradi. Birinchi tip interferondan farqli ravishda u adaptiv immunitet bilan ko'proq bog'liq. [1, 2]",
+    "Ushbu mavzuda interferon-gamma manbalari, ishlab chiqarilishini boshqarish, retseptori, JAK-STAT yo'li, antiviral mexanizmlar, makrofag faollashuvi, gistomoslik molekulalari, birinchi tip bilan farqi va klinik ahamiyati ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Manbalari",
+   "content": [
+    "Interferon-gamma tabiiy killerlar va T-hujayralar tomonidan, antigen yoki sitokinlar, ya'ni interleykin-12 va interleykin-18, ta'sirida ishlab chiqariladi. Virus infeksiyasining dastlabki bosqichida tabiiy killerlar, keyinchalik Th1 va CD8 T-hujayralar asosiy manba. [1, 3]",
+    "Ishlab chiqarish regulyatsiya ostida: interleykin-12 va interleykin-18 uni oshiradi, interleykin-4 va interleykin-10 kamaytiradi. Th1 javobi, ya'ni hujayraviy immunitet, interferon-gamma bilan belgilanadi. Bu javob viruslar va hujayra ichi bakteriyalariga qarshi muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Retseptor va signal yo'li",
+   "content": [
+    "Interferon-gamma ikki zanjirli retseptor IFNGR1 va IFNGR2 ga bog'lanadi. Retseptor JAK1 va JAK2 kinazalarni faollashtiradi, ular STAT1 ni fosforlaydi. STAT1 gomodimeri yadroga o'tadi va gamma-faollashgan ketma-ketliklarga, ya'ni GAS elementlariga, bog'lanadi. [1, 3]",
+    "Natijada yuzlab gen faollashadi. Birinchi tip interferon signalidan farqli o'laroq, bu yo'l STAT1 gomodimeriga tayanadi, birinchi tipda ISGF3 kompleksi ishlaydi. Ikkala yo'l o'zaro ta'sirlashib, antiviral javobni kuchaytiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antiviral mexanizmlar",
+   "content": [
+    "Interferon-gamma hujayrada antiviral fermentlar, ya'ni PKR, 2'-5'-oligoadenilat sintetaza va guanilat bog'lovchi oqsillar (GBP) sintezini oshiradi. Ular virus RNKsini parchalaydi, oqsil sintezini to'xtatadi va virus yig'ilishini cheklaydi. Indolamin 2,3-dioksigenaza triptofanni parchalab, virus va parazit ko'payishini cheklaydi. [1, 3]",
+    "Bu mexanizm interferon-alfa va betadan farq qiladi, lekin ko'plab genlar umumiy. Interferon-gamma ayniqsa gerpesviruslar, sitomegalovirus va poksviruslarga qarshi samarali. Antiviral ta'sir hujayra turi va virus turiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Makrofaglarni faollashtirish",
+   "content": [
+    "Interferon-gamma makrofaglarni klassik faollashtiradi: fagotsitoz va mikrobni o'ldirish qobiliyatini, azot oksidi va reaktiv kislorod hosil qilishni oshiradi. Faollashgan makrofag virus va hujayra ichi bakteriyalarini yo'q qilishda samarali. [1, 3]",
+    "Makrofaglar yallig'lanish sitokinlarini, ya'ni interleykin-1, interleykin-6 va o'sma nekrozi omilini, ishlab chiqaradi. Bu virus infeksiyasiga qarshi himoyani kuchaytiradi, lekin haddan tashqari javob to'qima shikastlanishiga olib keladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Gistomoslik molekulalari",
+   "content": [
+    "Interferon-gamma bosh gistomoslik kompleksining birinchi va ikkinchi sinf molekulalari ifodasini keskin oshiradi. Shu tufayli zararlangan hujayralar virus peptidlarini T-limfotsitlarga yaxshiroq taqdim etadi. Immunoproteasoma hosil bo'lishi ham antigen qayta ishlanishini yaxshilaydi. [1, 3]",
+    "Birinchi sinf molekulalari sitotoksik T-hujayralarga, ikkinchi sinf esa T-xelperlarga antigen taqdim etadi. Bu javobni boshlashda muhim. Ko'p viruslar bu molekulalar ifodasini pasaytirib, immun javobdan qochishga harakat qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virus-hujayra va hujayra-hujayra ta'siri",
+   "content": [
+    "Interferon-gamma T-limfotsit va B-limfotsit differensiatsiyasiga ta'sir qiladi: antitelo sinfi o'zgarishida, ya'ni IgG2a ishlab chiqarishda, ishtirok etadi. U Th1 hujayralar differensiatsiyasini qo'llab-quvvatlab, Th2 javobini bostiradi. [1, 2]",
+    "Tabiiy killerlar faolligini kuchaytiradi va endotelial hujayralarda adgeziya molekulalarini oshiradi, bu leykotsitlarning infeksiya o'chog'iga yetib borishini yaxshilaydi. Shu tariqa interferon-gamma javobni ko'p darajada boshqaradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Birinchi tip interferon bilan farqi",
+   "content": [
+    "Birinchi tip interferon virusli infeksiyaga javoban deyarli har bir hujayra tomonidan hosil bo'lib, birinchi himoya, ya'ni tug'ma immunitet. Interferon-gamma immun hujayralar tomonidan, adaptiv javobning bir qismi sifatida paydo bo'ladi. U kechroq ishga tushadi. [1, 2]",
+    "Retseptorlar farqli: IFNAR va IFNGR. Birinchi tip antiviral holatga tezda o'tkazadi, ikkinchi tip esa immun hujayralarni faollashtiradi. Ularning o'zaro sinergiyasi infeksiyani to'xtatishda muhim. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virus tomonidan qochish",
+   "content": [
+    "Ayrim viruslar interferon-gamma signal yo'lini bloklaydi: sitomegalovirus va gerpes JAK-STAT yo'lini buzadi, poksviruslar interferon-gamma ni bog'lovchi eruvchan retseptor sintezlaydi. Bu virus ko'payishi uchun qulay sharoit yaratadi. [1, 4]",
+    "Poksviruslarning interferon-gamma bog'lovchi oqsili sitokinni zararsizlantiradi. Shu sababli bunday viruslar immun javobdan samarali qochadi. Bu mexanizmlar antiviral davolash uchun ham nishon. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Klinik ahamiyati",
+   "content": [
+    "Interferon-gamma tanqisligi yoki retseptori nuqsonlari mikobakteriyalar va viruslar bilan og'ir infeksiyaga moyillik beradi. Rekombinant interferon-gamma surunkali granulematoz kasallik va osteopetrozda ishlatiladi. Viruslarda qo'llanilishi cheklangan. [1, 5]",
+    "Interferon-gamma darajasi infeksiyaga javobni baholash uchun ham ishlatiladi: sil va boshqa infeksiyalarda interferon-gamma ajralish testlari. Virusli infeksiyalarda T-hujayra javobini aniqlash uchun ELISpot va oqim sitometriyasi qo'llanadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Patologik rol",
+   "content": [
+    "Haddan tashqari interferon-gamma ishlab chiqarilishi sitokin to'foni va to'qima shikastlanishiga olib keladi. Bu gemofagotsitar limfogistiotsitoz va og'ir virusli infeksiyalar, masalan gripp va COVID-19, asoratlarida kuzatiladi. [1, 8]",
+    "Avtoimmun kasalliklarda ham interferon-gamma roli bor. Uni to'suvchi monoklonal antitelolar ayrim holatlarda qo'llanadi. Davolash qarori immun tizim holatini baholashga asoslanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Laborator aniqlash",
+   "content": [
+    "Interferon-gamma darajasi immunoferment tahlili yoki oqim sitometriya bilan qon yoki hujayra kulturasi supernatantida aniqlanadi. T-hujayralar virus antigeniga javobi interferon-gamma ajralish testlari, ya'ni ELISpot, bilan o'lchanadi. [3, 6]",
+    "Antiviral faollik interferon ta'sirida virus ko'payishining bostirilishi bilan baholanadi. Natijalar kalibrovka va nazorat namunalari bilan solishtiriladi. Standartlashtirilgan usul laboratoriyalararo taqqoslash uchun zarur. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Interferon-gamma va vaksinatsiya",
+   "content": [
+    "Vaksinadan keyingi hujayraviy immunitetda interferon-gamma ajralishi himoya bilan bog'liq. Tirik susaytirilgan vaksinalar Th1 javobini kuchli rag'batlantiradi, shuning uchun interferon-gamma ishlab chiqarish vaksina immunogenligi ko'rsatkichi sifatida o'rganiladi. [1, 9]",
+    "Adyuvantlar ham interferon-gamma javobini oshirishi mumkin. T-hujayra javobini baholash sinovlarida virus peptidlari bilan rag'batlangan hujayralardan interferon-gamma ajralishi o'lchanadi. Bu usul klinik tadqiqotlarda keng qo'llanadi. [6, 9]"
+   ]
+  },
+  {
+   "heading": "Immunitet tanqisligida roli",
+   "content": [
+    "OIV infeksiyasida CD4 hujayralar kamayishi interferon-gamma ishlab chiqarilishini susaytiradi, bu opportunistik infeksiyalar, ya'ni sitomegalovirus va mikobakteriyalar, rivojlanishiga moyillik beradi. Transplantatsiyadan keyin immunosupressiya ham xuddi shunday ta'sir qiladi. [1, 2]",
+    "Bunday bemorlarda T-hujayra javobini kuzatish qayta faollashish xavfini baholashga yordam beradi. Sitomegalovirusga xos interferon-gamma javobi transplantatsiya oluvchilarda profilaktik davolashni tanlashda ishlatiladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Interferon-gamma immun hujayralar ishlab chiqaradigan ikkinchi tip interferon bo'lib, JAK-STAT1 yo'li orqali antiviral genlarni faollashtiradi, makrofaglarni kuchaytiradi, gistomoslik molekulalarini oshiradi va Th1 javobini qo'llab-quvvatlaydi. U birinchi tipdan keyinroq, adaptiv javobda ishlaydi va ortiqcha bo'lsa to'qima shikastlaydi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021."
+ ]
+}

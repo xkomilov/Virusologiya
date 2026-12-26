@@ -1,0 +1,132 @@
+{
+ "number": 139,
+ "title": "139. Virus antigenlarini aniqlash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus antigenlarini aniqlash usullari klinik namunada virus oqsillarini antitelolar yordamida topishga asoslangan: immunofluoressensiya, immunoferment tahlili, immunoxromatografiya, immunoxemilyuminissent tahlil, immunoblot va immunogistokimyo. Ular tez va qulay tashxis beradi, ayniqsa infeksiya yuqori viremiya davrida. [1, 2]",
+    "Ushbu mavzuda usullarning tamoyili, namuna, immunofluoressensiya, immunoferment tahlili, tezkor testlar, lyuminessensiya, aglyutinatsiya, elektron mikroskopiya, sezgirlik va o'ziga xoslik, afzallik va kamchiliklar, sifat nazorati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tamoyil",
+   "content": [
+    "Antigen-antitelo reaksiyasi o'ziga xos: virus antigeni mos antitelo bilan bog'lanadi, bu bog'lanish belgi (floresent bo'yoq, ferment, kolloid oltin, lyuminessent) orqali ko'rsatiladi. Antigen virion tarkibiy oqsili yoki zararlangan hujayra ichidagi oqsil bo'lishi mumkin. [1, 2]",
+    "Usul kultura talab qilmaydi va tirik virusni bildirmaydi: antigen o'lik zarrachadan ham topiladi. Natija soatlar ichida chiqadi. Sezgirlik odatda molekulyar usullardan past, lekin tezkor tashxis uchun foydali. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namuna",
+   "content": [
+    "Namuna turi virusga mos tanlanadi: nafas yo'llari uchun burun-halqum surtmasi va yuvindisi, ichak viruslari uchun najas, gepatit B uchun zardob, rotavirus uchun najas, quturish uchun miya to'qimasi. Namuna kasallikning erta davrida, virus ko'p bo'lganda olinadi. [1, 4]",
+    "Namuna sifati natijaga ta'sir qiladi: epiteliy hujayralar yetarli, to'g'ri saqlash, ifloslanishsiz. Sovuq zanjir va tez yuborish zarur. Namuna olish va tashish xavfsizlik qoidalariga muvofiq o'tadi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Immunofluoressensiya",
+   "content": [
+    "Zararlangan hujayralardagi virus antigeni floresent belgilangan antitelolar bilan bo'yaladi va floresent mikroskopda ko'riladi. To'g'ridan-to'g'ri va bilvosita variantlar bor. Usul nafas viruslari, gerpes, sitomegalovirus va quturishda keng qo'llanadi. [1, 2]",
+    "Afzalligi: tezkor (bir necha soat), hujayra ichidagi joylashuvni ko'rsatadi. Kamchiligi: namuna hujayra yetarli bo'lishi kerak, tajribali xodim va mikroskop talab qilinadi, natija sub'ektiv. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunoferment tahlili",
+   "content": [
+    "Immunoferment tahlilida, ya'ni ELISA, antitelolar plastinaga yopishtirilgan bo'lib, namunadagi antigen ularga bog'lanadi, so'ngra ferment bilan belgilangan ikkinchi antitelo qo'shiladi va substrat rang beradi. Rang zichligi antigen miqdoriga mutanosib. [1, 2]",
+    "Sendvich usuli eng ko'p qo'llanadi. U gepatit B yuza antigeni (HBsAg), OIV p24 antigeni, rotavirus, RSV, gripp va boshqa viruslarni aniqlaydi. Bir vaqtda ko'p namuna tekshirish mumkin, natija miqdoriy yoki sifat. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Immunoxromatografiya",
+   "content": [
+    "Tezkor testlar, ya'ni immunoxromatografik, oddiy lateral oqim qurilmasi bo'lib, namuna membrana bo'ylab harakatlanadi, kolloid oltin bilan belgilangan antitelo antigenni topganda chiziq paydo bo'ladi. Natija 10–30 daqiqada. [1, 7]",
+    "Ular gripp, RSV, SARS-CoV-2, rotavirus va boshqalar uchun mavjud. Tezkor, laboratoriyasiz, bemor yonida ishlatiladi. Sezgirlik polimeraza zanjir reaksiyasidan past, ayniqsa virus miqdori kam bo'lganda, shu sababli manfiy natija kasallikni istisno qilmaydi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Immunoxemilyuminissent tahlil",
+   "content": [
+    "Bu usul ferment yoki belgi lyuminessent signal chiqaradi, uni qurilma o'lchaydi. Sezgirlik ELISA dan yuqori, dinamik diapazon keng, avtomatlashtirilgan. HBsAg, OIV antigen-antitelo kombinatsiyalangan testi va boshqa virus markerlarini aniqlashda ishlatiladi. [1, 3]",
+    "Avtomatlashtirish katta laboratoriyalarda ko'p namunani tez tekshirishga imkon beradi. Reagent sifati va qurilma kalibrovkasi nazorat qilinadi. Natijalar laboratoriya axborot tizimiga uzatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunogistokimyo",
+   "content": [
+    "Immunogistokimyo to'qima kesmasida virus antigenini ferment-belgilangan antitelolar va rangli substrat bilan aniqlaydi. Natija oddiy mikroskopda ko'riladi. Gistologik tuzilma va antigen birga ko'rinadi. Usul biopsiya va autopsiya materialida qo'llanadi. [1, 2]",
+    "U virusli kasalliklarni, ya'ni sitomegalovirus, gerpes, papilloma, EBV, quturish, xantavirus, tashxislashda va o'lim sababini aniqlashda foydali. Fiksatsiya formalin bilan o'tgan to'qimada ham ishlaydi, sifat nazorati talab qilinadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Immunoblot",
+   "content": [
+    "Immunoblotda virus oqsillari elektroforez bilan ajratilib, membranaga o'tkaziladi va antitelolar bilan aniqlanadi. Usul ma'lum oqsil bandlarini ko'rsatadi va ba'zan tasdiqlovchi test sifatida ishlatiladi: OIV tashxisida (hozir ko'pincha boshqa usullar bilan almashtirilgan), gepatit C va gerpes tashxisida. [1, 6]",
+    "Usul o'ziga xos, lekin murakkab, uzoq va qimmat. Antigen aniqlash o'rniga antitelolarni aniqlashda ko'proq ishlatiladi. Hozirgi tasdiqlovchi algoritmlar molekulyar usullarga ham tayanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Agglyutinatsiya reaksiyalari",
+   "content": [
+    "Lateks agglyutinatsiya reaksiyasida antitelo bilan qoplangan lateks zarrachalari antigen bilan to'planib, ko'rinadigan agglyutinat hosil qiladi. Usul oddiy va tez, rotavirus va boshqa antigenlarni aniqlashda ishlatilgan. [1, 2]",
+    "Gemagglyutinatsiya va gemadsorbsiya viruslarning eritrotsitlarni bog'lash xossasiga asoslanadi, antigenning o'zini bevosita ko'rsatadi. Gripp va parainfluenza viruslarini aniqlashda qo'llanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Elektron mikroskopiya va immunoelektron mikroskopiya",
+   "content": [
+    "Elektron mikroskopiya namunada virus zarrachalarini bevosita ko'rsatadi: najas namunalarida rotavirus, adenovirus, norovirus. Bu «universal» usul, oldindan virusni taxmin qilish shart emas, lekin ko'p virus kerak (10^6 zarracha/ml). [2, 9]",
+    "Immunoelektron mikroskopiya antitelo bilan viruslarni agglyutinatsiyalab sezgirlikni oshiradi va turni aniqlaydi. Usul qimmat va faqat maxsus laboratoriyalarda. Hozir ko'p usullarni molekulyar tashxis almashtirdi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Sezgirlik va o'ziga xoslik",
+   "content": [
+    "Sezgirlik virus miqdoriga bog'liq. Antigen aniqlash usullari virus ko'p bo'lgan davrda, ya'ni kasallikning dastlabki kunlarida, samaraliroq. Antigen testlari polimeraza zanjir reaksiyasiga qaraganda kamroq sezgir. [1, 7]",
+    "O'ziga xoslik antitelo sifatiga bog'liq: o'zaro reaksiya mumkin. Musbat natija tasdiqlanishi kerak bo'lgan hollar bor. Test yangi variantlarda ishlashini ishlab chiqaruvchi va laboratoriya tekshiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari va cheklovlari",
+   "content": [
+    "Afzalliklari: tezkorlik, arzonlik, oddiy bajarilishi, bemor yonida qo'llanishi, tirik virus talab qilmasligi, ommaviy skrining. Ular birinchi bosqich skrining va epidemik nazoratda foydali. [1, 4]",
+    "Cheklovlari: molekulyar usullarga nisbatan sezgirlik past, noto'g'ri manfiy natija, namuna sifatiga sezgirlik, variantlar ta'siri, virus tirikligi haqida ma'lumot yo'q. Muhim hollarda tasdiqlovchi test o'tkaziladi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir test seriyasida musbat va manfiy nazorat o'tkaziladi. Reagentlar muddati va saqlash sharoitlari nazorat qilinadi. Test-tizimlar ro'yxatdan o'tgan va laboratoriyada tasdiqlangan bo'lishi kerak. Tashqi sifat baholashda ishtirok etiladi. [3, 11]",
+    "Xodimlar o'qitiladi, tezkor testlarni o'tkazish va o'qishda xato kam bo'lishi uchun yo'riqnomalarga rioya qilinadi. Natijalar to'g'ri yoziladi va xabar beriladi. [3, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Namunalar yuqumli deb qaraladi: ish himoya vositalari bilan, kerak bo'lganda biologik xavfsizlik shkafida bajariladi. Tezkor testlar ishlatilgandan keyin biologik chiqindi sifatida yo'q qilinadi. Qo'l gigienasi saqlanadi. [5, 12]",
+    "Yuqori xavfli viruslar uchun antigen aniqlash faqat xavfsizlik shartlari ta'minlangan laboratoriyalarda yoki inaktivatsiyadan keyin o'tkaziladi. Namunalarni inaktivatsiya qilish antigen xossalarini o'zgartirishi mumkin. [5, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus antigenlarini aniqlash immunofluoressensiya, immunoferment tahlili, immunoxromatografiya, immunoxemilyuminissent tahlil, immunogistokimyo, immunoblot, agglyutinatsiya va elektron mikroskopiya bilan amalga oshadi. Usullar tez va qulay, lekin sezgirligi molekulyar usullardan past, shu sababli talqin klinik ma'lumot va tasdiqlovchi tekshiruv bilan birga olib boriladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "number": 139,
+ "title": "139. SARS-CoV-2 shtammlarini sanab bering.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "SARS-CoV-2 pandemiya davomida genetik jihatdan o'zgarib, ko'plab shtamm va variantlarni hosil qildi. Jahon sog'liqni saqlash tashkiloti variantlarni xavotir uyg'otuvchi (VOC), qiziqish uyg'otuvchi (VOI) va kuzatuvdagi (VUM) variantlarga ajratdi hamda yunon harflari bilan nomladi. Ularning ayrimi tarqalishi va immunitetdan qochishi bilan ajralib turdi. [1, 2]",
+    "Ushbu mavzuda shtamm va variant tushunchasi, nomlash, dastlabki shtammlar, alfa, beta, gamma, delta, omikron va uning avlodlari, xususiyatlari, aniqlash usullari, vaksina va davolashga ta'siri, kuzatuv va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Shtamm va variant tushunchasi",
+   "content": [
+    "Shtamm ma'lum fenotipik xususiyatlarga ega virus tipi, variant esa genetik jihatdan farq qiluvchi virus. SARS-CoV-2 uchun odatda «variant» termini ishlatiladi. Variantlar mutatsiyalar to'plami bilan aniqlanadi va filogenetik chiziqlarga (Pango) ajratiladi. [1, 2]",
+    "Chiziqlar B.1.1.7 kabi nomlanadi, klad tizimlari (Nextstrain, GISAID) ham mavjud. Har bir yangi variant xususiyatlari (yuqumlilik, og'irlik, immunitetdan qochish) o'rganiladi. Barcha mutatsiyalar muhim emas, ko'pchiligi neytral. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nomlash tizimi",
+   "content": [
+    "JSST 2021-yilda variantlarni yunon alifbosi harflari bilan nomlashni joriy qildi (alfa, beta, gamma, delta, omikron), chunki ilmiy nomlar murakkab va mamlakat nomi bilan atash stigma keltiradi. Ilmiy nomlar Pango va Nextstrain tizimida saqlanadi. [1, 2]",
+    "Variantlar toifalari: xavotir uyg'otuvchi (VOC), qiziqish uyg'otuvchi (VOI), kuzatuvdagi (VUM). Toifa tarqalish, og'irlik va immunitetdan qochish ma'lumotlariga qarab o'zgarishi mumkin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Dastlabki shtammlar",
+   "content": [
+    "Virusning birinchi ketma-ketligi 2019-yil oxiri va 2020-yil boshida Uxan shtammi (Wuhan-Hu-1) sifatida aniqlandi. Keyin D614G mutatsiyasiga ega variant (B.1) 2020-yil bahoriga kelib dominant bo'ldi: spayk oqsilining barqarorligi va yuqumliligi oshgan. [1, 2]",
+    "2020-yil davomida bir necha chiziqlar tarqaldi (B.1.177 Yevropada, B.1.1.207 va boshqalar). Bu davrdagi variantlar asosan D614G asosida va ularning xususiyatlari birinchi shtammlarga yaqin edi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Alfa varianti",
+   "content": [
+    "Alfa (B.1.1.7) 2020-yil sentabrda Buyuk Britaniyada aniqlangan. Spaykda N501Y, 69–70 delesiya va P681H mutatsiyalari bor. U avvalgi variantlardan taxminan 40–70 foiz yuqumliroq bo'lgan, ayrim tadqiqotlarda og'irroq kasallik bilan bog'langan. [1, 2]",
+    "Alfa 2021-yil boshida dominant bo'lib, keyinchalik deltaga o'rnini bo'shatdi. 69–70 delesiya PZR da S-gen nishonining tushishiga olib keldi, bu kuzatuvda ishlatildi. Vaksinalar alfaga qarshi samarali bo'lgan. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Beta varianti",
+   "content": [
+    "Beta (B.1.351) 2020-yil o'rtasida Janubiy Afrikada aniqlangan. Spaykda N501Y, E484K va K417N mutatsiyalari mavjud. E484K antitelolarga qarshi immunitetdan qochishni oshirdi, ba'zi vaksinalar va monoklonal antitelolar samarasi pasaydi. [1, 2]",
+    "Beta yuqumliligi alfa ga yaqin, lekin keng global tarqalmadi. U qayta infeksiya va vaksina bo'yicha tadqiqotlar uchun muhim bo'ldi. Vaksinalar og'ir kasallikdan himoyani saqlab qoldi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Gamma va boshqa variantlar",
+   "content": [
+    "Gamma (P.1) 2020-yil oxirida Braziliyada (Manaus) aniqlangan, spaykda N501Y, E484K, K417T mutatsiyalari bor, immunitetdan qochish va qayta infeksiya xavfi bilan bog'liq. Lyambda (C.37) va myu (B.1.621) qiziqish uyg'otuvchi variantlar sifatida kuzatilgan. [1, 2]",
+    "Epsilon (B.1.427/B.1.429), zeta (P.2), eta (B.1.525), teta (P.3), yota (B.1.526) va kappa (B.1.617.1) ham ro'yxatga olingan, lekin ularning ko'pi global tarqalmagan va keyin deltaga o'rnini bo'shatgan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Delta varianti",
+   "content": [
+    "Delta (B.1.617.2) 2020-yil oxirida Hindistonda aniqlangan va 2021-yil o'rtasida butun dunyoda dominant bo'ldi. Spaykda L452R, T478K, P681R mutatsiyalari, viremiya yuqori, alfaga nisbatan yuqumliroq va og'irroq kasallik (kasalxonaga yotqizish) bilan bog'liq. [1, 2]",
+    "Vaksinalar deltaga qarshi infeksiyadan himoyani ma'lum darajada kamaytirdi, lekin og'ir kasallikdan himoya saqlandi. Delta kenja chiziqlari (AY) ham tarqaldi. Delta 2022-yil boshida omikronga o'rnini berdi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Omikron varianti",
+   "content": [
+    "Omikron (B.1.1.529) 2021-yil noyabrda Janubiy Afrika va Botsvanada aniqlangan. Spaykda 30 dan ortiq mutatsiya, jumladan retseptor bog'lanish domenida ko'p o'zgarishlar. U juda yuqumli va immunitetdan kuchli qochadi, ko'pchilik monoklonal antitelolar samarasini yo'qotdi. [1, 2]",
+    "Omikron yuqori nafas yo'llarida yaxshiroq ko'payadi, pastki yo'llarda kamroq, shu sababli kasallik o'rtacha yengilroq (vaksina va oldingi immunitet fonida), lekin juda ko'p holatlar tufayli kasalxona yuki yuqori bo'lgan. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Omikron avlodlari",
+   "content": [
+    "Omikron kenja chiziqlari: BA.1, BA.2, BA.4/BA.5 (immunitetdan qochish kuchaygan), BQ.1, XBB (rekombinant), XBB.1.5, EG.5, BA.2.86 va uning avlodi JN.1, keyinchalik KP.2, KP.3, LP.8.1 va boshqalar. Ular spaykda yangi mutatsiyalar to'plashi bilan ajraladi. [1, 2]",
+    "JN.1 va avlodlari 2023–2024 yillarda dominant bo'ldi. Yangi kenja chiziqlar tez almashinadi, dominant variantlar doimiy o'zgarib turadi. Joriy vaziyat JSST va milliy kuzatuv hisobotlarida yangilanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Asosiy mutatsiyalar",
+   "content": [
+    "Muhim spayk mutatsiyalari: D614G (yuqumlilik), N501Y (ACE2 bilan bog'lanish), E484K/E484A (immunitetdan qochish), K417N/T, L452R, P681H/R (furin joyi), 69–70 delesiya, N440K, F486P va boshqalar. Ular birgalikda variant xususiyatini belgilaydi. [1, 7]",
+    "Spaykdan tashqari nuqtalar (nsp, N oqsili) ham variantlar farqiga hissa qo'shadi. N oqsilidagi mutatsiyalar (R203K/G204R) yuqumlilik bilan bog'liq deb o'rganilgan. Mutatsiyalar funksiyasini tajriba bilan tasdiqlash kerak. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari",
+   "content": [
+    "Variantlar to'liq genom sekvenirlash (keyingi avlod yoki nanopor) bilan aniqlanadi. Tezkor skrining: variantga xos PZR (S-gen tushishi, N501Y, L452R nishonlari). Sekvenirlash natijalari GISAID kabi bazalarga yuboriladi. [2, 4]",
+    "Bioinformatika (Pango, Nextclade) chiziqni belgilaydi. Namuna tanlashda yuqori viremiya (past Ct) afzal. Sifat nazorati va ketma-ketlik to'liqligi talab qilinadi. Variantlar kuzatuvi epidemik ma'lumot bilan birga tahlil qilinadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Diagnostikaga ta'siri",
+   "content": [
+    "Mutatsiyalar PZR nishonlariga ta'sir qilishi mumkin, noto'g'ri manfiy natija chiqadi. Shu sababli bir nechta nishonli testlar ishlatiladi. Antigen testlari ham nukleokapsid mutatsiyalari bilan sezgirligi o'zgarishi mumkin. Testlar ishlab chiqaruvchilari tomonidan yangi variantlarda tekshiriladi. [1, 4]",
+    "Laboratoriyalar kuzatuv yoki ma'lumotnomalar asosida nishonlarni tekshiradi. Variantlar ichki nazorat va ko'p nishonli dizayn bilan nazorat qilinadi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Vaksina va davolashga ta'siri",
+   "content": [
+    "Variantlar immunitetdan qochish tufayli vaksina samaradorligini infeksiya va yengil kasallikka qarshi kamaytirdi, lekin og'ir kasallik va o'limdan himoya asosan saqlanib qoldi. Vaksinalar yangi variantlarga moslashtirilgan formulalar bilan yangilandi (bivalent, monovalent XBB.1.5, JN.1). [1, 5]",
+    "Monoklonal antitelolar ayrim variantlarga (omikron) samarasini yo'qotdi. Antiviral dorilar (nirmatrelvir, remdesivir, molnupiravir) polimeraza va proteazaga qaratilgan, ular ko'pchilik variantlarda faol. Chidamlilik mutatsiyalari kuzatiladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Kuzatuv va tayyorgarlik",
+   "content": [
+    "Variantlar kuzatuvi sekvenirlash tarmog'i, oqova suvlar tahlili va xalqaro hamkorlik bilan amalga oshiriladi. Yangi xavotirli variant aniqlansa, tezkor baholash, laboratoriya tekshiruvi va aholini xabardor qilish zarur. [1, 2]",
+    "Doimiy kuzatuv yangi pandemik xavfni erta aniqlash uchun muhim. Evolyutsion bashorat va modellashtirish vaksina tarkibini tanlashga yordam beradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "SARS-CoV-2 klinik namunalari bilan ishlash ikkinchi darajada, virusni ko'paytirish uchinchi darajada. Yangi variantlar yuqumliligi yuqori bo'lishi mumkin, shu sababli shaxsiy himoya vositalari va shamollatish mustahkamlanadi. [10, 11]",
+    "Sekvenirlash laboratoriyalarida namuna inaktivatsiyasi o'tkazilib, keyin RNK ajratiladi. Chiqindi avtoklavlanadi. Xodimlar emlanadi va ehtiyot choralariga amal qiladi. [10, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "SARS-CoV-2 shtammlari va variantlari: dastlabki Uxan shtammi va D614G (B.1), alfa (B.1.1.7), beta (B.1.351), gamma (P.1), delta (B.1.617.2), omikron (B.1.1.529) va uning kenja chiziqlari (BA.1, BA.2, BA.5, XBB, JN.1 va keyingilari), shuningdek lyambda va myu kabi qiziqish uyg'otuvchi variantlar. Kuzatuv sekvenirlashga asoslanadi, variantlar vaksina va diagnostikaga ta'sir qiladi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

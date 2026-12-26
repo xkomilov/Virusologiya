@@ -1,0 +1,562 @@
+{
+ "081": [
+  {
+   "q": "Normal mikroflora patogenlar bilan nima uchun raqobatlashadi?",
+   "c": "oziq va joy",
+   "w": [
+    "kislota va ferment",
+    "kislorod va issiqlik",
+    "yog' va ter"
+   ],
+   "x": "«Normal mikroflora (terida, ichakda, qinda) patogenlar bilan oziq va joy uchun raqobatlashadi, bakteriotsin va kislotalar ishlab chiqaradi, immunitetni rag'batlantiradi (kolonizatsiya qarshiligi).»"
+  },
+  {
+   "q": "Kimyoviy to'siqlar buzilganda nima ortadi?",
+   "c": "infeksiya xavfi",
+   "w": [
+    "lizotsim faolligi",
+    "fagotsitoz indeksi",
+    "komplement titri"
+   ],
+   "x": "«siydik oqimi, ko'z yoshidagi lizotsim, tupukdagi fermentlar va qin laktobakteriyalari hosil qilgan sut kislotasi mikroblarni yo'qotadi. Bu to'siqlar buzilganda infeksiya xavfi ortadi.»"
+  },
+  {
+   "q": "Komplement kaskadi qon zardobidagi nechta oqsildan iborat?",
+   "c": "30 dan ortiq oqsil",
+   "w": [
+    "10 dan ortiq oqsil",
+    "60 dan ortiq oqsil",
+    "100 dan ortiq oqsil"
+   ],
+   "x": "«Komplement - qon zardobidagi 30 dan ortiq oqsildan iborat kaskad.»"
+  },
+  {
+   "q": "Komplement tizimi qaysi yo'llar bilan faollashadi?",
+   "c": "klassik, lektin, alternativ",
+   "w": [
+    "klassik, gumoral, alternativ",
+    "klassik, hujayraviy, lektin",
+    "lektin, opsonin, alternativ"
+   ],
+   "x": "«Uch yo'l bilan (klassik, lektin, alternativ) faollashadi.»"
+  },
+  {
+   "q": "NK hujayralar oldindan sensibilizatsiyasiz qaysi hujayralarni taniydi?",
+   "c": "zararlangan hujayralar",
+   "w": [
+    "grammusbat bakteriyalar",
+    "xotira T-hujayralar",
+    "normal mikroflora"
+   ],
+   "x": "«Tabiiy killer (NK) hujayralar virus bilan zararlangan va o'sma hujayralarini oldindan sensibilizatsiyasiz taniydi va yo'qotadi (perforin, granzim).»"
+  },
+  {
+   "q": "Lizotsim qaysi moddani parchalab, grammusbat bakteriyalarni eritadi?",
+   "c": "peptidoglikan",
+   "w": [
+    "laktoferrin",
+    "transferrin",
+    "propperdin"
+   ],
+   "x": "«Lizotsim (muramidaza) peptidoglikanni parchalab, grammusbat bakteriyalarni eritadi.»"
+  },
+  {
+   "q": "Interferonlarning spesifiklik xususiyati qanday?",
+   "c": "tur-xos, virus-xos emas",
+   "w": [
+    "virus-xos, tur-xos emas",
+    "tur-xos va virus-xos",
+    "na tur-xos, na virus-xos"
+   ],
+   "x": "«Interferonlar virus ta'sirida hujayra tomonidan ajratiladi, qo'shni hujayralarda virus ko'payishini to'xtatadi va immun javobni boshqaradi. Tur-xos, lekin virus-xos emas.»"
+  },
+  {
+   "q": "Isitmani chaqiruvchi pirogenlar qaysilar?",
+   "c": "IL-1, TNF, IL-6",
+   "w": [
+    "C3a, C5a, IFN-gamma",
+    "perforin, granzim, IFN-gamma",
+    "IgM, IgG, IgA"
+   ],
+   "x": "«Isitma - pirogenlar (IL-1, TNF, IL-6) ta'sirida tana haroratining oshishi.»"
+  },
+  {
+   "q": "Zararlangan hujayralarni yo'qotuvchi sitotoksik T-limfotsitlar qaysi markerga ega?",
+   "c": "CD8",
+   "w": [
+    "CD4",
+    "CD19",
+    "Th17"
+   ],
+   "x": "«T-limfotsitlar: CD4 (Th1, Th2, Th17, Treg) immun javobni boshqaradi, CD8 sitotoksik hujayralar zararlangan hujayralarni yo'qotadi.»"
+  },
+  {
+   "q": "Hujayraviy spesifik omillar tarkibida qaysi hujayralar antigenni taqdim etadi?",
+   "c": "makrofaglar",
+   "w": [
+    "NK hujayralar",
+    "neytrofillar",
+    "plazmatik hujayralar"
+   ],
+   "x": "«Makrofaglar antigenni taqdim etadi. Bu virus, hujayra ichi bakteriya, o'sma va transplant bilan kurashda muhim.»"
+  },
+  {
+   "q": "Nospesifik omillar buzilishi (neytropeniya, komplement tanqisligi) nimaga olib keladi?",
+   "c": "ko'p bakterial infeksiyalarga",
+   "w": [
+    "opportunistik infeksiyalarga",
+    "takroriy infeksiyalarga",
+    "virus infeksiyalariga"
+   ],
+   "x": "«Nospesifik omillar buzilishi (neytropeniya, komplement tanqisligi) ko'p bakterial infeksiyalarga, spesifik omillar buzilishi (T-hujayra, antitelo tanqisligi) opportunistik va takroriy infeksiyalarga olib keladi.»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Mechnikov fagotsitozni qaysi yilda kashf etgan?",
+   "c": "1883 yilda",
+   "w": [
+    "1882 yilda",
+    "1845 yilda",
+    "1916 yilda"
+   ],
+   "x": "«Uni Ilya Ilich Mechnikov (1845-1916) 1883 yilda kashf etib, immunitetning hujayra nazariyasini yaratdi.»"
+  },
+  {
+   "q": "Mechnikov atirgul tikanini qaysi hayvon lichinkasiga kiritgan?",
+   "c": "dengiz yulduzi",
+   "w": [
+    "suv burgasi",
+    "dafniya",
+    "atirgul"
+   ],
+   "x": "«Mechnikov Messinada dengiz yulduzi lichinkasiga atirgul tikanini kiritib, harakatchan hujayralar uni o'rab olishini kuzatdi (1882-1883).»"
+  },
+  {
+   "q": "Erlix va Mechnikov Nobel mukofotini qaysi yili birga olgan?",
+   "c": "1908 yil",
+   "w": [
+    "1883 yil",
+    "1882 yil",
+    "1845 yil"
+   ],
+   "x": "«Erlix antitelolar (gumoral nazariya), Mechnikov fagotsitlar (hujayra nazariyasi) tarafdori edi. Ikkalasi 1908 yil Nobel mukofotini birga oldi.»"
+  },
+  {
+   "q": "Ikki nazariya birligini ko'rsatgan opsoninlarni kim topgan?",
+   "c": "Rayt va Douglas",
+   "w": [
+    "Erlix va Mechnikov",
+    "Paster va Erlix",
+    "Mechnikov va Rayt"
+   ],
+   "x": "«Keyin Rayt va Douglas opsoninlarni topib, ikki nazariya birligini ko'rsatdi: antitelolar fagotsitozni kuchaytiradi.»"
+  },
+  {
+   "q": "Qaysi hujayralar mikrofaglar guruhiga kiradi?",
+   "c": "neytrofillar, eozinofillar, bazofillar",
+   "w": [
+    "monotsitlar va to'qima makrofaglari",
+    "Kupfer hujayralari va mikroglia",
+    "alveolyar makrofaglar va osteoklastlar"
+   ],
+   "x": "«mikrofaglar (polimorf yadroli neytrofillar, eozinofillar, bazofillar) va makrofaglar (monotsitlar, to'qima makrofaglari: Kupfer hujayralari - jigar, alveolyar - o'pka, mikroglia - miya, osteoklastlar - suyak)»"
+  },
+  {
+   "q": "Neytrofillar qon leykotsitlarining qancha qismini tashkil qiladi?",
+   "c": "60-70 foiz",
+   "w": [
+    "30-40 foiz",
+    "80-90 foiz",
+    "1-5 foiz"
+   ],
+   "x": "«Neytrofillar eng ko'p qon leykotsitlari (60-70 foiz), yallig'lanish o'chog'iga birinchi yetib keladi»"
+  },
+  {
+   "q": "Fagotsitozda mikrob tomon harakat bosqichi nima deyiladi?",
+   "c": "xemotaksis",
+   "w": [
+    "adgeziya",
+    "yutish",
+    "hazm qilish"
+   ],
+   "x": "«Fagotsitoz to'rt-besh bosqichda o'tadi: 1) xemotaksis (mikrob tomon harakat), 2) adgeziya (yopishish), 3) yutish (fagosoma hosil bo'lishi), 4) hazm qilish (fagolizosoma), 5) mikrob qoldiqlarini chiqarish.»"
+  },
+  {
+   "q": "Qaysi mexanizm buzilsa, surunkali granulematoz kasallik rivojlanadi?",
+   "c": "kislorodli portlash",
+   "w": [
+    "fagosoma hosil bo'lishi",
+    "mikrob qoldiqlarini chiqarish",
+    "opsonizatsiya"
+   ],
+   "x": "«NADPH oksidaza faol kislorod shakllarini hosil qiladi. Bu mexanizm buzilsa (surunkali granulematoz kasallik), bola takroriy og'ir bakterial va zamburug' infeksiyalari bilan kasallanadi.»"
+  },
+  {
+   "q": "To'liqsiz fagotsitozda qaysi mikrob fagotsit ichida ko'payadi?",
+   "c": "sil bakteriyasi",
+   "w": [
+    "stafilokokk",
+    "streptokokk",
+    "ichak tayoqchasi"
+   ],
+   "x": "«Ba'zi mikroblar yutilgandan keyin o'lmaydi, hatto fagotsit ichida ko'payadi: sil bakteriyasi, brutsella, gonokokk, leyshmaniya, salmonella tifi, OIV.»"
+  },
+  {
+   "q": "Fagotsitar indeks nimani ifodalaydi?",
+   "c": "yutgan mikroblar o'rtacha soni",
+   "w": [
+    "yutgan fagotsitlar foizi",
+    "1 ml qonda fagotsitlar soni",
+    "hazm qilish ko'rsatkichi"
+   ],
+   "x": "«Fagotsitar faollik (yutgan fagotsitlar foizi), fagotsitar indeks (bitta fagotsit yutgan mikroblar o'rtacha soni), fagotsitar son (1 ml qonda)»"
+  },
+  {
+   "q": "Pnevmokokk fagotsitozdan qochish uchun qaysi tuzilmadan foydalanadi?",
+   "c": "kapsula",
+   "w": [
+    "A-oqsil",
+    "leykotsidin",
+    "katalaza"
+   ],
+   "x": "«Kapsula (pnevmokokk), A-oqsil, leykotsidinlar (stafilokokk toksini), fagosoma-lizosoma qo'shilishini to'sish (sil), fagosomadan sitoplazmaga chiqish (listeriya, rikketsiya), katalaza hosil qilish mikroblarni himoyalaydi.»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Terida yashovchi propionbakteriyalar qaysi kasallik bilan bog'liq?",
+   "c": "akne",
+   "w": [
+    "kariyes",
+    "parodontit",
+    "vaginoz"
+   ],
+   "x": "«Terida stafilokokklar (S. epidermidis), mikrokokklar, korinebakteriyalar, propionbakteriyalar (akne), kandida (kam) yashaydi.»"
+  },
+  {
+   "q": "Og'iz gigienasi buzilganda qaysi kasalliklar rivojlanadi?",
+   "c": "kariyes va parodontit",
+   "w": [
+    "vaginoz va kandidoz",
+    "diareya va meteorizm",
+    "akne va allergiya"
+   ],
+   "x": "«Tish karashi mikroblar to'planishi (biofilm). Og'iz gigienasi buzilganda kariyes va parodontit rivojlanadi.»"
+  },
+  {
+   "q": "Qin laktobakteriyalari glikogenni qaysi kislotaga aylantiradi?",
+   "c": "sut kislotasi",
+   "w": [
+    "butirat",
+    "o't kislotalari",
+    "yog' kislotalari"
+   ],
+   "x": "«Qinda laktobakteriyalar (Dederlein tayoqchalari) glikogenni sut kislotasiga aylantirib, pH 3,8-4,5 saqlaydi va patogenlarni to'sadi.»"
+  },
+  {
+   "q": "Yo'g'on ichak mikroflorasining necha foizini bakteroidlar tashkil qiladi?",
+   "c": "90 foiz",
+   "w": [
+    "10 foiz",
+    "50 foiz",
+    "30 foiz"
+   ],
+   "x": "«Ingichka ichakda mikrob kam, yo'g'on ichakda juda ko'p: bakteroidlar (90 foiz), bifidobakteriyalar, evbakteriyalar, klostridiylar, ichak tayoqchasi, enterokokklar, laktobakteriyalar.»"
+  },
+  {
+   "q": "Mikroflora hazm bo'lmagan oziq tolalarni fermentlab qaysi moddani hosil qiladi?",
+   "c": "qisqa zanjirli yog' kislotalari",
+   "w": [
+    "o't kislotalari va ksenobiotiklar",
+    "sut kislotasi va vodorod peroksid",
+    "oligosaxaridlar va laktuloza"
+   ],
+   "x": "«Mikroflora hazm bo'lmagan oziq tolalarni fermentlab qisqa zanjirli yog' kislotalari (butirat) hosil qiladi, vitaminlar (K, B12, folat, biotin) sintez qiladi»"
+  },
+  {
+   "q": "Ona suti bifidobakteriyalarni qaysi moddalar bilan rag'batlantiradi?",
+   "c": "oligosaxaridlar",
+   "w": [
+    "laktoferrin va lizotsim",
+    "IgA va laktoferrin",
+    "lizotsim va IgA"
+   ],
+   "x": "«Ona suti bifidobakteriyalarni rag'batlantiradigan oligosaxaridlar, IgA, lizotsim, laktoferrin saqlaydi.»"
+  },
+  {
+   "q": "Barqaror mikroflora tarkibi qaysi muddatda hosil bo'ladi?",
+   "c": "dastlabki 3 yilda",
+   "w": [
+    "dastlabki 10 yilda",
+    "dastlabki 1 yilda",
+    "tug'ilish paytida"
+   ],
+   "x": "«Kesar kesish va sun'iy ovqatlantirish mikroflora tarkibini o'zgartiradi. Dastlabki 3 yilda barqaror tarkib hosil bo'ladi.»"
+  },
+  {
+   "q": "Probiotik va prebiotikni birlashtiruvchi preparatlar nima deyiladi?",
+   "c": "simbiotiklar",
+   "w": [
+    "gnotobiotlar",
+    "prebiotiklar",
+    "antibiotiklar"
+   ],
+   "x": "«Simbiotiklar probiotik va prebiotikni birlashtiradi. Ular mikroflorani qo'llab-quvvatlaydi.»"
+  },
+  {
+   "q": "Qaysi moddalar prebiotiklarga kiradi?",
+   "c": "inulin, laktuloza, oligosaxaridlar",
+   "w": [
+    "laktobakteriya, bifidobakteriya, S. boulardii",
+    "bakteriotsin, sut kislotasi, vodorod peroksid",
+    "butirat, folat, biotin"
+   ],
+   "x": "«Prebiotiklar (inulin, laktuloza, oligosaxaridlar) foydali bakteriyalar o'sishini rag'batlantiradi.»"
+  },
+  {
+   "q": "Disbakteriozda qaysi mikroblar ko'payadi?",
+   "c": "shartli patogenlar",
+   "w": [
+    "foydali bakteriyalar",
+    "bifidobakteriyalar",
+    "laktobakteriyalar"
+   ],
+   "x": "«Disbakteriozda foydali bakteriyalar kamayadi, shartli patogenlar ko'payadi. Natijada diareya, meteorizm, allergiya, kandidoz va immun pasayishi rivojlanadi.»"
+  },
+  {
+   "q": "Tashqaridan tushib, qisqa muddat qoladigan mikroflora nima deyiladi?",
+   "c": "tranzitor mikroflora",
+   "w": [
+    "rezident mikroflora",
+    "doimiy mikroflora",
+    "steril mikroflora"
+   ],
+   "x": "«Tranzitor (vaqtinchalik) mikroflora tashqaridan tushadi, qisqa muddat qoladi va kasallik chaqirishi mumkin.»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Immun tizimining markaziy a'zolari qaysilar?",
+   "c": "suyak iligi va timus",
+   "w": [
+    "limfa tugunlari va taloq",
+    "taloq va bodomcha bezlar",
+    "Peyer pilakchalari va appendiks"
+   ],
+   "x": "«Markaziy a'zolar - suyak iligi va timus (ayrisimon bez). Suyak iligida barcha qon hujayralari, shu jumladan B-limfotsitlar yetiladi.»"
+  },
+  {
+   "q": "B-limfotsitlar qayerda yetiladi?",
+   "c": "suyak iligida",
+   "w": [
+    "timusda",
+    "taloqda",
+    "limfa tugunlarida"
+   ],
+   "x": "«B-limfotsitlar suyak iligida yetiladi, gumoral immunitetni ta'minlaydi.»"
+  },
+  {
+   "q": "Timus qaysi yoshda eng faol?",
+   "c": "bolalikda",
+   "w": [
+    "balog'atdan keyin",
+    "keksalikda",
+    "maktab yoshida"
+   ],
+   "x": "«Timus qo'ltiq ostida ko'krak qafasida joylashgan, bolalikda eng faol, balog'atdan keyin kichrayadi.»"
+  },
+  {
+   "q": "Th17 hujayralari qaysi mikroblarga qarshi muhim?",
+   "c": "zamburug' va bakteriya",
+   "w": [
+    "hujayra ichi infeksiyalar",
+    "antitelo va allergiya",
+    "virus va o'sma hujayralar"
+   ],
+   "x": "«Th2 (IL-4, IL-5, IL-13, antitelo va allergiya), Th17 (IL-17, zamburug' va bakteriya), Treg (immun javobni susaytiradi).»"
+  },
+  {
+   "q": "CD8 sitotoksik T-hujayralar antigenni qaysi molekula bilan taniydi?",
+   "c": "MHC-I",
+   "w": [
+    "MHC-II",
+    "BCR",
+    "TCR"
+   ],
+   "x": "«CD8+ T-hujayralar MHC-I bilan taqdim etilgan virus yoki o'sma antigenlarni taniydi va zararlangan hujayralarni perforin va granzim bilan o'ldiradi.»"
+  },
+  {
+   "q": "Birlamchi immun javobning yashirin davri qancha?",
+   "c": "5-10 kun",
+   "w": [
+    "1-3 kun",
+    "3 kun",
+    "60-70 kun"
+   ],
+   "x": "«Antigen bilan birinchi uchrashuvda javob sekin (5-10 kun yashirin davr), antitelo miqdori past, asosan IgM, qisqa muddat.»"
+  },
+  {
+   "q": "Har bir limfotsit klon nechta antigenga mos retseptorga ega?",
+   "c": "faqat bitta antigenga",
+   "w": [
+    "o'z antigenlariga",
+    "ko'p antigenga",
+    "barcha antigenlarga"
+   ],
+   "x": "«Har bir limfotsit klon faqat bitta antigenga mos retseptorga ega. Antigen mos klonni tanlab faollashtiradi, u ko'payib effektor va xotira hujayralarni hosil qiladi»"
+  },
+  {
+   "q": "Antitelo ishlab chiqaruvchi yetuk B-hujayralar nima deyiladi?",
+   "c": "plazmatik hujayralar",
+   "w": [
+    "xotira hujayralari",
+    "dendritik hujayralar",
+    "effektor T-hujayralar"
+   ],
+   "x": "«Plazmatik hujayralar - antitelo ishlab chiqaruvchi yetuk B-hujayralar, sekundiga minglab antitelo molekulasi chiqaradi.»"
+  },
+  {
+   "q": "Qaysi holat birlamchi tug'ma immun tanqislikka kiradi?",
+   "c": "DiJorj sindromi",
+   "w": [
+    "OIV",
+    "kimyoterapiya",
+    "qandli diabet"
+   ],
+   "x": "«Birlamchi (tug'ma: agammaglobulinemiya, SCID, DiJorj sindromi) va ikkilamchi (OIV, kimyoterapiya, steroidlar, qandli diabet) immun tanqisliklar takroriy va og'ir infeksiyalarga olib keladi.»"
+  },
+  {
+   "q": "MALT kirish darvozasida qaysi immunoglobulinni hosil qiladi?",
+   "c": "IgA",
+   "w": [
+    "IgG",
+    "IgM",
+    "IgE"
+   ],
+   "x": "«MALT (shilliq qavat bilan bog'liq limfoid to'qima): bodomcha bezlar, Peyer pilakchalari, appendiks, nafas va siydik-jinsiy yo'llarida limfoid to'plamlar. U kirish darvozasida sekretor IgA hosil qiladi.»"
+  },
+  {
+   "q": "Tolerantlik buzilsa, qanday kasalliklar paydo bo'ladi?",
+   "c": "autoimmun kasalliklar",
+   "w": [
+    "allergik kasalliklar",
+    "takroriy infeksiyalar",
+    "o'sma kasalliklari"
+   ],
+   "x": "«Markaziy (timus va suyak iligida o'z-reaktiv hujayralarning yo'qotilishi) va periferik (Treg, anergiya) mexanizmlar bilan ta'minlanadi. Tolerantlik buzilsa, autoimmun kasalliklar paydo bo'ladi.»"
+  }
+ ],
+ "085": [
+  {
+   "q": "Antigenning immun javob chaqirish qobiliyati nima deyiladi?",
+   "c": "immunogenlik",
+   "w": [
+    "spesifiklik",
+    "virulentlik",
+    "gaptenlik"
+   ],
+   "x": "«immunogenlik (immun javob chaqirish qobiliyati) va antigenlik yoki spesifiklik (hosil bo'lgan antitelo yoki T-hujayra bilan tanlab reaksiyaga kirish).»"
+  },
+  {
+   "q": "Kichik molekulali, o'zi immun javob chaqirmaydigan, oqsil tashuvchi bilan birikkanda immunogen bo'ladigan modda nima?",
+   "c": "gapten",
+   "w": [
+    "adjuvant",
+    "allergen",
+    "anatoksin"
+   ],
+   "x": "«Gapten - kichik molekulali moddalar bo'lib, o'zi immun javob chaqirmaydi, lekin oqsil tashuvchi bilan birikkanda immunogen bo'ladi.»"
+  },
+  {
+   "q": "Epitop necha aminokislotadan iborat?",
+   "c": "5-8 aminokislota",
+   "w": [
+    "10-15 aminokislota",
+    "2-3 aminokislota",
+    "20-30 aminokislota"
+   ],
+   "x": "«Epitop - antigen molekulasining antitelo yoki T-hujayra retseptori taniydigan kichik qismi (5-8 aminokislota).»"
+  },
+  {
+   "q": "Immunogenlik uchun antigenning molekulyar massasi qancha bo'lishi kerak?",
+   "c": "10 kDa dan yirik",
+   "w": [
+    "5 kDa dan yirik",
+    "100 kDa dan kichik",
+    "1 kDa dan kichik"
+   ],
+   "x": "«Immunogenlik antigenning begonaligi (genetik uzoqlik), molekulyar massasi (10 kDa dan yirik), kimyoviy tuzilishi (oqsil kuchli, polisaxarid o'rtacha, lipid kuchsiz)»"
+  },
+  {
+   "q": "H-antigen bakteriyaning qaysi tuzilmasiga tegishli?",
+   "c": "xivchin",
+   "w": [
+    "kapsula",
+    "hujayra devori",
+    "ekzotoksin"
+   ],
+   "x": "«H-antigen (xivchin) - xivchin oqsili flagellin. Termolabil (60-80 °C da, spirt va fenolda parchalanadi), formalinga chidamli.»"
+  },
+  {
+   "q": "O-antigen 100 °C haroratga qancha vaqt chidaydi?",
+   "c": "2 soat",
+   "w": [
+    "1 soat",
+    "3 soat",
+    "4 soat"
+   ],
+   "x": "«O-antigen (somatik) - grammanfiy bakteriyalar hujayra devori lipopolisaxaridi (LPS) ning polisaxarid qismi. U termostabil (100 °C ga 2 soat chidaydi), spirt va formalinga chidamli.»"
+  },
+  {
+   "q": "Vi-antigen qaysi bakteriyada uchraydi?",
+   "c": "salmonella tifi",
+   "w": [
+    "ichak tayoqchasi",
+    "meningokokk",
+    "pnevmokokk"
+   ],
+   "x": "«Vi-antigen (virulentlik antigeni) - salmonella tifi, S. paratyphi C va ba'zi sitrobakterlarda yuza kapsulaga o'xshash polisaxarid.»"
+  },
+  {
+   "q": "Vidal reaksiyasi qaysi kasallikni tashxislashda qo'llaniladi?",
+   "c": "tifo va paratif",
+   "w": [
+    "difteriya va qoqshol",
+    "qoqshol va botulizm",
+    "botulizm va difteriya"
+   ],
+   "x": "«Vidal reaksiyasi tifo-paratifni tashxislashda bemor zardobida O va H antitelolarni aniqlaydi»"
+  },
+  {
+   "q": "Vidal reaksiyasida titr necha barobar oshishi tashxisni tasdiqlaydi?",
+   "c": "4 barobar",
+   "w": [
+    "2 barobar",
+    "10 barobar",
+    "100 barobar"
+   ],
+   "x": "«zardobning ketma-ket suyultirilgan qismiga diagnostikum (O va H antigen) qo'shilib, agglyutinatsiya baholanadi. Titr oshishi (4 barobar) tashxisni tasdiqlaydi.»"
+  },
+  {
+   "q": "Qaysi modda adjuvant hisoblanadi?",
+   "c": "alyuminiy gidroksidi",
+   "w": [
+    "lipopolisaxarid",
+    "kapsula polisaxarid",
+    "formalin yoki qizdirish"
+   ],
+   "x": "«Adjuvantlar (alyuminiy gidroksidi, MF59, AS04), konyugatlash (oqsilga bog'lash), liposomalar va yangi platformalar (mRNK) antigenning immunogenligini oshiradi»"
+  },
+  {
+   "q": "Qaysi antigenlar B-hujayra antitelo hosil qilishi uchun T-yordam talab qiladi?",
+   "c": "T-bog'liq antigenlar",
+   "w": [
+    "T-mustaqil antigenlar",
+    "tipga xos antigenlar",
+    "protektiv antigenlar"
+   ],
+   "x": "«T-bog'liq antigenlar (oqsillar) B-hujayra antitelo hosil qilishi uchun T-yordam talab qiladi, xotira hosil qiladi.»"
+  }
+ ]
+}

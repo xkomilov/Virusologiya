@@ -1,0 +1,178 @@
+{
+ "number": 1,
+ "title": "1. Viruslarga umumiy xarakteristika.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar hujayrasiz tuzilishga ega, faqat tirik hujayra ichida ko'payadigan mayda yuqumli zarrachalardir. Ular o'simlik, hayvon, odam va bakteriya hujayralarini zararlaydi. Virusologiya viruslarning tuzilishi, ko'payishi, kasallik chaqirishi va ularga qarshi kurash usullarini o'rganadi. [1, 2]",
+    "Ushbu mavzuda viruslarning umumiy xususiyatlari, o'lchami, shakli, kimyoviy tarkibi, tasnifi, ko'payishi, o'zgaruvchanligi, hujayra bilan o'zaro ta'siri, tashxis usullari va amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Viruslarning ta'rifi",
+   "content": [
+    "Virus - genomi bitta turdagi nuklein kislota (DNK yoki RNK) dan iborat, oqsil qobig'i bilan o'ralgan, faqat xo'jayin hujayrada replikatsiya qiluvchi, o'z moddalar almashinuviga ega bo'lmagan parazit. Bu ta'rif viruslarni bakteriya va qo'ziqorinlardan ajratib turadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayrasiz tuzilish",
+   "content": [
+    "Viruslarda hujayra membranasi, sitoplazma, ribosoma va mitoxondriya yo'q. Ular oqsil sintezi va energiya hosil qilish uchun xo'jayin hujayra tizimidan foydalanadi. Shu sababli virus faqat hujayrada faol bo'lib, hujayradan tashqarida inert zarracha (virion) holida saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'lchami",
+   "content": [
+    "Viruslarning o'lchami taxminan 20 dan 300 nm gacha, shuning uchun ular bakteriya ushlaydigan filtrlardan o'tadi va yorug'lik mikroskopida ko'rinmaydi. Eng kichigi parvovirus va pikornaviruslar (20-30 nm), eng kattasi poks viruslar (300 nm atrofida). O'lchov elektron mikroskopda aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Shakli",
+   "content": [
+    "Viruslar sharsimon, tayoqchasimon, ipsimon, kubsimon (ikosaedral), o'rmaksimon (poks), o'q yoki spermatozoidga o'xshash (bakteriofag) shaklda bo'ladi. Shakl kapsid simmetriyasi bilan belgilanadi: spiral, kubsimon yoki murakkab. Bakteriofaglar boshcha va dumcha qismlariga ega. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy tarkibi",
+   "content": [
+    "Virion tarkibiga nuklein kislota va oqsil kiradi. Qobiqli viruslarda lipidlar va glikoproteinlar ham bor. Genom bir yoki ikki zanjirli, chiziqli yoki halqasimon, butun yoki bo'laklarga bo'lingan bo'lishi mumkin. Oqsillar kapsid, fermentlar va yuza glikoproteinlaridan iborat. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virion tuzilishi",
+   "content": [
+    "Virion - to'liq shakllangan yuqumli virus zarrachasi. Uning markazida nukleokapsid (genom va kapsid), qobiqli viruslarda tashqarida lipid qobiq joylashgan. Yuza oqsillari hujayra retseptoriga birikishni ta'minlaydi. Virion hujayradan tashqarida yuqish vositasi vazifasini bajaradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kapsid va simmetriya",
+   "content": [
+    "Kapsid kapsomerlardan yig'ilgan oqsil qobiq bo'lib, genomni himoya qiladi. Spiral simmetriyada kapsomerlar nuklein kislota atrofida spiral hosil qiladi (gripp, quturish), kubsimon simmetriyada 20 uchburchak yoqli ikosaedr (adenovirus, gerpes) tuziladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnif asoslari",
+   "content": [
+    "Viruslar genom turi (DNK, RNK), zanjir soni, simmetriya, qobiq bor-yo'qligi, o'lchami, replikatsiya usuli va xo'jayin turiga qarab oilalarga bo'linadi. Xalqaro virus taksonomiyasi qo'mitasi rasmiy tasnifni yuritadi. Baltimor tasnifi viruslarni mRNK hosil qilish yo'liga qarab 7 sinfga ajratadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bakteriyalardan farqi",
+   "content": [
+    "Bakteriyalar hujayra tuzilishiga ega, DNK va RNK ni birgalikda saqlaydi, binar bo'linish bilan ko'payadi, antibiotiklarga sezgir. Viruslarda bitta turdagi nuklein kislota, hujayrasiz tuzilish, faqat hujayra ichida ko'payish va antibiotiklarga befarqlik xos. Bu farq davolash usulini belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayraga kirish",
+   "content": [
+    "Virus hujayra yuzasidagi o'ziga xos retseptorga bog'lanadi, so'ng endotsitoz yoki membranalar qo'shilishi bilan ichkariga kiradi. Retseptorning mavjudligi viruslarning to'qimaga moyilligini (tropizm) belgilaydi. Masalan, gripp virusi sialik kislotaga, OIV CD4 molekulasiga bog'lanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya bosqichlari",
+   "content": [
+    "Ko'payish birikish, kirish, kapsidni yo'qotish, genom va oqsil sintezi, yig'ilish va chiqish bosqichlaridan iborat. DNK viruslari asosan yadroda, RNK viruslari sitoplazmada ko'payadi. Bir hujayra yuzlab yangi virion hosil qilishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayraga ta'sir turlari",
+   "content": [
+    "Infeksiya natijasida hujayra o'ladi (litik), virus hujayrada ko'payib, uni nobud qilmay chiqib turadi (doimiy), yoki virus genomi yashirin holatda saqlanadi (latent). Ayrim viruslar hujayrani o'sma hujayrasiga aylantiradi (transformatsiya). [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'zgaruvchanlik",
+   "content": [
+    "RNK viruslari replikatsiyada xatolarni tuzatmaydi, shu sababli tez o'zgaradi. Mutatsiya, rekombinatsiya va genom bo'laklarining almashinuvi (reassortatsiya) yangi variantlar paydo bo'lishiga olib keladi. Bu vaksina va dori chidamliligiga ta'sir qiladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Chidamliligi",
+   "content": [
+    "Qobiqli viruslar issiqlik, quritish, yog' erituvchilar va dezinfektantlarga sezgir, qobiqsiz viruslar esa chidamli. Viruslar sovuqda va muzlatilganda uzoq saqlanadi, qaynatish va avtoklavda tez halok bo'ladi. Gepatit A va poliovirus xlorga nisbatan chidamli. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Kasallik chaqirishi",
+   "content": [
+    "Viruslar nafas yo'llari, ichak, teri, jinsiy yo'l va qon orqali kirib, o'tkir, surunkali, latent yoki sekin kechuvchi infeksiya chaqiradi. Gripp, qizamiq, gepatitlar, OIV, quturish, poliomielit va koronavirus infeksiyalari asosiy misollardir. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun javob",
+   "content": [
+    "Virusga qarshi himoyada interferon, tabiiy killer hujayralar, antitelolar va sitotoksik T-limfotsitlar ishtirok etadi. Antitelolar hujayradan tashqaridagi virionni neytrallaydi, T-limfotsitlar zararlangan hujayralarni yo'qotadi. Immun xotira qayta infeksiyadan himoya qiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Virusli infeksiya virusni ajratish (hujayra kulturasi, tovuq embrioni), antigenni aniqlash, nuklein kislotani aniqlash (PZR) va antitelolarni aniqlash (IFT) bilan tasdiqlanadi. Namuna kasallik bosqichiga mos olinadi va sovuq zanjirda yuboriladi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Davolash va profilaktika",
+   "content": [
+    "Antiviral dorilar virus replikatsiyasining aniq bosqichlariga ta'sir qiladi. Asosiy himoya vositasi vaksinalar hisoblanadi. Shuningdek, gigiyena, izolyatsiya, vektorlarga qarshi kurash va xavfsiz tibbiy muolajalar ham muhim. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Viruslar odam, hayvon va o'simlik salomatligiga zarar yetkazadi, lekin gen terapiyada vektor, onkolitik davoda va bakteriofag terapiyada foydali vosita sifatida ishlatiladi. Ular molekulyar biologiya rivojiga ham hissa qo'shgan. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Viruslar bilan ishlash xavf guruhiga mos laboratoriya darajasini, biologik xavfsizlik shkafini, shaxsiy himoya vositalarini va chiqindini dezinfeksiya qilishni talab qiladi. Xodimlar emlanadi va muntazam o'qitiladi. [7, 13]"
+   ]
+  },
+  {
+   "heading": "Viruslarni o'rganish tarixi",
+   "content": [
+    "Virusologiya XIX asr oxirida Ivanovskiy va Beyerink tajribalaridan boshlandi. Keyingi o'n yilliklarda hayvon viruslari, bakteriofaglar, elektron mikroskop va hujayra kulturasi usullari paydo bo'ldi. Bu viruslarning tabiatini aniqlash va ularga qarshi vaksina yaratishga yo'l ochdi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Viruslarning tabiatda tarqalishi",
+   "content": [
+    "Viruslar barcha tirik organizmlarni zararlaydi va suv, tuproq, havoda uchraydi. Ularning ko'pchiligi xo'jayinga zarar yetkazmasdan yashaydi. Odamga kasallik keltiradigan viruslar tabiiy rezervuar hayvonlardan yoki odamdan odamga o'tadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Odam viruslarining asosiy guruhlari",
+   "content": [
+    "Odamga zarar keltiradigan viruslar nafas yo'li (gripp, koronavirus), ichak (rotavirus, enterovirus), qon va jinsiy yo'l (OIV, gepatit B, C), teri (qizamiq, suvchechak) va arbovirus (kana ensefaliti, Dengue) guruhlariga bo'linadi. Har bir guruh o'ziga xos tashxis va profilaktika talab qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virusli kasalliklarning umumiy xususiyatlari",
+   "content": [
+    "Virusli kasalliklar o'tkir, surunkali, latent yoki sekin kechishi mumkin. Ko'pchiligi yaxshi o'tadi, lekin ayrimlari og'ir asorat va o'lim beradi. Davolash cheklangan, shu sababli profilaktika, ayniqsa emlash, birinchi o'rinda turadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslar hujayrasiz, bitta turdagi nuklein kislotali, faqat tirik hujayrada ko'payuvchi yuqumli zarrachalardir. Ularning tuzilishi, tasnifi, replikatsiyasi va o'zgaruvchanligini bilish tashxis, davolash va profilaktikaning ilmiy asosini tashkil etadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

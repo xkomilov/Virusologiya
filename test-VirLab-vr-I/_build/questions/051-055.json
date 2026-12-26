@@ -1,0 +1,522 @@
+{
+ "051": [
+  {
+   "q": "Zoonoz infeksiya deb nimaga aytiladi?",
+   "c": "Hayvon va odam o'rtasida o'tadigan infeksiya",
+   "w": [
+    "Faqat odamdan odamga yuqadigan infeksiya",
+    "Artropod chaqishi orqali tarqaladigan kasallik",
+    "Zararlangan oziq-ovqatdan zaharlanish"
+   ],
+   "x": "«Zoonoz deb tabiiy ravishda hayvondan odamga va odamdan hayvonga o'tadigan infeksiyaga aytiladi.»"
+  },
+  {
+   "q": "Qaysi virus ko'rshapalaklar rezervuariga ega?",
+   "c": "Nipah virusi",
+   "w": [
+    "Lassa virusi",
+    "Xantavirus infeksiyasi",
+    "Sariq isitma virusi"
+   ],
+   "x": "«ko'rshapalaklar (quturish, Ebola, Marburg, Nipah, koronaviruslar)»"
+  },
+  {
+   "q": "Odam va hayvon viruslari uchun cho'chqa qanday xo'jayin bo'ladi?",
+   "c": "Oraliq xo'jayin",
+   "w": [
+    "Tasodifiy xo'jayin",
+    "Asosiy rezervuar",
+    "Tabiiy manba"
+   ],
+   "x": "«Uy hayvonlari, masalan cho'chqa, odam va hayvon viruslari uchun oraliq xo'jayin bo'ladi.»"
+  },
+  {
+   "q": "Quturishga qarshi eng samarali nazorat chorasi qaysi?",
+   "c": "Hayvonlarni emlash",
+   "w": [
+    "Jarohatdan keyin yuvish",
+    "Tishlash holatini kuzatish",
+    "Kasal hayvonni ajratish"
+   ],
+   "x": "«Hayvonlarni emlash eng samarali nazorat chorasi.»"
+  },
+  {
+   "q": "Quturish tashxisi hayvonning qaysi a'zosida virus antigenini aniqlash bilan qo'yiladi?",
+   "c": "Hayvon miyasida",
+   "w": [
+    "Hayvon so'lagida",
+    "Hayvon namunasida",
+    "Hayvon to'qimasida"
+   ],
+   "x": "«Tashxis hayvon miyasida virus antigenini aniqlash bilan qo'yiladi.»"
+  },
+  {
+   "q": "Gripp A viruslari odamga qaysi hayvonlardan o'tadi?",
+   "c": "Qushlar va cho'chqalardan",
+   "w": [
+    "Kemiruvchilar va primatlardan",
+    "Ko'rshapalak va kanalardan",
+    "Chorva va kemiruvchilardan"
+   ],
+   "x": "«Gripp A viruslari qushlar va cho'chqalardan odamga o'tadi, pandemik potentsial bor.»"
+  },
+  {
+   "q": "Maymun chechagi tashxisi nima bilan qo'yiladi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Serologiya va klinik ko'rinish",
+    "Virusni ajratish va serologiya",
+    "Epidemiologik tarix va klinika"
+   ],
+   "x": "«Kasallik toshma, isitma va limfa tugunlari kattalashishi bilan kechadi. Tashxis polimeraza zanjir reaksiyasi bilan.»"
+  },
+  {
+   "q": "Bitta salomatlik yondashuvi nimalarning salomatligini birga ko'radi?",
+   "c": "Odam, hayvon va atrof-muhit",
+   "w": [
+    "Odam, o'rmon va suv",
+    "Hayvon, qush va oziq-ovqat",
+    "Odam, chorva va oziq-ovqat"
+   ],
+   "x": "«Bitta salomatlik yondashuvi odam, hayvon va atrof-muhit salomatligini birga ko'radi.»"
+  },
+  {
+   "q": "Arbovirus infeksiyalari qaysi tashuvchilar orqali tarqaladi?",
+   "c": "Chivin va kana",
+   "w": [
+    "Kemiruvchi va primat",
+    "Qushlar va chorva",
+    "Ko'rshapalak va primat"
+   ],
+   "x": "«Kana ensefaliti, G'arbiy Nil isitmasi, Qrim-Kongo isitmasi, sariq isitma, denge va Zika arbovirus infeksiyalari bo'lib, chivin va kana orqali tarqaladi.»"
+  },
+  {
+   "q": "Zoonoz viruslarining odamga o'tish ehtimolini nima oshiradi?",
+   "c": "O'rmonlarning kesilishi",
+   "w": [
+    "Hayvonlarni emlash",
+    "Tashuvchilar sonini kamaytirish",
+    "Kontaktlarni kuzatish"
+   ],
+   "x": "«Zoonoz viruslarining odamga o'tish ehtimoli o'rmonlarning kesilishi, shaharlashuv, yovvoyi hayvon savdosi, intensiv chorvachilik, iqlim o'zgarishi, sayohat va savdo bilan oshadi.»"
+  }
+ ],
+ "052": [
+  {
+   "q": "SARS-CoV-2 genomi taxminan qancha nukleotidli?",
+   "c": "Taxminan 30 ming",
+   "w": [
+    "Taxminan 16 ming",
+    "Taxminan 80 ming",
+    "Taxminan 120 ming"
+   ],
+   "x": "«Genom taxminan 30 ming nukleotidli, 5' uchida qalpoqcha, 3' uchida poli-A ketma-ketligi bor musbat bir zanjirli RNK.»"
+  },
+  {
+   "q": "SARS-CoV-2 lipid qobig'i qayerdan olinadi?",
+   "c": "Hujayra membranasidan",
+   "w": [
+    "Nukleokapsid oqsilidan",
+    "Spayk oqsilidan",
+    "Endosoma qobig'idan"
+   ],
+   "x": "«Lipid qobiq hujayra membranasidan olinadi.»"
+  },
+  {
+   "q": "Qaysi strukturaviy oqsil RNK ni o'raydi?",
+   "c": "Nukleokapsid (N) oqsili",
+   "w": [
+    "Membrana (M) oqsili",
+    "Qobiq (E) oqsili",
+    "Spayk (S) oqsili"
+   ],
+   "x": "«S oqsili tikan hosil qilib retseptorga bog'lanadi, M oqsili qobiq shaklini belgilaydi, E oqsili yig'ilishda ishtirok etadi, N oqsili RNK ni o'raydi.»"
+  },
+  {
+   "q": "Spayk oqsili RBD domeni qaysi retseptorga bog'lanadi?",
+   "c": "ACE2 retseptori",
+   "w": [
+    "TMPRSS2 proteazasi",
+    "3CLpro proteazasi",
+    "PLpro proteazasi"
+   ],
+   "x": "«Spayk oqsili RBD domeni hujayra yuzasidagi angiotenzinga aylantiruvchi ferment 2, ya'ni ACE2, retseptoriga bog'lanadi.»"
+  },
+  {
+   "q": "Nirmatrelvir qaysi fermentni to'sadi?",
+   "c": "3CLpro proteazasi",
+   "w": [
+    "Polimeraza nsp12",
+    "Ekzonukleaza nsp14",
+    "Helikaza fermenti"
+   ],
+   "x": "«Bu fermentlar dori nishoni: remdesivir va molnupiravir polimerazani, nirmatrelvir 3CLpro ni to'sadi.»"
+  },
+  {
+   "q": "Antigen testlari qaysi oqsilni aniqlaydi?",
+   "c": "Nukleokapsid oqsilini",
+   "w": [
+    "Spayk oqsilini",
+    "Membrana oqsilini",
+    "Qobiq oqsilini"
+   ],
+   "x": "«Antigen testlari nukleokapsid oqsilini aniqlaydi, serologik testlar spayk va nukleokapsid antitelolarini.»"
+  },
+  {
+   "q": "Koronaviruslarda replikatsiya xatolarini qaysi oqsil kamaytiradi?",
+   "c": "nsp14 oqsili",
+   "w": [
+    "nsp12 oqsili",
+    "ORF8 oqsili",
+    "Spayk oqsili"
+   ],
+   "x": "«Genom boshqa RNK viruslarga qaraganda katta, ammo koronaviruslar nsp14 oqsilidagi tuzatish faolligi tufayli xatolarni kamaytiradi.»"
+  },
+  {
+   "q": "Spayk oqsilining S2 subbirligi qanday vazifani bajaradi?",
+   "c": "Membranalarni birlashtirish",
+   "w": [
+    "Retseptorga bog'lanish",
+    "Interferon javobini bostirish",
+    "Qobiq shaklini belgilash"
+   ],
+   "x": "«S1 retseptor bog'lanish domeni, ya'ni RBD ni saqlaydi va hujayra retseptoriga birikadi. S2 membranalarni birlashtirish vazifasini bajaradi.»"
+  },
+  {
+   "q": "Vaksinalar asosan qaysi oqsilga qaratilgan?",
+   "c": "Spayk oqsiliga",
+   "w": [
+    "Nukleokapsid oqsiliga",
+    "Membrana oqsiliga",
+    "Qobiq oqsiliga"
+   ],
+   "x": "«Vaksinalar, asosan spayk oqsiliga qaratilgani uchun, nukleokapsidga antitelo hosil qilmaydi, bu serologiyada emlanganlar va kasallanganlarni ajratishga imkon beradi.»"
+  },
+  {
+   "q": "Polimeraza zanjir reaksiyasida qaysi genlar nishon hisoblanadi?",
+   "c": "N, E, RdRp va ORF1ab",
+   "w": [
+    "S, M, RdRp va ORF6",
+    "M, E, nsp14 va ORF3a",
+    "S, N, PLpro va ORF8"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi nishonlari, ya'ni N, E, RdRp va ORF1ab genlari, virusni aniqlaydi.»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Infeksiya mavjudligining asosiy markeri qaysi?",
+   "c": "HBsAg yuza antigeni",
+   "w": [
+    "Anti-HBs antitelosi",
+    "HBeAg antigeni",
+    "Anti-HBe antitelosi"
+   ],
+   "x": "«HBsAg virus qobig'ining yuza antigeni, infeksiya mavjudligining asosiy markeri.»"
+  },
+  {
+   "q": "HBsAg qancha vaqtdan ortiq saqlansa, infeksiya surunkali hisoblanadi?",
+   "c": "6 oydan ortiq",
+   "w": [
+    "4 oydan ortiq",
+    "10 haftadan ortiq",
+    "1 oydan ortiq"
+   ],
+   "x": "«6 oydan ortiq saqlansa, surunkali infeksiya hisoblanadi.»"
+  },
+  {
+   "q": "Anti-HBs himoya darajasi qanday titrdan yuqori hisoblanadi?",
+   "c": "10 mIU/ml dan yuqori",
+   "w": [
+    "6 mIU/ml dan yuqori",
+    "4 mIU/ml dan yuqori",
+    "1 mIU/ml dan yuqori"
+   ],
+   "x": "«Himoya darajasi odatda 10 mIU/ml dan yuqori.»"
+  },
+  {
+   "q": "O'tkir infeksiyani qaysi marker ko'rsatadi?",
+   "c": "IgM anti-HBc",
+   "w": [
+    "IgG anti-HBc",
+    "Anti-HBs",
+    "Anti-HBe"
+   ],
+   "x": "«IgM anti-HBc o'tkir infeksiyani ko'rsatadi (window davrida ham, HBsAg yo'qolgan, anti-HBs hali yo'q davrda).»"
+  },
+  {
+   "q": "Virusning faol ko'payishi va yuqori yuqumliligining markeri qaysi?",
+   "c": "HBeAg markeri",
+   "w": [
+    "Anti-HBe markeri",
+    "Anti-HBs markeri",
+    "IgG anti-HBc markeri"
+   ],
+   "x": "«HBeAg virusning faol ko'payishi va yuqori yuqumlilik markeri.»"
+  },
+  {
+   "q": "HBV DNK qaysi usul bilan o'lchanadi?",
+   "c": "Real vaqtli PZR",
+   "w": [
+    "Immunoferment tahlil",
+    "Neytralizatsiya tahlili",
+    "Xemilyuminessent tahlil"
+   ],
+   "x": "«HBV DNK (virus yuklamasi) real vaqtli PZR bilan o'lchanadi.»"
+  },
+  {
+   "q": "Faqat anti-HBs musbat bo'lsa, nima bildiriladi?",
+   "c": "Emlanganlik",
+   "w": [
+    "O'tgan infeksiya",
+    "Surunkali infeksiya",
+    "O'tkir infeksiya"
+   ],
+   "x": "«Faqat anti-HBs musbat (anti-HBc manfiy) emlanganlikni, anti-HBs va anti-HBc birgalikda musbat o'tgan infeksiyani bildiradi.»"
+  },
+  {
+   "q": "Yashirin infeksiyada qaysi markerlar aniqlanadi?",
+   "c": "HBsAg manfiy, HBV DNK musbat",
+   "w": [
+    "HBsAg musbat, HBV DNK manfiy",
+    "Anti-HBs musbat, anti-HBc manfiy",
+    "HBeAg musbat, anti-HBe musbat"
+   ],
+   "x": "«Yashirin infeksiya: HBsAg manfiy, lekin jigar yoki qonda HBV DNK aniqlanadi (ko'pincha past miqdor).»"
+  },
+  {
+   "q": "Immun tolerantlik bosqichi qaysi markerlar bilan xarakterlanadi?",
+   "c": "HBeAg musbat, yuqori DNK, normal ALT",
+   "w": [
+    "HBeAg manfiy, past DNK, normal ALT",
+    "HBeAg musbat, yuqori ALT",
+    "HBeAg manfiy, yuqori DNK va ALT"
+   ],
+   "x": "«immun tolerantlik (HBeAg+, yuqori DNK, normal ALT)»"
+  },
+  {
+   "q": "Noto'g'ri natijalar sabablariga nima kiradi?",
+   "c": "Geterofil antitelolar",
+   "w": [
+    "Ichki nazorat",
+    "Tashqi baholash",
+    "Sifatli reagentlar"
+   ],
+   "x": "«Noto'g'ri musbat va manfiy natijalar sabablari (hook effekti, mutant HBsAg, geterofil antitelolar) hisobga olinadi.»"
+  },
+  {
+   "q": "Anti-HBe paydo bo'lishi (serokonversiya) nima bilan bog'liq?",
+   "c": "Virus ko'payishining kamayishi",
+   "w": [
+    "Virus yuklamasi yuqoriligi",
+    "Immun xotira yo'qolishi",
+    "Jigar shikastlanishi va ALT"
+   ],
+   "x": "«Anti-HBe paydo bo'lishi (serokonversiya) odatda virus ko'payishining kamayishi va yaxshi prognoz bilan bog'liq.»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Viroidlar necha nukleotid uzunlikda bo'ladi?",
+   "c": "246–401 nukleotid",
+   "w": [
+    "220–390 nukleotid",
+    "Taxminan 1700 nukleotid",
+    "246–390 nukleotid"
+   ],
+   "x": "«Viroidlar kichik, 246–401 nukleotid uzunlikdagi bir zanjirli halqasimon RNK molekulalari.»"
+  },
+  {
+   "q": "Avsunviroidae oilasi viroidlari qayerda ko'payadi?",
+   "c": "Xloroplastda ko'payadi",
+   "w": [
+    "Yadroda ko'payadi",
+    "Urug'da ko'payadi",
+    "Kapsid ichida ko'payadi"
+   ],
+   "x": "«Viroidlar ikki oilaga bo'linadi: Pospiviroidae (yadroda ko'payadi) va Avsunviroidae (xloroplastda ko'payadi, o'zini kesuvchi ribozim xossasiga ega).»"
+  },
+  {
+   "q": "Viroidlar ko'payishida qaysi fermentdan foydalanadi?",
+   "c": "RNK polimeraza II",
+   "w": [
+    "RNK polimeraza I",
+    "Yordamchi virus replikazasi",
+    "Delta antigeni"
+   ],
+   "x": "«Viroidlar o'simlik hujayrasi fermentlari, birinchi navbatda RNK polimeraza II dan foydalanib, aylanma mexanizm bilan ko'payadi.»"
+  },
+  {
+   "q": "Virusoidlar viroidlardan nimasi bilan farq qiladi?",
+   "c": "Yordamchi virus kapsidiga o'raladi",
+   "w": [
+    "Mustaqil ko'payadi",
+    "O'z kapsidini mustaqil hosil qiladi",
+    "Oqsilni mustaqil kodlaydi"
+   ],
+   "x": "«ular mustaqil ko'paya olmaydi, yordamchi virus kerak, va o'z kapsidiga ega emas, balki yordamchi viruslarning kapsidiga o'raladi.»"
+  },
+  {
+   "q": "Qaysi satellit virus gen terapiyasi vektori sifatida qo'llanadi?",
+   "c": "Adenoassotsiatsiyalangan virus",
+   "w": [
+    "Gepatit D virusi",
+    "Bargdagi dog'lanish virusi",
+    "Kartoshka urug'i viroidi"
+   ],
+   "x": "«Adenoassotsiatsiyalangan virus kasallik chaqirmaydi, shuning uchun gen terapiyasi vektori sifatida keng qo'llanadi.»"
+  },
+  {
+   "q": "Gepatit D virusi qaysi virusning yuza antigenini qobiq sifatida ishlatadi?",
+   "c": "Gepatit B virusi",
+   "w": [
+    "Adenovirus",
+    "Sobemovirus avlodi",
+    "Odam parvovirusi"
+   ],
+   "x": "«U gepatit B virusi yuza antigenini qobiq sifatida ishlatadi va faqat gepatit B ishtirokida ko'payadi.»"
+  },
+  {
+   "q": "Gepatit D davolashda qaysi dori kirish ingibitori hisoblanadi?",
+   "c": "Bulevirtid dori",
+   "w": [
+    "Peginterferon dori",
+    "Nukleozid analoglari",
+    "Delta antigeni"
+   ],
+   "x": "«Davolashda peginterferon va yangi dori bulevirtid, ya'ni kirish ingibitori, qo'llanadi.»"
+  },
+  {
+   "q": "Prionlar qanday yo'l bilan ko'payadi?",
+   "c": "Oqsil konformatsiyasini o'zgartirish",
+   "w": [
+    "Polimeraza yordamida ko'payadi",
+    "Aylanma mexanizm orqali ko'payadi",
+    "Ribozim yordamida ko'payadi"
+   ],
+   "x": "«Viroidlar polimeraza yordamida ko'payadi, prionlar esa oqsil konformatsiyasini o'zgartirish yo'li bilan.»"
+  },
+  {
+   "q": "Viroidlarni aniqlashda qaysi usul qo'llanadi?",
+   "c": "Polyakrilamid gel elektroforezi",
+   "w": [
+    "Elektron mikroskopiya",
+    "Antitelolarni aniqlash",
+    "Delta antigenini aniqlash"
+   ],
+   "x": "«Viroidlar o'simlik to'qimasidan RNK ajratib, polyakrilamid gel elektroforezi, ketma-ket qaytar transkripsiya polimeraza zanjir reaksiyasi yoki gibridizatsiya bilan aniqlanadi.»"
+  },
+  {
+   "q": "Viroidlar qaysi gipoteza uchun muhim hisoblanadi?",
+   "c": "RNK dunyosi gipotezasi",
+   "w": [
+    "Prion gipotezasi",
+    "Satellit gipotezasi",
+    "Interferensiya gipotezasi"
+   ],
+   "x": "«Viroidlar RNK dunyosi gipotezasi uchun muhim: ular oqsilsiz, o'zini kesuvchi va ko'paytiruvchi RNK ning mavjudligini ko'rsatadi.»"
+  }
+ ],
+ "055": [
+  {
+   "q": "PrPSc normal PrPC dan qaysi jihati bilan farq qiladi?",
+   "c": "Uchlamchi tuzilishi o'zgargan",
+   "w": [
+    "Aminokislotalar ketma-ketligi boshqacha",
+    "Nuklein kislotasi mavjud",
+    "Hujayra membranasida joylashgan"
+   ],
+   "x": "«Patologik shakl PrPSc bir xil aminokislotalar ketma-ketligiga ega, lekin uchlamchi tuzilishi o'zgargan: ko'proq beta-qatlam tarkibi.»"
+  },
+  {
+   "q": "Prion nomi qaysi so'zlardan olingan?",
+   "c": "Yuqumli oqsil zarracha",
+   "w": [
+    "Yuqumli nuklein kislota",
+    "Sekin virusli infeksiya",
+    "O'zgargan oqsil geni"
+   ],
+   "x": "«Nomi proteinaceous infectious particle, ya'ni yuqumli oqsil zarracha so'zlaridan olingan.»"
+  },
+  {
+   "q": "Irsiy prion kasalligida konversiyaga nima sabab bo'ladi?",
+   "c": "PRNP geni mutatsiyalari",
+   "w": [
+    "Tashqi PrPSc ta'siri",
+    "Spontan konversiya",
+    "Qon quyish"
+   ],
+   "x": "«Sporadik shaklda konversiya spontan sodir bo'ladi, irsiy shaklda PRNP geni mutatsiyalari PrPC beqarorligini oshiradi, yuqumli shaklda tashqi PrPSc zararlanish boshlaydi.»"
+  },
+  {
+   "q": "Prion kasalligining yashirin davri qancha davom etadi?",
+   "c": "Oylardan o'nlab yillargacha",
+   "w": [
+    "Yarim yildan bir yilgacha",
+    "Oylardan yarim yilgacha",
+    "Bir yildan o'nlab yillargacha"
+   ],
+   "x": "«Yashirin davr uzoq, oylardan o'nlab yillargacha, kasallik sekin rivojlanadi va o'limga olib keladi.»"
+  },
+  {
+   "q": "Prionlarni to'liq faolsizlantirmaydigan omil qaysi?",
+   "c": "Ultrabinafsha nuri",
+   "w": [
+    "Kuchli ishqor",
+    "90 foizli fenol",
+    "Yuqori haroratli avtoklavlash"
+   ],
+   "x": "«Prionlar fizik va kimyoviy omillarga juda chidamli: ultrabinafsha nuri, ionlashtiruvchi nurlanish, formalin va qaynatish ularni to'liq faolsizlantirmaydi.»"
+  },
+  {
+   "q": "Odamda eng ko'p uchraydigan prion kasalligi qaysi?",
+   "c": "Sporadik Kreytsfeldt-Yakob kasalligi",
+   "w": [
+    "Variant Kreytsfeldt-Yakob kasalligi",
+    "Gerstmann-Streussler-Sheinker sindromi",
+    "Fatal oilaviy uyqusizlik"
+   ],
+   "x": "«Eng ko'p uchraydigani sporadik Kreytsfeldt-Yakob kasalligi, millionga taxminan bir holat.»"
+  },
+  {
+   "q": "Odamda variant Kreytsfeldt-Yakob kasalligi qaysi hayvon kasalligi bilan bog'liq?",
+   "c": "Qoramol ensefalopatiyasi",
+   "w": [
+    "Qo'y skrapi",
+    "Losda surunkali ozish",
+    "Mushuklardagi kasallik"
+   ],
+   "x": "«Qoramol ensefalopatiyasi hayvon qoldiqlari bilan oziqlantirish tufayli tarqalgan va odamda variant Kreytsfeldt-Yakob kasalligini chaqirgan.»"
+  },
+  {
+   "q": "Prion kasalligi nima sababdan spongiform ensefalopatiya deyiladi?",
+   "c": "Neyronlarda vakuolalar hosil bo'ladi",
+   "w": [
+    "Yallig'lanish belgilari kuzatiladi",
+    "Astrogliya kamayadi",
+    "Bazal yadrolar nobud bo'ladi"
+   ],
+   "x": "«Prion kasalliklarida miya to'qimasida neyronlarda vakuolalar hosil bo'ladi»"
+  },
+  {
+   "q": "RT-QuIC usuli nimani aniqlaydi?",
+   "c": "Prion oqsili agregatsiyasini",
+   "w": [
+    "14-3-3 oqsilini",
+    "PRNP mutatsiyalarini",
+    "Neyronlardagi vakuolalarni"
+   ],
+   "x": "«RT-QuIC prion oqsili agregatsiyasini kuchaytirib aniqlaydi va yuqori sezgirlik hamda o'ziga xoslikka ega.»"
+  },
+  {
+   "q": "Prion kasalliklarida qaysi yondashuvlar tadqiqot bosqichida?",
+   "c": "Immunoterapiya va antisens",
+   "w": [
+    "Kuinakrin va pentozan polisulfat",
+    "Epidemiologik kuzatuv tizimi",
+    "Qo'llab-quvvatlovchi parvarish"
+   ],
+   "x": "«Immunoterapiya va antisens yondashuvlari tadqiqot bosqichida.»"
+  }
+ ]
+}

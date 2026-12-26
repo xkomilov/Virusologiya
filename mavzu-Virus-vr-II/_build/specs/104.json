@@ -1,0 +1,145 @@
+{
+ "number": 104,
+ "title": "104. Shoshilinch tibbiy yordam ko'rsatish uchun birinchi tibbiy yordam qutisidagi zarur dori vositalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Laboratoriyada birinchi tibbiy yordam qutisi (aptechka) jarohat, ifloslanish, kuyish va boshqa shoshilinch holatlarda xodimga birinchi yordam ko'rsatish uchun mo'ljallangan. U oson topiladigan joyda, to'liq va yaroqli bo'lishi kerak. Virusologiya laboratoriyasida qo'shimcha: biologik ekspozitsiya uchun vositalar. [1, 2]",
+    "Ushbu mavzuda aptechka tamoyillari, tarkibi (bog'lov materiallari, antiseptiklar, dori vositalari), biologik ekspozitsiya to'plami, ko'z yuvish, kuyish, allergiya, saqlash, tekshiruv va o'qitish ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Aptechka tamoyillari",
+   "content": [
+    "Aptechka laboratoriya hajmi va xavfiga mos, aniq belgilangan (yashil xoch), oson ochiladigan, tarkibi ro'yxati ko'rinadigan, qulflanmagan bo'lishi kerak. Har bir xodim joyini biladi. Dori vositalari faqat tibbiy tayyorgarlikka ega kishi tomonidan ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bog'lov materiallari",
+   "content": [
+    "Steril bint (turli o'lcham), steril salfetkalar, elastik bint, yelim bog'lam (plaster) turlari, steril paxta, gemostatik jgut, o'tkir qaychi, qisqich (pinset), bir martalik qo'lqop, niqob, yuz himoyasi. Qon to'xtatuvchi bog'lov materiali ham zarur. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antiseptiklar",
+   "content": [
+    "70 foizli etil spirt, yodning spirtli eritmasi (5 foiz), brilliant yashil, vodorod peroksid (3 foiz), xlorgeksidin, povidon-yod. Teri va jarohat atrofini ishlov berish uchun. Ko'zga va yara ichiga spirt va yod ishlatilmaydi. Antiseptik muddati nazorat qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Og'riq va isitma dorilari",
+   "content": [
+    "Paratsetamol, ibuprofen yoki shunga o'xshash og'riq qoldiruvchi va isitma tushiruvchi vositalar. Ishlatishdan oldin allergiya va qarshi ko'rsatmalar so'raladi. Dorilar yo'riqnoma bo'yicha, tibbiyot xodimi nazoratida beriladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Allergiya va anafilaksiya",
+   "content": [
+    "Antigistamin dorilar (loratadin, difengidramin, xlorpiramin), kortikosteroid (deksametazon yoki prednizolon), va (tibbiy tayyorgarlik bor joyda) adrenalin (epinefrin) avtoinyektor yoki ampula. Anafilaksiyada adrenalin mushak ichiga birinchi tanlov. Tez tibbiy yordam chaqiriladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Yurak-qon tomir yordami",
+   "content": [
+    "Nitrogliserin, validol yoki shunga o'xshash yurak dorilari, bosimni tushiruvchi dori, tonometr. Hushdan ketishda ammiak (novshadil) eritmasi, sovuq suv. Yurak faoliyati buzilganda yurak massaji va sun'iy nafas uchun himoya niqobi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ko'z yuvish vositalari",
+   "content": [
+    "Ko'z yuvish eritmasi (steril sho'r yoki maxsus eritma) shishalari va ko'z yuvish favvorasi (stansiya) ko'zga yuqumli yoki kimyoviy modda tushganda 15 daqiqa davomida yuvish uchun. Shoshilinch dush ham yaqinda bo'lishi kerak. Ko'z yuvish vositalari muddati va tozaligi nazorat qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kuyish va kimyoviy shikast",
+   "content": [
+    "Kuyishga qarshi gel yoki sprey (pantenol), steril kuyish bog'lami, sovuq suv. Kimyoviy kuyishda ko'p suv bilan 15–20 daqiqa yuviladi, neytrallovchi vositalar ishlatilmaydi (tibbiy ko'rsatma bo'lmasa). Kislota va ishqor to'kilishi uchun maxsus to'plam. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik ekspozitsiya to'plami",
+   "content": [
+    "Virusologiya laboratoriyasida o'tkir buyum jarohati yoki sachrash uchun: antiseptik (spirt, povidon-yod), sovun, bir martalik salfetkalar, ko'z yuvish vositasi, xalat va qo'lqop zaxirasi, jarohat jurnali, xabar berish bo'yicha yo'riqnoma, mas'ul shaxs raqamlari. Jarohatni tezda yuvish va antiseptik bilan ishlov berish, keyin tibbiy ko'rik. [1, 5]"
+   ]
+  },
+  {
+   "heading": "OIV postekspozitsion profilaktika",
+   "content": [
+    "OIV ekspozitsiyasida antiretrovirus dorilar (odatda uch dori kombinatsiyasi, masalan, tenofovir/lamivudin/dolutegravir) 72 soat ichida, imkon qadar tez (2 soat) boshlanadi. Bu dorilar aptechkada emas, balki maxsus muassasada (OITS markazi) saqlanadi, lekin laboratoriya ularga tezkor yo'lni biladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Gepatit B ekspozitsiyasi",
+   "content": [
+    "Gepatit B ga emlanmagan yoki titri past xodimga immunoglobulin va vaksina beriladi, shuning uchun laboratoriya uni qayerdan olish mumkinligini oldindan biladi. Emlash holati va anti-HBs titri nazorat qilinadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Hayot uchun xavfli holatlar",
+   "content": [
+    "Qon ketishni to'xtatish (bosuvchi bog'lam, jgut), nafas buzilishida yordam (yuz niqobi bilan sun'iy nafas), hushdan ketishda to'g'ri holat, shok belgilari. Tez tibbiy yordam raqami ko'rinadigan joyda. Xodimlar birinchi yordam ko'nikmasiga o'qitiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Aptechkani saqlash va tekshirish",
+   "content": [
+    "Aptechka toza, quruq, yorug'dan himoyalangan, osonlik bilan topiladigan joyda saqlanadi. Tarkibi ro'yxat bilan oyiga bir marta yoki ishlatilgandan keyin tekshiriladi, muddati o'tgan yoki ishlatilgan vositalar almashtiriladi. Tekshiruv jurnali yuritiladi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Xodimlarni o'qitish",
+   "content": [
+    "Xodimlar aptechka joyi, tarkibi va birinchi yordam asoslariga o'qitiladi, mashq qilinadi. Birinchi yordam ko'rsatuvchi shaxslar belgilanadi (har smenada). Jarohat va avariya bo'lganda kimga xabar berish yozilgan. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Yozuvlar va xabar berish",
+   "content": [
+    "Har bir yordam ko'rsatilgan holat yozib qo'yiladi: sana, kim, nima, qanday yordam. Jiddiy hodisalar rahbariyat va ish xavfsizligi xizmatiga xabar qilinadi. Bu tahlil va profilaktika uchun. Maxfiylik saqlanadi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Aptechkani laboratoriya xavfiga moslash",
+   "content": [
+    "Virusologiya laboratoriyasida aptechka kimyoviy moddalar, biologik materiallar va jihozlar (avtoklav, suyuq azot) xavfiga moslanadi. Masalan, suyuq azotdan kuyish uchun maxsus yordam ko'rsatmasi, avtoklavdan kuyish uchun sovuq suv va steril bog'lam. Aptechka tarkibi xavfni baholashdan keyin tuziladi va yangilanadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Birinchi yordam ko'rsatish tartibi",
+   "content": [
+    "Yordam ko'rsatuvchi avvalo o'z xavfsizligini ta'minlaydi (qo'lqop, niqob), jabrlanuvchini xavfdan ajratadi, holatini baholaydi, tez yordam chaqiradi va birinchi yordamni ko'rsatadi. Jarohatda qon ketishi to'xtatiladi, jarohat yuviladi va bog'lanadi. Jabrlanuvchi yolg'iz qoldirilmaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Aptechkadagi dori muddati va almashtirish",
+   "content": [
+    "Barcha dori va antiseptiklarning yaroqlilik muddati ko'rinadigan qilib yoziladi, muddati yaqin dorilar oldindan almashtiriladi. Ochilgan flakonlar sanasi belgilanadi. Ishlatilgan vositalar o'sha kuni to'ldiriladi. Muddati o'tgan dori faoliyat uchun xavfli, shu sababli kamida oyiga bir marta tekshiriladi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Aptechka va tez yordam bilan aloqa",
+   "content": [
+    "Aptechka yonida tez yordam, laboratoriya rahbari, ish xavfsizligi xizmati va yaqin tibbiyot muassasasi telefon raqamlari ko'rsatiladi. Xodimlar jabrlanuvchini qanday tashish va qaysi muassasaga yuborishni biladi. Yuqumli ekspozitsiyada jabrlanuvchi infeksionist yoki epidemiologga yo'naltiriladi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Birinchi tibbiy yordam qutisida bog'lov materiallari, antiseptiklar, og'riq va allergiya dorilari, ko'z yuvish vositasi, kuyishga qarshi vositalar va biologik ekspozitsiya to'plami bo'ladi. Aptechka oson topiladigan, to'liq, muddati nazorat qilinadigan bo'lishi va xodimlar uni ishlatishga o'qitilishi kerak. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016."
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "106": [
+  {
+   "q": "Laboratoriyani bioxavfsizlik bo'yicha baholash nimani tekshiradi?",
+   "c": "Patogen xavfi va himoya choralari muvofiqligini",
+   "w": [
+    "Chiqindi hisobi va jihoz sertifikatlari sonini",
+    "Xodimlar soni va ish jadvali muvofiqligini",
+    "Namuna aylanishi va shtamm zahiralari hajmini"
+   ],
+   "x": "«Baholash laboratoriya o'z xavfsizlik darajasiga mos ekanligini tekshiradi: patogenlar xavfi bilan himoya choralari o'rtasida muvofiqlik bormi.»"
+  },
+  {
+   "q": "Tashqi baholashni kimlar o'tkazadi?",
+   "c": "Mustaqil ekspertlar va nazorat organlari",
+   "w": [
+    "Laboratoriyaning o'z xavfsizlik xodimlari",
+    "Laboratoriyaning ichki auditorlari",
+    "Nazorat ostida ishlayotgan yangi xodimlar"
+   ],
+   "x": "«Tashqi baholash mustaqil ekspertlar, nazorat organlari yoki akkreditatsiya organlari tomonidan.»"
+  },
+  {
+   "q": "Baholashda birinchi navbatda nima tekshiriladi?",
+   "c": "Laboratoriyaning xavf baholashi",
+   "w": [
+    "Laboratoriyaning chiqindi hisobi",
+    "Jihozlarning kalibrlash jadvali",
+    "Xodimlarning emlash holati"
+   ],
+   "x": "«Baholashda birinchi navbatda laboratoriyaning xavf baholashi tekshiriladi»"
+  },
+  {
+   "q": "Xavfning past baholanishi qanday oqibatga olib keladi?",
+   "c": "Nosozlikka",
+   "w": [
+    "Resurs yo'qotilishiga",
+    "Qayta tekshiruvga",
+    "Akkreditatsiya baholashiga"
+   ],
+   "x": "«Past baholangan xavf nosozlik, ortiqcha baholash esa resurs yo'qotilishi.»"
+  },
+  {
+   "q": "Laboratoriyada ventilyatsiya havo oqimi qaysi yo'nalishda bo'lishi kerak?",
+   "c": "Toza zonadan iflos zonaga",
+   "w": [
+    "Iflos zonadan toza zonaga",
+    "Chiqindi idishidan toza zonaga",
+    "Iflos zonadan o'tish joyiga"
+   ],
+   "x": "«Ventilyatsiya mezoni: havo oqimi toza zonadan iflos zonaga, manfiy bosim»"
+  },
+  {
+   "q": "Avtoklavlarning ish qobiliyatini nimalar tasdiqlaydi?",
+   "c": "Biologik va kimyoviy indikatorlar",
+   "w": [
+    "Shkaf sertifikati va bosim jurnali",
+    "Xodimlar so'rovi va amaliy mashqlar",
+    "Kalibrlash jadvali va chiqindi hisobi"
+   ],
+   "x": "«Avtoklavlar ish qobiliyati biologik va kimyoviy indikatorlar bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Amaliyotni baholash qaysi usulda o'tkaziladi?",
+   "c": "Xodimlar harakatini kuzatish orqali",
+   "w": [
+    "Jihoz sertifikatlarini o'rganish orqali",
+    "Bosim va oqimni o'lchash orqali",
+    "Chiqindi hisobini tahlil qilish orqali"
+   ],
+   "x": "«Amaliyotni baholash xodimlar harakatini kuzatish orqali o'tkaziladi»"
+  },
+  {
+   "q": "Xodimlarning xavf haqidagi bilimi qaysi vositalar orqali baholanadi?",
+   "c": "So'rovlar va amaliy mashqlar",
+   "w": [
+    "Emlash va o'qitish yozuvlari",
+    "Fotosuratlar va jurnal yozuvlari",
+    "Bosim va oqim o'lchovlari"
+   ],
+   "x": "«Xodimlarning xavf haqida bilimi so'rovlar va amaliy mashqlar bilan baholanadi.»"
+  },
+  {
+   "q": "Jiddiy nomuvofiqlik aniqlanganda qanday chora ko'riladi?",
+   "c": "Ish to'xtatiladi yoki cheklanadi",
+   "w": [
+    "Ish nazorat ostida bo'ladi",
+    "Topilma yozuvlar bilan saqlanadi",
+    "Tuzatish muddati keyin belgilanadi"
+   ],
+   "x": "«Jiddiy nomuvofiqlik bo'lsa, ish to'xtatiladi yoki cheklanadi.»"
+  },
+  {
+   "q": "Milliy qoidalar va xalqaro amaliyot o'rtasida farq bo'lsa, qaysi talab tanlanadi?",
+   "c": "Qat'iyroq talab",
+   "w": [
+    "Xalqaro amaliyot talabi",
+    "Qo'shimcha tayanch talabi",
+    "Akkreditatsiya organi talabi"
+   ],
+   "x": "«Ikkalasi o'rtasida farq bo'lsa, qat'iyroq talab tanlanadi.»"
+  },
+  {
+   "q": "Qaysi akkreditatsiya mezonlari biologik xavfsizlik talablarini qamrab oladi?",
+   "c": "ISO 15189 akkreditatsiya mezonlari",
+   "w": [
+    "Sanitariya qoidalari mezonlari",
+    "Ichki tekshiruv ro'yxati mezonlari",
+    "Shkaf sertifikati mezonlari"
+   ],
+   "x": "«Akkreditatsiya mezonlari, ya'ni ISO 15189, biologik xavfsizlik talablarini ham qamrab oladi.»"
+  }
+ ],
+ "107": [
+  {
+   "q": "Koronaviruslarning genomi qanday tuzilgan?",
+   "c": "Musbat qutbli bir zanjirli RNK",
+   "w": [
+    "Manfiy qutbli bir zanjirli RNK",
+    "Musbat qutbli ikki zanjirli RNK",
+    "Musbat qutbli bir zanjirli DNK"
+   ],
+   "x": "«Koronaviruslar Coronaviridae oilasiga mansub, qobiqli, musbat qutbli bir zanjirli RNK viruslari bo'lib»"
+  },
+  {
+   "q": "Odam koronaviruslari qaysi avlodlarga tegishli?",
+   "c": "Alfa va beta avlodlarga",
+   "w": [
+    "Beta va gamma avlodlarga",
+    "Gamma va delta avlodlarga",
+    "Alfa va delta avlodlarga"
+   ],
+   "x": "«Odam koronaviruslari alfa va beta avlodlarga tegishli.»"
+  },
+  {
+   "q": "Mavsumiy odam koronaviruslaridan qaysilari alfakoronaviruslar hisoblanadi?",
+   "c": "HCoV-229E va HCoV-NL63",
+   "w": [
+    "HCoV-OC43 va HCoV-HKU1",
+    "SARS-CoV va MERS-CoV",
+    "HCoV-229E va HCoV-OC43"
+   ],
+   "x": "«Mavsumiy turlar: HCoV-229E va HCoV-NL63 (alfakoronaviruslar)»"
+  },
+  {
+   "q": "SARS-CoV uchun oraliq xo'jayin qaysi hayvon bo'lishi mumkin?",
+   "c": "Palma mushugi",
+   "w": [
+    "Tuya va qoramol",
+    "Cho'chqa va qoramol",
+    "Sichqon va parranda"
+   ],
+   "x": "«Ko'rshapalaklar rezervuar, oraliq xo'jayin palma mushugi bo'lishi mumkin.»"
+  },
+  {
+   "q": "MERS-CoV qaysi retseptorga bog'lanadi?",
+   "c": "DPP4 retseptoriga",
+   "w": [
+    "ACE2 retseptoriga",
+    "Nafas yo'llari retseptoriga",
+    "T-hujayra retseptoriga"
+   ],
+   "x": "«Tuyalar rezervuar, ko'rshapalaklar kelib chiqish manbasi bo'lishi mumkin. Retseptor DPP4.»"
+  },
+  {
+   "q": "MERS-CoV infeksiyasining letalligi taxminan qancha?",
+   "c": "35 foiz",
+   "w": [
+    "10 foiz",
+    "50 foiz",
+    "15 foiz"
+   ],
+   "x": "«Retseptor DPP4. Letalligi taxminan 35 foiz.»"
+  },
+  {
+   "q": "Koronaviruslar genomining uzunligi taxminan qancha?",
+   "c": "26–32 ming nukleotid",
+   "w": [
+    "10–12 ming nukleotid",
+    "7–8 ming nukleotid",
+    "100–150 ming nukleotid"
+   ],
+   "x": "«Koronaviruslar genomi virus RNK lari ichida eng kattalaridan, taxminan 26–32 ming nukleotid.»"
+  },
+  {
+   "q": "Koronaviruslar evolyutsiyasining asosiy mexanizmlari qaysilar?",
+   "c": "Rekombinatsiya va mutatsiya",
+   "w": [
+    "Oraliq xo'jayin va rezervuar",
+    "Immunitet va qayta infeksiya",
+    "Aerozol va havo-tomchi yo'li"
+   ],
+   "x": "«Rekombinatsiya va mutatsiya koronaviruslar evolyutsiyasining asosiy mexanizmlari.»"
+  },
+  {
+   "q": "O'tgan infeksiya va emlashdan keyingi immunitetni qaysi usul ko'rsatadi?",
+   "c": "Serologiya",
+   "w": [
+    "Sekvenirlash",
+    "Antigen testlari",
+    "Virus ko'paytirish"
+   ],
+   "x": "«Serologiya o'tgan infeksiya va emlash natijasida immunitetni ko'rsatadi.»"
+  },
+  {
+   "q": "SARS-CoV-2 virusini ko'paytirish qaysi xavfsizlik darajasini talab qiladi?",
+   "c": "Uchinchi xavfsizlik darajasi",
+   "w": [
+    "Ikkinchi xavfsizlik darajasi",
+    "Birinchi xavfsizlik darajasi",
+    "To'rtinchi xavfsizlik darajasi"
+   ],
+   "x": "«SARS-CoV-2 klinik namunalari ham ikkinchi darajada, virusni ko'paytirish uchinchi darajada.»"
+  },
+  {
+   "q": "MERS uchun asosiy davolash yondashuvi qanday?",
+   "c": "Qo'llab-quvvatlovchi parvarish",
+   "w": [
+    "Antiviral dorilar bilan davo",
+    "Monoklonal antitelolar qo'llash",
+    "Kortikosteroidlar bilan davo"
+   ],
+   "x": "«MERS uchun maxsus tasdiqlangan davo yo'q, qo'llab-quvvatlovchi parvarish asosiy.»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Gerpesviruslar lipid qobig'ini qaysi membranadan oladi?",
+   "c": "Yadro membranasidan",
+   "w": [
+    "Plazmatik membranadan",
+    "Golji membranasidan",
+    "Endoplazmatik to'r membranasidan"
+   ],
+   "x": "«yadro membranasi (gerpesviruslar).»"
+  },
+  {
+   "q": "Qobiqli virus qobig'idagi lipidlar va oqsillar kimga tegishli?",
+   "c": "Lipidlar hujayraniki, oqsillar virusniki",
+   "w": [
+    "Lipidlar virusniki, oqsillar hujayraniki",
+    "Lipidlar ham, oqsillar ham virusniki",
+    "Lipidlar ham, oqsillar ham hujayraniki"
+   ],
+   "x": "«Qobiq tarkibidagi lipidlar hujayranikidek, oqsillar esa viruslarniki.»"
+  },
+  {
+   "q": "Matriks oqsili qobiqning qayerida joylashadi?",
+   "c": "Ichki yuzasida",
+   "w": [
+    "Tashqi yuzasida",
+    "Kapsidning markazida",
+    "Virion tikanlarida"
+   ],
+   "x": "«Matriks oqsili qobiqning ichki yuzasida joylashib, nukleokapsid va glikoproteinlar o'rtasida ko'prik hosil qiladi.»"
+  },
+  {
+   "q": "Lipid sallari qaysi moddalarga boy mikrodomenlardir?",
+   "c": "Xolesterin va sfingolipidga",
+   "w": [
+    "Glikoprotein va sialik kislotaga",
+    "Nukleoprotein va nuklein kislotaga",
+    "Matriks oqsili va glikoproteinga"
+   ],
+   "x": "«Bu xolesterin va sfingolipidga boy mikrodomenlar bo'lib, virus oqsillarini to'playdi.»"
+  },
+  {
+   "q": "Epiteliy hujayralarida gripp virusi qaysi tomonda yig'iladi?",
+   "c": "Apikal tomonda",
+   "w": [
+    "Bazolateral tomonda",
+    "Yadro tomonida",
+    "Golji tomonida"
+   ],
+   "x": "«Epiteliy hujayralarida yig'ilish qutblangan: gripp apikal tomonda, ba'zi viruslar bazolateral.»"
+  },
+  {
+   "q": "ESCRT mexanizmi kurtaklanishda qanday vazifani bajaradi?",
+   "c": "Kurtak bo'yinchasini yig'ib, uzadi",
+   "w": [
+    "Virus genomini yadroda qadoqlaydi",
+    "Glikoproteinlarni furin bilan qirqadi",
+    "Sialik kislota bog'lanishini uzadi"
+   ],
+   "x": "«ESCRT kurtak bo'yinchasini yig'ib, uzilishni ta'minlaydi.»"
+  },
+  {
+   "q": "Gripp virionini hujayra yuzasidan qaysi ferment ajratadi?",
+   "c": "Neyraminidaza",
+   "w": [
+    "Gag proteazasi",
+    "Furin proteazasi",
+    "ESCRT mexanizmi"
+   ],
+   "x": "«Neyraminidaza bu bog'lanishlarni uzib, virionni hujayradan ajratadi.»"
+  },
+  {
+   "q": "OIV virionini hujayrada ushlab turuvchi tetherin ta'sirini nima yo'qotadi?",
+   "c": "Vpu oqsili",
+   "w": [
+    "gag oqsili",
+    "M2 oqsili",
+    "VP40 oqsili"
+   ],
+   "x": "«OIV da tetherin oqsili virionni ushlaydi, Vpu bu ta'sirni yo'qotadi.»"
+  },
+  {
+   "q": "OIV yetilishida gag poliproteinini qaysi ferment kesadi?",
+   "c": "Virus proteazasi",
+   "w": [
+    "Hujayra furini",
+    "Virus neyraminidazasi",
+    "Hujayra ESCRT mexanizmi"
+   ],
+   "x": "«OIV da proteaza gag poliproteinini kesib, kapsid hosil bo'lishini ta'minlaydi»"
+  },
+  {
+   "q": "Koronaviruslar hujayraning qaysi qismida yig'iladi?",
+   "c": "ERGIC oraliq bo'limida",
+   "w": [
+    "Apikal plazmatik membranada",
+    "Yadroning ichki bo'shlig'ida",
+    "Lipid sallarining yuzasida"
+   ],
+   "x": "«Koronaviruslar endoplazmatik to'r va Golji oralig'ida, ERGIC, yig'iladi.»"
+  },
+  {
+   "q": "Koronavirus yig'ilishining asosiy tashkilotchisi qaysi oqsil?",
+   "c": "Membrana M oqsili",
+   "w": [
+    "Spayk S oqsili",
+    "Nukleokapsid N oqsili",
+    "Qobiq E oqsili"
+   ],
+   "x": "«Membrana oqsili M asosiy tashkilotchi, nukleokapsid N va spayk S unga qo'shiladi.»"
+  }
+ ],
+ "109": [
+  {
+   "q": "SARS-CoV-2 da eng keng tarqalgan mutatsiyalar qaysi oqsilda to'plangan?",
+   "c": "Spayk oqsilida",
+   "w": [
+    "ORF8 oqsilida",
+    "Nukleokapsid oqsilida",
+    "Polimeraza fermentida"
+   ],
+   "x": "«Eng keng tarqalgan mutatsiyalar spayk oqsilida to'plangan.»"
+  },
+  {
+   "q": "D614G belgisi qaysi aminokislota almashinuvini bildiradi?",
+   "c": "Aspartat glitsinga almashgan",
+   "w": [
+    "Glitsin aspartatga almashgan",
+    "Aspartat oqsil bilan almashgan",
+    "Glitsin aminokislota bilan almashgan"
+   ],
+   "x": "«614-o'rindagi aspartat glitsin bilan almashgan.»"
+  },
+  {
+   "q": "D614G mutatsiyasi spayk oqsilining qaysi xossasini oshiradi?",
+   "c": "Barqarorligini",
+   "w": [
+    "Chidamliligini",
+    "Antigenligini",
+    "Sezgirligini"
+   ],
+   "x": "«U spayk oqsili barqarorligini oshiradi va virus yuqumliligini ko'paytiradi.»"
+  },
+  {
+   "q": "N501Y mutatsiyasi oqsilning qaysi xossasini o'zgartiradi?",
+   "c": "Retseptorga yaqinligini oshiradi",
+   "w": [
+    "Furin qirqilishini yaxshilaydi",
+    "Retseptorga yaqinligini kamaytiradi",
+    "Spayk barqarorligini kamaytiradi"
+   ],
+   "x": "«U oqsilning retseptorga yaqinligini oshiradi va yuqumlilikni kuchaytiradi.»"
+  },
+  {
+   "q": "Antitelodan qochishga yordam beruvchi E484K mutatsiyasi qaysi variantlarda uchraydi?",
+   "c": "Beta va gamma variantlarida",
+   "w": [
+    "Alfa va delta variantlarida",
+    "Delta va omikron variantlarida",
+    "Alfa va omikron variantlarida"
+   ],
+   "x": "«U beta va gamma variantlarida uchraydi.»"
+  },
+  {
+   "q": "P681H va P681R mutatsiyalari qayerda joylashgan?",
+   "c": "Furin qirqilish joyi yaqinida",
+   "w": [
+    "Retseptor bog'lanish domenida",
+    "Spaykning N-terminal domenida",
+    "Nukleokapsid (N) oqsilida"
+   ],
+   "x": "«P681H va P681R mutatsiyalari spayk oqsilining furin qirqilish joyi yaqinida joylashgan.»"
+  },
+  {
+   "q": "Qaysi deletsiya polimeraza testida S-gen nishonining tushib qolishiga sabab bo'ladi?",
+   "c": "H69/V70 deletsiyasi",
+   "w": [
+    "Y144 deletsiyasi",
+    "R203K/G204R almashinuvi",
+    "P323L almashinuvi"
+   ],
+   "x": "«H69/V70 deletsiyasi alfa va omikronda uchraydi: u ba'zi polimeraza zanjir reaksiyasi testlarida S-gen nishonining o'tkazib yuborilishiga olib keladi»"
+  },
+  {
+   "q": "Omikron varianti spayk oqsilida nechta mutatsiyaga ega?",
+   "c": "30 dan ortiq",
+   "w": [
+    "10 dan kam",
+    "15 ga yaqin",
+    "100 dan ortiq"
+   ],
+   "x": "«Omikron varianti 2021-yil oxirida paydo bo'lgan va spayk oqsilida 30 dan ortiq mutatsiyaga ega.»"
+  },
+  {
+   "q": "Nirmatrelvir nishoni 3CLpro da mutatsiyalar kam uchrashining sababi nima?",
+   "c": "Ferment saqlangan bo'lgani",
+   "w": [
+    "Ferment spayk yuzasida joylashgani",
+    "Gen deletsiyaga uchraganligi",
+    "Dori chidamliligi keng tarqalgani"
+   ],
+   "x": "«Nirmatrelvir nishoni 3CLpro dagi mutatsiyalar kam uchraydi, chunki ferment saqlangan.»"
+  },
+  {
+   "q": "Antigen testlari qaysi virus oqsilini aniqlashga mo'ljallangan?",
+   "c": "Nukleokapsid oqsilini",
+   "w": [
+    "Spayk oqsilini",
+    "Polimeraza oqsilini",
+    "ORF8 oqsilini"
+   ],
+   "x": "«Antigen testlari nukleokapsid oqsiliga mo'ljallangan»"
+  },
+  {
+   "q": "Variantlar va mutatsiyalarni aniqlashning asosiy usuli qaysi?",
+   "c": "Genom sekvenirlash",
+   "w": [
+    "Antigen testlari",
+    "Virus ko'paytirish",
+    "Antitelo neytralizatsiyasi"
+   ],
+   "x": "«Genom sekvenirlash mutatsiyalar va variantlarni aniqlashning asosiy usuli.»"
+  }
+ ],
+ "110": [
+  {
+   "q": "MERS-CoV infeksiyasining inkubatsiya davri qancha?",
+   "c": "2–14 kun",
+   "w": [
+    "1–3 kun",
+    "14–30 kun",
+    "30–60 kun"
+   ],
+   "x": "«Inkubatsiya davri 2–14 kun, odatda 5–6 kun.»"
+  },
+  {
+   "q": "Eng yirik MERS chiqishi 2015-yilda qayerda kuzatilgan?",
+   "c": "Janubiy Koreyada",
+   "w": [
+    "Saudiya Arabistonida",
+    "Arabiston yarim orolida",
+    "Yaqin Sharqda"
+   ],
+   "x": "«Eng yirik chiqish 2015-yilda Janubiy Koreyada kasalxona orqali bo'lgan.»"
+  },
+  {
+   "q": "MERS gumon qilinganda sayohat tarixi qaysi davr bo'yicha baholanadi?",
+   "c": "Oxirgi 14 kunda",
+   "w": [
+    "Oxirgi 7 kunda",
+    "Oxirgi 5 kunda",
+    "Oxirgi 30 kunda"
+   ],
+   "x": "«Gumon qilish uchun klinik belgilar va epidemiologik omillar baholanadi: oxirgi 14 kunda Yaqin Sharqqa sayohat»"
+  },
+  {
+   "q": "MERS tashxisida qaysi nafas yo'li namunalari eng sezgir?",
+   "c": "Pastki nafas yo'li namunalari",
+   "w": [
+    "Burun-halqum surtmasi namunalari",
+    "Siydik va najas namunalari",
+    "Qon zardobi juft namunalari"
+   ],
+   "x": "«Pastki nafas yo'li namunalari (balg'am, endotrakeal aspirat, bronxoalveolyar yuvindi) eng sezgir.»"
+  },
+  {
+   "q": "Serologiya uchun juft qon namunalari qanday oraliqda olinadi?",
+   "c": "Ikki hafta oralig'ida",
+   "w": [
+    "Ikki kun oralig'ida",
+    "Ikki oy oralig'ida",
+    "Bir hafta oralig'ida"
+   ],
+   "x": "«Qon zardobi serologiya uchun, juft namunalar ikki hafta oralig'ida.»"
+  },
+  {
+   "q": "MERS-CoV ni tashxislashning asosiy usuli qaysi?",
+   "c": "Real vaqtli RT-PZR",
+   "w": [
+    "Antigen testi",
+    "Virus ajratish",
+    "Neytralizatsiya testi"
+   ],
+   "x": "«Tashxis pastki nafas yo'li namunalarida real vaqtli RT-PZR, sekvenirlash va serologiya bilan qo'yiladi»"
+  },
+  {
+   "q": "MERS-CoV uchun tasdiqlovchi nishon sifatida qaysilardan foydalaniladi?",
+   "c": "ORF1b yoki N gen",
+   "w": [
+    "upE yoki ORF1a",
+    "Virus genomi yoki upE",
+    "ORF1a yoki virus genomi"
+   ],
+   "x": "«tasdiqlovchi nishon ORF1b yoki N gen, uchun mo'ljallangan.»"
+  },
+  {
+   "q": "Birinchi PZR natijasi manfiy chiqqanda qanday yo'l tutiladi?",
+   "c": "Takror tekshiruv o'tkaziladi",
+   "w": [
+    "Kasallik istisno qilinadi",
+    "Virus ajratish o'tkaziladi",
+    "Bemorlarni ajratish bekor qilinadi"
+   ],
+   "x": "«Birinchi manfiy natija kasallikni istisno qilmaydi, takror tekshiruv kerak.»"
+  },
+  {
+   "q": "Juft zardobda antitelolar necha barobar ko'tarilishi tashxisga asos bo'ladi?",
+   "c": "To'rt barobar",
+   "w": [
+    "Ikki barobar",
+    "5 barobar",
+    "10 barobar"
+   ],
+   "x": "«Juft zardobda antitelolar paydo bo'lishi yoki to'rt barobar ko'tarilishi tashxis uchun asos.»"
+  },
+  {
+   "q": "MERS-CoV ajratish rutin tashxisga kirmasligining sababi nima?",
+   "c": "Ajratishning xavfli bo'lishi",
+   "w": [
+    "Virusning kulturalarda o'stirilmasligi",
+    "Sitopatik ta'sirning bo'lmasligi",
+    "Namunalarda virus RNK bo'lmasligi"
+   ],
+   "x": "«Ajratish rutin tashxis uchun emas, chunki xavfli.»"
+  },
+  {
+   "q": "MERS-CoV klinik namunalari bilan qaysi darajada ishlanadi?",
+   "c": "Ikkinchi darajada",
+   "w": [
+    "Birinchi darajada",
+    "Uchinchi darajada",
+    "To'rtinchi darajada"
+   ],
+   "x": "«Klinik namunalar bilan ishlash ikkinchi darajada, biologik xavfsizlik shkafida va respirator bilan bajariladi.»"
+  }
+ ]
+}

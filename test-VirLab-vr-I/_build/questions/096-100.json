@@ -1,0 +1,522 @@
+{
+ "096": [
+  {
+   "q": "Sitomegalovirus qaysi nom bilan ham ataladi?",
+   "c": "Inson gerpesvirusi 5",
+   "w": [
+    "Inson gerpesvirusi 1",
+    "Inson gerpesvirusi 2",
+    "Inson gerpesvirusi 3"
+   ],
+   "x": "«Sitomegalovirus, ya'ni inson gerpesvirusi 5, gerpesviruslarning eng yiriklaridan biri.»"
+  },
+  {
+   "q": "Sitomegalovirus ko'paytirish uchun kulturada qaysi hujayralar ishlatiladi?",
+   "c": "Odam fibroblastlari",
+   "w": [
+    "Immunokompetent hujayralar",
+    "Monotsitlar",
+    "Buyrak hujayralari"
+   ],
+   "x": "«Virus odam hujayralaridagina ko'payadi, shuning uchun kulturada odam fibroblastlari ishlatiladi.»"
+  },
+  {
+   "q": "Sitomegalovirus ayniqsa qaysi to'qimalarda latent holda saqlanadi?",
+   "c": "So'lak bezlari va buyrakda",
+   "w": [
+    "Jigar va taloqda",
+    "Markaziy asab tizimida",
+    "Orqa miya suyuqligida"
+   ],
+   "x": "«U to'qimalarda, ayniqsa so'lak bezlari, buyrak va monotsitlarda latent holda saqlanadi.»"
+  },
+  {
+   "q": "Sitomegalik hujayralar o'lchami taxminan qancha bo'ladi?",
+   "c": "25–40 mikrometr atrofida",
+   "w": [
+    "10–25 mikrometr atrofida",
+    "40–60 mikrometr atrofida",
+    "60–80 mikrometr atrofida"
+   ],
+   "x": "«Bu hujayralar 25–40 mikrometr atrofida.»"
+  },
+  {
+   "q": "Sitopatik ta'sir sekin paydo bo'lganda qaysi tezlashtirilgan usul qo'llanadi?",
+   "c": "Shell-vial usuli",
+   "w": [
+    "Gibridizatsiya usuli",
+    "Immunogistokimyo usuli",
+    "Sekvenirlash usuli"
+   ],
+   "x": "«tezlashtirilgan usullar, ya'ni shell-vial usuli bilan antigen aniqlash qo'llanadi.»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqda tug'ma infeksiya qaysi muddatda siydik yoki so'lak bilan tasdiqlanadi?",
+   "c": "Hayotning dastlabki uch haftasida",
+   "w": [
+    "Hayotning dastlabki ikki yoshida",
+    "Hayotning dastlabki uch kunida",
+    "Hayotning dastlabki o'ttiz yilida"
+   ],
+   "x": "«tug'ma infeksiya hayotning dastlabki uch haftasida siydik yoki so'lak bilan tasdiqlanadi»"
+  },
+  {
+   "q": "IgM antitelolarini aniqlash nimani ko'rsatadi?",
+   "c": "Qayta faollashgan infeksiyani",
+   "w": [
+    "Immun tanqisligi holatini",
+    "Tug'ma eshitish buzilishini",
+    "Oldingi zararlanish holatini"
+   ],
+   "x": "«IgM antitelolarini aniqlash yaqinda yoki qayta faollashgan infeksiyani ko'rsatadi, IgG esa oldingi zararlanishni.»"
+  },
+  {
+   "q": "Juft zardoblarda IgG titri necha marta oshsa, tashxis qo'llab-quvvatlanadi?",
+   "c": "To'rt marta",
+   "w": [
+    "Ikki marta",
+    "Uch marta",
+    "O'ttiz marta"
+   ],
+   "x": "«Juft zardoblarda IgG titrining to'rt marta oshishi ham tashxisni qo'llab-quvvatlaydi.»"
+  },
+  {
+   "q": "Virus yuklamasini beradigan va davolashni nazorat qilishda ishlatiladigan usul qaysi?",
+   "c": "Miqdoriy real vaqtli usul",
+   "w": [
+    "Mikroskopiya usuli",
+    "Serologiya usuli",
+    "Virusni ajratish usuli"
+   ],
+   "x": "«Miqdoriy real vaqtli usul virus yuklamasini beradi va davolashni nazorat qilishda ishlatiladi.»"
+  },
+  {
+   "q": "Gansiklovir virus kinazasi bilan faollashgach qanday ta'sir ko'rsatadi?",
+   "c": "DNK polimerazasini to'xtatadi",
+   "w": [
+    "Hujayra funksiyasini susaytiradi",
+    "Kapsid hosil bo'lishini to'xtatadi",
+    "Hujayra kulturasini to'xtatadi"
+   ],
+   "x": "«Gansiklovir virus kinazasi bilan faollashadi va DNK polimerazasini to'xtatadi.»"
+  },
+  {
+   "q": "Davolashga chidamlilikni aniqlash uchun UL97 va UL54 genlarida qaysi usul qo'llanadi?",
+   "c": "Sekvenirlash usuli",
+   "w": [
+    "Mikroskopiya usuli",
+    "Serologiya usuli",
+    "Gibridizatsiya usuli"
+   ],
+   "x": "«UL97 va UL54 genlaridagi mutatsiyalarni aniqlash uchun sekvenirlash o'tkaziladi.»"
+  }
+ ],
+ "097": [
+  {
+   "q": "Qrim-Kongo gemorragik isitmasi virusi qaysi tartibga mansub?",
+   "c": "Bunyavirales tartibi",
+   "w": [
+    "Nairovirus tartibi",
+    "Hyalomma tartibi",
+    "Kanalar tartibi"
+   ],
+   "x": "«Qrim-Kongo gemorragik isitmasi Bunyavirales tartibining Nairovirus avlodi qo'zg'atadigan»"
+  },
+  {
+   "q": "Qrim-Kongo virusi genomi nechta segmentdan iborat?",
+   "c": "Uch segmentdan",
+   "w": [
+    "Oltita segmentdan",
+    "Bir segmentdan",
+    "Besh segmentdan"
+   ],
+   "x": "«Genomi uch segmentdan iborat: katta, o'rta va kichik, ular polimeraza, glikoprotein va nukleoproteinni kodlaydi.»"
+  },
+  {
+   "q": "Kanalar qo'zg'atuvchini avlodga qaysi yo'l bilan o'tkazadi?",
+   "c": "Transovarial yo'l",
+   "w": [
+    "Kontakt yo'l",
+    "Jarohat orqali yo'l",
+    "Tana suyuqliklari orqali yo'l"
+   ],
+   "x": "«ular qo'zg'atuvchini avlodga, ya'ni transovarial yo'l bilan ham o'tkazadi.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasining mavsumiyligi nima bilan bog'liq?",
+   "c": "Kana faolligi",
+   "w": [
+    "Hayvonlar virusemiyasi",
+    "Qassoblik va so'yish",
+    "Chorva sut emizuvchilari"
+   ],
+   "x": "«Mavsumiylik bahor-yoz oylarida kana faolligi bilan bog'liq.»"
+  },
+  {
+   "q": "Kana chaqqanda yashirin davr necha kun davom etadi?",
+   "c": "Bir-uch kun",
+   "w": [
+    "Besh-oltita kun",
+    "Yetti-to'qqiz kun",
+    "O'ndan o'ttiz kun"
+   ],
+   "x": "«Yashirin davr kana chaqqanda bir-uch kun, kontakt orqali yuqqanda besh-oltita kungacha.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida o'lim ko'rsatkichi taxminan qancha?",
+   "c": "Taxminan o'ndan o'ttiz foizgacha",
+   "w": [
+    "Taxminan bir-uch foizgacha",
+    "Taxminan besh-oltita foizgacha",
+    "Taxminan bir foizgacha"
+   ],
+   "x": "«O'lim ko'rsatkichi sezilarli, taxminan o'ndan o'ttiz foizgacha, ayrim hollarda undan yuqori.»"
+  },
+  {
+   "q": "Kasallikning birinchi kunlaridan virus RNKsini aniqlaydigan eng sezgir usul qaysi?",
+   "c": "Teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "Immunoferment tahlili va immunofluoressensiya",
+    "Yosh sichqonlar miyasiga yuqtirish usuli",
+    "Sezgir hujayra kulturasida ajratish usuli"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi kasallikning birinchi kunlaridan virus RNKsini aniqlaydi»"
+  },
+  {
+   "q": "IgM antitelolari kasallikning qaysi kunlaridan topiladi?",
+   "c": "Yetti-to'qqizinchi kunlaridan",
+   "w": [
+    "Birinchi kunlaridan",
+    "O'ndan o'ttiz kunlaridan",
+    "Besh-oltita kunlaridan"
+   ],
+   "x": "«IgM antitelolari kasallikning yetti-to'qqizinchi kunlaridan topiladi»"
+  },
+  {
+   "q": "Virusni ajratish va ko'paytirish qaysi laboratoriyada ruxsat etiladi?",
+   "c": "Eng yuqori xavfsizlik darajasidagi laboratoriyada",
+   "w": [
+    "Pastroq xavfsizlik darajasidagi laboratoriyada",
+    "Milliy va xalqaro me'yorlarga mos laboratoriyada",
+    "Inaktivatsiyalangan namunalar laboratoriyasida"
+   ],
+   "x": "«Virusni ajratish va ko'paytirish faqat eng yuqori biologik xavfsizlik darajasidagi laboratoriyada ruxsat etiladi.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida qanday davo qo'llanadi?",
+   "c": "Simptomatik va intensiv davo",
+   "w": [
+    "Maxsus etiotrop davo",
+    "Ribavirin bilan davo",
+    "Immun zardoblar bilan davo"
+   ],
+   "x": "«Maxsus etiotrop davo yo'q, davolash simptomatik va intensiv»"
+  }
+ ],
+ "098": [
+  {
+   "q": "Chin chechak jahon bo'yicha qaysi yilda tugatilgan deb e'lon qilingan?",
+   "c": "1980-yilda",
+   "w": [
+    "1977-yilda",
+    "1796-yilda",
+    "XX asrda"
+   ],
+   "x": "«Kasallik 1980-yilda jahon bo'yicha tugatilgan deb e'lon qilingan»"
+  },
+  {
+   "q": "Variola virusi genomi qanday tuzilgan?",
+   "c": "Chiziqli ikki zanjirli DNK",
+   "w": [
+    "Chiziqli bir zanjirli RNK",
+    "Halqali ikki zanjirli DNK",
+    "Chiziqli ikki zanjirli RNK"
+   ],
+   "x": "«Genomi chiziqli ikki zanjirli DNK, ko'payishi butunlay sitoplazmada kechadi.»"
+  },
+  {
+   "q": "Chin chechakda infeksiya manbai kim bo'lgan?",
+   "c": "Faqat kasal odam",
+   "w": [
+    "Kasal odam va hayvon",
+    "Sigir yoki maymun chechagi",
+    "Hayvonlar rezervuari"
+   ],
+   "x": "«Manba faqat kasal odam bo'lgan, hayvon rezervuari yo'q.»"
+  },
+  {
+   "q": "Variola virusi asosan qaysi yo'l bilan yuqqan?",
+   "c": "Havo-tomchi orqali",
+   "w": [
+    "Hayvon bilan kontakt orqali",
+    "Emlash orqali",
+    "Hayvon rezervuari orqali"
+   ],
+   "x": "«Virus havo-tomchi orqali, bemor bilan yaqin aloqada, shuningdek toshma elementlari va ifloslangan kiyim bilan kontakt orqali yuqqan.»"
+  },
+  {
+   "q": "Chin chechakda toshma qaysi ketma-ketlikda rivojlangan?",
+   "c": "Dog', papula, pufakcha, yiringli pustula",
+   "w": [
+    "Papula, dog', qo'tir, pufakcha",
+    "Pufakcha, dog', papula, chandiq",
+    "Pustula, papula, dog', qo'tir"
+   ],
+   "x": "«Toshma ketma-ket bosqichlardan o'tgan: dog', papula, pufakcha, yiringli pustula, qo'tir va chandiq.»"
+  },
+  {
+   "q": "Guarnieri tanachalari hujayraning qayerida topilgan?",
+   "c": "Hujayra sitoplazmasida",
+   "w": [
+    "Limfa tugunlarida",
+    "Yuqori nafas yo'llarida",
+    "Teri shilliq qavatida"
+   ],
+   "x": "«Hujayra ichi kiritmalari, ya'ni Guarnieri tanachalari hujayra sitoplazmasida topilgan.»"
+  },
+  {
+   "q": "Variola major o'lim ko'rsatkichi qanday bo'lgan?",
+   "c": "O'ttiz foizdan yuqori",
+   "w": [
+    "Ikki foizdan yuqori",
+    "Bir foizdan kam",
+    "O'n foizdan kam"
+   ],
+   "x": "«Variola major o'lim ko'rsatkichi o'ttiz foizdan yuqori, variola minor (alastrim) bir foizdan kam bo'lgan.»"
+  },
+  {
+   "q": "Emlangan odamlarda qanday yengil shakl uchragan?",
+   "c": "Variolois shakli",
+   "w": [
+    "Alastrim shakli",
+    "Gemorragik shakl",
+    "Yassi shakl"
+   ],
+   "x": "«Emlangan odamlarda modifikatsiyalangan yengil shakl, ya'ni variolois uchragan.»"
+  },
+  {
+   "q": "Chechak vaksinasi aloqadan keyin necha kun ichida kasallanishning oldini olishi mumkin?",
+   "c": "To'rt kun ichida",
+   "w": [
+    "Ikki kun ichida",
+    "Uch kun ichida",
+    "O'n ikki kun ichida"
+   ],
+   "x": "«U aloqadan keyin ham, to'rt kun ichida, kasallanishning oldini olishi mumkin.»"
+  },
+  {
+   "q": "Chin chechakda toshma qayerda ko'proq bo'lgan?",
+   "c": "Yuz va qo'llarda",
+   "w": [
+    "Faqat tanada ko'proq",
+    "Teri va shilliq qavatda",
+    "Limfa va ichki a'zolarda"
+   ],
+   "x": "«chin chechakda esa bir xil bosqichda va yuz, qo'llarda ko'proq.»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Analitik sezgirlik nima bilan baholanadi?",
+   "c": "Aniqlash chegarasi",
+   "w": [
+    "Ishonch oralig'i",
+    "O'lchash diapazoni",
+    "Yaroqlilik muddati"
+   ],
+   "x": "«Analitik sezgirlik aniqlash chegarasi (masalan, PZR da nusxa/ml) bilan»"
+  },
+  {
+   "q": "Diagnostik sezgirlik nimani ifodalaydi?",
+   "c": "Kasal odamlarni to'g'ri aniqlash ulushi",
+   "w": [
+    "Sog'lom odamlarni to'g'ri aniqlash ulushi",
+    "Kasallik tarqalishiga bog'liq qiymat",
+    "Kutilayotgan natija ulushi"
+   ],
+   "x": "«Diagnostik sezgirlik kasal odamlarni to'g'ri aniqlash ulushi, diagnostik o'ziga xoslik sog'lom odamlarni to'g'ri aniqlash ulushi.»"
+  },
+  {
+   "q": "Skrining testlari uchun qaysi ko'rsatkich muhim?",
+   "c": "Yuqori sezgirlik",
+   "w": [
+    "Yuqori o'ziga xoslik",
+    "Yuqori takrorlanuvchanlik",
+    "Yuqori barqarorlik"
+   ],
+   "x": "«Skrining testlari uchun sezgirlik, tasdiqlash uchun o'ziga xoslik muhim.»"
+  },
+  {
+   "q": "Kam tarqalgan kasallikda yuqori o'ziga xoslik ham nimaga olib keladi?",
+   "c": "Noto'g'ri musbat natijalar",
+   "w": [
+    "Noto'g'ri manfiy natijalar",
+    "Past aniqlash chegarasi",
+    "Erta tashxis imkoniyati"
+   ],
+   "x": "«Kam tarqalgan kasallikda yuqori o'ziga xoslik ham noto'g'ri musbat natijalar beradi.»"
+  },
+  {
+   "q": "Takrorlanuvchanlik va qayta ishlab chiqarilish nima bilan baholanadi?",
+   "c": "Variatsiya koeffitsienti",
+   "w": [
+    "Chiziqlilik va to'g'rilik",
+    "Xalqaro birliklar",
+    "Noaniqlik hisobi"
+   ],
+   "x": "«qayta ishlab chiqarilish (turli seriya, kun, xodim, asbob) variatsiya koeffitsienti bilan baholanadi.»"
+  },
+  {
+   "q": "Yaroqlilik muddati qanday sinovlar bilan belgilanadi?",
+   "c": "Tezlashtirilgan va real vaqt sinovlari",
+   "w": [
+    "Klinik va analitik validatsiya",
+    "Ichki va tashqi nazorat",
+    "Partiyalararo taqqoslash sinovlari"
+   ],
+   "x": "«Yaroqlilik muddati tezlashtirilgan va real vaqt sinovlari bilan belgilanadi.»"
+  },
+  {
+   "q": "Ishlab chiqarilgan har bir partiya chiqishdan oldin nimadan o'tadi?",
+   "c": "Sifat nazoratidan",
+   "w": [
+    "Validatsiyadan",
+    "Ro'yxatdan o'tkazishdan",
+    "Farmakonazoratdan"
+   ],
+   "x": "«Har bir partiya chiqishdan oldin sifat nazoratidan o'tadi.»"
+  },
+  {
+   "q": "Ro'yxatdan o'tmagan to'plamlar qaysi sohada ishlatiladi?",
+   "c": "Faqat tadqiqotda",
+   "w": [
+    "Skrining va tashxisda",
+    "Monitoring va tasdiqlashda",
+    "Epidemik nazoratda"
+   ],
+   "x": "«Ro'yxatdan o'tmagan to'plamlar faqat tadqiqot uchun ishlatiladi.»"
+  },
+  {
+   "q": "Nomuvofiq partiya bilan nima qilinadi?",
+   "c": "Ishlatilmaydi va ishlab chiqaruvchiga xabar qilinadi",
+   "w": [
+    "Ishlatiladi, lekin nazorat diagrammasiga yoziladi",
+    "Qayta ro'yxatdan o'tkazilib ishlatiladi",
+    "Muzlatgichda saqlanadi va qayta tekshiriladi"
+   ],
+   "x": "«Nomuvofiq partiya ishlatilmaydi va ishlab chiqaruvchiga xabar qilinadi.»"
+  },
+  {
+   "q": "Reagentlar ishlatishdan oldin qanday haroratga keltiriladi?",
+   "c": "Xona haroratiga",
+   "w": [
+    "Sovutgich haroratiga",
+    "Muzlatgich haroratiga",
+    "Inkubatsiya haroratiga"
+   ],
+   "x": "«reagentlar ishlatishdan oldin xona haroratiga keltiriladi.»"
+  }
+ ],
+ "100": [
+  {
+   "q": "Virusli infeksiyada namuna kasallikning qaysi davrida olinadi?",
+   "c": "Kasallikning erta davrida",
+   "w": [
+    "Kasallikning kech davrida",
+    "Oyna davrida",
+    "Tashuvchilik davrida"
+   ],
+   "x": "«Kasallikning erta davrida olinadi (virus ajralishi ko'p).»"
+  },
+  {
+   "q": "Elektron mikroskopiya qaysi viruslar zarrachalarini ko'radi?",
+   "c": "Rotavirus, gerpes, poks",
+   "w": [
+    "Gripp, RSV, adenovirus",
+    "OIV, gepatit B va C",
+    "Denge, SARS-CoV-2, qizamiq"
+   ],
+   "x": "«Elektron mikroskopiya virus zarrachalarini ko'radi (rotavirus, gerpes, poks).»"
+  },
+  {
+   "q": "Negri tanachalarini qaysi usul ko'rsatadi?",
+   "c": "Yorug'lik mikroskopiyasi",
+   "w": [
+    "Elektron mikroskopiya",
+    "Immunofluoressensiya usuli",
+    "In situ gibridizatsiya"
+   ],
+   "x": "«Yorug'lik mikroskopiyasi hujayra o'zgarishlarini (inklyuziyalar, ko'p yadroli hujayralar, Negri tanachalari) ko'rsatadi.»"
+  },
+  {
+   "q": "Antigenni aniqlash usullarining afzalligi nima?",
+   "c": "Tezkorlik va qulaylik",
+   "w": [
+    "Yuqori sezgirlik",
+    "Virus yuklamasini o'lchash",
+    "Virus tirik ekanini ko'rsatish"
+   ],
+   "x": "«Sezgirlik PZR dan past, lekin tezkorlik va qulaylik afzalligi.»"
+  },
+  {
+   "q": "Virus DNK yoki RNK ni juda sezgir aniqlaydigan usul qaysi?",
+   "c": "PZR usullari",
+   "w": [
+    "Antigen aniqlash usullari",
+    "Serologik usullar",
+    "Virus ajratish usullari"
+   ],
+   "x": "«PZR (RT-PZR, real vaqtli PZR) virus DNK yoki RNK ni juda sezgir va o'ziga xos aniqlaydi»"
+  },
+  {
+   "q": "LAMP qaysi usullar turiga kiradi?",
+   "c": "Izotermik usullarga",
+   "w": [
+    "Multipleks panellarga",
+    "Serologik usullarga",
+    "Tezkor testlarga"
+   ],
+   "x": "«Izotermik usullar (LAMP) oddiy sharoitda qo'llanadi.»"
+  },
+  {
+   "q": "Virus ajratish nimani ko'rsatadi?",
+   "c": "Virus tirik ekanligini",
+   "w": [
+    "Virus genotipini",
+    "Virus yuklamasini",
+    "Antitelolar dinamikasini"
+   ],
+   "x": "«Virus tirik ekanligini ko'rsatadi, antiviral sezgirlikni o'rganishga imkon beradi.»"
+  },
+  {
+   "q": "IgM serologiyada nimani bildiradi?",
+   "c": "Yangi infeksiyani",
+   "w": [
+    "O'tgan infeksiyani",
+    "Immunitetni",
+    "Infeksiya muddatini"
+   ],
+   "x": "«IgM yangi infeksiyani, IgG o'tgan infeksiyani yoki immunitetni bildiradi.»"
+  },
+  {
+   "q": "Tezkor testlar bemor yonida natijani qancha vaqtda beradi?",
+   "c": "10–30 daqiqada",
+   "w": [
+    "30–60 daqiqada",
+    "10–30 soatlarda",
+    "5–10 daqiqada"
+   ],
+   "x": "«Tezkor testlar bemor yonida (point-of-care) natijani 10–30 daqiqada beradi»"
+  },
+  {
+   "q": "Sekvenslash nimani aniqlaydi?",
+   "c": "Virus genotipi va mutatsiyalari",
+   "w": [
+    "Juft zardob titri oshishi",
+    "Hujayra o'zgarishlari va inklyuziyalar",
+    "Virus tirik ekanligi va antigeni"
+   ],
+   "x": "«Sekvenslash virus genotipi, mutatsiyalari va dori chidamliligini aniqlaydi»"
+  }
+ ]
+}

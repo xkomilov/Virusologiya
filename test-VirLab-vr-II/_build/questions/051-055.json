@@ -1,0 +1,562 @@
+{
+ "051": [
+  {
+   "q": "Ichak viruslari asosan qaysi yo'l bilan yuqadi?",
+   "c": "Fekal-oral yo'l",
+   "w": [
+    "Nafas yo'li",
+    "Siydik yo'llari",
+    "Konyunktiva orqali"
+   ],
+   "x": "«Ular fekal-oral yo'l bilan, ifloslangan suv, oziq-ovqat va qo'l orqali yuqadi, kam miqdorda ham kasallik chaqiradi.»"
+  },
+  {
+   "q": "Rotavirus genomi qanday tuzilgan?",
+   "c": "11 segmentli ikki zanjirli RNK",
+   "w": [
+    "Musbat qutbli bir zanjirli RNK",
+    "Ikki zanjirli DNK viruslari",
+    "Bir zanjirli DNK"
+   ],
+   "x": "«Rotavirus (Reoviridae) ikki qavatli kapsidga ega, genomi 11 segmentli ikki zanjirli RNK.»"
+  },
+  {
+   "q": "Norovirus uchun inkubatsiya davri qancha?",
+   "c": "12–48 soat",
+   "w": [
+    "1–3 kun ichida",
+    "2–7 kun ichida",
+    "1–4 kun ichida"
+   ],
+   "x": "«Inkubatsiya 12–48 soat, qusish va diareya 1–3 kun.»"
+  },
+  {
+   "q": "Katta yoshlilarda va epidemik chiqishlarda o'tkir gastroenteritning asosiy sababi qaysi virus?",
+   "c": "Norovirus",
+   "w": [
+    "Rotavirus",
+    "Astrovirus",
+    "Sapovirus"
+   ],
+   "x": "«Norovirus (Caliciviridae) musbat qutbli RNK virusi, o'tkir gastroenteritning asosiy sababi katta yoshlilarda va epidemik chiqishlarda»"
+  },
+  {
+   "q": "Enterik adenoviruslar bolalarda qanday diareya chaqiradi?",
+   "c": "Uzoqroq davom etadigan diareya",
+   "w": [
+    "Qonli ich ketish",
+    "Yengil va qisqa diareya",
+    "Belgisiz kechadigan infeksiya"
+   ],
+   "x": "«Enterik adenoviruslar (40, 41 turlari) ikki zanjirli DNK viruslari, bolalarda uzoqroq davom etadigan diareya chaqiradi.»"
+  },
+  {
+   "q": "Enteroviruslar uchun qaysi belgi xos emas?",
+   "c": "Diareya",
+   "w": [
+    "Meningit",
+    "Miokardit",
+    "Falaj"
+   ],
+   "x": "«Ko'pincha belgisiz, lekin turli a'zolarni zararlashi mumkin (meningit, miokardit, falaj). Diareya ular uchun xos emas.»"
+  },
+  {
+   "q": "Gepatit E qaysi guruhda og'ir kechadi?",
+   "c": "Homilador ayollarda",
+   "w": [
+    "Bolalarda",
+    "Keksalarda",
+    "Immuniteti susaygan bemorlarda"
+   ],
+   "x": "«Gepatit A bolalarda yengil, gepatit E homilador ayollarda og'ir kechadi.»"
+  },
+  {
+   "q": "Qonli ich ketish qaysi infeksiyani ko'rsatadi?",
+   "c": "Bakterial infeksiyani",
+   "w": [
+    "Virusli infeksiyani",
+    "Suvsizlanishni",
+    "Zaharlanishni"
+   ],
+   "x": "«Qonli ich ketish virus uchun xos emas, bakterial infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Virusli diareyani davolashning asosi nima?",
+   "c": "Regidratatsiya",
+   "w": [
+    "Antibiotiklar",
+    "Ovqatlanishni cheklash",
+    "Dezinfeksiya"
+   ],
+   "x": "«Davolash asosan regidratatsiya (og'iz orqali yoki tomir ichiga), ovqatlanishni davom ettirish; antibiotiklar foydasiz.»"
+  },
+  {
+   "q": "Najas namunasi 2–8 °C da qancha vaqtgacha saqlanadi?",
+   "c": "48 soatgacha",
+   "w": [
+    "24 soatgacha",
+    "72 soatgacha",
+    "12 soatgacha"
+   ],
+   "x": "«Namuna 2–8 °C da 48 soatgacha, uzoq muddatda muzlatiladi.»"
+  },
+  {
+   "q": "Ichak viruslarini aniqlashda qaysi usul eng sezgir?",
+   "c": "RT-PZR",
+   "w": [
+    "Immunoxromatografiya",
+    "IFT",
+    "Elektron mikroskopiya"
+   ],
+   "x": "«RT-PZR (multipleks ichak paneli, eng sezgir), elektron mikroskopiya (tadqiqot), kasalxona chiqishlarida genotiplash.»"
+  }
+ ],
+ "052": [
+  {
+   "q": "Qaysi asos faqat RNKda bo'ladi?",
+   "c": "Uratsil",
+   "w": [
+    "Timin",
+    "Adenin",
+    "Sitozin"
+   ],
+   "x": "«Timin faqat DNKda, uratsil faqat RNKda bo'ladi.»"
+  },
+  {
+   "q": "RNK tarkibidagi qand qaysi?",
+   "c": "Riboza",
+   "w": [
+    "Dezoksiriboza",
+    "Fosfat qoldig'i",
+    "Azotli asos"
+   ],
+   "x": "«Nukleotid uch qismdan iborat: azotli asos, besh uglerodli qand va fosfat qoldig'i. DNK da qand dezoksiriboza, RNK da riboza.»"
+  },
+  {
+   "q": "DNKda guanin qaysi asos bilan juftlashadi?",
+   "c": "Sitozin",
+   "w": [
+    "Adenin",
+    "Timin",
+    "Uratsil"
+   ],
+   "x": "«asoslar bir-biri bilan juft bog'lanadi: adenin timin bilan, guanin sitozin bilan.»"
+  },
+  {
+   "q": "RNKni DNKga nisbatan kimyoviy beqaror qiladigan omil nima?",
+   "c": "Riboza gidroksil guruhi",
+   "w": [
+    "Dezoksiriboza qand",
+    "Timin asosi",
+    "Fosfodiefir bog'lari"
+   ],
+   "x": "«Riboza gidroksil guruhi RNK ni DNK ga nisbatan kimyoviy beqaror qiladi, shuning uchun RNK ko'proq parchalanadi.»"
+  },
+  {
+   "q": "Gripp virusi genomi nechta segmentdan iborat?",
+   "c": "Sakkizta",
+   "w": [
+    "O'n bitta",
+    "To'rtta",
+    "Bitta"
+   ],
+   "x": "«Genom bitta bo'lak yoki segmentlardan iborat bo'lishi mumkin: gripp virusida sakkizta, rotavirusda o'n bir segment.»"
+  },
+  {
+   "q": "Manfiy qutbli RNK virioni o'zi bilan qaysi fermentni olib yuradi?",
+   "c": "Polimeraza",
+   "w": [
+    "Integraza",
+    "Ribozim",
+    "Teskari transkriptaza"
+   ],
+   "x": "«Manfiy qutbli RNK oldin komplementar musbat zanjirga ko'chirilishi kerak, shuning uchun virion o'zi polimeraza olib yuradi.»"
+  },
+  {
+   "q": "RNKli viruslarda mutatsiya tezligi nima uchun yuqori?",
+   "c": "Tuzatuvchi faolligi kam",
+   "w": [
+    "Zanjiri komplementar bo'ladi",
+    "Genomi segmentlardan iborat",
+    "Genomi ikki zanjirli bo'ladi"
+   ],
+   "x": "«RNKli viruslar o'z RNK-bog'liq RNK polimerazasiga ega, uning tuzatuvchi faolligi kam, shuning uchun mutatsiya tezligi yuqori.»"
+  },
+  {
+   "q": "Nuklein kislotani ajratish qaysi bosqichlardan iborat?",
+   "c": "Lizis, tozalash va elyutsiya",
+   "w": [
+    "Lizis, gibridizatsiya, elektroforez",
+    "Transkripsiya, tozalash, sekvenirlash",
+    "Replikatsiya, lizis, elyutsiya"
+   ],
+   "x": "«Ajratish usullari lizis, tozalash va elyutsiyadan iborat.»"
+  },
+  {
+   "q": "RNK vaksinalari mRNKni hujayraga nima yordamida yetkazadi?",
+   "c": "Lipid nanozarrachalar",
+   "w": [
+    "Nukleoprotein komplekslari",
+    "Giston oqsillari",
+    "Virus nukleokapsidi"
+   ],
+   "x": "«RNK vaksinalari mRNK ni lipid nanozarrachalar bilan hujayraga yetkazib, antigenni sintezlatadi.»"
+  },
+  {
+   "q": "Fermentativ faollikka ega RNK molekulalari nima deb ataladi?",
+   "c": "Ribozimlar",
+   "w": [
+    "Viroidlar",
+    "Praymerlar",
+    "Shpilkalar"
+   ],
+   "x": "«Ayrim RNK molekulalari fermentativ faollikka ega, ribozimlar deb ataladi.»"
+  },
+  {
+   "q": "Aminokislotalarni belgilovchi nukleotid uchliklari nima deyiladi?",
+   "c": "Kodonlar",
+   "w": [
+    "Segmentlar",
+    "Nukleotidlar",
+    "Genlar"
+   ],
+   "x": "«Genetik kod nukleotid uchliklari, ya'ni kodonlar asosida aminokislotalarni belgilaydi.»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Parranda grippi odamga o'tganda qanday kasallik keltirib chiqargan?",
+   "c": "Og'ir zotiljam",
+   "w": [
+    "Konyunktivit",
+    "Legionelloz",
+    "Diareya"
+   ],
+   "x": "«Ayrim yuqori patogen turlari, masalan H5N1, H7N9, odamga ham o'tib og'ir zotiljam keltirib chiqargan.»"
+  },
+  {
+   "q": "Gripp A virusining tabiiy rezervuari kim?",
+   "c": "Yovvoyi suv qushlari",
+   "w": [
+    "Uy qushlari va kurka",
+    "Yovvoyi ko'rshapalaklar",
+    "Qush bozorlari"
+   ],
+   "x": "«Yovvoyi suv qushlari virusning tabiiy rezervuari, ular odatda belgisiz tashuvchi.»"
+  },
+  {
+   "q": "Gripp A virusi genomi qanday tuzilgan?",
+   "c": "Sakkiz segmentli manfiy RNK",
+   "w": [
+    "Bir segmentli musbat RNK",
+    "Ikki segmentli manfiy RNK",
+    "Sakkiz segmentli musbat RNK"
+   ],
+   "x": "«Gripp A virusi Orthomyxoviridae oilasiga kiradi, sakkiz segmentli manfiy bir zanjirli RNK saqlaydi.»"
+  },
+  {
+   "q": "Virusning yuqori yoki past patogenligi gemagglyutinin qirqilish joyidagi nimaga bog'liq?",
+   "c": "Asosiy aminokislotalar soniga",
+   "w": [
+    "Yuza glikoproteinlari soniga",
+    "Neyraminidaza subtipiga",
+    "Gemagglyutinin subtipiga"
+   ],
+   "x": "«Qushlar virusi yuqori yoki past patogen bo'lishi gemagglyutinin qirqilish joyidagi asosiy aminokislotalar soniga bog'liq.»"
+  },
+  {
+   "q": "Odam uchun parranda grippiga qarshi qaysi vaksinalar zaxirada saqlanadi?",
+   "c": "Prepandemik vaksinalar",
+   "w": [
+    "Mavsumiy vaksinalar",
+    "Bakterial vaksinalar",
+    "Molekulyar vaksinalar"
+   ],
+   "x": "«Odam uchun prepandemik vaksinalar ishlab chiqilgan va zaxirada saqlanadi.»"
+  },
+  {
+   "q": "Qaysi material parranda grippida sezgirroq hisoblanadi?",
+   "c": "Pastki nafas yo'llari",
+   "w": [
+    "Burun-halqum surtmasi",
+    "Halqum surtmasi",
+    "Zardob"
+   ],
+   "x": "«Pastki nafas yo'llari materiali sezgirroq.»"
+  },
+  {
+   "q": "Antigen testida manfiy natija chiqsa, nima talab qilinadi?",
+   "c": "Molekulyar tekshirish",
+   "w": [
+    "Serologik tekshirish",
+    "Virusni ajratish",
+    "Kontaktlarni kuzatish"
+   ],
+   "x": "«Manfiy natija kasallikni inkor etmaydi, shuning uchun molekulyar usul bilan tekshirish talab qilinadi.»"
+  },
+  {
+   "q": "Parranda grippini aniqlashda eng sezgir usul qaysi?",
+   "c": "Real vaqtli teskari transkripsiya PZR",
+   "w": [
+    "Gemagglyutinatsiyani to'xtatish reaksiyasi",
+    "Mikroneytrallash reaksiyasi",
+    "MDCK hujayra kulturasida ajratish"
+   ],
+   "x": "«Real vaqtli teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir va asosiy usul.»"
+  },
+  {
+   "q": "Praymerlar avval qaysi genni aniqlaydi?",
+   "c": "Gripp A matriks genini",
+   "w": [
+    "Gemagglyutinin genini",
+    "Neyraminidaza genini",
+    "Patogenlik markerlarini"
+   ],
+   "x": "«Praymerlar avval gripp A matriks genini, so'ng gemagglyutinin va neyraminidaza genlarining subtipini aniqlaydi.»"
+  },
+  {
+   "q": "Juft zardoblarda titr kamida necha marta ko'tarilishi kerak?",
+   "c": "To'rt marta",
+   "w": [
+    "Bir marta",
+    "Sakkiz marta",
+    "Kamida bir marta"
+   ],
+   "x": "«Juft zardoblarda titrning kamida to'rt marta ko'tarilishi kerak.»"
+  },
+  {
+   "q": "Parranda grippida qaysi dori erta tayinlanadi?",
+   "c": "Oseltamivir",
+   "w": [
+    "Antibiotiklar",
+    "Prepandemik vaksina",
+    "Kislorod"
+   ],
+   "x": "«Neyraminidaza ingibitori, ya'ni oseltamivir, kasallikning boshida, imkon qadar erta tayinlanadi.»"
+  }
+ ],
+ "054": [
+  {
+   "q": "HDV virionining tashqi qobig'i nimadan iborat?",
+   "c": "Lipid va HBsAg oqsillari",
+   "w": [
+    "Lipid va HDAg oqsili",
+    "Ribonukleoprotein va HDAg",
+    "Nukleokapsid va lipid"
+   ],
+   "x": "«Tashqi qobig'i lipid va gepatit B virusining yuza oqsillari (HBsAg: kichik, o'rta, katta) dan iborat.»"
+  },
+  {
+   "q": "HDV genomi qanday tuzilgan?",
+   "c": "Halqasimon manfiy qutbli RNK",
+   "w": [
+    "Chiziqli manfiy qutbli RNK",
+    "Halqasimon ikki zanjirli DNK",
+    "Chiziqli bir zanjirli DNK"
+   ],
+   "x": "«Genom halqasimon, bir zanjirli, manfiy qutbli RNK, uzunligi taxminan 1,7 ming nukleotid, bu hayvonlar viruslari orasida eng kichigi.»"
+  },
+  {
+   "q": "Replikatsiyani faollashtiradigan delta antigen shakli qaysi?",
+   "c": "Kichik S-HDAg",
+   "w": [
+    "Katta L-HDAg",
+    "HBsAg",
+    "Ribonukleoprotein"
+   ],
+   "x": "«HDAg ikki shaklda: kichik (S-HDAg, 195 aminokislota) replikatsiyani faollashtiradi, katta (L-HDAg, 214 aminokislota) replikatsiyani to'xtatadi»"
+  },
+  {
+   "q": "Ribozim replikatsiyada nima uchun zarur?",
+   "c": "RNKni birlik uzunlikka bo'lish",
+   "w": [
+    "Virionni hujayraga kiritish",
+    "Delta antigenni kodlash",
+    "Genotipni aniqlash"
+   ],
+   "x": "«Bu replikatsiya paytida ko'p birliklik RNK ni birlik uzunlikka bo'lish uchun zarur.»"
+  },
+  {
+   "q": "HDV hujayraga kirishda qaysi retseptordan foydalanadi?",
+   "c": "NTCP retseptori",
+   "w": [
+    "HBsAg retseptori",
+    "HDAg retseptori",
+    "Hujayra retseptori"
+   ],
+   "x": "«HDV hujayraga HBsAg orqali kiradi (NTCP retseptori), RNK yadroga o'tadi.»"
+  },
+  {
+   "q": "HDV ko'payishi uchun HBV nimani ta'minlashi kerak?",
+   "c": "Faqat HBsAg",
+   "w": [
+    "HBV replikatsiyasini",
+    "Delta antigenni",
+    "HBV nukleokapsidini"
+   ],
+   "x": "«HDV ko'payishi uchun HBV genlari faqat HBsAg ni ta'minlashi kerak, HBV replikatsiyasi esa shart emas.»"
+  },
+  {
+   "q": "Qaysi genotip Janubiy Amerikada va og'ir fulminant gepatit bilan bog'liq?",
+   "c": "Genotip 3",
+   "w": [
+    "Genotip 1",
+    "Genotip 5",
+    "Genotip 8"
+   ],
+   "x": "«Genotip 1 keng tarqalgan, 3 Janubiy Amerikada va og'ir fulminant gepatit bilan bog'liq, 5–8 Afrikada.»"
+  },
+  {
+   "q": "Bulevirtid HDV ga qanday ta'sir qiladi?",
+   "c": "Virus kirishini to'xtatadi",
+   "w": [
+    "Virion yig'ilishini to'sadi",
+    "Immun javobni kuchaytiradi",
+    "Replikatsiyani faollashtiradi"
+   ],
+   "x": "«Bulevirtid HBsAg NTCP bilan bog'lanishini to'sib, virus kirishini to'xtatadi.»"
+  },
+  {
+   "q": "Lonafarnib qaysi turdagi ingibitor?",
+   "c": "Prenilatsiya ingibitori",
+   "w": [
+    "Polimeraza ingibitori",
+    "Nukleozid analogi",
+    "Peginterferon"
+   ],
+   "x": "«Lonafarnib (prenilatsiya ingibitori) L-HDAg ning HBsAg bilan bog'lanishini buzadi va virion yig'ilishini to'sadi.»"
+  },
+  {
+   "q": "Nukleozid analoglar HDV ga nima uchun ta'sir qilmaydi?",
+   "c": "HDV polimerazasi bo'lmagani",
+   "w": [
+    "Virus qobig'i chidamli",
+    "Genomi halqasimon",
+    "Ribozim faol"
+   ],
+   "x": "«Nukleozid analoglar HDV polimerazasi bo'lmagani uchun ta'sir qilmaydi.»"
+  },
+  {
+   "q": "HDV virioni qanday issiqlikda inaktivlanadi?",
+   "c": "60 °C da 30 daqiqa",
+   "w": [
+    "40 °C da 30 daqiqa",
+    "60 °C da 3 daqiqa",
+    "80 °C da 30 daqiqa"
+   ],
+   "x": "«issiqlik (60 °C da 30 daqiqa), natriy gipoxlorit va formalin bilan inaktivlanadi»"
+  }
+ ],
+ "055": [
+  {
+   "q": "Avariyada birinchi qadam nima?",
+   "c": "Xodim va boshqalar xavfsizligi",
+   "w": [
+    "Joyni dezinfeksiya qilish",
+    "Hisobot tahlil qilish",
+    "Rahbariyatga xabar berish"
+   ],
+   "x": "«Avariyada birinchi qadam xodimning o'zi va boshqalarning xavfsizligi: jabrlanuvchiga yordam, xavfli zonadan chiqish, boshqalarni ogohlantirish.»"
+  },
+  {
+   "q": "Sachragan joyda dezinfektantning ta'sir vaqti qancha?",
+   "c": "15–30 daqiqa",
+   "w": [
+    "Kamida 30 daqiqa",
+    "Taxminan 6 hafta",
+    "Ideal holda 2 soat"
+   ],
+   "x": "«tegishli ta'sir vaqti (odatda 15–30 daqiqa) kutiladi»"
+  },
+  {
+   "q": "Biomaterial teriga tegsa, joy nima bilan yuviladi?",
+   "c": "Sovun va oqar suv",
+   "w": [
+    "Fiziologik eritma",
+    "Gipoxlorit eritmasi",
+    "Spirt va antiseptik"
+   ],
+   "x": "«Biomaterial teriga tegsa, joy darhol sovun va oqar suv bilan yaxshilab yuviladi (taxminan 15 daqiqa), antiseptik qo'llanadi.»"
+  },
+  {
+   "q": "Igna jarohatida qon bilan nima qilinadi?",
+   "c": "Qon bosilmaydi va siqilmaydi",
+   "w": [
+    "Qon darhol yuviladi",
+    "Qon dezinfektantga namlanadi",
+    "Qon qisqich bilan olinadi"
+   ],
+   "x": "«jarohat joyi oqar suv va sovun bilan yuviladi, qon bosilmaydi va siqilmaydi, antiseptik qo'llanadi.»"
+  },
+  {
+   "q": "OIV postekspozitsion profilaktika eng kechi bilan qancha vaqt ichida boshlanishi kerak?",
+   "c": "72 soat ichida",
+   "w": [
+    "48 soat ichida",
+    "24 soat ichida",
+    "30 soat ichida"
+   ],
+   "x": "«OIV bo'yicha postekspozitsion profilaktika imkon qadar tezroq, ideal holda 2 soat, lekin 72 soat ichida boshlanishi kerak.»"
+  },
+  {
+   "q": "Aerozol cho'kishi uchun xona kamida qancha yopiq qoladi?",
+   "c": "30 daqiqa",
+   "w": [
+    "15 daqiqa",
+    "2 soat",
+    "48 soat"
+   ],
+   "x": "«Aerozolning cho'kishi uchun xona kamida 30 daqiqa yopiq qoladi.»"
+  },
+  {
+   "q": "Qobiqsiz viruslar uchun qaysi dezinfektant ishlatiladi?",
+   "c": "Gipoxlorit",
+   "w": [
+    "Spirt",
+    "Kvartar ammoniy",
+    "Antiseptik"
+   ],
+   "x": "«qobiqsizlar uchun gipoxlorit (0,1–0,5 foiz), perasetik kislota»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkafi ichida to'kilish bo'lsa, shkaf holati qanday bo'ladi?",
+   "c": "Ishlashda qoladi",
+   "w": [
+    "O'chiriladi",
+    "Evakuatsiya qilinadi",
+    "Avtoklavlanadi"
+   ],
+   "x": "«Shkaf ichida to'kilish bo'lsa, shkaf ishlashda qoladi (havo oqimi aerozolni ushlaydi)»"
+  },
+  {
+   "q": "Markazdan qochirma rotori sinsa, birinchi nima qilinadi?",
+   "c": "Uskuna to'xtatiladi",
+   "w": [
+    "Qopqoq ochiladi",
+    "Parchalar yig'iladi",
+    "Rotor avtoklavlanadi"
+   ],
+   "x": "«Markazdan qochirma ishlayotganda idish yoki rotor sinsa, uskuna to'xtatiladi, qopqoq yopiq saqlanadi va aerozol cho'kishi kutiladi (30 daqiqa).»"
+  },
+  {
+   "q": "O'tkir parchalar nima yordamida yig'iladi?",
+   "c": "Cho'tka va qisqich",
+   "w": [
+    "Qo'lqop va xalat",
+    "Yutuvchi qog'oz salfetka",
+    "Ko'zni yuvish vositasi"
+   ],
+   "x": "«O'tkir parchalar cho'tka va qisqich bilan yig'iladi, qo'l bilan emas.»"
+  },
+  {
+   "q": "Ta'sirga uchragan xodimdan boshlang'ich namuna qachon olinadi?",
+   "c": "Hodisa vaqtida",
+   "w": [
+    "6 hafta",
+    "3 oyda",
+    "Profilaktikadan so'ng"
+   ],
+   "x": "«Namunalar boshlang'ich (hodisa vaqtida) va keyin muntazam (masalan, 6 hafta, 3 va 6 oyda) olinadi»"
+  }
+ ]
+}

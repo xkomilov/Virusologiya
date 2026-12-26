@@ -1,0 +1,562 @@
+{
+ "136": [
+  {
+   "q": "ORF2 gepatit E virusida qaysi oqsilni kodlaydi?",
+   "c": "Kapsid oqsilini",
+   "w": [
+    "Replikatsiya oqsillarini",
+    "Qobiq oqsilini",
+    "Safro oqsilini"
+   ],
+   "x": "«ORF2 kapsid oqsilini kodlaydi, ORF1 replikatsiya oqsillarini.»"
+  },
+  {
+   "q": "Homilador ayollarda gepatit E dan o'lim darajasi qancha foizga yetadi?",
+   "c": "20–25 foizga",
+   "w": [
+    "2–10 foizga",
+    "3–6 foizga",
+    "44 foizga"
+   ],
+   "x": "«lekin homilador ayollarda o'lim darajasi 20–25 foizga yetadi, immuniteti susaygan kishilarda esa surunkali bo'lishi mumkin.»"
+  },
+  {
+   "q": "Qaysi genotiplar zoonoz yo'l bilan yuqadi?",
+   "c": "Genotip 3 va 4",
+   "w": [
+    "Genotip 1 va 2",
+    "Genotip 1 va 3",
+    "Genotip 2 va 4"
+   ],
+   "x": "«Genotip 3 va 4 zoonoz: yaxshi pishirilmagan cho'chqa go'shti, jigar, yovvoyi hayvon go'shti.»"
+  },
+  {
+   "q": "Gepatit E virusining inkubatsiya davri qancha davom etadi?",
+   "c": "2–10 hafta",
+   "w": [
+    "1–2 hafta",
+    "3–6 hafta",
+    "6 oydan ortiq"
+   ],
+   "x": "«Inkubatsiya 2–10 hafta (o'rtacha 5–6 hafta).»"
+  },
+  {
+   "q": "Anti-HEV IgM antitelolari qancha vaqt saqlanadi?",
+   "c": "3–6 oy saqlanadi",
+   "w": [
+    "1–2 hafta saqlanadi",
+    "2–10 hafta saqlanadi",
+    "Yillar davomida saqlanadi"
+   ],
+   "x": "«IgM antitelolar kasallik boshlanishidan 1–2 hafta o'tgach paydo bo'ladi va 3–6 oy saqlanadi, bu o'tkir infeksiyaning asosiy belgisi.»"
+  },
+  {
+   "q": "Surunkali gepatit E ni davolashda nima qo'llanadi?",
+   "c": "Immunosupressiyani kamaytirish va ribavirin",
+   "w": [
+    "Intensiv terapiya va transplantatsiya",
+    "Dam olish va suyuqlik",
+    "Spirtdan voz kechish va ovqatlanish"
+   ],
+   "x": "«Davolash immunosupressiyani kamaytirish va ribavirin.»"
+  },
+  {
+   "q": "Immuniteti susaygan bemorlarda qaysi tekshiruv zarur?",
+   "c": "RNK aniqlash zarur",
+   "w": [
+    "Anti-HEV IgM aniqlash",
+    "Anti-HEV IgG aniqlash",
+    "IgG titrini kuzatish"
+   ],
+   "x": "«Immuniteti susaygan bemorlarda serologiya yetarli emas, RNK zarur.»"
+  },
+  {
+   "q": "O'tkir gepatit E davosi qanday bo'ladi?",
+   "c": "Qo'llab-quvvatlovchi davo",
+   "w": [
+    "Ribavirin 3 oy",
+    "Vaksina va suyuqlik",
+    "Jigar transplantatsiyasi"
+   ],
+   "x": "«O'tkir gepatit E davosi qo'llab-quvvatlovchi: dam olish, suyuqlik, ovqatlanish, jigarga zarar qiluvchi dori va spirtdan voz kechish.»"
+  },
+  {
+   "q": "HEV RNK namunasi qanday haroratda yuboriladi?",
+   "c": "2–8 °C da yuboriladi",
+   "w": [
+    "27–34 °C da yuboriladi",
+    "10–100 °C da yuboriladi",
+    "20–25 °C da yuboriladi"
+   ],
+   "x": "«Namuna 2–8 °C da yuboriladi yoki muzlatiladi.»"
+  },
+  {
+   "q": "Gepatit E ning epidemik chiqishlari qaysi hududlarda uchraydi?",
+   "c": "Ichimlik suvi ifloslangan hududlarda",
+   "w": [
+    "Sanoati rivojlangan mamlakatlarda",
+    "Yevropa va Yaponiyada",
+    "Sanitariya yaxshi hududlarda"
+   ],
+   "x": "«Epidemik chiqishlar sanitariya yomon, ichimlik suvi ifloslangan hududlarda (Janubiy Osiyo, Afrika)»"
+  },
+  {
+   "q": "Gepatit E virusining genotiplari nechta serotipga kiradi?",
+   "c": "Bitta serotipga",
+   "w": [
+    "Hayvon serotipiga",
+    "Uchta serotipga",
+    "To'rtta serotipga"
+   ],
+   "x": "«Barcha genotiplar bitta serotipga kiradi.»"
+  }
+ ],
+ "137": [
+  {
+   "q": "64 ta kodondan nechtasi aminokislotalarni kodlaydi?",
+   "c": "61 ta kodon",
+   "w": [
+    "3 ta kodon",
+    "20 ta kodon",
+    "64 ta kodon"
+   ],
+   "x": "«64 ta kodondan 61 tasi aminokislotalarni, 3 tasi (UAA, UAG, UGA) to'xtash signalini kodlaydi.»"
+  },
+  {
+   "q": "Boshlanishda kichik ribosoma bo'lagi qaysi kodonni topadi?",
+   "c": "AUG kodonini",
+   "w": [
+    "UAA kodonini",
+    "UAG kodonini",
+    "UGA kodonini"
+   ],
+   "x": "«va AUG kodonini topadi, boshlovchi metionil-tRNK birikadi, so'ng katta bo'lak qo'shiladi.»"
+  },
+  {
+   "q": "Eukariotlarda ribosoma qanday o'lchamda bo'ladi?",
+   "c": "80S (40S va 60S)",
+   "w": [
+    "70S (30S va 50S)",
+    "70S (40S va 60S)",
+    "80S (30S va 50S)"
+   ],
+   "x": "«Prokariotlarda 70S (30S va 50S), eukariotlarda 80S (40S va 60S).»"
+  },
+  {
+   "q": "Ribosomada peptid bog'ni nima hosil qiladi?",
+   "c": "Katta bo'lak rRNK",
+   "w": [
+    "Kichik bo'lak rRNK",
+    "tRNK antikodoni",
+    "Boshlanish omillari"
+   ],
+   "x": "«Unda uch joy: A (aminoatsil), P (peptidil), E (chiqish). Peptid bog'ni katta bo'lak rRNK (ribozim) hosil qiladi.»"
+  },
+  {
+   "q": "Eukariotlarda cho'zilish tezligi soniyasiga qancha aminokislota?",
+   "c": "3–5 aminokislota",
+   "w": [
+    "15–20 aminokislota",
+    "1–2 aminokislota",
+    "30–40 aminokislota"
+   ],
+   "x": "«Tezlik prokariotlarda soniyasiga 15–20 aminokislota, eukariotlarda 3–5.»"
+  },
+  {
+   "q": "Tugash bosqichida to'xtash kodoniga yetganda nima bog'lanadi?",
+   "c": "Ozod qiluvchi omillar",
+   "w": [
+    "Boshlanish omillari",
+    "Elongatsiya omillari",
+    "Aminoatsil-tRNK"
+   ],
+   "x": "«Ribosoma to'xtash kodoniga yetganda ozod qiluvchi omillar (RF, eRF) bog'lanadi, peptidil-tRNK gidrolizlanadi»"
+  },
+  {
+   "q": "Pikornaviruslarda kep-mustaqil translyatsiyani nima boshlaydi?",
+   "c": "Ichki ribosoma kirish joyi",
+   "w": [
+    "Ramka siljishi",
+    "Subgenomik mRNK",
+    "Alternativ boshlanish"
+   ],
+   "x": "«Virus mRNK si ko'pincha o'z maxsus elementlariga ega: ichki ribosoma kirish joyi (IRES) pikornaviruslarda kep-mustaqil translyatsiya boshlaydi.»"
+  },
+  {
+   "q": "Prokariotlarda ribosomani mRNK bo'ylab nima yo'naltiradi?",
+   "c": "Shayn-Dalgarno ketma-ketligi",
+   "w": [
+    "5' kep",
+    "3' poli(A) dumi",
+    "Antikodon ketma-ketligi"
+   ],
+   "x": "«Eukariotlarda 5' kep, kodlovchi qism va 3' poli(A) dumi bor, translyatsiya boshlanishida ribosoma kepga bog'lanadi. Prokariotlarda Shayn-Dalgarno ketma-ketligi ribosomani yo'naltiradi.»"
+  },
+  {
+   "q": "Antibiotiklarning tanlab ta'sir etishiga nima imkon beradi?",
+   "c": "Ribosomalardagi farq",
+   "w": [
+    "Kodning universalligi",
+    "Kod degeneratsiyasi",
+    "Tebranish gipotezasi"
+   ],
+   "x": "«Prokariot va eukariot ribosomalari farqi antibiotiklarni tanlab ta'sir etishga imkon beradi.»"
+  },
+  {
+   "q": "Musbat qutbli RNK viruslari genomi qanday translyatsiya qilinadi?",
+   "c": "Bevosita translyatsiya qilinadi",
+   "w": [
+    "Avval mRNK sintezlaydi",
+    "Xo'jayin yadrosida mRNK oladi",
+    "Virus o'z ribosomasi orqali"
+   ],
+   "x": "«Musbat qutbli RNK viruslari genomi bevosita translyatsiya qilinadi, manfiy qutbli viruslar avval mRNK sintezlaydi.»"
+  },
+  {
+   "q": "Genetik kodning degenerativligi nimani bildiradi?",
+   "c": "Bitta aminokislotaga bir necha kodon",
+   "w": [
+    "Bitta kodonga bir necha aminokislota",
+    "Barcha organizmlarda bir xil kod",
+    "Kodonlarning bir-birini qoplashi"
+   ],
+   "x": "«Kod universal (deyarli barcha organizmlarda bir xil), degenerativ (bitta aminokislotaga bir necha kodon) va qoplanmaydi.»"
+  }
+ ],
+ "138": [
+  {
+   "q": "Spayk oqsilida furin qirqilish joyi qaysi virusda bor?",
+   "c": "SARS-CoV-2 virusida",
+   "w": [
+    "SARS-CoV virusida",
+    "Ikkala virusda mavjud",
+    "Ko'rshapalak koronavirusida"
+   ],
+   "x": "«SARS-CoV-2 da spayk oqsilida furin qirqilish joyi bor (S1/S2 chegarasida, ko'p asosli qoldiqlar), SARS-CoV da yo'q.»"
+  },
+  {
+   "q": "SARS-CoV-2 spayk oqsili ACE2 ga qancha yuqori yaqinlik bilan bog'lanadi?",
+   "c": "taxminan 10–20 barobar",
+   "w": [
+    "taxminan 2–3 barobar",
+    "taxminan 7–10 barobar",
+    "taxminan 79–80 barobar"
+   ],
+   "x": "«lekin SARS-CoV-2 spayk oqsili ACE2 ga yuqoriroq yaqinlik (taxminan 10–20 barobar) bilan bog'lanadi.»"
+  },
+  {
+   "q": "SARS-CoV bo'yicha umumiy letallik qancha edi?",
+   "c": "taxminan 10 foiz",
+   "w": [
+    "taxminan 1 foiz",
+    "taxminan 50 foiz",
+    "taxminan 8 foiz"
+   ],
+   "x": "«SARS-CoV bo'yicha umumiy letallik taxminan 10 foiz (keksalarda 50 foizdan ortiq), jami taxminan 8000 holat»"
+  },
+  {
+   "q": "SARS-CoV epidemiyasi qanday choralar bilan to'xtatildi?",
+   "c": "Izolyatsiya va kontaktlarni kuzatish",
+   "w": [
+    "Emlash, niqob va testlash",
+    "Monoklonal antitelolar qo'llash",
+    "Shamollatish va testlash"
+   ],
+   "x": "«SARS-CoV epidemiyasi bemorlarni aniqlash, izolyatsiya, kontaktlarni kuzatish va sayohat cheklovlari bilan to'xtatildi»"
+  },
+  {
+   "q": "SARS-CoV va SARS-CoV-2 genomi taxminan necha foiz o'xshash?",
+   "c": "taxminan 79–80 foiz",
+   "w": [
+    "taxminan 76 foiz",
+    "taxminan 10 foiz",
+    "taxminan 30 foiz"
+   ],
+   "x": "«Ularning genomi taxminan 79–80 foiz o'xshash.»"
+  },
+  {
+   "q": "SARS-CoV-2 ning keng tarqalishining asosiy sababi nima?",
+   "c": "Belgilarsiz davrdagi yuqumlilik",
+   "w": [
+    "Faqat avj davridagi yuqumlilik",
+    "Oraliq xo'jayin aniqligi",
+    "Yuqori letallik darajasi"
+   ],
+   "x": "«Asosiy sabab: belgilarsiz va belgilari boshlanishidan oldingi yuqumlilik.»"
+  },
+  {
+   "q": "SARS-CoV da yuqumlilik qaysi kunlarda eng yuqori edi?",
+   "c": "7–10-kun",
+   "w": [
+    "1–3-kun",
+    "5–6-kun",
+    "2–3-kun"
+   ],
+   "x": "«SARS-CoV da yuqumlilik asosan kasallik belgilari boshlangandan keyin, avj davrida (7–10-kun) edi»"
+  },
+  {
+   "q": "Koronavirus hujayraga kirishida qaysi proteazalar ishtirok etadi?",
+   "c": "TMPRSS2 yoki katepsin L",
+   "w": [
+    "ACE2 yoki furin",
+    "ORF3b yoki ORF8",
+    "Spayk yoki nukleokapsid"
+   ],
+   "x": "«Hujayraga kirish TMPRSS2 yoki katepsin L orqali amalga oshadi.»"
+  },
+  {
+   "q": "SARS-CoV-2 uchun qaysi antiviral dorilar mavjud?",
+   "c": "Nirmatrelvir, remdesivir, molnupiravir",
+   "w": [
+    "Ribavirin va interferon",
+    "Kortikosteroidlar va ribavirin",
+    "Interferon va molnupiravir"
+   ],
+   "x": "«SARS-CoV-2 uchun antiviral dorilar (nirmatrelvir, remdesivir, molnupiravir), kortikosteroidlar, monoklonal antitelolar mavjud.»"
+  },
+  {
+   "q": "SARS-CoV-2 klinik namunalari uchun qaysi xavfsizlik darajasi talab qilinadi?",
+   "c": "Ikkinchi daraja",
+   "w": [
+    "Uchinchi daraja",
+    "Xavf guruhi 3",
+    "Xavf guruhi 4"
+   ],
+   "x": "«SARS-CoV-2 ham ko'paytirish uchun uchinchi daraja, klinik namunalar uchun ikkinchi daraja.»"
+  },
+  {
+   "q": "SARS-CoV vaksinasi nima sababdan keng sinovdan o'tmagan?",
+   "c": "Epidemiya tugagani",
+   "w": [
+    "Genom o'xshashligi",
+    "Belgisiz tashuvchilar",
+    "Yuqori letallik"
+   ],
+   "x": "«SARS-CoV uchun vaksina ishlab chiqilgan, lekin epidemiya tugagani sababli keng sinovdan o'tmagan.»"
+  }
+ ],
+ "139": [
+  {
+   "q": "ELISA da rang zichligi nimaga mutanosib?",
+   "c": "Antigen miqdoriga",
+   "w": [
+    "Ferment miqdoriga",
+    "Kolloid oltin miqdoriga",
+    "Antitelo miqdoriga"
+   ],
+   "x": "«Rang zichligi antigen miqdoriga mutanosib.»"
+  },
+  {
+   "q": "Immunoxromatografik testlarda natija qancha vaqtda chiqadi?",
+   "c": "10–30 daqiqa",
+   "w": [
+    "1–2 soat",
+    "3–6 soat",
+    "7–10 daqiqa"
+   ],
+   "x": "«oddiy lateral oqim qurilmasi bo'lib, namuna membrana bo'ylab harakatlanadi, kolloid oltin bilan belgilangan antitelo antigenni topganda chiziq paydo bo'ladi. Natija 10–30 daqiqada.»"
+  },
+  {
+   "q": "Immunofluoressensiyada natija qaysi qurilmada ko'riladi?",
+   "c": "Floresent mikroskopda",
+   "w": [
+    "Oddiy mikroskopda",
+    "Elektron mikroskopda",
+    "Lateral oqim qurilmasida"
+   ],
+   "x": "«Zararlangan hujayralardagi virus antigeni floresent belgilangan antitelolar bilan bo'yaladi va floresent mikroskopda ko'riladi.»"
+  },
+  {
+   "q": "Immunogistokimyo qaysi materialda qo'llanadi?",
+   "c": "Biopsiya va autopsiya materiali",
+   "w": [
+    "Najas va zardob namunasi",
+    "Burun-halqum surtmasi",
+    "Hujayra kulturasi"
+   ],
+   "x": "«Gistologik tuzilma va antigen birga ko'rinadi. Usul biopsiya va autopsiya materialida qo'llanadi.»"
+  },
+  {
+   "q": "Immunoblotda virus oqsillari qanday ajratiladi?",
+   "c": "Elektroforez orqali",
+   "w": [
+    "Mikroskop orqali",
+    "Agglyutinatsiya orqali",
+    "Lyuminessensiya orqali"
+   ],
+   "x": "«Immunoblotda virus oqsillari elektroforez bilan ajratilib, membranaga o'tkaziladi va antitelolar bilan aniqlanadi.»"
+  },
+  {
+   "q": "Elektron mikroskopiyada namunada qancha virus kerak?",
+   "c": "10^6 zarracha/ml",
+   "w": [
+    "10^3 zarracha/ml",
+    "10^9 zarracha/ml",
+    "10^2 zarracha/ml"
+   ],
+   "x": "«oldindan virusni taxmin qilish shart emas, lekin ko'p virus kerak (10^6 zarracha/ml).»"
+  },
+  {
+   "q": "Lateks agglyutinatsiyada antigen bilan nima to'planadi?",
+   "c": "Antitelo qoplangan lateks",
+   "w": [
+    "Kolloid oltin zarrachalari",
+    "Ferment belgilangan antitelo",
+    "Eritrotsitlar va gemadsorbsiya"
+   ],
+   "x": "«Lateks agglyutinatsiya reaksiyasida antitelo bilan qoplangan lateks zarrachalari antigen bilan to'planib, ko'rinadigan agglyutinat hosil qiladi.»"
+  },
+  {
+   "q": "Gemagglyutinatsiya viruslarning qaysi xossasiga asoslanadi?",
+   "c": "Eritrotsitlarni bog'lash xossasi",
+   "w": [
+    "Hujayrani nobud qilish xossasi",
+    "Antitelo bilan bog'lanish xossasi",
+    "Floresent belgilash xossasi"
+   ],
+   "x": "«Gemagglyutinatsiya va gemadsorbsiya viruslarning eritrotsitlarni bog'lash xossasiga asoslanadi»"
+  },
+  {
+   "q": "Antigen aniqlash usullarining sezgirligi nimaga bog'liq?",
+   "c": "Virus miqdoriga",
+   "w": [
+    "Antitelo sifatiga",
+    "Namuna sifatiga",
+    "Reagent sifatiga"
+   ],
+   "x": "«Sezgirlik virus miqdoriga bog'liq. Antigen aniqlash usullari virus ko'p bo'lgan davrda, ya'ni kasallikning dastlabki kunlarida, samaraliroq.»"
+  },
+  {
+   "q": "Quturish tashxisi uchun qaysi namuna olinadi?",
+   "c": "Miya to'qimasi",
+   "w": [
+    "Najas",
+    "Zardob",
+    "Burun-halqum surtmasi"
+   ],
+   "x": "«ichak viruslari uchun najas, gepatit B uchun zardob, rotavirus uchun najas, quturish uchun miya to'qimasi.»"
+  },
+  {
+   "q": "Qaysi usulning sezgirligi ELISA dan yuqori?",
+   "c": "Immunoxemilyuminissent tahlil",
+   "w": [
+    "Immunoxromatografik test",
+    "Lateks agglyutinatsiya reaksiyasi",
+    "Immunoblot usuli"
+   ],
+   "x": "«Immunoxemilyuminissent tahlil Bu usul ferment yoki belgi lyuminessent signal chiqaradi, uni qurilma o'lchaydi. Sezgirlik ELISA dan yuqori, dinamik diapazon keng, avtomatlashtirilgan.»"
+  }
+ ],
+ "140": [
+  {
+   "q": "Rinoviruslarning nechta serotipi bor?",
+   "c": "160 dan ortiq",
+   "w": [
+    "30 dan ortiq",
+    "40 dan ortiq",
+    "7200 dan ortiq"
+   ],
+   "x": "«Qo'zg'atuvchi Picornaviridae oilasi, Enterovirus avlodiga mansub rinoviruslar, 160 dan ortiq serotipi bor.»"
+  },
+  {
+   "q": "Rinoviruslarning optimal ko'payish harorati qancha?",
+   "c": "33–35 °C harorat",
+   "w": [
+    "36–37 °C harorat",
+    "10–30 °C harorat",
+    "2–8 °C harorat"
+   ],
+   "x": "«Optimal harorat 33–35 °C, bu burun bo'shlig'i haroratiga mos.»"
+  },
+  {
+   "q": "Rinoviruslar efir va detergentga nima uchun chidamli?",
+   "c": "Qobiqsiz virus",
+   "w": [
+    "Qobiqli virus",
+    "Kislotali muhit",
+    "Burun bo'shlig'i"
+   ],
+   "x": "«Ular efir va detergentga chidamli, chunki qobiqsiz.»"
+  },
+  {
+   "q": "Rinovirus belgilari asosan nimaning ta'sirida paydo bo'ladi?",
+   "c": "Bradikinin va sitokinlar",
+   "w": [
+    "Virusning o'zidan",
+    "Hujayralar nobud bo'lishi",
+    "Interferon va immun javob"
+   ],
+   "x": "«Belgilar virusning o'zidan ko'ra, yallig'lanish vositachilari, ya'ni bradikinin va sitokinlar, ta'sirida paydo bo'ladi.»"
+  },
+  {
+   "q": "Rinovirus infeksiyasida inkubatsiya davri qancha?",
+   "c": "1–3 kun",
+   "w": [
+    "7–10 kun",
+    "3–5 kun",
+    "2 hafta"
+   ],
+   "x": "«Inkubatsiya 1–3 kun. Belgilari: burun bitishi va oqishi, aksirish, tomoq og'rig'i, yengil yo'tal, bosh og'rig'i»"
+  },
+  {
+   "q": "Rinovirus infeksiyasining asosiy tashxis usuli qaysi?",
+   "c": "RT-PZR usuli",
+   "w": [
+    "Immunofluoressensiya",
+    "Serologiya",
+    "Hujayra kulturasida ajratish"
+   ],
+   "x": "«Asosiy tashxis usuli teskari transkripsiya polimeraza zanjir reaksiyasi, ya'ni RT-PZR.»"
+  },
+  {
+   "q": "RT-PZR rinovirus RNK sini qaysi hududdan aniqlaydi?",
+   "c": "5' ntr hududidan",
+   "w": [
+    "VP1 hududidan",
+    "Kapsid hududidan",
+    "Polimeraza hududidan"
+   ],
+   "x": "«U rinovirus RNK sini 5' ntr hududidan aniqlaydi.»"
+  },
+  {
+   "q": "Rinovirus infeksiyasida antibiotiklar qaysi holatda kerak bo'ladi?",
+   "c": "Bakterial asorat",
+   "w": [
+    "Burun bitishi",
+    "Allergik rinit",
+    "Astma xuruji"
+   ],
+   "x": "«Antibiotiklar viruslarga ta'sir qilmaydi va bakterial asorat bo'lmasa kerak emas.»"
+  },
+  {
+   "q": "Rinovirusga qarshi vaksina nima uchun yo'q?",
+   "c": "Serotiplar ko'p",
+   "w": [
+    "Virus qobiqli",
+    "Inkubatsiya uzoq davom etadi",
+    "Kasallik og'ir kechadi"
+   ],
+   "x": "«Vaksina yo'q, chunki serotiplar ko'p.»"
+  },
+  {
+   "q": "Qaysi vosita rinovirusga qobiqsiz virus sifatida kamroq ta'sir qiladi?",
+   "c": "Spirtli antiseptiklar",
+   "w": [
+    "Suv va sovun",
+    "Sirtlar dezinfeksiyasi",
+    "Niqob va shamollatish"
+   ],
+   "x": "«Spirtli antiseptiklar rinovirusga qobiqsiz virus sifatida kamroq ta'sir qiladi»"
+  },
+  {
+   "q": "Rinoviruslar qaysi kasallik xurujlarining asosiy sababi?",
+   "c": "Astma xurujlarining",
+   "w": [
+    "Zotiljam xurujlarining",
+    "Sinusit xurujlarining",
+    "Bronxiolit xurujlarining"
+   ],
+   "x": "«Rinoviruslar astma xurujlarining asosiy sababi, ayniqsa bolalarda.»"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "number": 106,
+ "title": "106. Virusologiya laboratoriyasida biomaterialning harakatlanish tartibi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusologiya laboratoriyasida biomaterialning harakatlanish tartibi namunaning qabul qilinishidan natija berilishi va chiqindiga aylanishigacha bo'lgan yo'lni belgilaydi. U namunani yo'qotish, aralashtirish, ifloslanish va xavfsizlik buzilishining oldini oladi hamda natija izlanuvchanligini ta'minlaydi. Tartib yozma va barcha xodimlarga ma'lum bo'lishi kerak. [1, 2]",
+    "Ushbu mavzuda analizdan oldingi bosqich (qabul qilish, ro'yxatga olish), ichki tashish, saqlash, tayyorlash, tahlil, natija berish, arxivlash, chiqindi, zonalar va oqimlar, hujjatlar, izlanuvchanlik, sifat nazorati va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya zonalari va oqimlar",
+   "content": [
+    "Laboratoriya joylashuvi toza va ifloslangan oqimlarni ajratadi: namuna qabuli, ishlov (tayyorlash), amplifikatsiya (PZR uchun alohida), serologik tahlil, hujayra kulturasi, avtoklav va chiqindi zonalari. Harakat bir yo'nalishda: toza tomondan iflos tomonga, mahsulot (amplikon) zonalaridan qaytish yo'q. [2, 4]",
+    "Zonalar belgilangan, xodimlar va jihozlar zonalarga biriktirilgan (rang kodlari). Namuna va xodimlar harakati o'zaro kesishmasligi kerak. Bu kontaminatsiya va xavfsizlik uchun asosiy tamoyil. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Namuna qabul qilish",
+   "content": [
+    "Namuna yetkazib berilganda qabul qiluvchi xodim qadoq butunligini (sizish, shikastlanish), harorat holati, etiket va hujjat mosligini, namuna hajmi va turini tekshiradi. Qadoq biologik xavfsizlik shkafida ochiladi. Qabul qilish himoya vositalarida o'tkaziladi. [1, 2]",
+    "Nomuvofiq namunalar (sizgan, etiketsiz, yaroqsiz harorat, noto'g'ri idish) alohida ajratiladi, qabul qilish rad etiladi yoki shartli qabul qilinadi va jo'natuvchiga xabar qilinadi. Qaror hujjatlashtiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ro'yxatga olish va identifikatsiya",
+   "content": [
+    "Har bir namunaga noyob identifikatsiya raqami (shtrix-kod) beriladi va jurnalga yoki laboratoriya axborot tizimiga kiritiladi: bemor ma'lumotlari (maxfiy), namuna turi, olingan sana va vaqt, qabul qilingan vaqt, talab qilingan tahlillar, shoshilinchlik. Ikki identifikator (ism va raqam) ishlatiladi. [1, 3]",
+    "Shtrix-kod namuna aralashishini kamaytiradi. Alikvotlar (bo'laklar) asosiy raqam bilan bog'langan holda belgilanadi. Bu natijani to'g'ri bemorga bog'lash va izlanuvchanlikni ta'minlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ichki tashish",
+   "content": [
+    "Qabul qilingan namunalar laboratoriya ichida sizmaydigan ikkilamchi idishda, yopiq aravachada yoki konteynerda tashiladi. Tashish belgilangan yo'llar bo'yicha, ommaviy joylar va toza zonalar orqali emas. Tashuvchi xodim himoya vositalarini kiyadi. [2, 5]",
+    "Namunalar to'kilmasligi uchun idishlar ustun holda mustahkamlanadi. Lift yoki zinada tashishda ehtiyot bo'ladi. Tashish vaqti qisqa va harorat saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Saqlash",
+   "content": [
+    "Namunalar tahlildan oldin va keyin tegishli haroratda saqlanadi: 2–8 °C (qisqa muddat), minus 20 °C yoki minus 70 °C (uzoq muddat, ayniqsa RNK viruslari). Saqlash joylari belgilangan, qulflanadigan, harorat nazorat qilinadi (datchik, signalizatsiya). Qayta muzlatish va eritishdan saqlanadi. [1, 6]",
+    "Namunalar tartibli joylashtiriladi (raqam bo'yicha), xarita yuritiladi. Saqlash muddati belgilangan. Zaxira quvvat va muzlatgichlar ishdan chiqqanda reja bor. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namunani tayyorlash",
+   "content": [
+    "Tayyorlash: markazdan qochirish (zardob ajratish), alikvotlash, lizis, nuklein kislota ajratish, suyultirish, inaktivlash. Yuqumli material biologik xavfsizlik shkafida ishlanadi. Aerozol hosil qiluvchi ishlar germetik idish bilan. Har bosqichda namuna aniqligi tekshiriladi. [2, 6]",
+    "Inaktivatsiya (lizis bufer, qizdirish) keyingi ishlarni xavfsizlashtiradi, lekin uni samaradorligi tasdiqlangan bo'lishi kerak. Reagentlar va asboblar muddatida va toza bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tahlil bosqichi",
+   "content": [
+    "Tahlil (PZR, IFT, kultura, serologiya) tegishli zonalarda tayinlangan xodim tomonidan standart tartib bo'yicha o'tkaziladi. Har seriyada nazorat namunalari ishlatiladi. Namunalar tartibi (plastinka xaritasi) hujjatlashtiriladi, bemor namunalari va nazorat aralashmaydi. [1, 6]",
+    "Amplikon (PZR mahsuloti) tayyor namunalar zonasiga qaytarilmaydi. Kontaminatsiyaning oldini olish uchun ishlash zonalari alohida jihozlar va xalat bilan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Natija berish",
+   "content": [
+    "Natijalar tekshiriladi (nazorat, texnik tekshiruv), mutaxassis tomonidan tasdiqlanadi va belgilangan shaklda, belgilangan muddatda va maxfiy ravishda yetkaziladi. Musbat va shoshilinch natijalar darhol xabar qilinadi (shifokor, epidemiolog). Hisobot natija, usul va cheklovlarni o'z ichiga oladi. [1, 3]",
+    "Muhim holatlarda (xavfli virus, epidemik signal) tezkor xabar berish yo'li ishlaydi. Tuzatishlar hujjatlashtirilgan bo'ladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Saqlash va arxivlash",
+   "content": [
+    "Tahlildan keyin namunalar belgilangan muddatda (masalan, haftalar-oylar yoki epidemik, qayta tekshirish uchun yillar) saqlanadi, so'ng tegishli tartibda yo'q qilinadi. Arxiv namunalari xaritasi bilan qidirishga qulay. Maxsus (ilmiy) namunalar uchun rozilik talab qilinadi. [1, 3]",
+    "Yozuvlar va natijalar ham uzoq muddat saqlanadi. Maxfiylik va ma'lumotlar xavfsizligi saqlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Chiqindiga aylanish",
+   "content": [
+    "Foydalanilgan namunalar va ifloslangan materiallar xavfli chiqindi sifatida dezinfeksiya, avtoklavlash yoki yoqish bilan yo'q qilinadi. Chiqindi manbada ajratiladi, maxsus idishlarga solinadi va alohida yo'l bilan chiqariladi. Avtoklav ishlashi nazorat qilinadi. [2, 5]",
+    "Chiqindi harakati hujjatlashtiriladi. Namunadan chiqindiga qadar zanjir uzilmasligi kerak. Tashqariga chiqarish faqat inaktivatsiya tasdiqlangandan keyin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Izlanuvchanlik va hujjatlar",
+   "content": [
+    "Har bir namunaning harakati jurnal yoki axborot tizimida yoziladi: kim, qachon, nima qildi. Bu istalgan vaqtda namuna joylashuvi, holati va natijasini ko'rsatadi. Kuzatuv zanjiri (chain of custody) yuridik ahamiyatga ega (tibbiy-huquqiy, epidemik). [1, 3]",
+    "Hujjatlar o'chirilmaydi, tuzatishlar sana va imzo bilan. Elektron tizimda kirish nazorati va nusxa. Noto'g'ri yoki yo'qolgan namuna holati tahlil qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Sifat tizimi namuna harakati bosqichlarini nazorat qiladi: qabul qilish mezonlari, vaqt (qabul qilishdan natijagacha), nomuvofiqlik ko'rsatkichlari, aralashish va yo'qolish holatlari. Ichki audit tartiblarga rioyani tekshiradi. [1, 3]",
+    "Xatolar sabablari tahlil qilinadi, tuzatuvchi harakatlar belgilanadi. Xodimlar o'qitiladi. Natija vaqti ko'rsatkichi kuzatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Namunaning butun yo'li bo'ylab universal ehtiyot choralari qo'llanadi. Xodimlar himoya vositalari, qo'l gigienasi va biologik xavfsizlik shkafidan foydalanadi. Namuna sachrashi yoki to'kilishida avariya algoritmi bajariladi. [2, 4]",
+    "Xavfli viruslar uchun maxsus tartib (yuqori daraja laboratoriya, alohida kuzatuv). Xodimlar emlanadi va o'qitiladi. Yuqumli namunalar bilan ishlaydigan joylarda ovqatlanish va chekish taqiqlanadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusologiya laboratoriyasida biomaterial harakati qabul qilish, ro'yxatga olish, ichki tashish, saqlash, tayyorlash, tahlil, natija berish, arxivlash va chiqindiga aylanish bosqichlaridan iborat. Toza va ifloslangan oqimlarni ajratish, noyob identifikatsiya, izlanuvchanlik, sifat nazorati va xavfsizlik choralari namuna yaxlitligini va xodim xavfsizligini ta'minlaydi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016."
+ ]
+}

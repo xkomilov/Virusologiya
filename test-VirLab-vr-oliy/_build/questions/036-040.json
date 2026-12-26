@@ -1,0 +1,542 @@
+{
+ "036": [
+  {
+   "q": "Tug'ma immunitet qanday xususiyatga ega?",
+   "c": "xotira hosil qilmaydi",
+   "w": [
+    "antigenga xos bo'ladi",
+    "limfotsitlar orqali amalga oshadi",
+    "hayot davomida shakllanadi"
+   ],
+   "x": "«Tug'ma immunitet har doim bir xil kuch bilan ishlaydi va xotira hosil qilmaydi.»"
+  },
+  {
+   "q": "Faol immunitet odatda qancha vaqtda rivojlanadi?",
+   "c": "bir-ikki haftada",
+   "w": [
+    "darhol",
+    "bir necha hafta",
+    "bir necha oy"
+   ],
+   "x": "«U sekin, odatda bir-ikki haftada rivojlanadi, lekin uzoq, ko'p yillar yoki umrbod saqlanadi.»"
+  },
+  {
+   "q": "Passiv immunitet qancha muddat davom etadi?",
+   "c": "bir necha hafta",
+   "w": [
+    "ko'p yillar saqlanadi",
+    "umrbod saqlanadi",
+    "uzoq muddat"
+   ],
+   "x": "«U darhol ta'sir qiladi, lekin qisqa muddat, bir necha hafta davom etadi va xotira hosil qilmaydi.»"
+  },
+  {
+   "q": "Sun'iy passiv immunitet qanday yaratiladi?",
+   "c": "zardob yuborish orqali",
+   "w": [
+    "vaksina yuborish orqali",
+    "ona suti orqali",
+    "yo'ldosh orqali"
+   ],
+   "x": "«Sun'iy passiv immunitet immun zardob yoki immunoglobulin yuborish orqali yaratiladi.»"
+  },
+  {
+   "q": "Qaysi kasallikdan keyin steril immunitet shakllanadi?",
+   "c": "poliomielit",
+   "w": [
+    "gerpes",
+    "gepatit B",
+    "OIV infeksiyasi"
+   ],
+   "x": "«Steril immunitetda qo'zg'atuvchi organizmdan butunlay yo'qoladi va qayta zararlanishdan himoya saqlanadi, masalan qizamiq, suvchechak, poliomielitdan keyin.»"
+  },
+  {
+   "q": "Mahalliy immunitetda qaysi omil asosiy rol o'ynaydi?",
+   "c": "sekretor IgA",
+   "w": [
+    "umumiy IgG",
+    "komplement",
+    "interferon"
+   ],
+   "x": "«Mahalliy immunitet shilliq qavat va teri darajasida paydo bo'ladi, bunda sekretor IgA asosiy rol o'ynaydi.»"
+  },
+  {
+   "q": "Inaktivatsiyalangan inyeksion vaksinalar qanday javobni hosil qiladi?",
+   "c": "umumiy IgG javobini",
+   "w": [
+    "sekretor IgA javobini",
+    "tabiiy killer javobini",
+    "komplement javobini"
+   ],
+   "x": "«Inaktivatsiyalangan inyeksion vaksinalar umumiy IgG javobini hosil qiladi, lekin shilliq qavatda himoya kuchsiz bo'lishi mumkin.»"
+  },
+  {
+   "q": "Enteroviruslarda qaysi immunitet javobi asosiy hisoblanadi?",
+   "c": "gumoral javob",
+   "w": [
+    "hujayraviy javob",
+    "tug'ma javob",
+    "passiv javob"
+   ],
+   "x": "«Ba'zi infeksiyalarda biri ustun bo'ladi, masalan gerpesda hujayraviy, enteroviruslarda gumoral javob asosiy.»"
+  },
+  {
+   "q": "Guruh immuniteti uchun qaysi infeksiyada qamrov juda yuqori bo'lishi kerak?",
+   "c": "qizamiq",
+   "w": [
+    "gerpes",
+    "OIV",
+    "gepatit B"
+   ],
+   "x": "«Zarur qamrov infeksiyaning yuqumlilik darajasiga bog'liq: qizamiq uchun juda yuqori, boshqalar uchun pastroq.»"
+  },
+  {
+   "q": "Hujayraviy immunitetni baholashda qaysi hujayralar sanaladi?",
+   "c": "CD4 va CD8 hujayralari",
+   "w": [
+    "tabiiy killerlar va fagotsitlar",
+    "lizotsim va komplement",
+    "teri va shilliq qavat"
+   ],
+   "x": "«Hujayraviy immunitet limfotsit subpopulatsiyalari, ya'ni CD4 va CD8 hujayralarini sanash, funksional sinov va sitokinlar bilan tekshiriladi.»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Qrim-Kongo isitmasi qaysi yo'l orqali yuqadi?",
+   "c": "kana orqali",
+   "w": [
+    "chivin orqali",
+    "kemiruvchilar chiqindisi orqali",
+    "ifloslangan oziq orqali"
+   ],
+   "x": "«Qrim-Kongo isitmasi kana orqali, Rift vodiysi isitmasi chivin orqali va chorva bilan kontaktda yuqadi.»"
+  },
+  {
+   "q": "Ebola va Marburg viruslari qanday shaklga ega?",
+   "c": "ipsimon",
+   "w": [
+    "qum donalariga o'xshash",
+    "ikki segmentli",
+    "ribosomali granulali"
+   ],
+   "x": "«Ebola va Marburg viruslari ipsimon, uzunligi bir mikrometrgacha yetadigan, manfiy RNKli viruslar.»"
+  },
+  {
+   "q": "Filoviruslarning tabiiy rezervuari nima hisoblanadi?",
+   "c": "ko'rshapalaklar",
+   "w": [
+    "kemiruvchilar",
+    "kasal hayvonlar",
+    "kana chaqishi"
+   ],
+   "x": "«Tabiiy rezervuar ko'rshapalaklar deb hisoblanadi.»"
+  },
+  {
+   "q": "Lassa isitmasida erta qo'llanganda o'limni kamaytiradigan vosita qaysi?",
+   "c": "ribavirin",
+   "w": [
+    "monoklonal antitelolar",
+    "immun plazma",
+    "sariq isitma vaksinasi"
+   ],
+   "x": "«Lassa isitmasida ribavirinni erta qo'llash o'limni kamaytiradi.»"
+  },
+  {
+   "q": "Viruslar qaysi hujayralarni zararlab immun javobni susaytiradi?",
+   "c": "makrofag va dendritik hujayralar",
+   "w": [
+    "endoteliy va trombotsit hujayralari",
+    "qon ivish omillari sintezi",
+    "tomir devori hujayralari"
+   ],
+   "x": "«Gemorragik isitma viruslari makrofag va dendritik hujayralarni zararlab, immun javobni susaytiradi va kuchli sitokin shtormiga olib keladi.»"
+  },
+  {
+   "q": "Ko'pchilik gemorragik isitmalarda davolashning asosiy usuli qaysi?",
+   "c": "qo'llab-quvvatlovchi usul",
+   "w": [
+    "ribavirinni erta qo'llash",
+    "maxsus vaksina qo'llash",
+    "monoklonal antitelolar qo'llash"
+   ],
+   "x": "«Asosiy usul qo'llab-quvvatlovchi: suyuqlik va elektrolit, qon bosimini saqlash, qon ivishini tuzatish va ikkilamchi infeksiyalarni davolash.»"
+  },
+  {
+   "q": "Birinchi guruh viruslari bilan ishlaydigan laboratoriyalar qanday himoya darajasini talab qiladi?",
+   "c": "to'rtinchi darajali",
+   "w": [
+    "birinchi darajali",
+    "ikkinchi darajali",
+    "yengilroq darajali"
+   ],
+   "x": "«Birinchi guruh viruslari bilan ishlaydigan laboratoriyalar eng yuqori, to'rtinchi darajali himoyani talab qiladi»"
+  },
+  {
+   "q": "Birinchi guruh xavfli materiallari qanday qadoqda tashiladi?",
+   "c": "uch qavatli qadoqda",
+   "w": [
+    "bir qavatli qadoqda",
+    "ikki qavatli qadoqda",
+    "to'rt qavatli qadoqda"
+   ],
+   "x": "«Birinchi guruh xavfli materiallar maxsus uch qavatli qadoqda, sovuq zanjirda va xalqaro talablar asosida ixtisoslashgan markazga tashiladi.»"
+  },
+  {
+   "q": "Erta davrda qaysi laborator usul eng sezgir hisoblanadi?",
+   "c": "polimeraza zanjir reaksiyasi",
+   "w": [
+    "IgG immunoferment tahlili",
+    "virusni ajratish",
+    "antigen aniqlash"
+   ],
+   "x": "«Polimeraza zanjir reaksiyasi erta davrda eng sezgir.»"
+  },
+  {
+   "q": "Virusni ajratish va titrlash qanday laboratoriyada bajariladi?",
+   "c": "eng yuqori xavfsizlik darajasida",
+   "w": [
+    "pastroq xavfsizlik darajasida",
+    "ikkinchi guruh laboratoriyasida",
+    "tashxis laboratoriyasida"
+   ],
+   "x": "«Virusni ajratish, hujayra kulturasida ko'paytirish va titrlash faqat eng yuqori xavfsizlik darajasidagi laboratoriyada bajariladi.»"
+  }
+ ],
+ "038": [
+  {
+   "q": "Qaysi azotli asos faqat RNKda bo'ladi?",
+   "c": "uratsil",
+   "w": [
+    "timin",
+    "adenin",
+    "sitozin"
+   ],
+   "x": "«Timin faqat DNKda, uratsil faqat RNKda bo'ladi.»"
+  },
+  {
+   "q": "DNK nukleotidida qaysi qand bo'ladi?",
+   "c": "dezoksiriboza",
+   "w": [
+    "riboza",
+    "fosfat qoldig'i",
+    "azotli asos"
+   ],
+   "x": "«DNK da qand dezoksiriboza, RNK da riboza.»"
+  },
+  {
+   "q": "DNKda adenin qaysi asos bilan juft bog'lanadi?",
+   "c": "timin",
+   "w": [
+    "guanin",
+    "sitozin",
+    "uratsil"
+   ],
+   "x": "«Asoslar bir-biri bilan juft bog'lanadi: adenin timin bilan, guanin sitozin bilan.»"
+  },
+  {
+   "q": "Axborot RNKsi qanday vazifani bajaradi?",
+   "c": "genni ribosomaga olib boradi",
+   "w": [
+    "aminokislotalarni ribosomaga yetkazadi",
+    "oqsil sintezini katalizlaydi",
+    "gen ifodasini boshqaradi"
+   ],
+   "x": "«Axborot RNKsi, mRNK, genni oqsil sintezi uchun ribosomaga olib boradi.»"
+  },
+  {
+   "q": "Gripp virusida genom nechta segmentdan iborat?",
+   "c": "sakkizta",
+   "w": [
+    "o'n bir",
+    "to'rtta",
+    "bitta"
+   ],
+   "x": "«Genom bitta bo'lak yoki segmentlardan iborat bo'lishi mumkin: gripp virusida sakkizta, rotavirusda o'n bir segment.»"
+  },
+  {
+   "q": "Qaysi virus guruhi musbat qutbli RNK saqlaydi?",
+   "c": "koronaviruslar",
+   "w": [
+    "gripp viruslari",
+    "qizamiq viruslari",
+    "Ebola viruslari"
+   ],
+   "x": "«Pikorna-, flavi-, koronaviruslar shu turga kiradi.»"
+  },
+  {
+   "q": "Manfiy qutbli RNKli virion o'zi bilan nimani olib yuradi?",
+   "c": "polimeraza",
+   "w": [
+    "integraza",
+    "ribosoma",
+    "giston oqsillari"
+   ],
+   "x": "«Manfiy qutbli RNK oldin komplementar musbat zanjirga ko'chirilishi kerak, shuning uchun virion o'zi polimeraza olib yuradi.»"
+  },
+  {
+   "q": "Retroviruslar genomi hujayrada qaysi ferment yordamida DNKga aylanadi?",
+   "c": "teskari transkriptaza",
+   "w": [
+    "hujayra DNK polimerazasi",
+    "viruslar integrazasi",
+    "RNK-bog'liq polimeraza"
+   ],
+   "x": "«Retroviruslarning genomi ikki nusxa musbat bir zanjirli RNK bo'lib, hujayrada teskari transkriptaza yordamida DNKga aylanadi.»"
+  },
+  {
+   "q": "DNK replikatsiyasida yangi zanjir qaysi yo'nalishda o'sadi?",
+   "c": "5' dan 3' ga qarab",
+   "w": [
+    "3' dan 5' ga qarab",
+    "5' dan 5' ga qarab",
+    "3' dan 3' ga qarab"
+   ],
+   "x": "«DNK polimeraza ishtirokida yangi zanjir 5' dan 3' ga qarab o'sadi.»"
+  },
+  {
+   "q": "RNK DNK ga nisbatan beqaror bo'lishiga qaysi tuzilma sabab bo'ladi?",
+   "c": "riboza gidroksil guruhi",
+   "w": [
+    "dezoksiriboza gidroksil guruhi",
+    "fosfat qoldig'i",
+    "azotli asos"
+   ],
+   "x": "«Riboza gidroksil guruhi RNK ni DNK ga nisbatan kimyoviy beqaror qiladi, shuning uchun RNK ko'proq parchalanadi.»"
+  },
+  {
+   "q": "Fermentativ faollikka ega RNK molekulalari nima deb ataladi?",
+   "c": "ribozimlar",
+   "w": [
+    "nukleoproteinlar",
+    "shpilkalar",
+    "provirus"
+   ],
+   "x": "«Ayrim RNK molekulalari fermentativ faollikka ega, ribozimlar deb ataladi.»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Gripp A virusi qanday genom saqlaydi?",
+   "c": "sakkiz segmentli manfiy bir zanjirli RNK",
+   "w": [
+    "sakkiz segmentli ikki zanjirli RNK",
+    "sakkiz segmentli bir zanjirli DNK",
+    "bir segmentli manfiy bir zanjirli RNK"
+   ],
+   "x": "«Gripp A virusi Orthomyxoviridae oilasiga kiradi, sakkiz segmentli manfiy bir zanjirli RNK saqlaydi.»"
+  },
+  {
+   "q": "Gripp A virusining tabiiy rezervuari kim hisoblanadi?",
+   "c": "yovvoyi suv qushlari",
+   "w": [
+    "tovuq va kurka qushlari",
+    "ko'rshapalaklar",
+    "uy qushlari"
+   ],
+   "x": "«Yovvoyi suv qushlari virusning tabiiy rezervuari, ular odatda belgisiz tashuvchi.»"
+  },
+  {
+   "q": "Qushlar virusining yuqori yoki past patogenligi nimaga bog'liq?",
+   "c": "asosiy aminokislotalar soniga",
+   "w": [
+    "genom segmentlari soniga",
+    "neyraminidaza subtipiga",
+    "retseptorlar soniga"
+   ],
+   "x": "«Qushlar virusi yuqori yoki past patogen bo'lishi gemagglyutinin qirqilish joyidagi asosiy aminokislotalar soniga bog'liq.»"
+  },
+  {
+   "q": "Qush virusining odamga o'tish xavfini nima oshiradi?",
+   "c": "gemagglyutinindagi mutatsiyalar",
+   "w": [
+    "neyraminidaza ingibitori",
+    "pishirilgan go'sht",
+    "qo'l gigiyenasi"
+   ],
+   "x": "«Gemagglyutinindagi mutatsiyalar odam retseptoriga bog'lanishni yaxshilaydi va bu o'tish xavfini oshiradi.»"
+  },
+  {
+   "q": "Parranda grippining yashirin davri qancha davom etadi?",
+   "c": "bir-besh kun",
+   "w": [
+    "bir kun ichida",
+    "besh kun",
+    "bir necha kun"
+   ],
+   "x": "«Yashirin davr bir-besh kun.»"
+  },
+  {
+   "q": "Qaysi namuna parranda grippida sezgirroq hisoblanadi?",
+   "c": "pastki nafas yo'llari materiali",
+   "w": [
+    "bronxoalveolyar yuvindi materiali",
+    "burun-halqum surtmasi",
+    "halqum surtmasi"
+   ],
+   "x": "«Pastki nafas yo'llari materiali sezgirroq.»"
+  },
+  {
+   "q": "Antigen tezkor testlarining asosiy kamchiligi nima?",
+   "c": "sezgirligi past",
+   "w": [
+    "o'ziga xosligi past",
+    "xavfsizlik darajasi yuqori",
+    "virus antigenini ko'rsatmaydi"
+   ],
+   "x": "«Antigen tezkor testlari sodda va arzon, lekin sezgirligi past.»"
+  },
+  {
+   "q": "Parranda grippini aniqlashda eng sezgir asosiy usul qaysi?",
+   "c": "real vaqtli polimeraza zanjir reaksiyasi",
+   "w": [
+    "gemagglyutinatsiyani to'xtatish reaksiyasi",
+    "mikroneytrallash reaksiyasi",
+    "immunofluoressensiya"
+   ],
+   "x": "«Real vaqtli teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir va asosiy usul.»"
+  },
+  {
+   "q": "Virusni qayerda o'stirish mumkin?",
+   "c": "allantois bo'shlig'ida",
+   "w": [
+    "traxeya aspiratida",
+    "bronxoalveolyar yuvindida",
+    "tashuvchi muhitda"
+   ],
+   "x": "«Virusni tovuq embrioni allantois bo'shlig'ida yoki MDCK hujayra kulturasida o'stirish mumkin.»"
+  },
+  {
+   "q": "Juft zardoblarda titr necha marta ko'tarilishi kerak?",
+   "c": "kamida to'rt marta",
+   "w": [
+    "kamida bir marta",
+    "kamida besh marta",
+    "kamida sakkiz marta"
+   ],
+   "x": "«Juft zardoblarda titrning kamida to'rt marta ko'tarilishi kerak.»"
+  },
+  {
+   "q": "Kasallikning boshida erta tayinlanadigan neyraminidaza ingibitori qaysi?",
+   "c": "oseltamivir",
+   "w": [
+    "antibiotiklar",
+    "kislorod",
+    "prepandemik vaksina"
+   ],
+   "x": "«Neyraminidaza ingibitori, ya'ni oseltamivir, kasallikning boshida, imkon qadar erta tayinlanadi.»"
+  }
+ ],
+ "040": [
+  {
+   "q": "Immunoblotda oqsillar elektr maydonida qayerda ajratiladi?",
+   "c": "poliakrilamid gelda",
+   "w": [
+    "nitrotsellyuloza membranada",
+    "blokatsiyalovchi eritmada",
+    "namuna buferida"
+   ],
+   "x": "«Virus oqsillari natriy dodetsilsulfat bilan ishlanib denaturatsiyalanadi va poliakrilamid gelda elektr maydonida ajratiladi.»"
+  },
+  {
+   "q": "Blokatsiyalovchi eritma qanday vazifani bajaradi?",
+   "c": "nospetsifik yopishishni kamaytiradi",
+   "w": [
+    "oqsillarni denaturatsiyalaydi",
+    "molekulyar massani aniqlaydi",
+    "fonni oshiradi"
+   ],
+   "x": "«Bu antitelolarning membranaga nospetsifik yopishishini kamaytiradi.»"
+  },
+  {
+   "q": "OIV immunoblotida gag oqsillariga qaysi bantlar kiradi?",
+   "c": "p55, p24, p17",
+   "w": [
+    "gp160, gp120, gp41",
+    "p66, p51, p31",
+    "gp120, p51, p17"
+   ],
+   "x": "«OIV immunoblotida virus lizati gelda ajratilib, oqsil bantlari paydo bo'ladi: gp160, gp120, gp41 (qobiq), p66, p51, p31 (polimeraza), p55, p24, p17 (gag).»"
+  },
+  {
+   "q": "Noaniq natija odatda qanday bantlar bilan kuzatiladi?",
+   "c": "faqat p24 yoki faqat gp41",
+   "w": [
+    "ma'lum bantlar kombinatsiyasi",
+    "bantlar yo'q",
+    "nazorat bantlari yo'q"
+   ],
+   "x": "«Noaniq natija qisman bantlar bilan, masalan faqat p24 yoki faqat gp41 bilan kuzatiladi.»"
+  },
+  {
+   "q": "Noaniq natijada tekshiruv qancha vaqtdan keyin takrorlanadi?",
+   "c": "ikki-to'rt haftadan keyin",
+   "w": [
+    "ikki haftadan keyin",
+    "to'rt haftadan keyin",
+    "bir seriyadan keyin"
+   ],
+   "x": "«Bunday holda tekshiruv ikki-to'rt haftadan keyin takrorlanadi, molekulyar usul bilan virus RNKsi aniqlanadi.»"
+  },
+  {
+   "q": "Zamonaviy OIV tashxis algoritmlarida immunoblot o'rniga nima qo'llanadi?",
+   "c": "kombinatsiyalangan testlar",
+   "w": [
+    "membranada elektroforez",
+    "qaytma immunoblot",
+    "chiziqli immunoblot"
+   ],
+   "x": "«Ko'p mamlakatlarda u ikkita yoki uchta turdagi immunoferment tahlili, antigen-antitelo kombinatsiyalangan testlar va nuklein kislotani aniqlash bilan almashtirilgan.»"
+  },
+  {
+   "q": "Immunoblotning asosiy afzalligi nima?",
+   "c": "yuqori o'ziga xoslik",
+   "w": [
+    "yuqori sezgirlik",
+    "erta infeksiyani aniqlash",
+    "soxta musbat signal"
+   ],
+   "x": "«Afzalligi yuqori o'ziga xoslik va antigen darajasida natija berishidir.»"
+  },
+  {
+   "q": "Har bir seriyada qanday nazorat namunalari ishlatiladi?",
+   "c": "musbat, kuchsiz musbat va manfiy",
+   "w": [
+    "faqat manfiy va noaniq",
+    "musbat, manfiy va noaniq",
+    "musbat, kuchsiz manfiy va noaniq"
+   ],
+   "x": "«Har bir seriyada musbat, kuchsiz musbat va manfiy nazorat namunalari ishlatiladi.»"
+  },
+  {
+   "q": "Qaytma immunoblotda tekshiriladigan oqsil nima yordamida ko'rsatiladi?",
+   "c": "antitelo yordamida",
+   "w": [
+    "zardob yordamida",
+    "peroksidaza yordamida",
+    "membrana yordamida"
+   ],
+   "x": "«Qaytma immunoblot, ya'ni antigenni aniqlash uchun, tekshiriladigan oqsil zardob bilan emas, balki antitelo bilan ko'rsatiladi.»"
+  },
+  {
+   "q": "Chiziqli immunoblot qanday antigenlar bilan ishlaydi?",
+   "c": "oldindan joylashtirilgan antigenlar",
+   "w": [
+    "virus lizatidagi antigenlar",
+    "gelda ajratilgan antigenlar",
+    "hujayra lizatidagi oqsillar"
+   ],
+   "x": "«chiziqli immunoblot, ya'ni line-blot, membranaga oldindan chiziq ko'rinishida joylashtirilgan antigenlar bilan ishlaydi.»"
+  },
+  {
+   "q": "Namuna buferi oqsillarni qanday holatga keltiradi?",
+   "c": "bir xil zaryadga",
+   "w": [
+    "bir xil massaga",
+    "bir xil kuchlanishga",
+    "bir xil membranaga"
+   ],
+   "x": "«Namuna buferi oqsillarni bir xil zaryadga keltiradi.»"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+  "146": [
+    {
+      "q": "Botulotoksinning yengil zanjiri qaysi oqsillarni parchalaydi?",
+      "c": "SNARE oqsillarini",
+      "w": [
+        "Kapsula oqsillarini",
+        "Spora oqsillarini",
+        "Jelatin oqsillarini"
+      ],
+      "x": "«Yengil zanjir SNARE oqsillarini (SNAP-25, sinaptobrevin, sintaksin) parchalab, asetilxolin ajralishini to'sadi»"
+    },
+    {
+      "q": "Botulotoksin asetilxolin ajralishini to'sganda qanday falaj paydo bo'ladi?",
+      "c": "Yumshoq falaj",
+      "w": [
+        "Mushak spazmi",
+        "Nafas mushaklari spazmi",
+        "Yara mushaklari spazmi"
+      ],
+      "x": "«asetilxolin ajralishini to'sadi, natijada yumshoq (so'lak) falaj paydo bo'ladi»"
+    },
+    {
+      "q": "A va B tipli spora 100 °C da qancha vaqt chidaydi?",
+      "c": "3-5 soat",
+      "w": [
+        "10-20 daqiqa",
+        "15 daqiqa",
+        "1-3 soat"
+      ],
+      "x": "«A va B tiplari spora 100 °C da 3-5 soat, 120 °C da 10-20 daqiqa»"
+    },
+    {
+      "q": "Botulotoksin qaysi haroratda 10 daqiqada yo'qoladi?",
+      "c": "80 °C, 10 daqiqa",
+      "w": [
+        "100 °C, 10 daqiqa",
+        "120 °C, 10 daqiqa",
+        "37 °C, 10 daqiqa"
+      ],
+      "x": "«Toksin issiqlikka sezgir (80 °C, 10 daqiqa)»"
+    },
+    {
+      "q": "1 yoshgacha bolalarga qaysi mahsulot berilmaydi?",
+      "c": "Asal",
+      "w": [
+        "Baliq",
+        "Kolbasa",
+        "Qo'ziqorin"
+      ],
+      "x": "«1 yoshgacha asal berilmaydi»"
+    },
+    {
+      "q": "Ovqat botulizmida inkubatsiya davri qancha davom etadi?",
+      "c": "12-36 soat",
+      "w": [
+        "4-14 kun",
+        "1-4 kun",
+        "10-20 daqiqa"
+      ],
+      "x": "«Inkubatsiya 12-36 soat (2 soatdan 8 kungacha)»"
+    },
+    {
+      "q": "Botulotoksinni aniqlashning standart usuli qaysi?",
+      "c": "Sichqonda bioanaliz",
+      "w": [
+        "Qonli agarda ekish",
+        "Kitt-Tarozzi muhitiga ekish",
+        "Yolg'li agarda ekish"
+      ],
+      "x": "«Toksinni aniqlash standart usuli - sichqonda bioanaliz (neytrallanish reaksiyasi)»"
+    },
+    {
+      "q": "Chaqaloqlar botulizmida qaysi preparat qo'llanadi?",
+      "c": "BabyBIG",
+      "w": [
+        "Ot zardobi",
+        "Penitsillin",
+        "Atropin"
+      ],
+      "x": "«Chaqaloqlarda BabyBIG (odam immunoglobulini)»"
+    },
+    {
+      "q": "Zamonaviy davo bilan botulizmda o'lim necha foizni tashkil etadi?",
+      "c": "5-10 foiz",
+      "w": [
+        "60-70 foiz",
+        "10-20 foiz",
+        "2-8 foiz"
+      ],
+      "x": "«Zamonaviy davo bilan o'lim 5-10 foiz (ilgari 60-70)»"
+    },
+    {
+      "q": "Uy konservalarini qancha qaynatish toksinni yo'qotadi?",
+      "c": "10 daqiqa",
+      "w": [
+        "5-7 kun",
+        "15 daqiqa",
+        "30 daqiqa"
+      ],
+      "x": "«uy konservalarini qaynatish (10 daqiqa, toksinni yo'qotadi)»"
+    },
+    {
+      "q": "Yara botulizmida inkubatsiya davri qancha?",
+      "c": "4-14 kun",
+      "w": [
+        "12-36 soat",
+        "2-8 kun",
+        "5-7 kun"
+      ],
+      "x": "«Ovqat botulizmidan farqi - qorin simptomlarining yo'qligi, inkubatsiya 4-14 kun»"
+    }
+  ],
+  "147": [
+    {
+      "q": "Tetanospazmin qaysi moddalar ajralishini to'sadi?",
+      "c": "GABA va glitsin",
+      "w": [
+        "Tetanolizin va kolesterol",
+        "Sinaptobrevin va GABA",
+        "Glitsin va sinaptobrevin"
+      ],
+      "x": "«GABA va glitsin ajralishini to'sadi - mushak spazmi»"
+    },
+    {
+      "q": "Qoqshol tayoqchasida spora qayerda joylashadi?",
+      "c": "Tayoqcha uchida",
+      "w": [
+        "Hujayra kapsulasida",
+        "Peritrix xivchinlarda",
+        "Eski kulturada"
+      ],
+      "x": "«Spora yumaloq, terminal (tayoqcha uchida), hujayradan katta»"
+    },
+    {
+      "q": "Tetanospazmin orqa miyaga qanday yetib boradi?",
+      "c": "Retrograd aksonal transport",
+      "w": [
+        "Yara joyidan qon orqali",
+        "Ichak va qovuq orqali",
+        "Nerv uchlari qon orqali"
+      ],
+      "x": "«retrograd aksonal transport bilan orqa miyaga yetib»"
+    },
+    {
+      "q": "Qoqsholda inkubatsiya davri qancha davom etadi?",
+      "c": "3-21 kun",
+      "w": [
+        "3-14 kun",
+        "10-25 kun",
+        "7-10 soat"
+      ],
+      "x": "«Inkubatsiya 3-21 kun (odatda 7-10)»"
+    },
+    {
+      "q": "Davolanmagan qoqsholda o'lim necha foizni tashkil etadi?",
+      "c": "50-90 foiz",
+      "w": [
+        "10-20 foiz",
+        "10-25 foiz",
+        "5-10 foiz"
+      ],
+      "x": "«Davolanmasa o'lim 50-90 foiz, davo bilan 10-20 foiz»"
+    },
+    {
+      "q": "Odam qoqshol immunoglobulini (HTIG) qonda nimani neytrallaydi?",
+      "c": "Toksinni",
+      "w": [
+        "Sporalarni",
+        "Vegetativ hujayralarni",
+        "Kapsulani"
+      ],
+      "x": "«Odam qoqshol immunoglobulini (HTIG) qonda toksinni neytrallaydi»"
+    },
+    {
+      "q": "Kattalarda qoqshol toksoidi bilan ustama emlash qanchalik takrorlanadi?",
+      "c": "Har 10 yilda",
+      "w": [
+        "Har 5 yilda",
+        "Har 3 yilda",
+        "Har 20 yilda"
+      ],
+      "x": "«kattalarda har 10 yilda ustama (revaksinatsiya)»"
+    },
+    {
+      "q": "Qoqshol sporasi avtoklavda 120 °C da qancha vaqt chidaydi?",
+      "c": "15-20 daqiqa",
+      "w": [
+        "10-20 daqiqa",
+        "30-40 daqiqa",
+        "1-3 soat"
+      ],
+      "x": "«120 °C da (avtoklav) 15-20 daqiqa»"
+    },
+    {
+      "q": "Chaqaloq qoqsholining oldini olish uchun kimlar emlanadi?",
+      "c": "Xomilador ayollar",
+      "w": [
+        "Qishloq xo'jaligi ishchilari",
+        "Yosh bolalar",
+        "Giyohvandlar"
+      ],
+      "x": "«Xomilador ayollar emlanadi (chaqaloq qoqsholi oldini olish)»"
+    },
+    {
+      "q": "Qoqsholda trizm deb nimaga aytiladi?",
+      "c": "Jag mushaklarining qisqarishi",
+      "w": [
+        "Bo'yin va orqa mushaklari qotishi",
+        "Yuz mushaklari spazmi",
+        "Nafas mushaklari spazmi"
+      ],
+      "x": "«jag mushaklarining qisqarishi (trizm, tishlar yopilishi)»"
+    },
+    {
+      "q": "Qoqshol toksini geni qayerda joylashgan?",
+      "c": "Plazmidada",
+      "w": [
+        "Kapsulada",
+        "Tetanolizinda",
+        "Sporada"
+      ],
+      "x": "«Toksin gen (tetX) plazmidada joylashgan»"
+    }
+  ],
+  "148": [
+    {
+      "q": "T. pallidumning qaysi kenja turi frambeziya chaqiradi?",
+      "c": "Pertenue",
+      "w": [
+        "Endemicum",
+        "Pallidum",
+        "Leptospira"
+      ],
+      "x": "«pallidum (zaxm), pertenue (frambeziya), endemicum (bejel)»"
+    },
+    {
+      "q": "Tirik harakatchan treponema qaysi usulda ko'riladi?",
+      "c": "Qorong'i maydon mikroskopiyasi",
+      "w": [
+        "Oddiy mikroskopiya",
+        "Gram bo'yash",
+        "Romanovskiy-Gimza bo'yash"
+      ],
+      "x": "«Treponema qorong'i maydon mikroskopiyasida (tirik, harakatchan)»"
+    },
+    {
+      "q": "Treponema qaysi sharoitda kunlab saqlanadi?",
+      "c": "0-4 °C past haroratda",
+      "w": [
+        "41-42 °C haroratda",
+        "Quritilgan muhitda",
+        "Nam muhitda soatlab"
+      ],
+      "x": "«Past haroratda (0-4 °C) kunlab saqlanadi»"
+    },
+    {
+      "q": "Birlamchi zaxmdagi shankr qanday yara?",
+      "c": "Yagona, og'riqsiz yara",
+      "w": [
+        "Yumshoq asosli yara",
+        "Tarqoq, qaytalanuvchi yara",
+        "Og'riqli tarqoq yara"
+      ],
+      "x": "«yagona, og'riqsiz, qattiq asosli, yumaloq, tiniq chegarali yara kirish joyida»"
+    },
+    {
+      "q": "Ikkilamchi zaxm shankrdan qancha vaqt o'tgach boshlanadi?",
+      "c": "6-12 hafta",
+      "w": [
+        "3-6 hafta",
+        "10-90 kun",
+        "3-15 yildan keyin"
+      ],
+      "x": "«Shankrdan 6-12 hafta o'tgach: tarqoq toshma»"
+    },
+    {
+      "q": "Uchlamchi zaxmda teri, suyak va jigarda nima paydo bo'ladi?",
+      "c": "Gummalar",
+      "w": [
+        "Kondilomalar",
+        "Roseola",
+        "Papulalar"
+      ],
+      "x": "«gummalar (teri, suyak, jigar - yumshoq, yallig'langan tugunlar)»"
+    },
+    {
+      "q": "Yarisch-Gerksgeymer reaksiyasi davo boshlanganidan qancha vaqt o'tgach rivojlanadi?",
+      "c": "2-24 soatdan keyin",
+      "w": [
+        "10-14 kun o'tgach",
+        "4-5 oy o'tgach",
+        "1 yildan keyin"
+      ],
+      "x": "«Davo boshlanganidan 2-24 soatdan keyin: isitma, titroq, bosh og'rig'i»"
+    },
+    {
+      "q": "Erta zaxmda benzatin benzilpenitsillin necha doza yuboriladi?",
+      "c": "Bitta doza",
+      "w": [
+        "Haftasiga 3 doza",
+        "Vena ichiga 10-14 kun",
+        "Ikki doza"
+      ],
+      "x": "«erta zaxmda bitta doza (2,4 mln birlik)»"
+    },
+    {
+      "q": "Zaxm OIV yuqish xavfini necha barobar oshiradi?",
+      "c": "2-5 barobar",
+      "w": [
+        "4 barobar",
+        "10-30 barobar",
+        "3-15 barobar"
+      ],
+      "x": "«Zaxm OIV yuqish xavfini 2-5 barobar oshiradi»"
+    },
+    {
+      "q": "Zaxmning yuqish xavfi bitta kontaktda necha foiz?",
+      "c": "10-30 foiz",
+      "w": [
+        "15-40 foiz",
+        "3-6 foiz",
+        "2-5 foiz"
+      ],
+      "x": "«Yuqish xavfi bitta kontaktda 10-30 foiz»"
+    },
+    {
+      "q": "Treponema platsenta orqali homilaga qaysi oydan o'tadi?",
+      "c": "4-5 oydan",
+      "w": [
+        "3-6 haftadan",
+        "1 yoshgacha",
+        "2 yoshgacha"
+      ],
+      "x": "«Treponema platsenta orqali homilaga (4-5 oydan)»"
+    }
+  ]
+}

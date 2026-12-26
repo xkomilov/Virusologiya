@@ -1,0 +1,140 @@
+{
+ "number": 102,
+ "title": "102. Bakterisid chiroqqa ishlov berish (obrabotka) davriyligi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Bakterisid (ultrabinafsha, UV-C) chiroqlar havo va ochiq yuzalarni dezinfeksiya qilish uchun laboratoriya, biologik xavfsizlik shkafi va operatsiya xonalarida ishlatiladi. Ularning samaradorligi chiroq holati, tozaligi, ishlash vaqti va davriy xizmatga bog'liq. Chiroqqa ishlov berish va uni almashtirish davriyligi xavfsizlik va samaradorlik uchun muhim. [1, 2]",
+    "Ushbu mavzuda UV-C tamoyili, chiroq turlari, ishlatish rejimi, tozalash davriyligi, ishlash soatini hisoblash, almashtirish, nazorat (radiometr), xavfsizlik, cheklovlar va hujjatlashtirish ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "UV-C tamoyili",
+   "content": [
+    "Ultrabinafsha nur (253,7 nm to'lqin uzunligida) mikroorganizmlarning DNK va RNK sida timin dimerlarini hosil qilib, ularning ko'payishini to'xtatadi. Viruslar, bakteriyalar va sporalar nurga sezgirligi turlicha. Samaradorlik doza (intensivlik × vaqt) bilan belgilanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Chiroq turlari",
+   "content": [
+    "Devorga o'rnatiladigan, shiftga o'rnatiladigan, ko'chma va shkaf ichiga o'rnatilgan chiroqlar. Ozon hosil qiladigan va ozonsiz turlari bor. Yopiq turdagi retsirkulyatorlar odamlar bor bo'lganda ham ishlaydi. Turi xona hajmi va maqsadga mos tanlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ishlash rejimi",
+   "content": [
+    "Bakterisid chiroq odatda ish boshlanishidan oldin va ish tugagach, xonada odam bo'lmaganda yoqiladi: 30–60 daqiqa (xona hajmi va chiroq quvvatiga qarab). Ish vaqtida odam bor xonada ochiq chiroq yoqilmaydi. Yoqish va o'chirish jurnalga yoziladi, taymer ishlatiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ishlov berish (tozalash) davriyligi",
+   "content": [
+    "Chiroq yuzasi changlanishi samarani pasaytiradi, shu sababli chiroq lampasi (qobig'i) muntazam, odatda haftada bir marta yoki oyiga kamida bir marta, o'chirilgan va sovigan holda spirt bilan namlangan yumshoq mato bilan artiladi. Chiroq tozalash davriyligi ishlab chiqaruvchi yo'riqnomasi va xona changlanishiga qarab belgilanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ishlash soatini hisoblash",
+   "content": [
+    "UV-C lampalar vaqt o'tishi bilan nur chiqarishini kamaytiradi: odatda 8000–9000 soatdan keyin quvvati 70–80 foizga tushadi. Shu sababli chiroq ishlash soati (taymer yoki jurnal) hisoblanadi va resurs tugaganda lampa almashtiriladi. Ko'p ishlab chiqaruvchilar uchun resurs 6000–9000 soat. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Almashtirish",
+   "content": [
+    "Lampa ishlash soati resursidan oshganda, yoki radiometr ko'rsatkichi pasayganda, yoki shikastlanganda almashtiriladi. Almashtirish chiroq o'chirilgan holda, qo'lqopda (lampa yuzasiga barmoq izi tushmasligi uchun) bajariladi. Eski lampa simob saqlagani uchun maxsus chiqindi sifatida utilizatsiya qilinadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Radiometr bilan nazorat",
+   "content": [
+    "Chiroq intensivligini UV radiometr bilan o'lchash (mkVt/sm²) uning samarasini ko'rsatadi, ishlab chiqaruvchi minimal ko'rsatkichdan past bo'lsa, almashtiriladi. O'lchov davriy (har 6 oyda yoki yilda) va yangi o'rnatilganda o'tkaziladi. Natijalar yozib qo'yiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Mikrobiologik nazorat",
+   "content": [
+    "Bakterisid ishlov samarasi yuza yoki havo namunalarini (Petri likopchalari, surtmalar) ekish bilan baholanadi: ishlovdan oldin va keyin mikroblar soni solishtiriladi. Natija chiroq va ish rejimining yetarliligini ko'rsatadi. Davriy nazorat (oyiga yoki choragiga bir marta). [2, 5]"
+   ]
+  },
+  {
+   "heading": "Doza va masofa",
+   "content": [
+    "UV-C intensivligi masofa kvadratiga teskari proporsional: yuzadan uzoqroq joylashgan chiroq kamroq samara beradi. Soya joylar (shkaf ostida, buyumlar orqasida) ishlanmaydi. Shu sababli chiroq to'g'ri joylashtiriladi va ish yuzalari ochiq bo'ladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "UV-C faqat ochiq, nur tushadigan yuzalarni va havoni dezinfeksiya qiladi, organik ifloslik (qon, chang) ostida ishlamaydi, materiallarni (plastik, rezina) eskiradi. Biologik xavfsizlik shkafida UV lampa HEPA filtr va dezinfektantning o'rnini bosmaydi. Shu sababli kimyoviy dezinfeksiya bilan birga ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xavfsizlik: odam uchun xavf",
+   "content": [
+    "UV-C ko'z (fotokeratit) va teriga (kuyish) zarar yetkazadi. Ish vaqtida chiroq yoqilmaydi, ochiq chiroq yoqilganda xonaga kirish taqiqlanadi, ogohlantirish belgisi osiladi, eshikka blokirovka yoki taymer o'rnatiladi. Xodim bilmasdan kirishining oldi olinadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Ozon va simob",
+   "content": [
+    "Ayrim chiroqlar ozon chiqaradi, u nafas yo'llarini bezovta qiladi, shu sababli xona shamollatiladi. Lampalar simob saqlaydi: sinsa, ehtiyotkorlik bilan yig'ib olinadi, shamollatiladi, maxsus utilizatsiya qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Jurnal va hujjatlar",
+   "content": [
+    "Har chiroq uchun pasport va jurnal yuritiladi: o'rnatilgan sana, yoqilish va o'chirilish vaqti, ishlash soati, tozalash, o'lchov natijalari, almashtirish. Jurnal ichki audit va akkreditatsiyada tekshiriladi. Mas'ul xodim belgilanadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Xodimlarni o'qitish",
+   "content": [
+    "Xodimlar UV chiroqning vazifasi, xavfi, ishlatish va tozalash qoidalarini biladi. Ularga chiroq yoqilganda xonaga kirmaslik tushuntiriladi. Yangi xodim o'qitiladi, imzo qo'yadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Chiroq joylashuvi va xona hajmi",
+   "content": [
+    "Chiroq quvvati xona hajmiga mos tanlanadi: odatda har 1 m³ hajmga 1–2 Vt quvvat yoki ishlab chiqaruvchi hisobi bo'yicha. Chiroq shiftda yoki devorda, ish yuzalaridan 2 m balandlikda, to'siqsiz o'rnatiladi. Katta xonada bir nechta chiroq kerak. Noto'g'ri joylashuv soya zonalarini yaratadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ishlash vaqtini nazorat qilish",
+   "content": [
+    "Chiroqni yoqishda taymer ishlatish, vaqtni qo'lda belgilashdan xavfsizroq: taymer chiroqni o'z vaqtida o'chiradi. Har yoqilish va o'chirishda vaqt, javobgar va xona jurnalga yoziladi. Jurnaldagi umumiy soat chiroq resursini hisoblash va almashtirishni rejalashtirishga asos. [1, 5]"
+   ]
+  },
+  {
+   "heading": "UV chiroq va havo oqimi",
+   "content": [
+    "Bakterisid chiroq bevosita nur tushgan havo va yuzani dezinfeksiya qiladi, lekin xonadagi havo aralashmasa, yuqori qatlamdan nur uzoq yuzaga yetmaydi. Shu sababli ba'zan ventilyator yoki retsirkulyator qo'llanadi. Havo harakati uzoq masofada samarani oshiradi, lekin nur tushmaydigan joyni yopmaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Radiometr va chiroq sertifikati",
+   "content": [
+    "Yangi chiroq sertifikati (passport) ishlab chiqaruvchi quvvati va resurs soatini ko'rsatadi. Radiometr yordamida o'rnatishda boshlang'ich intensivlik o'lchanadi, so'ng davriy takrorlanadi. O'lchov natijasi chiroq to'g'ri joylashgani va samarali ekanini tasdiqlaydi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Chiroq tozaligi va changdan himoya",
+   "content": [
+    "Chang va yog' qatlami UV nurni sezilarli yutadi, shu sababli chiroq va uning aks ettiruvchi qismi toza saqlanadi. Qobiq yuzasiga barmoq bilan tegilmaydi. Tozalash vaqti rejaga kiritiladi va javobgar xodim belgilanadi. Xonadagi chang manbalari ham kamaytiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Bakterisid chiroqlar ishlash soati va intensivligi bo'yicha nazorat qilinadi: yuzasi muntazam (odatda haftada yoki oyda) tozalanadi, resursi tugagach (taxminan 6000–9000 soat) almashtiriladi, radiometr va mikrobiologik nazorat o'tkaziladi. Ish vaqtida odam bor xonada yoqilmaydi, jurnal yuritiladi va kimyoviy dezinfeksiya bilan to'ldiriladi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015."
+ ]
+}

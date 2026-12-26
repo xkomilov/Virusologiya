@@ -1,0 +1,532 @@
+{
+ "001": [
+  {
+   "q": "Gumoral immunitet qaysi limfotsitlar bilan bog'liq?",
+   "c": "B-limfotsitlar",
+   "w": [
+    "T-limfotsitlar",
+    "NK-hujayralar",
+    "Plazma hujayralar"
+   ],
+   "x": "«Gumoral immunitet antitelolar va boshqa eruvchan omillar vositasida amalga oshadigan immun javob bo'lib, B-limfotsitlar bilan bog'liq.»"
+  },
+  {
+   "q": "B-limfotsitlar organizmning qaysi a'zosida hosil bo'ladi va yetiladi?",
+   "c": "Suyak ko'migi",
+   "w": [
+    "Qon zardobi",
+    "To'qima suyuqligi",
+    "Shilliq qavat"
+   ],
+   "x": "«B-limfotsitlar suyak ko'migida hosil bo'ladi va yetiladi.»"
+  },
+  {
+   "q": "Platsentadan o'tadigan antitelo sinfi qaysi?",
+   "c": "IgG",
+   "w": [
+    "IgM",
+    "IgA",
+    "IgE"
+   ],
+   "x": "«IgM birinchi paydo bo'ladi, IgG ikkilamchi javobda ustun va platsentadan o'tadi, sekretor IgA shilliq qavatni himoya qiladi»"
+  },
+  {
+   "q": "Birlamchi javobda asosan qaysi antitelo hosil bo'ladi?",
+   "c": "IgM",
+   "w": [
+    "IgG",
+    "IgA",
+    "IgE"
+   ],
+   "x": "«Birlamchi javob birinchi antigen uchrashuvida sekin (5–10 kun), kam miqdorda va asosan IgM bilan.»"
+  },
+  {
+   "q": "Konyugat vaksinalar T-mustaqil javobni qanday javobga aylantiradi?",
+   "c": "T-bog'liq javob",
+   "w": [
+    "Hujayraviy javob",
+    "Birlamchi javob",
+    "Passiv javob"
+   ],
+   "x": "«Konyugat vaksinalar polisaxaridni oqsil bilan birlashtirib, T-bog'liq javobga aylantiradi (pnevmokokk, meningokokk).»"
+  },
+  {
+   "q": "Passiv antitelolar qaysi vaksina javobiga xalaqit berishi mumkin?",
+   "c": "Qizamiq vaksinasi",
+   "w": [
+    "Gripp vaksinasi",
+    "Pnevmokokk vaksinasi",
+    "Meningokokk vaksinasi"
+   ],
+   "x": "«Passiv antitelolar tirik vaksinalar javobiga xalaqit berishi mumkin (qizamiq).»"
+  },
+  {
+   "q": "Juft zardobda titr to'rt barobar ko'tarilishi nimani tasdiqlaydi?",
+   "c": "Infeksiyani",
+   "w": [
+    "Passiv immunitetni",
+    "Antitelo tanqisligini",
+    "Komplement faolligini"
+   ],
+   "x": "«Juft zardobda titr to'rt barobar ko'tarilishi infeksiyani tasdiqlaydi.»"
+  },
+  {
+   "q": "Denge viruslarida qaysi hodisa kuzatilishi mumkin?",
+   "c": "Antitelo bog'liq kuchayish",
+   "w": [
+    "Komplementni bog'lash",
+    "Sinf almashinuvi",
+    "Somatik mutatsiya"
+   ],
+   "x": "«Ba'zi hollarda antitelolar infeksiyani kuchaytirishi mumkin (denge viruslarida antitelo bog'liq kuchayish).»"
+  },
+  {
+   "q": "Antitelolarning Fab qismi qanday vazifani bajaradi?",
+   "c": "Antigenni bog'laydi",
+   "w": [
+    "Komplementni faollashtiradi",
+    "Platsentadan o'tadi",
+    "Fagotsitozni yengillashtiradi"
+   ],
+   "x": "«Fab qismi antigenni bog'laydi, Fc qismi effektor vazifalarni bajaradi.»"
+  },
+  {
+   "q": "Viruslar komplementdan qochish uchun nimani ishlab chiqarishi mumkin?",
+   "c": "Regulyator oqsillarni",
+   "w": [
+    "Neytrallovchi antitelolarni",
+    "Plazma hujayralarni",
+    "Xotira hujayralarni"
+   ],
+   "x": "«Viruslar komplementdan qochish uchun regulyator oqsillarni (masalan, gerpesvirus) ishlab chiqarishi yoki xo'jayin regulyatorlarini olishi mumkin.»"
+  },
+  {
+   "q": "Tirik og'iz vaksinalari qaysi javobni ham hosil qiladi?",
+   "c": "Shilliq qavat IgA javobi",
+   "w": [
+    "Shilliq qavat IgE javobi",
+    "Shilliq qavat T-mustaqil javobi",
+    "Passiv IgG javobi"
+   ],
+   "x": "«Tirik og'iz vaksinalari (poliomielit, rotavirus) shilliq qavat IgA javobini ham hosil qiladi.»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Tabiiy o'choqda qo'zg'atuvchi odam ishtirokisiz kimlar orasida aylanadi?",
+   "c": "Yovvoyi hayvonlar va artropodlar",
+   "w": [
+    "Uy hayvonlari va chorvadorlar",
+    "Qushlar va ko'rshapalaklar",
+    "Dehqonlar va chorvadorlar"
+   ],
+   "x": "«Tabiiy o'choqli infeksiyalar qo'zg'atuvchisi tabiatda yovvoyi hayvonlar va artropodlar orasida odam ishtirokisiz uzoq muddat aylanib yuradigan kasalliklar.»"
+  },
+  {
+   "q": "O'choqning tashuvchi bo'g'ini sifatida qaysi hayvonlar ishtirok etadi?",
+   "c": "Kana, chivin, burga",
+   "w": [
+    "Kalamush, sichqon, quyon",
+    "Qushlar, ko'rshapalaklar",
+    "Yirik shoxli hayvonlar"
+   ],
+   "x": "«O'choqning asosiy bo'g'inlari: virus, rezervuar xo'jayin (kemiruvchilar, qushlar, yirik hayvonlar, ko'rshapalaklar), tashuvchi (kana, chivin, burga) va sezgir hayvon yoki odam.»"
+  },
+  {
+   "q": "Qaysi infeksiyalar odamdan odamga ham yuqadi?",
+   "c": "Qrim-Kongo va Ebola",
+   "w": [
+    "Kana ensefaliti va quturish",
+    "G'arbiy Nil va sariq isitma",
+    "Yapon ensefaliti va Lassa"
+   ],
+   "x": "«Ayrim infeksiyalarda odamdan odamga ham yuqadi (Qrim-Kongo, Ebola).»"
+  },
+  {
+   "q": "Kana infeksiyalari qaysi oylarda ko'payadi?",
+   "c": "Bahor-yoz oylari",
+   "w": [
+    "Yoz-kuz oylari",
+    "Kuz oylari",
+    "Bahor-kuz oylari"
+   ],
+   "x": "«Kasallanish tashuvchilar faol davrida ko'payadi: kana infeksiyalari bahor-yoz, chivin infeksiyalari yoz-kuz oylarida.»"
+  },
+  {
+   "q": "Uy hayvonlari ko'p hollarda qanday xo'jayin hisoblanadi?",
+   "c": "Kuchaytiruvchi xo'jayin",
+   "w": [
+    "Sezgir xo'jayin",
+    "Tasodifiy xo'jayin",
+    "Asosiy tashuvchi"
+   ],
+   "x": "«Uy hayvonlari ko'p hollarda kuchaytiruvchi xo'jayin, ya'ni ularda virus miqdori oshib, odamga o'tish ehtimoli ortadi.»"
+  },
+  {
+   "q": "Antropurgik o'choqlar nima ta'sirida paydo bo'ladi?",
+   "c": "Odam faoliyati ta'sirida",
+   "w": [
+    "Iqlim o'zgarishi ta'sirida",
+    "Tashuvchilar ko'payishi ta'sirida",
+    "Hayvonlar soni ta'sirida"
+   ],
+   "x": "«Antropurgik o'choqlar odam faoliyati ta'sirida paydo bo'ladi, masalan, chorvachilik va sug'orish hududlarida.»"
+  },
+  {
+   "q": "Monofokal o'choqda nechta kasallik aylanadi?",
+   "c": "Bitta kasallik",
+   "w": [
+    "Bir nechta infeksiya",
+    "Bir nechta virus",
+    "Bitta rezervuar"
+   ],
+   "x": "«Tabiiy o'choqlar monofokal (bitta kasallik) yoki polifokal (bir nechta infeksiya) bo'lishi mumkin.»"
+  },
+  {
+   "q": "Namunalar yuborishda qanday idish ishlatiladi?",
+   "c": "Uch qatlamli idish",
+   "w": [
+    "Bir qatlamli idish",
+    "Sovuq zanjirli idish",
+    "Avtoklav idish"
+   ],
+   "x": "«Namunalar uch qatlamli idishda sovuq zanjirda yuboriladi, chiqindi avtoklavlanadi.»"
+  },
+  {
+   "q": "Ko'chuvchi qushlar virusni qanday masofalarga olib boradi?",
+   "c": "Uzoq masofalarga",
+   "w": [
+    "Yaqin masofalarga",
+    "Yaqin va cheklangan masofalarga",
+    "Cheklangan masofalarga"
+   ],
+   "x": "«Ko'chuvchi qushlar virusni uzoq masofalarga olib boradi.»"
+  },
+  {
+   "q": "Qaysi virus tabiiy o'choqdan odamga o'tgan yangi paydo bo'luvchi infeksiyaga misol bo'ladi?",
+   "c": "Nipah virusi",
+   "w": [
+    "Yapon ensefaliti virusi",
+    "Kana ensefaliti virusi",
+    "Sariq isitma virusi"
+   ],
+   "x": "«Yangi paydo bo'luvchi virusli infeksiyalarning ko'pi tabiiy o'choqdan odamga o'tgan (Ebola, Nipah, SARS, MERS).»"
+  },
+  {
+   "q": "Dala ishlarida hayvonlar va tashuvchilar bilan nima talab qilinadi?",
+   "c": "Himoya kiyimi va emlash",
+   "w": [
+    "Repellent va kana tekshiruvi",
+    "Hududni ishlash",
+    "Kemiruvchilarni nazorat qilish"
+   ],
+   "x": "«Hayvonlar va tashuvchilar bilan dala ishlarida himoya kiyimi va emlash talab qilinadi.»"
+  }
+ ],
+ "003": [
+  {
+   "q": "CD8 sitotoksik T-hujayralar zararlangan hujayrani nima yordamida apoptozga uchratadi?",
+   "c": "Perforin va granzimlar",
+   "w": [
+    "Interleykin-10 va TGF-beta",
+    "Interferon-gamma va TNF",
+    "Kostimulyatsiya signallari"
+   ],
+   "x": "«CD8 T-hujayralar (CTL) zararlangan hujayra yuzasidagi virus peptid-MHC-I kompleksini taniydi va uni perforin va granzimlar yordamida yoki Fas-ligand orqali apoptozga uchratadi.»"
+  },
+  {
+   "q": "T-hujayralar qayerda yetiladi?",
+   "c": "Timusda",
+   "w": [
+    "Suyak ko'migida",
+    "Limfa tugunlarida",
+    "Periferiyada"
+   ],
+   "x": "«T-hujayralar suyak ko'migidan chiqib, timusda yetiladi: ijobiy va salbiy tanlov orqali o'z MHC ni taniydigan, lekin o'z antigenlariga reaksiya bermaydigan hujayralar qoladi.»"
+  },
+  {
+   "q": "MHC-I molekulalari antigenni qaysi hujayralarga taqdim etadi?",
+   "c": "CD8 hujayralarga",
+   "w": [
+    "CD4 hujayralarga",
+    "NK-hujayralarga",
+    "B-hujayralarga"
+   ],
+   "x": "«MHC-I (hujayra ichidagi, masalan, virus peptidlari) CD8 hujayralarga, MHC-II (hujayradan tashqari antigenlar) CD4 hujayralarga taqdim etiladi.»"
+  },
+  {
+   "q": "Th2 hujayralar qanday javobni rag'batlantiradi?",
+   "c": "Gumoral va allergik javobni",
+   "w": [
+    "Hujayraviy javobni",
+    "Shilliq qavat himoyasini",
+    "Autoimmun javobni"
+   ],
+   "x": "«Th1 (interferon-gamma) hujayraviy javobni va makrofaglarni, Th2 (IL-4, IL-5) gumoral va allergik javobni, Th17 shilliq qavat himoyasini»"
+  },
+  {
+   "q": "Regulyator T-hujayralar qaysi molekulani ifodalaydi?",
+   "c": "FOXP3 molekulasi",
+   "w": [
+    "CD19 molekulasi",
+    "CD8 molekulasi",
+    "Perforin molekulasi"
+   ],
+   "x": "«Regulyator T-hujayralar (Treg, FOXP3 ifodalovchi) immun javobni chegaralaydi, autoimmunitetni oldini oladi va yallig'lanishni to'xtatadi.»"
+  },
+  {
+   "q": "NK-hujayralar qanday hujayralarni aniqlab o'ldiradi?",
+   "c": "MHC-I kamaygan hujayralarni",
+   "w": [
+    "Naiv T-hujayralarni",
+    "Xotira T-hujayralarni",
+    "Dendrit hujayralarni"
+   ],
+   "x": "«NK-hujayralar (tabiiy killerlar) tug'ma immunitetning limfotsitlari bo'lib, MHC-I ni kamaytirgan yoki stress belgilarini ko'rsatgan zararlangan va o'sma hujayralarini aniqlab o'ldiradi.»"
+  },
+  {
+   "q": "Qaysi hujayralar eng kuchli antigen taqdim etuvchi hujayralar hisoblanadi?",
+   "c": "Dendrit hujayralar",
+   "w": [
+    "Faollashgan makrofaglar",
+    "NK-hujayralar",
+    "Regulyator T-hujayralar"
+   ],
+   "x": "«Dendrit hujayralar eng kuchli antigen taqdim etuvchi hujayralar, naiv T-hujayralarni faollashtiradi.»"
+  },
+  {
+   "q": "Plazmatsitoid dendrit hujayralar virusga qarshi nimani yuqori miqdorda ishlab chiqaradi?",
+   "c": "I tur interferon",
+   "w": [
+    "Interleykin-10",
+    "TGF-beta",
+    "Interferon-gamma"
+   ],
+   "x": "«Plazmatsitoid dendrit hujayralar virusga qarshi yuqori miqdorda I tur interferon ishlab chiqaradi.»"
+  },
+  {
+   "q": "IL-12 sitokini qaysi yo'nalishni belgilaydi?",
+   "c": "Th1 yo'nalishi",
+   "w": [
+    "Th2 yo'nalishi",
+    "Th17 yo'nalishi",
+    "Treg yo'nalishi"
+   ],
+   "x": "«Sitokinlar hujayralararo signal moddalari: interleykinlar (IL-2 T-hujayra ko'payishi, IL-12 Th1 yo'nalishi), interferonlar, TNF, xemokinlar.»"
+  },
+  {
+   "q": "Sitokin to'foni qaysi infeksiyalarda o'lim sabablaridan biri?",
+   "c": "Og'ir gripp va COVID-19",
+   "w": [
+    "Gepatit B va C",
+    "Qizamiq va suvchechak",
+    "OIV va gerpes"
+   ],
+   "x": "«Sitokin to'foni og'ir gripp, COVID-19 va boshqa infeksiyalarda o'lim sabablaridan biri.»"
+  }
+ ],
+ "004": [
+  {
+   "q": "Noto'g'ri olingan namuna qanday natija beradi?",
+   "c": "Noto'g'ri manfiy natija",
+   "w": [
+    "Yolg'on musbat natija",
+    "Takrorlanadigan natija",
+    "Musbat natija"
+   ],
+   "x": "«Noto'g'ri olingan namuna noto'g'ri manfiy natija beradi.»"
+  },
+  {
+   "q": "Elektron mikroskopiya qaysi namunalarda ayniqsa foydali?",
+   "c": "Najas va pufakcha suyuqligi",
+   "w": [
+    "Zardob va siydik",
+    "Orqa miya suyuqligi",
+    "Nafas yo'llari surtmasi"
+   ],
+   "x": "«Elektron mikroskopiya virusni to'g'ridan-to'g'ri ko'rsatadi, najas va pufakcha suyuqligida ayniqsa foydali.»"
+  },
+  {
+   "q": "Tezkor immunoxromatografik testlar natijani qancha vaqtda beradi?",
+   "c": "10–30 daqiqa",
+   "w": [
+    "5–10 daqiqa",
+    "30–60 daqiqa",
+    "1–3 daqiqa"
+   ],
+   "x": "«Tezkor immunoxromatografik testlar 10–30 daqiqada natija beradi.»"
+  },
+  {
+   "q": "Real vaqtli PZR varianti nimani o'lchaydi?",
+   "c": "Virus yuklamasini",
+   "w": [
+    "Virus genotipini",
+    "IgG avidligini",
+    "Kontaminatsiya darajasini"
+   ],
+   "x": "«PZR va RT-PZR virus DNK yoki RNK sini juda sezgir va o'ziga xos aniqlaydi, real vaqtli variant virus yuklamasini o'lchaydi.»"
+  },
+  {
+   "q": "Virus ajratishda qaysi tizim ishlatiladi?",
+   "c": "Hujayra kulturasi",
+   "w": [
+    "Elektron mikroskopiya",
+    "Multipleks panel",
+    "Tezkor test"
+   ],
+   "x": "«Virus hujayra kulturasida, tovuq embrionida yoki hayvonda o'stiriladi, sitopatik ta'sir, gemadsorbsiya, immunofluoressensiya yoki PZR bilan aniqlanadi.»"
+  },
+  {
+   "q": "Serologiyada IgM nimani bildiradi?",
+   "c": "Yangi infeksiyani",
+   "w": [
+    "O'tgan infeksiyani",
+    "Immunitet borligini",
+    "Faol kasallikni"
+   ],
+   "x": "«IgM yangi infeksiyani, IgG o'tgan yoki immunitetni bildiradi.»"
+  },
+  {
+   "q": "Sezgirlik nimani anglatadi?",
+   "c": "Kasal odamni aniqlash ehtimoli",
+   "w": [
+    "Sog' odamni manfiy topish ehtimoli",
+    "Natijaning bashoratli qiymati",
+    "Kasallik tarqalganligi"
+   ],
+   "x": "«Sezgirlik kasal odamni aniqlash ehtimoli, o'ziga xoslik sog' odamni to'g'ri manfiy deb topish ehtimolidir.»"
+  },
+  {
+   "q": "Kam uchraydigan infeksiyada musbat natija ko'pincha qanday bo'ladi?",
+   "c": "Yolg'on natija",
+   "w": [
+    "To'g'ri natija",
+    "Shubhali natija",
+    "Manfiy natija"
+   ],
+   "x": "«Kasallik tarqalganligi (prevalentlik) natijaning bashoratli qiymatiga ta'sir qiladi: kam uchraydigan infeksiyada musbat natija ko'pincha yolg'on bo'ladi.»"
+  },
+  {
+   "q": "Sekvenslash qaysi xususiyatni aniqlaydi?",
+   "c": "Dori chidamliligini",
+   "w": [
+    "Virus yuklamasini",
+    "Namuna hajmini",
+    "Antitelo dinamikasini"
+   ],
+   "x": "«Sekvenslash virus genotipi, mutatsiyalari va dori chidamliligini aniqlaydi, kuzatuvda ishlatiladi.»"
+  },
+  {
+   "q": "Manfiy natija nimani istisno qilmaydi?",
+   "c": "Infeksiyani",
+   "w": [
+    "Kontaminatsiyani",
+    "Immunitetni",
+    "Namunani"
+   ],
+   "x": "«Manfiy natija infeksiyani istisno qilmaydi (erta bosqich, noto'g'ri namuna).»"
+  }
+ ],
+ "005": [
+  {
+   "q": "B-hujayralar qaysi a'zoda yetiladi?",
+   "c": "Suyak ko'migi",
+   "w": [
+    "Limfa tugunlari",
+    "Bodomsimon bezlar",
+    "Peyer pilakchalari"
+   ],
+   "x": "«Markaziy a'zolar: suyak ko'migi (B-hujayralar yetiladi) va timus (T-hujayralar yetiladi).»"
+  },
+  {
+   "q": "Qaysi hujayralar MHC I sinf molekulalarini ifodalaydi?",
+   "c": "Barcha yadroli hujayralar",
+   "w": [
+    "CD4 T-hujayralar",
+    "Antigen taqdim etuvchi hujayralar",
+    "Plazma hujayralar"
+   ],
+   "x": "«I sinf molekulalari barcha yadroli hujayralarda, hujayra ichi antigenlarni (virus peptidlari) CD8 T-hujayralarga ko'rsatadi.»"
+  },
+  {
+   "q": "Epitop nima?",
+   "c": "Antigenning antitelo bog'lanadigan qismi",
+   "w": [
+    "Antigenning T-hujayra retseptori",
+    "Antitelo antigenni bog'laydigan qismi",
+    "Antigenning kapsid oqsillari"
+   ],
+   "x": "«Epitop, ya'ni antigenning antitelo bog'lanadigan qismi.»"
+  },
+  {
+   "q": "Regulyator T-hujayralar javobga qanday ta'sir qiladi?",
+   "c": "Javobni cheklaydi",
+   "w": [
+    "Javobni yo'naltiradi",
+    "Antitelolar ishlab chiqaradi",
+    "Zararlangan hujayralarni o'ldiradi"
+   ],
+   "x": "«CD8 sitotoksik T-hujayralar zararlangan hujayralarni o'ldiradi; regulyator T-hujayralar javobni cheklaydi.»"
+  },
+  {
+   "q": "Inaktivlangan vaksinalar asosan qaysi javobni beradi?",
+   "c": "Gumoral javob",
+   "w": [
+    "Hujayraviy javob",
+    "Tug'ma javob",
+    "Allergik javob"
+   ],
+   "x": "«Vaksinalar ularni turlicha rag'batlantiradi: inaktivlangan asosan gumoral, tirik va mRNK vaksinalar hujayraviy javobni ham beradi.»"
+  },
+  {
+   "q": "Qaysi infeksiyalarda immun xotira uzoq davom etadi?",
+   "c": "Qizamiq va sariq isitma",
+   "w": [
+    "Gripp va koronavirus",
+    "Gripp va qizamiq",
+    "Suvchechak va koronavirus"
+   ],
+   "x": "«Xotira davomiyligi antigen turiga bog'liq: qizamiq, sariq isitma uzoq, gripp, koronavirus qisqa.»"
+  },
+  {
+   "q": "Gripp virusi spesifik immunitetdan qanday qochadi?",
+   "c": "Antigen o'zgaruvchanlik",
+   "w": [
+    "Latentlik",
+    "MHC ni kamaytirish",
+    "Immun hujayralarni zararlash"
+   ],
+   "x": "«Ba'zi viruslar spesifik immunitetdan qochadi: antigen o'zgaruvchanlik (gripp, OIV), latentlik (gerpesviruslar), immun hujayralarni zararlash (OIV, EBV), MHC ni kamaytirish.»"
+  },
+  {
+   "q": "Periferik tolerantlik qaysi mexanizmlarga asoslanadi?",
+   "c": "Regulyator T-hujayralar, anergiya",
+   "w": [
+    "Markaziy tolerantlik",
+    "Sinf almashinuvi, affinitet yetilishi",
+    "Kostimulyatsiya, sitokinlar"
+   ],
+   "x": "«Immun tizim o'zini begonadan ajratadi: markaziy tolerantlik (timus va ko'mikda o'ziga reaktiv hujayralar yo'qoladi) va periferik tolerantlik (regulyator T-hujayralar, anergiya).»"
+  },
+  {
+   "q": "Immun tanqisligi bor odamlarga qaysi vaksinalar mumkin emas?",
+   "c": "Tirik vaksinalar",
+   "w": [
+    "Inaktivlangan vaksinalar",
+    "mRNK vaksinalar",
+    "Adjuvantli vaksinalar"
+   ],
+   "x": "«Immun tanqisligi bor odamlar tirik vaksinalarga qarshi ko'rsatmaga ega.»"
+  },
+  {
+   "q": "Emlashdan keyingi himoya nima orqali baholanadi?",
+   "c": "Antitelo titri",
+   "w": [
+    "CD4 soni",
+    "Immunoglobulin darajasi",
+    "Limfotsitlar subpopulyatsiyasi"
+   ],
+   "x": "«Emlashdan keyingi himoya antitelo titri bilan baholanadi (gepatit B, qizamiq, qizilcha, quturish).»"
+  }
+ ]
+}

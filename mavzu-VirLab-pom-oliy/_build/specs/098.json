@@ -1,0 +1,168 @@
+{
+ "number": 98,
+ "title": "98. Vaksina va zardoblarni tayyorlash, saqlash, nazorat qilish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Vaksina va zardoblarni tayyorlash, saqlash va nazorat qilish murakkab texnologik va sifat jarayoni bo'lib, preparat xavfsizligi va samaradorligini ta'minlaydi. Har bosqichda (xomashyo, ishlab chiqarish, saqlash, tashish, qo'llash) qat'iy talablar bo'ladi. Bu jarayon davlat nazorati ostida. [1, 2]",
+    "Ushbu mavzuda vaksina va zardoblarni tayyorlash texnologiyasi, sovutish zanjirida saqlash, sifat nazorati, standartlash va emlash xavfsizligi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Vaksinalarni tayyorlash: umumiy bosqichlar",
+   "content": [
+    "Vaksina ishlab chiqarish bosqichlari: tayanch shtamm tanlash, kultivatsiya (mikrob yoki virus ko'paytirish), antigenni ajratish va tozalash, inaktivatsiya yoki susaytirish, stabilizatsiya (adjuvant, konservant), shisha idishlarga solish, liofillash va nazorat. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tirik vaksinalar tayyorlash",
+   "content": [
+    "Tirik vaksinalar susaytirilgan shtammdan: bakteriya (BCG) oziq muhitda, virus (qizamiq, qizilcha) hujayra kulturasida yoki tovuq embrionida ko'paytiriladi. Natijada liofillash bilan barqarorlashtiriladi. Shtammning genetik barqarorligi nazorat qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "O'ldirilgan vaksinalar tayyorlash",
+   "content": [
+    "Mikrob yoki virus katta hajmda o'stiriladi, formalin, fenol, issiqlik yoki beta-propiolakton bilan inaktivatsiya qilinadi, tozalanadi. Inaktivatsiya to'liqligi tekshiriladi (tirik zarracha yo'qligi). Immunogenlikni saqlash uchun inaktivatsiya rejimi optimallashtiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Anatoksinlarni tayyorlash",
+   "content": [
+    "Toksin hosil qiluvchi shtamm suyuq oziq muhitda o'stiriladi, filtrlanadi, toksin 0,3-0,4 foiz formalin bilan 37-40 °C da 3-4 hafta zararsizlantiriladi (Ramon usuli). Anatoksin tozalanib, alyuminiy gidroksidga adsorbsiyalanadi. Antigenlik va zararsizlik tekshiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Rekombinant vaksinalar tayyorlash",
+   "content": [
+    "Gepatit B vaksinasi uchun HBsAg geni xamirturush hujayrasiga kiritilib, hujayra kulturasida oqsil ishlab chiqariladi, tozalanadi va adjuvantga adsorbsiyalanadi. Bu usul infeksion material talab qilmaydi, xavfsiz. [1, 4]"
+   ]
+  },
+  {
+   "heading": "mRNK vaksinalar tayyorlash",
+   "content": [
+    "mRNK vaksinalari in vitro transkripsiya orqali olinadi, lipid nanozarrachalarga o'raladi, tozalanadi va ultrasovuq (−20...−70 °C) sharoitda saqlanadi. Ishlab chiqarish tez, ammo saqlash zanjiri qat'iy. Ayrim yangi formulalar oddiy sovutgichda barqaror. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Adjuvantlar va stabilizatorlar",
+   "content": [
+    "Adjuvantlar (alyuminiy tuzlari, MF59, AS04) immun javobni kuchaytiradi. Stabilizatorlar (jelatin, saxaroza, laktoza) liofil preparatni himoya qiladi. Konservantlar (2-fenoksietanol) ko'p dozali idishda mikrob o'sishini oldini oladi. Ularning xavfsizligi nazorat qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zardoblarni tayyorlash",
+   "content": [
+    "Ot giperimmunizatsiya qilinadi (anatoksin yoki toksin ketma-ket oshiruvchi dozada). Titr yetarli bo'lganda 2-3 marta qon olinadi, plazma ajratilib, antitelolar fermentlash va cho'ktirish bilan tozalanadi, konsentrlanadi, sterilizatsiya filtri orqali o'tkaziladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunoglobulinlarni tayyorlash",
+   "content": [
+    "Donor plazmasi (yoki immunizatsiyalangan odam) etanol bilan fraksiyalanadi (Kon usuli), IgG ajratiladi, virus inaktivatsiyasi (solvent-detergent, pasterizatsiya, nanofiltratsiya) qo'llanadi. Donor OIV, gepatit B, C uchun tekshiriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sovutish zanjiri",
+   "content": [
+    "Sovutish zanjiri (cold chain) - vaksinalarning ishlab chiqarishdan emlash joyigacha 2-8 °C da saqlanishi. U ombor, tashish, mahalliy muzlatgich va sovutgich (termokonteyner, muz) orqali ta'minlanadi. Zanjir buzilsa, vaksina faolligi pasayadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Haroratga sezgirlik",
+   "content": [
+    "Tirik vaksinalar (qizamiq, polio, BCG) issiqlik va yorug'likka, adsorbsiyalangan vaksinalar muzlashga (alyuminiy cho'kadi) sezgir. Har bir preparat uchun saqlash harorati ko'rsatma bilan belgilanadi. Termoindikatorlar va logger ishlatiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Vaksinalarni tashish",
+   "content": [
+    "Termokonteynerlarda muz paketlari bilan tashiladi, harorat yozuvchi ishlatiladi. Ochilgan ko'p dozali idish ma'lum vaqt ichida ishlatiladi (masalan, 6 soat). Muzlab qolgan yoki qizib ketgan vaksinalar chiqarib tashlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Muddati va yaroqlilik",
+   "content": [
+    "Vaksinaning yaroqlilik muddati ishlab chiqaruvchi tomonidan beriladi. Muddati o'tgan, rangi o'zgargan, cho'kmali yoki ampulasi shikastlangan preparat ishlatilmaydi. Ochilgandan keyin tez ishlatiladi. Seriya raqami qayd etiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har seriya sterillik, zararsizlik (hayvonlarda), faollik (potensiya), pirogenlik, qoldiq formalin, oqsil miqdori, spetsifiklik va yo'qolmaslik bo'yicha tekshiriladi. Natijalar hujjatlashtirilib, davlat nazorat laboratoriyasi ruxsat beradi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Sterillikni tekshirish",
+   "content": [
+    "Parenteral preparatlar mikroblardan holi bo'lishi kerak. Namuna suyuq tioglikollat va soya-kazein muhitlariga ekilib, 14 kun kuzatiladi. Bakteriya yoki zamburug' o'smasligi talab etiladi. Aseptik ishlab chiqarish buning asosi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Zararsizlik va pirogenlik",
+   "content": [
+    "Zararsizlik hayvonlarda (dengiz cho'chqasi, sichqon) sinalib, preparat zaharli emasligi tekshiriladi. Pirogenlik (isitma chaqirish) quyonlarda yoki LAL-testi (endotoksin) bilan aniqlanadi. Qoniga kirishdan oldin zarur. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Faollik (potensiya) nazorati",
+   "content": [
+    "Vaksina immunogenligi hayvonlarda (sichqon, dengiz cho'chqasi) sinaladi, antitelo titri o'lchanadi, ba'zan himoya (challenge) sinov qilinadi. Tirik vaksinalarda tirik zarrachalar soni (BCG, virus titri) aniqlanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Zardoblar nazorati",
+   "content": [
+    "Zardoblar titr (antitoksin XB/ml), oqsil miqdori, sterillik, pirogenlik, zararsizlik va spesifik faollik bo'yicha tekshiriladi. Standart zardoblar bilan taqqoslanadi. Titr kamayishi saqlash davrida kuzatiladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Ishlab chiqarish sifati",
+   "content": [
+    "Ishlab chiqarish sifat tizimiga (GMP) muvofiq: toza xonalar, aseptika, validatsiya, xodim o'qitish, hujjatlash. Har seriya kuzatilishi va tarixi saqlanadi. Bu xavfsizlik va barqarorlikni ta'minlaydi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Emlash xavfsizligi",
+   "content": [
+    "Emlashda steril bir martalik shpris, to'g'ri ukol joyi, kontrendikatsiyani aniqlash, kuzatuv (30 daqiqa), shoshilinch yordam (adrenalin) majburiy. Emlash hujjatlashtiriladi. Nojo'ya ta'sir qayd etiladi va xabar qilinadi (farmakonazorat). [1, 9]"
+   ]
+  },
+  {
+   "heading": "Emlash reaksiyalari va asoratlar",
+   "content": [
+    "Mahalliy (qizarish, og'riq, shish), umumiy (isitma, holsizlik) reaksiyalar tabiiy. Kamdan-kam allergiya, anafilaksiya, neyrologik asoratlar (tirik polio - VAPP). Reaksiyalar kuzatiladi, jiddiy hollarda tekshiriladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Emlash qamrovi va monitoring",
+   "content": [
+    "Emlash qamrovi aholining emlangan ulushi (95 foiz qizamiq uchun) bilan baholanadi. Monitoring hisobotlar, serologik tekshiruvlar va kasallanish kuzatuvi orqali amalga oshiriladi. Emlanmagan guruhlar aniqlanib, qo'shimcha emlash o'tkaziladi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Chiqindilar",
+   "content": [
+    "Foydalanilgan shpris, ampula va ochilgan flakonlar xavfli tibbiy chiqindi sifatida zararsizlantiriladi (avtoklav, dezinfeksiya, kuydirish). Qolgan vaksina to'g'ri yo'q qilinadi. Tirik vaksina chiqindilariga alohida e'tibor beriladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Vaksina va zardoblar texnologik jihatdan qat'iy bosqichlarda tayyorlanadi: kultivatsiya, inaktivatsiya yoki susaytirish, tozalash, stabilizatsiya va nazorat. Sovutish zanjirida (2-8 °C) saqlanadi. Har seriya sterillik, zararsizlik va faollik bo'yicha tekshiriladi, emlash xavfsizligi ta'minlanadi. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Emlashdan keyingi nojo'ya oqibatlar ustidan epidemiologik nazorat bo'yicha qo'llanma, № 012-3/328. Toshkent; xayrullokomilov.uz/kutubxona, material ID 1487, 2018."
+ ]
+}

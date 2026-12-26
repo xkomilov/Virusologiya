@@ -1,0 +1,132 @@
+{
+ "number": 142,
+ "title": "142. OIV tasnifi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Odamning immunitet tanqisligi virusi (OIV) Retroviridae oilasi, Orthoretrovirinae kenja oilasi, Lentivirus avlodiga mansub retrovirus bo'lib, orttirilgan immun tanqisligi sindromini (OITS) chaqiradi. Virus tasnifi turlar, guruhlar, subtiplar va rekombinant shakllar bo'yicha, shuningdek kasallik bosqichlari bo'yicha berilishi mumkin. [1, 2]",
+    "Ushbu mavzuda taksonomik tasnif, OIV-1 va OIV-2, guruhlar (M, N, O, P), subtiplar, rekombinant shakllar, retseptor tropizmi bo'yicha tasnif, kasallik bosqichlari, klinik tasniflar, laborator ahamiyati va epidemiologik qo'llanishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Taksonomik tasnif",
+   "content": [
+    "OIV Retroviridae oilasi, Orthoretrovirinae kenja oilasi, Lentivirus avlodiga kiradi. Lentiviruslar sekin rivojlanuvchi infeksiya chaqiradi. Avlodga primatlar immun tanqisligi viruslari (SIV), mushuk, ot, qo'y va echki lentiviruslari ham kiradi. [1, 2]",
+    "Odamda ikki tur ajratiladi: OIV-1 va OIV-2. Ular genom tuzilishi va kelib chiqishi bilan farqlanadi. OIV-1 shimpanze (SIVcpz), OIV-2 qorakuya maymun (SIVsmm) virusidan kelib chiqqan. Ikkalasi ham maymunlardan odamga o'tgan zoonozdir. [1, 3]"
+   ]
+  },
+  {
+   "heading": "OIV-1 va OIV-2",
+   "content": [
+    "OIV-1 dunyo bo'ylab keng tarqalgan va asosiy pandemiya sababchisi. OIV-2 asosan G'arbiy Afrikada uchraydi, kam yuqumli, kasallik sekinroq rivojlanadi, viremiya past. Ikki tur genomining o'xshashligi taxminan 40–60 foiz. [1, 4]",
+    "OIV-2 genomida vpu geni o'rniga vpx bor. Laborator tashxisda ikkala turni aniqlovchi kombinatsiyalangan testlar ishlatiladi. Davolashda OIV-2 ba'zi dorilarga (nenukleozid teskari transkriptaza ingibitorlari) tabiiy chidamli. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Guruhlar",
+   "content": [
+    "OIV-1 ning to'rt guruhi bor: M (asosiy, major), N (non-M, non-O), O (outlier) va P. M guruhi pandemiyaning 90 foizdan ortiq qismini keltirib chiqaradi. N va O guruhlari asosan Kamerun va qo'shni mamlakatlarda, P guruhi juda kam. [1, 4]",
+    "Har bir guruh primatlardan odamga alohida o'tishdan kelib chiqqan. M guruhi shimpanzedan XX asr boshlarida Markaziy Afrikada o'tgan deb hisoblanadi. Guruhlar filogenetik tahlil bilan ajratiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Subtiplar",
+   "content": [
+    "M guruhi subtiplarga bo'linadi: A (A1–A4), B, C, D, F (F1, F2), G, H, J, K. Subtiplar genetik jihatdan 25–35 foiz farq qiladi. Subtip B Shimoliy Amerika va Yevropada, C Janubiy Afrika va Hindistonda eng ko'p, A va D Sharqiy Afrikada, AG G'arbiy Afrikada. [1, 4]",
+    "Subtip C dunyo bo'yicha eng ko'p (taxminan yarmi) uchraydi. Subtiplar tarqalishi migratsiya va epidemiologik omillarga bog'liq. Subtip va davolash javobi, tashxis testlari sezgirligi bo'yicha ma'lumotlar o'rganiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Rekombinant shakllar",
+   "content": [
+    "Aralash infeksiya paytida rekombinatsiya natijasida aylanuvchi rekombinant shakllar (CRF) va noyob rekombinant shakllar (URF) hosil bo'ladi. CRF kamida uch bog'liq bo'lmagan holatda aniqlanishi kerak. Hozir yuzdan ortiq CRF ro'yxatga olingan. [1, 3]",
+    "Eng keng tarqalganlari CRF01_AE (Janubi-Sharqiy Osiyo), CRF02_AG (G'arbiy Afrika), CRF07_BC (Xitoy). Rekombinant shakllar epidemiologiyani murakkablashtiradi va vaksina yaratishga qiyinchilik tug'diradi. Sekvenirlash ularni aniqlaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tropizm bo'yicha tasnif",
+   "content": [
+    "OIV CD4 retseptoriga va xemokin ko-retseptorlariga (CCR5 yoki CXCR4) bog'lanib, hujayraga kiradi. Tropizmga ko'ra: R5-tropik (CCR5 ishlatadi, infeksiyaning dastlabki bosqichida ustun), X4-tropik (CXCR4) va dual/mixed-tropik viruslar. [1, 7]",
+    "Tropizmning X4 ga o'zgarishi kasallik rivojlanishi va CD4 pasayishi bilan bog'liq. Tropizm testi CCR5 antagonistlari (maravirok) tayinlashdan oldin o'tkaziladi. Test fenotipik yoki genotipik (V3 sohasi sekvenirlash) bo'ladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Hujayra tropizmi va ko'payish tezligi",
+   "content": [
+    "Virus hujayralarga (makrofag-tropik, T-hujayra-tropik) qarab ham tasniflangan. Makrofag-tropik viruslar CCR5 ishlatadi va makrofaglarni zararlaydi, T-hujayra-tropik CXCR4 ishlatadi, sinsitiy hosil qiladi. Bu eski tasnif zamonaviy tropizm tasnifiga mos keladi. [1, 3]",
+    "Ko'payish tezligi bo'yicha sekin/past va tez/yuqori viruslar tasniflangan, ular kasallik progressiyasi bilan bog'liq. Hozirgi amaliyotda asosan tropizm va dori chidamliligi baholanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Kasallik bosqichlari",
+   "content": [
+    "OIV infeksiyasi bosqichlari: o'tkir (serokonversiya) infeksiya, klinik latent (asimptomatik) bosqich, simptomatik bosqich va OITS. O'tkir bosqichda mononukleozga o'xshash kasallik 2–4 hafta davom etadi, viremiya yuqori. Latent bosqich yillar davom etadi. [1, 8]",
+    "OITS bosqichida CD4 limfotsitlar soni 200 hujayra/mkl dan past yoki OITS-indikator kasalliklar paydo bo'ladi: pnevmotsistli zotiljam, toksoplazmoz, kandidoz, sitomegalovirus, sil, Kaposhi sarkomasi, limfoma. [1, 5]"
+   ]
+  },
+  {
+   "heading": "JSST klinik bosqichlari",
+   "content": [
+    "JSST OIV infeksiyasini to'rt klinik bosqichga ajratadi: 1-bosqich (belgisiz yoki umumiy limfadenopatiya), 2-bosqich (yengil belgilar: tez-tez yuqori nafas infeksiyalari, herpes zoster), 3-bosqich (o'rta og'irlikdagi: sil, og'ir bakterial infeksiyalar, surunkali diareya), 4-bosqich (OITS indikator kasalliklari). [1, 5]",
+    "Bu tasnif laboratoriya imkoniyati cheklangan sharoitlarda davolashni boshlash qarorini beradi. Hozir tavsiya etilgan strategiya CD4 sonidan qat'i nazar, barcha OIV bilan yashovchilarga antiretrovirus davoni boshlashdir. [1, 5]"
+   ]
+  },
+  {
+   "heading": "CDC tasnifi",
+   "content": [
+    "CDC (AQSh) tasnifi CD4 limfotsitlar soni va klinik kategoriyalarni birlashtiradi: CD4 kategoriyalari 1 (500 dan yuqori), 2 (200–499), 3 (200 dan past) va klinik kategoriyalar A (belgisiz yoki o'tkir), B (simptomatik, OITS bo'lmagan), C (OITS indikator holatlari). [1, 8]",
+    "Kombinatsiya bemor holatini aniq ko'rsatadi: masalan, A1, B2, C3. Kategoriya C yoki CD4 200 dan past bo'lsa, OITS tashxisi qo'yiladi. Tasnif epidemiologik kuzatuv va davolash bahosi uchun ishlatiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator ahamiyati",
+   "content": [
+    "Subtip va guruh tashxis testlariga ta'sir qiladi: antigen/antitelo testlari ko'pchilik subtiplarni aniqlaydi, lekin ba'zi guruhlarda (O) sezgirlik past bo'lishi mumkin. Virus yuklamasini aniqlash testlari subtiplarga mosligi tekshiriladi. [1, 9]",
+    "Genotiplash (proteaza, teskari transkriptaza, integraza sekvenirlash) subtip va dori chidamliligi mutatsiyalarini aniqlaydi. Bu davolashni tanlashda muhim. Filogenetik tahlil tarqalish zanjirlarini aniqlaydi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik qo'llanishi",
+   "content": [
+    "Subtip va rekombinant tahlili epidemiyani kuzatishga, yangi infeksiya manbasini va klasterlarni aniqlashga imkon beradi. Molekulyar epidemiologiya profilaktika dasturlarini yo'naltiradi. Ma'lumot maxfiyligi saqlanadi. [4, 6]",
+    "Vaksina yaratish uchun subtip xilma-xilligi muammo: bir subtip asosidagi vaksina boshqalarida samarasiz bo'lishi mumkin. Keng spektrli neytrallovchi antitelolar va mozaik antigenlar tadqiq qilinadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Davolash va tasnif",
+   "content": [
+    "Antiretrovirus davolash tanlovi subtip (ayrim dorilarga tabiiy sezgirlik farqi), OIV-2 ga xos chidamlilik, tropizm va chidamlilik mutatsiyalariga bog'liq. Davolash tavsiyalari OIV-1 uchun ishlab chiqilgan va ko'pincha OIV-2 uchun ham qo'llanadi, lekin moslashtiriladi. [1, 5]",
+    "Davolash shifokor tomonidan, virus yuklamasi va CD4 monitoringi bilan olib boriladi. Virus yuklamasi aniqlanmaydigan darajada bo'lsa, yuqish xavfi yo'q (U=U). [5, 9]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "OIV bilan ishlash xavf guruhi 3 (ko'paytirish), klinik namunalar bilan ishlash ikkinchi daraja, universal ehtiyot choralari. Laboratoriya xodimlari jarohat holatida postekspozitsion profilaktika oladilar. Qadoqlash va yuborish qoidalarga muvofiq. [11, 12]",
+    "Chiqindi avtoklavlanadi. Qon namunalari bilan ishlashda o'tkir asboblardan ehtiyotkorlik. OIV tashqi muhitda beqaror, dezinfektantlarga sezgir (qobiqli), lekin ehtiyot choralari saqlanadi. [11, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "OIV tasnifi: Retroviridae oilasi Lentivirus avlodi, ikki tur (OIV-1, OIV-2), OIV-1 da to'rt guruh (M, N, O, P), M guruhida subtiplar (A–K) va rekombinant shakllar (CRF, URF), shuningdek R5/X4 tropizm va JSST hamda CDC klinik bosqichlari bo'yicha ajratiladi. Tasnif tashxis, davolash, epidemiologik kuzatuv va vaksina yaratishda ahamiyatli. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

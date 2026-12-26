@@ -1,0 +1,512 @@
+{
+ "116": [
+  {
+   "q": "Rinovirusning serotiplari soni qancha?",
+   "c": "160 dan ortiq",
+   "w": [
+    "30 dan ortiq",
+    "7200 dan ortiq",
+    "33 dan ortiq"
+   ],
+   "x": "«Qo'zg'atuvchi Picornaviridae oilasi, Enterovirus avlodiga mansub rinoviruslar, 160 dan ortiq serotipi bor.»"
+  },
+  {
+   "q": "Rinovirus ko'payishi uchun optimal harorat qanday?",
+   "c": "Optimal harorat 33–35 °C",
+   "w": [
+    "Optimal harorat 30–33 °C",
+    "Optimal harorat 3–5 °C",
+    "Optimal harorat 7–10 °C"
+   ],
+   "x": "«Optimal harorat 33–35 °C, bu burun bo'shlig'i haroratiga mos.»"
+  },
+  {
+   "q": "Rinovirus infeksiyasida inkubatsiya davri qancha?",
+   "c": "1–3 kun",
+   "w": [
+    "3–5 kun",
+    "7–10 kun",
+    "2 hafta"
+   ],
+   "x": "«Inkubatsiya 1–3 kun. Belgilari: burun bitishi va oqishi, aksirish, tomoq og'rig'i, yengil yo'tal, bosh og'rig'i»"
+  },
+  {
+   "q": "Rinovirus infeksiyasida belgilar nima ta'sirida paydo bo'ladi?",
+   "c": "Yallig'lanish vositachilari ta'sirida",
+   "w": [
+    "Hujayralar ko'p nobud bo'lishi",
+    "Epiteliy hujayralari shikastlanishi",
+    "Interferon va immun javob"
+   ],
+   "x": "«Belgilar virusning o'zidan ko'ra, yallig'lanish vositachilari, ya'ni bradikinin va sitokinlar, ta'sirida paydo bo'ladi.»"
+  },
+  {
+   "q": "Rinovirusni aniqlashda asosiy tashxis usuli qaysi?",
+   "c": "RT-PZR",
+   "w": [
+    "Immunofluoressensiya",
+    "Serologiya",
+    "Hujayra kulturasi"
+   ],
+   "x": "«Asosiy tashxis usuli teskari transkripsiya polimeraza zanjir reaksiyasi, ya'ni RT-PZR.»"
+  },
+  {
+   "q": "RT-PZR rinovirus RNK sini qaysi hududdan aniqlaydi?",
+   "c": "5' ntr hududidan",
+   "w": [
+    "VP1 hududidan",
+    "VP4 hududidan",
+    "LDL hududidan"
+   ],
+   "x": "«U rinovirus RNK sini 5' ntr hududidan aniqlaydi.»"
+  },
+  {
+   "q": "Spirtli antiseptiklar rinovirusga nima sababdan kam ta'sir qiladi?",
+   "c": "Qobiqsiz virus sifatida",
+   "w": [
+    "Kislotali muhitga sezgirligi",
+    "Kapsid oqsillaridan iborat",
+    "Musbat qutbli RNK saqlashi"
+   ],
+   "x": "«Spirtli antiseptiklar rinovirusga qobiqsiz virus sifatida kamroq ta'sir qiladi»"
+  },
+  {
+   "q": "Rinovirus qaysi retseptorlarga bog'lanadi?",
+   "c": "ICAM-1 yoki LDL",
+   "w": [
+    "VP1 yoki VP4",
+    "IgA yoki interferon",
+    "ICAM-1 yoki bradikinin"
+   ],
+   "x": "«Virus burun epiteliy hujayralarida, ICAM-1 yoki LDL retseptorlariga bog'lanib, ko'payadi.»"
+  },
+  {
+   "q": "Rinovirus infeksiyasida davolashning asosi qanday?",
+   "c": "Simptomatik davolash",
+   "w": [
+    "Maxsus antiviral dori",
+    "Antibiotiklar bilan davolash",
+    "Vaksina bilan davolash"
+   ],
+   "x": "«Davolash simptomatik: dam olish, ko'p suyuqlik, burun tomchilari (qisqa muddat)»"
+  },
+  {
+   "q": "Rinovirusga qarshi vaksina nima sababdan yo'q?",
+   "c": "Serotiplar ko'p",
+   "w": [
+    "Virus qobiqsiz",
+    "Kapsid oqsillari kam",
+    "Virus kislotaga sezgir"
+   ],
+   "x": "«Vaksina yo'q, chunki serotiplar ko'p.»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Suvchechakda inkubatsiya davri qancha?",
+   "c": "10–21 kun",
+   "w": [
+    "1–2 kun",
+    "5–7 kun",
+    "7–10 kun"
+   ],
+   "x": "«Inkubatsiya 10–21 kun. Bolalarda isitma kam yoki yo'q, toshma dastlabki belgi.»"
+  },
+  {
+   "q": "Latent holdagi virus qayta faollashganda qaysi kasallik chaqiradi?",
+   "c": "Belbog'li temiratki",
+   "w": [
+    "Tug'ma varitsella sindromi",
+    "Reye sindromi",
+    "Suvchechak pnevmoniyasi"
+   ],
+   "x": "«Virus latent holda qoladi va keyinchalik belbog'li temiratki, ya'ni zoster, sifatida qayta faollashadi.»"
+  },
+  {
+   "q": "Suvchechak virusi latent holda qaysi joyga o'tib qoladi?",
+   "c": "Orqa miya tugunlariga",
+   "w": [
+    "Limfa tugunlariga",
+    "Jigar va taloqqa",
+    "Teri epiteliysiga"
+   ],
+   "x": "«Virus teri sezgir nerv uchlari orqali orqa miya tugunlariga o'tib, latent bo'lib qoladi.»"
+  },
+  {
+   "q": "Sezgir odamlar kontaktdan keyin qancha foizi kasallanadi?",
+   "c": "90 foizga yaqin",
+   "w": [
+    "1–2 foizga yaqin",
+    "21 foizga yaqin",
+    "28 foizga yaqin"
+   ],
+   "x": "«Suvchechak juda yuqumli: sezgir odamlar orasida kontaktdan keyin 90 foizga yaqin kasallanadi.»"
+  },
+  {
+   "q": "Suvchechakda toshma elementlari qanday bo'ladi?",
+   "c": "Polimorf, bosh terisida ham uchraydi",
+   "w": [
+    "Bir xil bosqichda paydo bo'ladi",
+    "Kaftlarda va oyoq tagida ko'p",
+    "Yengil, tanada kam uchraydi"
+   ],
+   "x": "«Toshma elementlari polimorf, bosh terisida ham.»"
+  },
+  {
+   "q": "Suvchechakka qarshi vaksina qaysi yoshdan beriladi?",
+   "c": "12 oylikdan",
+   "w": [
+    "10 oylikdan",
+    "21 oylikdan",
+    "28 oylikdan"
+   ],
+   "x": "«Suvchechakka qarshi tirik susaytirilgan vaksina (Oka shtammi) 12 oylikdan beriladi, odatda ikki doza.»"
+  },
+  {
+   "q": "Homiladorlikning birinchi yarmida tug'ma sindrom xavfi qancha?",
+   "c": "Taxminan 1–2 foiz",
+   "w": [
+    "Taxminan 90 foiz",
+    "Taxminan 21 foiz",
+    "Taxminan 10 foiz"
+   ],
+   "x": "«Homiladorlikning birinchi yarmida suvchechak tug'ma varitsella sindromini, ya'ni teri chandiqlari, ko'z va miya nuqsonlari, oyoq-qo'l rivojlanmasligi, keltirib chiqarishi mumkin (xavf taxminan 1–2 foiz).»"
+  },
+  {
+   "q": "Suvchechak tashxisida eng sezgir usul qaysi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Tsank usuli (Tzanck)",
+    "Hujayra kulturasida virus ajratish",
+    "Immunofluoressensiya bilan tashxis"
+   ],
+   "x": "«Eng sezgir usul pufakcha suyuqligi yoki qo'tir qirindisida polimeraza zanjir reaksiyasi (VZV DNK).»"
+  },
+  {
+   "q": "Asiklovir kasallikning dastlabki necha soatida boshlanganda samaraliroq?",
+   "c": "24 soatida",
+   "w": [
+    "21 soatida",
+    "28 soatida",
+    "10 soatida"
+   ],
+   "x": "«Xavf ostidagi bemorlarda va kattalarda asiklovir yoki valasiklovir, kasallikning dastlabki 24 soatida boshlanganda samaraliroq.»"
+  },
+  {
+   "q": "Xavf ostidagi odamlar kontaktdan keyin necha kun ichida immunoglobulin oladi?",
+   "c": "10 kun ichida",
+   "w": [
+    "3–5 kun ichida",
+    "21 kun ichida",
+    "28 kun ichida"
+   ],
+   "x": "«Sezgir, xavf ostidagi odamlar (homiladorlar, immuniteti susaygan, chaqaloqlar) bemor bilan kontaktdan keyin 10 kun ichida varitsella-zoster immunoglobulinini oladi.»"
+  }
+ ],
+ "118": [
+  {
+   "q": "Og'irroq kechadigan klad qaysi?",
+   "c": "I klad (Markaziy Afrika)",
+   "w": [
+    "II klad (G'arbiy Afrika)",
+    "II b kladi",
+    "Yengilroq kenja klad"
+   ],
+   "x": "«Ikki asosiy klad bor: I klad (Markaziy Afrika, og'irroq) va II klad (G'arbiy Afrika, yengilroq), ikkalasida kenja kladlar.»"
+  },
+  {
+   "q": "Maymun chechagida inkubatsiya davrining umumiy chegarasi qancha?",
+   "c": "3–21 kun",
+   "w": [
+    "6–13 kun",
+    "1–3 kun",
+    "2–4 hafta"
+   ],
+   "x": "«Inkubatsiya 3–21 kun (odatda 6–13 kun).»"
+  },
+  {
+   "q": "Maymun chechagining muhim farqlovchi belgisi qaysi?",
+   "c": "Limfa tugunlarining kattalashishi",
+   "w": [
+    "Isitma va bosh og'rig'i",
+    "Mushak og'rig'i va holsizlik",
+    "Bosh og'rig'i va holsizlik"
+   ],
+   "x": "«Boshlanishi isitma, bosh og'rig'i, mushak og'rig'i, holsizlik va limfa tugunlarining kattalashishi (muhim farqlovchi belgi).»"
+  },
+  {
+   "q": "Maymun chechagi virusining tabiiy rezervuari kim?",
+   "c": "Afrika kemiruvchilari",
+   "w": [
+    "Laboratoriya maymunlari",
+    "Kasal hayvonlar go'shti",
+    "Ifloslangan kiyim va choyshablar"
+   ],
+   "x": "«Tabiiy rezervuar Afrika kemiruvchilari (arqon sincaplari, qopli kalamushlar).»"
+  },
+  {
+   "q": "Maymun chechagida eng yaxshi namuna qaysi?",
+   "c": "Toshma elementi",
+   "w": [
+    "Halqum surtmasi",
+    "Siydik",
+    "Rektal surtma"
+   ],
+   "x": "«Eng yaxshi namuna toshma elementi: pufakcha, yiringli pufakcha yoki qo'tir.»"
+  },
+  {
+   "q": "Maymun chechagida asosiy tashxis usuli qaysi?",
+   "c": "Real vaqtli polimeraza zanjir reaksiyasi",
+   "w": [
+    "Vero hujayra kulturasida o'stiriladi",
+    "Elektron mikroskopiya va sekvenirlash",
+    "Antigen testlari va serologiya"
+   ],
+   "x": "«Asosiy usul real vaqtli polimeraza zanjir reaksiyasi.»"
+  },
+  {
+   "q": "Sifatsiz namunada manfiy natija qanday xulosa beradi?",
+   "c": "Kasallikni istisno qilmaydi",
+   "w": [
+    "Tasdiqlangan holat hisoblanadi",
+    "Sekvenirlash bilan tasdiqlanadi",
+    "Kontaminatsiya nazorati zarur"
+   ],
+   "x": "«Manfiy natija, namuna sifatsiz bo'lsa, kasallikni istisno qilmaydi.»"
+  },
+  {
+   "q": "Gumon qilingan holatda kontaktlar necha kun kuzatiladi?",
+   "c": "21 kun",
+   "w": [
+    "6 kun",
+    "3 kun",
+    "2–4 hafta"
+   ],
+   "x": "«Gumon qilingan holat ajratiladi va laboratoriyaga yuboriladi, kontaktlar 21 kun kuzatiladi.»"
+  },
+  {
+   "q": "Odamdan odamga asosiy yuqish yo'li qaysi?",
+   "c": "Bevosita teri-teri kontakt",
+   "w": [
+    "Platsenta orqali yuqish",
+    "Tishlash va qirish",
+    "Go'sht tayyorlash"
+   ],
+   "x": "«Odamdan odamga: toshma va pufakcha suyuqligi bilan bevosita teri-teri kontakt (jinsiy aloqa)»"
+  },
+  {
+   "q": "Elektron mikroskopiya maymun chechagida nimani ko'rsatadi?",
+   "c": "Poksvirus zarrachalarini",
+   "w": [
+    "Poksvirus turlarini",
+    "Maymun chechagi turlarini",
+    "Yaqinda infeksiyani"
+   ],
+   "x": "«Elektron mikroskopiya poksvirus zarrachalarini ko'rsatadi, lekin turlarini ajratmaydi.»"
+  }
+ ],
+ "119": [
+  {
+   "q": "PZR da denaturatsiya bosqichi qaysi haroratda o'tadi?",
+   "c": "94–95 °C gacha",
+   "w": [
+    "72 °C gacha",
+    "50–65 °C gacha",
+    "42–55 °C gacha"
+   ],
+   "x": "«Aralashma 94–95 °C gacha qizdiriladi, ikki zanjirli DNK vodorod bog'lanishlari uzilib, ikkita bir zanjirli DNK ga ajraladi.»"
+  },
+  {
+   "q": "Praymerlar birikishi uchun harorat qancha gacha tushiriladi?",
+   "c": "50–65 °C gacha",
+   "w": [
+    "94–95 °C gacha",
+    "40–60 °C gacha",
+    "3–5 °C gacha"
+   ],
+   "x": "«Harorat 50–65 °C gacha tushiriladi, praymerlar bir zanjirli DNK ning komplementar qismiga birikadi (annealing).»"
+  },
+  {
+   "q": "PZR bosqichlaridan iborat tsikl necha marta takrorlanadi?",
+   "c": "25–40 marta",
+   "w": [
+    "15–60 marta",
+    "18–25 marta",
+    "5–10 marta"
+   ],
+   "x": "«Uchta bosqich tsikl hosil qiladi, u 25–40 marta takrorlanadi.»"
+  },
+  {
+   "q": "1000 juft nukleotid sintezi uchun uzayish bosqichi qancha davom etadi?",
+   "c": "1 daqiqa",
+   "w": [
+    "5–10 daqiqa",
+    "2–5 daqiqa",
+    "10–30 daqiqa"
+   ],
+   "x": "«Vaqt mahsulot uzunligiga bog'liq: 1000 juft nukleotidga 1 daqiqa.»"
+  },
+  {
+   "q": "Praymerlarning GC tarkibi qancha bo'lishi kerak?",
+   "c": "40–60 foiz",
+   "w": [
+    "25–40 foiz",
+    "50–65 foiz",
+    "18–25 foiz"
+   ],
+   "x": "«Praymerlar nishon ketma-ketligining qarama-qarshi zanjirlarida uning ikki chekkasiga komplementar bo'lishi, GC tarkibi 40–60 foiz va o'zaro birikmasligi kerak.»"
+  },
+  {
+   "q": "Ct qiymati nusxalar soniga qanday bog'liq?",
+   "c": "Teskari mutanosib",
+   "w": [
+    "To'g'ri mutanosib",
+    "Bog'liq emas",
+    "Tsiklga bog'liq emas"
+   ],
+   "x": "«Floresensiya ma'lum chegaradan o'tgan tsikl (Ct) nusxalar soniga teskari mutanosib.»"
+  },
+  {
+   "q": "Manfiy nazorat PZR da nimani ko'rsatadi?",
+   "c": "Kontaminatsiyani",
+   "w": [
+    "Reaksiya ishlashini",
+    "Ekstraksiya sifatini",
+    "Reagentlar muddatini"
+   ],
+   "x": "«Musbat nazorat reaksiya ishlashini, manfiy nazorat kontaminatsiyani, ichki nazorat ingibitor va ekstraksiya sifatini ko'rsatadi.»"
+  },
+  {
+   "q": "Teskari transkriptaza RNK dan nimani sintezlaydi?",
+   "c": "Komplementar DNK",
+   "w": [
+    "Praymerlar",
+    "Termostabil DNK polimeraza",
+    "Mahsulot ketma-ketligi"
+   ],
+   "x": "«RNK viruslari uchun avval teskari transkriptaza RNK dan komplementar DNK, ya'ni cDNA, sintezlaydi, so'ng PZR amalga oshadi.»"
+  },
+  {
+   "q": "Nishon ketma-ketligi mutatsiyaga uchrasa, qanday natija mumkin?",
+   "c": "Noto'g'ri manfiy natija",
+   "w": [
+    "Noto'g'ri musbat natija",
+    "Nospesifik mahsulotlar",
+    "Plato fazasiga o'tish"
+   ],
+   "x": "«Nishon ketma-ketligi mutatsiyaga uchrasa, praymerlar bog'lanmay, noto'g'ri manfiy natija mumkin.»"
+  },
+  {
+   "q": "PZR aslida nimani aniqlaydi?",
+   "c": "Nuklein kislotani",
+   "w": [
+    "Virus tirikligi",
+    "Virus yuqumliligi",
+    "Namuna sifati"
+   ],
+   "x": "«PZR faqat nuklein kislotani aniqlaydi, virus tirikligi yoki yuqumliligini bildirmaydi.»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Chaqaloqlar va yosh bolalarda bronxiolit va zotiljamning asosiy sababi qaysi virus?",
+   "c": "RSV",
+   "w": [
+    "Adenovirus",
+    "Rinovirus",
+    "Parainfluenza"
+   ],
+   "x": "«RSV chaqaloqlar va yosh bolalarda bronxiolit va zotiljamning asosiy sababi, ayniqsa sovuq mavsumda.»"
+  },
+  {
+   "q": "Sitomegalovirus pnevmoniyasida qaysi dori ishlatiladi?",
+   "c": "Gansiklovir",
+   "w": [
+    "Oseltamivir",
+    "Baloksavir",
+    "Nirmatrelvir"
+   ],
+   "x": "«Davolash antiviral dorilar (gansiklovir, asiklovir).»"
+  },
+  {
+   "q": "Bolalarda krup chaqiradigan viruslar qaysi?",
+   "c": "Parainfluenza viruslari",
+   "w": [
+    "Gripp A va B viruslari",
+    "Qush grippi viruslari",
+    "Adenoviruslar va bokavirus"
+   ],
+   "x": "«Parainfluenza viruslari (1–4 turlar) bolalarda krup, bronxiolit va zotiljam chaqiradi.»"
+  },
+  {
+   "q": "Adenovirusli og'ir holatlarda qaysi dori ishlatiladi?",
+   "c": "Sidofovir",
+   "w": [
+    "Remdesivir",
+    "Palivizumab",
+    "Nirsevimab"
+   ],
+   "x": "«Maxsus davolash cheklangan (sidofovir og'ir holatlarda).»"
+  },
+  {
+   "q": "Og'ir o'pka shikastlanishi va yuqori letallik bilan kechadigan qush grippi viruslari qaysi?",
+   "c": "A(H5N1) va A(H7N9)",
+   "w": [
+    "Gripp A va B",
+    "SARS-CoV va MERS-CoV",
+    "Sin Nombre va Andes"
+   ],
+   "x": "«Qush grippi A(H5N1) va A(H7N9) viruslari og'ir o'pka shikastlanishi, o'tkir respirator distress sindromi va yuqori letallik bilan.»"
+  },
+  {
+   "q": "Qizamiq bilan kasallangan bolalarda o'limni nima kamaytiradi?",
+   "c": "A vitamini",
+   "w": [
+    "Kislorod terapiyasi",
+    "Kortikosteroidlar",
+    "Antibiotik"
+   ],
+   "x": "«A vitamini qizamiq bilan kasallangan bolalarda o'limni kamaytiradi.»"
+  },
+  {
+   "q": "Virusli pnevmoniyada eng sezgir tashxis usuli qaysi?",
+   "c": "Multipleks real vaqtli RT-PZR",
+   "w": [
+    "Tezkor antigen testlari",
+    "Retrospektiv serologiya",
+    "Rentgen yoki tomografiya"
+   ],
+   "x": "«Eng sezgir usul multipleks real vaqtli RT-PZR, ko'p virusni bir vaqtda aniqlaydi.»"
+  },
+  {
+   "q": "Virusli pnevmoniya bakterial zotiljamdan nimasi bilan farq qiladi?",
+   "c": "Balg'am va leykotsitoz kam",
+   "w": [
+    "Balg'am ko'p, leykotsitoz yuqori",
+    "Bir tomonlama infiltratlar",
+    "Isitma va yo'tal yo'q"
+   ],
+   "x": "«Bakterial zotiljamdan farqli, balg'am kam, leykotsitoz kam.»"
+  },
+  {
+   "q": "RSV profilaktikasi uchun qaysi monoklonal antitelolar ishlatiladi?",
+   "c": "Palivizumab va nirsevimab",
+   "w": [
+    "Oseltamivir va baloksavir",
+    "Gansiklovir va asiklovir",
+    "Nirmatrelvir va remdesivir"
+   ],
+   "x": "«Profilaktika uchun monoklonal antitelolar (palivizumab, nirsevimab) va yangi vaksinalar (keksalar va homiladorlar uchun) mavjud.»"
+  },
+  {
+   "q": "Qaysi protseduralar aerozol hosil qilib xavfli hisoblanadi?",
+   "c": "Intubatsiya va bronxoskopiya",
+   "w": [
+    "Burun-halqum surtmasi",
+    "Chiqindi dezinfeksiyasi",
+    "Namuna olish"
+   ],
+   "x": "«Aerozol hosil qiluvchi protseduralar (intubatsiya, bronxoskopiya) xavfli.»"
+  }
+ ]
+}

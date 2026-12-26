@@ -1,0 +1,532 @@
+{
+ "126": [
+  {
+   "q": "Pnevmokokklar qanday shakl va joylashishga ega?",
+   "c": "Lansetsimon juft kokklar",
+   "w": [
+    "Kapsulasiz juft kokklar",
+    "Silliq gumbazsimon kokklar",
+    "Mayda yaltiroq kokklar"
+   ],
+   "x": "«grammusbat, lansetsimon (nayza shaklidagi) juft joylashgan, kapsulali kokklar»"
+  },
+  {
+   "q": "Pnevmokokk kapsulasining asosiy vazifasi nima?",
+   "c": "Fagotsitozdan himoya qiladi",
+   "w": [
+    "Pnevmolizin hosil qiladi",
+    "Inulinni kislotagacha parchalaydi",
+    "Neyraminidaza hosil qiladi"
+   ],
+   "x": "«Kapsula virulentlik asosi: fagotsitozdan himoya qiladi.»"
+  },
+  {
+   "q": "Serotipni aniqlaydigan reaksiya qaysi?",
+   "c": "Kapsula bo'rtishi reaksiyasi",
+   "w": [
+    "Optoxin sinamasi",
+    "Safro eruvchanlik testi",
+    "Burri bo'yog'i"
+   ],
+   "x": "«Kapsula bo'rtishi (Quellung) reaksiyasi serotipni aniqlaydi.»"
+  },
+  {
+   "q": "Optoxin sinamasida pnevmokokk atrofida o'sish to'xtash zonasi qanday bo'ladi?",
+   "c": "14 mm dan katta",
+   "w": [
+    "10 mm dan katta",
+    "52 mm dan katta",
+    "0,5 mm dan katta"
+   ],
+   "x": "«qonli agarda optoxin diski atrofida 14 mm dan katta o'sish to'xtash zonasi paydo bo'ladi»"
+  },
+  {
+   "q": "Safro tuzlari ta'sirida pnevmokokkda nima ro'y beradi?",
+   "c": "Avtolizga uchrab eriydi",
+   "w": [
+    "Kapsulasini yo'qotadi",
+    "Gemolizi kuchayadi",
+    "Kapsulasi bo'rtadi"
+   ],
+   "x": "«Pnevmokokk safro tuzlari (natriy deoksixolat) ta'sirida avtolizga uchrab eriydi, suspenziya tiniqlashadi.»"
+  },
+  {
+   "q": "Pnevmokokkni viridans streptokokklardan farqlovchi biokimyoviy belgi qaysi?",
+   "c": "Inulin fermentlanishi",
+   "w": [
+    "Katalaza hosil qiladi",
+    "Oksidaza hosil qiladi",
+    "Spora hosil qiladi"
+   ],
+   "x": "«inulin fermentlanishi tashxisiy belgi, viridans fermentlamaydi»"
+  },
+  {
+   "q": "Pnevmolizin hujayra membranasiga qanday ta'sir qiladi?",
+   "c": "Kolesterolga bog'lanib, teshik hosil qiladi",
+   "w": [
+    "Sialik kislotani ajratib, retseptorlarni ochadi",
+    "Hujayra devorini eritib, toksin chiqaradi",
+    "Fagotsitozni to'sib, kapsula hosil qiladi"
+   ],
+   "x": "«Pnevmolizin kolesterolga bog'lanib, hujayra membranasida teshik hosil qiladi»"
+  },
+  {
+   "q": "Pnevmokokk IgA1 ni parchalab, nimani kamaytiradi?",
+   "c": "Shilliq qavat mahalliy himoyasini",
+   "w": [
+    "Kapsula polisaxaridini",
+    "Hujayra devori C-polisaxaridini",
+    "Kolonizatsiya va invaziyani"
+   ],
+   "x": "«Pnevmokokk IgA1 ni parchalab, shilliq qavat mahalliy himoyasini kamaytiradi va kolonizatsiyaga yordam beradi.»"
+  },
+  {
+   "q": "Pnevmokokk 52 °C haroratda qancha vaqtda o'ladi?",
+   "c": "10 daqiqada",
+   "w": [
+    "5 daqiqada",
+    "15 daqiqada",
+    "20 daqiqada"
+   ],
+   "x": "«Pnevmokokklar tashqi muhitda kam chidamli: 52 °C da 10 daqiqada o'ladi, quritishga sezgir»"
+  },
+  {
+   "q": "Everi, MakLeod va MakKarti 1944 yilda nimani isbotladi?",
+   "c": "DNK genetik material ekanligini",
+   "w": [
+    "Kapsula virulentlik asosi ekanligini",
+    "Optoxinga sezgirlikni",
+    "Antigen tuzilishini"
+   ],
+   "x": "«Everi, MakLeod va MakKarti (1944) DNK genetik material ekanligini isbotladi.»"
+  }
+ ],
+ "127": [
+  {
+   "q": "Pnevmokokk kasalliklaridan qaysi biri invaziv turga kiradi?",
+   "c": "Meningit",
+   "w": [
+    "Otit",
+    "Sinusit",
+    "Bronxit"
+   ],
+   "x": "«Pnevmokokk kasalliklari invaziv bo'lmagan (otit, sinusit, bronxit, noinvaziv pnevmoniya) va invaziv (bakteriemiya bilan pnevmoniya, meningit, sepsis, endokardit, artrit, peritonit) turlarga bo'linadi.»"
+  },
+  {
+   "q": "Pnevmokokk infeksiyasi qaysi yo'l bilan yuqadi?",
+   "c": "Havo-tomchi yo'li",
+   "w": [
+    "Gematogen yo'li",
+    "Aspiratsiya yo'li",
+    "Kolonizatsiya yo'li"
+   ],
+   "x": "«Yuqish havo-tomchi yo'li, yaqin kontakt (oila, bog'cha, kazarma, kasalxona).»"
+  },
+  {
+   "q": "Lobar pnevmoniyaning birinchi bosqichi qaysi?",
+   "c": "To'lib toshish",
+   "w": [
+    "Qizil gepatizatsiya",
+    "Kulrang gepatizatsiya",
+    "Hal bo'lish"
+   ],
+   "x": "«Bosqichlar: to'lib toshish, qizil gepatizatsiya, kulrang gepatizatsiya, hal bo'lish.»"
+  },
+  {
+   "q": "Pnevmokokk meningitida o'lim xavfi qancha?",
+   "c": "20-30 foiz",
+   "w": [
+    "5-10 foiz",
+    "50 foizgacha",
+    "10-14 foiz"
+   ],
+   "x": "«Eshitish yo'qolishi, nevrologik asoratlar va o'lim (20-30 foiz) xavfi yuqori.»"
+  },
+  {
+   "q": "Taloqsiz bemorlarda rivojlanadigan fulminant sepsis qanday qisqartma bilan ataladi?",
+   "c": "OPSI",
+   "w": [
+    "DIC",
+    "BSL-2",
+    "MIK"
+   ],
+   "x": "«Taloqsiz bemorlarda to'satdan fulminant sepsis (OPSI) rivojlanadi: yuqori isitma, shok, DIC, o'lim 50 foizgacha.»"
+  },
+  {
+   "q": "Bolalarda pnevmokokk infeksiyasi quloqqa osonroq o'tishining sababi nima?",
+   "c": "Eustaxiy nayi kalta va keng",
+   "w": [
+    "Eustaxiy nayi kalta va tor",
+    "Burun-halqum kolonizatsiyasi kam",
+    "Eshitish buzilishi kam kuzatiladi"
+   ],
+   "x": "«Eustaxiy nayi kalta va keng bo'lgani uchun burun-halqumdan infeksiya quloqqa osonroq o'tadi.»"
+  },
+  {
+   "q": "Pnevmokokk infeksiyasi uchun xavf guruhiga kiruvchi yosh qanday?",
+   "c": "2 yoshgacha va 65 yoshdan katta",
+   "w": [
+    "5 yoshgacha va 65 yoshdan katta",
+    "2 yoshgacha va 50 yoshdan katta",
+    "10 yoshgacha va 65 yoshdan katta"
+   ],
+   "x": "«Xavf guruhlari: 2 yoshgacha bolalar, 65 yoshdan katta keksalar, immun tanqislik, taloqsizlik.»"
+  },
+  {
+   "q": "Pnevmokokk meningitida deksametazon nimani kamaytiradi?",
+   "c": "Yallig'lanishni va eshitish yo'qolishini",
+   "w": [
+    "Chidamlilikni va kolonizatsiyani",
+    "Bakteriemiyani va aspiratsiyani",
+    "Tashuvchilikni va gripp xavfini"
+   ],
+   "x": "«deksametazon (antibiotikdan oldin yoki birga) yallig'lanishni va eshitish yo'qolishini kamaytiradi.»"
+  },
+  {
+   "q": "Gripp viruslari pnevmokokk adgeziyasini osonlashtirishda qaysi ferment orqali ta'sir qiladi?",
+   "c": "Neyraminidaza",
+   "w": [
+    "Autolizin",
+    "Pnevmolizin",
+    "Fagotsitoz"
+   ],
+   "x": "«Gripp virusi nafas yo'li epiteliysini shikastlab, neyraminidaza sialik kislotani ajratib, pnevmokokk adgeziyasini osonlashtiradi»"
+  },
+  {
+   "q": "Pnevmokokk kasalliklarining eng samarali profilaktikasi qaysi?",
+   "c": "Emlash",
+   "w": [
+    "Izolyatsiya",
+    "Chekishni to'xtatish",
+    "Qo'l gigienasi"
+   ],
+   "x": "«Eng samarali profilaktika - emlash (konyugat vaksina bolalarda, polisaxarid vaksina kattalarda)»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Pnevmokokk infeksiyasidan keyingi immunitet qanday xususiyatga ega?",
+   "c": "Serotip-spesifik va qisqa muddatli",
+   "w": [
+    "Serotip-spesifik va uzoq muddatli",
+    "Barcha serotipga qarshi himoya",
+    "Hujayraviy va xotirali"
+   ],
+   "x": "«Pnevmokokk infeksiyasidan keyin immunitet serotip-spesifik va qisqa muddatli, boshqa serotip bilan qayta kasallanish mumkin.»"
+  },
+  {
+   "q": "Polisaxarid vaksina (PPSV23) qanday immunitet hosil qiladi?",
+   "c": "T-mustaqil, xotirasiz",
+   "w": [
+    "T-bog'liq, xotirali",
+    "T-bog'liq, xotirasiz",
+    "T-mustaqil, xotirali"
+   ],
+   "x": "«Immunitet T-mustaqil, xotirasiz va 2 yoshgacha bolalarda samarasiz.»"
+  },
+  {
+   "q": "PPSV23 vaksinasi nechta serotipni saqlaydi?",
+   "c": "23 serotip",
+   "w": [
+    "13 serotip",
+    "15 serotip",
+    "20 serotip"
+   ],
+   "x": "«PPSV23 pnevmokokkning 23 serotip kapsula polisaxaridini saqlaydi.»"
+  },
+  {
+   "q": "Konyugat vaksinalarda polisaxarid qaysi tashuvchi oqsil bilan bog'langan?",
+   "c": "CRM197",
+   "w": [
+    "PspA",
+    "PsaA",
+    "Pnevmolizin"
+   ],
+   "x": "«Konyugat vaksinalarda polisaxarid tashuvchi oqsil (CRM197, difteriya anatoksini) bilan bog'langan.»"
+  },
+  {
+   "q": "Bolalarda konyugat vaksina qaysi sxema bo'yicha qilinadi?",
+   "c": "2, 4 va 12-15 oyda",
+   "w": [
+    "2, 6 va 12-15 oyda",
+    "3, 4 va 12-15 oyda",
+    "2, 4 va 6 oyda"
+   ],
+   "x": "«Bolalarda konyugat vaksina odatda 2, 4 va 12-15 oyda (yoki 2+1 sxema).»"
+  },
+  {
+   "q": "PCV bolalarda invaziv kasallikni qancha kamaytirdi?",
+   "c": "90 foizdan ko'proq",
+   "w": [
+    "50 foizdan ko'proq",
+    "80 foizdan ko'proq",
+    "70 foizdan ko'proq"
+   ],
+   "x": "«PCV bolalarda invaziv kasallikni 90 foizdan ko'proq kamaytirdi va jamoaviy immunitet (herd effect) orqali kattalarda ham kasallanishni pasaytirdi.»"
+  },
+  {
+   "q": "Taloq olinishidan necha hafta oldin emlash o'tkaziladi?",
+   "c": "2 hafta",
+   "w": [
+    "4 hafta",
+    "6 hafta",
+    "10 hafta"
+   ],
+   "x": "«Taloq olinishi yoki o'roqsimon hujayrali anemiya bor bemorlarga operatsiyadan 2 hafta oldin PCV va PPSV, meningokokk va gemofil vaksinalari beriladi.»"
+  },
+  {
+   "q": "Pnevmokokk meningitida qaysi antibiotiklar birga qo'llanadi?",
+   "c": "Seftriakson va vankomitsin",
+   "w": [
+    "Amoksitsillin va makrolid",
+    "Benzilpenitsillin va levofloksatsin",
+    "Moksifloksatsin va sefotaksim"
+   ],
+   "x": "«chidamlida seftriakson, sefotaksim, levofloksatsin, moksifloksatsin; meningitda seftriakson + vankomitsin»"
+  },
+  {
+   "q": "Yengil pnevmoniyada 5-7 kun qaysi antibiotik qo'llanadi?",
+   "c": "Amoksitsillin",
+   "w": [
+    "Seftriakson",
+    "Vankomitsin",
+    "Levofloksatsin"
+   ],
+   "x": "«Yengil pnevmoniya amoksitsillin (5-7 kun), o'rta va og'ir pnevmoniya vena orqali seftriakson, makrolid bilan, shifoxonada.»"
+  },
+  {
+   "q": "Penitsillinga chidamlilik qanday mexanizm orqali tarqaladi?",
+   "c": "Transformatsiya orqali",
+   "w": [
+    "Opsonizatsiya orqali",
+    "Fagotsitoz orqali",
+    "Konyugat vaksina orqali"
+   ],
+   "x": "«Chidamlilik PBP genlari mozaikasi, transformatsiya orqali tarqaladi.»"
+  },
+  {
+   "q": "PPSV23 vaksinasi xavf guruhlarida necha yildan keyin takrorlanishi mumkin?",
+   "c": "5 yildan keyin",
+   "w": [
+    "2 yildan keyin",
+    "3 yildan keyin",
+    "10 yildan keyin"
+   ],
+   "x": "«PPSV23 5 yildan keyin xavf guruhlarida takrorlanishi mumkin, konyugat vaksina odatda takrorlanmaydi.»"
+  }
+ ],
+ "129": [
+  {
+   "q": "Sifatsiz balg'am namunasi bilan qanday ish tutiladi?",
+   "c": "Rad etiladi",
+   "w": [
+    "Ekiladi",
+    "Sentrifugalanadi",
+    "Avtoklavlanadi"
+   ],
+   "x": "«Sifatsiz (so'lak) namuna rad etiladi. Antibiotikdan oldin olinishi kerak.»"
+  },
+  {
+   "q": "Bakteriologik likvor namunasi qanday sharoitda yetkaziladi?",
+   "c": "Sovutilmasdan, darhol yetkaziladi",
+   "w": [
+    "Sovutilib, darhol yetkaziladi",
+    "Sentrifugalanib, darhol yetkaziladi",
+    "Sovutilib, kechikib yetkaziladi"
+   ],
+   "x": "«Bakteriologik namuna xona haroratida (sovutilmasdan) darhol yetkaziladi, chunki pnevmokokk va meningokokk sovuqqa sezgir.»"
+  },
+  {
+   "q": "Meningit gumonida lumbal punksiya bilan nechta probirka likvor olinadi?",
+   "c": "3 probirka",
+   "w": [
+    "2 probirka",
+    "5 probirka",
+    "10 probirka"
+   ],
+   "x": "«Meningit gumonida lumbal punksiya bilan 3 probirka likvor olinadi: biokimyo, bakteriologiya, tsitologiya.»"
+  },
+  {
+   "q": "Kattalarda pnevmoniyada siydik antigeni testining sezgirligi qancha?",
+   "c": "70-80 foiz",
+   "w": [
+    "90-97 foiz",
+    "5-10 foiz",
+    "18-48 foiz"
+   ],
+   "x": "«Kattalarda pnevmoniyada sezgirlik 70-80 foiz, spesifiklik 90-97 foiz.»"
+  },
+  {
+   "q": "Pnevmokokk ekmalari necha soat inkubatsiya qilinadi?",
+   "c": "18-48 soat",
+   "w": [
+    "5-10 soat",
+    "1-2 soat",
+    "10-14 soat"
+   ],
+   "x": "«Material qonli agar (5 foiz qo'y qoni) va shokolad agarga ekiladi, 37 °C da 5-10 foiz CO2 da 18-48 soat.»"
+  },
+  {
+   "q": "Safro testida suspenziyaga qaysi modda qo'shiladi?",
+   "c": "Natriy deoksixolat",
+   "w": [
+    "Gentamitsin diski",
+    "Oksasillin suspenziyasi",
+    "Eritromitsin diski"
+   ],
+   "x": "«Safro testi: 10 foizli natriy deoksixolat qo'shilganda suspenziya tiniqlashadi.»"
+  },
+  {
+   "q": "Quellung reaksiyasida kapsula antitelolari bilan aralashtirilganda kapsula qanday ko'rinadi?",
+   "c": "Yorqin va keng ko'rinadi",
+   "w": [
+    "Mayda va yaltiroq ko'rinadi",
+    "Yorqin va mayda ko'rinadi",
+    "Mayda va keng ko'rinadi"
+   ],
+   "x": "«pnevmokokk polivalent yoki monovalent kapsula antitelolari bilan aralashtirilganda kapsula yorqin va keng ko'rinadi.»"
+  },
+  {
+   "q": "Penitsillinga sezgirlik qaysi disk bilan skrining qilinadi?",
+   "c": "Oksasillin diski",
+   "w": [
+    "Optoxin diski",
+    "Gentamitsin diski",
+    "Tetratsiklin diski"
+   ],
+   "x": "«Penitsillinga sezgirlik oksasillin diski (1 mkg) bilan skrining, MIK (E-test, suyultirish) bilan aniqlanadi.»"
+  },
+  {
+   "q": "Tashqi quloq kanali ajralmasi tashxisiy emasligining sababi nima?",
+   "c": "Normal flora bilan ifloslangan",
+   "w": [
+    "Antibiotikdan keyin olinadi",
+    "Optoxinga chidamli",
+    "Sifatsiz balg'am rad etiladi"
+   ],
+   "x": "«Tashqi quloq kanali ajralmasi tashxisiy emas, normal flora bilan ifloslangan.»"
+  },
+  {
+   "q": "Likvor va qon musbat natijasi qanday xabar qilinadi?",
+   "c": "Telefon orqali darhol",
+   "w": [
+    "Sifat nazorati orqali",
+    "Referens laboratoriyaga yuboriladi",
+    "Epidemiologik tizimga yuboriladi"
+   ],
+   "x": "«Likvor va qon musbat natijasi shifokorga darhol telefon orqali xabar qilinadi.»"
+  }
+ ],
+ "130": [
+  {
+   "q": "Pnevmokokkni tekshirishning umumiy davomiyligi qancha?",
+   "c": "2-4 kun",
+   "w": [
+    "5-7 kun",
+    "1-2 kun",
+    "10-14 kun"
+   ],
+   "x": "«Har bosqich vaqti va maqsadi aniq, umumiy davomiyligi 2-4 kun.»"
+  },
+  {
+   "q": "Bosqichlar sxemasida 3-kunda qaysi testlar o'tkaziladi?",
+   "c": "Optoxin, safro, antibiogramma",
+   "w": [
+    "Koloniyalarni baholash, sof kultura",
+    "Material qabul, Gram surtma, ekish",
+    "Natija, serotip, hisobot"
+   ],
+   "x": "«2-kun: koloniyalarni baholash, dastlabki testlar, sof kultura. 3-kun: optoxin, safro, antibiogramma. 4-kun: natija, serotip va hisobot.»"
+  },
+  {
+   "q": "Siydik va likvorda pnevmokokk antigeni qancha vaqtda aniqlanadi?",
+   "c": "15 daqiqada",
+   "w": [
+    "1 soatda",
+    "18-24 soatda",
+    "48-72 soatda"
+   ],
+   "x": "«Siydik va likvorda pnevmokokk antigenini immunoxromatografiya yoki lateks bilan 15 daqiqada aniqlash mumkin.»"
+  },
+  {
+   "q": "Ekilgan material qancha vaqt inkubatsiya qilinadi?",
+   "c": "18-24 soat",
+   "w": [
+    "2-4 soat",
+    "48-72 soat",
+    "1-2 soat"
+   ],
+   "x": "«Material qonli agar, shokolad agar va (kerak bo'lsa) selektiv agarga ekiladi, 5-10 foiz CO2 da 37 °C da 18-24 soat inkubatsiya qilinadi.»"
+  },
+  {
+   "q": "Katalaza testi bilan qaysi bakteriyalar rad etiladi?",
+   "c": "Stafilokokklar",
+   "w": [
+    "Pnevmokokklar",
+    "Diplokokklar",
+    "Leykotsitlar"
+   ],
+   "x": "«Gram surtma, katalaza (manfiy) testi bilan stafilokokklar rad etiladi.»"
+  },
+  {
+   "q": "Oksasillin zonasi 20 mm dan kichik bo'lsa, nima aniqlanadi?",
+   "c": "Penitsillin va seftriakson MIK",
+   "w": [
+    "Optoxin zonasi va safro erishi",
+    "Serotip va lateks",
+    "Katalaza va oksidaza"
+   ],
+   "x": "«Oksasillin zonasi <20 mm bo'lsa, penitsillin va seftriakson (sefotaksim) MIK aniqlanadi (E-test, mikrosuyultirish)»"
+  },
+  {
+   "q": "Serotip aniqlash natijasi qaysi sohada ishlatiladi?",
+   "c": "Epidemiologik kuzatuv",
+   "w": [
+    "Klinik davo tanlash",
+    "Qaror qabul qilish",
+    "Material qabul qilish"
+   ],
+   "x": "«Natija epidemiologik kuzatuv va vaksina samaradorligini baholash uchun ishlatiladi.»"
+  },
+  {
+   "q": "Meningitda ekish natijasi qancha vaqtda tayyor bo'ladi?",
+   "c": "24-48 soatda",
+   "w": [
+    "1 soatda",
+    "15 daqiqada",
+    "18-24 soatda"
+   ],
+   "x": "«antibiotik darhol boshlanadi. Ekish natijasi 24-48 soatda. Likvor sitologiyasi (neytrofillar), glyukoza pasayishi»"
+  },
+  {
+   "q": "Davo de-eskalatsiyasi nimani anglatadi?",
+   "c": "Keng spektrdan tor spektrga o'tish",
+   "w": [
+    "Tor spektrdan keng spektrga o'tish",
+    "Antibiotikni darhol boshlash",
+    "Natijani telefon orqali xabar qilish"
+   ],
+   "x": "«Davo tuzatiladi (de-eskalatsiya: keng spektrdan tor spektrga). Laborator natijalar vaqtida berilishi davoning samarasini oshiradi.»"
+  },
+  {
+   "q": "Antibiogramma uchun suspenziya qaysi zichlikda tayyorlanadi?",
+   "c": "0,5 Makfarland",
+   "w": [
+    "1 Makfarland",
+    "2 Makfarland",
+    "5 Makfarland"
+   ],
+   "x": "«0,5 Makfarland suspenziya, qonli Myuller-Xinton agariga ekilib, oksasillin 1 mkg disk (penitsillin skrining)»"
+  },
+  {
+   "q": "Mikroskopiyada diplokokk ko'rilsa, qaysi testlar tezlashtiriladi?",
+   "c": "Optoxin va safro testlari",
+   "w": [
+    "Serotip aniqlash",
+    "MIK va molekulyar tekshiruv",
+    "Qayta ajratish"
+   ],
+   "x": "«mikroskopiyada diplokokk ko'rilsa, optoxin va safro testlari tezlashtiriladi»"
+  }
+ ]
+}

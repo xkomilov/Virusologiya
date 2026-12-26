@@ -1,0 +1,128 @@
+{
+ "number": 142,
+ "title": "142. Virus saqlovchi biomaterialning sachrashi natijasida yuzaga kelgan avariya vaziyatida xodimning harakat algoritmi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus saqlovchi biomaterialning sachrashi virusologik laboratoriyadagi eng ko'p uchraydigan avariyalardan biri bo'lib, xodimning terisi, shilliq qavati, kiyimi, ish yuzalari va havo ifloslanishiga olib kelishi mumkin. Aniq harakat algoritmi xavfni kamaytiradi, tarqalishni to'xtatadi va xodimni himoyalaydi. [1, 2]",
+    "Ushbu mavzuda sachrashning xavfi, birinchi daqiqalardagi harakatlar, xodim va atrofdagilarni himoya qilish, zonani ajratish, dezinfeksiya, tozalash, himoya vositalari, ta'sir turlari bo'yicha ish, xabar berish, tibbiy kuzatuv, hujjatlashtirish va profilaktika ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sachrash xavfi",
+   "content": [
+    "Sachragan material teri, ko'z, og'iz va burun shilliq qavatlariga tushsa, infeksiya yuqishi mumkin. Mayda tomchilar aerozol hosil qiladi, bu nafas yo'llari orqali yuqish xavfini oshiradi. Xavf virus xavf guruhi, material hajmi va konsentratsiyasi, sachrash joyiga bog'liq. [1, 2]",
+    "Biologik xavfsizlik shkafi ichidagi sachrash tashqarisidan ancha xavfsizroq, chunki havo oqimi aerozolni ushlaydi. Markazdan qochirma, pipetkalash va idish ochishda sachrash ehtimoli yuqori. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Birinchi harakatlar",
+   "content": [
+    "Sachrashni sezgan xodim ishni to'xtatadi, o'zi va atrofdagilarni ogohlantiradi, nafasni tutib, aerozol tarqalishini kamaytirish uchun harakatni cheklaydi. Ifloslangan qo'llar boshqa buyumlarga tegmaydi. Avval o'zining va boshqalarning xavfsizligi baholanadi. [1, 2]",
+    "Aerozol hosil bo'lgan bo'lsa, xonadan chiqiladi, eshik yopiladi va aerozol cho'kishi uchun kamida 30 daqiqa kutiladi. Xonaga kirish taqiqlanadi, kirishga ogohlantirish belgisi osiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xodimni himoya qilish va birinchi yordam",
+   "content": [
+    "Ifloslangan xodimning terisi sovun va oqar suv bilan kamida 15 daqiqa yuviladi, antiseptik qo'llanadi. Ko'zga tushsa, ko'z yuvish vositasi yoki oqar suv bilan 15 daqiqa yuviladi, kontakt linzalar olib tashlanadi. Og'izga tushsa, ko'p suv bilan chayiladi. [1, 4]",
+    "Ifloslangan kiyim va himoya vositalari ehtiyotkorlik bilan (tashqi tomoni ichkariga) yechiladi va xavfli chiqindi idishiga solinadi yoki dezinfeksiya qilinadi. Xodim yuviladi va toza kiyim kiyadi. Zarur bo'lsa, shoshilinch dush ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zonani ajratish va xabar berish",
+   "content": [
+    "Sachrash joyi ajratiladi, ogohlantirish belgisi qo'yiladi, boshqa xodimlar ruxsatsiz kirmaydi. Voqea darhol laboratoriya rahbari, biologik xavfsizlik mas'uli va ish xavfsizligi xizmatiga xabar qilinadi. Yuqori xavfli viruslarda tegishli maxsus bo'limlar chaqiriladi. [1, 2]",
+    "Xabar berish vaqtini yo'qotmasdan, aniq va to'liq bo'lishi kerak: nima to'kildi, qancha, qayerda, kim ta'sirga uchradi. Sukut saqlash yoki yashirish xavfni oshiradi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Tozalash uchun tayyorgarlik",
+   "content": [
+    "Tozalash uchun to'liq himoya vositalari kiyiladi: xalat (suv o'tkazmaydigan), ikki juft qo'lqop, ko'zoynak yoki yuz qalqoni, niqob yoki respirator, bahila. Avariya to'plamidan dezinfektant, yutuvchi material (salfetkalar), qisqich, chiqindi qoplari, belgilar olinadi. [1, 3]",
+    "Aerozol xavfi bo'lsa, respirator (N95/FFP2 yoki FFP3) majburiy. Tozalovchi xodim ham o'qitilgan bo'lishi kerak. Ikkinchi shaxs (kuzatuvchi) xavfsizlik uchun yordam beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya va tozalash algoritmi",
+   "content": [
+    "Sachragan material dezinfektantga namlangan yutuvchi materialdan qoplama bilan yopiladi (yuqorida chetidan markazga). Dezinfektant virusga mos tanlanadi: natriy gipoxlorit (0,5–1 foiz, qon bo'lsa yuqoriroq), spirt (qobiqli viruslar), boshqa tasdiqlangan vositalar. [1, 3]",
+    "Ta'sir vaqti saqlanadi (odatda 15–30 daqiqa). Keyin material chetidan markazga yig'iladi, o'tkir parchalar qisqich yoki cho'tka bilan olinadi (qo'l bilan emas) va xavfli chiqindi idishiga solinadi. Joy yana dezinfektant bilan artiladi, oxirida toza suv bilan. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik shkafi ichidagi sachrash",
+   "content": [
+    "Shkaf ichida sachrash bo'lsa, shkaf ishlashda qoladi (to'xtatilmaydi), to'kilgan joy dezinfektant bilan yopiladi va tozalanadi. Shkaf ichidagi barcha buyumlar dezinfeksiya qilinadi. Qo'lqoplar almashtiriladi. Havo oqimi buzilmasligi uchun tez harakatlar qilinmaydi. [1, 2]",
+    "Tozalangach, shkaf ichi dezinfeksiya qilinadi va bir muddat ishlatiladi (havo tozalanishi). Agar sachrash shkafning ichki qismlariga yoki filtrga o'tgan bo'lsa, mutaxassis tekshiruvi talab qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Markazdan qochirma va idish sinishi",
+   "content": [
+    "Markazdan qochirmada idish sinishi gumon qilinsa, qopqoq yopiq holda aerozol cho'kishi uchun 30 daqiqa kutiladi. Keyin himoya vositalarida qopqoq ochiladi, parchalar qisqichda olinadi, idish va rotor dezinfektantda ishlanadi yoki avtoklavlanadi. [1, 2]",
+    "Germetik stakanlar xavfni kamaytiradi. Sinik shishalar va to'kilgan material shkafda ishlanadi. Voqea jurnalga yoziladi va uskuna tekshiriladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Qon va yuqori xavfli material sachrashi",
+   "content": [
+    "Qon bilan sachrash OIV, gepatit B va C xavfi tufayli alohida ehtiyot talab qiladi. Yuqori xavfli viruslar (Ebola, Qrim-Kongo, chechak) bilan avariyada oldindan belgilangan maxsus reja (to'rtinchi daraja laboratoriyasi) bajariladi, xodimlar ajratiladi, tashqaridan yordam chaqiriladi. [4, 6]",
+    "Bunday hollarda hududni to'liq evakuatsiya qilish, dezinfeksiyaning kengaytirilgan usullari (fumigatsiya) va tibbiy kuzatuv qo'llanadi. Qo'shimcha mutaxassislar tortiladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Chiqindi va jihozlarni qayta ishlash",
+   "content": [
+    "Tozalash materiallari, ifloslangan himoya vositalari va chiqindi paketlari xavfli chiqindi sifatida avtoklavlanadi yoki yoqiladi. Qayta ishlatiladigan asboblar dezinfeksiya qilinadi. Chiqindi paketlari mahkam yopiladi va belgilanadi. [1, 3]",
+    "Tozalashdan keyin xodimlar himoya vositalarini ketma-ketlikda yechib, qo'lni yuvadi. Avariya to'plami to'ldiriladi. Joy tekshiriladi va faqat dezinfeksiya tasdiqlangandan keyin qayta ishlatiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Tibbiy kuzatuv va profilaktika",
+   "content": [
+    "Ta'sirga uchragan xodim tibbiy ko'rikdan o'tadi, kontakt xavfi baholanadi. Manba material OIV, gepatit B va C uchun tekshiriladi (iloji bo'lsa). OIV ga qarshi postekspozitsion profilaktika imkon qadar tezroq (ideal 2 soat, 72 soatgacha) boshlanadi. [4, 8]",
+    "Gepatit B ga qarshi emlash holati tekshiriladi, kerak bo'lsa vaksina va immunoglobulin beriladi. Xodim kuzatuvga olinadi: boshlang'ich va keyingi serologik tekshiruvlar (6 hafta, 3 va 6 oy). Belgilar paydo bo'lsa, darhol murojaat qiladi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish va tahlil",
+   "content": [
+    "Voqea yozma shaklda yoziladi: vaqt, joy, material, hajm, ishtirokchilar, qilingan ishlar, natijalar. Yozuv rahbariyatga va ish xavfsizligi xizmatiga topshiriladi. Tahlil sabablarni va takrorlanmaslik choralarini aniqlaydi. [1, 9]",
+    "Tuzatuvchi va profilaktik harakatlar belgilanadi: o'qitish, ish usulini o'zgartirish, jihozlarni yaxshilash. Ma'lumotlar maxfiy saqlanadi, xodimlar jazodan qo'rqmasdan xabar berishga undanadi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Avariya to'plami va mashqlar",
+   "content": [
+    "Avariya to'plami har laboratoriyada bo'lishi, oson topiladigan joyda saqlanishi kerak: himoya vositalari, dezinfektant, yutuvchi material, qisqich va cho'tka, chiqindi qoplari, ogohlantirish belgilari, ko'z yuvish vositasi, birinchi yordam to'plami. Uning to'liqligi muntazam tekshiriladi. [1, 3]",
+    "Xodimlar algoritmni bilishi uchun mashqlar o'tkaziladi (sachrash simulyatsiyasi). Mashqlar natijasi tahlil qilinadi, algoritm yangilanadi. Algoritm yozma ko'rinishda ish joyida osilgan bo'ladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Sachrashni kamaytirish: biologik xavfsizlik shkafida ishlash, germetik idishlar, sekin pipetkalash, filtrli uchlar, to'g'ri markazdan qochirish texnikasi, ortiqcha hajmni to'ldirmaslik, idishlarni qopqog'ini ehtiyotkorlik bilan ochish, tartibli ish joyi. [1, 2]",
+    "Xodimlar tayyorgarligi, charchoqni boshqarish, ish hajmini me'yorda ushlash ham profilaktikaning bir qismi. Xavf baholash muntazam yangilanadi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus saqlovchi biomaterial sachraganda xodim ishni to'xtatadi, o'zi va boshqalarni ogohlantiradi, aerozol cho'kishini kutadi, terini yoki shilliq qavatni yuvadi, zonani ajratadi, xabar beradi va to'liq himoya vositalarida dezinfektant bilan ta'sir vaqtini saqlagan holda tozalaydi. Tibbiy kuzatuv, profilaktika, hujjatlashtirish va mashqlar avariya oqibatini kamaytiradi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015."
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "146": [
+  {
+   "q": "RNK tarkibidagi pentoza shakar qaysi?",
+   "c": "Riboza",
+   "w": [
+    "Dezoksiriboza",
+    "Fosfat guruhi",
+    "Gidroksil guruhi"
+   ],
+   "x": "«RNK da pentoza shakar riboza (2' holatida gidroksil guruhi bor)»"
+  },
+  {
+   "q": "Timin qaysi azot asosining metillangan shakli?",
+   "c": "Uratsil",
+   "w": [
+    "Adenin",
+    "Guanin",
+    "Sitozin"
+   ],
+   "x": "«Timin uratsilning metillangan shakli.»"
+  },
+  {
+   "q": "DNK da 2'-OH guruhining yo'qligi nimani oshiradi?",
+   "c": "Gidrolizga chidamlilikni",
+   "w": [
+    "Mutatsiya tezligini",
+    "Replikatsiya tezligini",
+    "Transkripsiya tezligini"
+   ],
+   "x": "«2'-OH yo'qligi gidrolizga chidamlilikni oshiradi»"
+  },
+  {
+   "q": "Reoviruslar genomidagi RNK zanjir soni bo'yicha qanday?",
+   "c": "Ikki zanjirli",
+   "w": [
+    "Bir zanjirli",
+    "Chiziqli bir zanjirli",
+    "Halqasimon bir zanjirli"
+   ],
+   "x": "«Ayrim viruslarda RNK ikki zanjirli bo'ladi (reoviruslar).»"
+  },
+  {
+   "q": "Inson genomining hajmi qancha?",
+   "c": "Taxminan 3 milliard juft asos",
+   "w": [
+    "Taxminan 3 ming juft asos",
+    "Taxminan 32 ming nukleotid",
+    "Yuzlab ming juft asos"
+   ],
+   "x": "«Hujayra DNK si juda uzun (inson genomi taxminan 3 milliard juft asos)»"
+  },
+  {
+   "q": "RNK viruslari replikatsiyada qaysi fermentni ishlatadi?",
+   "c": "RNK-bog'liq RNK-polimeraza",
+   "w": [
+    "DNK-polimeraza",
+    "Teskari transkriptaza",
+    "Ribonukleaza"
+   ],
+   "x": "«RNK viruslari RNK-bog'liq RNK-polimeraza (RdRp) ishlatadi»"
+  },
+  {
+   "q": "RNK-polimerazaning (RdRp) qaysi xususiyati mutatsiya tezligini oshiradi?",
+   "c": "Korrekturaga ega emas",
+   "w": [
+    "Ekzonukleaza bor",
+    "Xatolarni tuzatadi",
+    "Yadroda ko'payadi"
+   ],
+   "x": "«u odatda korrekturaga ega emas (koronaviruslarda ekzonukleaza bor)»"
+  },
+  {
+   "q": "Poks viruslarning ko'payishi ko'p DNK viruslaridan nimasi bilan farq qiladi?",
+   "c": "Sitoplazmada o'z fermentlari",
+   "w": [
+    "Yadroda hujayra fermentlari",
+    "Yadroda o'z fermentlari",
+    "Sitoplazmada hujayra fermentlari"
+   ],
+   "x": "«Poks viruslar sitoplazmada o'z fermentlari bilan.»"
+  },
+  {
+   "q": "Segmentlangan RNK genomlar qanday hodisaga imkon beradi?",
+   "c": "Reassortatsiyaga",
+   "w": [
+    "Korrekturaga",
+    "Transkripsiyaga",
+    "Latent infeksiyaga"
+   ],
+   "x": "«Segmentlangan RNK genomlar reassortatsiyaga imkon beradi»"
+  },
+  {
+   "q": "RNK ajratishda RNKazalarni inaktivlash uchun nima ishlatiladi?",
+   "c": "Guanidin buferi",
+   "w": [
+    "Lizis buferi",
+    "DNKazali ishlov",
+    "Filtrli uchlar"
+   ],
+   "x": "«RNK ajratishda RNKazalarni inaktivlovchi guanidin buferi ishlatiladi»"
+  },
+  {
+   "q": "mRNK vaksinalarni saqlash uchun nima talab qilinadi?",
+   "c": "Sovuq zanjir",
+   "w": [
+    "Filtrli uchlar",
+    "Guanidin buferi",
+    "Lizis buferi"
+   ],
+   "x": "«lekin saqlash uchun sovuq zanjir talab qilinadi, chunki RNK beqaror»"
+  }
+ ],
+ "147": [
+  {
+   "q": "Postanalitik bosqichdagi xatolar qancha ulushgacha bo'ladi?",
+   "c": "15–20 foizgacha",
+   "w": [
+    "10–15 foizgacha",
+    "60–70 foizgacha",
+    "1–4 foizgacha"
+   ],
+   "x": "«Bu xatolar 15–20 foizgacha bo'ladi.»"
+  },
+  {
+   "q": "Preanalitik bosqichda laboratoriya nazorati nega cheklangan?",
+   "c": "Jarayonning bir qismi laboratoriyadan tashqarida",
+   "w": [
+    "Namuna rad qilinishi ko'pligi sababli",
+    "Xodimlar emlanmagani sababli",
+    "Natija kechikishi sababli"
+   ],
+   "x": "«chunki jarayonning bir qismi laboratoriyadan tashqarida»"
+  },
+  {
+   "q": "Nerv infeksiyalarida virusologik tahlil uchun qaysi namuna olinadi?",
+   "c": "Likvor",
+   "w": [
+    "Najas",
+    "Zardob",
+    "Plazma"
+   ],
+   "x": "«nerv infeksiyalari uchun likvor»"
+  },
+  {
+   "q": "Analitik bosqichdagi xatolar nima bilan aniqlanadi?",
+   "c": "Ichki nazorat",
+   "w": [
+    "Tashqi baholash",
+    "Levi-Jennings grafiklari",
+    "Postanalitik hisobot"
+   ],
+   "x": "«Bu xatolar odatda 10–15 foizni tashkil etadi va ichki nazorat bilan aniqlanadi.»"
+  },
+  {
+   "q": "Nazorat natijasi kutilganidan chetlansa, nima qilinadi?",
+   "c": "Seriya natijalari chiqarilmaydi",
+   "w": [
+    "Natijalar shifokorga yuboriladi",
+    "Namuna yo'q qilinadi",
+    "Sabab aniqlanmaydi"
+   ],
+   "x": "«Nazorat natijasi kutilganidan chetlansa, seriya natijalari chiqarilmaydi, sabab aniqlanadi.»"
+  },
+  {
+   "q": "Tashqi sifat baholashda laboratoriya nima qiladi?",
+   "c": "Nomalum namunalarni tahlil qiladi",
+   "w": [
+    "Bemor namunalarini saqlaydi",
+    "Namunani yo'q qiladi",
+    "Jihozlarni kalibrovkalaydi"
+   ],
+   "x": "«nomalum namunalarni tahlil qilib, natijani boshqa laboratoriyalar bilan solishtiradi»"
+  },
+  {
+   "q": "Usulni tasdiqlash (validatsiya) nimalarni o'z ichiga oladi?",
+   "c": "Sezgirlik, o'ziga xoslik, aniqlik",
+   "w": [
+    "Sezgirlik, kalibrovka, nazorat",
+    "Aniqlik, izlanuvchanlik, rozilik",
+    "O'ziga xoslik, hajm, muddat"
+   ],
+   "x": "«(validatsiya: sezgirlik, o'ziga xoslik, aniqlik)»"
+  },
+  {
+   "q": "PZR musbat natijasi nimani bildiradi?",
+   "c": "Virus genomi bor",
+   "w": [
+    "Virus yuqumliligi kafolatlangan",
+    "Erta davr natijasi",
+    "Namuna sifatsizligi"
+   ],
+   "x": "«PZR musbat — virus genomi bor, lekin yuqumlilikni kafolatlamaydi»"
+  },
+  {
+   "q": "Tahlildan keyin namunalar odatda qancha muddat saqlanadi?",
+   "c": "1–4 hafta",
+   "w": [
+    "10–15 hafta",
+    "15–20 hafta",
+    "3–7 hafta"
+   ],
+   "x": "«belgilangan muddatda (odatda 1–4 hafta, virusologiyada ko'proq) saqlanadi»"
+  },
+  {
+   "q": "Kritik natijalar kimga darhol xabar qilinadi?",
+   "c": "Mas'ul shifokor va epidemiologga",
+   "w": [
+    "Bemorga va xodimlarga",
+    "Laboratoriya xodimlariga",
+    "Namuna yuborgan laboratoriyaga"
+   ],
+   "x": "«darhol mas'ul shifokor va epidemiologga telefon yoki rasmiy kanal orqali xabar qilinadi»"
+  }
+ ],
+ "148": [
+  {
+   "q": "Miqdoriy HBsAg qanday standart bilan kalibrovka qilinadi?",
+   "c": "JSST xalqaro standarti",
+   "w": [
+    "Ishlab chiqaruvchi standarti",
+    "Ichki nazorat namunasi",
+    "HBV DNK standarti"
+   ],
+   "x": "«JSST xalqaro standarti bilan kalibrovka qilinadi»"
+  },
+  {
+   "q": "Haqiqiy replikatsiyani aks ettiruvchi HBsAg manbai qaysi?",
+   "c": "cccDNK dan transkripsiya qilingan mRNK",
+   "w": [
+    "Xo'jayin genomiga qo'shilgan HBV DNK",
+    "Virionlardan tashqari bo'sh zarrachalar",
+    "Virus qobig'idagi oqsil zarrachalari"
+   ],
+   "x": "«Qondagi HBsAg ikki manbadan: yadroli cccDNK dan transkripsiya qilingan mRNK (haqiqiy replikatsiya)»"
+  },
+  {
+   "q": "Qaysi chegaralar noaktiv tashuvchilarni faol gepatitdan ajratishga yordam beradi?",
+   "c": "qHBsAg <1000 IU/ml va HBV DNK <2000 IU/ml",
+   "w": [
+    "qHBsAg <2000 IU/ml va HBV DNK <1000 IU/ml",
+    "qHBsAg <100 IU/ml va HBV DNK <1000 IU/ml",
+    "qHBsAg <1500 IU/ml va HBV DNK <20000 IU/ml"
+   ],
+   "x": "«qHBsAg <1000 IU/ml va HBV DNK <2000 IU/ml noaktiv tashuvchilarni faol gepatitdan ajratishga yordam beradi»"
+  },
+  {
+   "q": "Peginterferon davosining 12-haftasida qHBsAg qancha bo'lsa, davo to'xtatilishi mumkin?",
+   "c": "1500 IU/ml dan yuqori",
+   "w": [
+    "20000 IU/ml dan yuqori",
+    "1000 IU/ml dan yuqori",
+    "100 IU/ml dan yuqori"
+   ],
+   "x": "«12-haftada qHBsAg 1500 IU/ml dan yuqori bo'lsa (A/B genotip) yoki kamaymasa, davo to'xtatilishi mumkin»"
+  },
+  {
+   "q": "Nukleozid analoglar davosida qHBsAg yiliga qancha kamayadi?",
+   "c": "0,1–0,2 log",
+   "w": [
+    "0,5–1 log",
+    "0,4–0,5 log",
+    "4–5 log"
+   ],
+   "x": "«qHBsAg sekin kamayadi (yiliga 0,1–0,2 log)»"
+  },
+  {
+   "q": "Funksional tuzalish deb nima ataladi?",
+   "c": "HBsAg yo'qolishi",
+   "w": [
+    "HBV DNK yo'qolishi",
+    "HBeAg yo'qolishi",
+    "ALT normallashishi"
+   ],
+   "x": "«HBsAg yo'qolishi (serokonversiya anti-HBs bilan yoki holda) funksional tuzalish deb ataladi»"
+  },
+  {
+   "q": "Funksional tuzalishdan keyin ham jigarda nima qoladi?",
+   "c": "HBV DNK",
+   "w": [
+    "Anti-HBs",
+    "HBeAg",
+    "HBsAg"
+   ],
+   "x": "«Funksional tuzalishdan keyin ham HBV DNK jigarda qoladi.»"
+  },
+  {
+   "q": "Yuqori qHBsAg qanday xavf bilan bog'liq?",
+   "c": "Jigar saratoni va sirroz xavfi",
+   "w": [
+    "HBsAg yo'qolishi ehtimoli",
+    "Relaps xavfining kamayishi",
+    "Noaktiv tashuvchi holati"
+   ],
+   "x": "«yuqori qHBsAg esa jigar saratoni va sirroz xavfi bilan bog'liq»"
+  },
+  {
+   "q": "Immun tolerantlik fazasida ALT qanday bo'ladi?",
+   "c": "Normal",
+   "w": [
+    "Yuqori",
+    "Past",
+    "Juda yuqori"
+   ],
+   "x": "«immun tolerantlik (HBeAg+, HBV DNK yuqori, ALT normal, qHBsAg juda yuqori»"
+  },
+  {
+   "q": "HBsAg ning «a» determinantidagi mutatsiyalar test natijasiga qanday ta'sir qiladi?",
+   "c": "Yolg'on salbiy natija beradi",
+   "w": [
+    "Yolg'on musbat natija beradi",
+    "Sezgirlikni oshiradi",
+    "Kanca effektini yo'qotadi"
+   ],
+   "x": "«ayrim testlarning sezgirligini kamaytiradi va yolg'on salbiy natija beradi»"
+  }
+ ],
+ "149": [
+  {
+   "q": "Drosha/DGCR8 kompleksi birlamchi miRNK ni qanday molekulaga kesadi?",
+   "c": "Prekursor pre-miRNK",
+   "w": [
+    "Yetuk ikki zanjirli miRNK",
+    "Birlamchi pri-miRNK",
+    "RISC kompleksi"
+   ],
+   "x": "«Drosha/DGCR8 kompleksi uni prekursor (pre-miRNK, ~70 nt) ga kesadi»"
+  },
+  {
+   "q": "Eksportin-5 qanday vazifani bajaradi?",
+   "c": "Prekursorni sitoplazmaga chiqaradi",
+   "w": [
+    "Pri-miRNK ni yadroda kesadi",
+    "Yetuk miRNK hosil qiladi",
+    "mRNK ni parchalaydi"
+   ],
+   "x": "«Eksportin-5 uni sitoplazmaga chiqaradi»"
+  },
+  {
+   "q": "Yetuk miRNK mRNK ning qaysi sohasiga bog'lanadi?",
+   "c": "3'-UTR sohasiga",
+   "w": [
+    "Prekursor sohasiga",
+    "Stem-loop sohasiga",
+    "Sitoplazma sohasiga"
+   ],
+   "x": "«mRNK ning 3'-UTR sohasidagi komplementar ketma-ketlikka bog'lanib»"
+  },
+  {
+   "q": "Qaysi miRNK gepatit C virusi replikatsiyasi uchun zarur?",
+   "c": "miR-122",
+   "w": [
+    "miR-21",
+    "miR-16",
+    "miR-451"
+   ],
+   "x": "«miR-122 gepatit C virusi replikatsiyasi uchun zarur»"
+  },
+  {
+   "q": "Miravirsen qanday vosita?",
+   "c": "Anti-miR-122",
+   "w": [
+    "miRNK mimiklari",
+    "Stem-loop primer",
+    "Spike-in miRNK"
+   ],
+   "x": "«miravirsen (anti-miR-122) gepatit C da sinaldi»"
+  },
+  {
+   "q": "Plazma uchun qaysi antikoagulyant PZR ni inhibirlaydi?",
+   "c": "Geparin",
+   "w": [
+    "EDTA",
+    "Sitrat",
+    "Fenol"
+   ],
+   "x": "«Plazma uchun EDTA yoki sitrat (geparin PZR ni inhibirlaydi)»"
+  },
+  {
+   "q": "MikroRNK ni aniqlashning asosiy usuli qaysi?",
+   "c": "Stem-loop RT-qPZR",
+   "w": [
+    "Keyingi avlod sekvenslash",
+    "Mikromassiv",
+    "Digital PZR"
+   ],
+   "x": "«Aniqlash usullari: stem-loop RT-qPZR (asosiy), mikromassiv, NGS, digital PZR, Northern va in situ.»"
+  },
+  {
+   "q": "Mikromassiv usulining cheklovi nima?",
+   "c": "Yangi miRNK ni topa olmaydi",
+   "w": [
+    "Ko'p miRNK ni skrining qila olmaydi",
+    "qPZR dan yuqori sezgirlik",
+    "Standart egri chiziq talab qiladi"
+   ],
+   "x": "«lekin sezgirligi qPZR dan past va yangi miRNK ni topa olmaydi»"
+  },
+  {
+   "q": "Droplet digital PZR standart egri chiziqsiz nimani aniqlaydi?",
+   "c": "Mutlaq nusxalar sonini",
+   "w": [
+    "Nisbiy ifoda miqdorini",
+    "Hajm va miqdorni",
+    "Gemoliz markerlarini"
+   ],
+   "x": "«mutlaq nusxalar sonini standart egri chiziqsiz aniqlaydi»"
+  },
+  {
+   "q": "miRNK ning to'qima va hujayra ichidagi joylashuvini qaysi usul ko'rsatadi?",
+   "c": "In situ gibridizatsiya",
+   "w": [
+    "Droplet digital PZR",
+    "Northern blot",
+    "Biosensorlar"
+   ],
+   "x": "«In situ gibridizatsiya (LNA zondlar) miRNK ning to'qima va hujayra ichidagi joylashuvini ko'rsatadi.»"
+  }
+ ],
+ "150": [
+  {
+   "q": "Spayk oqsilining S2 subbirligi nimaga javob beradi?",
+   "c": "Membrana qo'shilishiga",
+   "w": [
+    "Hujayra bilan bog'lanishga",
+    "Antitelo hosil bo'lishiga",
+    "Neytralizatsiyaga"
+   ],
+   "x": "«S1 subbirligi hujayra bilan bog'lanishga, S2 membrana qo'shilishiga javob beradi»"
+  },
+  {
+   "q": "RBD taxminan nechta aminokislotadan iborat?",
+   "c": "220 aminokislota",
+   "w": [
+    "319 aminokislota",
+    "541 aminokislota",
+    "14 aminokislota"
+   ],
+   "x": "«RBD (taxminan 220 aminokislota, 319–541 pozitsiyalar)»"
+  },
+  {
+   "q": "Gibrid immunitet qanday shaxslarda hosil bo'ladi?",
+   "c": "Avval kasallangan, keyin emlangan",
+   "w": [
+    "Avval emlangan, keyin kasallanmagan",
+    "Faqat emlangan shaxslarda",
+    "Konvalessent plazma olgan shaxslarda"
+   ],
+   "x": "«Avval kasallangan va keyin emlangan shaxslarda anti-RBD IgG juda yuqori va kengroq neytralizatsiya hosil bo'ladi (gibrid immunitet)»"
+  },
+  {
+   "q": "Neytrallovchi antitelolarni aniqlashda qaysi test oltin standart?",
+   "c": "PRNT neytralizatsiya testi",
+   "w": [
+    "Anti-RBD IgG aniqlash testi",
+    "Lateral oqim testi",
+    "Avidlik testi"
+   ],
+   "x": "«to'g'ridan-to'g'ri neytralizatsiya testi (PRNT, psevdovirus) oltin standart»"
+  },
+  {
+   "q": "Infeksiyani emlashdan ajratish uchun qaysi oqsilga antitelolar aniqlanadi?",
+   "c": "Nukleokapsid (N) oqsili",
+   "w": [
+    "Spayk (S) oqsili",
+    "Retseptor-bog'lovchi domen",
+    "S1 subbirligi"
+   ],
+   "x": "«nukleokapsid (N) oqsiliga antitelolar aniqlanadi (vaksinada paydo bo'lmaydi)»"
+  },
+  {
+   "q": "Vaksinadan keyin anti-RBD IgG qachon eng yuqori bo'ladi?",
+   "c": "2–4 haftada",
+   "w": [
+    "3–6 oy davomida",
+    "7 kundan oldin",
+    "Revaksinatsiyadan keyin"
+   ],
+   "x": "«anti-RBD IgG 2–4 haftada eng yuqori bo'ladi»"
+  },
+  {
+   "q": "Antitelo pasayishi nega himoyaning to'liq yo'qolishini bildirmaydi?",
+   "c": "Hujayra immuniteti saqlanadi",
+   "w": [
+    "Gibrid immunitet hosil bo'ladi",
+    "Neytrallovchi titr yuqori bo'ladi",
+    "Konvalessent plazma saqlanadi"
+   ],
+   "x": "«Antitelo pasayishi himoyaning to'liq yo'qolishini bildirmaydi, chunki hujayra immuniteti saqlanadi.»"
+  },
+  {
+   "q": "RBD dagi mutatsiyalar variantlarga nimaga imkon beradi?",
+   "c": "Neytrallovchi antitelolardan qochishga",
+   "w": [
+    "Antitelo avidligini oshirishga",
+    "Yolg'on musbat natijaga",
+    "ACE2 ga bog'lanmaslikka"
+   ],
+   "x": "«mutatsiyalar (N501Y, E484K, K417N va boshqalar) neytrallovchi antitelolardan qochishga imkon beradi»"
+  },
+  {
+   "q": "Past avidlikli IgG nimani ko'rsatishi mumkin?",
+   "c": "Yaqinda bo'lgan infeksiyani",
+   "w": [
+    "Oldin bo'lgan infeksiyani",
+    "Emlashdan keyingi himoyani",
+    "Gibrid immunitetni"
+   ],
+   "x": "«Past avidlikli IgG yaqinda bo'lgan infeksiyani ko'rsatishi mumkin.»"
+  },
+  {
+   "q": "Bir bemorda antitelo dinamikasini kuzatishda qanday test ishlatiladi?",
+   "c": "Bir xil test",
+   "w": [
+    "Turli ishlab chiqaruvchi testlari",
+    "Sifat testi",
+    "Faqat PZR testi"
+   ],
+   "x": "«Bir bemorda dinamikani kuzatishda bir xil test ishlatiladi.»"
+  },
+  {
+   "q": "Anti-RBD IgG testi qaysi holatni aniqlamaydi?",
+   "c": "Faol infeksiyani",
+   "w": [
+    "Emlashdan keyingi javobni",
+    "Antitelo pasayishini",
+    "Seroprevalentlikni"
+   ],
+   "x": "«Test faol infeksiyani aniqlamaydi (PZR kerak).»"
+  }
+ ]
+}

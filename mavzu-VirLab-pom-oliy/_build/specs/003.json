@@ -1,0 +1,189 @@
+{
+ "number": 3,
+ "title": "3. Viruslarning genetikasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslarning genetikasi ularning genomi, irsiyat va o'zgaruvchanlik qonuniyatlarini o'rganadi. Virus genomi kichik, shu sababli tez o'rganiladi va molekulyar biologiya modeli bo'lgan. Genetik o'zgarishlar viruslarning kasallik chaqirish qobiliyatini, immunitetdan qochishini va dori chidamliligini belgilaydi. [1, 2]",
+    "Ushbu mavzuda virus genomining turlari, mutatsiyalar, rekombinatsiya, reassortatsiya, komplementatsiya, fenotipik aralashish, genetik muhandislik va amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virus genomi turlari",
+   "content": [
+    "Viruslar genomi DNK yoki RNK bo'lib, bir yoki ikki zanjirli, chiziqli yoki halqasimon, butun yoki bo'lakli bo'ladi. Gerpes viruslarida ikki zanjirli DNK, gripp virusida sakkizta manfiy zanjirli RNK bo'lagi, OIV da ikki musbat zanjirli RNK bor. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Genom hajmi",
+   "content": [
+    "Virus genomi 2 mingdan 2,5 million nukleotid juftigacha o'zgaradi. Sirkoviruslar eng kichik, mimivirus va pandoraviruslar eng katta genomga ega. RNK viruslari genomi odatda 30 ming nukleotiddan oshmaydi, bu replikatsiya aniqligi bilan cheklangan. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Genetik axborot oqimi",
+   "content": [
+    "Odatda DNK dan RNK, undan oqsil sintezlanadi. Retroviruslarda esa RNK dan teskari transkriptaza yordamida DNK hosil bo'ladi va hujayra genomiga qo'shiladi. Bu markaziy dogmaning istisnosi hisoblanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Mutatsiyalar",
+   "content": [
+    "Mutatsiya genomdagi nukleotid ketma-ketligining o'zgarishi. Nuqtaviy (almashinish), kiritish va olib tashlash (delesiya) mutatsiyalari farqlanadi. Ular o'z-o'zidan yoki mutagenlar ta'sirida paydo bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mutatsiya tezligi",
+   "content": [
+    "RNK viruslarining RNK-polimerazasi xatolarni to'g'rilamaydi, shu sababli replikatsiyada har 10 ming-million nukleotidda bitta xato yuz beradi. DNK viruslarida xato tezligi 100-1000 marta past. Natijada RNK viruslari tez o'zgaradi va kvazituralar hosil qiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Mutatsiyalarning oqibatlari",
+   "content": [
+    "Mutatsiyalar zararsiz, zararli yoki foydali bo'lishi mumkin. Foydali mutatsiyalar virusga yangi xo'jayin, retseptor, immunitetdan qochish yoki dori chidamliligini beradi. Zararli mutatsiyalar virusni nobud qiladi. Tanlov foydali variantlarni ko'paytiradi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Shartli o'lik mutantlar",
+   "content": [
+    "Haroratga sezgir (ts) mutantlar yuqori haroratda ko'paymaydi, past haroratda ko'payadi. Ular vaksina shtammlarini yaratishda va genlar vazifasini o'rganishda ishlatiladi. Sovuqqa moslashgan gripp vaksinasi shu tamoyilga asoslangan. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Antigen drift",
+   "content": [
+    "Gripp virusi yuza oqsillarida mayda mutatsiyalar to'planishi antigen driftni beradi. Natijada virus antitelolardan qisman qochadi va har yili mavsumiy epidemiyalar kuzatiladi. Shu sababli gripp vaksinasi yil sayin yangilanadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Rekombinatsiya",
+   "content": [
+    "Ikki virus bir hujayrani zararlaganda genomlar o'rtasida segmentlar almashinishi mumkin. Rekombinatsiya koronaviruslar, pikornaviruslar va retroviruslarda keng uchraydi. Natijada yangi xossali virus hosil bo'ladi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Reassortatsiya",
+   "content": [
+    "Bo'lakli genomli viruslar (gripp, rotavirus) aralash infeksiyada bo'laklarni almashadi. Gripp virusida bu antigen shiftni, ya'ni yangi subtip paydo bo'lishini keltirib chiqaradi va pandemiyalarga sabab bo'lishi mumkin. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Komplementatsiya",
+   "content": [
+    "Nuqsonli virus boshqa virus mahsulotidan foydalanib, uning yetishmayotgan funksiyasini qoplaydi. Bu genlarning vazifasini o'rganishda va yordamchi virus bilan ko'payuvchi (adeno-bog'liq) viruslarda kuzatiladi. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Fenotipik aralashish",
+   "content": [
+    "Aralash infeksiyada bir virusning genomi boshqa virusning qobig'iga o'raladi. Bunday zarracha yangi hujayra tropizmiga ega bo'ladi, lekin keyingi avlodda o'z xossasiga qaytadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Nuqsonli interferensiyalovchi zarrachalar",
+   "content": [
+    "Genomning bir qismi yo'q zarrachalar virus ko'payishini susaytiradi. Ular sitoplazmada to'planib, o'tkir infeksiyani doimiy infeksiyaga o'tkazishi mumkin. Bu hodisa virus populyatsiyasini boshqaradi. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Genom integratsiyasi",
+   "content": [
+    "Retroviruslar va ayrim DNK viruslari (gepatit B, papilloma) genomini hujayra xromosomasiga kiritadi. Integratsiya latent infeksiya va o'sma rivojiga sabab bo'lishi mumkin. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Genetik muhandislik",
+   "content": [
+    "Virus genomi molekulyar kloning, mutagenez va teskari genetika yordamida o'zgartiriladi. Bu usullar vaksinalar, gen terapiya vektorlari va onkolitik viruslar yaratishda ishlatiladi. [9, 12]"
+   ]
+  },
+  {
+   "heading": "Sekvenslash va monitoring",
+   "content": [
+    "Genom sekvenslash variantlarni aniqlash, kelib chiqishni kuzatish va epidemiyani tahlil qilishda asosiy usul. SARS-CoV-2 pandemiyasida genomik kuzatuv yangi variantlarni tezda aniqlashga imkon berdi. [13, 14]"
+   ]
+  },
+  {
+   "heading": "Dori chidamliligi",
+   "content": [
+    "Antiviral dorilarga chidamlilik nishon genlardagi mutatsiyalar bilan bog'liq. OIV da teskari transkriptaza va proteaza, gripp virusida neyraminidaza mutatsiyalari muhim. Chidamlilik genotipik tekshiruv bilan aniqlanadi. [14, 15]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Virus genomini o'zgartiruvchi tadqiqotlar yuqori darajadagi laboratoriya, axloqiy nazorat va xavf baholashni talab qiladi. Xavfli patogenlar bilan ishlash qat'iy cheklanadi. [16, 17]"
+   ]
+  },
+  {
+   "heading": "Genetik xaritalash",
+   "content": [
+    "Genetik xaritalash genlarning genomda joylashuvini aniqlaydi. U rekombinatsiya chastotasi, sekvenslash va mutant tahlili yordamida bajariladi. Xarita virus oqsillarining vazifasini tushunish va vaksina ishlab chiqishda foydali. [1, 14]"
+   ]
+  },
+  {
+   "heading": "Virus evolyutsiyasi",
+   "content": [
+    "Viruslar tez ko'payadi va ko'p mutatsiya to'playdi, shu sababli ularning evolyutsiyasi tez kechadi. Filogenetik tahlil kelib chiqish, tarqalish yo'li va yangi variantlarni ko'rsatadi. Bu epidemiologik kuzatuvning asosiy vositasi. [2, 13]"
+   ]
+  },
+  {
+   "heading": "Genetik barqarorlik va tanlov",
+   "content": [
+    "Viruslar o'zgaruvchan bo'lsa-da, muhim qismlari saqlanadi, chunki ular hayotiy zarur. Tabiiy tanlov foydali variantlarni saqlab qoladi. Shu sababli barqaror hududlar vaksina va dori nishoni sifatida tanlanadi. [2, 15]"
+   ]
+  },
+  {
+   "heading": "Teskari genetika",
+   "content": [
+    "Teskari genetikada virus genomi klon sifatida olinadi, o'zgartiriladi va yana infeksion virusga aylantiriladi. Bu yangi vaksina shtammlari, vektorlar va genlar vazifasini aniqlashda ishlatiladi. [9, 12]"
+   ]
+  },
+  {
+   "heading": "Genetik tahlilning laborator usullari",
+   "content": [
+    "Virus genomini o'rganishda PZR, sekvenslash, restriksion tahlil va gibridizatsiya qo'llanadi. Keyingi avlod sekvenslash bir necha soatda butun genomni o'qiydi. Natijalar shtammlarni solishtirish, mutatsiyalarni topish va chiqish manbasini aniqlashga imkon beradi. [13, 14]"
+   ]
+  },
+  {
+   "heading": "Genetik o'zgarishlarning vaksinaga ta'siri",
+   "content": [
+    "Antigen drift va shift tufayli vaksina shtammi va aylanayotgan virus o'rtasida farq paydo bo'ladi, bu himoya samarasini kamaytiradi. Shu sababli gripp va SARS-CoV-2 vaksinalari doimiy qayta ko'rib chiqiladi, genom monitoringi esa o'zgarishlarni oldindan aniqlaydi. [6, 13]"
+   ]
+  },
+  {
+   "heading": "Virus genetikasining tibbiy ahamiyati",
+   "content": [
+    "Genetik bilim virus tashxisoti (PZR primerlari), dorilar nishoni, chidamlilikni aniqlash, vaksina loyihalash va genetik vektorlar yaratishda ishlatiladi. Gen terapiyada o'zgartirilgan viruslar kasal genni yetkazish vositasiga aylandi. [9, 18]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus genomi turli shaklda bo'lib, mutatsiya, rekombinatsiya va reassortatsiya orqali o'zgaradi. RNK viruslari ayniqsa tez o'zgaradi, bu antigen drift, shift va dori chidamliligiga olib keladi. Genetika bilimi vaksina, dori va monitoring uchun asos. [2, 8, 13]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Piret J., Boivin G. Viral interference between respiratory viruses. Emerging Infectious Diseases, 28(2): 273-281. DOI: 10.3201/eid2802.211727, 2022.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "Naldini L. Gene therapy returns to centre stage. Nature, 526(7573): 351-360. DOI: 10.1038/nature15818, 2015.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018."
+ ]
+}

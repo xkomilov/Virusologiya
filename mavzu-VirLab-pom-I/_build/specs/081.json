@@ -1,0 +1,166 @@
+{
+ "number": 81,
+ "title": "81. Immunitet omillari. Nospesifik va spesifik himoya omillari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Organizmning himoya omillari nospesifik (tug'ma, doimiy ishlaydigan, har qanday begona agentga qarshi) va spesifik (orttirilgan, ma'lum antigenga qarshi) guruhlarga bo'linadi. Ikkala tizim bir-birini to'ldiradi: nospesifik omillar birinchi bo'lib ishga tushadi, spesifik javob keyin shakllanadi. [1, 2]",
+    "Ushbu mavzuda nospesifik omillar (mexanik, kimyoviy, hujayraviy, gumoral) va spesifik omillar (gumoral va hujayraviy immunitet), ularning o'zaro bog'liqligi va amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nospesifik himoya omillari tasnifi",
+   "content": [
+    "Nospesifik omillar: anatomik-fiziologik to'siqlar (teri, shilliq qavat), kimyoviy omillar (kislota, ferment), normal mikroflora, hujayraviy (fagotsitlar, NK hujayralar), gumoral (komplement, lizotsim, interferon, C-reaktiv oqsil, defensinlar), yallig'lanish va isitma. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Teri va shilliq qavat",
+   "content": [
+    "Butun teri va shilliq qavat mexanik to'siq. Terining kislotali muhiti (pH 5), yog' va ter bezlari ajratmalari (yog' kislotalari), lizotsim, normal mikroflora mikrob o'sishini to'sadi. Shilliq qavatda kirpikchalar, shilimshiq va IgA himoya qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy to'siqlar",
+   "content": [
+    "Oshqozon kislotasi (pH 1-2), ichak fermentlari, o't kislotalari, siydik oqimi, ko'z yoshidagi lizotsim, tupukdagi fermentlar va qin laktobakteriyalari hosil qilgan sut kislotasi mikroblarni yo'qotadi. Bu to'siqlar buzilganda infeksiya xavfi ortadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Normal mikroflora",
+   "content": [
+    "Normal mikroflora (terida, ichakda, qinda) patogenlar bilan oziq va joy uchun raqobatlashadi, bakteriotsin va kislotalar ishlab chiqaradi, immunitetni rag'batlantiradi (kolonizatsiya qarshiligi). Antibiotiklar uni buzganda infeksiya xavfi ortadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fagotsitoz",
+   "content": [
+    "Fagotsitlar (neytrofillar - mikrofaglar, monotsit va makrofaglar - makrofaglar) mikrobni yutib, hazm qiladi. Bu eng qadimiy himoya mexanizmi. Jarayon xemotaksis, adgeziya, yutish, hazm qilish bosqichlaridan iborat. Maxsus mavzuda batafsil ko'riladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "NK hujayralar",
+   "content": [
+    "Tabiiy killer (NK) hujayralar virus bilan zararlangan va o'sma hujayralarini oldindan sensibilizatsiyasiz taniydi va yo'qotadi (perforin, granzim). Ular IFN-gamma ishlab chiqaradi. NK hujayralar antiviral himoyaning dastlabki liniyasi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Komplement tizimi",
+   "content": [
+    "Komplement - qon zardobidagi 30 dan ortiq oqsildan iborat kaskad. Uch yo'l bilan (klassik, lektin, alternativ) faollashadi. Natijada opsonizatsiya (C3b), yallig'lanish (C3a, C5a), membrana hujum kompleksi (C5b-9) hosil bo'lib, mikrobni lizisga uchratadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Lizotsim",
+   "content": [
+    "Lizotsim (muramidaza) peptidoglikanni parchalab, grammusbat bakteriyalarni eritadi. U ko'z yoshi, tupuk, shilimshiq, ona suti va leykotsitlarda bor. Bu eng qadimiy gumoral himoya omillaridan biri. Fleming 1922 yilda topgan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Interferonlar",
+   "content": [
+    "Interferonlar virus ta'sirida hujayra tomonidan ajratiladi, qo'shni hujayralarda virus ko'payishini to'xtatadi va immun javobni boshqaradi. Tur-xos, lekin virus-xos emas. Bu antiviral himoyaning muhim nospesifik omili. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Boshqa gumoral omillar",
+   "content": [
+    "Defensinlar (kichik antimikrob peptidlar), C-reaktiv oqsil (o'tkir faza oqsili, opsonin), transferrin va laktoferrin (temirni bog'lab, mikrob o'sishini to'sadi), beta-lizinlar, propperdin. Ular infeksiyaga javoban tez ishlab chiqariladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yallig'lanish",
+   "content": [
+    "Yallig'lanish - to'qima shikastlanishiga javob: qon tomirlar kengayishi, o'tkazuvchanlik oshishi, leykotsitlar chiqishi (qizarish, shish, issiqlik, og'riq). Mikrobni cheklaydi va yo'qotadi, to'qimani tiklaydi. Haddan tashqari yallig'lanish zarar beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Isitma",
+   "content": [
+    "Isitma - pirogenlar (IL-1, TNF, IL-6) ta'sirida tana haroratining oshishi. U mikroblarning ko'payishini sekinlashtiradi, interferon ishlab chiqarish va leykotsit faolligini oshiradi. Himoya reaksiyasi, ammo yuqori harorat zararli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Spesifik himoya omillari",
+   "content": [
+    "Spesifik omillar limfotsitlar (T va B), antitelolar, immun xotira. Ular antigen bilan aniq bog'lanadi, shakllanishi kunlar-haftalar oladi, takroriy kontaktda tezlashadi. Spesifik javob gumoral va hujayraviy bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Gumoral spesifik omillar",
+   "content": [
+    "B-limfotsitlar plazmatik hujayralarga aylanib, antitelolar (IgM, IgG, IgA, IgE, IgD) ishlab chiqaradi. Antitelolar antigenni neytrallaydi, agglyutinatsiya va presipitatsiya qiladi, komplementni faollashtiradi, opsonizatsiya beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayraviy spesifik omillar",
+   "content": [
+    "T-limfotsitlar: CD4 (Th1, Th2, Th17, Treg) immun javobni boshqaradi, CD8 sitotoksik hujayralar zararlangan hujayralarni yo'qotadi. Makrofaglar antigenni taqdim etadi. Bu virus, hujayra ichi bakteriya, o'sma va transplant bilan kurashda muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun xotira",
+   "content": [
+    "Birlamchi javobdan keyin xotira T va B hujayralari saqlanadi. Takroriy antigen kontaktida ular tez va kuchli javob beradi (ikkilamchi javob). Bu vaksinatsiyaning asosi va umrbod immunitetni ta'minlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antigen taqdim etish",
+   "content": [
+    "Dendritik hujayralar, makrofaglar va B-limfotsitlar antigenni parchalab, MHC molekulalari bilan T-hujayralarga taqdim etadi. MHC-I (CD8) hujayra ichi, MHC-II (CD4) hujayradan tashqari antigenni ko'rsatadi. Bu tug'ma va orttirilgan immunitetni bog'laydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tug'ma va orttirilgan immunitetning o'zaro aloqasi",
+   "content": [
+    "Tug'ma immunitet (fagotsitlar, komplement, sitokinlar) tez ishlaydi va spesifik javobni boshlaydi (antigen taqdimi, sitokinlar). Orttirilgan immunitet esa tug'ma omillarni kuchaytiradi (antitelo + komplement + fagotsitoz). Ular birgalikda ishlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nospesifik va spesifik omillar farqi",
+   "content": [
+    "Nospesifik omillar doimo mavjud, tez (daqiqa-soat), antigenga xos emas, xotirasiz. Spesifik omillar antigen kirgandan keyin hosil bo'ladi, kunlar oladi, antigenga xos, xotira bilan. Ikkalasi infeksiyaga qarshi kurashda zarur. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Omillarning amaliy ahamiyati",
+   "content": [
+    "Nospesifik omillar buzilishi (neytropeniya, komplement tanqisligi) ko'p bakterial infeksiyalarga, spesifik omillar buzilishi (T-hujayra, antitelo tanqisligi) opportunistik va takroriy infeksiyalarga olib keladi. Tashxis shu omillarni tekshirishga asoslanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Omillarni tekshirish",
+   "content": [
+    "Nospesifik omillar leykotsit soni, fagotsitoz indeksi, komplement titri, lizotsim faolligi bilan, spesifik omillar immunoglobulinlar, limfotsit subpopulyatsiyalari (CD3, CD4, CD8, CD19), antitelo titri bilan baholanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Omillarni kuchaytirish",
+   "content": [
+    "Immunitetni vaksinalar, sog'lom turmush tarzi, ratsional ovqatlanish, stressni kamaytirish, vitaminlar va maxsus immunomodulyatorlar yordamida qo'llab-quvvatlash mumkin. Aniq immun tanqislikda davo shifokor nazoratida. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Immun omillarini tekshirishda qon bilan ishlash xavfsizlik qoidalariga mos o'tkaziladi: qo'lqop, xalat, niqob, steril asbob, chiqindini zararsizlantirish. Namuna yuqumli deb qaraladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Nospesifik himoya omillari teri, shilliq qavat, fagotsitlar, komplement, lizotsim, interferon, yallig'lanish va isitmadan iborat; spesifik omillar T va B limfotsitlar, antitelolar va immun xotiradan. Ikkalasi birgalikda organizmni infeksiyadan himoya qiladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

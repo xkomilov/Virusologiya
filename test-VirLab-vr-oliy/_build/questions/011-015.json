@@ -1,0 +1,552 @@
+{
+ "011": [
+  {
+   "q": "Virus hujayra ichiga kirishining eng keng tarqalgan yo'li qaysi?",
+   "c": "Retseptor vositasidagi endositoz",
+   "w": [
+    "Kaveola vositasidagi endositoz",
+    "Makropinotsitoz yo'li",
+    "Plazmatik membrana bilan qo'shilish"
+   ],
+   "x": "«Retseptor vositasidagi endositoz virus hujayra ichiga kirishining eng keng tarqalgan yo'lidir»"
+  },
+  {
+   "q": "OIV hujayraga kirishda CD4 molekulasi bilan birga qaysi koretseptorlardan foydalanadi?",
+   "c": "CCR5 yoki CXCR4",
+   "w": [
+    "ACE2 retseptori",
+    "Sial kislotali uglevodlar",
+    "Klatrin va dinamin"
+   ],
+   "x": "«OIV CD4 molekulasi va CCR5 yoki CXCR4 koretseptorlari»"
+  },
+  {
+   "q": "Virus yuza oqsili o'ziga xos retseptor bilan adsorbsiyaning qaysi bosqichida bog'lanadi?",
+   "c": "Ikkinchi, tanlovchan bosqich",
+   "w": [
+    "Birinchi, kuchsiz bosqich",
+    "Endosomadagi kislotali bosqich",
+    "Genom ajralish bosqichi"
+   ],
+   "x": "«Birinchi bosqichda elektrostatik va gliqan bilan bog'lanish ishtirok etadi, ikkinchisida virus yuza oqsili o'ziga xos retseptor bilan bog'lanadi»"
+  },
+  {
+   "q": "Retseptorning mavjudligi nimani belgilaydi?",
+   "c": "Hujayra va to'qima tropizmini",
+   "w": [
+    "Genomning ajralishini",
+    "Endosomadagi kislotali muhitni",
+    "Kapsid barqarorligini"
+   ],
+   "x": "«Retseptorning mavjudligi hujayra va to'qima tropizmini belgilaydi»"
+  },
+  {
+   "q": "Klatrin qoplangan chuqurchaning uzilishida adaptor oqsillar bilan birga qaysi oqsil ishtirok etadi?",
+   "c": "Dinamin oqsili",
+   "w": [
+    "Kaveolin oqsili",
+    "Aktin tuzilmalari",
+    "Gemagglyutinin oqsili"
+   ],
+   "x": "«Adaptor oqsillar va dinamin ishtirokida chuqurcha uzilib, klatrin bilan qoplangan pufakchaga aylanadi»"
+  },
+  {
+   "q": "Kaveola vositasidagi endositozda membrana qaysi sohalarda botadi?",
+   "c": "Kaveolin oqsiliga boy sohalar",
+   "w": [
+    "Klatrin qoplangan chuqurchalar",
+    "Aktin tuzilmalariga boy sohalar",
+    "Dinaminga boy lipid sohalar"
+   ],
+   "x": "«Kaveola vositasidagi endositozda membrana kaveolin oqsiliga boy lipid sohalarida botadi»"
+  },
+  {
+   "q": "Gripp virusida pH pasayganda yuza oqsil konformatsiyasini qaysi oqsil o'zgartiradi?",
+   "c": "Gemagglyutinin oqsili",
+   "w": [
+    "Klatrin qoplama oqsili",
+    "Kaveolin lipid oqsili",
+    "Dinamin adaptor oqsili"
+   ],
+   "x": "«Gripp virusida bu o'zgarishni gemagglyutinin amalga oshiradi»"
+  },
+  {
+   "q": "Ammoniy xlorid kabi kislotali muhitni bostiruvchi vositalar qaysi viruslar ko'payishini to'xtatadi?",
+   "c": "Kislotaga bog'liq viruslar",
+   "w": [
+    "Kislotaga muhtoj bo'lmagan viruslar",
+    "Retseptorsiz hujayradagi viruslar",
+    "Psevdotiplangan viruslar"
+   ],
+   "x": "«Kislotali muhitni bostiruvchi vositalar, masalan ammoniy xlorid, kislotaga bog'liq viruslarning ko'payishini to'xtatadi»"
+  },
+  {
+   "q": "Maravirok virus kirishini to'sishda nimani egallaydi?",
+   "c": "CCR5 koretseptorini",
+   "w": [
+    "CD4 molekulasini",
+    "CXCR4 koretseptorini",
+    "ACE2 retseptorini"
+   ],
+   "x": "«Maravirok CCR5 koretseptorini egallaydi, enfuvirtid esa qo'shilishni to'xtatadi»"
+  },
+  {
+   "q": "Pikornaviruslar endosoma membranasini qanday yengadi?",
+   "c": "Membranada kanal hosil qiladi",
+   "w": [
+    "Qobiq bilan qo'shiladi",
+    "Kapsid oqsillarini qisman yo'qotadi",
+    "Mikronaychalar bo'ylab harakatlanadi"
+   ],
+   "x": "«Pikornaviruslar esa kapsid shaklini o'zgartirib, membranada kanal hosil qiladi»"
+  },
+  {
+   "q": "RNKli viruslarning ko'pchiligi hujayraning qayerida ko'payadi?",
+   "c": "Hujayra sitoplazmasida",
+   "w": [
+    "Hujayra yadrosida",
+    "Endosoma ichida",
+    "Plazmatik membranada"
+   ],
+   "x": "«RNKli viruslarning ko'pchiligi sitoplazmada ko'payadi, DNKli viruslar va gripp virusi esa genomini yadroga yo'naltiradi»"
+  }
+ ],
+ "012": [
+  {
+   "q": "Laboratoriya natijasidagi xatolarning katta qismi qaysi bosqichlarda yuzaga keladi?",
+   "c": "Tahlil oldi va keyingi jarayonlar",
+   "w": [
+    "Faqat tahlil bosqichining o'zida",
+    "Ichki nazorat va tashqi baholash",
+    "Mijozlar fikri va audit bosqichlari"
+   ],
+   "x": "«U tahlil bosqichini ham, undan oldingi va keyingi jarayonlarni ham qamrab oladi. Natijadagi xatolarning katta qismi ana shu tashqi bosqichlarda yuzaga keladi»"
+  },
+  {
+   "q": "Reagent va namuna saqlanadigan muzlatgichlarda kundalik majburiy nazoratga nima kiradi?",
+   "c": "Haroratni qayd etish",
+   "w": [
+    "Ish daftarini saqlash",
+    "Kalibrlashni takrorlash",
+    "Seriya raqamini belgilash"
+   ],
+   "x": "«Haroratni qayd etish, ayniqsa reagent va namuna saqlanadigan muzlatgichlarda, kundalik majburiy nazoratga kiradi»"
+  },
+  {
+   "q": "Jihozda nosozlik aniqlansa, oldingi natijalar bilan nima qilinadi?",
+   "c": "Qayta ko'rib chiqiladi",
+   "w": [
+    "Yangi seriya bilan taqqoslanadi",
+    "Zaxira nusxaga olinadi",
+    "Mijozga qaytariladi"
+   ],
+   "x": "«Nosozlik aniqlansa, oldingi natijalar qayta ko'rib chiqiladi»"
+  },
+  {
+   "q": "Reagentning yaroqlilik muddati o'tishi yoki noto'g'ri saqlanishi nimaga olib kelishi mumkin?",
+   "c": "Soxta natija berishiga",
+   "w": [
+    "Namuna rad etilishiga",
+    "Jihoz nosozligiga",
+    "Seriya o'zgarishiga"
+   ],
+   "x": "«Reagentning yaroqlilik muddati o'tishi yoki noto'g'ri saqlanishi soxta natija berishi mumkin»"
+  },
+  {
+   "q": "Sifat tizimida nomuvofiqlik deb nima hisoblanadi?",
+   "c": "Talabdan chetga chiqish",
+   "w": [
+    "Tashqi baholash natijalari",
+    "Doimiy yaxshilash rejasi",
+    "Nazorat namunasini qo'yish"
+   ],
+   "x": "«Nomuvofiqlik deb belgilangan talabdan chetga chiqish hisoblanadi»"
+  },
+  {
+   "q": "Tuzatuvchi harakatlar nimani bartaraf etishga qaratiladi?",
+   "c": "Ildiz sababni",
+   "w": [
+    "Mijozlar fikrini",
+    "Qabul sanasini",
+    "Ichki auditni"
+   ],
+   "x": "«Tuzatish ildiz sababni bartaraf etishga qaratiladi»"
+  },
+  {
+   "q": "Tashqi sifat baholash nimani ko'rsatadi?",
+   "c": "Boshqa laboratoriyalar bilan mosligini",
+   "w": [
+    "Laboratoriya tahlili davomiyligini",
+    "Xodimlar malakasi darajasini",
+    "Jihoz kalibrlanishi muddatini"
+   ],
+   "x": "«Ichki nazorat tahlil davomiyligini, tashqi baholash esa laboratoriya natijasining boshqa laboratoriyalar bilan mosligini ko'rsatadi»"
+  },
+  {
+   "q": "Baholashning yuqori darajasi bo'lgan akkreditatsiya laboratoriyaning nimasini tasdiqlaydi?",
+   "c": "Laboratoriya kompetentligini",
+   "w": [
+    "Jihoz pasporti yozuvlarini",
+    "Ichki audit natijalarini",
+    "Xodimlar o'qitish yozuvlarini"
+   ],
+   "x": "«Akkreditatsiya yoki attestatsiya baholashning yuqori darajasi bo'lib, laboratoriyaning kompetentligini tashqi tomondan tasdiqlaydi»"
+  },
+  {
+   "q": "Molekulyar tekshiruvlarda qaysi zonalar ajratiladi?",
+   "c": "Toza va ifloslangan zonalar",
+   "w": [
+    "Qabul va saqlash zonalari",
+    "Reagent va jihoz zonalari",
+    "Namuna va reagent zonalari"
+   ],
+   "x": "«Molekulyar tekshiruvlarda toza va ifloslangan zonalar ajratiladi, ish yo'nalishi bir tomonlama bo'ladi, havo oqimi nazorat qilinadi»"
+  },
+  {
+   "q": "Tahlil oldi bosqichida nima nazorat qilinadi?",
+   "c": "Namunani to'g'ri olish va tashish",
+   "w": [
+    "Natijani talqin qilish va xulosa",
+    "Standart ish tartiblari va validatsiya",
+    "Ichki nazorat namunalarini qo'llash"
+   ],
+   "x": "«Tahlil oldi bosqichida to'g'ri yo'llanma, namunani to'g'ri olish, belgilash, saqlash va tashish nazorat qilinadi»"
+  },
+  {
+   "q": "Doimiy yaxshilash rejasida har bir chora uchun nimalar belgilanadi?",
+   "c": "Mas'ul, muddat va natija",
+   "w": [
+    "Jihoz, reagent va seriya",
+    "Xodim, jihoz va natija",
+    "Audit, nazorat va hujjat"
+   ],
+   "x": "«Har bir chora uchun mas'ul, muddat va kutiladigan natija belgilanadi»"
+  }
+ ],
+ "013": [
+  {
+   "q": "Qizamiq virusi genomi nimadan iborat?",
+   "c": "Bir zanjirli manfiy RNKdan",
+   "w": [
+    "Bir zanjirli musbat RNKdan",
+    "Ikki zanjirli musbat RNKdan",
+    "Bir zanjirli manfiy DNKdan"
+   ],
+   "x": "«Qizamiq virusi Morbillivirus avlodiga mansub, genomi bir zanjirli manfiy RNKdan iborat»"
+  },
+  {
+   "q": "Emlash yoki kasallikdan keyingi immunitet nima sababdan umrbod saqlanadi?",
+   "c": "Bitta serotipga ega bo'lgani",
+   "w": [
+    "Genomi ikki zanjirli bo'lgani",
+    "Tashqi muhitda barqaror bo'lgani",
+    "Qobiqsiz virus bo'lgani"
+   ],
+   "x": "«Bitta serotipga ega bo'lgani sababli emlash yoki kasallikdan keyin hosil bo'lgan immunitet umrbod saqlanadi»"
+  },
+  {
+   "q": "Bemor toshma chiqishiga nisbatan qachon yuqumli bo'ladi?",
+   "c": "Taxminan to'rt kun oldin va keyin",
+   "w": [
+    "Taxminan yetti kun oldin va keyin",
+    "Taxminan besh kun oldin va keyin",
+    "Taxminan 48 soat oldin va keyin"
+   ],
+   "x": "«Bemor toshma chiqishidan taxminan to'rt kun oldin va to'rt kun keyin yuqumli bo'ladi»"
+  },
+  {
+   "q": "IgM aniqlash uchun qon toshma chiqqandan keyin qaysi muddatda olinsa, natija ishonchliroq bo'ladi?",
+   "c": "4 kundan 28 kungacha",
+   "w": [
+    "7 kundan 24 kungacha",
+    "24 kundan 48 kungacha",
+    "5 kundan 7 kungacha"
+   ],
+   "x": "«Qon toshma chiqqandan keyin 4 kundan 28 kungacha olinsa, natija ishonchliroq bo'ladi»"
+  },
+  {
+   "q": "Qizamiq tasdiqlash uchun serologiyada qaysi tekshiruv oltin standart hisoblanadi?",
+   "c": "IgM antitelolarni aniqlash",
+   "w": [
+    "IgG antitelolarni aniqlash",
+    "Virusni neytrallash reaksiyasi",
+    "Gemagglyutinatsiyani to'xtatish reaksiyasi"
+   ],
+   "x": "«Immunoferment tahlilida IgM antitelolarni aniqlash tasdiqlash uchun oltin standart hisoblanadi»"
+  },
+  {
+   "q": "Virusni ajratish uchun siydik toshma boshlanganidan keyin qaysi muddatgacha olinadi?",
+   "c": "Dastlabki besh kunigacha",
+   "w": [
+    "Dastlabki yetti kunigacha",
+    "Dastlabki 28 kungacha",
+    "Dastlabki 48 soatgacha"
+   ],
+   "x": "«Siydik kasallikning dastlabki, toshma boshlanganidan keyingi besh kunigacha olinganda ajratish muvaffaqiyatli bo'ladi»"
+  },
+  {
+   "q": "Burun-halqum surtmasi nima uchun toshma chiqqandan keyin yetti kungacha olinadi?",
+   "c": "Virus konsentratsiyasi yuqori bo'lgani",
+   "w": [
+    "Antitelolar miqdori yuqori bo'lgani",
+    "Virus tashqi muhitda barqaror bo'lgani",
+    "IgM hosil bo'lmagani"
+   ],
+   "x": "«Surtma toshma chiqqandan keyin yetti kungacha olinadi, chunki bu davrda virus konsentratsiyasi yuqori»"
+  },
+  {
+   "q": "Zardob muz elementi ustida qancha muddatgacha saqlanishi mumkin?",
+   "c": "48 soatgacha",
+   "w": [
+    "24 soatgacha",
+    "Yetti kungacha",
+    "Besh kungacha"
+   ],
+   "x": "«Zardob muz elementi ustida 48 soatgacha, sovutgichda yetti kungacha saqlanishi mumkin»"
+  },
+  {
+   "q": "Genotiplash uchun virusning qaysi gen qismi sekvenirlanadi?",
+   "c": "Nukleoprotein geni qismini",
+   "w": [
+    "Gemagglyutinin geni qismini",
+    "Qo'shuvchi oqsil geni qismini",
+    "Polimeraza geni qismini"
+   ],
+   "x": "«Musbat namunalar genotiplash uchun nukleoprotein geni qismini sekvenirlashga yuboriladi»"
+  },
+  {
+   "q": "Toshmali kasalliklarda qizamiq bilan birga qaysi kasallikka tekshiruv o'tkaziladi?",
+   "c": "Qizilcha kasalligi",
+   "w": [
+    "Parvovirus B19",
+    "Denge isitmasi",
+    "Allergik toshmalar"
+   ],
+   "x": "«Toshmali kasalliklarda qizamiq va qizilcha uchun birga tekshiruv o'tkaziladi, bu noto'g'ri tashxis xavfini kamaytiradi»"
+  },
+  {
+   "q": "Teskari transkripsiya polimeraza zanjir reaksiyasi surtma va siydikda nimani aniqlaydi?",
+   "c": "Virus RNKsini",
+   "w": [
+    "Virus antigenini",
+    "Virus oqsilini",
+    "IgM antitelolarni"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi virus RNKsini surtma va siydikda aniqlaydi»"
+  }
+ ],
+ "014": [
+  {
+   "q": "Retroviruslar RNK genomini qaysi jarayon orqali DNKga aylantiradi?",
+   "c": "Teskari transkripsiya",
+   "w": [
+    "Polimeraza zanjir reaksiyasi",
+    "Immunoblot usuli",
+    "Genomni sekvenirlash"
+   ],
+   "x": "«Retroviruslar RNK genomini teskari transkripsiya orqali DNKga aylantirib, hujayra xromosomasiga qo'shadigan viruslardir»"
+  },
+  {
+   "q": "Zararlanishdan keyin tashxis belgilari qaysi ketma-ketlikda aniqlanadi?",
+   "c": "Virus RNKsi, p24 antigeni, antitelolar",
+   "w": [
+    "Antitelolar, p24 antigeni, virus RNKsi",
+    "p24 antigeni, antitelolar, virus RNKsi",
+    "Antitelolar, virus RNKsi, p24 antigeni"
+   ],
+   "x": "«Zararlanishdan keyin avval virus RNKsi, keyin p24 antigeni, undan keyin antitelolar aniqlanadi»"
+  },
+  {
+   "q": "Antitelo paydo bo'lmagan davr nima deb ataladi?",
+   "c": "Deraza davri",
+   "w": [
+    "Surunkali bosqich",
+    "Provirus davri",
+    "Gumonli davr"
+   ],
+   "x": "«Antitelo paydo bo'lmagan davr deraza davri deb ataladi»"
+  },
+  {
+   "q": "OIV bilan zararlanish nima sababdan tuzalmaydi?",
+   "c": "Provirus DNK umrbod saqlanadi",
+   "w": [
+    "Antitelolar paydo bo'lmaydi",
+    "Virus yuklamasi kamayadi",
+    "Teskari transkriptaza xatoni tuzatadi"
+   ],
+   "x": "«Teskari transkripsiya natijasida provirus DNK hujayra xromosomasiga qo'shilib, umrbod saqlanadi. Shu sababli zararlanish tuzalmaydi»"
+  },
+  {
+   "q": "To'rtinchi avlod skrining tizimlari nimani birga aniqlaydi?",
+   "c": "Antitelo va p24 antigenini",
+   "w": [
+    "Antitelo va virus yuklamasini",
+    "p24 antigeni va CD4 sonini",
+    "Provirus DNK va antitelo"
+   ],
+   "x": "«Hozirgi to'rtinchi avlod tizimlari antitelo va p24 antigenini birga aniqlab, deraza davrini qisqartiradi»"
+  },
+  {
+   "q": "Birlamchi tekshiruvda manfiy natija berilsa, nima qilinadi?",
+   "c": "Tekshiruv to'xtatiladi",
+   "w": [
+    "Immunoblotga yuboriladi",
+    "Ikki lunkada takrorlanadi",
+    "Polimeraza zanjir reaksiyasi qo'llanadi"
+   ],
+   "x": "«Birlamchi tekshiruvda manfiy natija berilsa, tekshiruv to'xtatiladi. Musbat namuna ikki lunkada takroriy tekshiriladi»"
+  },
+  {
+   "q": "Ikki marta gumonli natija olinganda qon qaysi usulda tekshiriladi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Immunoblot yordamida",
+    "Immunoximiluminessent tahlil",
+    "Immunoferment tahlili"
+   ],
+   "x": "«Ikki marta gumonli natija olinganda qon polimeraza zanjir reaksiyasi bilan tekshiriladi»"
+  },
+  {
+   "q": "Onasi OIV bilan zararlangan chaqaloqda tashxis qaysi usulda qo'yiladi?",
+   "c": "Virusni aniqlovchi molekulyar usul",
+   "w": [
+    "Antitelolarni aniqlovchi usul",
+    "Immunoferment tahlil usuli",
+    "Skrining tahlil usuli"
+   ],
+   "x": "«Onasi OIV bilan zararlangan bolalarda tashxis virusni to'g'ridan-to'g'ri aniqlovchi molekulyar usul bilan qo'yiladi»"
+  },
+  {
+   "q": "Onadan o'tgan antitelolar bolada qancha muddatgacha saqlanishi mumkin?",
+   "c": "18 oygacha",
+   "w": [
+    "12 oygacha",
+    "24 oygacha",
+    "6 oygacha"
+   ],
+   "x": "«Antitelolar 18 oygacha onadan o'tgan bo'lishi mumkin»"
+  },
+  {
+   "q": "Donor qonida bitta lunkada musbat natija olinsa, qon bilan nima qilinadi?",
+   "c": "Yaroqsiz deb chiqariladi",
+   "w": [
+    "Tasdiqlash uchun qayta tekshiriladi",
+    "Immunoblotga yuboriladi",
+    "Ishlatishga yaroqli baholanadi"
+   ],
+   "x": "«Bitta lunkada musbat natija olinganda tasdiqlash uchun qayta tekshiruv o'tkazilmaydi, balki qon belgilangan tartibda yaroqsiz deb chiqariladi»"
+  },
+  {
+   "q": "Zardoblar yakuniy natija chiqquncha qanday haroratda saqlanadi?",
+   "c": "Minus 20 darajada",
+   "w": [
+    "Minus 70 darajada",
+    "Minus 18 darajada",
+    "Minus 4 darajada"
+   ],
+   "x": "«Zardoblar yakuniy natija chiqquncha minus 20 darajada saqlanadi»"
+  }
+ ],
+ "015": [
+  {
+   "q": "Diagnostik sezgirlik nimani bildiradi?",
+   "c": "Kasal shaxslarning to'g'ri musbat topilishini",
+   "w": [
+    "Sog'lom shaxslarning to'g'ri manfiy topilishini",
+    "Eng kichik aniqlanadigan miqdorni",
+    "Natijaning haqiqiy qiymatga yaqinligini"
+   ],
+   "x": "«Diagnostik sezgirlik kasal shaxslarning qanchasi to'g'ri musbat topilishini bildiradi»"
+  },
+  {
+   "q": "Skrining to'plamlarda qaysi ko'rsatkich muhimroq?",
+   "c": "Yuqori sezgirlik",
+   "w": [
+    "Yuqori o'ziga xoslik",
+    "Aniqlik darajasi",
+    "Takrorlanuvchanlik koeffitsienti"
+   ],
+   "x": "«Skrining to'plamlarda yuqori sezgirlik, tasdiqlovchi to'plamlarda yuqori o'ziga xoslik muhimroq»"
+  },
+  {
+   "q": "Tarqalish past bo'lgan guruhda yuqori o'ziga xoslikka qaramay nima ko'p bo'lishi mumkin?",
+   "c": "Soxta musbat natijalar ulushi",
+   "w": [
+    "Soxta manfiy natijalar ulushi",
+    "Haqiqiy musbat natijalar",
+    "Takroriy tekshiruvlar soni"
+   ],
+   "x": "«Tarqalish past bo'lgan guruhda yuqori o'ziga xoslikka qaramay soxta musbat natijalar ulushi katta bo'lishi mumkin»"
+  },
+  {
+   "q": "Takrorlanuvchanlik ko'rsatkichi nima bilan ifodalanadi?",
+   "c": "Variatsiya koeffitsienti",
+   "w": [
+    "Chegaraviy qiymat",
+    "Optik zichlik",
+    "Levi-Jennings diagrammasi"
+   ],
+   "x": "«Qayta takrorlanuvchanlik esa turli kun, xodim yoki seriyada natija mosligini ko'rsatadi. Ko'rsatkich variatsiya koeffitsienti bilan ifodalanadi»"
+  },
+  {
+   "q": "Verifikatsiya nimani tasdiqlaydi?",
+   "c": "Ko'rsatkichlarga erishilishini",
+   "w": [
+    "Usul maqsadga mosligini isbotlashni",
+    "Tashqi baholash natijalarini",
+    "Seriya qabul qilinishini"
+   ],
+   "x": "«Verifikatsiya esa ishlab chiqaruvchi aytgan ko'rsatkichlarga laboratoriyada erishilishini tasdiqlaydi»"
+  },
+  {
+   "q": "Yangi seriya eski seriya bilan parallel tekshirilganda qaysi namunalar ishlatiladi?",
+   "c": "Chegaraviy va kuchsiz musbat namunalar",
+   "w": [
+    "Ro'yxatdan o'tmagan musbat namunalar",
+    "Noma'lum tashqi baholash namunalari",
+    "Sog'lom shaxslardan olingan namunalar"
+   ],
+   "x": "«So'ngra eski seriya bilan parallel tekshiruv o'tkaziladi, ma'lum namunalar, jumladan chegaraviy musbat va kuchsiz musbat namunalar ishlatiladi»"
+  },
+  {
+   "q": "Ko'pchilik test to'plamlari qanday haroratda saqlanadi?",
+   "c": "2 darajadan 8 darajagacha",
+   "w": [
+    "Xona haroratiga yaqin holatda",
+    "Muzlatilgan holatda saqlanadi",
+    "Sakkiz darajagacha muzlatiladi"
+   ],
+   "x": "«Ko'pchilik test to'plamlari ikki darajadan sakkiz darajagacha saqlanadi, ayrimlari esa muzlatiladi»"
+  },
+  {
+   "q": "Levi-Jennings diagrammasida nima kuzatiladi?",
+   "c": "Nazorat natijalari",
+   "w": [
+    "Seriya yaroqlilik muddati",
+    "Namuna qabul qilish mezonlari",
+    "Seriya yozuvlari hisobi"
+   ],
+   "x": "«Nazorat natijalari Levi-Jennings diagrammasida kuzatiladi, o'rtacha qiymat va og'ish chegaralari belgilanadi»"
+  },
+  {
+   "q": "Chegara atrofidagi natijalar nima hisoblanadi?",
+   "c": "Kulrang soha",
+   "w": [
+    "Soxta musbat soha",
+    "Ishonchli manfiy soha",
+    "Nazorat chegarasi"
+   ],
+   "x": "«Chegara atrofidagi natijalar kulrang soha hisoblanadi, ular takroran tekshiriladi»"
+  },
+  {
+   "q": "Tezkor testlarda musbat natija qanday tasdiqlanadi?",
+   "c": "Laboratoriya usulida",
+   "w": [
+    "Dala sharoitida",
+    "Skrining usulida",
+    "Tashqi baholashda"
+   ],
+   "x": "«Ular skrining yoki dala sharoitida qulay, ammo musbat natija laboratoriya usulida tasdiqlanadi»"
+  }
+ ]
+}

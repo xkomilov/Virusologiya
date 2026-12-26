@@ -1,0 +1,113 @@
+{
+ "number": 82,
+ "title": "82. O'smaga qarshi immunitet.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "O'smaga qarshi immunitet organizmning o'sma hujayralarini taniydigan va yo'q qiladigan himoya mexanizmlari yig'indisidir. Immun tizim o'sma hujayralaridagi o'zgargan antigenlarni aniqlab, ularning rivojlanishini nazorat qilishi, ayrim hollarda esa o'smalar immundan qochib o'sishi mumkin. [1, 2]",
+    "Ushbu mavzuda o'sma antigenlari, immun nazorat nazariyasi, tug'ma va adaptiv effektor mexanizmlar, o'smaning qochish usullari, onkogen viruslarga qarshi immunitet, immunoterapiya va vaksinalar ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "O'sma antigenlari",
+   "content": [
+    "O'sma hujayralari oddiy hujayralardan antigen tarkibi bilan farqlanadi. O'smaga xos antigenlar va o'sma bilan bog'liq antigenlar ajratiladi. Ular ikki guruhga bo'linadi: faqat o'smada uchraydigan, ya'ni neoantigenlar, va normal hujayrada ham bor, lekin o'smada ko'p ifodalanadigan. [1, 2]",
+    "Virus chaqirgan o'smalarda virus onkoproteinlari antigen vazifasini bajaradi: papilloma virusi E6 va E7, EBV LMP1 va EBNA, gepatit B HBx. Bu antigenlar immun tizim uchun nishon va vaksinalar uchun asos. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Immun nazorat nazariyasi",
+   "content": [
+    "Immun nazorat nazariyasiga ko'ra, immun tizim doimiy ravishda o'zgargan hujayralarni aniqlab, yo'q qiladi. O'sma faqat immun nazoratdan qochgan hujayralardan rivojlanadi. Immunitet tanqisligi bor odamlarda, masalan OIV yoki transplantatsiyadan keyin, o'smalar ko'p uchraydi. [1, 2]",
+    "Hozirgi tushuncha bu jarayonni uch bosqichga ajratadi: eliminatsiya, muvozanat va qochish, ya'ni immun tahrirlash. Birinchi bosqichda immun tizim o'smani yo'q qiladi, ikkinchisida nazorat qiladi, uchinchisida o'sma immun bosimga moslashib o'sadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tug'ma immunitet mexanizmlari",
+   "content": [
+    "Tabiiy killerlar o'sma hujayralarini bosh gistomoslik kompleksi molekulalari ifodasi kamaygan hollarda yo'q qiladi. Makrofaglar o'smaga qarshi fagotsitoz qiladi va sitokin ishlab chiqaradi. Dendritik hujayralar o'sma antigenini T-hujayralarga taqdim etadi. [1, 2]",
+    "Interferonlar o'sma hujayralari ko'payishini cheklaydi va immun javobni kuchaytiradi. Tug'ma immunitet o'sma hujayralarida stress belgilarini taniydi, masalan NKG2D ligandlari. Bu mexanizmlar o'smaning erta bosqichida muhim. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayraviy adaptiv immunitet",
+   "content": [
+    "Sitotoksik CD8 T-limfotsitlar o'sma peptidlarini birinchi sinf gistomoslik molekulalari bilan taniydi va hujayrani perforin va granzim orqali o'ldiradi. Bu o'smaga qarshi immunitetning asosiy effektor mexanizmi. [1, 2]",
+    "CD4 T-xelperlar CD8 hujayralarni qo'llab-quvvatlaydi va interferon-gamma ishlab chiqaradi, makrofaglarni faollashtiradi. O'sma ichiga infiltratsiya qiluvchi limfotsitlar ko'pligi ko'p o'smalarda yaxshi prognoz bilan bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Gumoral immunitet",
+   "content": [
+    "Antitelolar o'sma yuzasi antigenlariga bog'lanib, komplement bilan lizis va antitelo bog'liq hujayra sitotoksikligini chaqiradi. O'sma kasalliklarida antitelolar ahamiyati T-hujayralarga qaraganda kamroq, lekin monoklonal antitelolar davolashda keng qo'llanadi. [2, 4]",
+    "Virus chaqirgan o'smalarda, masalan papilloma virusi, antitelolar virus kapsid oqsiliga qaratilgan va emlashdan keyin infeksiyadan himoya qiladi, ammo mavjud o'smani yo'q qilmaydi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Onkogen viruslarga qarshi immunitet",
+   "content": [
+    "Onkogen viruslar surunkali infeksiya orqali o'smaga olib keladi, shu sababli virusga qarshi immun javob o'smaning oldini olishi mumkin. Immun tizim kuchsiz bo'lsa, virus saqlanadi va o'sma xavfi oshadi. EBV bilan bog'liq limfomalar immun tanqisligida ko'proq uchraydi. [3, 6]",
+    "Bunday viruslar immunitetdan qochadi: MHC ifodasini pasaytiradi, apoptozni to'sadi. Shu sababli virusga qarshi emlash, ya'ni gepatit B va papilloma, o'smalar oldini olishning eng ishonchli usuli. [3, 5]"
+   ]
+  },
+  {
+   "heading": "O'smaning immundan qochishi",
+   "content": [
+    "O'sma hujayralari immun nazoratdan qochish usullariga ega: MHC va antigen ifodasini kamaytirish, immunosupressiv sitokinlar (TGF-beta, interleykin-10) ishlab chiqarish, tartibga soluvchi T-hujayralar va mieloid supressor hujayralarni jalb qilish. [1, 2]",
+    "PD-L1 molekulasi T-hujayralardagi PD-1 bilan bog'lanib, ularni faolsizlantiradi. Bu mexanizm immun nazorat nuqtalari deyiladi. Gipoksiya va metabolik o'zgarishlar o'sma mikromuhitini immunosupressiv qiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "O'sma mikromuhiti",
+   "content": [
+    "O'sma mikromuhiti o'sma hujayralari, fibroblastlar, endoteliy, immun hujayralar va qon tomirlardan iborat. U immun javobni ham qo'llab-quvvatlashi, ham bostirishi mumkin. Makrofaglar o'smaga bog'liq shaklda o'sishga ko'maklashadi. [1, 2]",
+    "Mikromuhit tarkibi davolash natijasiga ta'sir qiladi. «Issiq» o'smalar, ya'ni ko'p limfotsit saqlovchilar, immunoterapiyaga yaxshi javob beradi, «sovuq» o'smalar esa kam. Mikromuhitni o'rganish davolashni individuallashtirishga yordam beradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Immunoterapiya",
+   "content": [
+    "O'sma immunoterapiyasiga monoklonal antitelolar, immun nazorat nuqtasi ingibitorlari (PD-1, CTLA-4), sitokinlar (interleykin-2, interferon-alfa), CAR-T hujayralar va o'sma vaksinalari kiradi. Ular immun tizimni o'smaga qarshi yo'naltiradi yoki kuchaytiradi. [2, 4]",
+    "Nazorat nuqtasi ingibitorlari melanoma, o'pka saratoni va boshqalarda uzoq muddatli javob berdi. Nojo'ya ta'sirlari, ya'ni immun yallig'lanishlar, nazorat talab qiladi. Davolash maxsus onkologiya xizmatlarida o'tkaziladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "O'sma vaksinalari",
+   "content": [
+    "Profilaktik vaksinalar o'sma chaqiruvchi viruslarga qarshi: papilloma virusi vaksinasi bachadon bo'yni saratonini, gepatit B vaksinasi jigar saratonini kamaytiradi. Bu o'smaga qarshi immunitetning eng muvaffaqiyatli tibbiy qo'llanishi. [3, 5]",
+    "Terapevtik vaksinalar, masalan BCG qovuq saratonida, dendritik hujayra vaksinalari, mRNK neoantigen vaksinalari, tadqiqot bosqichida yoki cheklangan qo'llanadi. Ularning samarasi o'smaning immun xususiyatiga bog'liq. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Onkolitik viruslar",
+   "content": [
+    "Onkolitik viruslar o'sma hujayralarida tanlab ko'payib, ularni yo'q qiladi va immun javobni uyg'otadi. Talimogen laherparepvek, ya'ni o'zgartirilgan gerpes viruslari, melanoma davolashda tasdiqlangan. Boshqa viruslar, ya'ni adenovirus, vaksinia, tadqiq qilinmoqda. [4, 6]",
+    "Bu usul ikki yo'l bilan ishlaydi: to'g'ridan-to'g'ri lizis va immunogen o'sma antigenlari chiqishi. Onkolitik viruslar xavfsizligi, ya'ni normal to'qimaga ta'siri, genetik o'zgartirishlar bilan nazorat qilinadi. [4, 7]"
+   ]
+  },
+  {
+   "heading": "Laborator baholash",
+   "content": [
+    "O'smaga qarshi immunitet immunogistokimyo (o'smadagi limfotsitlar, PD-L1), oqim sitometriya, ELISpot va o'sma antigenlariga antitelolarni aniqlash bilan baholanadi. Genomik tahlil neoantigenlarni bashorat qiladi. [2, 8]",
+    "Onkologik tashxisda virus markerlari, masalan papilloma virusi DNK, EBV DNK, gepatit B va C antigenlari, ham tekshiriladi. Natijalar saraton xavfini baholash va monitoring uchun ishlatiladi. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "O'smaga qarshi immunitet o'sma antigenlarini tanuvchi tug'ma va adaptiv mexanizmlardan iborat: tabiiy killerlar, makrofaglar, sitotoksik T-limfotsitlar va antitelolar. O'sma immundan qochish usullariga ega, shu sababli immunoterapiya va onkogen viruslarga qarshi vaksinalar davolash va profilaktika uchun asosiy yo'nalishlar. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

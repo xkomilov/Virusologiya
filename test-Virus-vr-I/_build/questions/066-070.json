@@ -1,0 +1,552 @@
+{
+ "066": [
+  {
+   "q": "Arboviruslar qaysi organizmlar orqali yuqadi?",
+   "c": "Artropodlar",
+   "w": [
+    "Kemiruvchilar",
+    "Primatlar",
+    "Yovvoyi qushlar"
+   ],
+   "x": "«Arboviruslar artropodlar (chivin, kana, qum chivini) orqali umurtqali hayvonlardan boshqa umurtqalilarga yuqadigan viruslar.»"
+  },
+  {
+   "q": "Tabiiy o'choqda odam qanday xo'jayin hisoblanadi?",
+   "c": "Tasodifiy xo'jayin",
+   "w": [
+    "Asosiy rezervuar",
+    "Kuchaytiruvchi xo'jayin",
+    "Sentinel hayvon"
+   ],
+   "x": "«Odam tasodifiy xo'jayin: o'choqqa kirganda yoki tashuvchi odam yashash joyiga yaqin kelganda zararlanadi.»"
+  },
+  {
+   "q": "Sariq isitmaning o'rmon siklida qaysi hayvonlar rezervuar bo'ladi?",
+   "c": "Maymunlar",
+   "w": [
+    "Kemiruvchilar",
+    "Yovvoyi qushlar",
+    "Cho'chqalar"
+   ],
+   "x": "«Sariq isitma o'rmon siklida maymunlar rezervuar, chivinlar (Haemagogus, Sabethes) tashuvchi.»"
+  },
+  {
+   "q": "Yapon ensefaliti uchun kuchaytiruvchi xo'jayin qaysi hayvonlarda uchraydi?",
+   "c": "Cho'chqalarda",
+   "w": [
+    "Qoramolda",
+    "Chorvada",
+    "Primatlarda"
+   ],
+   "x": "«Uy hayvonlari (qoramol, qo'y, cho'chqa, ot) ayrim arboviruslarning kuchaytiruvchi xo'jayini (yapon ensefaliti cho'chqalarda, Rift vodiysi isitmasi chorvada, Qrim-Kongo qoramolda).»"
+  },
+  {
+   "q": "Qrim-Kongo virusini qaysi kanalar tashiydi?",
+   "c": "Hyalomma kanalari",
+   "w": [
+    "Ixodes kanalari",
+    "Aedes chivinlari",
+    "Culex chivinlari"
+   ],
+   "x": "«kanalar (Ixodes – kana ensefaliti; Hyalomma – Qrim-Kongo)»"
+  },
+  {
+   "q": "G'arbiy Nil virusini qaysi chivinlar tashiydi?",
+   "c": "Culex",
+   "w": [
+    "Aedes",
+    "Anopheles",
+    "Haemagogus"
+   ],
+   "x": "«Culex – G'arbiy Nil, yapon ensefaliti»"
+  },
+  {
+   "q": "G'arbiy Nil virusi aylanishining ogohlantiruvchi belgisi nima?",
+   "c": "Qushlar o'limi",
+   "w": [
+    "Otlar o'limi",
+    "Kemiruvchilar o'limi",
+    "Chivinlar o'limi"
+   ],
+   "x": "«Qushlar o'limi (masalan, qarg'alar) G'arbiy Nil virusi aylanishining ogohlantiruvchi belgisi bo'lishi mumkin.»"
+  },
+  {
+   "q": "Kana infeksiyalari qaysi mavsumda ko'payadi?",
+   "c": "Bahor-yoz",
+   "w": [
+    "Yoz-kuz",
+    "Kuz-bahor",
+    "Bahor-kuz"
+   ],
+   "x": "«chivin infeksiyalari yoz-kuz, kana infeksiyalari bahor-yoz.»"
+  },
+  {
+   "q": "Kanalarda virus tuxum orqali qanday yo'l bilan saqlanadi?",
+   "c": "Transovarial",
+   "w": [
+    "Transstadial",
+    "Ekstrinsik",
+    "Enzootik"
+   ],
+   "x": "«Kanalar virusni transovarial (tuxum orqali) va transstadial (rivojlanish bosqichlari orqali) saqlashi mumkin.»"
+  },
+  {
+   "q": "Arbovirus tushunchasi qanday guruhni bildiradi?",
+   "c": "Ekologik guruh",
+   "w": [
+    "Taksonomik guruh",
+    "Flavivirus guruhi",
+    "Bunyavirus guruhi"
+   ],
+   "x": "«artropodlar orqali yuqadigan viruslarning ekologik guruhi, taksonomik emas.»"
+  },
+  {
+   "q": "Kuzatuvda qaysi hayvonlar sentinel hayvon sifatida ishlatiladi?",
+   "c": "Xo'rozlar va otlar",
+   "w": [
+    "Cho'chqalar va qoramol",
+    "Maymunlar va quyonlar",
+    "Kemiruvchilar va qushlar"
+   ],
+   "x": "«Tabiiy manbalarni kuzatish: sentinel hayvonlar (xo'rozlar, otlar), qushlar o'limi, chivin va kana tutish va virus uchun tekshirish (RT-PZR), kemiruvchilar serologiyasi.»"
+  }
+ ],
+ "067": [
+  {
+   "q": "Sifatni boshqarish tizimining asosiy tarkibiy qismi nima?",
+   "c": "Xodimlar",
+   "w": [
+    "Reagentlar",
+    "Asboblar",
+    "Hujjatlar"
+   ],
+   "x": "«Tizim reagent, asbob, usul va hujjatlardan iborat bo'lsa ham, uni amalda ishlatuvchi va natijaga javob beruvchi xodimlar uning asosiy tarkibiy qismi hisoblanadi.»"
+  },
+  {
+   "q": "Kompetentlik qaysi holatda qayta baholanadi?",
+   "c": "Uzoq tanaffusdan keyin",
+   "w": [
+    "Tashqi baholashdan keyin",
+    "Hujjatlar tekshiruvidan keyin",
+    "Amaliy tekshiruvdan keyin"
+   ],
+   "x": "«Baholash ishga kirishda, ma'lum davrdan keyin (yiliga bir marta) va uzoq tanaffusdan keyin o'tkaziladi.»"
+  },
+  {
+   "q": "Xatolar uchun jazolash qanday natijaga olib keladi?",
+   "c": "Xabar berishni kamaytiradi",
+   "w": [
+    "Xatolarni kamaytiradi",
+    "Malakani oshiradi",
+    "Mas'uliyatni oshiradi"
+   ],
+   "x": "«Xatolar uchun jazolash qo'rquvni keltirib, xabar berishni kamaytiradi.»"
+  },
+  {
+   "q": "Xatolarning ko'p qismi nima bilan bog'liq?",
+   "c": "Tizimdagi kamchiliklar",
+   "w": [
+    "Malakasiz xodimlar",
+    "Ichki nazorat natijalari",
+    "Hujjatlar yetishmasligi"
+   ],
+   "x": "«Xatolarning ko'p qismi tizimdagi kamchiliklar (noaniq ko'rsatma, charchoq, ish yuki) bilan bog'liq.»"
+  },
+  {
+   "q": "Nazorat natijasi o'zgarganda xodim nima qiladi?",
+   "c": "Tahlilni to'xtatadi",
+   "w": [
+    "Natijani hujjatlashtiradi",
+    "Mustaqil natija beradi",
+    "Qo'shimcha o'qitishdan o'tadi"
+   ],
+   "x": "«Xodim nazorat natijasi o'zgargan bo'lsa, tahlilni to'xtatib, sabab qidiradi.»"
+  },
+  {
+   "q": "Sifat madaniyatini qaysi omil shakllantiradi?",
+   "c": "Rahbariyat namunasi",
+   "w": [
+    "Reagentlar sifati",
+    "Asboblar soni",
+    "Ichki audit"
+   ],
+   "x": "«Rahbariyatning namunasi va qo'llab-quvvatlashi bu madaniyatni shakllantiradi.»"
+  },
+  {
+   "q": "Ichki auditni kim o'tkazadi?",
+   "c": "Sifat menejeri",
+   "w": [
+    "Laboratoriya rahbari",
+    "Xavfsizlik mas'uli",
+    "Texnik rahbar"
+   ],
+   "x": "«Sifat menejeri tizimni nazorat qiladi, xodimlar bilan hamkorlik qiladi va ichki audit o'tkazadi.»"
+  },
+  {
+   "q": "Javobgarlik nimaga asoslanishi kerak?",
+   "c": "Mas'uliyatli madaniyatga",
+   "w": [
+    "Xodimlar motivatsiyasiga",
+    "Rahbariyat nazoratiga",
+    "Hujjatlar tekshiruviga"
+   ],
+   "x": "«Javobgarlik jazodan ko'ra mas'uliyatli madaniyatga asoslanishi kerak.»"
+  },
+  {
+   "q": "Yozuvlarni qanday to'ldirish qabul qilinmaydi?",
+   "c": "Keyinchalik to'ldirish",
+   "w": [
+    "O'z vaqtida to'ldirish",
+    "Aniq to'ldirish",
+    "O'chirilmasdan to'ldirish"
+   ],
+   "x": "«Yozuvlarni qalbakilashtirish yoki keyinchalik to'ldirish qabul qilinmaydi.»"
+  },
+  {
+   "q": "Akkreditatsiya laboratoriyaning nimasini baholaydi?",
+   "c": "Texnik kompetentligini",
+   "w": [
+    "Hujjatlar maxfiyligini",
+    "Xodimlar karyerasini",
+    "Mijozlar fikrini"
+   ],
+   "x": "«Akkreditatsiya laboratoriyaning texnik kompetentligini baholaydi, bunda xodimlar malakasi, o'qitish, kompetentlik baholash va hujjatlar asosiy tekshiriladi.»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Gripp virusi uchun retseptor vazifasini nima bajaradi?",
+   "c": "Sialik kislotalar",
+   "w": [
+    "CD155 retseptori",
+    "CD4 retseptori",
+    "ACE2 retseptori"
+   ],
+   "x": "«Poliovirus uchun CD155, OIV uchun CD4 va CCR5 yoki CXCR4, gripp uchun sialik kislotalar, SARS-CoV-2 uchun ACE2 retseptorlari xizmat qiladi.»"
+  },
+  {
+   "q": "Retseptor-virus kompleksi hujayra membranasida qaysi oqsil bilan qoplanadi?",
+   "c": "Kletrin",
+   "w": [
+    "Dinein",
+    "Fuziya oqsili",
+    "Kapsid oqsili"
+   ],
+   "x": "«Retseptor-virus kompleksi hujayra membranasi cho'kmasida kletrin bilan qoplanadi va endosomaga tushadi.»"
+  },
+  {
+   "q": "Qaysi fuziya ingibitori OIV kirishini to'sadi?",
+   "c": "Enfuvirtid",
+   "w": [
+    "Maravirok",
+    "Monoklonal antitelo",
+    "Endotsitoz ingibitori"
+   ],
+   "x": "«Fuziya ingibitorlari, masalan enfuvirtid, OIV kirishini to'sadi.»"
+  },
+  {
+   "q": "Maravirok OIV da qaysi retseptorni to'sadi?",
+   "c": "CCR5 retseptorini",
+   "w": [
+    "CD4 retseptorini",
+    "CXCR4 retseptorini",
+    "ACE2 retseptorini"
+   ],
+   "x": "«OIV da maravirok CCR5 ni, enfuvirtid gp41 ni.»"
+  },
+  {
+   "q": "Qobiqsiz viruslar genomni sitoplazmaga qanday o'tkazadi?",
+   "c": "Endosomada teshik hosil qilib",
+   "w": [
+    "Membranalarni birlashtirib",
+    "Hujayralarni birlashtirib",
+    "Virologik sinapslar orqali"
+   ],
+   "x": "«Qobiqsiz viruslar membranani birlashtira olmaydi, shuning uchun ularda kapsid oqsili konformatsiyasi o'zgarib, endosoma membranasida teshik hosil qiladi yoki uni buzadi.»"
+  },
+  {
+   "q": "Hujayralar qo'shilishidan paydo bo'ladigan ko'p yadroli yirik hujayralar nima deyiladi?",
+   "c": "Sinsitiy",
+   "w": [
+    "Virologik sinaps",
+    "Pseudotiplangan virus",
+    "Preintegratsiya kompleksi"
+   ],
+   "x": "«Hujayralar qo'shilishi natijasida ko'p yadroli yirik hujayralar, sinsitiy, paydo bo'ladi.»"
+  },
+  {
+   "q": "Bakteriofag DNKsini hujayra ichiga qaysi qismi qisqarib kiritadi?",
+   "c": "Dum qismi",
+   "w": [
+    "Kapsid qismi",
+    "Reseptor tolalari",
+    "Bakteriya devori"
+   ],
+   "x": "«Bakteriofag bakteriya devoriga o'z reseptor tolalari orqali bog'lanadi, dum qismi qisqarib, DNKni hujayra ichiga kiritadi.»"
+  },
+  {
+   "q": "Retroviruslar genomi yadroga qanday shaklda yetadi?",
+   "c": "Preintegratsiya kompleksi sifatida",
+   "w": [
+    "Pseudotiplangan zarracha sifatida",
+    "Virologik sinaps sifatida",
+    "Kapsid oqsili sifatida"
+   ],
+   "x": "«DNK viruslari ko'pincha yadroga, RNK viruslari sitoplazmada, retroviruslar preintegratsiya kompleksi sifatida yadroga yetadi.»"
+  },
+  {
+   "q": "Genom hujayra ichida qaysi motor oqsili yordamida harakatlanadi?",
+   "c": "Dinein",
+   "w": [
+    "Kletrin",
+    "Gemagglyutinin",
+    "Spayk oqsili"
+   ],
+   "x": "«Harakat mikronaychalar va dinein kabi hujayra motor oqsillari bilan amalga oshadi.»"
+  },
+  {
+   "q": "Pseudotiplangan viruslar qaysi maqsadda ishlatiladi?",
+   "c": "Antitelolarni baholash",
+   "w": [
+    "Retseptor genini o'chirish",
+    "Sinsitiy hosil qilish",
+    "Virus oqsilini to'sish"
+   ],
+   "x": "«Bu xavfli virus bilan bevosita ishlashdan qochish va neytrallovchi antitelolarni baholash imkonini beradi.»"
+  },
+  {
+   "q": "Zoonoz virusning yangi xo'jayinga o'tishiga nima imkon berishi mumkin?",
+   "c": "Bitta aminokislota o'zgarishi",
+   "w": [
+    "Retseptorning yo'qolishi",
+    "Sinsitiy hosil bo'lishi",
+    "Kapsid oqsilining buzilishi"
+   ],
+   "x": "«Bitta aminokislotaning o'zgarishi virusning yangi xo'jayinga o'tishiga imkon berishi mumkin»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Biologik xavfsizlik shkafi ishga tushirilgach, necha daqiqa kutiladi?",
+   "c": "5 daqiqa",
+   "w": [
+    "15–30 daqiqa",
+    "3 daqiqa",
+    "2 daqiqa"
+   ],
+   "x": "«Ish boshlashdan oldin ishga tushirilib, 5 daqiqa kutiladi.»"
+  },
+  {
+   "q": "Avtoklav samaradorligi nima bilan nazorat qilinadi?",
+   "c": "Biologik va kimyoviy indikatorlar",
+   "w": [
+    "Xavfsizlik varaqasi (SDS)",
+    "Zardob namunalari (bazaviy)",
+    "Hodisalar va jarohatlar"
+   ],
+   "x": "«Avtoklav samaradorligi biologik va kimyoviy indikatorlar bilan nazorat qilinadi.»"
+  },
+  {
+   "q": "O'tkir buyumlar konteyneri qanday hajmda to'ldirilganda yopiladi?",
+   "c": "3/4 hajmda",
+   "w": [
+    "1/4 hajmda",
+    "1/2 hajmda",
+    "To'liq hajmda"
+   ],
+   "x": "«Konteyner teshilmaydigan, qopqoqli, 3/4 hajmda to'ldirilganda yopiladigan bo'lishi kerak.»"
+  },
+  {
+   "q": "Pipetkalashda og'iz o'rniga nima ishlatiladi?",
+   "c": "Mexanik dozatorlar",
+   "w": [
+    "Qisqich va cho'tka",
+    "Tutatuvchi shkaf",
+    "Yopiq aravacha"
+   ],
+   "x": "«Pipetkalash og'iz bilan taqiqlanadi, mexanik dozatorlar ishlatiladi.»"
+  },
+  {
+   "q": "Aerozol hosil qiluvchi ishlar qayerda bajariladi?",
+   "c": "Biologik xavfsizlik shkafida",
+   "w": [
+    "Tutatuvchi kimyoviy shkafda",
+    "Ish stolida ochiq holda",
+    "Gaz ballonlari ichida"
+   ],
+   "x": "«Aerozol hosil qiluvchi ishlar (markazdan qochirish, gomogenizatsiya, ultratovush, aralashtirish) biologik xavfsizlik shkafida yoki yopiq idishlarda bajariladi.»"
+  },
+  {
+   "q": "Zaharli bug' bilan qayerda ishlanadi?",
+   "c": "Tutatuvchi shkafda",
+   "w": [
+    "Muzlatgichlarda",
+    "Yopiq aravachada",
+    "Ish stolida"
+   ],
+   "x": "«Zaharli bug' bilan tutatuvchi shkafda ishlanadi.»"
+  },
+  {
+   "q": "Mos kelmaydigan kimyoviy moddalar qanday saqlanadi?",
+   "c": "Alohida saqlanadi",
+   "w": [
+    "Bir shkafda saqlanadi",
+    "Muzlatgichda saqlanadi",
+    "Yonuvchi moddalar bilan saqlanadi"
+   ],
+   "x": "«Mos kelmaydigan kimyoviy moddalar (kislota va asos, oksidlovchi va yonuvchi) alohida saqlanadi.»"
+  },
+  {
+   "q": "Muzlatgichlarda yonuvchi suyuqlik nega saqlanmaydi?",
+   "c": "Portlash xavfi",
+   "w": [
+    "Bo'g'ilish xavfi",
+    "Muzlash xavfi",
+    "Aerozol xavfi"
+   ],
+   "x": "«Sovutgichlar va muzlatgichlarda yonuvchi suyuqlik saqlanmaydi (portlash xavfi).»"
+  },
+  {
+   "q": "Suyuq azot bilan ishlashda qanday xavf bor?",
+   "c": "Muzlash va bo'g'ilish",
+   "w": [
+    "Portlash va yong'in",
+    "Aerozol va sachrash",
+    "Zaharlanish va jarohat"
+   ],
+   "x": "«Suyuq azot bilan ishlashda muzlash va bo'g'ilish xavfi bor: himoya qo'lqop, yuz qalqoni, yaxshi shamollatish.»"
+  },
+  {
+   "q": "Quruq muz bilan ishlashda qaysi gaz to'planishi xavfli?",
+   "c": "CO2",
+   "w": [
+    "Azot",
+    "Spirt",
+    "Fenol"
+   ],
+   "x": "«Quruq muz bilan ishlash ham ehtiyot talab qiladi (CO2 to'planishi).»"
+  },
+  {
+   "q": "Qobiqlilar uchun qaysi dezinfektant tanlanadi?",
+   "c": "Spirt",
+   "w": [
+    "Perasetik kislota",
+    "Fenol",
+    "Xloroform"
+   ],
+   "x": "«Dezinfektant virusga mos tanlanadi: qobiqlilar uchun spirt, gipoxlorit, qobiqsizlar uchun gipoxlorit, perasetik kislota.»"
+  }
+ ],
+ "070": [
+  {
+   "q": "A toifasiga kirmaydigan yuqumli material qaysi toifaga kiradi?",
+   "c": "B toifasi",
+   "w": [
+    "A toifasi",
+    "Birinchi guruh",
+    "Ikkinchi guruh"
+   ],
+   "x": "«B toifasi (UN 3373) A toifasiga kirmaydigan yuqumli material, ko'pchilik diagnostik namunalar.»"
+  },
+  {
+   "q": "Uch qatlamli qadoqlashda yutuvchi material qaysi idishda bo'ladi?",
+   "c": "Ikkilamchi idishda",
+   "w": [
+    "Birlamchi idishda",
+    "Tashqi qadoqda",
+    "Sovutuvchi moddada"
+   ],
+   "x": "«ikkilamchi idish (sizmaydigan, yutuvchi material bilan, birlamchi idishlarni himoyalaydi)»"
+  },
+  {
+   "q": "Sovutuvchi moddalar qayerda joylashadi?",
+   "c": "Ikkilamchi idishdan tashqarida",
+   "w": [
+    "Birlamchi idish ichida",
+    "Ikkilamchi idish ichida",
+    "Tashqi qadoqdan tashqarida"
+   ],
+   "x": "«Sovutuvchi moddalar ikkilamchi idishdan tashqarida joylashadi.»"
+  },
+  {
+   "q": "Quruq muz ishlatilsa, qadoqda qaysi BMT raqami belgilanadi?",
+   "c": "UN 1845",
+   "w": [
+    "UN 2814",
+    "UN 2900",
+    "UN 3373"
+   ],
+   "x": "«Quruq muz ishlatilsa, UN 1845 va quruq muz miqdori belgilanadi.»"
+  },
+  {
+   "q": "A toifasi uchun qadoq nimadan o'tgan bo'lishi shart?",
+   "c": "Maxsus sinovlardan",
+   "w": [
+    "Maxsus ruxsatnomadan",
+    "Inaktivatsiyadan",
+    "O'qitishdan"
+   ],
+   "x": "«A toifasi uchun qadoq maxsus sinovlardan o'tgan, BMT belgisi bilan tasdiqlangan bo'lishi shart.»"
+  },
+  {
+   "q": "Namunaning tashish toifasini aniqlash kimning javobgarligi?",
+   "c": "Jo'natuvchining javobgarligi",
+   "w": [
+    "Tashuvchining javobgarligi",
+    "Qabul qiluvchining javobgarligi",
+    "Veterinariya javobgarligi"
+   ],
+   "x": "«Toifa aniq bo'lmasa, qat'iyroq (A) toifa qo'llanadi. Toifani aniqlash jo'natuvchining javobgarligi.»"
+  },
+  {
+   "q": "Virusologik namunalar ko'pincha qaysi sharoitda tashiladi?",
+   "c": "Sovuq zanjirda",
+   "w": [
+    "Quruq muz ichida",
+    "Suyuq azot ichida",
+    "Ikkilamchi idishda"
+   ],
+   "x": "«Virusologik namunalar ko'pincha sovuq zanjirda (2–8 °C) yoki muzlatilgan (minus 20 yoki minus 70 °C) tashiladi.»"
+  },
+  {
+   "q": "Quruq muz bug'lanishi uchun qadoq nimaga imkon berishi kerak?",
+   "c": "Gaz chiqishiga",
+   "w": [
+    "Harorat nazoratiga",
+    "Yo'l vaqti zaxirasiga",
+    "Namuna yuvilishiga"
+   ],
+   "x": "«Quruq muz bug'lanishi uchun qadoq gaz chiqishiga imkon berishi kerak.»"
+  },
+  {
+   "q": "Qadoqlovchi xodimlar o'qitishi qanchada bir marta takrorlanadi?",
+   "c": "Ikki yilda bir marta",
+   "w": [
+    "Yilda bir marta",
+    "Uch yilda bir marta",
+    "To'rt yilda bir marta"
+   ],
+   "x": "«O'qitish muntazam takrorlanadi (odatda ikki yilda bir marta).»"
+  },
+  {
+   "q": "Namunalar qo'lda ko'tarilganda sachramasligi uchun nimada tashiladi?",
+   "c": "Yopiq aravachada",
+   "w": [
+    "Chiqindi paketlarida",
+    "Ommaviy joylardan",
+    "Liftda"
+   ],
+   "x": "«Namunalar qo'lda ko'tarilganda sachramasligi uchun yopiq aravachada.»"
+  },
+  {
+   "q": "Mikroorganizmlar xavfiga qarab nechta guruhga bo'linadi?",
+   "c": "To'rt guruhga",
+   "w": [
+    "Uch guruhga",
+    "Ikki guruhga",
+    "Birinchi guruhga"
+   ],
+   "x": "«Mikroorganizmlar xavfiga qarab to'rt guruhga bo'linadi.»"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "number": 71,
+ "title": "71. Mo'tadil faglarning bakteriya hujayrasi bilan o'zaro ta'siri.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Mo'tadil bakteriofaglar bakteriya hujayrasini zararlaganda ikki yo'ldan borishi mumkin: litik tsikl, bunda hujayra parchalanadi, yoki lizogen tsikl, bunda fag genomi xromosomaga qo'shilib, hujayra bilan birga ko'payadi. Tanlov fag va hujayra holatiga bog'liq va genetik boshqaruv bilan amalga oshadi. [1, 2]",
+    "Ushbu mavzuda adsorbsiya, DNK kiritish, litik va lizogen tsikl, repressor, integratsiya, induksiya, immunitet, tibbiy ahamiyat va laboratoriya modeli sifatidagi o'rni ketma-ket ko'rib chiqiladi. Lambda fag asosiy namuna sifatida ko'riladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Adsorbsiya",
+   "content": [
+    "Mo'tadil fag bakteriya yuzasidagi o'ziga xos retseptorga dum tolalari bilan bog'lanadi. Retseptor bakteriya tashqi membranasi oqsili yoki lipopolisaxarid, masalan lambda uchun maltoza tashuvchi oqsil. Retseptor bo'lmasa, bakteriya faga chidamli. [2, 3]",
+    "Bog'lanish qaytar bo'lib boshlanib, keyin qaytmas bo'ladi. Shundan keyin dum qisqaradi va DNK hujayra ichiga kiritiladi. Kapsid hujayra tashqarisida qoladi. Adsorbsiyaning o'ziga xosligi fagning xo'jayin doirasini belgilaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "DNK kiritish va halqalanish",
+   "content": [
+    "Fag DNKsi hujayraga chiziqli holda kiradi va uchlaridagi yopishqoq qismlar tufayli halqaga aylanadi. Halqalangan DNK transkripsiyaga tayyor bo'ladi. Shundan keyin hujayrada ikki ehtimol yuzaga keladi: litik yoki lizogen yo'l. [2, 3]",
+    "Yo'l tanlovi hujayra ichidagi regulyator oqsillar nisbatiga bog'liq: C2 oqsili lizogenlikni, Cro oqsili litik yo'lni qo'llab-quvvatlaydi. Hujayra ozuqa holati, infeksiya ko'pligi va harorat ham ta'sir qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Litik tsikl",
+   "content": [
+    "Litik tsiklda fag genlari ketma-ket faollashadi: erta genlar replikatsiya va transkripsiya omillarini, kech genlar kapsid, dum va lizis oqsillarini kodlaydi. Bakteriya xromosomasi buziladi, yangi faglar yig'iladi. [2, 3]",
+    "Endolizin va holin oqsillari hujayra devorini parchalab, yetilgan faglarni chiqaradi. Bir hujayradan o'nlab, ba'zan yuzlab yangi fag chiqadi. Ko'pchilik infeksiyalarda ushbu yo'l ustun bo'ladi, ayniqsa hujayra yaxshi oziqlanganda. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Lizogen tsikl",
+   "content": [
+    "Lizogen tsiklda C2 repressori litik genlar transkripsiyasini bostiradi. Integraza fermenti fag DNKsini bakteriya xromosomasining maxsus joyiga qo'shadi va profag hosil bo'ladi. Profag bakteriya bilan birga ko'payadi. [2, 3]",
+    "Profag tarkibidagi ayrim genlar faol bo'lib qoladi: repressor va ba'zan bakteriya xususiyatini o'zgartiruvchi genlar. Lizogen bakteriya fag infeksiyasiga immun bo'ladi, chunki repressor boshqa kirgan fag genlarini ham bostiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Repressor va boshqaruv",
+   "content": [
+    "Lambda repressori operator joylarga bog'lanib, litik genlarni o'chiradi va o'zining sintezini ham boshqaradi. Repressor miqdori barqaror bo'lgani uchun lizogeniya yuqori darajada saqlanadi. Bu tizim genetik «kalit» modeli. [2, 3]",
+    "Cro oqsili repressor sintezini to'xtatadi va litik tsiklga o'tishni ta'minlaydi. Ikki oqsilning raqobati yo'l tanlovini belgilaydi. Bu mexanizm gen ifodasini boshqarishning klassik namunasi bo'lib, molekulyar biologiyada keng o'rganilgan. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Integratsiya va ajralish",
+   "content": [
+    "Integratsiya fag va bakteriya xromosomasi o'rtasidagi maxsus rekombinatsiya joylari orqali, integraza va hujayra omillari yordamida amalga oshadi. Ajralish, ya'ni eksizi, teskari jarayon bo'lib, integraza va eksizionaza ishtirokida boradi. [2, 3]",
+    "Noto'g'ri ajralish natijasida fag o'z genomiga qo'shni bakteriya genlarini olishi mumkin, bu maxsus transduksiyaga olib keladi. Bunday fag boshqa bakteriyaga bakteriya genini o'tkazadi. Bu gorizontal gen o'tkazish yo'li. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Induksiya",
+   "content": [
+    "Lizogen tsikldan litik tsiklga o'tish induksiya deb ataladi. Ultrabinafsha nuri, kimyoviy moddalar, DNK shikastlanishi va ayrim antibiotiklar bakteriya SOS javobini yoqadi, bu repressor parchalanishiga olib keladi. Litik genlar ifodalanadi, fag ko'payib, hujayrani yo'q qiladi. [2, 3]",
+    "Spontan induksiya kam, lekin populyatsiyada doimo kuzatiladi. Induksiya qilingan fag boshqa bakteriyalarni zararlab, genlarini yetkazishi mumkin. Shu tariqa profag atrof-muhitda tarqaladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Immunitet",
+   "content": [
+    "Lizogen hujayra bir xil yoki yaqin fag bilan qayta zararlanishga chidamli. Repressor yangi kirgan fag genlarini ham bostirishi tufayli ular litik rivojlana olmaydi. Bu fag immuniteti deb ataladi va bakteriya populyatsiyasini boshqa fag hujumidan himoya qiladi. [2, 3]",
+    "Bundan tashqari, bakteriyalar CRISPR-Cas va restriktsiya-modifikatsiya tizimlari bilan faglardan himoyalanadi. Bu tizimlar fag DNKsini kesadi. Fag ham himoyadan qochish usullarini rivojlantiradi. Bu raqobat evolyutsiya harakatlantiruvchisi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Lizogen konversiya",
+   "content": [
+    "Profag genlari bakteriya fenotipini o'zgartirishi mumkin: toksin hosil qilish, yuza antigenlar o'zgarishi, adgeziya omillari. Bu xususiyat difteriya toksini, kolera toksini, botulizm va skarlatina eritrogen toksinida namoyon bo'ladi. [1, 2]",
+    "Lizogen konversiya bakteriya virulentligini oshirib, patogen shtammlarning paydo bo'lishiga olib keladi. Shu sababli bakterial kasalliklarning epidemiologik tahlilida faglar ham hisobga olinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ekologik va evolyutsion rol",
+   "content": [
+    "Faglar bakteriya populyatsiyalarini boshqaradi: litik tsikl bilan sonini kamaytiradi, lizogeniya bilan genlarni tarqatadi. Okean, tuproq va odam mikrobiotasida faglar son jihatidan eng ko'p biologik zarrachalar. Ular tabiatda element aylanishiga ta'sir qiladi. [2, 6]",
+    "Mikrobiota faglari ichak bakteriyalari tarkibini boshqaradi va kasalliklar bilan bog'liq bo'lishi mumkin. Profaglar bakteriya genomining muhim qismini tashkil qiladi, ba'zi shtammlarda 10–20 foizgacha. Ular bakteriya evolyutsiyasining muhim manbai. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Tibbiy ahamiyati",
+   "content": [
+    "Mo'tadil fag orqali toksin tarqalishi patogen bakteriyalarning epidemik shtammlarini yaratadi. Bu tashxisda toksigenlikni aniqlashni zarur qiladi. Antibiotik terapiyasi paytida profag induksiyasi toksinni oshirishi mumkin, shu sababli davolash tanlovi ehtiyot bilan amalga oshiriladi. [1, 2]",
+    "Fag terapiyasi uchun faqat litik, toksin va chidamlilik genlarini tashimaydigan fag tanlanadi. Mo'tadil faglar bu maqsadda mos emas, ammo ularning lizogeniyasini o'chirib, genetik o'zgartirilgan shakllari o'rganilmoqda. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya modeli sifatida",
+   "content": [
+    "Lambda fag molekulyar biologiya tarixida asosiy model. Uning lizogeniya va litik tsikli, gen boshqaruvi va rekombinatsiyasi o'rganildi. Fag vektor sifatida DNK klonlashda ishlatilgan, chunki katta DNK bo'lakni kapsidga o'rash mumkin. [3, 7]",
+    "Fag pocklari usuli bilan titr aniqlanadi: bakteriya o'sib turgan agarda fag lizis zonalari hosil qiladi. Mo'tadil fag pocklari xira, chunki lizogen hujayralar o'sib ketadi. Bu farq lizogeniyani tanishda foydali. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Laborator aniqlash va nazorat",
+   "content": [
+    "Lizogeniya induksiya tajribasi bilan, ya'ni mitomitsin C yoki ultrabinafsha nuri ta'sirida lizis kuzatib aniqlanadi. Polimeraza zanjir reaksiyasi profag genlarini topadi, sekvenirlash esa genom ichida profagni ko'rsatadi. Natijalar nazorat namunalari bilan tasdiqlanadi. [2, 8]",
+    "Laboratoriyada faglar bilan ishlash kontaminatsiyani oldini olish uchun alohida zonada o'tkaziladi, chunki fag qolgan kulturani buzishi mumkin. Mikrobiologik ishlab chiqarishda fag zararlanishi nazorat qilinadi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Mo'tadil fag bakteriyani zararlaganda litik yoki lizogen yo'lni tanlaydi: litik yo'lda hujayra parchalanadi, lizogen yo'lda fag profag sifatida xromosomaga qo'shiladi, repressor bilan boshqariladi va induksiya bilan faollashadi. Bu o'zaro ta'sir bakteriya patogenligi, gen tarqalishi va fag immunitetini belgilaydi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}

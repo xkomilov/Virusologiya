@@ -1,0 +1,562 @@
+{
+ "056": [
+  {
+   "q": "Rabdoviruslar G va gerpesvirus gB fuziya oqsillarining qaysi sinfiga kiradi?",
+   "c": "III sinf",
+   "w": [
+    "I sinf",
+    "II sinf",
+    "Uch xil sinf"
+   ],
+   "x": "«II sinf (flaviviruslar E, togaviruslar) va III sinf (rabdoviruslar G, gerpesvirus gB)»"
+  },
+  {
+   "q": "Gripp neyraminidazasi sialik kislota bog'lanishlarini parchalab, nima qiladi?",
+   "c": "Virusni hujayradan ajratadi",
+   "w": [
+    "Membranalarni birlashtiradi",
+    "Poliproteinlarni oqsillarga bo'ladi",
+    "Virion ichi pH ni boshqaradi"
+   ],
+   "x": "«sialik kislota bog'lanishlarini parchalab, virusni hujayradan ajratadi va nafas yo'llari shilimshig'ini yengib o'tishga yordam beradi»"
+  },
+  {
+   "q": "Gripp M2 oqsili qanday tuzilma hisoblanadi?",
+   "c": "Protonli kanal",
+   "w": [
+    "Fuziya oqsili",
+    "Regulyator oqsil",
+    "Teskari transkriptaza"
+   ],
+   "x": "«M2 gripp oqsili protonli kanal bo'lib, virion ichi pH ni boshqaradi va qobiqni yo'qotishda ishtirok etadi»"
+  },
+  {
+   "q": "OIV rev oqsili nimani yadrodan chiqaradi?",
+   "c": "To'liq uzunlikdagi RNK",
+   "w": [
+    "Ikki zanjirli DNK",
+    "Funksional oqsillar",
+    "Qand zanjirlari"
+   ],
+   "x": "«Tat transkripsiyani kuchaytiradi, rev esa to'liq uzunlikdagi RNK ni yadrodan chiqaradi»"
+  },
+  {
+   "q": "Gerpesvirus timidinkinazasi asiklovirni faollashtirib, nimani ta'minlaydi?",
+   "c": "Davolashda selektivlik",
+   "w": [
+    "Davolashda chidamlilik",
+    "Qobiqni yo'qotish",
+    "Immun javobni bostirish"
+   ],
+   "x": "«Timidinkinaza asiklovirni faollashtirib, gerpes davolashda selektivlik beradi»"
+  },
+  {
+   "q": "Glikoproteinlar xo'jayin hujayrada qayerda glikozillanadi?",
+   "c": "Endoplazmatik to'r va Golji apparatida",
+   "w": [
+    "Hujayra xromosomasida va virionda",
+    "Virion ichi va membranalarda",
+    "Hujayra membranasi va shilimshiqda"
+   ],
+   "x": "«Ular xo'jayin hujayra fermentlari yordamida glikozillanadi: endoplazmatik to'r va Golji apparatida»"
+  },
+  {
+   "q": "Retrovirus teskari transkriptazasi RNK dan nimani hosil qiladi?",
+   "c": "Ikki zanjirli DNK",
+   "w": [
+    "Funksional oqsillar",
+    "Virus mRNK si",
+    "Qand zanjirlari"
+   ],
+   "x": "«Retrovirus teskari transkriptazasi RNK-bog'liq DNK polimeraza, RNaza H va DNK-bog'liq DNK polimeraza faolliklariga ega. U RNK dan ikki zanjirli DNK hosil qiladi»"
+  },
+  {
+   "q": "Qaysi dorilar neyraminidaza ingibitorlari hisoblanadi?",
+   "c": "Oseltamivir va zanamivir",
+   "w": [
+    "Asiklovir va zidovudin",
+    "Remdesivir va sofosbuvir",
+    "Zidovudin va sofosbuvir"
+   ],
+   "x": "«Neyraminidaza ingibitorlari oseltamivir va zanamivir»"
+  },
+  {
+   "q": "Gemagglyutinin HA0 ning HA1 va HA2 ga ajralishi glikoproteinni qanday holga o'tkazadi?",
+   "c": "Infeksion faol holga",
+   "w": [
+    "Yuqumsiz holga",
+    "Fosforlangan holga",
+    "Glikozillangan holga"
+   ],
+   "x": "«gemagglyutinin HA0 ning HA1 va HA2 ga ajralishi, glikoproteinni infeksion faol holga o'tkazadi»"
+  },
+  {
+   "q": "Fuziya oqsilini faollashtiruvchi tetiklar qaysilar?",
+   "c": "Retseptor bog'lanishi yoki kislotali pH",
+   "w": [
+    "Glikozillanish va fosforlanish",
+    "Proteolitik ishlov va atsetillanish",
+    "Antitelo va dorilar nishoni"
+   ],
+   "x": "«Fuziya oqsili boshlang'ich holatda barqaror va tetik bilan faollashadi: retseptor bog'lanishi yoki kislotali pH»"
+  },
+  {
+   "q": "Virus proteazalari poliproteinlarni nimaga bo'ladi?",
+   "c": "Funksional oqsillarga",
+   "w": [
+    "Qand zanjirlariga",
+    "Nukleozid analoglariga",
+    "Yuqumsiz zarrachalarga"
+   ],
+   "x": "«Virus proteazalari poliproteinlarni funksional oqsillarga bo'ladi va virus yetilishida zarur»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Tug'ma javob qachon ishga tushadi?",
+   "c": "Birinchi daqiqalar-soatlarda",
+   "w": [
+    "Birinchi hafta davomida",
+    "Infeksiya bosqichida",
+    "Qayta infeksiyada"
+   ],
+   "x": "«Tug'ma javob birinchi daqiqalar-soatlarda ishga tushadi»"
+  },
+  {
+   "q": "Virus nuklein kislotasini hujayra ichida qaysi retseptorlar taniydi?",
+   "c": "RIG-I, TLR3, TLR7, cGAS",
+   "w": [
+    "NS1, nsp1, VP35, Nef",
+    "Perforin, granzim, TNF, Fas",
+    "Th1, Tfh, CD4, CD8"
+   ],
+   "x": "«Hujayra ichidagi retseptorlar (RIG-I, TLR3, TLR7, cGAS) virus nuklein kislotasini taniydi»"
+  },
+  {
+   "q": "Interferon qo'shni hujayralarni qanday holatga o'tkazadi?",
+   "c": "Himoya holatiga",
+   "w": [
+    "Latentlik holatiga",
+    "Sitotoksik holatga",
+    "Xotira holatiga"
+   ],
+   "x": "«Interferon qo'shni hujayralarni himoya holatiga o'tkazadi»"
+  },
+  {
+   "q": "Antitelolar virus yuzasi oqsillariga bog'lanib, nimani to'sadi?",
+   "c": "Membrana qo'shilishini",
+   "w": [
+    "Antigen o'zgarishini",
+    "Interferon ishlab chiqarilishini",
+    "Virus kirishini"
+   ],
+   "x": "«Antitelolar virus yuzasi oqsillariga bog'lanib, retseptor bog'lanishi yoki membrana qo'shilishini to'sadi»"
+  },
+  {
+   "q": "CD8 T-hujayralar zararlangan hujayra yuzasida qaysi kompleksni taniydi?",
+   "c": "Virus peptidi-MHC-I kompleksi",
+   "w": [
+    "Antigen-antitelo kompleksi",
+    "Immunokompleks va komplement",
+    "Sekretor IgA kompleksi"
+   ],
+   "x": "«CD8 T-hujayralar zararlangan hujayra yuzasidagi virus peptidi-MHC-I kompleksini taniydi»"
+  },
+  {
+   "q": "CD8 T-hujayralar zararlangan hujayrani qaysi moddalar yordamida o'ldiradi?",
+   "c": "Perforin va granzimlar",
+   "w": [
+    "Interferon va sitokinlar",
+    "Komplement va antitelolar",
+    "Opsonin va agglyutininlar"
+   ],
+   "x": "«hujayrani perforin va granzimlar yoki Fas yo'li bilan o'ldiradi»"
+  },
+  {
+   "q": "Qaysi viruslarga qarshi immun xotira umr bo'yi davom etadi?",
+   "c": "Qizamiq va suvchechak",
+   "w": [
+    "Gripp va koronaviruslar",
+    "Gerpes va OIV",
+    "Gepatit B va C"
+   ],
+   "x": "«qizamiq va suvchechak uzoq (umr bo'yi), gripp va koronaviruslar uchun qisqa»"
+  },
+  {
+   "q": "Shilliq qavatda qaysi immunoglobulin ishlaydi?",
+   "c": "IgA",
+   "w": [
+    "IgG",
+    "IgM",
+    "Komplement"
+   ],
+   "x": "«IgG qon va to'qimalarda, IgA shilliq qavatda ishlaydi»"
+  },
+  {
+   "q": "OIV da immun holat ko'rsatkichi sifatida nima baholanadi?",
+   "c": "CD4 soni",
+   "w": [
+    "CD8 soni",
+    "Interferon titri",
+    "Neytralizatsiya titri"
+   ],
+   "x": "«CD4 soni immun holat ko'rsatkichi. Davolash CD4 ni tiklaydi»"
+  },
+  {
+   "q": "Sitomegalovirus va OIV Nef immunitetdan qanday qochadi?",
+   "c": "MHC-I ni kamaytiradi",
+   "w": [
+    "Interferon yo'lini to'sadi",
+    "Antigen o'zgaruvchanligi",
+    "Glikozillanish bilan niqoblanadi"
+   ],
+   "x": "«MHC-I ni kamaytirish (sitomegalovirus, OIV Nef)»"
+  },
+  {
+   "q": "Immunokomplekslar gepatit B va C da qaysi asoratlarni chaqiradi?",
+   "c": "Vaskulit va glomerulonefrit",
+   "w": [
+    "Sitokin to'foni",
+    "Opportunistik infeksiyalar",
+    "Antitelo bog'liq kuchayish"
+   ],
+   "x": "«immunokomplekslar (gepatit B, C da vaskulit, glomerulonefrit)»"
+  }
+ ],
+ "058": [
+  {
+   "q": "Faqat o'smada uchraydigan antigenlar nima deyiladi?",
+   "c": "Neoantigenlar",
+   "w": [
+    "Virus onkoproteinlari",
+    "Kapsid oqsillari",
+    "Stress ligandlari"
+   ],
+   "x": "«faqat o'smada uchraydigan, ya'ni neoantigenlar»"
+  },
+  {
+   "q": "Immun tahrirlashning uchinchi bosqichida o'sma nima qiladi?",
+   "c": "Immun bosimga moslashib o'sadi",
+   "w": [
+    "Immun tizim tomonidan yo'q qilinadi",
+    "Immun tizim tomonidan nazorat qilinadi",
+    "Antitelolar bilan bog'lanadi"
+   ],
+   "x": "«Birinchi bosqichda immun tizim o'smani yo'q qiladi, ikkinchisida nazorat qiladi, uchinchisida o'sma immun bosimga moslashib o'sadi»"
+  },
+  {
+   "q": "Tabiiy killerlar o'sma hujayralarini qaysi molekulalar ifodasi kamaygan hollarda yo'q qiladi?",
+   "c": "Bosh gistomoslik kompleksi",
+   "w": [
+    "Immun nazorat nuqtalari",
+    "Perforin va granzim",
+    "Monoklonal antitelolar"
+   ],
+   "x": "«Tabiiy killerlar o'sma hujayralarini bosh gistomoslik kompleksi molekulalari ifodasi kamaygan hollarda yo'q qiladi»"
+  },
+  {
+   "q": "Dendritik hujayralar o'sma antigenini kimga taqdim etadi?",
+   "c": "T-hujayralarga",
+   "w": [
+    "Makrofaglarga",
+    "Tabiiy killerlarga",
+    "Fibroblastlarga"
+   ],
+   "x": "«Dendritik hujayralar o'sma antigenini T-hujayralarga taqdim etadi»"
+  },
+  {
+   "q": "Sitotoksik CD8 T-limfotsitlar o'sma peptidlarini qaysi molekulalar bilan taniydi?",
+   "c": "Birinchi sinf gistomoslik molekulalari",
+   "w": [
+    "Ikkinchi sinf gistomoslik molekulalari",
+    "Komplement molekulalari",
+    "Stress belgilari molekulalari"
+   ],
+   "x": "«Sitotoksik CD8 T-limfotsitlar o'sma peptidlarini birinchi sinf gistomoslik molekulalari bilan taniydi»"
+  },
+  {
+   "q": "PD-L1 molekulasi T-hujayralardagi qaysi molekula bilan bog'lanadi?",
+   "c": "PD-1 molekulasi",
+   "w": [
+    "CTLA-4 molekulasi",
+    "TGF-beta molekulasi",
+    "NKG2D molekulasi"
+   ],
+   "x": "«PD-L1 molekulasi T-hujayralardagi PD-1 bilan bog'lanib, ularni faolsizlantiradi»"
+  },
+  {
+   "q": "O'sma hujayralari ishlab chiqaradigan immunosupressiv sitokinlar qaysilar?",
+   "c": "TGF-beta va interleykin-10",
+   "w": [
+    "Interleykin-2 va interferon-alfa",
+    "Interferon-gamma va perforin",
+    "PD-1 va CTLA-4"
+   ],
+   "x": "«immunosupressiv sitokinlar (TGF-beta, interleykin-10) ishlab chiqarish»"
+  },
+  {
+   "q": "Qaysi vaksina bachadon bo'yni saratonini kamaytiradi?",
+   "c": "Papilloma virusi vaksinasi",
+   "w": [
+    "Gepatit B vaksinasi",
+    "BCG vaksinasi",
+    "Dendritik hujayra vaksinasi"
+   ],
+   "x": "«papilloma virusi vaksinasi bachadon bo'yni saratonini, gepatit B vaksinasi jigar saratonini kamaytiradi»"
+  },
+  {
+   "q": "BCG terapevtik vaksina sifatida qaysi saratonda qo'llanadi?",
+   "c": "Qovuq saratonida",
+   "w": [
+    "Jigar saratonida",
+    "O'pka saratonida",
+    "Bachadon bo'yni saratonida"
+   ],
+   "x": "«Terapevtik vaksinalar, masalan BCG qovuq saratonida, dendritik hujayra vaksinalari»"
+  },
+  {
+   "q": "Talimogen laherparepvek qaysi virusning o'zgartirilgan shakli?",
+   "c": "Gerpes viruslari",
+   "w": [
+    "Adenovirus",
+    "Vaksinia virusi",
+    "Papilloma virusi"
+   ],
+   "x": "«Talimogen laherparepvek, ya'ni o'zgartirilgan gerpes viruslari, melanoma davolashda tasdiqlangan»"
+  },
+  {
+   "q": "Nazorat nuqtasi ingibitorlari qaysi o'smalarda uzoq muddatli javob berdi?",
+   "c": "Melanoma va o'pka saratoni",
+   "w": [
+    "Qovuq saratoni va limfoma",
+    "Jigar va bachadon saratoni",
+    "Limfoma va jigar saratoni"
+   ],
+   "x": "«Nazorat nuqtasi ingibitorlari melanoma, o'pka saratoni va boshqalarda uzoq muddatli javob berdi»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Qobiqsiz viruslar tashqi omillarga nima uchun chidamli?",
+   "c": "Lipid qobiq yo'q",
+   "w": [
+    "Lipid qobiqqa ega",
+    "Ribosomalarga ega",
+    "Bakteriya devoriga ega"
+   ],
+   "x": "«chunki ularda lipid qobiq yo'q»"
+  },
+  {
+   "q": "Qaysi virus qobiqsiz va chidamli hisoblanadi?",
+   "c": "Gepatit A virusi",
+   "w": [
+    "Gripp virusi",
+    "Qizamiq virusi",
+    "Gerpes virusi"
+   ],
+   "x": "«norovirus va gepatit A virusi qobiqsiz va chidamli»"
+  },
+  {
+   "q": "Ko'p viruslar 56–60 °C da necha daqiqada faolsizlanadi?",
+   "c": "30 daqiqa",
+   "w": [
+    "60 daqiqa",
+    "100 daqiqa",
+    "20 daqiqa"
+   ],
+   "x": "«Ko'p viruslar 56–60 °C da 30 daqiqada faolsizlanadi»"
+  },
+  {
+   "q": "Viruslar minus 70 °C da qancha muddat saqlanadi?",
+   "c": "Yillar",
+   "w": [
+    "Kunlar",
+    "Oylar",
+    "Haftalar"
+   ],
+   "x": "«sovitgichda kunlar, minus 20 °C da oylar, minus 70 °C da yillar»"
+  },
+  {
+   "q": "Gepatit B virusi 100 °C da qancha vaqt saqlanishi mumkin?",
+   "c": "Bir necha daqiqa",
+   "w": [
+    "Kunlar davomida",
+    "Haftalar davomida",
+    "Oylar davomida"
+   ],
+   "x": "«gepatit B virusi 100 °C da bir necha daqiqa saqlanishi mumkin»"
+  },
+  {
+   "q": "70 foizli etanol qaysi viruslarga samarali?",
+   "c": "Qobiqli viruslarga",
+   "w": [
+    "Qobiqsiz viruslarga",
+    "Enteroviruslarga",
+    "Rotaviruslarga"
+   ],
+   "x": "«Spirtlar (70 foizli etanol) qobiqli viruslarga samarali, qobiqsizlarga kam»"
+  },
+  {
+   "q": "Formalin viruslarni inaktivatsiya qilib, nimani saqlaydi?",
+   "c": "Immunogenligini",
+   "w": [
+    "Yuqumlilik xususiyatini",
+    "Titrini",
+    "Lipid qobiqni"
+   ],
+   "x": "«Formalin viruslarni inaktivatsiya qilib, immunogenligini saqlaydi»"
+  },
+  {
+   "q": "Avtoklavda sterillash qaysi haroratda o'tkaziladi?",
+   "c": "121–134 °C haroratda",
+   "w": [
+    "56–60 °C haroratda",
+    "100 °C haroratda",
+    "Minus 20 °C haroratda"
+   ],
+   "x": "«Avtoklav (121–134 °C, bosim ostida bug')»"
+  },
+  {
+   "q": "Virusologiyada kulturaga antibiotiklar nima maqsadda qo'shiladi?",
+   "c": "Bakterial ifloslanishdan himoya qilish",
+   "w": [
+    "Virion tashqarida inaktivatsiya qilish",
+    "Tanlab ko'payishga ta'sir qilish",
+    "Virion chidamliligini baholash"
+   ],
+   "x": "«kulturani bakterial ifloslanishdan himoya qilish uchun virusologiyada antibiotiklar qo'shiladi»"
+  },
+  {
+   "q": "Enteroviruslar va rotaviruslar qaysi muhitga chidamli?",
+   "c": "Kislotali muhitga",
+   "w": [
+    "Neytral muhitga",
+    "Quruq muhitga",
+    "Past haroratli muhitga"
+   ],
+   "x": "«Istisno: enteroviruslar va rotaviruslar kislotali muhitga, ya'ni oshqozon pH ga, chidamli»"
+  },
+  {
+   "q": "Sterillash sifati nima bilan nazorat qilinadi?",
+   "c": "Biologik va kimyoviy indikatorlar",
+   "w": [
+    "Antibiotiklar va detergentlar",
+    "Ultrabinafsha lampalar",
+    "Qo'l gigienasi"
+   ],
+   "x": "«Sterillash sifati biologik va kimyoviy indikatorlar bilan nazorat qilinadi»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Spontan mutatsiyalar nima tufayli tasodifiy paydo bo'ladi?",
+   "c": "Replikatsiya xatolari",
+   "w": [
+    "Mutagenlar ta'siri",
+    "Ultrabinafsha nurlanish",
+    "Kimyoviy moddalar"
+   ],
+   "x": "«Spontan mutatsiyalar replikatsiya xatolari tufayli tasodifiy paydo bo'ladi»"
+  },
+  {
+   "q": "Molnupiravir va ribavirin qanday ta'sir chaqiradi?",
+   "c": "Letal mutagenez",
+   "w": [
+    "Sayt-yo'naltirilgan mutagenez",
+    "Spontan mutatsiya",
+    "Genom reassortatsiyasi"
+   ],
+   "x": "«Ba'zi antiviral dorilar (molnupiravir, ribavirin) letal mutagenez chaqiradi»"
+  },
+  {
+   "q": "Segmentlangan viruslarda genom segmentlarining almashinuvi nima deyiladi?",
+   "c": "Reassortatsiya",
+   "w": [
+    "Rekombinatsiya",
+    "Reversiya",
+    "Delesiya"
+   ],
+   "x": "«Segmentlangan viruslarda reassortatsiya genom segmentlarining almashinuvi»"
+  },
+  {
+   "q": "Tranzitsiya qaysi nukleotidlar almashinuvi hisoblanadi?",
+   "c": "Purin-purin almashinuvi",
+   "w": [
+    "Purin-pirimidin almashinuvi",
+    "Nukleotidlar qo'shilishi",
+    "Nukleotidlar yo'qolishi"
+   ],
+   "x": "«tranzitsiya (purin-purin yoki pirimidin-pirimidin almashinuvi, ko'proq)»"
+  },
+  {
+   "q": "Nukleotidlar soni uchga bo'linmasa, nima siljiydi?",
+   "c": "O'qish ramkasi",
+   "w": [
+    "Kodon ikkilamchiligi",
+    "Retseptor bog'lanishi",
+    "Molekulyar soat"
+   ],
+   "x": "«Agar son uchga bo'linmasa, o'qish ramkasi siljiydi (frameshift), oqsil keskin o'zgaradi yoki buziladi»"
+  },
+  {
+   "q": "Qaysi mutatsiya to'xtash kodonini hosil qilib, oqsilni qisqartiradi?",
+   "c": "Nonsens mutatsiya",
+   "w": [
+    "Sinonim mutatsiya",
+    "Missens mutatsiya",
+    "Supressor mutatsiya"
+   ],
+   "x": "«nonsens (to'xtash kodoni, oqsil qisqaradi)»"
+  },
+  {
+   "q": "Sinonim mutatsiyalar qaysi tahlil uchun foydali?",
+   "c": "Filogenetik tahlil",
+   "w": [
+    "Fenotipik tahlil",
+    "Genotipik tahlil",
+    "Immunologik tahlil"
+   ],
+   "x": "«Sinonim mutatsiyalar molekulyar soat va filogenetik tahlil uchun foydali»"
+  },
+  {
+   "q": "Mutant shaklni qayta yovvoyi tipga qaytaradigan mutatsiya qanday ataladi?",
+   "c": "Teskari mutatsiya",
+   "w": [
+    "To'g'ri mutatsiya",
+    "Letal mutatsiya",
+    "Induksiyalangan mutatsiya"
+   ],
+   "x": "«Teskari mutatsiya (reversiya) mutant shaklni qayta yovvoyi tipga qaytaradi»"
+  },
+  {
+   "q": "Gripp HA va NA dagi to'planuvchi nuqtaviy mutatsiyalar nima deyiladi?",
+   "c": "Antigen dreyfi",
+   "w": [
+    "Antigen shifti",
+    "Genetik dreyf",
+    "Tor bo'g'in"
+   ],
+   "x": "«Antigen dreyfi: gripp HA va NA dagi to'planuvchi nuqtaviy mutatsiyalar, har yili vaksina yangilanishini talab qiladi»"
+  },
+  {
+   "q": "Qaysi viruslarda korreksiya mexanizmi yo'qligi sababli mutatsiya tezligi yuqori?",
+   "c": "RNK viruslarida",
+   "w": [
+    "DNK viruslarida",
+    "Hujayra DNK sida",
+    "Koronavirus"
+   ],
+   "x": "«RNK viruslari yuqori tezlikda mutatsiyaga uchraydi, chunki korreksiya mexanizmi yo'q (koronavirus bundan mustasno)»"
+  },
+  {
+   "q": "OIV da dori chidamliligini qaysi mutatsiyalar ta'minlaydi?",
+   "c": "M184V va K103N",
+   "w": [
+    "H275Y va E484K",
+    "D614G va E627K",
+    "rt204 va E484K"
+   ],
+   "x": "«Dori chidamliligi mutatsiyalari: OIV (M184V, K103N), gripp (H275Y), gepatit B (rt204)»"
+  }
+ ]
+}

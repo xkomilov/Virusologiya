@@ -1,0 +1,132 @@
+{
+ "number": 143,
+ "title": "143. Virusologik va serologik tadqiqotlar uchun material yig'ish muddatlarini ko'rsating.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusologik va serologik tadqiqot natijasi materialni to'g'ri vaqtda yig'ishga bog'liq. Virusni ajratish va genomini aniqlash uchun namuna kasallikning erta davrida, virus ko'p ajralayotganda, serologiya uchun esa juft zardob, ya'ni kasallik boshida va 2–3 haftadan keyin, olinadi. [1, 2]",
+    "Ushbu mavzuda umumiy tamoyillar, nafas yo'llari, ichak infeksiyalari, neyroinfeksiyalar, toshmali infeksiyalar, gepatitlar va qon orqali yuqadigan infeksiyalar uchun namuna turlari va muddatlari, tashish, saqlash, hujjatlar va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Umumiy tamoyillar",
+   "content": [
+    "Virusni topish uchun namuna kasallikning birinchi kunlarida, simptomlar boshlangandan keyin imkon qadar erta, olinadi: virus ajralishi shu davrda eng yuqori. Vaqt o'tgan sari virus miqdori kamayadi va namuna salbiy bo'lishi mumkin. [1, 3]",
+    "Serologiyada antitelolar o'zgarishini ko'rish uchun ikki zardob olinadi: birinchisi kasallikning dastlabki kunlarida, ikkinchisi 10–21 kundan keyin. Titrning kamida to'rt barobar oshishi yaqinda infeksiyani tasdiqlaydi. Zardoblar bir laboratoriyada tekshiriladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Nafas yo'llari infeksiyalari",
+   "content": [
+    "Gripp va boshqa nafas viruslari uchun burun-halqum surtmasi yoki yuvindisi kasallikning birinchi 3–5 kunida olinadi. Virus shu davrda eng ko'p. Polimeraza zanjir reaksiyasi uchun kengroq muddat, ya'ni bir hafta, mumkin, lekin erta namuna ishonchliroq. [3, 4]",
+    "SARS-CoV-2 uchun halqum va burun surtmasi simptomlar boshlanishidan keyin birinchi kunlarda olinadi. Og'ir kasallarda pastki nafas yo'li namunasi, ya'ni balg'am yoki bronxial yuvindi, ishonchliroq bo'lishi mumkin. Antitelolar kasallik boshlanishidan 1–2 haftadan keyin paydo bo'ladi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Ichak infeksiyalari",
+   "content": [
+    "Rotavirus, norovirus va enterovirus uchun najas namunasi kasallikning dastlabki kunlarida, ayniqsa diareya paytida, olinadi. Najas virus ajralishi uchun eng ko'p ishlatiladi. Qusuq ham norovirus uchun mos. [1, 3]",
+    "Poliomielitga gumon qilinganda falaj boshlanishidan keyin 14 kun ichida 24–48 soat oraliqda ikki najas namunasi olinadi. Bu virus ajralishi eng ko'p vaqtga to'g'ri keladi. Namunalar sovuq zanjirda laboratoriyaga yuboriladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Neyroinfeksiyalar",
+   "content": [
+    "Meningit va ensefalit uchun orqa miya suyuqligi kasallikning birinchi kunlarida olinadi. Polimeraza zanjir reaksiyasi uchun qo'shimcha qon, halqum surtmasi va najas namunalari olinadi. Enteroviruslar uchun najas va halqum surtmasi muhim. [1, 3]",
+    "Quturishda tiriklik davrida so'lak, ensa terisi biopsiyasi va orqa miya suyuqligi, o'limdan keyin miya to'qimasi tekshiriladi. Namunalar maxsus xavfsizlik bilan olinadi. Zardob va orqa miya suyuqligida antitelolar kasallikning keyingi bosqichida paydo bo'ladi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Toshmali infeksiyalar",
+   "content": [
+    "Qizamiq va qizilchada zardobda IgM antitelolar toshma paydo bo'lgandan keyin 4-kundan 28-kungacha aniqlanadi, optimal vaqt 4–10 kunlar. Namuna shu davrda olinadi. Virus aniqlash uchun halqum surtmasi va siydik toshmadan keyin 5 kun ichida olinadi. [3, 9]",
+    "Suvchechak va gerpes infeksiyalarida pufakcha suyuqligi yoki ko'chirilgan toshma qirindisi, pufakchalar ochiq bo'lgan davrda, olinadi. Maymun chechagida toshma elementlari va pufakcha tarkibi olinadi. Namuna steril, quruq yoki transport muhitida bo'ladi. [3, 10]"
+   ]
+  },
+  {
+   "heading": "Gepatitlar",
+   "content": [
+    "Gepatit A tashxisi uchun anti-HAV IgM kasallikning o'tkir davrida, birinchi belgilar paydo bo'lganda, aniqlanadi. Gepatit B da HBsAg inkubatsiya oxiridan, anti-HBc IgM o'tkir davrda topiladi. Gepatit C da antitelolar infeksiyadan haftalar keyin paydo bo'ladi. [3, 11]",
+    "Virus RNK/DNK qon plazmasi yoki zardobda erta aniqlanadi. Zardob kasallikning istalgan davrida olinishi mumkin, lekin natija talqini bosqichga bog'liq. Surunkali infeksiyada namuna davolash monitoringi uchun muntazam olinadi. [3, 11]"
+   ]
+  },
+  {
+   "heading": "Qon orqali yuqadigan infeksiyalar",
+   "content": [
+    "OIV infeksiyasida skrining antitelolar va antigen, virus yuklamasi yoki RNK bilan aniqlanadi. Yangi zararlanish oynasi davrida antitelolar bo'lmaydi: RNK tekshiruvi erta aniqlaydi. Natija kerak bo'lsa, 2–4 haftadan keyin takroran tekshiriladi. [12, 13]",
+    "Kontaktdan keyin profilaktika uchun asos namuna 72 soat ichida olinadi va keyingi nazorat belgilangan muddatlarda o'tkaziladi. Natijalar maxfiy saqlanadi. Qon yig'ish aseptika va xavfsizlik qoidalariga amal qiladi. [12, 13]"
+   ]
+  },
+  {
+   "heading": "Arbovirus va isitmali infeksiyalar",
+   "content": [
+    "Denge, Zika va Qrim-Kongo isitmasi uchun zardob yoki qon virus RNK ni aniqlash uchun kasallikning birinchi 5–7 kunida olinadi. Antitelolar IgM taxminan 5-kundan keyin paydo bo'ladi. Juft zardoblarni 2–3 hafta oralig'ida tekshirish tasdiq beradi. [1, 14]",
+    "Yuqori xavfli isitmali infeksiyalarda, ya'ni Ebola va Qrim-Kongo, namuna olish maxsus himoya vositalarida va xavfsizlik tartibida bajariladi. Namuna uchlamchi qadoqlanib, maxsus laboratoriyaga yuboriladi. [8, 15]"
+   ]
+  },
+  {
+   "heading": "Siydik, so'lak va boshqa namunalar",
+   "content": [
+    "Sitomegalovirus va parotit uchun siydik, so'lak, halqum surtmasi kasallik boshlangandan keyin ilk kunlarda olinadi. Tug'ma sitomegalovirusda siydik va so'lak hayotning dastlabki 2–3 haftasida tekshiriladi, keyinchalik zardob aniq natija bermasligi mumkin. [1, 3]",
+    "Papilloma uchun bachadon bo'yni surtmasi, parotit uchun yonoq surtmasi va so'lak kasallikning 3 kunida. Namuna olish usuli virus joylashuviga mos tanlanadi. Namuna turi tashxis maqsadiga qarab belgilanadi. [3, 16]"
+   ]
+  },
+  {
+   "heading": "Namuna olish texnikasi",
+   "content": [
+    "Namuna steril asbob bilan, virus transport muhiti yoki mos idishga olinadi. Surtma uchun sintetik uchli cho'p ishlatiladi: paxta virus faolligini kamaytirishi mumkin. Qon vena orqali, antikoagulyant bilan yoki bo'lmasdan, olinadi. [3, 17]",
+    "Namuna etiketlanadi: bemor identifikatori, namuna turi, olingan sana va vaqt, kasallik boshlanishi sanasi. Hujjatga klinik ma'lumotlar yoziladi. Noto'g'ri yozilgan namuna rad etilishi mumkin. [17, 18]"
+   ]
+  },
+  {
+   "heading": "Tashish va saqlash",
+   "content": [
+    "Virus namunalari 2–8 °C da, muzli sovutgich bilan, 24–72 soat ichida laboratoriyaga yetkaziladi. Uzoqroq saqlash uchun minus 70 °C. Qayta muzlatish va eritishdan saqlanadi. Serologik zardob 2–8 °C da bir necha kun, uzoq muddatga minus 20 °C. [8, 17]",
+    "Tashish uch qavatli qadoqlash tizimida, ya'ni birlamchi idish, ikkilamchi idish va tashqi qadoq, o'tkaziladi. Yuqumli moddalarni tashish xalqaro va milliy qoidalarga muvofiq. Haroratni nazorat qilish va hujjat bilan kuzatish zarur. [8, 17]"
+   ]
+  },
+  {
+   "heading": "Yig'ish muddatini buzish oqibatlari",
+   "content": [
+    "Namuna kech yig'ilsa, virus topilmasligi, noto'g'ri manfiy natija olinishi mumkin. Birinchi zardob kech olinsa, titr o'zgarishini ko'rib bo'lmaydi. Natijada tashxis qo'yish qiyin bo'ladi. [2, 3]",
+    "Shuning uchun klinisistlar namuna olish vaqtini kasallik kunlari bilan bog'laydi va laboratoriya natija talqinida buni hisobga oladi. Natija talqini bemor klinik ahvoli bilan birga baholanadi. [3, 17]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Namuna olish va tashish paytida xodim himoya vositalarini, ya'ni qo'lqop, niqob, xalat, kiyadi. O'tkir asboblar xavfsiz yig'iladi. Sachragan namuna darhol dezinfeksiya qilinadi. Xodim ishdan keyin qo'llarini yuvadi. [8, 19]",
+    "Yuqori xavfli patogen gumon qilinganda tegishli xavfsizlik darajasidagi laboratoriyaga xabar beriladi va yuborish tartibi oldindan kelishiladi. Ma'lumot maxfiy saqlanadi. [8, 20]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusologik tadqiqot uchun material kasallikning dastlabki kunlarida, ya'ni virus ko'p ajralganda, olinadi: nafas viruslari 3–5 kun, polioda najas 14 kun ichida ikki marta, toshmali infeksiyada zardob 4–28 kun. Serologiya uchun juft zardob 2–3 hafta oralig'ida olinadi. To'g'ri tashish va xavfsizlik natija ishonchliligini ta'minlaydi. [1, 3, 17]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Mpox: fact sheet. https://www.who.int/news-room/fact-sheets/detail/mpox, 2024.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

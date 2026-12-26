@@ -1,0 +1,149 @@
+{
+ "number": 112,
+ "title": "112. Laboratoriya chiqindilarini yig'ish va yo'qotish.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusologiya laboratoriyasi yuqumli, kimyoviy, o'tkir va boshqa xavfli chiqindi hosil qiladi. Ularni to'g'ri yig'ish, ishlash va yo'qotish xodimlar, aholi va atrof-muhitni infeksiyadan himoya qiladi. Noto'g'ri chiqindi bilan ishlash laboratoriya infeksiyalari va ekologik zararga olib kelishi mumkin. [1, 2]",
+    "Ushbu mavzuda chiqindi turlari, ajratish, idishlar, rang kodlari, yig'ish, avtoklavlash, kimyoviy dezinfeksiya, yoqish, suyuq chiqindi, o'tkir buyumlar, saqlash, tashish, hujjatlashtirish, xodimlar xavfsizligi va yo'q qilish ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Chiqindi turlari",
+   "content": [
+    "Yuqumli chiqindi (kulturalar, namunalar, kontaktlangan materiallar), o'tkir buyumlar (ignalar, shisha, pipetka uchlari), suyuq yuqumli chiqindi (kultura muhiti, zardob), kimyoviy (reagentlar, dezinfektantlar), umumiy (qog'oz, qadoq) va radioaktiv (kam). Har bir tur alohida boshqariladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Manbada ajratish",
+   "content": [
+    "Chiqindi paydo bo'lgan joyda ajratiladi, bu eng muhim qadam. Xavfli chiqindi umumiy chiqindi bilan aralashtirilmaydi, chunki aralashma hammasini xavfli qiladi va xarajatni oshiradi. Xodim har bir chiqindi qaysi idishga tushishini biladi, idishlar ish joyi yonida turadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Idishlar va rang kodlari",
+   "content": [
+    "Yuqumli chiqindi uchun ko'pincha sariq (yoki qizil) qoplar va idishlar, o'tkir buyumlar uchun teshilmaydigan qattiq idish, kimyoviy chiqindi uchun maxsus idish, umumiy uchun qora. Rang kodlari milliy qoidalarga muvofiq. Idishlar biologik xavf belgisi bilan belgilanadi, sizmaydigan va ochilmaydigan bo'ladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Qoplar va ularni to'ldirish",
+   "content": [
+    "Chiqindi qoplari mustahkam, avtoklavga chidamli. 3/4 dan ko'p to'ldirilmaydi, bog'ichi mahkamlanadi, tepasidan siqib qo'yilmaydi (aerozol chiqmasligi uchun). Ifloslangan qopning tashqi yuzasi toza bo'lishi kerak. Ikkilamchi qoplash kerak bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'tkir buyumlar",
+   "content": [
+    "Ignalar, pipetka uchlari, singan shisha, skalpel o'tkir buyum idishiga darhol tashlanadi. Ignalar qopqoqlanmaydi va egilmaydi. Idish 3/4 to'lganda yopiladi. Qo'l bilan chiqindi sindirib yoki aralashtirib bo'lmaydi. O'tkir jarohat — eng xavfli yo'l (OIV, gepatit B va C). [1, 5]"
+   ]
+  },
+  {
+   "heading": "Avtoklavlash",
+   "content": [
+    "Yuqumli chiqindi avtoklavda 121 °C da kamida 30 daqiqa (yoki yuklama zichligiga qarab uzoqroq) ishlanadi, bug' kirishi uchun qoplar ochiq yoki bo'sh bog'lanadi. Samaradorlik kimyoviy va biologik indikatorlar bilan tekshiriladi. Avtoklavlangan chiqindi xavfsiz hisoblanib, belgilangan yo'l bilan chiqariladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy dezinfeksiya",
+   "content": [
+    "Suyuq chiqindi va ayrim buyumlar gipoxlorit (0,5–1 foiz yakuniy konsentratsiya, 30 daqiqa) bilan dezinfeksiya qilinadi. Qon va oqsil ko'p bo'lsa, konsentratsiya oshiriladi. Dezinfektant kimyoviy chiqindi bo'lib, atrof-muhitga zarar bermasligi uchun nazorat qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Suyuq chiqindi",
+   "content": [
+    "Kultura muhiti, zardob, yuvindi suvlar dezinfeksiya qilinadi yoki avtoklavlanadi, so'ng kanalizatsiyaga tashlanadi (mahalliy qoidalarga mos). Yuqori xavfli viruslarda bu majburiy, ba'zida issiq ishlov (effluent dekontaminatsiya) tizimi. Kanalizatsiyaga ishlov berilmagan yuqumli suyuqlik tashlanmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yoqish (insineratsiya)",
+   "content": [
+    "Yuqumli va patologik chiqindi yuqori haroratda (800–1100 °C) yoqiladi, bu eng ishonchli usul, lekin atrof-muhitga ta'siri (tutun) nazorat qilinadi. Yoqish maxsus ruxsatli muassasalarda. Avtoklavlangan chiqindi ham yoqilishi mumkin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy chiqindi",
+   "content": [
+    "Reagentlar, erituvchilar, bo'yoqlar, dezinfektantlar alohida, mos kelmaydiganlar (kislota va ishqor, oksidlovchi va yonuvchi) ajratilib, belgilangan idishlarda saqlanadi. Ularni chiqindiga tashlash yoki kanalizatsiyaga to'kish mumkin emas. Xavfsizlik varaqasi (SDS) bo'yicha ishlov beriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Vaqtincha saqlash",
+   "content": [
+    "Chiqindi laboratoriyada vaqtincha qulflanadigan, belgilangan, shamollatiladigan joyda saqlanadi, to'planib qolmaydi (odatda 24–72 soatda chiqariladi). Saqlash joyi toza va hasharot, kemiruvchilardan himoyalangan. Idishlar qoplangan va sizmaydigan bo'ladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Tashish",
+   "content": [
+    "Chiqindi laboratoriya ichida yopiq aravachada, belgilangan yo'l bilan, toza zonalardan tashqarida tashiladi. Tashqariga faqat inaktivlangan yoki tegishli ruxsatli tashuvchi bilan chiqariladi. Tashuvchi xodim himoya vositalari va o'qitishga ega. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Chiqindi turi, miqdori, yo'q qilish usuli, sana, javobgar yozib boriladi. Avtoklav ishlashi (haroratni, bosim, vaqt) jurnalda. Chiqarilgan chiqindi bo'yicha dalolatnoma yoki yuk xati. Bu izlanuvchanlik va audit uchun. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Xodimlar xavfsizligi",
+   "content": [
+    "Chiqindi bilan ishlashda qo'lqop, xalat, ko'zoynak, kerak bo'lsa niqob. Qop ko'tarilganda tanaga tegmaydi, siqilmaydi, tashlanmaydi. Jarohat bo'lsa, darhol yuviladi va xabar beriladi. Xodimlar gepatit B ga emlanadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "To'kilish va avariya",
+   "content": [
+    "Chiqindi to'kilsa yoki qop yirtilsa, joy ajratiladi, himoyada dezinfektant bilan yopiladi, ta'sir vaqtidan keyin tozalanadi, ifloslangan materiallar yangi qopga solinadi. Voqea jurnalga yoziladi. Avariya to'plami chiqindi joyida bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Atrof-muhit",
+   "content": [
+    "Chiqindini to'g'ri yo'q qilish aholi salomatligi va tabiatni himoya qiladi: ichimlik suvi va tuproq ifloslanishining oldini oladi, hayvonlar va hasharotlar orqali tarqalishni to'sadi. Kimyoviy va yuqumli chiqindi ekologik me'yorlarga muvofiq. [1, 4]"
+   ]
+  },
+  {
+   "heading": "O'qitish va nazorat",
+   "content": [
+    "Xodimlar chiqindi turlari, ajratish, idishlar, avtoklav, avariya bo'yicha o'qitiladi. Ichki audit chiqindi boshqaruvini tekshiradi: noto'g'ri ajratish, to'lib ketgan idish, jurnal yo'qligi. Tuzatuvchi harakatlar belgilanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Chiqindi miqdorini kamaytirish",
+   "content": [
+    "Chiqindi hajmini kamaytirish xarajat va xavfni kamaytiradi: ortiqcha material sotib olinmaydi, qayta ishlatiladigan idishlar ishlatiladi, yuqumli bo'lmagan chiqindi ajratiladi. Reagentlar kichik hajmda tayyorlanadi, muddati nazorat qilinadi. Bu «kamaytirish, qayta ishlatish, qayta ishlash» tamoyiliga mos. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Hayvon chiqindilari",
+   "content": [
+    "Laboratoriya hayvonlari va ularning chiqindilari (jasad, to'shama, najas) yuqumli bo'lishi mumkin, shu sababli maxsus idishlarga solinib, avtoklavlanadi yoki yoqiladi. Jasadlar muzlatgichda saqlanadi, so'ng yoqiladi. Hayvon bilan ishlash joyida alohida chiqindi yo'li bo'ladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Qayta foydalaniladigan buyumlar",
+   "content": [
+    "Shisha idishlar, pipetkalar va boshqa qayta ishlatiladigan buyumlar avval dezinfeksiya (yoki avtoklavlash), keyin yuviladi va sterilizatsiya qilinadi. Yuqumli material ostida yuvmaslik muhim. Bu tartib xodimlarni kontakt xavfidan himoya qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriya chiqindilarini yig'ish va yo'qotish manbada ajratish, rang kodli sizmaydigan idishlar, o'tkir buyumlar uchun alohida idish, avtoklavlash yoki kimyoviy dezinfeksiya, yoqish va hujjatlashtirishga asoslanadi. Xodimlar o'qitilib, jarohatdan himoyalanadi, to'kilishda avariya algoritmi bajariladi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+ ]
+}

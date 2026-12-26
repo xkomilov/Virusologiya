@@ -1,0 +1,153 @@
+{
+ "number": 100,
+ "title": "100. Virus titri nima?.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus titri ma'lum hajmdagi namunada yuqumli virus zarrachalarining miqdorini ifodalaydi. U virus kulturasi, vaksina, standart namuna va tadqiqot uchun asosiy ko'rsatkich. Titr yuqumli (infeksion) zarrachalar sonini yoki fizik zarrachalar yoki genom nusxalarini o'lchashi mumkin. [1, 2]",
+    "Ushbu mavzuda titr tushunchasi, o'lchov birliklari (PFU, TCID50, FFU, genom nusxalari), usullar (blyashka, TCID50, fokus, PZR, gemagglyutinatsiya), hisoblash, aniqlik, omillar, qo'llanilishi, antitelo titri va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Titr tushunchasi",
+   "content": [
+    "Titr birlik hajm (ml) da yuqumli virus miqdori (masalan, 10⁶ PFU/ml). Fizik titr (virion yoki genom soni) odatda yuqumli titrdan ancha yuqori, chunki ko'p zarrachalar nuqsonli. Maqsadga qarab turli titr tanlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Infeksion titr birliklari",
+   "content": [
+    "PFU (plaque-forming unit, blyashka hosil qiluvchi birlik) – bir virus zarrachasi hosil qilgan blyashkalar soni; TCID50 (50% kultura infeksion doza) – hujayralarning yarmini zararlaydigan doza; FFU (fokus hosil qiluvchi birlik) – immunofluoressent fokuslar; LD50 – hayvonlarning yarmini o'ldiradigan doza. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Blyashka usuli",
+   "content": [
+    "Hujayra monoqatlami suyultirilgan virus bilan zararlanadi, so'ng yarim qattiq (agar, metilsellyuloza) qoplama bilan yopiladi, shu sababli virus faqat qo'shni hujayralarga tarqaladi. Bir virus zarrachasi hujayralar o'chog'i (blyashka) hosil qiladi. Bo'yaladi (kristall binafsha) va sanaladi. Titr = blyashkalar soni / (suyultirma × hajm). [1, 2]"
+   ]
+  },
+  {
+   "heading": "TCID50 usuli",
+   "content": [
+    "Virus 10 barobar suyultirmalarida ko'p chuqurchali plastinkadagi hujayralarga qo'shiladi, har suyultirmaga bir nechta chuqurcha. Kunlar o'tgach SPT bor chuqurchalar sanaladi, 50% chuqurchani zararlaydigan suyultirma Reed-Muench yoki Spearman-Kerber formulasi bilan hisoblanadi. SPT bermaydigan viruslar uchun boshqa belgilash. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fokus hosil qiluvchi birliklar",
+   "content": [
+    "Immunofluoressensiya yoki immunoperoksidaza SPT bermaydigan yoki sekin viruslarda virus antigenini ko'rsatadi: zararlangan hujayralar guruhlari (fokuslar) sanaladi. Usul tez (1–2 kun), aniq, lekin antitelo va reagentlar talab qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Gemagglyutinatsiya titri",
+   "content": [
+    "Gripp va ba'zi viruslar eritrotsitlarni agglyutinatsiya qiladi. Virus suyultirmalari eritrotsitlar bilan aralashtiriladi, agglyutinatsiya bo'ladigan eng yuqori suyultirma gemagglyutinatsiya titri (GAB). U virus miqdorini taxminiy ko'rsatadi, yuqumlilikni emas. Gripp vaksinasi standartlashtirishda ishlatiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Molekulyar titr",
+   "content": [
+    "Real vaqtli PZR/RT-PZR virus genomi nusxalarini miqdoriy (nusxa/ml yoki IU/ml) aniqlaydi, standart egri chiziq bilan. Bu qon yoki namunada virus yuklamasi (OIV, gepatit B va C, CMV) ni o'lchashda ishlatiladi. U yuqumlilikni emas, genom miqdorini ko'rsatadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Titr va yuqumlilik",
+   "content": [
+    "Genom nusxalari soni yuqumli zarrachalardan 10–10000 barobar ko'p bo'lishi mumkin (nisbat virusga bog'liq). Shu sababli PZR musbat natijasi yuqumli virus borligini kafolatlamaydi. Yuqumli titr faqat tirik hujayrada aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Suyultirmalar va hisoblash",
+   "content": [
+    "Suyultirish ketma-ket (10 barobar) bajariladi, har bosqichda yangi uch. Hisoblash uchun 10–100 blyashka bo'lgan suyultirma tanlanadi. Titr = (blyashkalar soni × suyultirish koeffitsienti) / zararlantirilgan hajm. Logarifmik hisoblash qulay. Takroriy tahlillar o'rtacha olinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Aniqlik va xatolar",
+   "content": [
+    "Titr aniqlik pipetkalash, suyultirish, hujayra holati, vaqt va baholashga bog'liq. Suyultirish xatosi natijaga ko'paytiriladi, shu sababli aniq pipetkalar va yangi uchlar. Takrorlanuvchanlik (2–3 parallel), nazorat virus. Titr usul farqi bilan 3–5 barobar farq qilishi mumkin. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Titrga ta'sir etuvchi omillar",
+   "content": [
+    "Saqlash harorati, muzlatish-eritish, pH, stabilizatorlar, hujayra turi va holati, inkubatsiya muddati va muhit sifati titrga ta'sir qiladi. Qobiqli viruslar tez titrini yo'qotadi. Titrlashdan oldin namuna bir xil tayyorlanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Qo'llanilishi",
+   "content": [
+    "Titr virus zaxirasini tayyorlash, zararlantirish dozasi (MOI — infeksiya ko'pligi) hisoblash, vaksina sifatini nazorat qilish, antiviral dorini sinash, neytrallovchi antitelolarni baholash, virus yuklamasini kuzatishda ishlatiladi. Vaksinalarning minimal titrini ishlab chiqaruvchi kafolatlaydi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Antitelo titri",
+   "content": [
+    "Serologiyada titr zardobning antitelolarni aniqlaydigan eng yuqori suyultirmasi (masalan, 1:640). Juft zardobda titr 4 barobar oshishi o'tkir infeksiyani bildiradi. Neytrallovchi antitelo titri himoya darajasini ko'rsatadi. Bu virus titri bilan aralashtirilmasligi kerak. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Standartlar va xalqaro birliklar",
+   "content": [
+    "Xalqaro standartlar (JSST) virus miqdorini va antitelo faolligini qiyoslash uchun xalqaro birliklar (IU/ml) bilan ifodalanadi, bu turli laboratoriya natijalarini solishtirishga imkon beradi. Laboratoriya ichki standartni xalqaro bilan kalibrovka qiladi. [6, 9]"
+   ]
+  },
+  {
+   "heading": "Virusni konsentrlash va tozalash",
+   "content": [
+    "Titrni oshirish uchun virus ultratsentrifuga, ultrafiltratsiya yoki polietilenglikol bilan cho'ktirib konsentrlanadi. Tozalash gradientlarda. Konsentrlash titrni 10–1000 barobar oshiradi. Konsentrlangan virus bilan ishlashda xavf ham ortadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Yuqori titrli virus xavfi katta: ularni titrlash biologik xavfsizlik shkafida, aerozolsiz usul, himoya vositalarida o'tkaziladi. Pipetkalash sekin, uchlar filtrli. Chiqindi avtoklavlanadi. Xavfli viruslar uchun maxsus laboratoriya. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Titr va virus kollektsiyasi",
+   "content": [
+    "Virus kolleksiyasida har bir shtamm titri aniqlanadi va jurnalga yoziladi, chunki saqlash davomida titr pasayadi. Muzlatish-eritishlar sonini kamaytirish uchun virus kichik porsiyalarga bo'linadi. Titr har yangi partiya uchun va uzoq saqlashdan keyin qayta tekshiriladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Titrni hisoblash misoli",
+   "content": [
+    "Agar 10⁻⁶ suyultirmada 30 ta blyashka sanalgan, 0,1 ml hajm ishlatilgan bo'lsa, titr = 30 / (10⁻⁶ × 0,1) = 3 × 10⁸ PFU/ml. TCID50 uchun Reed-Muench usulida kumulyativ foizlar interpolatsiya qilinadi. Hisobda suyultirma va hajm xatosiz kiritilishi kerak. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Titrni xalqaro birliklarga keltirish",
+   "content": [
+    "Laboratoriyalararo qiyoslash uchun titr xalqaro standart bilan solishtirilib, xalqaro birliklarda ifodalanadi. Standart bilan parallel tahlil qilinib, tuzatish koeffitsienti hisoblanadi. Bu ayniqsa PZR bilan virus yuklamasini o'lchashda va vaksina faolligini taqqoslashda zarur. [6, 9]"
+   ]
+  },
+  {
+   "heading": "Titr va dori sinovi",
+   "content": [
+    "Antiviral dori sinovida virus titri dorisiz nazorat bilan solishtiriladi: dori titrni kamaytiradi. Kamayish 10 barobar (1 log) yoki 100 barobar (2 log) bilan ifodalanadi. Dori ta'siri titr kamayishi va sitotoksiklik nisbatida baholanadi. [1, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus titri birlik hajmdagi yuqumli (PFU, TCID50, FFU) yoki fizik (genom nusxalari) zarrachalar miqdori bo'lib, blyashka, TCID50, fokus, gemagglyutinatsiya va PZR usullari bilan aniqlanadi. U virus zaxirasi, vaksina, dori va virus yuklamasini baholashda ishlatiladi, aniqlik pipetkalash va nazoratga bog'liq. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016."
+ ]
+}

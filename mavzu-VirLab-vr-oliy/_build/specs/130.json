@@ -1,0 +1,138 @@
+{
+ "number": 130,
+ "title": "130. Immunoglobulinlarning tuzilishi va vazifalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunoglobulinlar, ya'ni antitelolar, B-limfotsitlar va plazma hujayralari ishlab chiqaradigan, antigenni o'ziga xos taniydigan va bog'laydigan glikoproteinlar. Ular gumoral immunitetning asosiy effektorlari bo'lib, viruslarni neytrallash, komplementni faollashtirish va fagotsitozni kuchaytirish orqali himoya qiladi. [1, 2]",
+    "Ushbu mavzuda immunoglobulin molekulasining asosiy tuzilishi, domenlar, Fab va Fc qismlari, sinflar (IgG, IgM, IgA, IgE, IgD), ularning vazifalari, antitelo xilma-xilligi, B-hujayra javobi, virusga qarshi ta'sir, laborator aniqlash va tibbiy qo'llanishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Asosiy tuzilishi",
+   "content": [
+    "Immunoglobulin molekulasi «Y» shaklida bo'lib, to'rtta polipeptid zanjirdan iborat: ikkita bir xil og'ir zanjir (H, taxminan 50–70 kDa) va ikkita bir xil yengil zanjir (L, taxminan 25 kDa), disulfid bog'lanishlar bilan birlashgan. [1, 2]",
+    "Har bir zanjir o'zgaruvchan (V) va doimiy (C) domenlardan iborat. Yengil zanjir bitta V va bitta C domenga, og'ir zanjir bitta V va uch-to'rt C domenga ega. Domenlar immunoglobulin buklanishiga ega. [1, 3]"
+   ]
+  },
+  {
+   "heading": "O'zgaruvchan va doimiy qismlar",
+   "content": [
+    "Og'ir va yengil zanjirning V domenlari antigen bog'lovchi joyni hosil qiladi. Ular yuqori o'zgaruvchan hududlarni, ya'ni komplementarlikni belgilovchi hududlar (CDR), saqlaydi, ular antigen bilan to'g'ridan-to'g'ri aloqada bo'ladi. [1, 3]",
+    "Doimiy qism (C) antitelo sinfini va effektor vazifalarini belgilaydi. Yengil zanjirlar ikki tur: kappa va lambda. Og'ir zanjirlar sinfni (alfa, gamma, mu, epsilon, delta) belgilaydi. Bir antitelo molekulasi ikkita bir xil antigen bog'lovchi joyga ega. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Fab va Fc qismlari",
+   "content": [
+    "Papain fermenti molekulani uch bo'lakka ajratadi: ikkita Fab (antigen bog'lovchi) va bitta Fc (kristallanuvchi, effektor). Fab bo'lagi antigen bilan bog'lanadi, Fc bo'lagi esa komplement va hujayra retseptorlari bilan o'zaro ta'sirlashadi. [1, 3]",
+    "Pepsin fermenti F(ab')2 bo'lagini hosil qiladi (ikki antigen bog'lovchi joy). Bo'laklar tadqiqot va davolashda ishlatiladi: Fab bo'laklari (masalan, zardob bo'laklari) Fc ning nojo'ya ta'sirini kamaytiradi. Menteşe hududi molekulaga moslashuvchanlik beradi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "IgG",
+   "content": [
+    "IgG qon zardobidagi immunoglobulinlarning 75–80 foizini tashkil qiladi. Monomer, 150 kDa. U ikkilamchi immun javobda ustun, antigenni uzoq muddat nazorat qiladi. IgG platsentadan o'tadi va chaqaloqni passiv himoyalaydi. Kichik sinflari (IgG1–4). [1, 2]",
+    "Vazifalari: virus va toksinlarni neytrallash, opsonizatsiya, komplementni faollashtirish, antitelo bog'liq hujayra sitotoksikligi. Yarim yemirilish davri uzoq (taxminan 21 kun). Emlashdan keyingi uzoq muddatli himoya IgG bilan bog'liq. [1, 5]"
+   ]
+  },
+  {
+   "heading": "IgM",
+   "content": [
+    "IgM pentamer (5 monomer, J zanjir bilan), 900 kDa, eng katta immunoglobulin. U birlamchi immun javobda birinchi paydo bo'ladi, komplementni juda samarali faollashtiradi va agglyutinatsiya qiladi. Asosan qon tomirlarida. [1, 2]",
+    "IgM infeksiyaning o'tkir bosqichini bildiradi: virus serologiyasida IgM aniqlash yaqinda infeksiyani ko'rsatadi. Platsentadan o'tmaydi, shu sababli yangi tug'ilgan chaqaloqda IgM tug'ma infeksiyani bildiradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "IgA",
+   "content": [
+    "IgA ikki shaklda: serum IgA (monomer) va sekretor IgA (dimer, sekretor komponent bilan), shilliq qavatlarda (nafas yo'llari, ichak, so'lak, ko'z yoshi, ona suti). Sekretor IgA shilliq qavat immunitetini ta'minlaydi, viruslarni epiteliyga yopishishdan to'sadi. [1, 2]",
+    "IgA ona sutida chaqaloqni ichak va nafas infeksiyalaridan himoya qiladi. Tirik og'iz vaksinalari (poliomielit, rotavirus) shilliq qavat IgA javobini ham hosil qiladi. Bu inyeksion vaksinalardan afzallik. [1, 5]"
+   ]
+  },
+  {
+   "heading": "IgE va IgD",
+   "content": [
+    "IgE allergik reaksiyalar va parazitlarga qarshi immunitetda ishtirok etadi, mast hujayralar va bazofillar retseptorlariga bog'lanib, degranulyatsiyani chaqiradi. Qonda juda kam. Virusli infeksiyalarda roli kam, lekin allergik reaksiyalar (vaksina komponentlariga) bilan bog'liq. [1, 3]",
+    "IgD asosan B-limfotsitlar yuzasida retseptor sifatida bo'ladi, B-hujayra faollashuvida ishtirok etadi. Qonda juda kam. Vazifasi to'liq aniq emas. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Antitelo xilma-xilligi",
+   "content": [
+    "Odam organizmi million-milliardlab turli antitelolar hosil qila oladi. Xilma-xillik V(D)J gen segmentlarining qayta guruhlanishi, junksional xilma-xillik, somatik giper-mutatsiya va yengil/og'ir zanjir kombinatsiyasi bilan ta'minlanadi. [1, 3]",
+    "B-hujayra antigen bilan uchrashganda klonal tanlanadi, ko'payadi va plazma hujayrasiga aylanadi. Germinal markazlarda affinitet yetilishi va sinfni o'zgartirish (IgM dan IgG ga) sodir bo'ladi. Xotira B-hujayralar hosil bo'ladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Virusga qarshi ta'sir",
+   "content": [
+    "Antitelolar virusni neytrallaydi: virus retseptor bog'lanishini to'sadi, hujayraga kirishni (fuziyani) to'xtatadi, virionlarni agglyutinatsiya qiladi. Neytrallovchi antitelolar himoya immunitetining asosi va vaksina samaradorligining ko'rsatkichi. [1, 5]",
+    "Fc vositasidagi mexanizmlar: komplement faollashuvi, antitelo bog'liq hujayra sitotoksikligi (NK hujayralar), antitelo bog'liq fagotsitoz. Ayrim hollarda antitelo virus kirishini kuchaytiradi (denge, antitelo bog'liq kuchayish). [1, 7]"
+   ]
+  },
+  {
+   "heading": "Antigen-antitelo reaksiyasi",
+   "content": [
+    "Antitelo antigenning epitopi bilan komplementar bog'lanadi: vodorod, ion, van-der-Vaals va gidrofob kuchlar. Bog'lanish kuchi (affinitet) va umumiy kuch (avidlik) immunoglobulin sinfi va valentligiga bog'liq. IgM yuqori avidlik, past affinitet. [1, 3]",
+    "Bu reaksiya serologik usullarning asosi: agglyutinatsiya, neytralizatsiya, komplementni bog'lash, immunofluoressensiya, immunoferment tahlili. Avidlik testi birlamchi infeksiyani ajratishda ishlatiladi: past avidlik yaqinda infeksiyani ko'rsatadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Homilador va chaqaloq",
+   "content": [
+    "Onaning IgG platsentadan o'tib, chaqaloqqa passiv immunitet beradi (qizamiq, qizilcha, qoqshol va boshqalarga). Bu immunitet 3–6 oy davom etadi va chaqaloq emlash jadvaliga ta'sir qiladi. Ona suti IgA beradi. [1, 5]",
+    "Chaqaloq o'z antitelolarini asta ishlab chiqaradi. Yangi tug'ilgan chaqaloqda IgM aniqlansa, tug'ma infeksiya. Onaning IgG aniqlanishi chaqaloq infeksiyasini bildirmaydi (masalan OIV ning ona antitelolari 18 oygacha). [6, 8]"
+   ]
+  },
+  {
+   "heading": "Laborator aniqlash",
+   "content": [
+    "Immunoglobulinlar zardobda immunoferment tahlili, immunoturbidimetriya, nefelometriya va elektroforez bilan aniqlanadi. Sinf va miqdor norma bilan taqqoslanadi. Immunodefitsit (gammaglobulin yetishmovchiligi) va gammapatiyalar (mielom) tashxisida ishlatiladi. [6, 9]",
+    "Virus-spetsifik antitelolar IgM va IgG alohida aniqlanadi. Titr dinamikasi (juft zardob), avidlik va neytralizatsiya testlari infeksiya bosqichi va himoya darajasini baholaydi. Natija talqini klinik ma'lumot bilan. [6, 10]"
+   ]
+  },
+  {
+   "heading": "Tibbiy qo'llanishi",
+   "content": [
+    "Immunoglobulin preparatlari: normal odam immunoglobulini (immunitet tanqisligi, ba'zi infeksiyalar), spetsifik immunoglobulinlar (quturish, gepatit B, qoqshol, sitomegalovirus, suvchechak), monoklonal antitelolar (RSV, COVID-19, saraton, avtoimmun kasalliklar). Ular passiv immunitet beradi. [4, 5]",
+    "Immunoglobulin davolashi qon preparati, shu sababli sifat va xavfsizlik nazorati qat'iy. Nojo'ya ta'sirlar: allergik reaksiya, bosh og'rig'i, kam hollarda tromboz. Preparat ko'rsatmalar bo'yicha shifokor tomonidan beriladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Monoklonal antitelolar",
+   "content": [
+    "Monoklonal antitelolar bitta B-hujayra klonidan olinadi, bir epitopga yo'naltirilgan. Ular gibridoma yoki rekombinant usullar bilan ishlab chiqariladi, ximerik, gumanizatsiyalangan yoki to'liq odam antitelolari bo'ladi. Nomlari «-mab» bilan tugaydi. [3, 4]",
+    "Virusli infeksiyalarda palivizumab va nirsevimab (RSV), COVID-19 monoklonallari, Ebola (atoltivimab va boshqa), quturish va boshqa. Ularning samarasi virus variantlariga bog'liq, yangi variantlarda kamayishi mumkin. [4, 10]"
+   ]
+  },
+  {
+   "heading": "Immunoglobulin va emlash",
+   "content": [
+    "Emlash antitelolar hosil qilishni rag'batlantiradi: IgM, so'ngra IgG va uzoq muddatli xotira. Antitelolar darajasi himoya korrelyati bo'lishi mumkin (masalan, gepatit B uchun anti-HBs 10 mIU/ml, quturish uchun 0,5 IU/ml). Booster dozalari titrni oshiradi. [5, 11]",
+    "Passiv immunitet (immunoglobulin) tezkor, lekin qisqa, faol (vaksina) kechroq, lekin uzoq. Quturish va gepatit B kontaktdan keyin ikkalasi birga beriladi. Tirik vaksina bilan immunoglobulin o'zaro ta'siri e'tiborga olinadi. [5, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunoglobulinlar ikkita og'ir va ikkita yengil zanjirdan iborat «Y» shaklidagi glikoproteinlar bo'lib, Fab qismi antigenni, Fc qismi effektor vazifalarni bajaradi. IgG, IgM, IgA, IgE va IgD sinflari virusni neytrallash, komplementni faollashtirish va shilliq qavat himoyasini ta'minlaydi, serologiya va davolashda keng qo'llanadi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "141": [
+  {
+   "q": "RNK DNK dan farqli ravishda odatda qanday zanjirli bo'ladi?",
+   "c": "Bir zanjirli",
+   "w": [
+    "Ikki zanjirli",
+    "Uch zanjirli",
+    "Halqasimon zanjirli"
+   ],
+   "x": "«DNK dan farqi: riboza (dezoksiriboza emas), uratsil (timin o'rniga) va odatda bir zanjirli.»"
+  },
+  {
+   "q": "Eukariotlarda mRNK ning barqarorligi va translyatsiyasini nima ta'minlaydi?",
+   "c": "5' qalpoqcha va 3' poli-A dumga",
+   "w": [
+    "Splaysing va intronlar",
+    "IRES elementlari",
+    "Peptidiltransferaza markazi"
+   ],
+   "x": "«Eukariotlarda mRNK 5' qalpoqcha va 3' poli-A dumga ega, bu barqarorlik va translyatsiyani ta'minlaydi.»"
+  },
+  {
+   "q": "Aminokislotalarni ribosomaga yetkazuvchi RNK turi qaysi?",
+   "c": "Transport RNK",
+   "w": [
+    "Matritsa RNK",
+    "Sirkulyar RNK",
+    "Telomeraza RNK"
+   ],
+   "x": "«Transport RNK, ya'ni tRNK, aminokislotalarni ribosomaga yetkazadi.»"
+  },
+  {
+   "q": "Ribosomal RNK hujayra RNK sining qancha qismini tashkil qiladi?",
+   "c": "80 foizdan ortig'ini",
+   "w": [
+    "22 foizdan ortig'ini",
+    "3–5 foizdan ortig'ini",
+    "76–90 foizini"
+   ],
+   "x": "«U hujayra RNK sining 80 foizdan ortig'ini tashkil qiladi.»"
+  },
+  {
+   "q": "Bakteriyalarni aniqlash va filogenetik tasniflashda qaysi gen ishlatiladi?",
+   "c": "16S rRNK geni",
+   "w": [
+    "28S rRNK geni",
+    "18S rRNK geni",
+    "5.8S rRNK geni"
+   ],
+   "x": "«16S rRNK geni bakteriyalarni aniqlash va filogenetik tasniflashda ishlatiladi.»"
+  },
+  {
+   "q": "Kichik nukleolyar RNK qaysi RNK ni kimyoviy modifikatsiya qiladi?",
+   "c": "Ribosomal RNK",
+   "w": [
+    "Kichik yadro RNK",
+    "CRISPR RNK",
+    "Virus RNK"
+   ],
+   "x": "«Kichik nukleolyar RNK (snoRNK) rRNK ni kimyoviy modifikatsiya qiladi.»"
+  },
+  {
+   "q": "MikroRNK taxminan necha nukleotidli bo'ladi?",
+   "c": "taxminan 22 nukleotidli",
+   "w": [
+    "76–90 nukleotidli",
+    "200 dan ortiq nukleotidli",
+    "3–5 nukleotidli"
+   ],
+   "x": "«MikroRNK (miRNK) taxminan 22 nukleotidli, gen ifodasini boshqaruvchi kichik RNK.»"
+  },
+  {
+   "q": "MikroRNK va siRNK qaysi ferment ishtirokida hosil bo'ladi?",
+   "c": "Dicer fermenti",
+   "w": [
+    "Cas fermenti",
+    "Aminoatsil-tRNK sintetaza",
+    "RNKaza ingibitori"
+   ],
+   "x": "«Ular Dicer fermenti bilan hosil bo'ladi, RISC kompleksiga kiradi.»"
+  },
+  {
+   "q": "Uzun kodlamaydigan RNK qancha nukleotid uzunlikda bo'ladi?",
+   "c": "200 dan ortiq",
+   "w": [
+    "76–90 nukleotid",
+    "22 nukleotid",
+    "80 nukleotid"
+   ],
+   "x": "«Uzun kodlamaydigan RNK (lncRNK) 200 dan ortiq nukleotid uzunlikda, oqsilni kodlamaydi, lekin xromatin tuzilishi, transkripsiya va hujayra signalizatsiyasini boshqaradi.»"
+  },
+  {
+   "q": "mRNK vaksinalarda immun javobni kamaytirib, oqsil sintezini oshiradigan modifikatsiya qaysi?",
+   "c": "Psevdouridin modifikatsiyasi",
+   "w": [
+    "m6A metillanishi",
+    "Qalpoqcha modifikatsiyasi",
+    "Virus RNK modifikatsiyasi"
+   ],
+   "x": "«mRNK vaksinalarda psevdouridin (yoki N1-metilpsevdouridin) ishlatiladi, bu immun javobni kamaytirib, oqsil sintezini oshiradi.»"
+  },
+  {
+   "q": "RNK-interferensiya qanday RNK ta'sirida gen ifodasini bostiradi?",
+   "c": "Kichik ikki zanjirli RNK",
+   "w": [
+    "Uzun kodlamaydigan RNK",
+    "Sirkulyar yopiq RNK",
+    "Bir zanjirli virus RNK"
+   ],
+   "x": "«RNK-interferensiya kichik ikki zanjirli RNK ta'sirida gen ifodasini bostirish mexanizmi.»"
+  }
+ ],
+ "142": [
+  {
+   "q": "Zika virusi genomi qanday RNK dan iborat?",
+   "c": "Musbat qutbli bir zanjirli RNK",
+   "w": [
+    "Manfiy qutbli bir zanjirli RNK",
+    "Musbat qutbli ikki zanjirli RNK",
+    "Manfiy qutbli ikki zanjirli RNK"
+   ],
+   "x": "«Zika virusi qobiqli, ikosaedral, diametri taxminan 50 nm, musbat qutbli bir zanjirli RNK (taxminan 10,8 ming nukleotid).»"
+  },
+  {
+   "q": "Zika infeksiyasi necha foizda belgisiz kechadi?",
+   "c": "80 foiz",
+   "w": [
+    "2–7 foiz",
+    "3–14 foiz",
+    "4–5 foiz"
+   ],
+   "x": "«Zika infeksiyasi ko'pincha belgisiz (taxminan 80 foiz).»"
+  },
+  {
+   "q": "Zika infeksiyasida inkubatsiya davri qancha davom etadi?",
+   "c": "3–14 kun",
+   "w": [
+    "2–7 kun",
+    "4–5 kun",
+    "7 kungacha"
+   ],
+   "x": "«Kasallik 2–7 kun davom etadi. Inkubatsiya 3–14 kun.»"
+  },
+  {
+   "q": "Homila zararlanish xavfi homiladorlikning qaysi davrida eng yuqori?",
+   "c": "Birinchi trimestrida",
+   "w": [
+    "Ikkinchi trimestrida",
+    "Uchinchi trimestrida",
+    "Tug'ilgandan keyin"
+   ],
+   "x": "«Xavf homiladorlikning birinchi trimestrida eng yuqori.»"
+  },
+  {
+   "q": "Zika virusi RNK sini aniqlashda eng aniq usul qaysi?",
+   "c": "Real vaqtli RT-PZR",
+   "w": [
+    "Virus ajratish",
+    "Sekvenirlash",
+    "Ultratovush kuzatuvi"
+   ],
+   "x": "«Eng aniq usul real vaqtli RT-PZR.»"
+  },
+  {
+   "q": "Eng o'ziga xos serologik usul qaysi?",
+   "c": "Blyashka kamayishi neytralizatsiya testi",
+   "w": [
+    "IgM-capture immunoferment tahlili",
+    "Psevdovirus neytralizatsiya testi",
+    "Juft zardoblar testi"
+   ],
+   "x": "«Blyashka kamayishi neytralizatsiya testi (PRNT) eng o'ziga xos serologik usul.»"
+  },
+  {
+   "q": "Zika uchun qanday davolash qo'llanadi?",
+   "c": "Qo'llab-quvvatlovchi davolash",
+   "w": [
+    "Maxsus antiviral davolash",
+    "Aspirin va NSAID lar",
+    "Reabilitatsiya va kuzatuv"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi: dam olish, suyuqlik, isitma va og'riq uchun paratsetamol.»"
+  },
+  {
+   "q": "Zika virusi RNK si spermada qancha vaqt topilishi mumkin?",
+   "c": "Oylar davomida",
+   "w": [
+    "Kunlar davomida",
+    "Yillar davomida",
+    "2–7 kun davomida"
+   ],
+   "x": "«Spermada virus RNK si oylar davomida topilishi mumkin»"
+  },
+  {
+   "q": "Zika profilaktikasining asosiy yo'nalishi qaysi?",
+   "c": "Chivin nazorati",
+   "w": [
+    "Zika vaksinasi",
+    "Sekvenirlash kuzatuvi",
+    "Qon quyish nazorati"
+   ],
+   "x": "«Profilaktika chivin nazorati (urchish joylarini yo'qotish, insektitsid, to'rlar), repellentlar, yopiq kiyim, ayniqsa homiladorlar uchun.»"
+  },
+  {
+   "q": "Zika virusi bilan ishlash qaysi xavf guruhiga kiradi?",
+   "c": "Ikkinchi xavf guruhi",
+   "w": [
+    "Birinchi xavf guruhi",
+    "Uchinchi xavf guruhi",
+    "Birinchi-ikkinchi xavf guruhi"
+   ],
+   "x": "«Zika virusi ikkinchi xavf guruhi, laboratoriyada ishlash ikkinchi-uchinchi daraja.»"
+  },
+  {
+   "q": "Kasallikning birinchi 7 kunida qaysi namunalar olinadi?",
+   "c": "Zardob va siydik",
+   "w": [
+    "So'lak va sperma",
+    "Kindik qoni va platsenta",
+    "Orqa miya suyuqligi"
+   ],
+   "x": "«Birinchi 7 kunda zardob va siydik, undan keyin siydik va serologiya.»"
+  }
+ ],
+ "143": [
+  {
+   "q": "Qizamiq uchun jamoaviy immunitet chegarasi qancha?",
+   "c": "95 foizga yaqin",
+   "w": [
+    "40–60 foiz",
+    "50 foizga yaqin",
+    "15 foizga yaqin"
+   ],
+   "x": "«Chegara kasallik yuqumlilik darajasiga (R0) bog'liq, masalan, qizamiq uchun 95 foizga yaqin.»"
+  },
+  {
+   "q": "Qizamiq, parotit va qizilcha vaksinasi (QPQ) necha dozada beriladi?",
+   "c": "Ikki dozada",
+   "w": [
+    "Uch dozada",
+    "Beshta dozada",
+    "Oltita dozada"
+   ],
+   "x": "«Uch komponentli tirik vaksina (QPQ) ikki dozada beriladi.»"
+  },
+  {
+   "q": "Poliomielitga qarshi og'iz orqali beriladigan tirik vaksina qaysi?",
+   "c": "Sabin vaksinasi",
+   "w": [
+    "Salk vaksinasi",
+    "BCG vaksinasi",
+    "Vektorli vaksina"
+   ],
+   "x": "«Og'iz (tirik, Sabin) va inyeksion (inaktivlangan, Salk) vaksinalar ishlatiladi.»"
+  },
+  {
+   "q": "Gepatit B ga qarshi rekombinant HBsAg vaksina necha doza beriladi?",
+   "c": "3 doza",
+   "w": [
+    "2 doza",
+    "1 doza",
+    "5 doza"
+   ],
+   "x": "«gepatit B rekombinant HBsAg vaksina bilan (3 doza, yangi tug'ilganlardan boshlanadi)»"
+  },
+  {
+   "q": "Gripp vaksinasi nima tufayli har yili o'tkaziladi?",
+   "c": "Shtamm yangilanishi tufayli",
+   "w": [
+    "Yuqumlilik darajasi tufayli",
+    "Sovuq zanjir buzilishi tufayli",
+    "Qarshi ko'rsatmalar tufayli"
+   ],
+   "x": "«Emlash har yili (shtamm yangilanishi tufayli) inaktivlangan, rekombinant yoki tirik burun vaksinalari bilan o'tkaziladi.»"
+  },
+  {
+   "q": "Belbog'li temiratki vaksinasi necha yoshdan katta odamlarga beriladi?",
+   "c": "50 yoshdan katta",
+   "w": [
+    "65 yoshdan katta",
+    "9 yoshdan katta",
+    "15 yoshdan katta"
+   ],
+   "x": "«Belbog'li temiratki uchun alohida vaksina (rekombinant subbirlik) 50 yoshdan katta odamlarga beriladi.»"
+  },
+  {
+   "q": "HPV vaksinasi qaysi yoshda eng samarali?",
+   "c": "9–14 yoshda",
+   "w": [
+    "50 yoshda",
+    "65 yoshda",
+    "15 yoshda"
+   ],
+   "x": "«HPV vaksinasi (2, 4, 9 valentli) saraton oldi o'zgarishlar va bachadon bo'yni saratonini oldini oladi, 9–14 yoshda eng samarali.»"
+  },
+  {
+   "q": "Tirik vaksinalar qaysi holatlarda berilmaydi?",
+   "c": "Homiladorlik va og'ir immun tanqislik",
+   "w": [
+    "Yengil kasallik",
+    "Kattalar va sayohatchilarda",
+    "Bolalar va tibbiyot xodimlarida"
+   ],
+   "x": "«Tirik vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi.»"
+  },
+  {
+   "q": "Qaysi kasallik emlash orqali butunlay yo'q qilingan?",
+   "c": "Chechak kasalligi",
+   "w": [
+    "Poliomielit kasalligi",
+    "Qizamiq kasalligi",
+    "Qizilcha kasalligi"
+   ],
+   "x": "«Yuqori qamrov jamoaviy immunitet hosil qiladi va kasalliklarni yo'q qilish (chechak) yoki yo'qotishga (poliomielit, qizamiq) imkon beradi.»"
+  },
+  {
+   "q": "Emlash kalendarida qoldirilgan dozalar bilan nima qilinadi?",
+   "c": "Davom ettiriladi",
+   "w": [
+    "Qayta boshlanadi",
+    "Alohida sxema beriladi",
+    "Yo'q qilinadi"
+   ],
+   "x": "«Qoldirilgan dozalar davom ettiriladi (qayta boshlanmaydi).»"
+  },
+  {
+   "q": "Emlash organizmda nimani hosil qiladi?",
+   "c": "Immun xotira",
+   "w": [
+    "Sovuq zanjir",
+    "Qarshi ko'rsatma",
+    "Jamoaviy xavf"
+   ],
+   "x": "«Emlash organizmda antigen kiritib, immun xotira hosil qiladi»"
+  }
+ ],
+ "144": [
+  {
+   "q": "EBV B-limfotsitlarga qaysi retseptor orqali kiradi?",
+   "c": "CD21 retseptori",
+   "w": [
+    "gp350 retseptori",
+    "CD8 retseptori",
+    "LMP1 retseptori"
+   ],
+   "x": "«Virus B-limfotsitlarga gp350 orqali CD21 (CR2) retseptoriga bog'lanib kiradi»"
+  },
+  {
+   "q": "EBV asosan qaysi yo'l bilan yuqadi?",
+   "c": "So'lak orqali",
+   "w": [
+    "Havo-tomchi yo'li orqali",
+    "Jinsiy yo'l orqali",
+    "Qon quyish orqali"
+   ],
+   "x": "«Asosiy yo'l so'lak orqali: o'pish»"
+  },
+  {
+   "q": "EBV bilan bog'liq, Afrikada endemik o'sma qaysi?",
+   "c": "Burkitt limfomasi",
+   "w": [
+    "Hodgkin limfomasi",
+    "Nazofaringeal karsinoma",
+    "Oshqozon karsinomasi"
+   ],
+   "x": "«EBV Burkitt limfomasi (Afrikada endemik), Hodgkin limfomasi, nazofaringeal karsinoma (Janubiy Xitoy)»"
+  },
+  {
+   "q": "Paul-Bunnell-Davidson reaksiyasi qaysi antitelolarni aniqlaydi?",
+   "c": "Geterofil antitelolar",
+   "w": [
+    "VCA-IgM antitelolar",
+    "EBNA-IgG antitelolar",
+    "EA-IgG antitelolar"
+   ],
+   "x": "«Paul-Bunnell-Davidson reaksiyasi yoki tezkor monospot test geterofil antitelolarni (qo'y yoki ot eritrotsitlarini agglyutinatsiya qiluvchi) aniqlaydi.»"
+  },
+  {
+   "q": "Birlamchi EBV infeksiyasida serologik natija qanday bo'ladi?",
+   "c": "VCA-IgM musbat, EBNA manfiy",
+   "w": [
+    "VCA-IgG va EBNA musbat",
+    "VCA-IgM manfiy, EBNA musbat",
+    "EA va VCA-IgG yuqori"
+   ],
+   "x": "«Birlamchi infeksiya: VCA-IgM musbat, EBNA manfiy.»"
+  },
+  {
+   "q": "O'sma to'qimasida EBV mavjudligining oltin standarti qaysi?",
+   "c": "EBER in situ gibridizatsiya",
+   "w": [
+    "LMP1 immunogistokimyo",
+    "EBV DNK PZR",
+    "Geterofil monospot test"
+   ],
+   "x": "«EBER ga in situ gibridizatsiya (EBER-ISH) o'sma to'qimasida EBV mavjudligining oltin standarti.»"
+  },
+  {
+   "q": "Infeksion mononukleoz davosi qanday?",
+   "c": "Qo'llab-quvvatlovchi davosi",
+   "w": [
+    "Antiviral asiklovir davosi",
+    "Antibiotik ampitsillin davosi",
+    "Kortikosteroid davosi"
+   ],
+   "x": "«Infeksion mononukleoz davosi qo'llab-quvvatlovchi: dam olish, suyuqlik, og'riq va isitma tushiruvchilar.»"
+  },
+  {
+   "q": "Taloq yorilishi xavfi tufayli necha hafta kontaktli sportdan saqlaniladi?",
+   "c": "3–4 hafta",
+   "w": [
+    "1–2 hafta",
+    "2–4 hafta",
+    "6 oygacha"
+   ],
+   "x": "«Taloq yorilishi xavfi tufayli 3–4 hafta kontaktli sportdan saqlanish.»"
+  },
+  {
+   "q": "Latent holatda EBV genomi qanday shaklda saqlanadi?",
+   "c": "Halqa shaklida",
+   "w": [
+    "Kapsid shaklida",
+    "Tegument shaklida",
+    "Qobiq shaklida"
+   ],
+   "x": "«B-hujayrada latent holatga o'tadi: genom halqa shaklida (episoma) saqlanadi va bir nechta latent oqsil ifodalanadi.»"
+  },
+  {
+   "q": "Geterofil test bolalarda va erta davrda taxminan necha foizda manfiy bo'lishi mumkin?",
+   "c": "10–20 foiz",
+   "w": [
+    "90–95 foiz",
+    "10 foizdan ko'p",
+    "90 foizdan ortig'i"
+   ],
+   "x": "«Cheklov: bolalarda va kasallikning erta davrida manfiy bo'lishi mumkin (taxminan 10–20 foiz, bolalarda ko'proq)»"
+  },
+  {
+   "q": "Yaqinda bo'lgan infeksiyani past avidlik bilan ajratadigan test qaysi?",
+   "c": "IgG avidligi testi",
+   "w": [
+    "VCA-IgM testi",
+    "EBNA-IgG testi",
+    "EA-IgG testi"
+   ],
+   "x": "«IgG avidligi testi yaqinda infeksiyani ajratadi (past avidlik).»"
+  }
+ ],
+ "145": [
+  {
+   "q": "Bir kunlik emizikli sichqonlar qaysi viruslarni ajratishda sezgir?",
+   "c": "Kokssaki va arboviruslar",
+   "w": [
+    "Gripp va paramiksoviruslar",
+    "Poliovirus va gepatit E",
+    "Nipax va Lassa"
+   ],
+   "x": "«Bir kunlik emizikli sichqonlar kokssaki, quturish va arboviruslarni ajratishda sezgir.»"
+  },
+  {
+   "q": "Gripp virusiga o'xshash respirator belgilar bilan sezgir hayvon qaysi?",
+   "c": "Ilkislar (xorak)",
+   "w": [
+    "Dengiz cho'chqasi",
+    "Suriya xomyagi",
+    "Paxta kalamushi"
+   ],
+   "x": "«Ilkislar gripp virusiga o'xshash respirator belgilar bilan sezgir»"
+  },
+  {
+   "q": "Virusni ajratishda necha kunlik tovuq embrioni ishlatiladi?",
+   "c": "9–12 kunlik",
+   "w": [
+    "2–4 kunlik",
+    "20–24 kunlik",
+    "14 kunlik"
+   ],
+   "x": "«Urug'langan tovuq tuxumi (9–12 kunlik embrion) gripp, paramiksoviruslar va ayrim vaksina viruslarini ko'paytirish va ajratishda ishlatiladi.»"
+  },
+  {
+   "q": "3R tamoyilida kamaytirish nimani bildiradi?",
+   "c": "Kerakli minimal soni",
+   "w": [
+    "Muqobil usullar",
+    "Azob kamaytirish",
+    "Gumanitar yakun"
+   ],
+   "x": "«3R tamoyili: almashtirish (muqobil usullar: hujayra kulturasi, kompyuter modeli), kamaytirish (kerakli minimal soni), takomillashtirish (azob kamaytirish, og'riqsizlantirish, gumanitar yakun).»"
+  },
+  {
+   "q": "Vivariyda yorug'lik sikli necha soatdan iborat?",
+   "c": "12/12 soat",
+   "w": [
+    "6/6 soat",
+    "24/0 soat",
+    "8/16 soat"
+   ],
+   "x": "«Hayvonlar vivariy (hayvonxona)da nazorat qilinadigan harorat (20–24 °C), namlik, yorug'lik sikli (12/12 soat), ventilyatsiya va ozuqada saqlanadi.»"
+  },
+  {
+   "q": "Yashirin infeksiyalar natijani buzmasligi uchun hayvonlar qanday bo'lishi kerak?",
+   "c": "Spesifik patogenlardan xoli",
+   "w": [
+    "Genetik bir xil",
+    "Immuniteti susaytirilgan",
+    "Nokaut toifali"
+   ],
+   "x": "«Hayvonlar spesifik patogenlardan xoli (SPF) bo'lishi kerak, aks holda yashirin infeksiyalar natijani buzadi.»"
+  },
+  {
+   "q": "Odam retseptorlarini ifodalovchi gumanizatsiyalangan sichqonlarga misol qaysi?",
+   "c": "ACE2 transgen sichqonlar",
+   "w": [
+    "SCID toifali sichqonlar",
+    "BALB/c toifali sichqonlar",
+    "C57BL/6 toifali sichqonlar"
+   ],
+   "x": "«gumanizatsiyalangan sichqonlar odam retseptorlarini ifodalaydi (masalan, ACE2 transgen sichqonlar SARS-CoV-2 uchun).»"
+  },
+  {
+   "q": "OIV (SIV modeli) tadqiqotlarida qaysi hayvonlar ishlatiladi?",
+   "c": "Makaka va shimpanze",
+   "w": [
+    "Dengiz cho'chqalari va xomyaklar",
+    "Kalamushlar va quyonlar",
+    "Sichqonlar va ilkislar"
+   ],
+   "x": "«Primatlar (makaka, shimpanze) odamga genetik jihatdan yaqin, OIV (SIV modeli), poliomielit, Ebola, sariq isitma, gepatit tadqiqotlarida ishlatiladi.»"
+  },
+  {
+   "q": "Quyonlardan ko'p zardob olinishining sababi nima?",
+   "c": "Hajmi kattaligi",
+   "w": [
+    "Kichik va arzon",
+    "Parvarishi qulayligi",
+    "Genetik toifalari ko'p"
+   ],
+   "x": "«Hajmi kattaligi sababli ko'p zardob olinadi.»"
+  },
+  {
+   "q": "Kalamush bilan qaysi infeksiya yuqishi mumkin?",
+   "c": "Xantavirus infeksiyasi",
+   "w": [
+    "Maymun B virusi",
+    "Kuydirgi infeksiyasi",
+    "Quturish infeksiyasi"
+   ],
+   "x": "«Tishlash, tirnash, zoonoz infeksiyalar (kalamush bilan xantavirus, maymun B virusi)»"
+  },
+  {
+   "q": "Hayvon bilan tadqiqot kim tomonidan ko'rib chiqiladi va tasdiqlanadi?",
+   "c": "Axloq qo'mitasi",
+   "w": [
+    "Veterinar nazorati",
+    "Karantin xodimlari",
+    "Laboratoriya xodimlari"
+   ],
+   "x": "«Hayvon bilan tadqiqot axloq qo'mitasi tomonidan ko'rib chiqiladi va tasdiqlanadi.»"
+  }
+ ]
+}

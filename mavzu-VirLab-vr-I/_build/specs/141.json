@@ -1,0 +1,144 @@
+{
+ "number": 141,
+ "title": "141. Test to'plamlarining sifati qanday mezonlar bo'yicha baholanadi?.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Diagnostik test to'plamlarining sifati ularning tashxis natijalari ishonchliligini belgilovchi bir qator o'lchanadigan mezonlar bilan baholanadi. Mezonlar analitik, klinik, ishlab chiqarish va amaliy jihatlarni qamrab oladi. To'g'ri baholash noto'g'ri tashxis xavfini kamaytiradi va laboratoriyaga mos to'plamni tanlashga yordam beradi. [1, 2]",
+    "Ushbu mavzuda analitik sezgirlik, o'ziga xoslik, aniqlash chegarasi, diagnostik sezgirlik va o'ziga xoslik, bashoratli qiymatlar, takrorlanuvchanlik, to'g'rilik, chiziqlilik, xalaqit beruvchi omillar, barqarorlik, partiyalararo farq, amaliy mezonlar va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Analitik sezgirlik",
+   "content": [
+    "Analitik sezgirlik testning eng kam miqdordagi nishonni (antigen, nuklein kislota, antitelo) aniqlash qobiliyati. U aniqlash chegarasi (LoD) bilan ifodalanadi: namunalarning 95 foizida musbat natija beradigan eng kam konsentratsiya. PZR da bu nusxa/ml yoki IU/ml. [1, 3]",
+    "Sezgirlik xalqaro standartlar (JSST) yordamida kalibrovka qilingan panellar bilan baholanadi. Past aniqlash chegarasi erta bosqich tashxisi va past virus yuklamasini aniqlash uchun muhim. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Analitik o'ziga xoslik",
+   "content": [
+    "Analitik o'ziga xoslik testning faqat nishon moddani aniqlab, boshqa moddalarga (o'xshash viruslar, boshqa mikroorganizmlar, namuna tarkibi) reaksiya bermaslik qobiliyati. Test boshqa viruslar paneli, o'zaro reaksiya beruvchi namunalar bilan sinab ko'riladi. [1, 3]",
+    "Genotip va subtiplarni to'liq aniqlash ham o'ziga xoslik doirasiga kiradi (masalan, gepatit B genotiplari, gripp subtiplari). Primer mos kelmasligi noto'g'ri manfiy natija beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Diagnostik sezgirlik",
+   "content": [
+    "Diagnostik sezgirlik kasal odamlar orasida test musbat bo'lgan ulush (haqiqiy musbat / barcha kasallar). U klinik namunalarda tasdiqlangan referens usulga nisbatan baholanadi. Skrining testlari uchun yuqori sezgirlik zarur: kasalni o'tkazib yubormaslik. [1, 3]",
+    "Sezgirlik kasallik bosqichiga bog'liq: erta bosqichda antitelo testlari past (oyna davri). Baholash tadqiqotida namunalar soni va turlari (turli bosqich, genotip) yetarli bo'lishi kerak. Ishonch oralig'i beriladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Diagnostik o'ziga xoslik",
+   "content": [
+    "Diagnostik o'ziga xoslik sog'lom (kasal bo'lmagan) odamlar orasida test manfiy bo'lgan ulush. Tasdiqlovchi testlar uchun yuqori o'ziga xoslik muhim: noto'g'ri musbat natija bemorga ruhiy va tibbiy zarar keltiradi. Noto'g'ri musbat sabablari: o'zaro reaksiya, kontaminatsiya, geterofil antitelolar. [1, 3]",
+    "Baholashda turli kasalliklar va sharoitlar (homiladorlik, autoimmun kasalliklar, boshqa infeksiyalar) bo'lgan namunalar kiritiladi. Natija bir xil bo'lmagan guruhlarda tekshiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bashoratli qiymatlar",
+   "content": [
+    "Musbat bashoratli qiymat (musbat natijaning haqiqiy kasallikni bildirish ehtimoli) va manfiy bashoratli qiymat (manfiy natijaning sog'lomlikni bildirish ehtimoli) kasallik tarqalishiga bog'liq. Kam tarqalgan kasallikda musbat bashoratli qiymat past, hatto yuqori o'ziga xoslikda ham. [1, 3]",
+    "Shu sababli skrining va tasdiqlash testlari birga ishlatiladi. Natijalar populyatsiyaga mos talqin qilinadi. Test to'plami hujjatlarida bashoratli qiymatlar ko'rsatilsa, qaysi tarqalishda hisoblangani aniqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Takrorlanuvchanlik",
+   "content": [
+    "Takrorlanuvchanlik bir xil sharoitda (bir seriya, xodim, asbob) natijalar o'xshashligi. Qayta ishlab chiqarilish (turli kunlar, xodimlar, asboblar, partiyalar) yanada qat'iy. Ular variatsiya koeffitsienti (CV) bilan baholanadi: past CV yaxshi. Miqdoriy testlar uchun CV odatda 10–15 foizdan kam. [2, 3]",
+    "Sifat testlarida chegara qiymat yaqinidagi namunalar bilan takrorlanuvchanlik tekshiriladi: past musbat namunalar ko'p marta tekshirilganda doimiy musbat bo'lishi kerak. [1, 3]"
+   ]
+  },
+  {
+   "heading": "To'g'rilik va chiziqlilik",
+   "content": [
+    "To'g'rilik o'lchangan qiymatning haqiqiy (referens) qiymatga yaqinligi, standart materiallar, xalqaro panellar va laboratoriyalararo taqqoslash bilan baholanadi. Chiziqlilik miqdor konsentratsiya diapazonida o'lchash natijasining to'g'ri proportsionalligi, suyultirish seriyasi bilan tekshiriladi. [1, 3]",
+    "O'lchash diapazoni (quyi va yuqori chegara) klinik ahamiyatli konsentratsiyalarni qamrab olishi kerak. Diapazondan yuqori namunalar suyultiriladi. Noaniqlik hisoblanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xalaqit beruvchi omillar",
+   "content": [
+    "Xalaqit beruvchi moddalar natijani buzishi mumkin: gemoliz, lipemiya, sariqlik (bilirubin), geterofil antitelolar, revmatoid omil, dorilar, antikoagulyantlar (EDTA, geparin PZR ingibitori), boshqa mikroorganizmlar. Test to'plami ularga chidamliligi tekshirilgan bo'lishi kerak. [1, 2]",
+    "Ichki nazorat ingibitorlarni aniqlaydi (PZR). Namuna turi va qadoqlash ko'rsatmada belgilangan bo'lishi kerak. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Barqarorlik va yaroqlilik muddati",
+   "content": [
+    "Reagentlar barqarorligi saqlash sharoitida (harorat, namlik, yorug'lik), ochilgandan keyin va tashishda tekshiriladi. Yaroqlilik muddati real vaqt va tezlashtirilgan sinovlar bilan belgilanadi. Muddat o'tgan yoki noto'g'ri saqlangan to'plam ishlatilmaydi. [2, 6]",
+    "Sovuq zanjir buzilishi sifatni pasaytirishi mumkin. Datchiklar harorat nazoratini ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Partiyalararo bir xillik",
+   "content": [
+    "Ishlab chiqaruvchi har bir partiyani chiqishdan oldin nazorat qiladi. Laboratoriya yangi partiyani musbat, manfiy va chegara nazorat namunalari bilan oldingisi bilan solishtiradi. Partiyalar orasidagi farq ruxsat etilgan chegarada bo'lishi kerak. [2, 6]",
+    "Siljish aniqlansa, ishlab chiqaruvchiga xabar qilinadi va partiya nazorat qilinadi. Partiya raqamlari yozib boriladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Amaliy mezonlar",
+   "content": [
+    "Amaliy mezonlar: tezlik (natija vaqti), foydalanish qulayligi (qadamlar soni, texnik murakkablik), avtomatlashtirish imkoniyati, namuna hajmi, uskuna talabi, narx, yetkazib berish va xizmat ko'rsatish, ko'rsatmaning aniqligi, xavfsizlik. Laboratoriya imkoniyatlariga mos bo'lishi kerak. [1, 2]",
+    "Tezkor testlar uchun bemor yonida ishlatish imkoniyati va xodim tayyorgarligi. Hujjatlar va texnik qo'llab-quvvatlash sifat bahosining bir qismi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Tartibga solish va sertifikatlash",
+   "content": [
+    "To'plamlar milliy organ ro'yxatidan o'tgan va xalqaro sifat tizimi (ISO 13485) sertifikatiga ega ishlab chiqaruvchidan bo'lishi kerak. JSST oldindan malakalash va referens panellar tayanch bo'ladi. Sertifikatlar va xavfsizlik hujjatlari tekshiriladi. [6, 7]",
+    "Ro'yxatdan o'tmagan to'plamlardan tashxis uchun foydalanilmaydi. Yangi to'plamlar laboratoriyada tasdiqdan (verifikatsiya) o'tadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Laboratoriyada tasdiqlash",
+   "content": [
+    "Laboratoriya to'plamni ishga tushirishdan oldin ishlab chiqaruvchi ko'rsatgan ko'rsatkichlarni o'z sharoitida tasdiqlaydi: ma'lum musbat va manfiy namunalar, takrorlanuvchanlik, referens usul bilan taqqoslash. Natija talab qilingan chegaradan o'tsagina ishlatiladi. [1, 2]",
+    "Tasdiqlash natijalari hujjatlashtiriladi. Muntazam ichki nazorat va tashqi sifat baholash sifatni saqlaydi. Chetga chiqishlar tahlil qilinadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Statistik baholash",
+   "content": [
+    "Natijalar statistik tahlil qilinadi: sezgirlik va o'ziga xoslik ishonch oralig'i bilan, kelishuv (kappa koeffitsienti) referens usul bilan, ROC egri chizig'i chegara tanlash uchun, Bland-Altman tahlili miqdoriy usullarni solishtirish uchun. [3, 8]",
+    "Namuna hajmi yetarli bo'lishi, tanlov xatosiga yo'l qo'ymaslik zarur. Natijalar klinik ahamiyat bilan talqin qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish va farmakonazorat",
+   "content": [
+    "Baholash natijalari, to'plam ma'lumotlari, partiya raqamlari, xizmat yozuvlari saqlanadi. Ishlatish davomida kutilmagan natijalar, shikoyatlar ishlab chiqaruvchi va nazorat organiga xabar qilinadi. Baholash davriy takrorlanadi. [2, 6]",
+    "Test to'plamlarini almashtirish yoki yangi versiya kiritish qayta baholashni talab qiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Baholash uchun ishlatiladigan klinik namunalar va nazorat materiallari yuqumli bo'lishi mumkin. Universal ehtiyot choralari, biologik xavfsizlik shkafi va himoya vositalari ishlatiladi. Reagentlar xavfsizlik varaqasiga mos ishlanadi. [9, 10]",
+    "Sintetik va inaktivlangan nazorat materiallari xavfsiz alternativ. Chiqindi dezinfeksiya qilinadi. [9, 11]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Test to'plamlari sifati analitik sezgirlik va o'ziga xoslik, aniqlash chegarasi, diagnostik sezgirlik va o'ziga xoslik, bashoratli qiymatlar, takrorlanuvchanlik, to'g'rilik, chiziqlilik, xalaqit beruvchi omillar, barqarorlik va partiyalar bir xilligi bilan baholanadi. Amaliy mezonlar, sertifikatlash, laboratoriyada tasdiqlash va statistik tahlil tanlovni to'ldiradi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "U.S. Food and Drug Administration. FDA approves first gene therapies to treat patients with sickle cell disease. https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease, 2023.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

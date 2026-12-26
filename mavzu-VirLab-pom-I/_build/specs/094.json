@@ -1,0 +1,160 @@
+{
+ "number": 94,
+ "title": "94. Komplement bog'lanish reaksiyasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Komplement bog'lanish reaksiyasi (KBR) - antigen-antitelo majmuasining komplementni bog'lashiga asoslangan serologik reaksiya. Komplement bog'langanini indikator tizim (eritrotsit va gemolitik zardob) ko'rsatadi: gemoliz bo'lmasa, reaksiya musbat. U infeksiyalar serodiagnostikasida klassik usul. [1, 2]",
+    "Ushbu mavzuda komplement tizimi, KBR tamoyili, komponentlari, bajarilishi, natijani baholash, qo'llanilishi va xatolar ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Komplement tizimi",
+   "content": [
+    "Komplement - qon zardobida mavjud 30 dan ortiq oqsildan iborat tizim bo'lib, faollashganda ketma-ket kaskad hosil qiladi. Klassik yo'lda antigen-antitelo majmuasi (IgG, IgM) C1 ni faollashtiradi. Faollashgan komplement hujayralarni eritadi, opsonizatsiya va yallig'lanishni chaqiradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Komplementning xossalari",
+   "content": [
+    "Komplement termolabil: 56 °C da 30 daqiqada inaktivlanadi. Zardobda doimiy mavjud, lekin tez parchalanadi. Eng ko'p komplement dengiz cho'chqasi (gvineya cho'chqasi) zardobida, shu sababli reaksiyada ishlatiladi. Komplement bir antigen-antitelo kompleksiga bog'lanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "KBR tamoyili",
+   "content": [
+    "Reaksiya ikki bosqich va ikki tizimdan iborat. Birinchi (tekshiriladigan) tizim: antigen, bemor zardobi va komplement. Ikkinchi (indikator) tizim: qo'y eritrotsitlari va gemolizin (gemolitik zardob). Birinchi tizimda komplement bog'lansa, ikkinchida gemoliz bo'lmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tekshiriladigan tizim",
+   "content": [
+    "Bemor zardobi (komplementdan ozod qilingan, 56 °C da 30 daqiqa qizdirilgan), antigen (diagnostikum) va komplement aralashtirib, 37 °C da 1 soat (yoki 4 °C da 18 soat) inkubatsiya qilinadi. Agar zardobda antitelo bo'lsa, komplement bog'lanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Indikator tizim",
+   "content": [
+    "Indikator tizim sensibilizatsiyalangan eritrotsitlar: qo'y eritrotsitlari va unga qarshi gemolitik zardob (gemolizin). Birinchi inkubatsiyadan keyin qo'shiladi va 37 °C da 30-60 daqiqa inkubatsiya qilinadi. Bo'sh komplement bo'lsa, eritrotsitlar gemoliz bo'ladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Natijani talqin qilish",
+   "content": [
+    "Gemoliz yo'q (eritrotsitlar cho'kmada, suyuqlik tiniq) - musbat natija: zardobda antitelo bor, komplement bog'langan. Gemoliz bor (suyuqlik qizil tiniq, cho'kma yo'q) - manfiy: antitelo yo'q, komplement bo'sh qolgan. Natija belgilar bilan baholanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "KBR komponentlarini titrlash",
+   "content": [
+    "Reaksiyadan oldin komponentlar titrlanadi: gemolizin titri (gemolizning eng yuqori suyultirishi), komplement titri (gemoliz beradigan minimal doza), antigen titri. Reaksiyada aniq doza (odatda 1,5-2 doza) ishlatiladi. Bu standart sharoit uchun zarur. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Komplement titrini aniqlash",
+   "content": [
+    "Komplement ketma-ket suyultirilib, gemolitik tizim (eritrotsit + gemolizin) bilan inkubatsiya qilinadi. To'liq gemoliz beradigan eng kichik hajm titr (1 doza) deb olinadi. Reaksiyada 1,5-2 doza qo'llanadi. Komplement yangi dengiz cho'chqasi zardobidan olinadi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Gemolizin titri",
+   "content": [
+    "Gemolitik zardob (qo'y eritrotsitlari bilan immunizatsiya qilingan quyondan) ketma-ket suyultiriladi va eritrotsit, komplement bilan sinaladi. Gemoliz beradigan eng yuqori suyultirish gemolizin titri, uning 3 doza ishlatiladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Zardobni inaktivatsiya qilish",
+   "content": [
+    "Bemor zardobi 56 °C da 30 daqiqa qizdiriladi, o'z komplementi yo'qotiladi, aks holda u reaksiyaga xalaqit beradi. Inaktivatsiya natija aniqligi uchun zarur. Zardob steril, gemolizsiz bo'lishi kerak. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Reaksiyani bajarish",
+   "content": [
+    "Probirkalar qatorida zardob ketma-ket suyultiriladi (1:10 dan), har biriga antigen va komplement qo'shiladi, inkubatsiya qilinadi, so'ng indikator tizim qo'shiladi. Nazorat: zardob nazorati, antigen nazorati, komplement nazorati, eritrotsit nazorati. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Nazorat probirkalari",
+   "content": [
+    "Zardob nazorati (antigensiz) antikomplementar ta'sirni, antigen nazorati (zardobsiz) o'z-o'zidan bog'lanishni, komplement nazorati va eritrotsit nazorati (gemoliz yo'qligi) reaksiya to'g'riligini ko'rsatadi. Barchasi kutilgandek bo'lmasa, natija yaroqsiz. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Natijani baholash darajasi",
+   "content": [
+    "Gemoliz bo'lmasa ++++ (to'liq ushlanish, musbat), 75, 50, 25 foiz gemolizsizlik +++, ++, +, to'liq gemoliz - manfiy. Titr - ++ belgi beradigan eng yuqori suyultirish. Diagnostik titr kasallikka qarab belgilanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Vassermann reaksiyasi",
+   "content": [
+    "Vassermann reaksiyasi (1906) zaxm serodiagnostikasi uchun birinchi KBR edi: kardiolipin antigeni bilan bemor reagini antitelolarini aniqladi. Hozir nospesifik (RPR, VDRL) va spesifik (TPHA, FTA-abs, ELISA) testlar bilan almashtirilgan. [1, 3]"
+   ]
+  },
+  {
+   "heading": "KBR qo'llanilishi",
+   "content": [
+    "KBR virus infeksiyalari (gripp, qizamiq, gerpes, sitomegalovirus), rikketsioz, xlamidiya, mikoplazma, bruselloz, leptospiroz, tulyaremiya, parazit kasalliklari (exinokokkoz) tashxisida qo'llangan. Juft zardobda 4 barobar titr o'sishi tashxis. [1, 3]"
+   ]
+  },
+  {
+   "heading": "KBR ustun tomonlari",
+   "content": [
+    "KBR sezgir, ko'p infeksiyalarni tekshirishga mos, antitelo sinfi (IgG, IgM) bog'liqligi, miqdoriy (titr). Bir vaqtda ko'p namunani tekshirish mumkin. Komplement bog'lovchi antitelolarning tashxisiy ahamiyati katta. [1, 4]"
+   ]
+  },
+  {
+   "heading": "KBR kam tomonlari",
+   "content": [
+    "Reaksiya murakkab, ko'p bosqichli, komponentlar titrlanishi kerak, reagentlar nobarqaror (komplement, eritrotsit), xodim malakasiga bog'liq. Antikomplementar zardoblar (chiriyotgan, lipemik) xalaqit beradi. Hozir ELISA va PZR siqib chiqardi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Antikomplementar ta'sir",
+   "content": [
+    "Ba'zi zardoblar (iflos, lipemik, gemolizli, immun komplekslar bor) komplementni o'zi bog'laydi (antikomplementar), shu sababli zardob nazorati musbat bo'ladi. Bunday zardobni qayta olish yoki boshqa usul bilan tekshirish kerak. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Yolg'on natijalar",
+   "content": [
+    "Noto'g'ri titrlangan komponentlar, eskirgan komplement, antikomplementar zardob, harorat buzilishi, kross-reaksiya yolg'on natija beradi. Qat'iy standart sharoit va nazorat bu xatolarning oldini oladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "KBR va boshqa serologik usullar",
+   "content": [
+    "Hozirgi kunda ko'p infeksiyalarda ELISA, immunoxemilyuminessensiya va PZR KBR o'rniga ishlatiladi, chunki ular sezgir, tez, avtomatlashgan. KBR ayrim laboratoriyalarda saqlanib qolgan va o'quv jarayonida immunologiya tamoyillarini ko'rsatadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Natijani yozish",
+   "content": [
+    "Hisobotda zardob nomeri, antigen turi, titr, sana va ijrochi ko'rsatiladi. Juft zardob natijalari taqqoslanadi. Nazorat natijalari va reagent partiyasi qayd etiladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Zardob va diagnostikum yuqumli deb qaraladi. Qo'lqop, xalat, himoya ko'zoynagi va shkaf ishlatiladi. Chiqindi avtoklavlanadi yoki dezinfeksiyalanadi. Qo'y eritrotsitlari va hayvon zardoblari bilan ishlash qoidalariga rioya qilinadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Komplement bog'lanish reaksiyasi antigen-antitelo majmuasi komplementni bog'lashiga asoslangan: gemoliz yo'qligi musbat natija. U ikki tizim (tekshiriladigan va indikator) va titrlangan komponentlar bilan o'tkaziladi, infeksiyalar serodiagnostikasida qo'llanadi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

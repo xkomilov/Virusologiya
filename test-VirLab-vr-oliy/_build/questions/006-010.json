@@ -1,0 +1,542 @@
+{
+ "006": [
+  {
+   "q": "OIV davolashda maravirok hujayraning qaysi tuzilmasini band qiladi?",
+   "c": "CCR5 koretseptorini",
+   "w": [
+    "gp41 oqsilini",
+    "M2 ion kanalini",
+    "NS5A oqsilini"
+   ],
+   "x": "«OIV davolashda maravirok hujayraning CCR5 koretseptorini band qiladi»"
+  },
+  {
+   "q": "Enfuvirtid virus va hujayra membranalarining qaysi jarayonini gp41 oqsili darajasida to'xtatadi?",
+   "c": "Membranalarning qo'shilishini",
+   "w": [
+    "Genomning ajralishini",
+    "Poliprotein kesilishini",
+    "Virionlarning chiqishini"
+   ],
+   "x": "«Enfuvirtid virus va hujayra membranalarining qo'shilishini gp41 oqsili darajasida to'xtatadi»"
+  },
+  {
+   "q": "Amantadin va rimantadin A grippi virusining qaysi tuzilmasini yopadi?",
+   "c": "M2 ion kanalini",
+   "w": [
+    "Neyraminidaza fermentini",
+    "CCR5 koretseptorini",
+    "Virus membranasini"
+   ],
+   "x": "«Amantadin va rimantadin A grippi virusining M2 ion kanalini yopadi»"
+  },
+  {
+   "q": "Atsiklovir birinchi fosfat guruhini qaysi ferment ishtirokida oladi?",
+   "c": "Virus timidinkinazasi",
+   "w": [
+    "Virus DNK-polimerazasi",
+    "Hujayra kinazasi",
+    "Neyraminidaza fermenti"
+   ],
+   "x": "«Atsiklovir virus timidinkinazasi yordamida birinchi fosfat guruhini oladi»"
+  },
+  {
+   "q": "Sofosbuvir qaysi virusning RNKga bog'liq RNK-polimerazasini bloklaydi?",
+   "c": "Gepatit C virusining",
+   "w": [
+    "Gepatit B virusining",
+    "Sitomegalovirus",
+    "Koronavirus"
+   ],
+   "x": "«Sofosbuvir gepatit C virusining RNKga bog'liq RNK-polimerazasini bloklaydi»"
+  },
+  {
+   "q": "Dolutegravir qaysi ingibitorlar guruhiga kiradi?",
+   "c": "Integraza ingibitorlari",
+   "w": [
+    "Proteaza ingibitorlari",
+    "Nonnukleozid ingibitorlar",
+    "M2 kanali ingibitorlari"
+   ],
+   "x": "«Integraza ingibitorlari, masalan dolutegravir, virus DNKsining hujayra xromosomasiga qo'shilishiga yo'l qo'ymaydi»"
+  },
+  {
+   "q": "Proteaza ingibitorlari qaysi jarayonni to'xtatadi?",
+   "c": "Poliprotein kesilishini",
+   "w": [
+    "Zanjir o'sishini",
+    "Teskari transkripsiyani",
+    "Neyraminidaza faolligini"
+   ],
+   "x": "«Proteaza ingibitorlari poliprotein kesilishini to'xtatib, yetilmagan va yuqumsiz virionlar chiqishiga olib keladi»"
+  },
+  {
+   "q": "Oseltamivir va zanamivir qaysi fermentni bloklaydi?",
+   "c": "Neyraminidaza",
+   "w": [
+    "Endonukleaza",
+    "Timidinkinaza",
+    "Teskari transkriptaza"
+   ],
+   "x": "«Oseltamivir va zanamivir neyraminidaza fermentini bloklaydi, natijada yangi virionlar hujayra yuzasidan ajrala olmaydi»"
+  },
+  {
+   "q": "Neyraminidaza ingibitorlari va baloksavir kasallikning qaysi davrida boshlanganda eng yaxshi natija beradi?",
+   "c": "Dastlabki ikki sutka",
+   "w": [
+    "Dastlabki ikki hafta",
+    "Dastlabki o'n ikki hafta",
+    "Dastlabki o'n ikki sutka"
+   ],
+   "x": "«Har ikki guruh kasallikning dastlabki ikki sutkasida boshlanganda eng yaxshi natija beradi»"
+  },
+  {
+   "q": "Gepatit C davolash natijasi tugatilgandan necha hafta keyin virus RNKsi bilan baholanadi?",
+   "c": "O'n ikki hafta",
+   "w": [
+    "Ikki hafta",
+    "Ikki sutka",
+    "O'n ikki sutka"
+   ],
+   "x": "«Davolash natijasi tugatilgandan o'n ikki hafta keyin virus RNKsi bilan baholanadi»"
+  },
+  {
+   "q": "Nirmatrelvir bilan birga beriladigan ritonavir qanday vazifani bajaradi?",
+   "c": "Jigarda parchalanishini sekinlashtiradi",
+   "w": [
+    "Virus proteazasini to'xtatadi",
+    "Zanjirga qo'shilib sintezni buzadi",
+    "Genomda xatolar to'playdi"
+   ],
+   "x": "«ritonavir esa uning jigarda parchalanishini sekinlashtirib, konsentratsiyasini ushlab turadi»"
+  }
+ ],
+ "007": [
+  {
+   "q": "Qaysi interferensiya bir turning turli shtammlari o'rtasida yuzaga keladi?",
+   "c": "Gomologik interferensiya",
+   "w": [
+    "Geterologik interferensiya",
+    "Bir tomonlama interferensiya",
+    "O'zaro interferensiya"
+   ],
+   "x": "«Gomologik interferensiya bir turning turli shtammlari yoki yaqin qarindosh viruslar o'rtasida yuzaga keladi»"
+  },
+  {
+   "q": "Tasnifi jihatidan uzoq viruslar o'rtasidagi interferensiyada qaysi omillar asosiy rol o'ynaydi?",
+   "c": "Umumiy himoya omillari",
+   "w": [
+    "Hujayra retseptorlari",
+    "Nuqsonli zarrachalar",
+    "Replikatsiya komplekslari"
+   ],
+   "x": "«Ikkinchi holatda ko'pincha interferon singari umumiy himoya omillari asosiy rol o'ynaydi»"
+  },
+  {
+   "q": "Ortomiksovirus va paramiksoviruslarning neyraminidaza fermenti qaysi retseptorlarni parchalab, qayta zararlanishni cheklaydi?",
+   "c": "Sial kislotali retseptorlar",
+   "w": [
+    "Tug'ma retseptorlar",
+    "Hujayra retseptorlari",
+    "Bir xil retseptorlar"
+   ],
+   "x": "«Ortomiksovirus va paramiksoviruslarning neyraminidaza fermenti sial kislotali retseptorlarni parchalab, qayta zararlanishni cheklaydi»"
+  },
+  {
+   "q": "Nuqsonli interferensiyalovchi zarrachalar to'liq virus uchun zarur bo'lgan nimalarni tortib oladi?",
+   "c": "Ferment va oqsillarni",
+   "w": [
+    "Retseptor va membranalarni",
+    "Nukleotid va energiyani",
+    "Ribosoma va nukleotid"
+   ],
+   "x": "«Natijada to'liq virus uchun zarur ferment va oqsillar tortib olinadi»"
+  },
+  {
+   "q": "Nuqsonli zarrachalar ketma-ket passajda to'planganda laboratoriyada nima pasayadi?",
+   "c": "Virus titri",
+   "w": [
+    "Nuklein kislota miqdori",
+    "Sitopatik ta'sir",
+    "Interferon hissasi"
+   ],
+   "x": "«Bunday zarrachalar yuqori dozada ketma-ket passaj qilinganda to'planadi va laboratoriyada virus titrining tushishiga sabab bo'ladi»"
+  },
+  {
+   "q": "Qaysi virus tarqalishi grippning keng yoyilishini vaqtincha kechiktirishi mumkin?",
+   "c": "Rinovirus",
+   "w": [
+    "Qizilcha virusi",
+    "Gepatit virusi",
+    "Poliomielit virusi"
+   ],
+   "x": "«Masalan, rinovirus tarqalishi grippning keng yoyilishini vaqtincha kechiktirishi mumkin»"
+  },
+  {
+   "q": "Turli kunlarda yuborilgan tirik vaksinalarda birinchi vaksina hosil qilgan qaysi omil ikkinchisining ko'payishini susaytirishi mumkin?",
+   "c": "Interferon",
+   "w": [
+    "Neyraminidaza",
+    "Retseptor",
+    "Passaj"
+   ],
+   "x": "«Aks holda birinchi vaksina hosil qilgan interferon ikkinchisining ko'payishini susaytirib, immun javobni kamaytirishi mumkin»"
+  },
+  {
+   "q": "Sitopatik ta'sir bermaydigan virusni qaysi reaksiyada aniqlash mumkin?",
+   "c": "Interferensiya reaksiyasida",
+   "w": [
+    "Sitopatik indikator virus",
+    "Molekulyar identifikatsiyada",
+    "Immunologik identifikatsiyada"
+   ],
+   "x": "«Sitopatik ta'sir bermaydigan virusni interferensiya reaksiyasida aniqlash mumkin»"
+  },
+  {
+   "q": "Og'iz orqali beriladigan poliomielit vaksinasi shtammining ichakda o'rnashishiga kimlar to'sqinlik qiladi?",
+   "c": "Boshqa enteroviruslar",
+   "w": [
+    "Boshqa retroviruslar",
+    "Paramiksoviruslar",
+    "Ortomiksoviruslar"
+   ],
+   "x": "«Og'iz orqali beriladigan poliomielit vaksinasida ichakdagi boshqa enteroviruslar vaksina shtammining o'rnashishiga to'sqinlik qiladi»"
+  },
+  {
+   "q": "Interferon hissasini aniqlash uchun qanday hujayralar ishlatiladi?",
+   "c": "Interferon hosil qilmaydigan hujayralar",
+   "w": [
+    "Sitopatik ta'sir bermaydigan hujayralar",
+    "Virus bilan zararlangan hujayralar",
+    "Nuqsonli zarrachali hujayralar"
+   ],
+   "x": "«Interferon hissasini aniqlash uchun interferon hosil qila olmaydigan hujayralar yoki signal yo'lini bloklovchi moddalar ishlatiladi»"
+  }
+ ],
+ "008": [
+  {
+   "q": "Induksiyalangan mutatsiyalar nimadan kelib chiqadi?",
+   "c": "Kimyoviy moddalar yoki nurlanish",
+   "w": [
+    "Spontan replikatsiya xatosi",
+    "Tabiiy tanlanish bosimi",
+    "Genlar reaktivatsiyasi"
+   ],
+   "x": "«Spontan mutatsiyalar replikatsiya xatosidan, induksiyalangan mutatsiyalar esa kimyoviy moddalar yoki nurlanish ta'siridan kelib chiqadi»"
+  },
+  {
+   "q": "RNKli virus populyatsiyasini tashkil etuvchi yaqin variantlar to'plami nima deb ataladi?",
+   "c": "Kvazitur",
+   "w": [
+    "Reassortant",
+    "Psevdotip",
+    "Variant"
+   ],
+   "x": "«RNKli virus populyatsiyasi bir xil emas, balki bir-biriga yaqin variantlar to'plamidan iborat bo'lib, kvazitur deb ataladi»"
+  },
+  {
+   "q": "Koronaviruslar RNKli bo'lsa ham xatoni qisman qaysi oqsil orqali tuzatadi?",
+   "c": "Ekzonukleaza",
+   "w": [
+    "Neyraminidaza",
+    "Polimeraza",
+    "Gemagglyutinin"
+   ],
+   "x": "«Koronaviruslar esa RNKli bo'lsa ham, ekzonukleaza orqali xatoni qisman tuzatadi»"
+  },
+  {
+   "q": "Yuza oqsillaridagi nuqtali mutatsiyalarning asta-sekin to'planishi nima deb ataladi?",
+   "c": "Antigen dreyfi",
+   "w": [
+    "Reassortatsiya",
+    "Komplementatsiya",
+    "Tabiiy tanlanish"
+   ],
+   "x": "«Antigen dreyfi yuza oqsillaridagi nuqtali mutatsiyalarning asta-sekin to'planishidir»"
+  },
+  {
+   "q": "A grippi virusida mutlaqo yangi gemagglyutinin paydo bo'lishi qaysi hodisaga olib keladi?",
+   "c": "Antigen shifti",
+   "w": [
+    "Genetik tanglik",
+    "Fenotipik aralashish",
+    "Psevdotiplash"
+   ],
+   "x": "«A grippi virusida hayvon va odam shtammlari segmentlari almashib, mutlaqo yangi gemagglyutinin paydo bo'lsa, antigen shifti yuzaga keladi»"
+  },
+  {
+   "q": "RNKli viruslarda rekombinatsiya qanday sodir bo'ladi?",
+   "c": "Polimerazaning sakrashi orqali",
+   "w": [
+    "Uzilish va qayta ulanish orqali",
+    "Segmentlar almashinuvi orqali",
+    "Qobiq oqsilini almashtirish orqali"
+   ],
+   "x": "«DNKli viruslarda u uzilish va qayta ulanish orqali, RNKli viruslarda esa polimerazaning bir qolipdan boshqasiga sakrashi orqali sodir bo'ladi»"
+  },
+  {
+   "q": "Gepatit D virusi qobig'ini qaysi virusning yuza antigenidan oladi?",
+   "c": "Gepatit B virusining",
+   "w": [
+    "Gripp virusining",
+    "Koronavirusning",
+    "Retrovirusning"
+   ],
+   "x": "«Gepatit D virusi qobig'ini gepatit B virusining yuza antigenidan oladi»"
+  },
+  {
+   "q": "Fenotipik aralashgan zarracha keyingi avlodda qanday oqsillarni hosil qiladi?",
+   "c": "O'z genomiga mos oqsillarni",
+   "w": [
+    "Boshqa virus oqsillarini",
+    "Nuqsonli oqsillarni",
+    "Kompensator oqsillarni"
+   ],
+   "x": "«Fenotipik aralashgan zarracha vaqtincha boshqa hujayra doirasiga ega bo'ladi, lekin keyingi avlodda o'z genomiga mos oqsillarni hosil qiladi»"
+  },
+  {
+   "q": "Virus ko'p marta ketma-ket passaj qilinganda dastlabki xo'jayinga nisbatan nima kamayishi mumkin?",
+   "c": "Virulentlik",
+   "w": [
+    "To'qima tropizmi",
+    "Mutatsiya chastotasi",
+    "Xo'jayin doirasi"
+   ],
+   "x": "«yangi sharoitga moslashadi va dastlabki xo'jayinga nisbatan virulentligi kamayishi mumkin»"
+  },
+  {
+   "q": "Aniq o'zgarishlarni o'rganish uchun qaysi usul qo'llanadi?",
+   "c": "Teskari genetika",
+   "w": [
+    "Ketma-ket passaj",
+    "Genomik kuzatuv",
+    "Kompensator mutatsiyalar"
+   ],
+   "x": "«Aniq o'zgarishlarni o'rganish uchun teskari genetika qo'llanadi»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Kana ensefaliti virusi qanday genomga ega?",
+   "c": "Bir zanjirli musbat RNK",
+   "w": [
+    "Bir zanjirli manfiy RNK",
+    "Ikki zanjirli musbat RNK",
+    "Bir zanjirli musbat DNK"
+   ],
+   "x": "«Virus Orthoflavivirus avlodiga kiradi, diametri taxminan 50 nm, lipid qobiqli va bir zanjirli musbat RNK genomiga ega»"
+  },
+  {
+   "q": "Virus yuzasidagi qaysi oqsil hujayraga birikishda va neytrallovchi antitelolar hosil bo'lishida asosiy rol o'ynaydi?",
+   "c": "E oqsili",
+   "w": [
+    "Lipid qobiq",
+    "Qobiq oqsili",
+    "Virus RNKsi"
+   ],
+   "x": "«Yuzasidagi E oqsili hujayraga birikishda hamda neytrallovchi antitelolar hosil bo'lishida asosiy rol o'ynaydi»"
+  },
+  {
+   "q": "Kana ensefaliti virusining asosiy kenja turlari qaysilar?",
+   "c": "Yevropa, Sibir va Uzoq Sharq",
+   "w": [
+    "Yevropa, Sibir va G'arbiy Nil",
+    "Yevropa, Sharqiy va G'arbiy",
+    "Sibir, Sharqiy va Uzoq Sharq"
+   ],
+   "x": "«Asosiy uch kenja turi Yevropa, Sibir va Uzoq Sharq variantlaridir»"
+  },
+  {
+   "q": "Kana ensefaliti virusi uchun odam qanday xo'jayin hisoblanadi?",
+   "c": "Tasodifiy xo'jayin",
+   "w": [
+    "Asosiy xo'jayin",
+    "Tabiiy xo'jayin",
+    "Zararlangan xo'jayin"
+   ],
+   "x": "«Odam tasodifiy xo'jayin hisoblanadi va odatda boshqalarga yuqtirmaydi»"
+  },
+  {
+   "q": "Kana ensefalitida yashirin davr qancha davom etadi?",
+   "c": "Bir-ikki hafta",
+   "w": [
+    "Ikki-uch hafta",
+    "Ikki-uch haftadan keyin",
+    "Kasallik boshida"
+   ],
+   "x": "«Yashirin davr odatda bir-ikki hafta»"
+  },
+  {
+   "q": "Yevropa variantida kasallik qanday kechadi?",
+   "c": "Ikki to'lqinli kechish",
+   "w": [
+    "Surunkali kechish",
+    "Belgisiz kechish",
+    "Og'irroq kechish"
+   ],
+   "x": "«Yevropa variantida kasallik ko'pincha ikki to'lqinli: avval isitma, holsizlik va mushak og'rig'i, keyin qisqa tinchlanish va asab tizimi belgilari paydo bo'ladi»"
+  },
+  {
+   "q": "Kana ensefalitida serologik tashxisning asosiy usuli qaysi?",
+   "c": "Immunoferment tahlili",
+   "w": [
+    "Neytrallash reaksiyasi",
+    "Lyumbal punksiya",
+    "Magnit-rezonans tomografiya"
+   ],
+   "x": "«Asosiy usul immunoferment tahlilidir»"
+  },
+  {
+   "q": "Virus RNKsini kasallikning isitmali davrida qonda qaysi usul aniqlashi mumkin?",
+   "c": "Teskari transkripsiya polimeraza reaksiyasi",
+   "w": [
+    "Virusni neytrallash reaksiyasi",
+    "Virusni hujayra kulturasida ajratish",
+    "Orqa miya suyuqligi tekshiruvi"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi virus RNKsini kasallikning birinchi, isitmali davrida qonda aniqlashi mumkin»"
+  },
+  {
+   "q": "Kana ensefaliti davolashi asosan qanday?",
+   "c": "Qo'llab-quvvatlovchi",
+   "w": [
+    "Etiotrop davolash",
+    "Intensiv terapiya",
+    "Vaksina bilan davolash"
+   ],
+   "x": "«Kana ensefalitiga qarshi maxsus etiotrop preparat mavjud emas, davolash asosan qo'llab-quvvatlovchi»"
+  },
+  {
+   "q": "Kana ensefalitining eng samarali profilaktikasi qaysi?",
+   "c": "Inaktivatsiyalangan vaksina",
+   "w": [
+    "Yopiq kiyim",
+    "Sutni qaynatib ichish",
+    "Terini ko'zdan kechirish"
+   ],
+   "x": "«Eng samarali profilaktika inaktivatsiyalangan vaksina bilan emlashdir»"
+  },
+  {
+   "q": "Bir kana chaqishi orqali kana ensefaliti bilan birga qaysi infeksiya yuqishi mumkin?",
+   "c": "Borrelioz",
+   "w": [
+    "G'arbiy Nil isitmasi",
+    "Sariq isitma",
+    "Enterovirusli meningit"
+   ],
+   "x": "«Bir kana chaqishi orqali borrelioz bilan birga yuqish mumkin»"
+  }
+ ],
+ "010": [
+  {
+   "q": "Senger usuli qaysi moddalar yordamida DNK sintezini to'xtatadi?",
+   "c": "Dideoksinukleotidlar",
+   "w": [
+    "Flyuoressent nukleotidlar",
+    "Adapterlar va indekslar",
+    "Komplementar DNK"
+   ],
+   "x": "«Senger usuli dideoksinukleotidlar yordamida DNK sintezini tasodifiy nuqtalarda to'xtatishga asoslanadi»"
+  },
+  {
+   "q": "Senger usulida hosil bo'lgan turli uzunlikdagi bo'laklar qanday ajratiladi?",
+   "c": "Kapillyar elektroforezda",
+   "w": [
+    "Gibridizatsiya orqali boyitish",
+    "Amplikon ko'paytirish",
+    "Teskari transkripsiya"
+   ],
+   "x": "«Hosil bo'lgan turli uzunlikdagi bo'laklar kapillyar elektroforezda ajratiladi va flyuoressent belgi orqali ketma-ketlik o'qiladi»"
+  },
+  {
+   "q": "Yarimo'tkazgichli usul DNK sintezida nimani qayd etadi?",
+   "c": "Ajralgan vodorod ionlarini",
+   "w": [
+    "Flyuoressent belgini",
+    "Elektr tokining o'zgarishini",
+    "Bo'laklar uzunligini"
+   ],
+   "x": "«yarimo'tkazgichli usul esa DNK sintezida ajralgan vodorod ionlarini qayd etishga asoslanadi»"
+  },
+  {
+   "q": "Nanopora usulida molekula oqsil teshigidan o'tayotganda nima qayd etiladi?",
+   "c": "Elektr tokining o'zgarishi",
+   "w": [
+    "Ajralgan vodorod ionlari",
+    "Flyuoressent belgi",
+    "Kapillyar elektroforez natijasi"
+   ],
+   "x": "«Nanopora usulida molekula oqsil teshigidan o'tayotganda elektr tokining o'zgarishi qayd etiladi»"
+  },
+  {
+   "q": "RNKli viruslarda RNK teskari transkripsiya qilinib, qanday molekulaga aylantiriladi?",
+   "c": "Komplementar DNK",
+   "w": [
+    "Ribosoma RNKsi",
+    "Adapter ketma-ketligi",
+    "Polimeraza zanjir mahsuloti"
+   ],
+   "x": "«RNKli viruslarda RNK teskari transkripsiya qilinib, komplementar DNKga aylantiriladi»"
+  },
+  {
+   "q": "Qaysi omil namunada virus ulushini kamaytirishi mumkin?",
+   "c": "Sohib nuklein kislotalari",
+   "w": [
+    "Indekslarning aralashishi",
+    "Amplikon ko'chishi",
+    "Past sifatli qismlar"
+   ],
+   "x": "«Sohib hujayraning nuklein kislotalari virus ulushini kamaytirishi mumkin»"
+  },
+  {
+   "q": "Qaysi yondashuvda namunadagi barcha genetik material oldindan taxminsiz tahlil qilinadi?",
+   "c": "Metagenom yondashuv",
+   "w": [
+    "Maqsadli sekvenirlash",
+    "To'liq genom sekvenirlash",
+    "Sintez orqali o'qish"
+   ],
+   "x": "«Metagenom yondashuvda oldindan taxminsiz namunadagi barcha genetik material tahlil qilinadi»"
+  },
+  {
+   "q": "Ketma-ketliklar o'rtasidagi qarindoshlikni daraxt ko'rinishida qaysi tahlil tasvirlaydi?",
+   "c": "Filogenetik tahlil",
+   "w": [
+    "Konsensus ketma-ketlik",
+    "Nanopora usuli",
+    "Senger usuli"
+   ],
+   "x": "«Filogenetik tahlil ketma-ketliklar o'rtasidagi qarindoshlikni daraxt ko'rinishida tasvirlaydi»"
+  },
+  {
+   "q": "Genomda mutatsiya topilishi nimani avtomatik isbotlamaydi?",
+   "c": "Klinik ahamiyatini",
+   "w": [
+    "Virus yuklamasini",
+    "Nuklein kislota miqdorini",
+    "Sifat nazoratini"
+   ],
+   "x": "«Genomda mutatsiya topilishi uning klinik ahamiyatini avtomatik isbotlamaydi»"
+  },
+  {
+   "q": "Nima uchun qamrov yetarli bo'lmagan hududlar xulosada ochiq yoziladi?",
+   "c": "Mutatsiya yo'qligini tasdiqlab bo'lmaydi",
+   "w": [
+    "Virus yuklamasi baholanmaydi",
+    "Etalon genom o'zgaradi",
+    "Chidamlilik talqini yangilanadi"
+   ],
+   "x": "«Qamrov yetarli bo'lmagan hududlar ochiq qayd etiladi, chunki o'qilmagan joyda mutatsiya yo'qligini tasdiqlab bo'lmaydi»"
+  },
+  {
+   "q": "Poliomielit nazoratida vaksina va yovvoyi shtamm qaysi usul orqali farqlanadi?",
+   "c": "Ketma-ketlik orqali",
+   "w": [
+    "Serologik ko'rsatkichlar orqali",
+    "Virus yuklamasi orqali",
+    "Klinik ahamiyat orqali"
+   ],
+   "x": "«Poliomielit nazoratida vaksina va yovvoyi shtamm ketma-ketlik orqali farqlanadi»"
+  }
+ ]
+}

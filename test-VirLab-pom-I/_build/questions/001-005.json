@@ -1,0 +1,562 @@
+{
+ "001": [
+  {
+   "q": "Virion tarkibida oqsil necha foizni tashkil qiladi?",
+   "c": "50-90 foiz",
+   "w": [
+    "1-50 foiz",
+    "2-12 foiz",
+    "30-90 foiz"
+   ],
+   "x": "«Virion oqsil (50-90 foiz), nuklein kislota (1-50 foiz), lipid va uglevodlardan tashkil topgan.»"
+  },
+  {
+   "q": "Ikosaedral kapsid nechta uchburchak yoqdan iborat?",
+   "c": "20 ta yoqdan",
+   "w": [
+    "12 ta uchdan",
+    "30 ta qirradan",
+    "8 ta yoqdan"
+   ],
+   "x": "«Ikosaedral kapsid 20 ta uchburchak yoqdan, 12 uchdan va 30 qirradan iborat.»"
+  },
+  {
+   "q": "Reovirus genomi nechta bo'lakdan iborat?",
+   "c": "10-12 ta bo'lak",
+   "w": [
+    "8 ta bo'lak",
+    "2 ta bo'lak",
+    "6-8 ta bo'lak"
+   ],
+   "x": "«gripp virusida 8 ta, reovirusda 10-12 ta, arenavirusda 2 ta bo'lak bor.»"
+  },
+  {
+   "q": "Bo'lakli genom turli shtammlar o'rtasida qaysi jarayonga imkon beradi?",
+   "c": "qayta guruhlanishga",
+   "w": [
+    "teskari transkripsiyaga",
+    "kurtaklanishga",
+    "integratsiyaga"
+   ],
+   "x": "«Bo'lakli genom turli shtammlar o'rtasida qayta guruhlanish (reassortatsiya) imkonini beradi.»"
+  },
+  {
+   "q": "Ikosaedral kapsidda kapsomerlar yoqlarda qaysi shaklda joylashadi?",
+   "c": "geksonlar shaklida",
+   "w": [
+    "pentonlar shaklida",
+    "peplomerlar shaklida",
+    "spiral shaklida"
+   ],
+   "x": "«Kapsomerlar uchlarda pentonlar, yoqlarda geksonlar shaklida joylashadi.»"
+  },
+  {
+   "q": "Spiral kapsidning uzunligi nimaga bog'liq?",
+   "c": "genom uzunligiga",
+   "w": [
+    "virion o'lchamiga",
+    "lipid qavatiga",
+    "kapsid shakliga"
+   ],
+   "x": "«Spiral uzunligi genom uzunligiga bog'liq.»"
+  },
+  {
+   "q": "Matriks oqsili virionda qayerda joylashgan?",
+   "c": "o'ram va nukleokapsid o'rtasida",
+   "w": [
+    "kapsid va genom o'rtasida",
+    "lipid va oqsil o'rtasida",
+    "o'ram tashqarisida"
+   ],
+   "x": "«Matriks (M) oqsili o'ram bilan nukleokapsid o'rtasida joylashgan bo'lib, virionning shakllanishida, yig'ilishida va hujayradan chiqishida muhim.»"
+  },
+  {
+   "q": "Retroviruslar virioni ichida qaysi ferment bor?",
+   "c": "teskari transkriptaza",
+   "w": [
+    "neyraminidaza fermenti",
+    "RNK-polimeraza fermenti",
+    "DNK-polimeraza fermenti"
+   ],
+   "x": "«Ayrim viruslar virion ichida fermentlarni olib yuradi: retroviruslarda teskari transkriptaza, integraza va proteaza»"
+  },
+  {
+   "q": "Viroidlar nimadan iborat?",
+   "c": "faqat halqasimon RNK",
+   "w": [
+    "bo'sh kapsid",
+    "noto'g'ri buklangan oqsil",
+    "yordamchi virusga muhtoj RNK"
+   ],
+   "x": "«Viroidlar faqat halqasimon RNK dan iborat, oqsil qobiqsiz o'simlik patogenlari.»"
+  },
+  {
+   "q": "Virusga o'xshash zarrachalar (VLP) qanday tuzilishga ega?",
+   "c": "genomsiz bo'sh kapsid",
+   "w": [
+    "oqsilsiz halqasimon RNK",
+    "nuklein kislotasiz oqsil",
+    "lipid o'ramli nukleokapsid"
+   ],
+   "x": "«Virusga o'xshash zarrachalar (VLP) genomsiz bo'sh kapsid bo'lib, vaksina (papillomavirus, gepatit B) ishlab chiqarishda ishlatiladi.»"
+  },
+  {
+   "q": "Baltimor sinflari genomning qaysi xususiyatiga qarab bo'linadi?",
+   "c": "mRNK hosil qilish yo'liga",
+   "w": [
+    "genom shakliga",
+    "kapsid simmetriyasiga",
+    "o'ram mavjudligiga"
+   ],
+   "x": "«Baltimor sinflari genomning mRNK hosil qilish yo'liga qarab 7 guruhga bo'linadi.»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Riboviria sohasi qaysi viruslarni birlashtiradi?",
+   "c": "RNK viruslarini",
+   "w": [
+    "DNK viruslarini",
+    "o'simlik viruslarini",
+    "bakteriofaglarni"
+   ],
+   "x": "«Masalan Riboviria sohasi RNK viruslarini birlashtiradi.»"
+  },
+  {
+   "q": "ICTV tasnifida oiladan keyin qaysi daraja keladi?",
+   "c": "kenja oila darajasi",
+   "w": [
+    "tartib darajasi",
+    "sinf darajasi",
+    "avlod darajasi"
+   ],
+   "x": "«ICTV tasnifi darajalar tizimiga ega: soha (realm), olam, shox, sinf, tartib, oila, kenja oila, avlod va tur.»"
+  },
+  {
+   "q": "Baltimor tasnifida VII sinfga qaysi viruslar kiradi?",
+   "c": "teskari transkripsiyali DNK",
+   "w": [
+    "bir zanjirli DNK",
+    "ikki zanjirli DNK",
+    "teskari transkripsiyali RNK"
+   ],
+   "x": "«V – manfiy qutbli bir zanjirli RNK, VI – teskari transkripsiyali RNK, VII – teskari transkripsiyali DNK.»"
+  },
+  {
+   "q": "Bir zanjirli DNK viruslarining tibbiy vakillari qaysilar?",
+   "c": "parvoviruslar",
+   "w": [
+    "adenoviruslar",
+    "poksviruslar",
+    "papillomaviruslar"
+   ],
+   "x": "«Bir zanjirli DNK viruslarining tibbiy vakillari parvoviruslar (parvovirus B19, bokavirus).»"
+  },
+  {
+   "q": "Qobiqsiz viruslar uchun qaysi yuqish yo'li xos?",
+   "c": "ichak yo'li",
+   "w": [
+    "havo-tomchi yo'li",
+    "transmissiv yo'li",
+    "jinsiy yo'li"
+   ],
+   "x": "«qobiqsiz viruslar (pikorna, adeno, noro) chidamli va ichak yo'li bilan yuqadi.»"
+  },
+  {
+   "q": "Xo'jayin diapazoni nimaga bog'liq?",
+   "c": "oqsil va retseptor mosligiga",
+   "w": [
+    "genom ketma-ketligi uzunligiga",
+    "virion shakli va o'lchamiga",
+    "qobiq mavjudligiga"
+   ],
+   "x": "«Xo'jayin diapazoni virus oqsillarining hujayra retseptorlari bilan mosligiga bog'liq.»"
+  },
+  {
+   "q": "Arboviruslar qaysi xo'jayinlarda ko'payadi?",
+   "c": "umurtqali hayvon va artropodlarda",
+   "w": [
+    "o'simlik va zamburug'larda",
+    "bakteriya va protozoylarda",
+    "faqat odam hujayralarida"
+   ],
+   "x": "«Ba'zi viruslar bir necha xo'jayinda ko'payadi: arboviruslar umurtqali hayvon va artropodlarda.»"
+  },
+  {
+   "q": "Gepatit D virusi qaysi virus qobig'iga muhtoj?",
+   "c": "gepatit B virusi",
+   "w": [
+    "gepatit A virusi",
+    "gepatit C virusi",
+    "gerpes virusi"
+   ],
+   "x": "«Hepatit D virusi virusoid kabi gepatit B qobig'iga muhtoj.»"
+  },
+  {
+   "q": "Metagenomika orqali topilgan viruslar nimaga asoslanib tasniflanadi?",
+   "c": "genom asosida",
+   "w": [
+    "kasallik belgilariga",
+    "yuqish yo'liga",
+    "antigen xossalariga"
+   ],
+   "x": "«Ular faqat genom asosida tasniflanadi.»"
+  },
+  {
+   "q": "SARS-CoV-2 nimaning nomi?",
+   "c": "virusning nomi",
+   "w": [
+    "kasallikning nomi",
+    "shtammning nomi",
+    "serotipning nomi"
+   ],
+   "x": "«Virus nomi va kasallik nomi farq qiladi: SARS-CoV-2 virus, COVID-19 kasallik.»"
+  },
+  {
+   "q": "Viruslar nomida joy va shaxs nomlari ishlatilmasligidan maqsad nima?",
+   "c": "stigmani oldini olish",
+   "w": [
+    "tasnifni murakkablashtirish",
+    "xo'jayin diapazonini belgilash",
+    "tashxis strategiyasini tanlash"
+   ],
+   "x": "«Hozir joy va shaxs nomlari ishlatilmaydi, stigmani oldini olish uchun.»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Virusning hujayra yuzasiga yopishishi qaysi bosqich?",
+   "c": "adsorbsiya bosqichi",
+   "w": [
+    "penetratsiya bosqichi",
+    "yig'ilish bosqichi",
+    "chiqish bosqichi"
+   ],
+   "x": "«Adsorbsiya - virusning hujayra yuzasiga yopishishi: virus yuza oqsili (gripp - gemagglyutinin, OIV - gp120, koronavirus - spayk) hujayra retseptoriga bog'lanadi.»"
+  },
+  {
+   "q": "Koronavirus hujayraga qaysi retseptor orqali bog'lanadi?",
+   "c": "ACE2 retseptori",
+   "w": [
+    "CD155 retseptori",
+    "SLAM retseptori",
+    "CD4 retseptori"
+   ],
+   "x": "«Gripp uchun sialik kislota, OIV uchun CD4 va CCR5 (CXCR4), koronavirus uchun ACE2, poliovirus uchun CD155, qizamiq uchun SLAM.»"
+  },
+  {
+   "q": "Endosomadagi kislotali pH virus oqsiliga qanday ta'sir qiladi?",
+   "c": "konformatsiyasini o'zgartiradi",
+   "w": [
+    "nukleokapsidni parchalaydi",
+    "transkripsiyani to'xtatadi",
+    "retseptorga bog'laydi"
+   ],
+   "x": "«Endosomadagi kislotali pH virus oqsilining konformatsiyasini o'zgartirib, o'ram bilan endosoma membranasini qo'shadi (gripp).»"
+  },
+  {
+   "q": "Eklips davri necha soatgacha davom etadi?",
+   "c": "2-12 soatgacha",
+   "w": [
+    "4-6 soatgacha",
+    "24-48 soatgacha",
+    "6-8 soatgacha"
+   ],
+   "x": "«Bu davr 2-12 soatgacha davom etadi va keyin yangi virionlar paydo bo'ladi.»"
+  },
+  {
+   "q": "Poliovirusning bir ko'payish sikli qancha davom etadi?",
+   "c": "4-6 soat",
+   "w": [
+    "24-48 soat",
+    "10-12 soat",
+    "3-5 soat"
+   ],
+   "x": "«Bir ko'payish sikli virus turiga qarab 4-6 soat (poliovirus) dan 24-48 soatgacha (gerpes, sitomegalovirus) davom etadi.»"
+  },
+  {
+   "q": "Bitta hujayradan nechta virion chiqadi?",
+   "c": "100 dan 10 000 gacha",
+   "w": [
+    "10 dan 100 gacha",
+    "2 dan 12 gacha",
+    "100 dan 100 000 gacha"
+   ],
+   "x": "«Bitta hujayradan 100 dan 10 000 gacha virion chiqadi.»"
+  },
+  {
+   "q": "Quturishda hujayra ichida qaysi kiritmalar paydo bo'ladi?",
+   "c": "Negri tanachalari",
+   "w": [
+    "yadro kiritmalari",
+    "sinsitiy hosil bo'lishi",
+    "boyqush ko'zi"
+   ],
+   "x": "«Hujayra ichida virus ishlab chiqaradigan zonalarda eozinofil yoki bazofil kiritmalar paydo bo'ladi: quturishda Negri tanachalari»"
+  },
+  {
+   "q": "Oseltamivir qaysi ferment ingibitori hisoblanadi?",
+   "c": "neyraminidaza ingibitori",
+   "w": [
+    "proteaza ingibitori",
+    "polimeraza ingibitori",
+    "qo'shilish ingibitori"
+   ],
+   "x": "«polimeraza (asiklovir, remdesivir), proteaza (lopinavir), neyraminidaza (oseltamivir).»"
+  },
+  {
+   "q": "O'ramli viruslar hujayradan qaysi usulda chiqadi?",
+   "c": "kurtaklanish orqali",
+   "w": [
+    "hujayra lizisi orqali",
+    "tunnel nanotubalar orqali",
+    "endotsitoz orqali"
+   ],
+   "x": "«O'ramli viruslar kurtaklanish (budding) bilan chiqadi, hujayra o'ramni oladi va kamdan-kam o'ladi.»"
+  },
+  {
+   "q": "DNK viruslarida kech oqsillar qanday oqsillar hisoblanadi?",
+   "c": "strukturaviy oqsillar",
+   "w": [
+    "replikatsiya fermentlari",
+    "hujayra ribosomalari",
+    "DNK replikatsiyasi"
+   ],
+   "x": "«Erta oqsillar replikatsiya fermentlari, kech oqsillar strukturaviy.»"
+  },
+  {
+   "q": "Gerpes virusi genomi hujayrada qayerda yashirin saqlanadi?",
+   "c": "nerv gangliyasida",
+   "w": [
+    "jigar hujayralarida",
+    "yadro kiritmalarida",
+    "provirus holida"
+   ],
+   "x": "«Ba'zi viruslar genomi hujayrada yashirin saqlanadi (gerpes - nerv gangliyasida, OIV - provirus holida, bakteriofag - profag).»"
+  }
+ ],
+ "004": [
+  {
+   "q": "Embrion necha kunligida zararlanishga eng tayyor bo'ladi?",
+   "c": "5-12 kunligida",
+   "w": [
+    "2-4 kunligida",
+    "7-9 kunligida",
+    "15-18 kunligida"
+   ],
+   "x": "«Embrion 5-12 kunligida zararlanishga eng tayyor bo'ladi.»"
+  },
+  {
+   "q": "Tuxum inkubatorda necha foiz namlikda ushlanadi?",
+   "c": "60-70 foiz",
+   "w": [
+    "37-38 foiz",
+    "33-35 foiz",
+    "3-4 foiz"
+   ],
+   "x": "«Tuxum 37-38 °C da, 60-70 foiz namlikda inkubatorda ushlanadi va muntazam aylantiriladi.»"
+  },
+  {
+   "q": "Gripp virusi uchun eng samarali zararlash usuli qaysi?",
+   "c": "allantois bo'shlig'iga yuborish",
+   "w": [
+    "amnion bo'shlig'iga yuborish",
+    "sarig'lik xaltasiga yuborish",
+    "chorioallantois pardaga yuborish"
+   ],
+   "x": "«Virus turiga qarab embrionga to'rt xil yo'l bilan yuboriladi: allantois bo'shlig'iga (gripp), amnion bo'shlig'iga (gripp birlamchi ajratish)»"
+  },
+  {
+   "q": "Chorioallantois pardaga yuborilgan chechak virusi nima hosil qiladi?",
+   "c": "pok tugunchalari",
+   "w": [
+    "qon quyilish joylari",
+    "gemagglyutinatsiya titri",
+    "embrion o'limi"
+   ],
+   "x": "«Chechak, gerpes va vaksina virusi pardada o'ziga xos oqish (pok) tugunchalari hosil qiladi.»"
+  },
+  {
+   "q": "Sarig'lik xaltasiga necha ml material yuboriladi?",
+   "c": "0,2-0,5 ml material",
+   "w": [
+    "0,1-0,2 ml material",
+    "0,05-0,1 ml material",
+    "1-2 ml material"
+   ],
+   "x": "«Sarig'lik xaltasiga 5-7 kunlik embrionda ignani uzun, havo kamerasi orqali kiritib, 0,2-0,5 ml material yuboriladi.»"
+  },
+  {
+   "q": "Gripp virusi qaysi haroratda yaxshiroq o'sadi?",
+   "c": "33-35 °C haroratda",
+   "w": [
+    "37-38 °C haroratda",
+    "4 °C haroratda",
+    "60-70 °C haroratda"
+   ],
+   "x": "«Gripp virusi 33-35 °C da (nafas yo'lidagi harorat) yaxshiroq o'sadi.»"
+  },
+  {
+   "q": "Amnion bo'shlig'iga yuborish qaysi maqsadda ishlatiladi?",
+   "c": "gripp virusini birlamchi ajratish",
+   "w": [
+    "chechak virusi tugunchalarini sanash",
+    "vaksina virusini inaktivlash",
+    "ensefalit viruslarini ko'paytirish"
+   ],
+   "x": "«Gripp virusini birlamchi ajratishda ishlatiladi, chunki virus amnionda yaxshi o'sadi.»"
+  },
+  {
+   "q": "Virusni yig'ishdan oldin embrion necha soat sovitiladi?",
+   "c": "2-4 soat",
+   "w": [
+    "24 soat",
+    "48-72 soat",
+    "6-8 soat"
+   ],
+   "x": "«Embrion sovitilib (4 °C 2-4 soat), steril sharoitda qobiq ochiladi, allantois yoki amnion suyuqligi shpritsda yig'iladi, CAM kesib olinadi.»"
+  },
+  {
+   "q": "Gripp virusi uchun asosiy ko'rsatkich qaysi?",
+   "c": "gemagglyutinatsiya titri",
+   "w": [
+    "pok hosil qiluvchi birlik",
+    "embrion o'limi",
+    "ovalbumin miqdori"
+   ],
+   "x": "«Gripp virusi uchun gemagglyutinatsiya titri asosiy ko'rsatkich.»"
+  },
+  {
+   "q": "Yuqori patogen parranda grippi bilan ishlashda qaysi BSL darajasi kerak?",
+   "c": "BSL-3",
+   "w": [
+    "BSL-2",
+    "BSL-1",
+    "BSL-4"
+   ],
+   "x": "«Virus bilan ishlashda BSL darajasi virus xavfiga mos (gripp - BSL-2, yuqori patogen parranda grippi - BSL-3).»"
+  },
+  {
+   "q": "Vaksina virusini inaktivlash uchun qaysi moddalar ishlatiladi?",
+   "c": "formalin va beta-propiolakton",
+   "w": [
+    "70 foizli spirt va yod",
+    "parafin va yelim",
+    "antibiotik va ovalbumin"
+   ],
+   "x": "«Katta miqdordagi virus allantois suyuqligidan olinib, tozalanadi, inaktivlanadi (formalin, beta-propiolakton) va nazorat qilinadi.»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Gemagglyutininning nechta subtipi ma'lum?",
+   "c": "18 ta subtip",
+   "w": [
+    "11 ta subtip",
+    "8 ta subtip",
+    "4 ta subtip"
+   ],
+   "x": "«U sialik kislotaga bog'lanadi. HA ning 18 ta subtipi ma'lum (H1-H18).»"
+  },
+  {
+   "q": "Neyraminidaza qanday vazifani bajaradi?",
+   "c": "yangi virionlarni ajratadi",
+   "w": [
+    "virusni retseptorga bog'laydi",
+    "qobiq bilan membranani qo'shadi",
+    "interferon javobini susaytiradi"
+   ],
+   "x": "«NA yangi virionlarni hujayra yuzasidan ajratadi, ya'ni sialik kislotani parchalaydi.»"
+  },
+  {
+   "q": "A va B tur gripp virusi genomi nechta bo'lakdan iborat?",
+   "c": "8 ta bo'lak",
+   "w": [
+    "7 ta bo'lak",
+    "4 ta bo'lak",
+    "11 ta bo'lak"
+   ],
+   "x": "«Genom 8 ta manfiy zanjirli bir ipli RNK bo'lagidan iborat (A va B turlarda).»"
+  },
+  {
+   "q": "Antigen drift qanday oqibatga olib keladi?",
+   "c": "mavsumiy epidemiyalarga",
+   "w": [
+    "yangi pandemiyalarga",
+    "antigen shiftga",
+    "qush gripp tarqalishiga"
+   ],
+   "x": "«HA va NA genlarida mutatsiyalar asta-sekin to'planadi va antigenlik biroz o'zgaradi. Bu mavsumiy epidemiyalarga sabab.»"
+  },
+  {
+   "q": "Butunlay yangi HA yoki NA qachon paydo bo'ladi?",
+   "c": "genom bo'laklari almashinganda",
+   "w": [
+    "mutatsiyalar asta-sekin to'planganda",
+    "virus ko'payganda",
+    "antitelolar hosil bo'lganda"
+   ],
+   "x": "«Ikki gripp virusi bir hujayrani zararlaganda genom bo'laklari almashinadi va butunlay yangi HA yoki NA paydo bo'ladi.»"
+  },
+  {
+   "q": "Qush gripp viruslari qaysi retseptorga bog'lanadi?",
+   "c": "alfa-2,3-sialik kislota",
+   "w": [
+    "alfa-2,6-sialik kislota",
+    "neyraminidaza retseptori",
+    "M2 ion kanali"
+   ],
+   "x": "«Odam gripp viruslari yuqori nafas yo'llaridagi alfa-2,6-sialik kislotaga, qush viruslari esa alfa-2,3-sialik kislotaga bog'lanadi.»"
+  },
+  {
+   "q": "Gripp virusi qaysi ta'sirlarga sezgir?",
+   "c": "efir va quritish",
+   "w": [
+    "sovuq va nam muhit",
+    "muzlatilgan holat",
+    "shilimshiq muhit"
+   ],
+   "x": "«efir, spirt, detergent, quritish va issiqlikka sezgir.»"
+  },
+  {
+   "q": "Gripp virusini aniqlashda qaysi usul eng sezgir?",
+   "c": "RT-PZR usuli",
+   "w": [
+    "kultura usuli",
+    "immunofluoressensiya usuli",
+    "gemadsorbsiya usuli"
+   ],
+   "x": "«RT-PZR eng sezgir va subtipni aniqlaydi. Namuna burun-halqum surtmasi, simptomlar boshlanishidan 3-5 kun ichida olinadi.»"
+  },
+  {
+   "q": "Antiviral dorilar kasallik boshlanishidan necha soat ichida eng samarali?",
+   "c": "48 soat ichida",
+   "w": [
+    "24 soat ichida",
+    "72 soat ichida",
+    "3-5 kun ichida"
+   ],
+   "x": "«baloksavir (endonukleaza ingibitori) kasallik boshlanishidan 48 soat ichida eng samarali.»"
+  },
+  {
+   "q": "Gripp virusi RNK-polimerazasi hujayraning qayerida ishlaydi?",
+   "c": "hujayra yadrosida",
+   "w": [
+    "hujayra yuzasida",
+    "nafas yo'li epiteliysida",
+    "qobiq ichida"
+   ],
+   "x": "«Gripp virusi RNK-polimerazasi yadroda ishlaydi va hujayra mRNK ning 5' qismini»"
+  },
+  {
+   "q": "2009 yildagi H1N1 pandemiyasi qaysi viruslar aralashuvidan kelib chiqqan?",
+   "c": "cho'chqa viruslari",
+   "w": [
+    "faqat qush viruslari",
+    "dengiz sutemizuvchilari viruslari",
+    "ot viruslari"
+   ],
+   "x": "«2009 yildagi H1N1 pandemiyasi cho'chqa kelib chiqishidagi viruslarning aralashuvidan bo'lgan.»"
+  }
+ ]
+}

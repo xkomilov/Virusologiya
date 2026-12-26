@@ -1,0 +1,126 @@
+{
+ "number": 146,
+ "title": "146. II-patogenlik guruhi xavfli yoki potensial xavfli patogen materiallarini saqlashning ichki nazorat qilish tizimi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Ikkinchi patogenlik guruhidagi xavfli yoki potensial xavfli patogen materiallari (viruslar, kulturalar, namunalar, nuklein kislotalar) saqlash joyidan ruxsatsiz olib ketilishi, yo'qolishi, shikastlanishi yoki noto'g'ri ishlatilishi xavfli. Saqlashning ichki nazorat tizimi bu xavflarni oldini oladi, biologik xavfsizlik va biologik himoya (biosecurity) ni ta'minlaydi. [1, 2]",
+    "Ushbu mavzuda biologik xavfsizlik va himoya tushunchalari, xavfni baholash, javobgarlik, saqlash joylari, kirish nazorati, ro'yxat va inventarizatsiya, ishlatish, ko'chirish, saqlash sharoitlari, yo'qotish va avariya, hujjatlar, xodimlar, audit va yo'q qilish ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik va himoya",
+   "content": [
+    "Biologik xavfsizlik xodimlar va atrof-muhitni patogenlardan himoya qiladi. Biologik himoya patogen materialni o'g'irlash, suiiste'mol qilish yoki ruxsatsiz ishlatishdan saqlaydi. Ikkalasi bir-birini to'ldiradi: nazorat tizimi har ikkisini qamrab oladi. [1, 2]",
+    "Ikkinchi guruh patogenlari odamlarda kasallik chaqiradi, lekin keng tarqalish xavfi cheklangan va davolash mumkin. Ammo noto'g'ri ishlatilganda xavf bor, shu sababli saqlash nazorati ahamiyatli. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xavfni baholash",
+   "content": [
+    "Laboratoriya saqlanayotgan har bir material uchun xavfni baholaydi: patogen turi, miqdori, shakli (kultura, zardob, nuklein kislota), yuqumliligi, davolash va profilaktika imkoniyati, yo'qolish oqibati. Baholash saqlash darajasi va nazorat choralarini belgilaydi. [1, 2]",
+    "Baholash muntazam (yiliga bir marta) va o'zgarishlarda (yangi material, yangi xodim) yangilanadi. Natijalar hujjatlashtiriladi va rahbariyat tomonidan tasdiqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Javobgar shaxslar",
+   "content": [
+    "Saqlash tizimiga rahbariyat tomonidan buyruq bilan tayinlangan mas'ul shaxs (saqlovchi) javobgar, ikkinchi o'rinbosar bilan. Biologik xavfsizlik mas'uli va laboratoriya rahbari nazorat qiladi. Mas'uliyat lavozim yo'riqnomasida yozib qo'yiladi. [1, 4]",
+    "Mas'ul shaxs ro'yxatni yuritadi, kirishni boshqaradi, ishlatishni nazorat qiladi. Xodimlar ishonchli, malakali va o'qitilgan bo'lishi kerak. Ishga qabul qilishda ishonchlilik tekshiriladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Saqlash joylari",
+   "content": [
+    "Materiallar maxsus belgilangan, qulflanadigan muzlatgich, sovutgich, saqlash xonasi yoki seyfda saqlanadi. Joy biologik xavf belgisi bilan belgilanadi, ruxsat etilgan shaxslargina kiradi. Muzlatgichlar qulf yoki kirish tizimi bilan. Boshqa materiallar bilan aralashtirilmaydi. [1, 3]",
+    "Saqlash joyi yong'in, suv, elektr uzilishi, harorat buzilishidan himoyalangan, zaxira quvvat va harorat signalizatsiyasi. Joylashuv ruxsatsiz kirishdan himoyalangan binoda. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Kirishni nazorat qilish",
+   "content": [
+    "Saqlash joyiga kirish faqat ruxsat etilgan xodimlarga, shaxsiy kalit, karta, kod yoki biometrik tizim orqali. Kirish va chiqish jurnali yuritiladi yoki elektron tizimda qayd qilinadi. Begonalar kuzatuvchi bilan kiradi va yozib boriladi. [1, 4]",
+    "Kalit va kodlar nazorat qilinadi, xodim ishdan ketganda yoki lavozimi o'zgarganda ruxsat bekor qilinadi. Video kuzatuv qo'shimcha nazorat vositasi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Ro'yxat va inventarizatsiya",
+   "content": [
+    "Har bir material ro'yxatga olinadi: noyob raqam, nomi, patogen, turi, miqdori, manba, olingan sana, saqlash joyi, mas'ul shaxs, holati. Ro'yxat hozirgi holatni aks ettirishi uchun yangilanadi. Material harakati (ishlatish, ko'chirish) yoziladi. [4, 5]",
+    "Muntazam inventarizatsiya (odatda yiliga bir marta yoki kerak bo'lganda) amaldagi miqdorni ro'yxat bilan solishtiradi. Farq aniqlansa, tekshiriladi va tegishli xabar beriladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Ishlatish va berish tartibi",
+   "content": [
+    "Materialni saqlashdan olish yozma so'rov va tasdiqlash asosida bo'ladi: kim, nima, qancha, maqsad, qaytarish muddati. Olingan miqdor jurnalda qayd etiladi. Material ruxsatli xodim tomonidan, himoyalangan idishda olinadi. [1, 5]",
+    "Qaytarilgan yoki ishlatilmagan qism yana qayd etiladi. Ishlatilgan material tegishli inaktivlash va chiqindi yo'li bilan. Har bir harakat ikki shaxs (saqlovchi va ishlatuvchi) tomonidan tasdiqlanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Ko'chirish va jo'natish",
+   "content": [
+    "Materialni boshqa laboratoriyaga yoki tashqariga yuborish rahbariyat ruxsati, qabul qiluvchining tayyorligi va tashish qoidalariga (uch qatlamli qadoq, hujjatlar) muvofiq. Jo'natish va qabul qilish tasdiqlanadi. Yo'qolgan jo'natma darhol qidiriladi. [1, 2]",
+    "Eksport-import va xalqaro tashish huquqiy ruxsatlar bilan. Material harakati to'liq hujjatlashtiriladi, izlanuvchanlik saqlanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Saqlash sharoitlari",
+   "content": [
+    "Materiallar tegishli haroratda saqlanadi (2–8 °C, minus 20, minus 70 yoki suyuq azot). Harorat kunlik nazorat qilinadi, datchik va signal tizimi bilan. Qayta muzlatishdan saqlanadi. Idishlar germetik, mustahkam, aniq etiketlangan. [5, 7]",
+    "Zaxira muzlatgich va quvvat manbai bo'lishi kerak. Saqlash muddati va yaroqlilik nazorat qilinadi. Saqlash sharoitining buzilishi yozib boriladi va tahlil qilinadi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Yo'qotish yoki ruxsatsiz holatlar",
+   "content": [
+    "Material yo'qolishi, o'g'irlanishi, ruxsatsiz olinishi yoki shikastlanishi shubhasi paydo bo'lsa, darhol rahbariyatga va tegishli organlarga xabar beriladi, tekshiruv o'tkaziladi, sabab aniqlanadi. Tegishli choralar ko'riladi, kirish vaqtincha cheklanadi. [1, 2]",
+    "Tashqi sizish bo'lsa, epidemik xavf baholanadi. Hodisa bayonnoma bilan hujjatlashtiriladi. Tizim kamchiliklari tuzatiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Avariya holatlari",
+   "content": [
+    "Saqlash joyida idish sinishi, to'kilish, muzlatgich buzilishi, yong'in yoki elektr uzilishi bo'lsa, avariya algoritmi qo'llanadi: xodimlarni himoyalash, to'kilgan materialni dezinfeksiya qilish, xabar berish, materialni ko'chirish. Avariya to'plami mavjud. [1, 3]",
+    "Muzlatgich buzilsa, materiallar zaxira muzlatgichga o'tkaziladi. Hodisadan keyin material holati tekshiriladi, ro'yxat yangilanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Xodimlar tayyorgarligi",
+   "content": [
+    "Saqlash bilan ishlovchi xodimlar biologik xavfsizlik, biologik himoya va tartiblarga o'qitiladi, malakasi baholanadi, imzo bilan tanishadi. Ishlash huquqi tibbiy ko'rik va emlashdan keyin beriladi. O'qitish takrorlanadi. [1, 4]",
+    "Ishonchlilik tekshiruvi, maxfiylik majburiyati va mas'uliyat haqida ogohlantirish. Xodimlar shubhali holatlarni xabar qilishga rag'batlantiriladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Audit va nazorat",
+   "content": [
+    "Ichki audit saqlash tizimi, ro'yxat, kirish jurnali, harorat yozuvlari va hujjatlarni muntazam tekshiradi. Kamchiliklar uchun tuzatuvchi harakatlar belgilanadi. Tashqi nazorat (davlat organlari) ham o'tkaziladi. [4, 5]",
+    "Natijalar rahbariyatga taqdim etiladi. Tizim doimiy takomillashtiriladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Yo'q qilish",
+   "content": [
+    "Keraksiz material tasdiqlangan inaktivlash usullari (avtoklavlash, kimyoviy, yoqish) bilan komissiya ishtirokida yo'q qilinadi. Yo'q qilish dalolatnoma bilan hujjatlashtiriladi, ro'yxatdan chiqariladi. Inaktivlash samaradorligi tasdiqlanadi. [1, 3]",
+    "Material tashqariga chiqarilishi faqat inaktivlashdan keyin. Yo'q qilish jarayoni ham ikki xodim nazoratida. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Ikkinchi patogenlik guruhidagi materiallarni saqlashning ichki nazorat tizimi xavfni baholash, mas'ul shaxs, qulflanadigan saqlash joylari, kirish nazorati, ro'yxat va inventarizatsiya, berish tartibi, saqlash sharoitlari, yo'qotishga javob, o'qitish, audit va dalolatnomali yo'q qilishni o'z ichiga oladi. U biologik xavfsizlik va himoyani birgalikda ta'minlaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "number": 37,
+ "title": "37. OIV kasalligida infeksiya manbai, tarqalish yo'llari, patogenezi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "OIV (odamning immun tanqisligi virusi, HIV) - Retroviridae oilasining Lentivirus avlodiga mansub, CD4 hujayralarni zararlab, immunitetni asta-sekin yo'q qiladigan va davolanmasa OITS ga olib keladigan virus. Dunyoda 39 million atrofida odam OIV bilan yashaydi. Zamonaviy antiretrovirus davo bemorning umrini normaga yaqinlashtirgan. [1, 2]",
+    "Ushbu mavzuda OIV infeksiyasida infeksiya manbai, tarqalish yo'llari, patogenezi, klinik bosqichlari, epidemiologiyasi va nazorat choralari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qo'zg'atuvchi",
+   "content": [
+    "OIV-1 (dunyoda asosiy, M, N, O, P guruhlari) va OIV-2 (G'arbiy Afrikada, yengilroq kechadi). Virion sharsimon, diametri 100-120 nm, lipid o'ram (gp120, gp41), ichida konussimon kapsid, 2 nusxa musbat bir zanjirli RNK, teskari transkriptaza, integraza, proteaza. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Chidamlilik",
+   "content": [
+    "OIV tashqi muhitda beqaror: quritilganda tez inaktivatsiya bo'ladi, 56 °C da 30 daqiqada, efir, 70 foizli spirt, xlorli dezinfektant (0,1 foiz), vodorod peroksid, formalin ta'sirida inaktivatsiya bo'ladi. Qon va tana suyuqliklarida qisqa muddat yuqumli. Shu sababli kundalik kontakt xavfsiz. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Infeksiya manbai",
+   "content": [
+    "Manba - OIV bilan yashovchi odam (infeksiyaning barcha bosqichlarida, ayniqsa o'tkir bosqich va davolanmagan viremiya). Virus qon, sperma, qin ajralmasi, ona suti, to'g'ri ichak suyuqligida. So'lak, siydik, ter, ko'z yoshi orqali yuqmaydi. Davo bilan viremiya bostirilsa, yuqish xavfi yo'q (U=U). [2, 5]"
+   ]
+  },
+  {
+   "heading": "Tarqalish yo'llari",
+   "content": [
+    "Yo'llar: jinsiy (himoyasiz, asosiy yo'l), parenteral (in'ektsion giyohvandlar, qon va uning mahsulotlari, noteril asboblar, tatuirovka), perinatal (homiladorlikda, tug'ruqda, emizishda; davosiz 15-45 foiz). Yuqmaydi: qo'l siqish, ovqat, havo, chivin, umumiy buyum, hojatxona. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Jinsiy yo'l",
+   "content": [
+    "Himoyasiz jinsiy aloqada yuqish xavfi yo'l turiga bog'liq: anal (eng yuqori), vaginal, og'iz orqali (kam). Xavfni oshiradi: jinsiy yo'l bilan yuqadigan infeksiyalar, yaralar, ko'p sheriklar, yuqori viremiya. Prezervativ xavfni keskin kamaytiradi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Parenteral yo'l",
+   "content": [
+    "Parenteral yuqish in'ektsion giyohvandlarda (umumiy igna), tibbiy muolajalarda (noteril asbob, nazoratsiz qon quyish), tatuirovka va pirsingda sodir bo'ladi. Qon quyishdan yuqish xavfi donor skrining bilan juda kam. Bir martalik asboblar xavfni yo'qotadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Perinatal yo'l",
+   "content": [
+    "Onadan bolaga yuqish homiladorlikda (transplatsentar), tug'ruqda va emizishda. Antiretrovirus davo (ona viremiya bostirilgan), kesar kesish (zarur bo'lsa), chaqaloqqa profilaktika va emizishni almashtirish yuqish xavfini 1-2 foizdan pastga tushiradi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik xususiyatlar",
+   "content": [
+    "OIV dunyoda tarqalgan, eng ko'p Saharadan janubdagi Afrikada. Sharqiy Yevropa va Markaziy Osiyoda in'ektsion giyohvandlik va jinsiy yo'l bilan o'sib bormoqda. O'zbekistonda OIV tarqalishi past-o'rta, kasallik ko'pincha jinsiy yo'l bilan, kamayib bormoqda. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Xavf guruhlari",
+   "content": [
+    "Xavf guruhlari: in'ektsion giyohvandlar, erkaklar bilan jinsiy aloqa qiluvchi erkaklar, jinsiy xizmat ko'rsatuvchilar, mahbuslar, migrantlar, OIV musbat shaxsning sheriklari, tibbiyot xodimlari (kasbiy ekspozitsiya). Ular uchun skrining, profilaktika (PrEP) va maslahat ustuvor. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Patogenez: kirish",
+   "content": [
+    "OIV gp120 oqsili bilan CD4 retseptori va koretseptorlar (CCR5, CXCR4) ga bog'lanadi, gp41 yordamida hujayra membranasi bilan qo'shiladi. Nishon hujayralar: CD4 T-limfotsitlar, makrofag, dendritik hujayralar. Shilliq qavatdan kirgach, limfa tugunlarida ko'payadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Patogenez: replikatsiya",
+   "content": [
+    "Teskari transkriptaza RNK dan DNK hosil qiladi, integraza uni hujayra genomiga kiritadi (provirus). Provirus yashirin saqlanishi (latent rezervuar) davolashni to'liq tuzalishga imkon bermaydi. Faol hujayrada yangi virionlar hosil bo'ladi. Teskari transkriptaza xatoga moyil, mutatsiyalar tez. [2, 7]"
+   ]
+  },
+  {
+   "heading": "CD4 hujayralar kamayishi",
+   "content": [
+    "CD4 T-hujayralar kamayishi: virusning sitopatik ta'siri, immun faollashuvi, apoptoz va immun javob bilan o'ldirilishi sabablari. CD4 soni <200 hujayra/mkl OITS ga o'tishni ko'rsatadi. Nazoratsiz yallig'lanish ichak shilliq qavatini ham zararlaydi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Inkubatsiya va o'tkir bosqich",
+   "content": [
+    "Yuqtirgandan 2-4 haftada o'tkir OIV sindromi (gripp o'xshash): isitma, bo'g'im og'rig'i, toshma, limfa tugunlari kattalashishi, halqum og'rig'i. Viremiya yuqori, bemor eng yuqumli. Antitelolar 3-12 haftada paydo bo'ladi (serokonversiya). [2, 8]"
+   ]
+  },
+  {
+   "heading": "Klinik bosqichlar",
+   "content": [
+    "Bosqichlar (JSST): 1 - belgisiz yoki doimiy limfadenopatiya; 2 - yengil belgilar (yengil vazn yo'qotish, qayta tez-tez yuqori nafas infeksiyalari, zamburug' toshmalar); 3 - o'rta og'ir (surunkali diareya, o'pka sili, og'iz kandidozi); 4 - OITS (indikator kasalliklar). [2, 8]"
+   ]
+  },
+  {
+   "heading": "Klinik latent davr",
+   "content": [
+    "Belgisiz (latent) davr davolanmaganda 8-10 yil, virus faol ko'payadi, CD4 asta-sekin kamayadi. Davolanmagan bemor bu davrda yuqumli. Davo bilan bu davr cheksiz davom etishi mumkin. Shuning uchun erta tashxis hal qiluvchi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "OITS bosqichi",
+   "content": [
+    "OITS - CD4 <200 yoki indikator kasalliklar: pnevmotsistli pnevmoniya, toksoplazmoz, sil, kriptokokk meningiti, sitomegalovirus, kandidoz (qizilo'ngach), Kaposi sarkomasi, limfoma, kaxeksiya. Davolanmagan bemor 1-3 yil ichida o'ladi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Koinfeksiyalar",
+   "content": [
+    "OIV bilan sil (asosiy o'lim sababi), gepatit B va C, jinsiy yo'l bilan yuqadigan infeksiyalar koinfeksiya hosil qiladi. Sil skrining va profilaktika (izoniazid), emlash kerak. Koinfeksiyalar davo va kechishni murakkablashtiradi. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Davo",
+   "content": [
+    "Antiretrovirus davo (ART) - uch dori kombinatsiyasi (integraza ingibitori dolutegravir + 2 NRTI, masalan tenofovir/lamivudin). Virus yukini bostiradi, CD4 tiklaydi, yuqish xavfini yo'qotadi. Davo umrbod, barcha bemorlarga tashxis qo'yilgan zahoti boshlanadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Davoga rioya",
+   "content": [
+    "ART samarasi doimiy qabul qilishga bog'liq (qoldirilganda virus qarshiligi). Bemorga maslahat, nojo'ya ta'sirni kuzatish, virus yukini (har 6-12 oy) o'lchash lozim. Davoga chidamlilik testi kerak bo'lsa o'tkaziladi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Profilaktika: himoyalangan jinsiy aloqa, bir martalik asboblar, zararni kamaytirish, donor skrining, homilador ayollarga ART, kontaktdan oldingi (PrEP) va keyingi (PEP) profilaktika, erkaklar sunnati, davo orqali profilaktika (U=U). OIV ga qarshi vaksina yo'q. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Ekspozitsiyadan keyingi profilaktika",
+   "content": [
+    "Ekspozitsiya (igna jarohati, himoyasiz aloqa) dan keyin 72 soat ichida (eng yaxshi 2 soatda) 28 kunlik ART (dolutegravir + tenofovir/emtritsitabin) boshlanadi. Jarohat yuviladi, tekshiruv qayta o'tkaziladi (6 va 12 haftada va 6 oyda). [2, 6]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "OIV majburiy ro'yxatga olinadi, skrining xavf guruhlarida, homilador, donorlarda, sil bemorlarida. Maxfiylik va kamsitmaslik tamoyili saqlanadi. Hamkorlarga xabar berish ixtiyoriy. 95-95-95 maqsadi (tashxis, davo, virus yuki bostirilishi). [2, 5]"
+   ]
+  },
+  {
+   "heading": "Tibbiyot xodimlari xavfsizligi",
+   "content": [
+    "Xodimlar umumiy ehtiyot choralariga amal qiladi (qon va ajralmani yuqumli deb qaraydi): qo'lqop, ko'zoynak, xalat, o'tkir buyum idishlari, igna qalpoqchasini qaytarib yopmaslik. Jarohatdan keyin darhol PEP, hisobot, kuzatuv. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "OIV bilan BSL-2 (klinik namuna) yoki BSL-3 (virus ko'paytirish) sharoitida ishlanadi. Himoya vositalari, shkaf, o'tkir buyum idishlari, chiqindi avtoklavlanadi. Virus ko'p dezinfektantga sezgir, tasodifiy ekspozitsiyada PEP. [4, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "OIV - Lentivirus avlodiga mansub, CD4 hujayralarni zararlaydigan retrovirus. Manba - OIV bilan yashovchi odam, yuqish jinsiy, parenteral va perinatal. Patogenez CD4 kamayishi va immun tanqisligi bilan bog'liq, davolanmasa OITS rivojlanadi. Antiretrovirus davo hayotni saqlaydi va yuqishni to'xtatadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

@@ -1,0 +1,512 @@
+{
+  "131": [
+    {
+      "q": "PZR da cho'zilish bosqichida qaysi ferment ishlaydi?",
+      "c": "termostabil DNK polimeraza",
+      "w": [
+        "start polimeraza",
+        "RNK avval teskari transkriptaza",
+        "strand siljituvchi polimeraza"
+      ],
+      "x": "«denaturatsiya (94–95 °C, ikki zanjirning ajralishi), primerlarning birikishi (50–65 °C) va cho'zilish (72 °C, termostabil DNK polimeraza bilan)»"
+    },
+    {
+      "q": "RT-PZR da RNK avval nimaga aylantiriladi?",
+      "c": "komplementar DNK (cDNK)",
+      "w": [
+        "ikki zanjirli RNK",
+        "teskari transkriptaza",
+        "bir zanjirli DNK"
+      ],
+      "x": "«RT-PZR da RNK avval teskari transkriptaza bilan komplementar DNK (cDNK) ga aylantiriladi, so'ng PZR bilan kuchaytiriladi»"
+    },
+    {
+      "q": "Real vaqtli PZR da kuchaytirish jarayoni qanday kuzatiladi?",
+      "c": "floresensiya orqali",
+      "w": [
+        "agaroza gel elektroforezi",
+        "erish egri chizig'i orqali",
+        "sekvenslash orqali"
+      ],
+      "x": "«kuchaytirish jarayonini har sikl oxirida floresensiya orqali kuzatadi»"
+    },
+    {
+      "q": "Miqdoriy PZR natijasi qaysi birliklarda beriladi?",
+      "c": "xalqaro birliklarda (IU/ml)",
+      "w": [
+        "nusxalari sonini",
+        "Ct qiymatida",
+        "standart egri chiziqda"
+      ],
+      "x": "«Natija xalqaro birliklarda (IU/ml) beriladi, standartlar (JSST) bilan kalibrovka qilinadi»"
+    },
+    {
+      "q": "Multipleks PZR da sezgirlikni kamaytirishi mumkin bo'lgan omil nima?",
+      "c": "primerlar raqobati",
+      "w": [
+        "ochiq probirka bilan ishlash",
+        "ingibitorlar mavjudligi",
+        "qimmat uskunalar"
+      ],
+      "x": "«Primerlar raqobati sezgirlikni kamaytirishi mumkin»"
+    },
+    {
+      "q": "Ichma-ich (nested) PZR ning asosiy kamchiligi nima?",
+      "c": "kontaminatsiyaga katta xavf",
+      "w": [
+        "primerlar raqobati",
+        "standart egri chiziq kerak",
+        "ish unumdorligi pastroq"
+      ],
+      "x": "«Asosiy kamchilik: ochiq probirka bilan o'tkazish kontaminatsiyaga katta xavf tug'diradi»"
+    },
+    {
+      "q": "Digital PZR da mutlaq miqdor qanday aniqlanadi?",
+      "c": "musbat bo'limlarni sanash orqali",
+      "w": [
+        "standart egri chiziq yordamida",
+        "erish egri chizig'i orqali",
+        "Ct qiymatini o'lchash orqali"
+      ],
+      "x": "«musbat bo'limlarni sanash orqali mutlaq miqdor aniqlanadi, standart egri chiziq kerak emas»"
+    },
+    {
+      "q": "LAMP usuli qanday haroratda ishlaydi?",
+      "c": "60–65 °C doimiy haroratda",
+      "w": [
+        "94–95 °C doimiy haroratda",
+        "72 °C doimiy haroratda",
+        "50 °C doimiy haroratda"
+      ],
+      "x": "«LAMP (loop-mediated isothermal amplification) 60–65 °C doimiy haroratda ishlaydi, termosikler kerak emas»"
+    },
+    {
+      "q": "PZR primerlarining uzunligi qancha nukleotid bo'ladi?",
+      "c": "18–25 nukleotid",
+      "w": [
+        "40–60 nukleotid",
+        "25–40 nukleotid",
+        "50–65 nukleotid"
+      ],
+      "x": "«Primerlar nishonga o'ziga xos (18–25 nukleotid), erish harorati yaqin (±2 °C)»"
+    },
+    {
+      "q": "Amplikon kontaminatsiyasiga qarshi qaysi ferment ishlatiladi?",
+      "c": "uratsil-N-glikozilaza",
+      "w": [
+        "strand siljituvchi polimeraza",
+        "termostabil DNK polimeraza",
+        "teskari transkriptaza"
+      ],
+      "x": "«Kontaminatsiya amplikonlar bilan eng katta xavf: ish zonalari ajratiladi, uratsil-N-glikozilaza ishlatiladi»"
+    }
+  ],
+  "132": [
+    {
+      "q": "Qizamiq uchun jamoaviy immunitet chegarasi taxminan qancha?",
+      "c": "95 foizga yaqin",
+      "w": [
+        "40–60 foiz",
+        "65 foizga yaqin",
+        "50 foizga yaqin"
+      ],
+      "x": "«Chegara kasallik yuqumlilik darajasiga (R0) bog'liq, masalan, qizamiq uchun 95 foizga yaqin»"
+    },
+    {
+      "q": "Homiladorlikda qizilcha qanday asoratga sabab bo'ladi?",
+      "c": "tug'ma qizilcha sindromiga",
+      "w": [
+        "meningit va orxitga",
+        "karlik va ensefalitga",
+        "o'tkir falajga"
+      ],
+      "x": "«Qizilcha homiladorlikda tug'ma qizilcha sindromiga sabab bo'ladi»"
+    },
+    {
+      "q": "Poliomielit qanday asoratni chaqiradi?",
+      "c": "o'tkir falaj",
+      "w": [
+        "karlik",
+        "ensefalit",
+        "jigar saratoni"
+      ],
+      "x": "«Poliomielit poliovirus (enterovirus) qo'zg'atadi, o'tkir falaj chaqiradi»"
+    },
+    {
+      "q": "Gepatit B ga qarshi rekombinant vaksina necha doza beriladi?",
+      "c": "3 doza",
+      "w": [
+        "2 doza",
+        "1 doza",
+        "4 doza"
+      ],
+      "x": "«gepatit B rekombinant HBsAg vaksina bilan (3 doza, yangi tug'ilganlardan boshlanadi) oldi olinadi»"
+    },
+    {
+      "q": "Gripp emlashida qaysi yoshdan katta odamlar xavf guruhiga kiradi?",
+      "c": "65 yoshdan katta",
+      "w": [
+        "50 yoshdan katta",
+        "9–14 yosh",
+        "18 yoshdan katta"
+      ],
+      "x": "«Xavf guruhlari (65 yoshdan katta, homilador, bolalar, surunkali kasalliklar, tibbiyot xodimlari) ustuvor»"
+    },
+    {
+      "q": "Belbog'li temiratki vaksinasi qaysi turga kiradi?",
+      "c": "rekombinant subbirlik",
+      "w": [
+        "tirik susaytirilgan",
+        "inaktivlangan",
+        "vektorli"
+      ],
+      "x": "«Belbog'li temiratki uchun alohida vaksina (rekombinant subbirlik) 50 yoshdan katta odamlarga beriladi»"
+    },
+    {
+      "q": "Rotavirus vaksinasining birinchi dozasi qachongacha beriladi?",
+      "c": "15 haftagacha",
+      "w": [
+        "9 haftagacha",
+        "50 haftagacha",
+        "3 haftagacha"
+      ],
+      "x": "«Birinchi doza erta (15 haftagacha) beriladi»"
+    },
+    {
+      "q": "Qaysi vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi?",
+      "c": "tirik vaksinalar",
+      "w": [
+        "inaktivlangan vaksinalar",
+        "anatoksinlar",
+        "konyugat vaksinalar"
+      ],
+      "x": "«Tirik vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi»"
+    },
+    {
+      "q": "Emlashda qoldirilgan dozalar bilan nima qilinadi?",
+      "c": "davom ettiriladi",
+      "w": [
+        "qayta boshlanadi",
+        "xabar qilinadi",
+        "yo'q qilinadi"
+      ],
+      "x": "«Qoldirilgan dozalar davom ettiriladi (qayta boshlanmaydi)»"
+    },
+    {
+      "q": "Emlash natijasida qaysi kasallik butunlay yo'q qilingan?",
+      "c": "chechak",
+      "w": [
+        "poliomielit",
+        "qizamiq",
+        "qizilcha"
+      ],
+      "x": "«Yuqori qamrov jamoaviy immunitet hosil qiladi va kasalliklarni yo'q qilish (chechak) yoki yo'qotishga (poliomielit, qizamiq) imkon beradi»"
+    }
+  ],
+  "133": [
+    {
+      "q": "Pirimidin asoslari qanday tuzilgan?",
+      "c": "bir halqali",
+      "w": [
+        "ikki halqali",
+        "uch halqali",
+        "aylana halqali"
+      ],
+      "x": "«Purinlar (A, G) ikki halqali, pirimidinlar (C, T) bir halqali»"
+    },
+    {
+      "q": "Nukleotidlar bir-biri bilan qanday bog' orqali birlashadi?",
+      "c": "fosfodiefir bog'lari",
+      "w": [
+        "vodorod bog'lari",
+        "stekking o'zaro ta'siri",
+        "komplementar bog'lari"
+      ],
+      "x": "«Nukleotidlar 3'-5' fosfodiefir bog'lari bilan birlashadi»"
+    },
+    {
+      "q": "DNK qo'sh spiralining diametri qancha?",
+      "c": "diametri 2 nm",
+      "w": [
+        "diametri 3,4 nm",
+        "diametri 0,34 nm",
+        "diametri 10,5 nm"
+      ],
+      "x": "«Spiral bir burami 10,5 juft asos, uzunligi 3,4 nm, diametri 2 nm»"
+    },
+    {
+      "q": "Guanin sitozin bilan nechta bog' orqali juftlashadi?",
+      "c": "uch bog'",
+      "w": [
+        "ikki bog'",
+        "to'rtta bog'",
+        "bitta bog'"
+      ],
+      "x": "«adenin timin bilan (ikki vodorod bog'i), guanin sitozin bilan (uch bog')»"
+    },
+    {
+      "q": "Qaysi DNK shakli chap buramli?",
+      "c": "Z-DNK",
+      "w": [
+        "B-DNK",
+        "A-DNK",
+        "G-kvadruplekslar"
+      ],
+      "x": "«A-DNK (qalinroq, quruq sharoit, RNK-DNK gibridlari) va Z-DNK (chap buramli, G-C boy hududlar) ham uchraydi»"
+    },
+    {
+      "q": "Nukleosomada necha juft asos gistonlar o'zagi atrofida o'raladi?",
+      "c": "146 juft asos",
+      "w": [
+        "10,5 juft asos",
+        "3,2 milliard juft asos",
+        "60 juft asos"
+      ],
+      "x": "«nukleosoma (146 juft asos, 8 gistondan iborat o'zak atrofida)»"
+    },
+    {
+      "q": "Xinolonlar qaysi fermentlarni nishonga oladi?",
+      "c": "topoizomerazalar",
+      "w": [
+        "DNK polimerazalar",
+        "restriksiya endonukleazalari",
+        "helikaza fermentlari"
+      ],
+      "x": "«Topoizomeraza ingibitorlari (xinolonlar, ba'zi saraton dorilari) bu fermentlarni nishonga oladi»"
+    },
+    {
+      "q": "Yarim konservativ replikatsiyada har yangi molekulada nechta eski zanjir bo'ladi?",
+      "c": "bitta eski zanjir",
+      "w": [
+        "ikki eski zanjir",
+        "uch eski zanjir",
+        "to'rtta eski zanjir"
+      ],
+      "x": "«DNK replikatsiyasi yarim konservativ: har yangi molekulada bitta eski va bitta yangi zanjir»"
+    },
+    {
+      "q": "Replikatsiyada fragmentlarni qaysi ferment birlashtiradi?",
+      "c": "ligaza",
+      "w": [
+        "helikaza",
+        "primaza",
+        "topoizomeraza"
+      ],
+      "x": "«Helikaza zanjirlarni ajratadi, primaza praymer sintezlaydi, ligaza fragmentlarni birlashtiradi»"
+    },
+    {
+      "q": "DNK sifati tekshirilganda A260/A280 nisbati qancha bo'ladi?",
+      "c": "taxminan 1,8",
+      "w": [
+        "taxminan 2",
+        "taxminan 3,2",
+        "taxminan 0,34"
+      ],
+      "x": "«miqdori va sifati spektrofotometr (A260/A280 taxminan 1,8) bilan, elektroforez bilan butunligi tekshiriladi»"
+    }
+  ],
+  "134": [
+    {
+      "q": "EBV qo'zg'atadigan asosiy kasallik qaysi?",
+      "c": "infeksion mononukleoz",
+      "w": [
+        "toksoplazmoz",
+        "streptokokkli tonzillit",
+        "gepatit A"
+      ],
+      "x": "«U infeksion mononukleozning asosiy sababi va ba'zi limfoma hamda karsinomalar bilan bog'liq»"
+    },
+    {
+      "q": "EBV B-limfotsitlarga qaysi retseptor orqali kiradi?",
+      "c": "CD21 (CR2)",
+      "w": [
+        "CD8 (T-hujayra)",
+        "EBNA2 oqsili",
+        "LMP1 oqsili"
+      ],
+      "x": "«Virus B-limfotsitlarga gp350 orqali CD21 (CR2) retseptoriga bog'lanib kiradi»"
+    },
+    {
+      "q": "EBV ning asosiy yuqish yo'li qaysi?",
+      "c": "so'lak orqali",
+      "w": [
+        "havo-tomchi yo'li",
+        "qon quyish",
+        "jinsiy yo'l"
+      ],
+      "x": "«Asosiy yo'l so'lak orqali: o'pish»"
+    },
+    {
+      "q": "Infeksion mononukleozda inkubatsiya davri qancha?",
+      "c": "4–6 hafta",
+      "w": [
+        "1–2 hafta",
+        "2–4 hafta",
+        "6 oygacha"
+      ],
+      "x": "«Inkubatsiya 4–6 hafta. Belgilari: isitma, tomoq og'rig'i (tonzillit), bo'yin limfa tugunlarining kattalashishi, holsizlik»"
+    },
+    {
+      "q": "Mononukleozda atipik mononuklear hujayralar qancha foizdan ko'p bo'ladi?",
+      "c": "10 foizdan ko'p",
+      "w": [
+        "90 foizdan ko'p",
+        "95 foizdan ko'p",
+        "50 foizdan ko'p"
+      ],
+      "x": "«Qon tahlilida limfotsitoz va atipik mononuklear hujayralar (10 foizdan ko'p) topiladi»"
+    },
+    {
+      "q": "Geterofil antitelolar kasallikning qaysi davrida paydo bo'ladi?",
+      "c": "1–2 haftasida",
+      "w": [
+        "4–6 haftasida",
+        "2–4 haftasida",
+        "6 oy o'tgach"
+      ],
+      "x": "«Ular birlamchi mononukleozda kasallikning 1–2 haftasida paydo bo'ladi»"
+    },
+    {
+      "q": "Birlamchi EBV infeksiyasida serologik holat qanday?",
+      "c": "VCA-IgM musbat, EBNA manfiy",
+      "w": [
+        "VCA-IgG va EBNA musbat",
+        "VCA-IgM va EBNA musbat",
+        "VCA-IgM manfiy, EBNA musbat"
+      ],
+      "x": "«Birlamchi infeksiya: VCA-IgM musbat, EBNA manfiy»"
+    },
+    {
+      "q": "O'sma to'qimasida EBV mavjudligini aniqlashning oltin standarti qaysi?",
+      "c": "EBER-ISH",
+      "w": [
+        "VCA-IgM serologiyasi",
+        "Paul-Bunnell-Davidson reaksiyasi",
+        "IgG avidligi testi"
+      ],
+      "x": "«EBER ga in situ gibridizatsiya (EBER-ISH) o'sma to'qimasida EBV mavjudligining oltin standarti»"
+    },
+    {
+      "q": "Qaysi dori mononukleozda samarali emas?",
+      "c": "asiklovir",
+      "w": [
+        "rituksimab",
+        "kortikosteroidlar",
+        "T-hujayra terapiyasi"
+      ],
+      "x": "«Antiviral dorilar (asiklovir) mononukleozda samarali emas»"
+    },
+    {
+      "q": "Latent holatda EBV genomi qanday shaklda saqlanadi?",
+      "c": "halqa shaklida (episoma)",
+      "w": [
+        "ikosaedral kapsid shaklida",
+        "qobiqli virion shaklida",
+        "litik virion shaklida"
+      ],
+      "x": "«B-hujayrada latent holatga o'tadi: genom halqa shaklida (episoma) saqlanadi»"
+    }
+  ],
+  "135": [
+    {
+      "q": "Immunoglobulin molekulasidagi yengil zanjir (L) massasi taxminan qancha?",
+      "c": "taxminan 25 kDa",
+      "w": [
+        "taxminan 50–70 kDa",
+        "taxminan 150 kDa",
+        "taxminan 900 kDa"
+      ],
+      "x": "«ikkita bir xil og'ir zanjir (H, taxminan 50–70 kDa) va ikkita bir xil yengil zanjir (L, taxminan 25 kDa)»"
+    },
+    {
+      "q": "Antigen bilan to'g'ridan-to'g'ri aloqada bo'ladigan hududlar qanday ataladi?",
+      "c": "CDR hududlari",
+      "w": [
+        "doimiy C domenlar",
+        "sekretor komponent",
+        "J zanjir hududlari"
+      ],
+      "x": "«Ular yuqori o'zgaruvchan hududlarni, ya'ni komplementarlikni belgilovchi hududlar (CDR), saqlaydi, ular antigen bilan to'g'ridan-to'g'ri aloqada bo'ladi»"
+    },
+    {
+      "q": "Yengil zanjirlarning turlari qaysilar?",
+      "c": "kappa va lambda",
+      "w": [
+        "alfa va gamma",
+        "mu va epsilon",
+        "delta va alfa"
+      ],
+      "x": "«Yengil zanjirlar ikki tur: kappa va lambda»"
+    },
+    {
+      "q": "Papain fermenti immunoglobulinni nechta bo'lakka ajratadi?",
+      "c": "uch bo'lakka",
+      "w": [
+        "ikki bo'lakka",
+        "to'rt bo'lakka",
+        "bir bo'lakka"
+      ],
+      "x": "«Papain fermenti molekulani uch bo'lakka ajratadi: ikkita Fab (antigen bog'lovchi) va bitta Fc (kristallanuvchi, effektor)»"
+    },
+    {
+      "q": "IgG zardobdagi immunoglobulinlarning necha foizini tashkil qiladi?",
+      "c": "75–80 foizini",
+      "w": [
+        "10–20 foizini",
+        "40–60 foizini",
+        "90–95 foizini"
+      ],
+      "x": "«IgG qon zardobidagi immunoglobulinlarning 75–80 foizini tashkil qiladi»"
+    },
+    {
+      "q": "IgM ning molekulyar massasi taxminan qancha?",
+      "c": "900 kDa",
+      "w": [
+        "150 kDa",
+        "25 kDa",
+        "50–70 kDa"
+      ],
+      "x": "«IgM pentamer (5 monomer, J zanjir bilan), 900 kDa, eng katta immunoglobulin»"
+    },
+    {
+      "q": "Platsentadan o'tib, chaqaloqni passiv himoyalaydigan sinf qaysi?",
+      "c": "IgG sinfi",
+      "w": [
+        "IgM sinfi",
+        "IgA sinfi",
+        "IgD sinfi"
+      ],
+      "x": "«IgG platsentadan o'tadi va chaqaloqni passiv himoyalaydi»"
+    },
+    {
+      "q": "Sekretor IgA viruslarga qarshi qanday himoya qiladi?",
+      "c": "epiteliyga yopishishdan to'sadi",
+      "w": [
+        "komplementni samarali faollashtiradi",
+        "platsentadan o'tib himoyalaydi",
+        "degranulyatsiyani chaqiradi"
+      ],
+      "x": "«Sekretor IgA shilliq qavat immunitetini ta'minlaydi, viruslarni epiteliyga yopishishdan to'sadi»"
+    },
+    {
+      "q": "Pepsin fermenti qanday bo'lak hosil qiladi?",
+      "c": "F(ab')2 bo'lagi",
+      "w": [
+        "Fc bo'lagi",
+        "Fab bo'lagi",
+        "kappa bo'lagi"
+      ],
+      "x": "«Pepsin fermenti F(ab')2 bo'lagini hosil qiladi (ikki antigen bog'lovchi joy)»"
+    },
+    {
+      "q": "Avidlik testida past avidlik nimani ko'rsatadi?",
+      "c": "yaqinda infeksiyani",
+      "w": [
+        "faol infeksiyani",
+        "emlashdan keyingi himoyani",
+        "qayta faollashishni"
+      ],
+      "x": "«Avidlik testi birlamchi infeksiyani ajratishda ishlatiladi: past avidlik yaqinda infeksiyani ko'rsatadi»"
+    }
+  ]
+}

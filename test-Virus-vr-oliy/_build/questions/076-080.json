@@ -1,0 +1,562 @@
+{
+  "076": [
+    {
+      "q": "Virion strukturaviy oqsillarining asosiy xususiyati qaysi?",
+      "c": "O'z-o'zidan birlashish",
+      "w": [
+        "Nuklein kislotani replikatsiya qilish",
+        "Lipidlarni bog'lab yadroga o'tish",
+        "Hujayra membranasi bilan birlashish"
+      ],
+      "x": "«Agregatsiya, ya'ni o'z-o'zidan birlashish, bu oqsillarning asosiy xususiyati.»"
+    },
+    {
+      "q": "Kapsid oqsillarining virion uchun vazifasi qaysi?",
+      "c": "Nuklein kislotani o'rab himoya qiladi",
+      "w": [
+        "Membranalar birlashishini ta'minlaydi",
+        "Replikatsiya va transkripsiyada ishtirok etadi",
+        "Lipidlarni bog'lab kurtaklanishni boshqaradi"
+      ],
+      "x": "«Kapsid oqsillari nuklein kislotani o'rab, himoya qiladi va virion shaklini belgilaydi.»"
+    },
+    {
+      "q": "Matriks oqsili virionning qaysi qismida joylashadi?",
+      "c": "Qobiq ichki yuzasida",
+      "w": [
+        "Virus yuzasidagi tikan tarkibida",
+        "Nuklein kislota bilan ribonukleoproteinda",
+        "Kapsid yuzasida retseptor joyida"
+      ],
+      "x": "«Matriks oqsili qobiq ichki yuzasida joylashib, nukleokapsid va qobiq o'rtasida bog'lovchi bo'lib xizmat qiladi.»"
+    },
+    {
+      "q": "Glikoproteinlar antiteladan qanday qilib qisman yashiriladi?",
+      "c": "Qand zanjirlari bilan qoplanib",
+      "w": [
+        "Transmembrana qismi bilan gidrofob bo'lib",
+        "Matriks oqsili bilan bog'lanib",
+        "Nukleoprotein bilan ribonukleoprotein hosil qilib"
+      ],
+      "x": "«Ular qand zanjirlari bilan qoplanib, antitelodan qisman yashiriladi.»"
+    },
+    {
+      "q": "Qaysi virus oqsili nuklein kislotasiz, in vitro sharoitda spiral tuzilma hosil qiladi?",
+      "c": "Tamaki mozaikasi virusi oqsili",
+      "w": [
+        "Gripp virusi gemagglyutinini",
+        "Poliovirusning VP1 oqsili",
+        "Adenovirusning gekson oqsili"
+      ],
+      "x": "«tamaki mozaikasi virusi oqsili in vitro spiral tuzilma hosil qiladi»"
+    },
+    {
+      "q": "Kapsid yig'ilishida skafold oqsillar qanday rol o'ynaydi?",
+      "c": "To'g'ri shaklga yo'naltirib, chiqib ketadi",
+      "w": [
+        "Virionda qolib, genomni himoya qiladi",
+        "Retseptorga bog'lanib, hujayraga kiritadi",
+        "Nuqsonli zarrachalarni proteaza bilan parchalaydi"
+      ],
+      "x": "«Skafold oqsillar to'g'ri shaklga yo'naltirib, keyin chiqib ketadi.»"
+    },
+    {
+      "q": "Virus o'xshash zarrachalarning virusdan muhim farqi qaysi?",
+      "c": "Ular infeksion emas",
+      "w": [
+        "Ular immun javobni uyg'otmaydi",
+        "Ular o'z-o'zidan yig'ilmaydi",
+        "Ular virionga o'xshamaydi"
+      ],
+      "x": "«Ular virionga o'xshaydi, immun javobni kuchli uyg'otadi va infeksion emas.»"
+    },
+    {
+      "q": "Titrlashda virionlar agregatsiyasi xatosini oldini olish uchun namunaga qanday ishlov beriladi?",
+      "c": "Ultratovush yoki detergent ishlovi",
+      "w": [
+        "Formalin yoki spirt ishlovi",
+        "Proteaza yoki issiqlik ishlovi",
+        "Stabilizator yoki antitelo ishlovi"
+      ],
+      "x": "«shu sababli namuna ultratovush yoki detergent bilan ishlanadi.»"
+    },
+    {
+      "q": "Strukturaviy oqsillarni o'rganishda zarracha o'lchamini baholaydigan usul qaysi?",
+      "c": "Dinamik yorug'lik sochilishi",
+      "w": [
+        "Immunoblot va elektroforez",
+        "Rentgen kristallografiya",
+        "Immunoferment tahlili"
+      ],
+      "x": "«Dinamik yorug'lik sochilishi zarracha o'lchamini baholaydi.»"
+    },
+    {
+      "q": "Qobiq glikoproteinlari qanday tuzilma hosil qiladi?",
+      "c": "Virus yuzasida tikan",
+      "w": [
+        "Spiral ribonukleoprotein",
+        "Bo'sh ikosaedral kapsid",
+        "Ichki matriks"
+      ],
+      "x": "«Qobiq glikoproteinlari virus yuzasida tikan hosil qiladi.»"
+    },
+    {
+      "q": "Gripp A va B viruslarini ajratadigan turga xos antigen qaysi?",
+      "c": "Nukleoprotein oqsili",
+      "w": [
+        "Matriks M1 oqsili",
+        "Gemagglyutinin glikoproteini",
+        "Tegument virion oqsili"
+      ],
+      "x": "«Nukleoprotein turga xos antigen bo'lib, tashxis testlarida ishlatiladi. Masalan, gripp A va B ni ajratish»"
+    }
+  ],
+  "077": [
+    {
+      "q": "Prionlarning tabiati qanday?",
+      "c": "Nuklein kislotasiz yuqumli oqsil",
+      "w": [
+        "Nuklein kislotali virus zarracha",
+        "Proteazaga sezgir normal hujayra oqsili",
+        "Sun'iy oziq muhitida o'suvchi bakteriya"
+      ],
+      "x": "«Prionlar nuklein kislotasiz, yuqumli, o'zgargan konformatsiyali oqsil zarrachalar bo'lib»"
+    },
+    {
+      "q": "Patologik PrPSc oqsili normal PrPC dan nimasi bilan farq qiladi?",
+      "c": "Uchlamchi tuzilishi o'zgargan",
+      "w": [
+        "Aminokislotalar ketma-ketligi o'zgargan",
+        "Nuklein kislotasi aniqlangan",
+        "PRNP geni bilan kodlanmagan"
+      ],
+      "x": "«Patologik shakl PrPSc bir xil aminokislotalar ketma-ketligiga ega, lekin uchlamchi tuzilishi o'zgargan»"
+    },
+    {
+      "q": "Irsiy prion kasalligida konversiyaga nima olib keladi?",
+      "c": "PRNP geni mutatsiyalari",
+      "w": [
+        "Tashqi PrPSc bilan zararlanish",
+        "Spontan oqsil o'zgarishi",
+        "Ifloslangan neyroxirurgik asboblar"
+      ],
+      "x": "«irsiy shaklda PRNP geni mutatsiyalari PrPC beqarorligini oshiradi»"
+    },
+    {
+      "q": "Nima sababdan organizm prionga qarshi antitelo hosil qilmaydi?",
+      "c": "PrPSc xo'jayin oqsilining shakli",
+      "w": [
+        "PrPSc oqsili interferonni faolsizlantiradi",
+        "Prion immun hujayralarni nobud qiladi",
+        "Prion genomi bakteriya filtridan o'tadi"
+      ],
+      "x": "«immun javob prionga qarshi yo'q, chunki PrPSc oqsili xo'jayin oqsilining shakli.»"
+    },
+    {
+      "q": "Prionlarni avtoklavlash bilan zararsizlantirish qaysi tartibda bajariladi?",
+      "c": "134 °C da kamida bir soat",
+      "w": [
+        "134 °C da kamida besh soat",
+        "100 °C da bir soat qaynatish",
+        "90 °C da kamida bir soat"
+      ],
+      "x": "«Zararsizlantirish uchun 134 °C da kamida bir soat avtoklavlash»"
+    },
+    {
+      "q": "Sporadik Kreytsfeldt-Yakob kasalligi qancha chastotada uchraydi?",
+      "c": "Millionga taxminan bir holat",
+      "w": [
+        "Millionga taxminan o'n holat",
+        "Millionga taxminan besh holat",
+        "Mingga taxminan bir holat"
+      ],
+      "x": "«Eng ko'p uchraydigani sporadik Kreytsfeldt-Yakob kasalligi, millionga taxminan bir holat.»"
+    },
+    {
+      "q": "Qo'y va echkida uchraydigan prion kasalligi qaysi?",
+      "c": "Skrapi kasalligi",
+      "w": [
+        "Kuru kasalligi",
+        "Surunkali ozish kasalligi",
+        "Fatal oilaviy uyqusizlik"
+      ],
+      "x": "«Hayvonlarda qo'y va echkida skrapi»"
+    },
+    {
+      "q": "Prion kasalliklarida miya to'qimasining xarakterli o'zgarishi qaysi?",
+      "c": "Neyronlarda vakuolalar hosil bo'lishi",
+      "w": [
+        "Neyronlarda yallig'lanish belgilari",
+        "Astrogliya hujayralari nobud bo'ladi",
+        "Oq moddada amiloid agregatlar"
+      ],
+      "x": "«Prion kasalliklarida miya to'qimasida neyronlarda vakuolalar hosil bo'ladi»"
+    },
+    {
+      "q": "Prion oqsili agregatsiyasini kuchaytirib aniqlaydigan usul qaysi?",
+      "c": "RT-QuIC usuli",
+      "w": [
+        "Immunoblot usuli",
+        "Immunogistokimyo usuli",
+        "Elektroentsefalografiya usuli"
+      ],
+      "x": "«RT-QuIC prion oqsili agregatsiyasini kuchaytirib aniqlaydi»"
+    },
+    {
+      "q": "Prion kasalliklarini davolashda hozirgi holat qanday?",
+      "c": "Davosi yo'q, qo'llab-quvvatlovchi davo",
+      "w": [
+        "Kuinakrin bilan to'liq tuzalish",
+        "Interferon bilan virusni bostirish",
+        "Pentozan polisulfat bilan samarali davo"
+      ],
+      "x": "«Prion kasalliklarining davosi yo'q, davolash qo'llab-quvvatlovchi.»"
+    },
+    {
+      "q": "Achitqilarda prion o'xshash oqsillar irsiy xususiyatlarni nima orqali o'tkazadi?",
+      "c": "Oqsil orqali",
+      "w": [
+        "Nuklein kislota orqali",
+        "Genom mutatsiyalari orqali",
+        "Geni transplantatsiyasi orqali"
+      ],
+      "x": "«Achitqilarda prion o'xshash oqsillar irsiy xususiyatlarni oqsil orqali o'tkazadi, bu epigenetik meros shakli.»"
+    }
+  ],
+  "078": [
+    {
+      "q": "Ikkinchi tip interferonning asosiy manbalari qaysi?",
+      "c": "T-limfotsitlar va tabiiy killerlar",
+      "w": [
+        "Makrofaglar va endotelial hujayralar",
+        "B-limfotsitlar va immun hujayralar",
+        "Deyarli har bir hujayra"
+      ],
+      "x": "«asosan T-xelperlar, sitotoksik T-limfotsitlar va tabiiy killerlar tomonidan ishlab chiqariladi.»"
+    },
+    {
+      "q": "Interferon-gamma ishlab chiqarilishini kamaytiradigan sitokinlar qaysilar?",
+      "c": "Interleykin-4 va interleykin-10",
+      "w": [
+        "Interleykin-12 va interleykin-18",
+        "Interleykin-1 va interleykin-6",
+        "Interferon-alfa va interferon-beta"
+      ],
+      "x": "«interleykin-4 va interleykin-10 kamaytiradi.»"
+    },
+    {
+      "q": "Interferon-gamma retseptori qaysi kinazalarni faollashtiradi?",
+      "c": "JAK1 va JAK2 kinazalari",
+      "w": [
+        "STAT1 va ISGF3 kinazalari",
+        "IFNGR1 va IFNGR2 kinazalari",
+        "PKR va GBP kinazalari"
+      ],
+      "x": "«Retseptor JAK1 va JAK2 kinazalarni faollashtiradi, ular STAT1 ni fosforlaydi.»"
+    },
+    {
+      "q": "Interferon-gamma signalida yadroda STAT1 gomodimeri qaysi elementlarga bog'lanadi?",
+      "c": "GAS elementlariga",
+      "w": [
+        "ISGF3 elementlariga",
+        "IFNAR elementlariga",
+        "IFNGR elementlariga"
+      ],
+      "x": "«STAT1 gomodimeri yadroga o'tadi va gamma-faollashgan ketma-ketliklarga, ya'ni GAS elementlariga, bog'lanadi.»"
+    },
+    {
+      "q": "Interferon-gamma ta'sirida triptofanni parchalab virus ko'payishini cheklaydigan ferment qaysi?",
+      "c": "Indolamin 2,3-dioksigenaza",
+      "w": [
+        "Oligoadenilat sintetaza",
+        "Guanilat bog'lovchi oqsillar",
+        "PKR oqsil kinazasi"
+      ],
+      "x": "«Indolamin 2,3-dioksigenaza triptofanni parchalab, virus va parazit ko'payishini cheklaydi.»"
+    },
+    {
+      "q": "Interferon-gamma antigen taqdim etilishini nima orqali yaxshilaydi?",
+      "c": "Gistomoslik molekulalarini oshirish orqali",
+      "w": [
+        "Azot oksidi hosil bo'lishi orqali",
+        "Adgeziya molekulalarini kamaytirish orqali",
+        "Antitelo sinfini o'zgartirish orqali"
+      ],
+      "x": "«Interferon-gamma bosh gistomoslik kompleksining birinchi va ikkinchi sinf molekulalari ifodasini keskin oshiradi.»"
+    },
+    {
+      "q": "Poksviruslar interferon-gamma ta'siridan qanday qochadi?",
+      "c": "Sitokinni bog'lovchi eruvchan retseptor sintezlab",
+      "w": [
+        "JAK1 va JAK2 sintezini kuchaytirib",
+        "STAT1 gomodimerini yadroga faol o'tkazib",
+        "Gistomoslik molekulalari ifodasini keskin oshirib"
+      ],
+      "x": "«poksviruslar interferon-gamma ni bog'lovchi eruvchan retseptor sintezlaydi.»"
+    },
+    {
+      "q": "Rekombinant interferon-gamma qaysi kasallikda ishlatiladi?",
+      "c": "Surunkali granulematoz kasallikda",
+      "w": [
+        "Gemofagotsitar limfogistiotsitozda",
+        "Sitokin to'foni holatida",
+        "Avtoimmun kasalliklarda"
+      ],
+      "x": "«Rekombinant interferon-gamma surunkali granulematoz kasallik va osteopetrozda ishlatiladi.»"
+    },
+    {
+      "q": "Birinchi tip interferonga nisbatan interferon-gamma qachon ishga tushadi?",
+      "c": "Keyinroq, adaptiv javobda",
+      "w": [
+        "Birinchi himoya, tug'ma javobda",
+        "Virus infeksiyasining dastlabki bosqichida",
+        "Deyarli har bir hujayrada"
+      ],
+      "x": "«U birinchi tipdan keyinroq, adaptiv javobda ishlaydi»"
+    },
+    {
+      "q": "Virus antigeniga T-hujayra javobini interferon-gamma ajralishi orqali o'lchaydigan usul qaysi?",
+      "c": "ELISpot tahlili",
+      "w": [
+        "Immunoferment tahlili",
+        "Antiviral faollik tahlili",
+        "Hujayra kulturasi tahlili"
+      ],
+      "x": "«T-hujayralar virus antigeniga javobi interferon-gamma ajralish testlari, ya'ni ELISpot, bilan o'lchanadi.»"
+    },
+    {
+      "q": "Haddan tashqari interferon-gamma ishlab chiqarilishi nimaga olib keladi?",
+      "c": "Sitokin to'foni va shikastlanishga",
+      "w": [
+        "Mikobakteriyalar bilan og'ir infeksiyaga",
+        "Opportunistik infeksiyalar rivojlanishiga",
+        "Th2 javobining kuchayishiga"
+      ],
+      "x": "«Haddan tashqari interferon-gamma ishlab chiqarilishi sitokin to'foni va to'qima shikastlanishiga olib keladi.»"
+    }
+  ],
+  "079": [
+    {
+      "q": "Mo'tadil fag genomining bakteriya xromosomasida profag sifatida saqlanishi nima deb ataladi?",
+      "c": "Lizogeniya hodisasi",
+      "w": [
+        "Transduksiya hodisasi",
+        "Transpozitsiya hodisasi",
+        "Superinfeksiya istisnosi"
+      ],
+      "x": "«genomini xromosomaga qo'shib, profag sifatida saqlaydi. Bu hodisa lizogeniya deyiladi.»"
+    },
+    {
+      "q": "Qaysi mo'tadil fag profagi plazmid shaklida mustaqil replikatsiyalanadi?",
+      "c": "P1 fagi",
+      "w": [
+        "Lambda fagi",
+        "Mu fagi",
+        "M13 fagi"
+      ],
+      "x": "«plazmid shaklida mustaqil replikatsiyalanadi (P1). Mu fagi»"
+    },
+    {
+      "q": "Lambda fagi xromosomaga qaysi fermentlar yordamida qo'shiladi?",
+      "c": "Integraza va integratsiya omili",
+      "w": [
+        "Restriksiya va modifikatsiya",
+        "Transpozitsiya va repressor oqsili",
+        "Toksin va adgeziya genlari"
+      ],
+      "x": "«attB joyiga integraza va hujayra integratsiya omili yordamida qo'shiladi.»"
+    },
+    {
+      "q": "DNK shikastlanganda lizogen bakteriyada qanday hodisa ro'y beradi?",
+      "c": "Repressor parchalanib, litik yo'l boshlanadi",
+      "w": [
+        "Profag xromosomaga tasodifiy joyga ko'chadi",
+        "Repressor litik genlarni o'chiradi",
+        "Bakteriya fagni qayta zararlashga chidamli"
+      ],
+      "x": "«Hujayra holati o'zgarsa, masalan DNK shikastlansa, repressor parchalanadi va fag litik yo'lga o'tadi.»"
+    },
+    {
+      "q": "Qaysi holatda lizogeniya ehtimoli oshadi?",
+      "c": "Ko'p fag bir hujayrani zararlaganda",
+      "w": [
+        "Bakteriya DNKsi shikastlanganda",
+        "Fag mitomitsin C ta'sirida chiqqanda",
+        "Ultrabinafsha nurlari ta'sirida"
+      ],
+      "x": "«ko'p fag zarrachasi bir hujayrani zararlaganda lizogeniya ehtimoli oshadi.»"
+    },
+    {
+      "q": "Profag genlarining bakteriya fenotipini o'zgartirishi nima deb ataladi?",
+      "c": "Fag konversiyasi",
+      "w": [
+        "Umumiy transduksiya",
+        "Fag immuniteti",
+        "Abortiv infeksiya"
+      ],
+      "x": "«Mo'tadil fag profagi tarkibidagi genlar bakteriya fenotipini o'zgartiradi, bu fag konversiyasi»"
+    },
+    {
+      "q": "Maxsus transduksiyada qaysi bakteriya genlari o'tkaziladi?",
+      "c": "Profag yaqinidagi genlar",
+      "w": [
+        "Tasodifiy bakteriya DNKsi genlari",
+        "Plazmid shaklidagi fag genlari",
+        "Bakteriya xromosomasidagi barcha genlar"
+      ],
+      "x": "«Maxsus transduksiyada noto'g'ri ajralish natijasida profag yaqinidagi genlar fag bilan birga o'tadi (lambda).»"
+    },
+    {
+      "q": "Lizogen bakteriyada mo'tadil fagni induksiya qilish uchun nima qo'llanadi?",
+      "c": "Mitomitsin C yoki ultrabinafsha nurlari",
+      "w": [
+        "Genom sekvenirlash va bioinformatik tahlil",
+        "Polimeraza zanjir reaksiyasi usuli",
+        "Restriksiya yoki integraza fermenti"
+      ],
+      "x": "«mitomitsin C yoki ultrabinafsha nurlari ta'sirida fag chiqadi.»"
+    },
+    {
+      "q": "Mo'tadil fagdan davolashda foydalanishning asosiy xavfi nima?",
+      "c": "Toksin va chidamlilik genlarini o'tkazishi",
+      "w": [
+        "Bakteriya xromosomasiga qo'shila olmasligi",
+        "Faqat ipsimon shaklda bo'lishi",
+        "Lizogen bakteriyani butunlay yo'q qilishi"
+      ],
+      "x": "«chunki toksin va chidamlilik genlarini o'tkazishi mumkin»"
+    },
+    {
+      "q": "Bakteriyalarda fagdan himoyalanish tizimiga qaysi biri kiradi?",
+      "c": "CRISPR-Cas",
+      "w": [
+        "Profag integratsiyasi",
+        "Maxsus transduksiya",
+        "Lizogen konversiya"
+      ],
+      "x": "«Bakteriya o'z himoya tizimlariga ham ega: restriksiya-modifikatsiya, CRISPR-Cas, abortiv infeksiya.»"
+    },
+    {
+      "q": "Antibiotik ta'siri profaglarga qanday ta'sir ko'rsatadi?",
+      "c": "Profag induksiyasini kuchaytiradi",
+      "w": [
+        "Profag holatini barqaror saqlaydi",
+        "Bakteriya genlari almashinuvini to'xtatadi",
+        "Profagni xromosomaga tasodifiy ko'chiradi"
+      ],
+      "x": "«Antibiotik ta'siri profag induksiyasini kuchaytiradi»"
+    }
+  ],
+  "080": [
+    {
+      "q": "Glikoproteinlar hujayraning qaysi tuzilmalarida glikozillanadi?",
+      "c": "Endoplazmatik to'r va Golji apparati",
+      "w": [
+        "Yadro va hujayra xromosomasi",
+        "Hujayra membranasi va ion kanallari",
+        "Virion va virus genomi"
+      ],
+      "x": "«Ular xo'jayin hujayra fermentlari yordamida glikozillanadi: endoplazmatik to'r va Golji apparatida.»"
+    },
+    {
+      "q": "Flaviviruslarning E oqsili fuziya oqsillarining qaysi sinfiga kiradi?",
+      "c": "II sinf",
+      "w": [
+        "I sinf",
+        "III sinf",
+        "IV sinf"
+      ],
+      "x": "«II sinf (flaviviruslar E, togaviruslar)»"
+    },
+    {
+      "q": "Virus proteazalarining virus yetilishidagi vazifasi qaysi?",
+      "c": "Poliproteinlarni funksional oqsillarga bo'lish",
+      "w": [
+        "RNK dan ikki zanjirli DNK sintezlash",
+        "Sialik kislota bog'lanishlarini parchalab ajratish",
+        "Virus DNK sini xromosomaga qo'shish"
+      ],
+      "x": "«Virus proteazalari poliproteinlarni funksional oqsillarga bo'ladi va virus yetilishida zarur.»"
+    },
+    {
+      "q": "Ko'p RNK viruslarida mutatsiya tezligi yuqoriligining sababi qaysi?",
+      "c": "Polimerazalar xatolarni tuzatmasligi",
+      "w": [
+        "Proteazaning poliproteinlarni noto'g'ri bo'lishi",
+        "Integrazaning DNK ni xromosomaga qo'shishi",
+        "Qand zanjirlarining antigen o'zgarishi"
+      ],
+      "x": "«Polimerazalar xatolarni tuzatmaganligi (ko'p RNK viruslarida) sababli mutatsiya tezligi yuqori.»"
+    },
+    {
+      "q": "Retrovirus DNKsini hujayra xromosomasiga qo'shadigan ferment qaysi?",
+      "c": "Integraza fermenti",
+      "w": [
+        "Teskari transkriptaza fermenti",
+        "Proteaza fermenti",
+        "Timidinkinaza fermenti"
+      ],
+      "x": "«Integraza DNK ni hujayra xromosomasiga qo'shadi.»"
+    },
+    {
+      "q": "Gripp neyraminidazasi virusning hujayradan ajralishiga qanday yordam beradi?",
+      "c": "Sialik kislota bog'lanishlarini parchalab",
+      "w": [
+        "Gemagglyutininni HA1 va HA2 ga bo'lib",
+        "Protonli kanal orqali pH ni o'zgartirib",
+        "Fuziya peptidini membranaga kiritib"
+      ],
+      "x": "«Gripp neyraminidazasi sialik kislota bog'lanishlarini parchalab, virusni hujayradan ajratadi»"
+    },
+    {
+      "q": "Gripp virusida protonli kanal vazifasini qaysi oqsil bajaradi?",
+      "c": "M2 oqsili",
+      "w": [
+        "NS1 oqsili",
+        "Nef oqsili",
+        "HA oqsili"
+      ],
+      "x": "«M2 gripp oqsili protonli kanal bo'lib, virion ichi pH ni boshqaradi»"
+    },
+    {
+      "q": "OIV rev oqsili qanday vazifani bajaradi?",
+      "c": "To'liq uzunlikdagi RNK ni yadrodan chiqaradi",
+      "w": [
+        "Poliproteinni funksional oqsillarga bo'ladi",
+        "Gistomoslik molekulalarini hujayradan yo'qotadi",
+        "Virus RNK sidan ikki zanjirli DNK yasaydi"
+      ],
+      "x": "«Tat transkripsiyani kuchaytiradi, rev esa to'liq uzunlikdagi RNK ni yadrodan chiqaradi.»"
+    },
+    {
+      "q": "Attenuatsiyalangan viruslar qanday yo'l bilan olinadi?",
+      "c": "Immunitetdan qochish oqsillarini o'chirish",
+      "w": [
+        "Viroporinlar faolligini kuchaytirish",
+        "Polimeraza xatolarini to'liq tuzatish",
+        "Glikozillanish naqshini o'zgartirish"
+      ],
+      "x": "«Ularni o'chirish bilan susaytirilgan, ya'ni attenuatsiyalangan, viruslar olinadi. Shu sababli immunitetdan qochish oqsillari»"
+    },
+    {
+      "q": "Gemagglyutinin HA0 ning HA1 va HA2 ga ajralishi nimani ta'minlaydi?",
+      "c": "Glikoproteinning infeksion faol holga o'tishini",
+      "w": [
+        "Glikoproteinning Golji apparatida glikozillanishini",
+        "Virionning hujayradan ajralib chiqishini",
+        "Genomning yadroda replikatsiyalanishini"
+      ],
+      "x": "«HA0 ning HA1 va HA2 ga ajralishi, glikoproteinni infeksion faol holga o'tkazadi.»"
+    },
+    {
+      "q": "Timidinkinaza gerpes davolashda qanday ahamiyatga ega?",
+      "c": "Asiklovirni faollashtirib selektivlik beradi",
+      "w": [
+        "Oseltamivirni faollashtirib selektivlik beradi",
+        "Proteazani faollashtirib selektivlik beradi",
+        "Zidovudinni to'sib chidamlilik beradi"
+      ],
+      "x": "«Timidinkinaza asiklovirni faollashtirib, gerpes davolashda selektivlik beradi.»"
+    }
+  ]
+}

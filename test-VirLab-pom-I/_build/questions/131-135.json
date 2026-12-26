@@ -1,0 +1,552 @@
+{
+ "131": [
+  {
+   "q": "Pnevmokokk serotipi nima bilan belgilanadi?",
+   "c": "kapsula polisaxaridining antigen xususiyati",
+   "w": [
+    "kapsula polisaxarid sintezi genlari",
+    "omnizardob va tip zardobi",
+    "antitelo bilan bog'lanish"
+   ],
+   "x": "«Serotip kapsula polisaxaridining antigen xususiyati bilan belgilanadi, hozirgacha 100 dan ortiq serotip ma'lum.»"
+  },
+  {
+   "q": "Quellung reaksiyasida antitelo bilan bog'langan kapsulada nima kuzatiladi?",
+   "c": "optik jihatdan bo'rtadi",
+   "w": [
+    "agglyutinatsiya hosil bo'ladi",
+    "kapsula yo'qoladi",
+    "aniq chegarasi yo'qoladi"
+   ],
+   "x": "«Kapsula antitelo bilan bog'lanib, optik jihatdan bo'rtadi va aniq chegaralanadi.»"
+  },
+  {
+   "q": "Quellung texnikasida dastlab qaysi zardob ishlatiladi?",
+   "c": "omnizardob",
+   "w": [
+    "tip zardobi",
+    "guruh zardobi",
+    "faktor zardobi"
+   ],
+   "x": "«Dastlab omnizardob, so'ng guruh va tip zardobi ishlatiladi.»"
+  },
+  {
+   "q": "Quellung usuli nimani talab qiladi?",
+   "c": "yuqori malaka va qimmat zardoblar",
+   "w": [
+    "butun genom sekvenslash",
+    "mass-spektrometriya va ELISA",
+    "yosh kultura va zardob"
+   ],
+   "x": "«lekin yuqori malaka va qimmat zardoblar (zardob seriyasi) talab qiladi.»"
+  },
+  {
+   "q": "Lateks-agglyutinatsiyada dastlab nima aniqlanadi?",
+   "c": "guruhlar (pool)",
+   "w": [
+    "aniq tip",
+    "chidamlilik genlari",
+    "faktor zardoblari"
+   ],
+   "x": "«Dastlab pul-sxema bilan guruhlar (pool) aniqlanadi, keyin aniq tip.»"
+  },
+  {
+   "q": "Multipleks PZR qaysi genlarni aniqlaydi?",
+   "c": "serotip-spesifik cps genlarini",
+   "w": [
+    "chidamlilik va MLST genlarini",
+    "vaksina serotiplari genlarini",
+    "klonlar va MLST genlarini"
+   ],
+   "x": "«Multipleks PZR serotip-spesifik cps (kapsula polisaxarid sintezi) genlarini aniqlaydi.»"
+  },
+  {
+   "q": "Butun genom sekvenslash (WGS) serotipni aniqlashda qaysi dasturlardan foydalaniladi?",
+   "c": "PneumoCaT va SeroBA",
+   "w": [
+    "MALDI-TOF va ELISA",
+    "MLST va Quellung",
+    "PCV13 va PPSV23"
+   ],
+   "x": "«Butun genom sekvenslash (WGS) serotipni cps genlari bo'yicha, shuningdek chidamlilik genlari, MLST va klonlarni aniqlaydi (PneumoCaT, SeroBA dasturlari).»"
+  },
+  {
+   "q": "PCV7 vaksinasi tarkibiga qaysi serotiplar kiradi?",
+   "c": "4, 6B, 9V, 14, 18C, 19F, 23F",
+   "w": [
+    "1, 3, 5, 6A, 7F, 19A, 14",
+    "19A, 3, 22F, 33F, 35B, 6B",
+    "1, 5, 7F, 14, 19F, 23F, 6B"
+   ],
+   "x": "«Konyugat vaksinalar PCV7 (4, 6B, 9V, 14, 18C, 19F, 23F), PCV10, PCV13 (1, 3, 5, 6A, 7F, 19A qo'shilgan), PCV15, PCV20, PPSV23.»"
+  },
+  {
+   "q": "Serotip almashinuvida vaksinadan keyin qaysi serotiplar ko'payadi?",
+   "c": "qamrovdan tashqari serotiplar",
+   "w": [
+    "vaksina serotiplari",
+    "konyugat vaksina serotiplari",
+    "chidamli vaksina klonlari"
+   ],
+   "x": "«Vaksinadan keyin vaksina serotiplari (VT) kamayib, qamrovdan tashqari serotiplar (19A, 3, 22F, 33F, 35B) ko'paydi (serotip almashinuvi).»"
+  },
+  {
+   "q": "Pnevmokokk serotiplari qaysi tizim bo'yicha raqamlanadi?",
+   "c": "Daniya (Kopengagen) tizimi",
+   "w": [
+    "Neufeld tizimi",
+    "Dochez-Avery tizimi",
+    "Kopengagen-Neufeld tizimi"
+   ],
+   "x": "«Serotiplar Daniya (Kopengagen) tizimi bo'yicha raqamlanadi (1, 2, 3, 4, 5, 6A, 6B, 7F, 14, 19A, 19F, 23F va boshqa).»"
+  },
+  {
+   "q": "Neufeld va Dochez-Avery pnevmokokk serotiplarini o'rganib, nimani yaratgan?",
+   "c": "zardob terapiyasini",
+   "w": [
+    "konyugat vaksinani",
+    "butun genom sekvenslashni",
+    "lateks-agglyutinatsiyani"
+   ],
+   "x": "«ular zardob terapiyasini (serotip-spesifik ot zardobi) yaratgan.»"
+  }
+ ],
+ "132": [
+  {
+   "q": "Meningokokkning diametri qancha?",
+   "c": "0,6-0,8 mkm",
+   "w": [
+    "5-10 mkm",
+    "1-2 mkm",
+    "1-2 mm koloniya"
+   ],
+   "x": "«Meningokokklar loviyasimon (buyrak shaklida) kokklar, diametri 0,6-0,8 mkm, ichki yuzalari bir-biriga qaragan juft (diplokokk).»"
+  },
+  {
+   "q": "Meningokokkda pililar qanday vazifani bajaradi?",
+   "c": "epiteliyga yopishish",
+   "w": [
+    "fagotsitozdan himoya",
+    "endotoksin ajralishi",
+    "temir olish oqsili"
+   ],
+   "x": "«Meningokokk yuzasida pililar (adgeziya, burun-halqum epiteliysiga yopishish) va polisaxarid kapsula (fagotsitozdan himoya) bor.»"
+  },
+  {
+   "q": "Meningokokk o'sishi uchun qaysi gaz muhiti kerak?",
+   "c": "5-10 foiz CO2",
+   "w": [
+    "30-50 foiz CO2",
+    "50-80 foiz CO2",
+    "10 foiz CO2"
+   ],
+   "x": "«Meningokokk qat'iy aerob, talabchan: qon, zardob yoki shokolad agar kerak, 35-37 °C, 5-10 foiz CO2, yuqori namlik.»"
+  },
+  {
+   "q": "Meningokokk 56 °C haroratda necha daqiqada o'ladi?",
+   "c": "2 daqiqada",
+   "w": [
+    "5 daqiqada",
+    "30 daqiqada",
+    "10 daqiqada"
+   ],
+   "x": "«50 °C da 5 daqiqada, 56 °C da 2 daqiqada o'ladi.»"
+  },
+  {
+   "q": "Meningokokk qaysi shakarlarni kislotagacha parchalaydi?",
+   "c": "glyukoza va maltozani",
+   "w": [
+    "laktoza va saxarozani",
+    "maltoza va laktozani",
+    "faqat glyukozani"
+   ],
+   "x": "«Glyukoza va maltozani kislotagacha parchalaydi (laktoza, saxaroza fermentlamaydi) - bu gonokokkdan farqi (gonokokk faqat glyukozani parchalaydi).»"
+  },
+  {
+   "q": "Neysseriyalar uchun asosiy skrining testi qaysi?",
+   "c": "oksidaza testi",
+   "w": [
+    "katalaza testi",
+    "laktoza fermentatsiyasi",
+    "Gram bo'yash"
+   ],
+   "x": "«Oksidaza testi neysseriya uchun asosiy skrining: koloniya tetrametilfenilendiamin bilan filtr qog'ozida ko'k-binafsha rangga bo'yaladi.»"
+  },
+  {
+   "q": "Afrikada epidemiyalar beradigan serogruppalar qaysilar?",
+   "c": "A, C, W, X serogruppalar",
+   "w": [
+    "B, C, Y serogruppalar",
+    "A, B, Y serogruppalar",
+    "B, C, Z serogruppalar"
+   ],
+   "x": "«A, C, W, X Afrikada epidemiyalar beradi; B, C, Y Yevropa va Amerikada ko'p; B serogruppada kapsula yomon immunogen.»"
+  },
+  {
+   "q": "MenAfriVac qaysi serogruppaga qarshi vaksina?",
+   "c": "A serogruppa",
+   "w": [
+    "B serogruppa",
+    "C serogruppa",
+    "W serogruppa"
+   ],
+   "x": "«MenAfriVac (A serogruppa konyugat vaksinasi) epidemiyalarni keskin kamaytirdi.»"
+  },
+  {
+   "q": "Meningokokk LOS qanday xossaga ega?",
+   "c": "juda kuchli endotoksin",
+   "w": [
+    "yomon immunogen",
+    "fagotsitozdan himoya omili",
+    "temir olish oqsili"
+   ],
+   "x": "«Meningokokk LOS juda kuchli endotoksin, ko'p miqdorda ajraladi (hujayra to'liq parchalanmasdan ham).»"
+  },
+  {
+   "q": "Epidemiya paytida aholining qancha qismida tashuvchilik uchraydi?",
+   "c": "30-50 foiz",
+   "w": [
+    "5-10 foiz",
+    "5-15 foiz",
+    "90 foiz"
+   ],
+   "x": "«Meningokokk faqat odamning burun-halqumida yashaydi, 5-10 foiz aholida (epidemiya paytida 30-50 foiz) tashuvchilik.»"
+  },
+  {
+   "q": "Qaysi holat takroriy infeksiyaga olib keladi?",
+   "c": "komplement tanqisligi",
+   "w": [
+    "kapsula polisaxaridi",
+    "tashqi membrana oqsillari",
+    "antigen variatsiyasi"
+   ],
+   "x": "«Komplement (terminal komponentlar) tanqisligi, properdin va taloqsizlik takroriy infeksiyaga olib keladi.»"
+  }
+ ],
+ "133": [
+  {
+   "q": "Meningokokk tashuvchilar kasallanganlardan necha baravar ko'p?",
+   "c": "100-1000 baravar",
+   "w": [
+    "5-10 baravar",
+    "50-80 baravar",
+    "10-20 baravar"
+   ],
+   "x": "«Tashuvchilar kasallanganlardan 100-1000 baravar ko'p.»"
+  },
+  {
+   "q": "Meningokokk infeksiyasida shok va DIC ni qaysi omil keltirib chiqaradi?",
+   "c": "LOS",
+   "w": [
+    "IgA-proteaza",
+    "kapsula",
+    "pili"
+   ],
+   "x": "«LOS shok va DIC ni keltirib chiqaradi.»"
+  },
+  {
+   "q": "Meningokokk infeksiyasining mahalliy shakllariga qaysilar kiradi?",
+   "c": "nazofaringit va tashuvchilik",
+   "w": [
+    "meningit va sepsis",
+    "endokardit va artrit",
+    "meningoensefalit va aralash shakl"
+   ],
+   "x": "«Meningokokk infeksiyasi shakllari: mahalliy (nazofaringit, tashuvchilik), tarqalgan (meningokokkemiya, meningit, meningoensefalit, aralash shakl)»"
+  },
+  {
+   "q": "Meningokokk infeksiyasida qaysi belgi xavfli hisoblanadi?",
+   "c": "bosganda oqarmaydigan toshma",
+   "w": [
+    "burun bitishi, tomoq qizarishi",
+    "past isitma, bosh og'rig'i",
+    "yengil nazofaringit belgilari"
+   ],
+   "x": "«Bosganda oqarmaydigan toshma xavfli belgi.»"
+  },
+  {
+   "q": "Fulminant meningokokkemiyada qaysi a'zolarda qon quyilishi rivojlanadi?",
+   "c": "buyrak usti bezlarida",
+   "w": [
+    "yumshoq to'qimalarda",
+    "perikardda",
+    "teri nekrozida"
+   ],
+   "x": "«Fulminant meningokokkemiyada buyrak usti bezlari qon quyilishi, DIC, qon bosimi pasayishi, ko'p a'zo yetishmovchiligi va katta ekxizlar rivojlanadi.»"
+  },
+  {
+   "q": "Omon qolganlarning qancha qismida qoldiq hodisalar qoladi?",
+   "c": "10-20 foizida",
+   "w": [
+    "40-70 foizida",
+    "50-80 foizida",
+    "5-15 foizida"
+   ],
+   "x": "«Omon qolganlarning 10-20 foizida qoldiq hodisalar: karlik, nevrologik buzilishlar, amputatsiya (terining nekrozidan).»"
+  },
+  {
+   "q": "Meningokokk infeksiyasida davo muddati qancha?",
+   "c": "5-7 kun",
+   "w": [
+    "2-10 kun",
+    "10 kun",
+    "24 soat"
+   ],
+   "x": "«Davo muddati 5-7 kun (meningokokk).»"
+  },
+  {
+   "q": "Kontaktlarga kimyoprofilaktika bemor aniqlanganidan keyin qancha vaqt ichida boshlanadi?",
+   "c": "24 soat ichida",
+   "w": [
+    "2 kun ichida",
+    "10 kun ichida",
+    "5-7 kun ichida"
+   ],
+   "x": "«Profilaktika bemor aniqlanganidan keyin 24 soat ichida.»"
+  },
+  {
+   "q": "Meningitda asoratlarni kamaytirish uchun antibiotik bilan birga qaysi dori beriladi?",
+   "c": "deksametazon",
+   "w": [
+    "rifampitsin",
+    "xloramfenikol",
+    "sefotaksim"
+   ],
+   "x": "«Tezkor davo va deksametazon (meningitda) asoratlarni kamaytiradi.»"
+  },
+  {
+   "q": "Meningokokk infeksiyasi ko'pincha qaysi infeksiyadan keyin rivojlanadi?",
+   "c": "virus (gripp) infeksiyasi",
+   "w": [
+    "pnevmokokk infeksiyasi",
+    "gemofil infeksiyasi",
+    "qizilcha infeksiyasi"
+   ],
+   "x": "«Meningokokk infeksiyasi ko'pincha virus (gripp) infeksiyasidan keyin rivojlanadi, chunki shilliq qavat shikastlanadi.»"
+  }
+ ],
+ "134": [
+  {
+   "q": "Kontaktlarga siprofloksatsin qanday dozada beriladi (kattalar)?",
+   "c": "500 mg bitta doza",
+   "w": [
+    "250 mg mushak ichiga",
+    "600 mg 12 soatda",
+    "10 mg/kg bolalarda"
+   ],
+   "x": "«Kontaktlar uchun rifampitsin (kattalar 600 mg 12 soatda 2 kun; bolalar 10 mg/kg), siprofloksatsin 500 mg bitta doza (kattalar)»"
+  },
+  {
+   "q": "Terminal komplement yoki properdin tanqisligida nima kuzatiladi?",
+   "c": "takroriy meningokokk infeksiyalari",
+   "w": [
+    "kolonizatsiyani kamaytirish",
+    "kross-immunitet (N. lactamica)",
+    "xotira va uzoq himoya"
+   ],
+   "x": "«Terminal komplement (C5-C9) yoki properdin tanqisligida takroriy meningokokk infeksiyalari.»"
+  },
+  {
+   "q": "Chaqaloqlarda onadan olingan IgG himoyasi qachondan keyin pasayadi?",
+   "c": "3-6 oydan keyin",
+   "w": [
+    "9-12 oydan keyin",
+    "2 oydan keyin",
+    "5 oydan keyin"
+   ],
+   "x": "«Chaqaloqlar onadan IgG oladi, 3-6 oydan keyin himoya pasayadi.»"
+  },
+  {
+   "q": "Seftriakson boshlanganidan keyin bemor qancha muddat izolyatsiya qilinadi?",
+   "c": "24 soat",
+   "w": [
+    "5-7 kun",
+    "10 kun",
+    "2 kun"
+   ],
+   "x": "«Bemor shifoxonaga yotqiziladi va tomchi kontakt choralari bilan 24 soat (seftriakson boshlanganidan keyin) izolyatsiya qilinadi.»"
+  },
+  {
+   "q": "Polisaxarid vaksinalar qancha muddatga himoya beradi?",
+   "c": "3-5 yil",
+   "w": [
+    "5-7 yil",
+    "10-15 yil",
+    "2 yoshgacha"
+   ],
+   "x": "«2 yoshdan katta bolalarda samarali, T-mustaqil, xotirasiz, qisqa muddatli (3-5 yil), kolonizatsiyani kamaytirmaydi.»"
+  },
+  {
+   "q": "Konyugat vaksinalarda polisaxarid nima bilan bog'langan?",
+   "c": "tashuvchi oqsil",
+   "w": [
+    "kapsula polisaxaridi",
+    "bakteritsid antitelo",
+    "polisaxarid vaksina"
+   ],
+   "x": "«Konyugat vaksinalar (MenACWY-CRM, MenACWY-TT, MenC) polisaxarid tashuvchi oqsil bilan bog'langan»"
+  },
+  {
+   "q": "B serogruppa kapsulasi nimadan iborat?",
+   "c": "polisialik kislota",
+   "w": [
+    "fHbp va NHBA oqsillari",
+    "NadA va PorA oqsillari",
+    "tashqi membrana oqsillari"
+   ],
+   "x": "«B serogruppa kapsulasi (polisialik kislota) odam to'qimalariga o'xshash, kuchsiz immunogen.»"
+  },
+  {
+   "q": "4CMenB vaksinasining savdo nomi qaysi?",
+   "c": "Bexsero",
+   "w": [
+    "Trumenba",
+    "MenAfriVac",
+    "MenACWY-CRM"
+   ],
+   "x": "«vaksinalar tashqi membrana oqsillari (fHbp, NHBA, NadA, PorA) asosida (4CMenB - Bexsero, MenB-FHbp - Trumenba).»"
+  },
+  {
+   "q": "Flexner seroterapiyasi bilan davolashda o'lim qanchadan qanchagacha kamaygan?",
+   "c": "70 foizdan 30 foizgacha",
+   "w": [
+    "50 foizdan 30 foizgacha",
+    "70 foizdan 50 foizgacha",
+    "80 foizdan 30 foizgacha"
+   ],
+   "x": "«XX asr boshida meningokokk infeksiyasi ot zardobi (Flexner seroterapiyasi) bilan davolangan, o'lim 70 foizdan 30 foizgacha kamaygan.»"
+  },
+  {
+   "q": "Septik shokda qaysi vazopressor ishlatiladi?",
+   "c": "noradrenalin",
+   "w": [
+    "deksametazon",
+    "seftriakson",
+    "rifampitsin"
+   ],
+   "x": "«Septik shokda vena ichiga katta hajmli suyuqlik, vazopressorlar (noradrenalin), kislorod, mexanik ventilyatsiya, DIC da qon preparatlari.»"
+  },
+  {
+   "q": "Kimyoprofilaktika paytida qaysi dorining chidamliligi paydo bo'lishi mumkin?",
+   "c": "rifampitsin",
+   "w": [
+    "seftriakson",
+    "xloramfenikol",
+    "sefotaksim"
+   ],
+   "x": "«Rifampitsinga chidamlilik kimyoprofilaktika paytida paydo bo'lishi mumkin.»"
+  }
+ ],
+ "135": [
+  {
+   "q": "Likvor lumbal punksiya bilan nechta probirkaga olinadi?",
+   "c": "3 probirkaga",
+   "w": [
+    "2 probirkaga",
+    "5 probirkaga",
+    "10 probirkaga"
+   ],
+   "x": "«Likvor lumbal punksiya bilan steril, shifokor tomonidan 3 probirkaga olinadi: biokimyo, bakteriologiya, sitologiya.»"
+  },
+  {
+   "q": "Likvor va qon namunalari qancha vaqt ichida yetkaziladi?",
+   "c": "1-2 soat ichida",
+   "w": [
+    "24-48 soat ichida",
+    "10 daqiqa ichida",
+    "5-10 soat ichida"
+   ],
+   "x": "«Likvor va qon namunalari xona haroratida 1-2 soat ichida yetkaziladi.»"
+  },
+  {
+   "q": "Meningokokkemiyada qon qachon ekish uchun olinadi?",
+   "c": "antibiotikdan oldin",
+   "w": [
+    "antibiotikdan keyin",
+    "ekishdan keyin",
+    "transportdan keyin"
+   ],
+   "x": "«Meningokokkemiyada antibiotikdan oldin tomirdan 2 namuna (8-10 ml, bolalarda 1-5 ml) qon ekish shishachalariga solinadi.»"
+  },
+  {
+   "q": "Teri elementlari meningokokkni necha foizda ko'rsatadi?",
+   "c": "50-70 foizda",
+   "w": [
+    "60-90 foizda",
+    "5-10 foizda",
+    "1-5 foizda"
+   ],
+   "x": "«Teri elementlari meningokokkni 50-70 foizda ko'rsatadi, antibiotikdan keyin ham saqlanadi.»"
+  },
+  {
+   "q": "Boshqa florani bostirish uchun burun-halqum surtmasi qaysi muhitga ekiladi?",
+   "c": "Tayer-Martin muhitiga",
+   "w": [
+    "shokolad agar muhitiga",
+    "qonli agar muhitiga",
+    "Emes transport muhitiga"
+   ],
+   "x": "«Burun-halqum surtmasi selektiv Tayer-Martin muhitiga ekiladi (boshqa florani bostiradi).»"
+  },
+  {
+   "q": "Tez antigen testlarining sezgirligi qaysi serogruppa uchun past?",
+   "c": "B serogruppa",
+   "w": [
+    "A serogruppa",
+    "C serogruppa",
+    "Y serogruppa"
+   ],
+   "x": "«Antibiotik qabul qilinganidan keyin ham ishlaydi, ammo B serogruppa uchun sezgirligi past.»"
+  },
+  {
+   "q": "Bakterial meningitda likvorda qaysi ko'rsatkich pasaygan?",
+   "c": "glyukoza",
+   "w": [
+    "oqsil",
+    "laktat",
+    "neytrofillar"
+   ],
+   "x": "«oqsil ko'tarilgan (>1 g/l), glyukoza pasaygan (<2,2 mmol/l yoki qon bilan nisbat <0,4), laktat yuqori.»"
+  },
+  {
+   "q": "Qonda prokalsitonin oshishi nimani ko'rsatadi?",
+   "c": "bakterial infeksiyani",
+   "w": [
+    "virus meningitini",
+    "tashuvchilikni",
+    "gonokokk infeksiyasini"
+   ],
+   "x": "«Qonda prokalsitonin va C-reaktiv oqsil oshishi bakterial infeksiyani ko'rsatadi (virus meningitidan farqlash).»"
+  },
+  {
+   "q": "Jamoalarda meningokokk tashuvchilik qancha foizni tashkil qiladi?",
+   "c": "5-30 foiz",
+   "w": [
+    "60-90 foiz",
+    "50-70 foiz",
+    "5-10 foiz"
+   ],
+   "x": "«Tashuvchilik jamoalarda 5-30 foiz.»"
+  },
+  {
+   "q": "Gonokokk qaysi shakarni parchalaydi?",
+   "c": "faqat glyukozani",
+   "w": [
+    "glyukoza va maltozani",
+    "maltoza va laktozani",
+    "laktoza va saxarozani"
+   ],
+   "x": "«Meningokokk glyukoza va maltozani, gonokokk faqat glyukozani parchalaydi; meningokokk polisaxarid kapsulali.»"
+  },
+  {
+   "q": "Meningokokk sifat nazoratida qaysi nazorat shtammi ishlatiladi?",
+   "c": "N. meningitidis ATCC 13090",
+   "w": [
+    "N. gonorrhoeae ATCC 49226",
+    "N. meningitidis ATCC 49226",
+    "N. gonorrhoeae ATCC 13090"
+   ],
+   "x": "«Muhit, CO2 muhiti, reagent va antizardoblar nazorat shtammlari (N. meningitidis ATCC 13090, N. gonorrhoeae ATCC 49226) bilan tekshiriladi.»"
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "036": [
+  {
+   "q": "HDV ko'payishi uchun qaysi virus mavjud bo'lishi shart?",
+   "c": "HBV",
+   "w": [
+    "HCV",
+    "OIV",
+    "gepatit A"
+   ],
+   "x": "«HDV faqat HBV mavjud bo'lganda yuqadi va ko'payadi.»"
+  },
+  {
+   "q": "HDV infeksiyasida paydo bo'ladigan anti-HDV antitelolari qanday ta'sir ko'rsatadi?",
+   "c": "himoya bermaydi",
+   "w": [
+    "himoya immuniteti hosil qiladi",
+    "HBsAg ni yo'qotadi",
+    "ALT ni normallashtiradi"
+   ],
+   "x": "«HDV infeksiyasida IgM va IgG antitelolar paydo bo'ladi (anti-HDV), ammo ular himoya bermaydi.»"
+  },
+  {
+   "q": "Koinfeksiyada (HBV+HDV) bemorlarning qancha qismi tuzaladi?",
+   "c": "90 foiz",
+   "w": [
+    "70 foiz",
+    "20-30 foiz",
+    "10 foiz"
+   ],
+   "x": "«Koinfeksiyada (HBV+HDV) immun javob o'tkir gepatitni chaqiradi, ko'pchilik (90 foiz) tuzaladi»"
+  },
+  {
+   "q": "HBsAg bor bemorda HDV superinfeksiyasi qancha qismida surunkali infeksiyaga o'tadi?",
+   "c": "70-90 foiz",
+   "w": [
+    "90 foiz",
+    "20-30 foiz",
+    "10 foiz"
+   ],
+   "x": "«Superinfeksiyada HBsAg bor bemorda HDV ga immun javob yetarli emas, 70-90 foiz surunkali infeksiya rivojlanadi.»"
+  },
+  {
+   "q": "Gepatit D profilaktikasining asosiy usuli qaysi?",
+   "c": "HBV ga qarshi emlash",
+   "w": [
+    "HDV ga qarshi vaksina",
+    "peginterferon bilan davo",
+    "bulevirtid qabul qilish"
+   ],
+   "x": "«Asosiy chora - HBV ga qarshi emlash (3 doza), ayniqsa chaqaloqlarga tug'ilgandan 24 soat ichida va xavf guruhlariga.»"
+  },
+  {
+   "q": "Peginterferon alfa-2a bilan davo qancha davom ettiriladi?",
+   "c": "48 hafta yoki uzoqroq",
+   "w": [
+    "6 oy yoki uzoqroq",
+    "3 oy yoki uzoqroq",
+    "20 hafta yoki uzoqroq"
+   ],
+   "x": "«Peginterferon alfa-2a (180 mkg haftasiga) 48 hafta yoki uzoqroq, 20-30 foiz bemorda uzoq muddatli virusologik javob.»"
+  },
+  {
+   "q": "Bulevirtid qanday mexanizm bilan ta'sir qiladi?",
+   "c": "HBV va HDV kirishini to'sadi",
+   "w": [
+    "prenillanishni to'sadi",
+    "HBV DNK ni kamaytiradi",
+    "jigar fibrozini sekinlashtiradi"
+   ],
+   "x": "«Bulevirtid (Hepcludex) - NTCP retseptoriga bog'lanib, HBV va HDV kirishini to'sadigan peptid, teri ostiga kuniga 2 mg.»"
+  },
+  {
+   "q": "HBV nukleozid analoglari (tenofovir, entekavir) HDV ga qanday ta'sir qiladi?",
+   "c": "ta'sir qilmaydi",
+   "w": [
+    "RNK ni kamaytiradi",
+    "ALT ni normallashtiradi",
+    "fibrozni sekinlashtiradi"
+   ],
+   "x": "«HBV nukleozid analoglari (tenofovir, entekavir) HDV ga ta'sir qilmaydi, ammo HBV DNK yuqori bo'lsa beriladi.»"
+  },
+  {
+   "q": "Davo vaqtida HDV RNK qancha muddatda kuzatiladi?",
+   "c": "har 3 oyda",
+   "w": [
+    "har 6 oyda",
+    "har 2 oyda",
+    "har 12 oyda"
+   ],
+   "x": "«Davo vaqtida HDV RNK (har 3 oy), ALT, HBsAg, fibroz (elastografiya) kuzatiladi.»"
+  },
+  {
+   "q": "Dekompensatsiyalangan sirroz va GTSK da yagona usul qaysi?",
+   "c": "jigar transplantatsiyasi",
+   "w": [
+    "peginterferon alfa davosi",
+    "bulevirtid bilan davolash",
+    "elastografiya kuzatuvi"
+   ],
+   "x": "«Dekompensatsiyalangan sirroz va GTSK da jigar transplantatsiyasi yagona usul.»"
+  },
+  {
+   "q": "Qaysi bemorlar anti-HDV (umumiy) ga tekshiriladi?",
+   "c": "barcha HBsAg musbat bemorlar",
+   "w": [
+    "barcha emlangan xodimlar",
+    "anti-HBs musbat donorlar",
+    "dekompensatsiyalangan sirrozli bemorlar"
+   ],
+   "x": "«Barcha HBsAg musbat bemorlar anti-HDV (umumiy) ga tekshiriladi, musbat bo'lsa HDV RNK.»"
+  }
+ ],
+ "037": [
+  {
+   "q": "OIV qaysi tana suyuqligi orqali yuqmaydi?",
+   "c": "so'lak",
+   "w": [
+    "qon",
+    "sperma",
+    "ona suti"
+   ],
+   "x": "«So'lak, siydik, ter, ko'z yoshi orqali yuqmaydi.»"
+  },
+  {
+   "q": "Himoyasiz jinsiy aloqada yuqish xavfi eng yuqori bo'lgan yo'l turi qaysi?",
+   "c": "anal",
+   "w": [
+    "vaginal",
+    "og'iz orqali",
+    "parenteral"
+   ],
+   "x": "«Himoyasiz jinsiy aloqada yuqish xavfi yo'l turiga bog'liq: anal (eng yuqori), vaginal, og'iz orqali (kam).»"
+  },
+  {
+   "q": "Onadan bolaga davosiz holatda OIV yuqish xavfi qancha?",
+   "c": "15-45 foiz",
+   "w": [
+    "1-2 foiz",
+    "0,1 foiz",
+    "95 foiz"
+   ],
+   "x": "«perinatal (homiladorlikda, tug'ruqda, emizishda; davosiz 15-45 foiz).»"
+  },
+  {
+   "q": "OIV hujayra membranasi bilan qo'shilishini qaysi oqsil ta'minlaydi?",
+   "c": "gp41",
+   "w": [
+    "gp120",
+    "teskari transkriptaza",
+    "proteaza"
+   ],
+   "x": "«OIV gp120 oqsili bilan CD4 retseptori va koretseptorlar (CCR5, CXCR4) ga bog'lanadi, gp41 yordamida hujayra membranasi bilan qo'shiladi.»"
+  },
+  {
+   "q": "Provirusning yashirin saqlanishi nimaga imkon bermaydi?",
+   "c": "to'liq tuzalishga",
+   "w": [
+    "virus yukini o'lchashga",
+    "antiretrovirus davoga",
+    "serokonversiyaga"
+   ],
+   "x": "«Provirus yashirin saqlanishi (latent rezervuar) davolashni to'liq tuzalishga imkon bermaydi.»"
+  },
+  {
+   "q": "CD4 soni qanday darajadan past bo'lsa, OITS ga o'tish ko'rsatiladi?",
+   "c": "<200 hujayra/mkl",
+   "w": [
+    "<120 hujayra/mkl",
+    "<100 hujayra/mkl",
+    "<20 hujayra/mkl"
+   ],
+   "x": "«CD4 soni <200 hujayra/mkl OITS ga o'tishni ko'rsatadi.»"
+  },
+  {
+   "q": "Antitelolar yuqtirgandan keyin qancha vaqtda paydo bo'ladi (serokonversiya)?",
+   "c": "3-12 haftada",
+   "w": [
+    "2-4 haftada",
+    "1-3 yil ichida",
+    "8-10 yil ichida"
+   ],
+   "x": "«Antitelolar 3-12 haftada paydo bo'ladi (serokonversiya).»"
+  },
+  {
+   "q": "Davolanmagan bemorda belgisiz (latent) davr qancha davom etadi?",
+   "c": "8-10 yil",
+   "w": [
+    "1-3 yil",
+    "2-4 hafta",
+    "3-12 hafta"
+   ],
+   "x": "«Belgisiz (latent) davr davolanmaganda 8-10 yil, virus faol ko'payadi, CD4 asta-sekin kamayadi.»"
+  },
+  {
+   "q": "Antiretrovirus davoda integraza ingibitori sifatida qaysi dori ishlatiladi?",
+   "c": "dolutegravir",
+   "w": [
+    "tenofovir",
+    "lamivudin",
+    "emtritsitabin"
+   ],
+   "x": "«Antiretrovirus davo (ART) - uch dori kombinatsiyasi (integraza ingibitori dolutegravir + 2 NRTI, masalan tenofovir/lamivudin).»"
+  },
+  {
+   "q": "Ekspozitsiyadan keyin ART qancha vaqt ichida boshlanadi?",
+   "c": "72 soat ichida",
+   "w": [
+    "2 soat ichida",
+    "6 oy ichida",
+    "12 hafta ichida"
+   ],
+   "x": "«Ekspozitsiya (igna jarohati, himoyasiz aloqa) dan keyin 72 soat ichida (eng yaxshi 2 soatda) 28 kunlik ART (dolutegravir + tenofovir/emtritsitabin) boshlanadi.»"
+  },
+  {
+   "q": "OIV bilan koinfeksiyada asosiy o'lim sababi qaysi kasallik?",
+   "c": "sil",
+   "w": [
+    "gepatit B",
+    "gepatit C",
+    "kandidoz"
+   ],
+   "x": "«OIV bilan sil (asosiy o'lim sababi), gepatit B va C, jinsiy yo'l bilan yuqadigan infeksiyalar koinfeksiya hosil qiladi.»"
+  }
+ ],
+ "038": [
+  {
+   "q": "OIV qaysi yilda Parij Pasteur institutida ajratildi?",
+   "c": "1983 yilda",
+   "w": [
+    "1981 yilda",
+    "1984 yilda",
+    "1986 yilda"
+   ],
+   "x": "«virus 1983 yilda Parij Pasteur institutida (Montanye va Barre-Sinussi) ajratildi»"
+  },
+  {
+   "q": "OIV genomida kapsid oqsillarini kodlovchi gen qaysi?",
+   "c": "gag",
+   "w": [
+    "pol",
+    "env",
+    "tat"
+   ],
+   "x": "«Strukturaviy genlar: gag (kapsid oqsillari), pol (fermentlar), env (o'ram oqsillari).»"
+  },
+  {
+   "q": "OIV replikatsiya sikli qancha davom etadi?",
+   "c": "24-36 soat",
+   "w": [
+    "30 daqiqa",
+    "1 daqiqa",
+    "72 soat"
+   ],
+   "x": "«Sikl 24-36 soat, kuniga 10 milliardgacha virion hosil bo'lishi mumkin.»"
+  },
+  {
+   "q": "Teskari transkriptazaning xatolik darajasi nima sababdan yuqori?",
+   "c": "xato tuzatish faolligi yo'q",
+   "w": [
+    "proteaza bilan yetilmaydi",
+    "integraza provirusni kiritmaydi",
+    "gp41 qo'shilishni buzadi"
+   ],
+   "x": "«Teskari transkriptaza RNK shablondan DNK sintez qiladi, xato tuzatish (korrektura) faolligi yo'q»"
+  },
+  {
+   "q": "CCR5 delta32 mutatsiyasi gomozigota shaxslarda qanday natija beradi?",
+   "c": "infeksiyaga chidamli bo'ladi",
+   "w": [
+    "infeksiyaga sezgir bo'ladi",
+    "latent rezervuar hosil bo'ladi",
+    "dori qarshiligi rivojlanadi"
+   ],
+   "x": "«CCR5 delta32 mutatsiyasi bor shaxslar (gomozigota) infeksiyaga chidamli.»"
+  },
+  {
+   "q": "OIV qaysi ta'sirlarga nisbatan chidamli?",
+   "c": "ultrabinafsha va gamma-nurlarga",
+   "w": [
+    "spirt va vodorod peroksidga",
+    "formalin va efir ta'sirida",
+    "70 foizli spirt va formalinga"
+   ],
+   "x": "«Ultrabinafsha va gamma-nurlarga nisbatan chidamli.»"
+  },
+  {
+   "q": "Miyaga virus kirishi qaysi hujayralar orqali amalga oshadi?",
+   "c": "mikrogliya",
+   "w": [
+    "dendritik hujayralar",
+    "monotsitlar",
+    "T-limfotsitlar"
+   ],
+   "x": "«miyaga virus kirishi mikrogliya orqali.»"
+  },
+  {
+   "q": "Lenakapavir dori nishonlari ichida qaysi guruhga kiradi?",
+   "c": "kapsid ingibitori",
+   "w": [
+    "proteaza ingibitori",
+    "integraza ingibitori",
+    "kirish ingibitori"
+   ],
+   "x": "«kirish (maravirok, enfuvirtid), kapsid ingibitori (lenakapavir).»"
+  },
+  {
+   "q": "Igna jarohatidan OIV yuqish xavfi qancha?",
+   "c": "0,3 foiz",
+   "w": [
+    "0,09 foiz",
+    "0,1-1 foiz",
+    "0,5 foiz"
+   ],
+   "x": "«Igna jarohatidan yuqish xavfi taxminan 0,3 foiz, shilliq qavat ta'sirida 0,09 foiz.»"
+  },
+  {
+   "q": "Virus yuki aniqlanmaydigan bo'lsa (6 oydan ortiq), yuqish xavfi qanday bo'ladi?",
+   "c": "xavf yo'q",
+   "w": [
+    "xavf past",
+    "xavf yuqori",
+    "0,3 foiz"
+   ],
+   "x": "«Davo bilan virus yuki aniqlanmaydigan bo'lsa (6 oydan ortiq), yuqish xavfi yo'q (U=U).»"
+  },
+  {
+   "q": "OIV qaynatilganda qancha vaqtda inaktivatsiya bo'ladi?",
+   "c": "1 daqiqada",
+   "w": [
+    "30 daqiqada",
+    "24-36 soat ichida",
+    "72 soat ichida"
+   ],
+   "x": "«glutaraldegid, qaynatish (1 daqiqa).»"
+  }
+ ],
+ "039": [
+  {
+   "q": "IV avlod skrining testi qaysi markerlarni bir vaqtda aniqlaydi?",
+   "c": "antitelo va p24 antigen",
+   "w": [
+    "RNK va proviral DNK",
+    "gp160 va gp41 bandlar",
+    "CD4 va virus yuki"
+   ],
+   "x": "«Skrining: IV avlod ELISA yoki xemilyuminessensiya (anti-OIV 1/2 antitelo + p24 antigen bir vaqtda), serokonversiya davrini 2-3 haftagacha qisqartiradi.»"
+  },
+  {
+   "q": "Immunoblotda musbat natija uchun kamida nechta env bandi kerak?",
+   "c": "2 ta env bandi",
+   "w": [
+    "1 ta env bandi",
+    "3 ta env bandi",
+    "4 ta gag bandi"
+   ],
+   "x": "«Musbat natija: kamida 2 ta env bandi (gp160, gp120, gp41) ± gag va pol.»"
+  },
+  {
+   "q": "Qaysi material OIV tashxisi uchun eng ko'p ishlatiladi?",
+   "c": "zardob",
+   "w": [
+    "so'lak",
+    "siydik",
+    "likvor"
+   ],
+   "x": "«Zardob eng ko'p ishlatiladi.»"
+  },
+  {
+   "q": "Zardob 2-8 °C da necha kun saqlanadi?",
+   "c": "5 kun",
+   "w": [
+    "24 soat",
+    "2-4 hafta",
+    "3 oy ichida"
+   ],
+   "x": "«Venadan 5 ml qon steril probirkaga olinadi, zardob 2-8 °C da 5 kun, uzoq saqlash -20 °C.»"
+  },
+  {
+   "q": "Bolalarda tashxis qaysi usul bilan qo'yiladi?",
+   "c": "proviral DNK PZR",
+   "w": [
+    "immunoblot testi",
+    "IV avlod ELISA",
+    "serologik skrining"
+   ],
+   "x": "«Tashxis proviral DNK yoki OIV RNK PZR bilan (6 hafta, qayta tasdiqlash).»"
+  },
+  {
+   "q": "OIV RNK real-vaqt PZR nima uchun ishlatiladi?",
+   "c": "virus yuki va davo kuzatuvi",
+   "w": [
+    "chaqaloq tashxisi",
+    "qarshilikni sekvenslash",
+    "antitelo aniqlash"
+   ],
+   "x": "«OIV RNK real-vaqt PZR (virus yuki, tashxis va davo kuzatuvi), proviral DNK PZR (chaqaloq tashxisi), genotipik qarshilik testi (sekvenslash).»"
+  },
+  {
+   "q": "O'tkir OIV infeksiyasida antitelolar hali yo'q bo'lganda qaysi testlar musbat bo'ladi?",
+   "c": "p24 antigen va OIV RNK",
+   "w": [
+    "gp160 va gp41 bandlari",
+    "antitelo va immunoblot",
+    "yolg'on musbat natija"
+   ],
+   "x": "«O'tkir OIV infeksiyasida antitelolar hali yo'q, ammo p24 antigen va OIV RNK musbat.»"
+  },
+  {
+   "q": "Qaysi holat yolg'on musbat natijaga sabab bo'ladi?",
+   "c": "homiladorlik",
+   "w": [
+    "oyna davri",
+    "immunosupressiya",
+    "erta boshlangan davo"
+   ],
+   "x": "«Yolg'on musbat: autoimmun kasalliklar, homiladorlik, vaksinalar, boshqa infeksiyalar, ko'p marta qon quyish.»"
+  },
+  {
+   "q": "Skrining testi musbat bo'lsa, bu nimani anglatadi?",
+   "c": "tashxis emas, tasdiqlash zarur",
+   "w": [
+    "OIV tashxisi tasdiqlangan",
+    "davo darhol boshlanadi",
+    "natija yolg'on manfiy"
+   ],
+   "x": "«Skrining musbat - tashxis emas, tasdiqlash zarur.»"
+  },
+  {
+   "q": "Jarohatdan keyin PEP qancha vaqt ichida boshlanadi?",
+   "c": "72 soat ichida",
+   "w": [
+    "24 soat ichida",
+    "5 kun ichida",
+    "15-30 daqiqa ichida"
+   ],
+   "x": "«Jarohatdan keyin darhol yuvish, 72 soat ichida PEP.»"
+  }
+ ],
+ "040": [
+  {
+   "q": "Odamda saraton kasalliklarining qancha qismi viruslar bilan bog'liq?",
+   "c": "12-15 foiz",
+   "w": [
+    "2-5 foiz",
+    "80 foiz",
+    "20-60 foiz"
+   ],
+   "x": "«Odamda taxminan 12-15 foiz saraton kasalliklari viruslar bilan bog'liq.»"
+  },
+  {
+   "q": "Ruos 1911 yilda qaysi virusni kashf qildi?",
+   "c": "tovuq sarkomasi virusini",
+   "w": [
+    "Burkitt limfomasi virusini",
+    "HTLV-1 virusini",
+    "Kaposi sarkomasi virusini"
+   ],
+   "x": "«1911 yilda Ruos tovuq sarkomasi virusini (Rous sarcoma virus) kashf qildi (Nobel 1966).»"
+  },
+  {
+   "q": "Birinchi odam retrovirusi sifatida qaysi virus topilgan?",
+   "c": "HTLV-1 retrovirusi",
+   "w": [
+    "HPV papillomavirusi",
+    "EBV gerpesvirusi",
+    "HBV gepadnavirusi"
+   ],
+   "x": "«1981 yilda HTLV-1 birinchi odam retrovirusi sifatida topildi.»"
+  },
+  {
+   "q": "HPV E6 oqsili qaysi oqsilni parchalaydi?",
+   "c": "p53 oqsili",
+   "w": [
+    "Rb oqsili",
+    "Tax oqsili",
+    "LANA oqsili"
+   ],
+   "x": "«HPV E6 (p53 ni parchalaydi) va E7 (Rb ni inaktivatsiya qiladi)»"
+  },
+  {
+   "q": "Yuqori xavfli HPV turlari qaysi saratonning deyarli barcha holatlariga sabab?",
+   "c": "bachadon bo'yni saratoni",
+   "w": [
+    "jigar saratoni",
+    "nazofarengeal saraton",
+    "Kaposi sarkomasi"
+   ],
+   "x": "«Yuqori xavfli HPV (16, 18, 31, 33, 45) bachadon bo'yni saratonining deyarli barcha holatlariga sabab.»"
+  },
+  {
+   "q": "KSHV (HHV-8) qaysi o'smani chaqiradi?",
+   "c": "Kaposi sarkomasi",
+   "w": [
+    "Burkitt limfomasi",
+    "T-hujayrali leykoz",
+    "Merkel hujayrali karsinoma"
+   ],
+   "x": "«KSHV (HHV-8) Kaposi sarkomasi, birlamchi efuziya limfomasi va Kastleman kasalligini chaqiradi.»"
+  },
+  {
+   "q": "HTLV-1 hujayra o'sishini qaysi oqsil orqali rag'batlantiradi?",
+   "c": "Tax oqsili",
+   "w": [
+    "HBx oqsili",
+    "E7 oqsili",
+    "LANA oqsili"
+   ],
+   "x": "«Tax oqsili hujayra o'sishini rag'batlantiradi.»"
+  },
+  {
+   "q": "Merkel hujayrali karsinomaning qancha qismiga MCPyV sabab bo'ladi?",
+   "c": "80 foiz",
+   "w": [
+    "12-15 foiz",
+    "2-5 foiz",
+    "20-60 foiz"
+   ],
+   "x": "«Merkel hujayrali poliomavirus (MCPyV) teri neyroendokrin o'smasi - Merkel hujayrali karsinomaning ko'p holatiga sabab (80 foiz).»"
+  },
+  {
+   "q": "HPV vaksinasi qaysi yoshdagi qizlarga qilinadi?",
+   "c": "9-14 yosh qizlar",
+   "w": [
+    "10-20 yosh qizlar",
+    "20-60 yosh qizlar",
+    "12-15 yosh qizlar"
+   ],
+   "x": "«HPV vaksinasi (9-14 yosh qizlar, 2 doza, bachadon bo'yni saratoni).»"
+  },
+  {
+   "q": "Sirrozli bemorlarda ultratovush va AFP qancha muddatda o'tkaziladi?",
+   "c": "har 6 oyda",
+   "w": [
+    "har 12 oyda",
+    "har 3 oyda",
+    "har 10 yilda"
+   ],
+   "x": "«jigar saratoni uchun xavf guruhlarida (sirroz) ultratovush va AFP har 6 oyda.»"
+  },
+  {
+   "q": "HCV jigar saratonini qaysi mexanizm orqali chaqiradi?",
+   "c": "surunkali yallig'lanish va fibroz",
+   "w": [
+    "provirus integratsiyasi orqali",
+    "HBx oqsili va integratsiya",
+    "Tax oqsili va transformatsiya"
+   ],
+   "x": "«HBV genomi integratsiyalanadi (HBx oqsili), HCV surunkali yallig'lanish va fibroz orqali.»"
+  }
+ ]
+}

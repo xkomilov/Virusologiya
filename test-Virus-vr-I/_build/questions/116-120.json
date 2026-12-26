@@ -1,0 +1,562 @@
+{
+  "116": [
+    {
+      "q": "PZR qaysi yilda ixtiro qilingan?",
+      "c": "1983-yilda",
+      "w": [
+        "2004-yilda",
+        "2013-yilda",
+        "2021-yilda"
+      ],
+      "x": "«U Kerri Mullis tomonidan 1983-yilda ixtiro qilingan.»"
+    },
+    {
+      "q": "Denaturatsiya bosqichida aralashma qanday haroratgacha qizdiriladi?",
+      "c": "94–95 °C gacha",
+      "w": [
+        "50–65 °C gacha",
+        "42–55 °C gacha",
+        "3–5 °C gacha"
+      ],
+      "x": "«Aralashma 94–95 °C gacha qizdiriladi»"
+    },
+    {
+      "q": "Uzayish bosqichida harorat qancha bo'ladi?",
+      "c": "72 °C ga ko'tariladi",
+      "w": [
+        "50–65 °C gacha tushiriladi",
+        "94–95 °C gacha qizdiriladi",
+        "42–55 °C da o'tadi"
+      ],
+      "x": "«Harorat 72 °C ga ko'tariladi, Taq polimeraza praymerning 3' uchidan boshlab dNTP larni qo'shib, yangi komplementar zanjir sintezlaydi»"
+    },
+    {
+      "q": "Praymerlarning komplementar qismga birikishi qanday ataladi?",
+      "c": "annealing",
+      "w": [
+        "extension",
+        "denaturatsiya",
+        "lizis"
+      ],
+      "x": "«praymerlar bir zanjirli DNK ning komplementar qismiga birikadi (annealing)»"
+    },
+    {
+      "q": "Birikish harorati juda past bo'lsa, nima yuz beradi?",
+      "c": "nospesifik birikish",
+      "w": [
+        "zanjirlar ajralmasligi",
+        "polimeraza faolligi pasayishi",
+        "praymer birikishi kamayishi"
+      ],
+      "x": "«Pastroq harorat nospesifik birikishga, ya'ni noto'g'ri mahsulotlarga, olib keladi»"
+    },
+    {
+      "q": "Taq polimeraza tezligi qancha?",
+      "c": "taxminan 1000 nukleotid/daqiqa",
+      "w": [
+        "taxminan 1000 nukleotid/soniya",
+        "taxminan 100 nukleotid/daqiqa",
+        "taxminan 25 nukleotid/daqiqa"
+      ],
+      "x": "«Polimeraza tezligi taxminan 1000 nukleotid/daqiqa.»"
+    },
+    {
+      "q": "Praymerlarning uzunligi qancha bo'ladi?",
+      "c": "18–25 nukleotid",
+      "w": [
+        "40–60 nukleotid",
+        "25–40 nukleotid",
+        "10–50 nukleotid"
+      ],
+      "x": "«ikkita praymer (to'g'ri va teskari, 18–25 nukleotid)»"
+    },
+    {
+      "q": "Real vaqtli PZRda Ct nusxalar soniga qanday mutanosib?",
+      "c": "teskari mutanosib",
+      "w": [
+        "to'g'ri mutanosib",
+        "eksponensial mutanosib",
+        "bog'liq emas"
+      ],
+      "x": "«Floresensiya ma'lum chegaradan o'tgan tsikl (Ct) nusxalar soniga teskari mutanosib.»"
+    },
+    {
+      "q": "Teskari transkriptaza RNK dan qanday mahsulot sintezlaydi?",
+      "c": "cDNA",
+      "w": [
+        "amplikon",
+        "praymer",
+        "zond"
+      ],
+      "x": "«RNK viruslari uchun avval teskari transkriptaza RNK dan komplementar DNK, ya'ni cDNA, sintezlaydi»"
+    },
+    {
+      "q": "Manfiy nazorat nimani ko'rsatadi?",
+      "c": "kontaminatsiyani",
+      "w": [
+        "reaksiya ishlashini",
+        "ekstraksiya sifatini",
+        "polimeraza faolligini"
+      ],
+      "x": "«Musbat nazorat reaksiya ishlashini, manfiy nazorat kontaminatsiyani, ichki nazorat ingibitor va ekstraksiya sifatini ko'rsatadi.»"
+    },
+    {
+      "q": "Amplikon kontaminatsiyasi qanday natijaga olib keladi?",
+      "c": "noto'g'ri musbat natija",
+      "w": [
+        "noto'g'ri manfiy natija",
+        "plato holati",
+        "nospesifik chiziq"
+      ],
+      "x": "«oldingi reaksiya mahsuloti (amplikon) kontaminatsiyasi noto'g'ri musbat natija beradi»"
+    }
+  ],
+  "117": [
+    {
+      "q": "Gepatit B ning inkubatsiya davri qancha?",
+      "c": "45–180 kun",
+      "w": [
+        "1–4 kun",
+        "10–14 kun",
+        "haftalardan yillargacha"
+      ],
+      "x": "«gepatit B 45–180 kun»"
+    },
+    {
+      "q": "Prodromal davr qanday belgilar bilan kechadi?",
+      "c": "umumiy nospesifik belgilar",
+      "w": [
+        "xarakterli belgilar",
+        "belgilarning yo'qolishi",
+        "belgisiz ko'payish"
+      ],
+      "x": "«prodromal (umumiy nospesifik belgilar: holsizlik, isitma)»"
+    },
+    {
+      "q": "Qaysi viruslar latent infeksiya beradi?",
+      "c": "HSV, VZV, CMV, EBV",
+      "w": [
+        "HTLV, OIV, gepatit C",
+        "gripp, qizamiq, rotavirus",
+        "JC virus, qizamiq virusi"
+      ],
+      "x": "«Gerpesviruslar (HSV, VZV, CMV, EBV) shunday: labial gerpes, belbog'li temiratki.»"
+    },
+    {
+      "q": "Surunkali infeksiyada virus organizmda qancha saqlanadi?",
+      "c": "oylar, yillar",
+      "w": [
+        "kunlar, haftalar",
+        "inkubatsiya oxirigacha",
+        "tuzalish davrigacha"
+      ],
+      "x": "«Surunkali infeksiyada virus organizmda uzoq (oylar, yillar) saqlanadi»"
+    },
+    {
+      "q": "Subakut sklerozlovchi panensefalit qaysi virus bilan bog'liq?",
+      "c": "qizamiq virusi",
+      "w": [
+        "JC virus",
+        "sitomegalovirus",
+        "poliovirus"
+      ],
+      "x": "«subakut sklerozlovchi panensefalit (qizamiq virusi), progressiv multifokal leykoensefalopatiya (JC virus)»"
+    },
+    {
+      "q": "Poliomielitda belgisiz shakl necha foizni tashkil qiladi?",
+      "c": "90–95 foiz",
+      "w": [
+        "80 foiz",
+        "10–14 foiz",
+        "1–4 foiz"
+      ],
+      "x": "«poliomielit 90–95 foiz, gepatit A bolalarda, G'arbiy Nil 80 foiz»"
+    },
+    {
+      "q": "Infeksiyaning global tarqalishi qanday ataladi?",
+      "c": "pandemiya",
+      "w": [
+        "epidemiya",
+        "sporadik holat",
+        "epidemik chiqish"
+      ],
+      "x": "«Epidemik jarayon sporadik holatlar, epidemik chiqishlar (outbreak), epidemiya (hududda keng tarqalish) va pandemiya (global) shakllarida.»"
+    },
+    {
+      "q": "Infeksiyaning tarqalishi qaysi ko'rsatkich bilan baholanadi?",
+      "c": "reproduksiya soni (R0)",
+      "w": [
+        "virus yuklamasi (PZR)",
+        "jigar fermentlari dinamikasi",
+        "inkubatsiya davri davomiyligi"
+      ],
+      "x": "«Infeksiyaning tarqalishi bazaviy reproduksiya soni (R0) bilan baholanadi.»"
+    },
+    {
+      "q": "CCR5 mutatsiyasi qaysi infeksiyada natijaga ta'sir qiladi?",
+      "c": "OIV infeksiyasida",
+      "w": [
+        "gepatit B infeksiyasida",
+        "qizamiq infeksiyasida",
+        "gripp infeksiyasida"
+      ],
+      "x": "«genetik moyillik (CCR5 mutatsiyasi OIV da)»"
+    },
+    {
+      "q": "Fulminant shakl qaysi kasalliklarda uchraydi?",
+      "c": "fulminant gepatit, Ebola",
+      "w": [
+        "suvchechak, rotavirus",
+        "qizamiq, qizilcha",
+        "labial gerpes, temiratki"
+      ],
+      "x": "«Fulminant (chaqmoqdek) shakl tez rivojlanadi va o'limga olib keladi (fulminant gepatit, Ebola).»"
+    },
+    {
+      "q": "Qaysi viruslar neyrotrop hisoblanadi?",
+      "c": "quturish, poliovirus",
+      "w": [
+        "gripp, rinovirus",
+        "suvchechak, sitomegalovirus",
+        "OIV, HTLV"
+      ],
+      "x": "«Neyrotrop viruslar (quturish, poliovirus) asab bo'ylab yoki qon orqali markaziy asab tizimiga o'tadi.»"
+    }
+  ],
+  "118": [
+    {
+      "q": "IXLT da o'lchanadigan signal qanday bo'ladi?",
+      "c": "xemilyuminessensiya",
+      "w": [
+        "kolorimetrik signal",
+        "floresensiya",
+        "radioaktiv nurlanish"
+      ],
+      "x": "«o'lchanadigan signal rang emas, balki xemilyuminessensiya, ya'ni kimyoviy reaksiyada hosil bo'ladigan yorug'lik.»"
+    },
+    {
+      "q": "Yorug'lik signali qaysi qurilma yordamida o'lchanadi?",
+      "c": "luminometr",
+      "w": [
+        "kartridj",
+        "shtrixkod",
+        "kalibrator"
+      ],
+      "x": "«Yorug'lik luminometr yordamida nisbiy yorug'lik birliklarida (RLU) o'lchanadi.»"
+    },
+    {
+      "q": "Akridinium efiri qaysi ta'sirda yorug'lik chiqaradi?",
+      "c": "ishqoriy peroksid",
+      "w": [
+        "gorchitsa peroksidazasi",
+        "luminol hosilalari",
+        "magnit maydon"
+      ],
+      "x": "«Akridinium efiri ishqoriy peroksid ta'sirida yorug'lik chiqaradi»"
+    },
+    {
+      "q": "Magnit mikrozarrachalar tahlil vaqtini qancha qiladi?",
+      "c": "30–40 daqiqa",
+      "w": [
+        "bir soatda",
+        "4–6 daqiqa",
+        "30–40 soniya"
+      ],
+      "x": "«Bu plastinkali immunoferment tahliliga nisbatan tahlil vaqtini (30–40 daqiqa) qisqartiradi.»"
+    },
+    {
+      "q": "Sendvich format qaysi analitni aniqlash uchun ishlatiladi?",
+      "c": "antigenlarni (p24, HBsAg)",
+      "w": [
+        "gormonlarni",
+        "kichik molekulalarni",
+        "IgM antitelolarni"
+      ],
+      "x": "«Sendvich format antigenni (masalan, p24, HBsAg) aniqlash uchun ishlatiladi.»"
+    },
+    {
+      "q": "IgM aniqlash formati qanday ataladi?",
+      "c": "m-capture",
+      "w": [
+        "sendvich",
+        "raqobatli",
+        "bilvosita"
+      ],
+      "x": "«IgM aniqlashda antitelo-ushlash (m-capture) formati ishlatiladi»"
+    },
+    {
+      "q": "Raqobatli format qaysi analitlar uchun ishlatiladi?",
+      "c": "bitta epitopli analitlar",
+      "w": [
+        "ikki epitopli antigenlar",
+        "zardobdagi IgG antitelolar",
+        "tirik virus zarrachalari"
+      ],
+      "x": "«Raqobatli format kichik molekulalar yoki bitta epitopli analitlar uchun ishlatiladi»"
+    },
+    {
+      "q": "IXLT aniqlash chegarasi qaysi darajada bo'ladi?",
+      "c": "pikogramm/ml darajasi",
+      "w": [
+        "kalibrator darajasi",
+        "nazorat namunasi darajasi",
+        "kesish nuqtasi darajasi"
+      ],
+      "x": "«Aniqlash chegarasi past (pikogramm/ml darajasi).»"
+    },
+    {
+      "q": "Noto'g'ri musbat natijaga qaysi omil sabab bo'ladi?",
+      "c": "revmatoid omil",
+      "w": [
+        "hook effekti",
+        "erta infeksiya",
+        "reagent muddati"
+      ],
+      "x": "«Noto'g'ri musbat natija o'zaro reaksiya, revmatoid omil, geterofil antitelolar va autoantitelolar tufayli bo'lishi mumkin.»"
+    },
+    {
+      "q": "Biotin yuqori dozalari qaysi tizimlarda xalaqit beradi?",
+      "c": "biotin-streptavidin tizimlarida",
+      "w": [
+        "ferment belgili tizimlarda",
+        "magnit yuvish tizimlarida",
+        "kartridj tizimlarida"
+      ],
+      "x": "«xalaqitlar (biotin yuqori dozalari biotin-streptavidin tizimlarida)»"
+    },
+    {
+      "q": "Sifat nazorati natijalari qaysi diagrammalarda kuzatiladi?",
+      "c": "Levi-Jennings diagrammalarida",
+      "w": [
+        "kalibrovka egri chizig'ida",
+        "signal/kesish nisbatida",
+        "kesish nuqtasi diagrammasida"
+      ],
+      "x": "«Natijalar Levi-Jennings diagrammalarida kuzatiladi.»"
+    }
+  ],
+  "119": [
+    {
+      "q": "Passiv immunizatsiya himoyasi qancha davom etadi?",
+      "c": "haftalar-oylar",
+      "w": [
+        "yillar, ba'zan umr bo'yi",
+        "kunlar-haftalar",
+        "bir necha doza"
+      ],
+      "x": "«Passiv immunizatsiya himoyasi vaqtinchalik (haftalar-oylar) va qayta kiritishni talab qiladi.»"
+    },
+    {
+      "q": "Faol immunizatsiyaning asosiy ustunligi nima?",
+      "c": "himoya davomiyligi",
+      "w": [
+        "darhol himoya boshlanishi",
+        "kontaktdan keyingi qo'llanish",
+        "immun tanqislikda qo'llanish"
+      ],
+      "x": "«Faol immunizatsiyaning birinchi va asosiy ustunligi himoya davomiyligi: yillar, ba'zan umr bo'yi»"
+    },
+    {
+      "q": "Qaysi usul immun xotira hosil qilmaydi?",
+      "c": "passiv immunizatsiya",
+      "w": [
+        "faol immunizatsiya",
+        "revaksinatsiya",
+        "tirik vaksina"
+      ],
+      "x": "«Passiv immunizatsiya xotira hosil qilmaydi, antitelolar yo'qolgach himoya tugaydi.»"
+    },
+    {
+      "q": "Passiv immunizatsiyaning ustunligi nima?",
+      "c": "darhol himoya",
+      "w": [
+        "umr bo'yi himoya",
+        "immun xotira",
+        "jamoaviy immunitet"
+      ],
+      "x": "«Passiv immunizatsiyaning ustunligi darhol himoya: kontaktdan keyin (quturish, gepatit B, suvchechak, qoqshol)»"
+    },
+    {
+      "q": "Faol immunizatsiya yuqori qamrovda nimani hosil qiladi?",
+      "c": "jamoaviy immunitetni",
+      "w": [
+        "passiv immunitetni",
+        "immunoglobulinni",
+        "sarum kasalligini"
+      ],
+      "x": "«Faol immunizatsiya yuqori qamrovda jamoaviy immunitet hosil qiladi»"
+    },
+    {
+      "q": "Hayvon zardobida qaysi asorat xavfi mavjud?",
+      "c": "sarum kasalligi",
+      "w": [
+        "mahalliy reaksiya",
+        "isitma",
+        "qarshi ko'rsatma"
+      ],
+      "x": "«Passiv immunizatsiya sarum kasalligi (hayvon zardobida), allergik reaksiyalar, anafilaksiya va kam hollarda donor qon bilan infeksiya yuqish»"
+    },
+    {
+      "q": "Gepatit B uchun himoya titri qanday?",
+      "c": "10 mIU/ml dan yuqori",
+      "w": [
+        "0,5 IU/ml dan yuqori",
+        "10 IU/ml dan yuqori",
+        "0,5 mIU/ml dan yuqori"
+      ],
+      "x": "«gepatit B uchun anti-HBs (10 mIU/ml dan yuqori)»"
+    },
+    {
+      "q": "Immunoglobulin vaksina antigenini neytrallamasligi uchun qanday kiritiladi?",
+      "c": "turli joylarga qo'yiladi",
+      "w": [
+        "emlash kalendari bo'yicha kiritiladi",
+        "vaksinadan keyin kiritiladi",
+        "bir necha oy kechiktiriladi"
+      ],
+      "x": "«Immunoglobulin vaksina antigenini neytrallamasligi uchun turli joylarga qo'yiladi.»"
+    },
+    {
+      "q": "Nirsevimab qanday himoya beradi?",
+      "c": "bir mavsumlik himoya",
+      "w": [
+        "umr bo'yi himoya",
+        "qisqa muddatli himoya",
+        "darhol faol himoya"
+      ],
+      "x": "«Monoklonal antitelolar uzoq yarim yemirilish davri bilan (nirsevimab) bir mavsumlik passiv himoya beradi»"
+    },
+    {
+      "q": "Onadan platsenta orqali o'tgan immunitet qaysi turga kiradi?",
+      "c": "tabiiy passiv",
+      "w": [
+        "tabiiy faol",
+        "sun'iy faol",
+        "sun'iy passiv"
+      ],
+      "x": "«tabiiy (infeksiyadan keyin faol, onadan platsenta va sut orqali passiv) va sun'iy (vaksinadan faol, immunoglobulindan passiv)»"
+    },
+    {
+      "q": "Immunoglobulin va monoklonal antitelolar nima uchun qimmat?",
+      "c": "donor plazma yoki biotexnologiya",
+      "w": [
+        "tirik susaytirilgan vaksina",
+        "hayvon zardobi",
+        "anatoksin kiritish"
+      ],
+      "x": "«Immunoglobulin va monoklonal antitelolar qimmat (donor plazma yoki biotexnologiya), cheklangan miqdorda»"
+    }
+  ],
+  "120": [
+    {
+      "q": "Gripp virusining antigen shifti qaysi mexanizm natijasi?",
+      "c": "reassortatsiya",
+      "w": [
+        "nusxa tanlash",
+        "fenotipik aralashuv",
+        "gomolog rekombinatsiya"
+      ],
+      "x": "«Gripp virusining antigen shifti reassortatsiya natijasi»"
+    },
+    {
+      "q": "Fenotipik aralashuvda nima o'zgarmaydi?",
+      "c": "genotip",
+      "w": [
+        "genom uzunligi",
+        "antigen",
+        "nuklein kislota bo'laklari"
+      ],
+      "x": "«fenotipik aralashuv (genotip o'zgarmaydi)»"
+    },
+    {
+      "q": "Nusxa tanlash mexanizmida RNK polimeraza nima qiladi?",
+      "c": "boshqa matritsaga sakraydi",
+      "w": [
+        "segmentlarni almashtiradi",
+        "genom izomerlarini hosil qiladi",
+        "ota-virus genlarini birlashtiradi"
+      ],
+      "x": "«RNK polimeraza matritsa RNK dan sintez paytida boshqa matritsaga sakraydi va sintezni davom ettiradi.»"
+    },
+    {
+      "q": "Reassortatsiya qaysi viruslarda sodir bo'ladi?",
+      "c": "segmentlangan genomli viruslarda",
+      "w": [
+        "poksviruslar va adenoviruslarda",
+        "pikornaviruslar va koronaviruslarda",
+        "gerpesviruslar va papilloma viruslarida"
+      ],
+      "x": "«Reassortatsiya segmentlangan genomli viruslarda (gripp, rotavirus, bunyaviruslar, arenaviruslar) sodir bo'ladi»"
+    },
+    {
+      "q": "Gerpes simpleks virusida genom izomerlari nima natijasida paydo bo'ladi?",
+      "c": "rekombinatsiya natijasida",
+      "w": [
+        "mutatsiya natijasida",
+        "reassortatsiya natijasida",
+        "superinfeksiya natijasida"
+      ],
+      "x": "«Gerpes simpleks virusida genom izomerlari (L va S segmentlar inversiyasi) rekombinatsiya natijasida paydo bo'ladi.»"
+    },
+    {
+      "q": "OIV virioni nechta RNK nusxasini saqlaydi?",
+      "c": "ikkita RNK nusxasi",
+      "w": [
+        "ikkita RNK segmenti",
+        "8 ta RNK segmenti",
+        "ikkita DNK nusxasi"
+      ],
+      "x": "«virion ikkita RNK nusxasini saqlaydi, teskari transkriptaza ular orasida sakraydi»"
+    },
+    {
+      "q": "Qaysi variant ikki omikron variantining rekombinatsiyasi natijasida paydo bo'lgan?",
+      "c": "XBB",
+      "w": [
+        "CRF01_AE",
+        "CRF02_AG",
+        "cVDPV"
+      ],
+      "x": "«SARS-CoV-2 ning ayrim variantlari (rekombinant XBB) ikki omikron variantining rekombinatsiyasi natijasida paydo bo'lgan.»"
+    },
+    {
+      "q": "Sabin shtammlari virulentlikni qanday tiklaydi?",
+      "c": "rekombinatsiya va mutatsiya orqali",
+      "w": [
+        "reassortatsiya va segmentlar orqali",
+        "fenotipik aralashuv orqali",
+        "teskari genetika orqali"
+      ],
+      "x": "«rekombinatsiya (boshqa enteroviruslar bilan) va mutatsiya orqali virulentlikni tiklab»"
+    },
+    {
+      "q": "Poliomielit uchun qaysi yangi barqaror og'iz vaksina ishlab chiqildi?",
+      "c": "nOPV2",
+      "w": [
+        "cVDPV",
+        "CRF01_AE",
+        "XBB"
+      ],
+      "x": "«yangi barqaror og'iz vaksina (nOPV2) ishlab chiqildi»"
+    },
+    {
+      "q": "Filogenetik daraxtlarda rekombinatsiya belgisi nima?",
+      "c": "genom sohalarining mos kelmasligi",
+      "w": [
+        "genom uzunligining saqlanishi",
+        "segmentlar almashinuvi",
+        "aralash infeksiya holati"
+      ],
+      "x": "«Turli genom sohalarining filogenetik daraxtlarda mos kelmasligi rekombinatsiya belgisi.»"
+    },
+    {
+      "q": "Retroviruslar o'tkir transformatsiyalovchi viruslarni qanday hosil qiladi?",
+      "c": "hujayra onkogenlarini qo'shib",
+      "w": [
+        "segmentlarni aralashtirib",
+        "genom izomerlarini hosil qilib",
+        "matritsaga sakrab"
+      ],
+      "x": "«Retroviruslar hujayra onkogenlarini rekombinatsiya orqali o'z genomiga qo'shib, o'tkir transformatsiyalovchi viruslar hosil qiladi.»"
+    }
+  ]
+}

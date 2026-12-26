@@ -1,0 +1,140 @@
+{
+ "number": 121,
+ "title": "121. Nuklein kislotalarning asosiy komponentlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nuklein kislotalar (DNK va RNK) irsiy axborotni saqlash, uzatish va ifodalash vazifasini bajaruvchi biopolimerlar. Ular nukleotidlardan tuzilgan bo'lib, har bir nukleotid azotli asos, pentoza shakar va fosfat guruhidan iborat. Viruslarda genom DNK yoki RNK dan tashkil topadi. [1, 2]",
+    "Ushbu mavzuda nukleotid tuzilishi, azotli asoslar (purinlar va pirimidinlar), pentozalar, fosfodiefir bog'i, DNK va RNK farqlari, komplementarlik, vodorod bog'lari, zanjir tuzilishi, virus genomlari, nuklein kislotalarni aniqlash usullari va xususiyatlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nukleotidning tuzilishi",
+   "content": [
+    "Nukleotid uch qismdan iborat: azotli asos, pentoza (besh uglerodli shakar) va fosfat qoldig'i. Azotli asos shakarning 1' uglerodiga (N-glikozid bog'), fosfat 5' uglerodiga (efir bog') birikadi. Asos va shakardan iborat birikma nukleozid deyiladi. [1, 3]",
+    "Nukleotidlar nuklein kislotalarning qurilish bloklari, shuningdek energiya tashuvchisi (ATF), signal molekulalari (cAMF) va koenzimlar tarkibiga ham kiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Azotli asoslar",
+   "content": [
+    "Azotli asoslar ikki guruhga bo'linadi: purinlar (adenin A, guanin G; ikki halqali) va pirimidinlar (sitozin C, timin T, uratsil U; bir halqali). DNK da A, G, C, T, RNK da A, G, C, U bor. Timin uratsildan metil guruhi bilan farq qiladi. [1, 2]",
+    "Asoslar tautomer shakllarga ega bo'lishi mumkin, bu replikatsiyada xatolarga olib keladi. Ba'zi asoslar o'zgartirilgan (metillangan sitozin, psevdouridin). Asoslarning tuzilishi ularning juftlashishini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Pentozalar",
+   "content": [
+    "DNK da shakar dezoksiriboza (2' uglerodda gidroksil guruhi yo'q), RNK da riboza (2' uglerodda gidroksil guruhi bor). 2'-OH guruh RNK ni kimyoviy jihatdan reaktiv va gidrolizga moyil qiladi, shu sababli RNK DNK dan kam barqaror. [1, 2]",
+    "Bu farq RNK viruslari genomi beqarorligi, RNKaza bilan tez parchalanishi va namuna bilan ishlashda ehtiyot choralarini talab qilishini tushuntiradi. DNK barqarorligi uni genetik axborotni uzoq saqlash uchun yaroqli qiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Fosfodiefir bog'i va zanjir",
+   "content": [
+    "Nukleotidlar fosfodiefir bog'lari bilan birlashadi: bir nukleotid 3' gidroksil guruhi keyingi nukleotidning 5' fosfat guruhi bilan bog'lanadi. Shakar-fosfat «skeleti» hosil bo'ladi, asoslar yon tomonga chiqadi. Zanjir yo'nalishli: 5' uchi va 3' uchi bor. [1, 2]",
+    "Zanjirning ketma-ketligi 5' dan 3' ga o'qiladi. Fosfat guruhlari manfiy zaryadli, shu sababli nuklein kislotalar elektr maydonida musbat qutbga harakat qiladi (elektroforezning asosi). [1, 4]"
+   ]
+  },
+  {
+   "heading": "DNK tuzilishi",
+   "content": [
+    "DNK ikki zanjirli: ikki zanjir antiparallel (qarama-qarshi yo'nalishda) va o'ng buramli spiral (Uotson-Krik modeli, 1953). Asoslar spiral ichida, shakar-fosfat skeleti tashqarida. Spiral bir burami 10 juft asos, diametri 2 nm. [1, 2]",
+    "DNK katta va kichik egatlarga ega, oqsillar ularga bog'lanadi. DNK chiziqli (eukariotlar, ayrim viruslar) yoki aylana (bakteriyalar, ko'p viruslar) bo'lishi mumkin, o'ta buralgan shaklda. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Komplementarlik",
+   "content": [
+    "Zanjirlar asoslar orasidagi vodorod bog'lari bilan ushlanadi: adenin timin bilan (A=T, ikki bog'), guanin sitozin bilan (G≡C, uch bog'). Bu Chargaff qoidasiga mos: A=T va G=C miqdorlari teng. G-C boy ketma-ketliklar barqarorroq. [1, 2]",
+    "Komplementarlik replikatsiya, transkripsiya, PZR va gibridizatsiyaning asosi: bitta zanjir ikkinchisining ketma-ketligini belgilaydi. Erish harorati (Tm) G-C ulushiga bog'liq. [1, 5]"
+   ]
+  },
+  {
+   "heading": "RNK tuzilishi",
+   "content": [
+    "RNK odatda bir zanjirli, lekin ichki komplementar joylarda ikkilamchi tuzilmalar (shpilka, halqa) hosil qiladi. Uratsil adenin bilan juftlashadi. RNK turlari: mRNK (axborot), tRNK (aminokislota tashuvchi), rRNK (ribosoma), kichik RNK (miRNK, siRNK) va regulyator RNK lar. [1, 2]",
+    "Ayrim viruslarda RNK ikki zanjirli (reoviruslar). RNK katalitik funksiya ham bajaradi (ribozimlar). RNK ning uchlamchi tuzilmasi uning vazifasini belgilaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "DNK va RNK farqlari",
+   "content": [
+    "Farqlari: shakar (dezoksiriboza va riboza), asos (timin va uratsil), zanjir soni (ikki va bir), barqarorlik (DNK barqaror), vazifa (DNK axborot saqlaydi, RNK uni ifodalaydi), joylashuv. Bu farqlar virusologiyada genom turi va tashxis usulini belgilaydi. [1, 2]",
+    "Virus faqat bitta turdagi nuklein kislota saqlaydi (DNK yoki RNK), hujayra esa ikkalasini. Bu virus tasnifining asosi (Baltimor). [2, 6]"
+   ]
+  },
+  {
+   "heading": "Virus genomlari",
+   "content": [
+    "Virus genomi turli shakllarda: bir zanjirli DNK (parvovirus), ikki zanjirli DNK (adeno, gerpes, pokks, papilloma), musbat qutbli RNK (pikorna, flavi, korona), manfiy qutbli RNK (gripp, qizamiq, quturish), ikki zanjirli RNK (reovirus), retrovirus (RNK dan DNK). Genom chiziqli, aylana yoki segmentlangan. [2, 6]",
+    "Genom o'lchami 2 ming (kichik viruslar) dan 2 million nukleotidgacha (gigant viruslar). Genom turi replikatsiya strategiyasi, mutatsiya tezligi va antiviral nishonlarni belgilaydi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotalarni ajratish",
+   "content": [
+    "Nuklein kislotalarni ajratish uchun namuna lizis qilinadi (detergent, guanidin tiotsianat), oqsillar (proteinaza K) va boshqa qismlar olib tashlanadi, kislota kolonka (silika), magnit zarrachalar yoki fenol-xloroform ekstraksiyasi bilan tozalanadi. Natijada toza DNK yoki RNK olinadi. [1, 5]",
+    "Ajratish sifati PZR va sekvenslash natijasiga ta'sir qiladi. RNK RNKaza dan himoyalanishi shart. Ajratish avtomatlashtirilgan tizimlarda ham o'tkaziladi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Miqdor va sifatini baholash",
+   "content": [
+    "Nuklein kislotalar 260 nm da ultrabinafsha nurni yutadi: A260 miqdorni (1 optik birlik taxminan 50 mkg/ml ikki zanjirli DNK), A260/A280 nisbati tozalikni ko'rsatadi (DNK uchun taxminan 1,8, RNK uchun 2,0). Floresent bo'yoqlar sezgirroq. [5, 8]",
+    "Elektroforez butunlikni (RNK ning 28S/18S bandlari) va o'lchamni ko'rsatadi. Sifatsiz namuna noto'g'ri natija berishi mumkin. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Denaturatsiya va gibridizatsiya",
+   "content": [
+    "Qizdirish, yuqori pH yoki denaturantlar ikki zanjirli DNK ni bir zanjirli shaklga o'tkazadi (erish). Sovutilganda komplementar zanjirlar qayta birlashadi (renaturatsiya, gibridizatsiya). Bu PZR, Sautern blotting va probalar bilan gibridizatsiyaning asosi. [1, 5]",
+    "Erish harorati G-C tarkibi va tuz konsentratsiyasiga bog'liq. Gibridizatsiya sharoitlarining qat'iyligi o'ziga xoslikni belgilaydi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotalarning ahamiyati tashxisda",
+   "content": [
+    "Virus nuklein kislotasini aniqlash zamonaviy tashxisning asosi: PZR, RT-PZR, izotermik usullar, gibridizatsiya, sekvenslash. Ular antigen yoki antitelo usullaridan sezgirroq va o'ziga xosroq, virus yuklamasini o'lchaydi, genotip va mutatsiyalarni aniqlaydi. [5, 9]",
+    "Nuklein kislota testlari donor qoni skriningida, davolash monitoringida, yangi viruslarni aniqlashda ishlatiladi. Texnika sifat nazorati va kontaminatsiya nazoratini talab qiladi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotalarning boshqa qo'llanilishi",
+   "content": [
+    "Nuklein kislotalar vaksinalar (mRNK, DNK), gen terapiya, antisens oligonukleotidlar, siRNK, CRISPR tizimlarida ishlatiladi. Sintetik nukleotid analoglari antiviral dorilar (aciklovir, zidovudin, remdesivir). Modifikatsiyalangan nukleotidlar mRNK vaksinaning barqarorligini oshiradi. [10, 11]",
+    "Bu soha tez rivojlanmoqda va xavfsizlik, sifat va etik masalalarni talab qiladi. [4, 12]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Nuklein kislotalar bilan ishlashda yuqumli material (virus, qon) biologik xavfsizlik qoidalariga muvofiq ishlanadi. Lizis va ekstraksiya bosqichi viruslarni inaktivlaydi, lekin buni tasdiqlash zarur. Kimyoviy xavf: fenol, xloroform, guanidin tuzlari, etidiy bromid (mutagen). [12, 13]",
+    "Chiqindi alohida yig'iladi va dezinfeksiya qilinadi. Tutatuvchi shkaf va himoya vositalari ishlatiladi. RNKaza ifloslanishidan himoya natija uchun muhim. [12, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Nuklein kislotalarning asosiy komponentlari nukleotidlar: azotli asos (A, G, C, T/U), pentoza (dezoksiriboza yoki riboza) va fosfat; ular fosfodiefir bog'lari bilan birlashadi. DNK ikki zanjirli spiral, RNK odatda bir zanjirli; komplementarlik replikatsiya, transkripsiya va PZR asosi, virus genomi esa turlicha DNK yoki RNK shakllarida bo'ladi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "number": 74,
+ "title": "74. Virusning organizmda qolish muddatiga qarab uning organizm bilan o'zaro bog'lanish turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus bilan organizm o'rtasidagi o'zaro ta'sir virusning organizmda qolish muddatiga qarab bir necha turga bo'linadi: o'tkir, persistent, latent, sekin va transformatsiyalovchi infeksiya. Har bir tur virus xususiyati, xo'jayin immuniteti va to'qima sharoitiga bog'liq. [1, 2]",
+    "Ushbu mavzuda o'tkir, surunkali, latent, sekin infeksiyalar, abortiv va belgisiz infeksiya, qayta faollashish, persistensiya mexanizmlari, laborator tashxis va davolash yondashuvi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'tkir infeksiya",
+   "content": [
+    "O'tkir infeksiyada virus qisqa vaqtda, kunlar yoki haftalar ichida, ko'payadi va immun javob bilan yo'q qilinadi. Klinik belgilar tez rivojlanadi va tuzalish bilan tugaydi. Gripp, qizamiq, qizilcha, suvchechak, poliomielit va o'tkir gepatit A shular jumlasidan. [1, 2]",
+    "Tuzalgandan keyin ko'p infeksiyalarda ancha davomli immunitet qoladi. Virus organizmdan to'liq chiqadi va yangi zararlanish mumkin emas. O'tkir infeksiya davomida virus qisqa vaqt ko'p miqdorda ajraladi va yuqumlilik yuqori. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Persistent infeksiya",
+   "content": [
+    "Persistent infeksiyada virus organizmda uzoq, oylar va yillar saqlanadi. Bu surunkali va latent shakllarni o'z ichiga oladi. Immun tizim virusni to'liq yo'q qila olmaydi: virus qochish mexanizmlariga ega, yoki hujayra tozalashga qodir emas. [1, 2]",
+    "Persistensiya turlari: surunkali infeksiya (virus doimo ko'payadi, gepatit B va C), latent infeksiya (virus yashiringan, gerpes), sekin infeksiya (uzoq yashirin davr, so'ng og'ir kasallik) va transformatsiyalovchi infeksiya (o'sma, papilloma, EBV). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Surunkali infeksiya",
+   "content": [
+    "Surunkali infeksiyada virus doimiy yoki davriy ajraladi va kasallik uzoq kechadi. Gepatit B va C da virus jigar hujayralarida doimo ko'payib, yallig'lanish va fibrozga olib keladi. OIV infeksiyasi ham surunkali, immun hujayralar vaqt o'tishi bilan yo'qoladi. [1, 4]",
+    "Surunkali infeksiyada virus ajralishi belgisiz tashuvchilarda ham bo'ladi. Shu sababli epidemiologik ahamiyati katta. Davolash virus ko'payishini bostirishga qaratiladi, ba'zan to'liq tuzalishga erishiladi, masalan gepatit C da. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Latent infeksiya",
+   "content": [
+    "Latent infeksiyada virus genomi hujayrada saqlanadi, lekin yuqumli zarrachalar hosil qilinmaydi. Gerpesviruslar nerv tugunlari va limfotsitlarda yashirinadi. Immun tizim buni sezmaydi. Stress, isitma, immunosupressiya virusni qayta faollashtiradi. [1, 2]",
+    "Gerpes simpleks virus trigeminal tugunda, suvchechak virusi umurtqa tugunlarida latent bo'ladi: suvchechakdan keyin qayta faollashganda belbog' o'ralgan temiratki, ya'ni zoster, rivojlanadi. Sitomegalovirus monotsitlarda, EBV B-limfotsitlarda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sekin infeksiya",
+   "content": [
+    "Sekin infeksiyada yashirin davr juda uzoq, oylardan o'nlab yillargacha, kasallik asta-sekin rivojlanib, o'limga olib keladi. O'tkir osti sklerozlovchi panensefalit, progressiv multifokal leykoensefalopatiya va prion kasalliklari shu guruhga kiradi. [1, 2]",
+    "Bu infeksiyalar asosan markaziy asab tizimini zararlaydi. Immun javob kuchsiz yoki shikastlovchi. Davolash samarasi cheklangan, shuning uchun oldini olish choralari, ya'ni emlash va xavfsizlik qoidalari, asosiy. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Transformatsiyalovchi infeksiya",
+   "content": [
+    "Transformatsiyalovchi infeksiyada virus genomi hujayra genomi bilan o'zaro ta'sirlashib, hujayrani xavfli o'smaga aylantiradi. Papilloma, gepatit B, EBV va HTLV-1 shu turdagi. Infeksiyadan o'smagacha o'n yillar o'tadi. [1, 6]",
+    "Transformatsiya virus onkoproteinlari, hujayra gen o'zgarishi va surunkali yallig'lanish bilan bog'liq. Bunday infeksiyalarning profilaktikasi, ya'ni emlash va davolash, saraton xavfini kamaytiradi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Abortiv va belgisiz infeksiya",
+   "content": [
+    "Abortiv infeksiyada virus hujayraga kiradi, lekin yangi yuqumli zarrachalar hosil bo'lmaydi. Bu hujayra bilan virusning mos kelmasligidan yoki kuchsiz immunitetdan bo'lishi mumkin. Kasallik rivojlanmaydi. [1, 2]",
+    "Belgisiz infeksiya klinik belgilarsiz o'tadi, lekin virus ko'payadi va ajraladi. Ko'p virusli infeksiyalarda belgisiz holatlar aniq kasalliklardan ko'p, masalan poliomielit va qizilcha. Ular epidemik jarayonni qo'llab-quvvatlaydi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Qayta faollashish",
+   "content": [
+    "Latent infeksiya immunitet pasayganda yoki boshqa omillar ta'sirida qayta faollashadi. Gerpes labialisi, zoster, sitomegalovirus pnevmoniti va OIV bemorlarida opportunistik infeksiyalar shu mexanizm tufayli. Transplantatsiya va kimyoterapiya xavfni oshiradi. [1, 4]",
+    "Qayta faollashish bemorni davolashdan oldin skrining va profilaktik antiviral davolash bilan oldini olinadi. Virus yuklamasini kuzatish immun tanqisligi bilan bog'liq asoratlarni erta aniqlaydi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Persistensiya mexanizmlari",
+   "content": [
+    "Virus persistensiyasi immun tizimdan qochish, hujayra ichidagi latentlik, antigen o'zgaruvchanligi, immun hujayralarni zararlash va nuqsonli zarrachalar hosil qilish bilan bog'liq. Genomning xromosomaga qo'shilishi retroviruslarda to'liq yo'q qilishga to'sqinlik qiladi. [1, 9]",
+    "Immun tolerantlik, ya'ni virusni «o'zinikidek» qabul qilish, ham persistensiyaga olib keladi: bolalikda gepatit B bilan zararlanish tolerantlik va surunkali shaklga olib keladi. Bu holat kattalarda kam uchraydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Infeksiya turi virus markerlari bilan aniqlanadi. O'tkir infeksiyada IgM, virus antigeni yoki RNK, persistent infeksiyada IgG va virus DNK/RNK miqdori, latent infeksiyada esa serologik izlar va qayta faollashganda virus aniqlanadi. [1, 8]",
+    "Surunkali infeksiyada virus yuklamasi vaqt davomida kuzatiladi, davolash samarasi baholanadi. Latent virus genomini aniqlash polimeraza zanjir reaksiyasi bilan hujayra yoki to'qimada mumkin. Tashxis klinik va epidemiologik ma'lumot bilan to'ldiriladi. [8, 10]"
+   ]
+  },
+  {
+   "heading": "Davolash va profilaktika",
+   "content": [
+    "O'tkir infeksiyada davolash ko'pincha simptomatik, ayrim hollarda antiviral dori. Surunkali infeksiyada uzoq muddatli antiviral davolash virus ko'payishini bostiradi: gepatit B, OIV. Latent infeksiya davolanmaydi, faqat qayta faollashish bostiriladi. [1, 4]",
+    "Profilaktika infeksiya turiga bog'liq: o'tkir infeksiyalarda emlash, persistent infeksiyalarda davolash va tashuvchilarni kuzatish, transformatsiyalovchi infeksiyalarda emlash va skrining. Hamma uchun gigiyena va xavfsiz tibbiy muolajalar zarur. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Tashuvchilik",
+   "content": [
+    "Tashuvchilik, ya'ni virus bilan zararlangan, lekin kasallik belgisi bo'lmagan odam, persistent infeksiyaning muhim shakli. Gepatit B virusi tashuvchilari qonida HBsAg uzoq, olti oydan ortiq, aniqlanadi. Tashuvchilar epidemik jarayonning manbai bo'lishi mumkin. [1, 4]",
+    "Tashuvchilarni aniqlash skrining testlari bilan amalga oshiriladi: donorlar, homiladorlar, xavfli guruhlar. Aniqlangan odam maslahat oladi, kuzatuvga olinadi va yuqish xavfini kamaytirish choralari tushuntiriladi. Bu tizim jamoat salomatligini himoya qiladi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Xo'jayin omillari",
+   "content": [
+    "Infeksiya turi nafaqat virusga, balki xo'jayinga ham bog'liq: yosh, immun holat, genetik moyillik va birga kechadigan kasalliklar. Yangi tug'ilgan chaqaloqda gepatit B surunkali bo'ladi, kattalarda esa ko'pincha tuzaladi. Immuniteti susayganlarda latent infeksiyalar qayta faollashadi. [1, 2]",
+    "Genetik omillar, masalan CCR5 geni delta 32 mutatsiyasi OIV ga qarshi turg'unlik beradi, HLA genlari esa infeksiya kechishiga ta'sir qiladi. Bu individual farqlar infeksiya natijasini bashorat qilishda hisobga olinadi. [2, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus va organizm o'zaro ta'siri o'tkir, persistent (surunkali, latent, sekin), transformatsiyalovchi, abortiv va belgisiz turlarga bo'linadi. Tur virus qochish mexanizmi, immun javob va to'qima sharoitiga bog'liq. Turni aniqlash tashxis, davolash va profilaktika taktikasini belgilaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016."
+ ]
+}

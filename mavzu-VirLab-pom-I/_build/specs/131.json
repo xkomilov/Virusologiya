@@ -1,0 +1,178 @@
+{
+ "number": 131,
+ "title": "131. Pnevmokokklarning serotiplarini aniqlash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Pnevmokokk serotiplarini aniqlash epidemiologik kuzatuv, vaksina samaradorligini baholash va kasallik chiqishlarini tekshirishda muhim. Serotip kapsula polisaxaridining antigen xususiyati bilan belgilanadi, hozirgacha 100 dan ortiq serotip ma'lum. Aniqlash serologik va molekulyar usullar bilan amalga oshiriladi. [1, 2]",
+    "Ushbu mavzuda serotiplash tamoyili, kapsula bo'rtishi (Quellung) reaksiyasi, lateks-agglyutinatsiya, PZR va sekvenslash, serotiplarning ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Serotip nima",
+   "content": [
+    "Serotip (serovar) - mikroorganizm shtammlari guruhi bo'lib, o'ziga xos antigenlari (pnevmokokkda kapsula polisaxaridi) bilan farqlanadi. Har serotip o'ziga xos antitelolar bilan reaksiya beradi. Pnevmokokkda 100 dan ortiq serotip ma'lum. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Serotiplash nima uchun kerak",
+   "content": [
+    "Serotiplash invaziv kasalliklar epidemiologiyasini kuzatish, vaksina qamrovi va samaradorligini baholash, serotip almashinuvini aniqlash, chiqishlarni tekshirish, chidamli klonlar tarqalishini kuzatishga imkon beradi. Klinik davoga odatda ta'sir qilmaydi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Serotip nomenklaturasi",
+   "content": [
+    "Serotiplar Daniya (Kopengagen) tizimi bo'yicha raqamlanadi (1, 2, 3, 4, 5, 6A, 6B, 7F, 14, 19A, 19F, 23F va boshqa). Antigen jihatdan yaqin serotiplar guruhlarga (serogruppa) birlashtiriladi (masalan, 6, 19, 23). Raqam harf bilan farq qiluvchi tiplar. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Kapsula bo'rtishi reaksiyasi",
+   "content": [
+    "Quellung (Neufeld) reaksiyasi: pnevmokokk kulturasi yoki klinik material (likvor) bilan spesifik antitelo (omnizardob, guruh va tip zardobi) aralashtiriladi. Kapsula antitelo bilan bog'lanib, optik jihatdan bo'rtadi va aniq chegaralanadi. Mikroskopda ko'rinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Quellung texnikasi",
+   "content": [
+    "Shisha ustida bir sirtmoq suspenziya va bir sirtmoq zardob, ozgina metilen ko'ki aralashtiriladi, qopqoq oynasi bilan yopilib, immersion ob'ektivda ko'riladi. Kapsula «halo» (tiniq halqa) sifatida bo'rtadi. Dastlab omnizardob, so'ng guruh va tip zardobi ishlatiladi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Quellungning ustun va kam tomonlari",
+   "content": [
+    "Quellung eng aniq standart usul, hayotiy kulturada ishlaydi, tez, lekin yuqori malaka va qimmat zardoblar (zardob seriyasi) talab qiladi. Barcha serotiplarni qamrab olish qiyin, noaniq natija mumkin. Referens laboratoriyalarda qo'llanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Lateks-agglyutinatsiya",
+   "content": [
+    "Lateks zarrachalari serogruppa va serotip antitelolari bilan qoplangan. Kultura bilan aralashtirilganda agglyutinatsiya hosil bo'ladi. Dastlab pul-sxema bilan guruhlar (pool) aniqlanadi, keyin aniq tip. Tez (minutlar), oddiy usul. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Serotiplash sxemasi",
+   "content": [
+    "Birinchi bosqich: omnizardob bilan pnevmokokk tasdiqlanadi; ikkinchi: zardoblar pul-lari (A-I) bilan guruh aniqlanadi; uchinchi: tip va faktor zardoblari bilan aniq serotip. Natija tegishli jadvalga solishtiriladi. Bu zardob sarfini kamaytiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "PZR bilan serotiplash",
+   "content": [
+    "Multipleks PZR serotip-spesifik cps (kapsula polisaxarid sintezi) genlarini aniqlaydi. Bir reaksiyada bir necha serotip aniqlanadi. Bu tez va arzon, ammo yangi serotip yoki o'xshash genlarni farqlay olmasligi mumkin. Real-vaqt PZR ham qo'llanadi. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Sekvenslash",
+   "content": [
+    "Butun genom sekvenslash (WGS) serotipni cps genlari bo'yicha, shuningdek chidamlilik genlari, MLST va klonlarni aniqlaydi (PneumoCaT, SeroBA dasturlari). Bu eng to'liq ma'lumot beradi, epidemiologik tahlil va filogenetika uchun ishlatiladi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Nospesifik testlar",
+   "content": [
+    "Dot-blot, kapsula antigenini ELISA bilan aniqlash, immunoelektroforez va mass-spektrometriya (MALDI-TOF) ham serotiplash uchun tadqiq etilgan. Ularning keng ishlatilishi cheklangan, chunki Quellung va PZR ishonchli. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Vaksina serotiplari",
+   "content": [
+    "Konyugat vaksinalar PCV7 (4, 6B, 9V, 14, 18C, 19F, 23F), PCV10, PCV13 (1, 3, 5, 6A, 7F, 19A qo'shilgan), PCV15, PCV20, PPSV23. Serotip aniqlash vaksina qamrovidagi (VT) va qamrovdan tashqari (NVT) infeksiyalarni ajratadi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Serotip almashinuvi",
+   "content": [
+    "Vaksinadan keyin vaksina serotiplari (VT) kamayib, qamrovdan tashqari serotiplar (19A, 3, 22F, 33F, 35B) ko'paydi (serotip almashinuvi). Shu sababli kuzatuv doimiy olib boriladi va vaksina tarkibi yangilanadi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Serotiplar va kasallik og'irligi",
+   "content": [
+    "Serotiplar turlicha invazivlik va og'irlikka ega: 1, 5, 7F - ko'p bakteriemiya, o'lim kam; 3, 19F, 6B - og'ir; 14, 23F, 19F, 6B - bolalarda kolonizatsiya va chidamlilik ko'p. Bu klinik prognoz va epidemiologik baholash uchun foydali. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Serotiplar va chidamlilik",
+   "content": [
+    "Penitsillinga chidamli klonlar ko'pincha ma'lum serotiplarga (6B, 9V, 14, 19A, 19F, 23F) bog'liq. Serotip kuzatuvi chidamlilikni tahlil qilishga yordam beradi. Konyugat vaksinalar chidamli klonlarni kamaytirdi, ammo 19A kabi chidamli serotiplar paydo bo'ldi. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Serotiplash va chiqishlarni tekshirish",
+   "content": [
+    "Chiqishda (bolalar jamoasi, kasalxona, qariyalar uyi) bemorlardan ajratilgan shtammlar serotiplanadi va molekulyar tipi (MLST, WGS) solishtiriladi. Bir xil serotip va klon bir manbadan infeksiyani ko'rsatadi, chora-tadbirlar belgilanadi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Kapsulaga qarshi antitelolarni o'lchash",
+   "content": [
+    "Vaksina immunogenligi (IgG anti-kapsula, standart ELISA va opsonofagotsitar test) serotip bo'yicha baholanadi. Himoya darajasi 0,35 mkg/ml (WHO). Serotip bo'yicha antitelo kuzatuvi vaksina samarasini tasdiqlaydi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Opsonofagotsitar test",
+   "content": [
+    "Opsonofagotsitar test (OPA) serum antitelolarining pnevmokokkni fagotsitar hujayralar tomonidan yo'q qilishdagi funksional faolligini baholaydi. U antitelo miqdoridan ko'ra himoya qobiliyatini yaxshiroq ko'rsatadi. Vaksina sinovlarida standart. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Serotiplashda nazorat shtammlar (ma'lum serotiplar), reagent muddati va saqlash, zardob titri, mikroskop sifati nazorat qilinadi. Referens laboratoriyalar tashqi sifat nazorati dasturlarida qatnashadi. Natija ikki mutaxassis tomonidan tasdiqlanadi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Xatolar",
+   "content": [
+    "Aralash kultura, eskirgan kultura (kapsula yo'qolishi), noto'g'ri zardob, kross-reaksiyalar (6A/6B, 19A/19F), mikroskopik talqin xatosi serotiplashni buzadi. Kulturaning toza va yosh (18 soat) bo'lishi muhim. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Natijani rasmiylashtirish",
+   "content": [
+    "Hisobotda serotip yoki serogruppa, usul, sana, ijrochi, nazorat natijalari ko'rsatiladi. Natija milliy kuzatuv tizimiga yuboriladi, vaksina qamrovi bilan taqqoslanadi. Shtamm uzoq muddatli saqlanadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Tirik pnevmokokk kulturalari bilan ishlash BSL-2, shkafda, himoya vositalari bilan amalga oshiriladi. Quellung uchun tayyorlangan preparatlar yuqumli deb qaraladi, ishlatilgan oynalar dezinfeksiya qilinadi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Serotiplashning tarixiy ahamiyati",
+   "content": [
+    "Pnevmokokk serotiplarini 1910-yillarda Neufeld va Dochez-Avery o'rgangan, ular zardob terapiyasini (serotip-spesifik ot zardobi) yaratgan. Bu davrda pnevmoniya o'limi yuqori edi. Antibiotiklar paydo bo'lishi bilan seroterapiya to'xtadi, ammo serotiplash epidemiologiyada saqlanib qoldi. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Serotip va kapsula sintezi",
+   "content": [
+    "Kapsula polisaxarid sintezi cps genlar klasteri tomonidan boshqariladi; serotip shu klasterdagi glikoziltransferaza genlari bilan belgilanadi. Transformatsiya natijasida klaster almashinishi (kapsula almashinuvi) bilan serotip o'zgarishi mumkin, bu emlash bosimi ostida kuzatiladi. [8, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Pnevmokokk serotiplari kapsula polisaxaridi antigeniga ko'ra aniqlanadi (100 dan ortiq). Usullar: kapsula bo'rtishi (Quellung), lateks-agglyutinatsiya, multipleks PZR va butun genom sekvenslash. Serotiplash vaksina samarasi, serotip almashinuvi va chiqishlarni kuzatishda muhim ahamiyatga ega. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Emlashdan keyingi nojo'ya oqibatlar ustidan epidemiologik nazorat bo'yicha qo'llanma, № 012-3/328. Toshkent; xayrullokomilov.uz/kutubxona, material ID 1487, 2018.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014."
+ ]
+}

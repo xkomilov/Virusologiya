@@ -1,0 +1,122 @@
+{
+ "number": 51,
+ "title": "51. Zoonoz virusli infeksiyalar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Zoonoz infeksiyalar hayvonlardan odamga yuqadigan kasalliklar bo'lib, ularning ko'p qismi viruslar tomonidan chaqiriladi. Yangi paydo bo'layotgan insonda uchraydigan yuqumli kasalliklarning katta qismi zoonoz kelib chiqishiga ega. Bu muammo odam, hayvon va atrof-muhit salomatligi birgalikda kuzatilishini talab qiladi. [1, 2]",
+    "Ushbu mavzuda zoonozlar tavsifi, rezervuar, yuqish yo'llari, asosiy virusli zoonozlar guruhlari, yuzaga chiqishiga ta'sir qiluvchi omillar, laborator tashxis, nazorat va bitta salomatlik yondashuvi ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zoonoz tushunchasi",
+   "content": [
+    "Zoonoz deb tabiiy ravishda hayvondan odamga va odamdan hayvonga o'tadigan infeksiyaga aytiladi. Hayvon manba va rezervuar bo'ladi, odam ko'pincha tasodifiy xo'jayin, ya'ni boshi berk zanjir. Ba'zi zoonozlar, masalan gripp, odamdan odamga ham tarqaladi. [1, 3]",
+    "Zoonoz viruslari tabiiy rezervuarda kam belgi bilan yashaydi, odamda esa og'ir kasallik keltirib chiqarishi mumkin. Epidemik jarayon rezervuarning mavjudligiga bog'liq, shuning uchun bunday infeksiyani to'liq yo'q qilish qiyin. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Rezervuarlar",
+   "content": [
+    "Virusli zoonozlarning asosiy rezervuarlari: kemiruvchilar (xantavirus, Lassa), ko'rshapalaklar (quturish, Ebola, Marburg, Nipah, koronaviruslar), yovvoyi va uy qushlari (gripp, G'arbiy Nil), primatlar (sariq isitma, maymun chechagi), chorva hayvonlari (Qrim-Kongo, Rift vodiysi) va kanalar. [1, 2]",
+    "Ko'rshapalaklar ko'plab viruslarni belgisiz saqlaydi, bu ularning o'ziga xos immun tizimi bilan bog'liq. Yirtqichlar quturish tarqatadi. Uy hayvonlari, masalan cho'chqa, odam va hayvon viruslari uchun oraliq xo'jayin bo'ladi. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'llari",
+   "content": [
+    "Odam hayvon tishlashi (quturish), zararlangan to'qima va qon bilan kontakt (Qrim-Kongo, Ebola), kemiruvchi chiqindisi aerozoli (xantavirus), artropod chaqishi (G'arbiy Nil, kana ensefaliti), zararlangan oziq-ovqat va suv, shuningdek havo-tomchi (gripp) orqali zararlanadi. [1, 3]",
+    "Kasb xavfi bor guruhlar: chorvadorlar, qassoblar, veterinarlar, ovchilar, laboratoriya xodimlari, o'rmon ishchilari. Tabiiy o'choqlarga tashrif buyuruvchilar ham xavf ostida. Yuqish yo'li ma'lum bo'lsa, tegishli himoya choralari tanlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Quturish va rabdoviruslar",
+   "content": [
+    "Quturish eng xavfli zoonozlardan biri: kasal hayvon so'lagi bilan tishlash orqali yuqadi, o'lim deyarli doimiy. Itlar asosiy manba. Jarohatdan keyin darhol yuvish, emlash va immunoglobulin hayotni saqlaydi. Hayvonlarni emlash eng samarali nazorat chorasi. [1, 5]",
+    "Boshqa lissaviruslar ko'rshapalaklarda tarqalgan. Tashxis hayvon miyasida virus antigenini aniqlash bilan qo'yiladi. Epidemiologik nazorat tishlash holatlarini qayd etish va kuzatuvdan iborat. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Arbovirus va artropodlar orqali zoonozlar",
+   "content": [
+    "Kana ensefaliti, G'arbiy Nil isitmasi, Qrim-Kongo isitmasi, sariq isitma, denge va Zika arbovirus infeksiyalari bo'lib, chivin va kana orqali tarqaladi. Ko'pchiligi hayvon rezervuariga ega. Odam ko'pincha tasodifiy xo'jayin. [1, 7]",
+    "Nazorat tashuvchilar sonini kamaytirish, repellentlar va yopiq kiyim, rezervuar hayvonlarni kuzatish va emlash (sariq isitma, kana ensefaliti) bilan amalga oshiriladi. Iqlim o'zgarishi tashuvchilar tarqalishini kengaytiradi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Gemorragik isitmalar",
+   "content": [
+    "Ebola, Marburg, Lassa, Qrim-Kongo, Rift vodiysi va xantaviruslar og'ir gemorragik isitmalar. Ular kemiruvchi, ko'rshapalak yoki chorva rezervuariga ega. Odamdan odamga yuqish ba'zilarida tez, ayniqsa kasalxona va dafn marosimlarida. [1, 9]",
+    "Bunday infeksiyalarda dastlabki aniqlash, bemorni ajratish va laborator tasdiqlash hal qiluvchi. Ular birinchi va ikkinchi patogenlik guruhi mikroorganizmlari sifatida eng yuqori xavfsizlik talablariga muvofiq o'rganiladi. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Gripp va koronaviruslar",
+   "content": [
+    "Gripp A viruslari qushlar va cho'chqalardan odamga o'tadi, pandemik potentsial bor. Koronaviruslar, jumladan SARS-CoV, MERS-CoV va SARS-CoV-2, hayvonlar, ko'rshapalaklar va oraliq xo'jayinlardan odamga o'tgan. COVID-19 pandemiyasi shunday hodisaning oqibati. [6, 11]",
+    "Nazorat hayvonlarda va odamlarda tezkor kuzatuv, sekvenirlash, bozorlar nazorati va epizootiyani to'xtatishni o'z ichiga oladi. Odam-hayvon chegarasi bo'yicha yangi viruslarni erta aniqlash pandemiyalarning oldini olishga yordam beradi. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Maymun chechagi va poksviruslar",
+   "content": [
+    "Maymun chechagi virusi kemiruvchilar va primatlardan odamga o'tadi, keyin kontakt orqali odamdan odamga tarqaladi. Kasallik toshma, isitma va limfa tugunlari kattalashishi bilan kechadi. Tashxis polimeraza zanjir reaksiyasi bilan. Vaksina va antiviral dori mavjud. [13, 14]",
+    "Boshqa poksviruslar, masalan sigir chechagi va psevdochechak, sut sog'uvchilar va chorvadorlarda mahalliy toshma chaqiradi. Bunday zoonozlar odatda yengil va o'z-o'zidan tuzaladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Yuzaga chiqish omillari",
+   "content": [
+    "Zoonoz viruslarining odamga o'tish ehtimoli o'rmonlarning kesilishi, shaharlashuv, yovvoyi hayvon savdosi, intensiv chorvachilik, iqlim o'zgarishi, sayohat va savdo bilan oshadi. Odam va yovvoyi hayvon aloqasi ko'p bo'lgan joylarda xavf yuqori. [1, 2]",
+    "Virus moslashishi, masalan retseptorga bog'lanishni yaxshilovchi mutatsiyalar, turlararo o'tish qobiliyatini belgilaydi. Immun tizim holati va populyatsiyada immunitet yo'qligi ham rol o'ynaydi. Xavfni baholash shu omillarni birgalikda hisobga oladi. [3, 15]"
+   ]
+  },
+  {
+   "heading": "Laborator tashxis",
+   "content": [
+    "Zoonoz virusli infeksiyalar tashxisi epidemiologik tarixni, klinik ko'rinishni va laborator tasdiqni birlashtiradi: serologiya, polimeraza zanjir reaksiyasi, virusni ajratish. Hayvon namunalari ham tekshiriladi. Xavfli viruslar bilan ishlash tegishli biologik xavfsizlik darajasida bajariladi. [2, 16]",
+    "Namunalar xavfsiz yig'iladi va tashiladi, laboratoriya tarmog'i milliy va xalqaro markazlar bilan bog'langan. Natijalar veterinariya va tibbiyot xizmatlari o'rtasida almashiladi. Bu ma'lumotlar epidemiologik javob uchun muhim. [2, 17]"
+   ]
+  },
+  {
+   "heading": "Nazorat va profilaktika",
+   "content": [
+    "Nazorat hayvonlarni emlash, kasal hayvonlarni ajratish va yo'q qilish, tashuvchilarga qarshi kurash, oziq-ovqat xavfsizligi, shaxsiy himoya vositalari va aholini ma'lumot bilan ta'minlashga asoslanadi. Kasb xavfidagi guruhlar emlanadi va o'qitiladi. [2, 8]",
+    "Epidemik chiqish aniqlanganda manba aniqlanadi, kontaktlar kuzatiladi, bemorlar ajratiladi. Veterinariya va tibbiyot hamkorlik qiladi. Vaksina mavjud kasalliklar uchun emlash qamrovi oshiriladi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Bitta salomatlik yondashuvi",
+   "content": [
+    "Bitta salomatlik yondashuvi odam, hayvon va atrof-muhit salomatligini birga ko'radi. Veterinariya, tibbiyot, ekologiya va laboratoriya xizmatlari ma'lumot almashadi va birgalikda javob beradi. Bu zoonozlarni erta aniqlash va oldini olishning samarali usuli. [5, 6]",
+    "Yangi viruslarni aniqlash uchun hayvonlar kuzatuvi va genom sekvenirlash qo'llanadi. Epidemik tayyorgarlik tarmog'i va xalqaro hamkorlik xavfli viruslarning tarqalishini cheklaydi. [6, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Zoonoz virusli infeksiyalar hayvon rezervuarlaridan odamga o'tadi: quturish, gripp, arboviruslar, gemorragik isitmalar, xantaviruslar va koronaviruslar shular jumlasidandir. Ularni nazorat qilish epidemiologik kuzatuv, laborator tashxis, emlash va bitta salomatlik hamkorligini talab qiladi. [1, 5, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Mpox: fact sheet. https://www.who.int/news-room/fact-sheets/detail/mpox, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}

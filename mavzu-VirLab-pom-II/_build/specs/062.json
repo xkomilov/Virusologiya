@@ -1,0 +1,167 @@
+{
+ "number": 62,
+ "title": "62. Fagning strukturasi, tuzilishi, shakllari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Bakteriofaglarning tuzilishi, o'lchamlari va shakllari xilma-xil. Ularning tuzilishini bilish tasnif, ko'payish mexanizmi, bakteriya bilan o'zaro ta'sir va fag preparatlarini yaratish uchun zarur. Eng ko'p o'rganilgan fag T-juft (T2, T4) bo'lib, uning tuzilishi namunaviy hisoblanadi. [1, 2]",
+    "Ushbu mavzuda fag tuzilishi, bosh, dum, nuklein kislota, oqsillar, shakllari, tasnifi va elektron mikroskopiyada tavsifi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tuzilishi",
+   "content": [
+    "Ko'pchilik faglar uch qismdan: bosh (kapsid, ichida nuklein kislota), dum (nay va qobiq) va dum oxiridagi bazal plastinka bilan tola (retseptorni taniydi). Bunday tuzilish dum faglarining (Caudovirales) xossasi. Boshqa faglar dumsiz. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bosh (kapsid)",
+   "content": [
+    "Bosh ikosaedral shaklda, oqsil molekulalaridan (kapsomerlar) tuzilgan, o'lchami 40-100 nm. Ichida nuklein kislota zich joylashadi. Kapsid genomni himoya qiladi va bakteriyaga kiritish uchun bosim hosil qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislota",
+   "content": [
+    "Faglar genomi ikki zanjirli DNK (ko'pchilik, masalan T4, lambda), bir zanjirli DNK (fiX174) yoki RNK (MS2, Qbeta) dan iborat. Genom kattaligi 3 ming dan 200 ming juft asosgacha. T4 fagida 169 ming juft asos DNK bor. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Dum tuzilishi",
+   "content": [
+    "Dum ichi bo'sh nay (tayoqcha) va uni o'rab turuvchi qisqaruvchi qobiqdan iborat (Myoviridae). Dum nuklein kislotani bakteriyaga yuboradigan «shpris» vazifasini bajaradi. Qobiq qisqarganda nay bakteriya devoriga kiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bazal plastinka va tolalar",
+   "content": [
+    "Dum oxirida olti burchakli bazal plastinka bor, undan olti uzun dum tolalari va qisqa tikanlar chiqadi. Tolalar bakteriya yuzasidagi retseptorga (LPS, oqsil, pili) bog'lanadi. Bu fag o'ziga xosligini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Fag shakllari",
+   "content": [
+    "Shakliga ko'ra faglar: uzun qisqaruvchi dumli (T2, T4, T6 - Myoviridae), uzun qisqarmaydigan dumli (lambda, T1, T5 - Siphoviridae), qisqa dumli (T3, T7 - Podoviridae), dumsiz kubsimon (fiX174, MS2), ipsimon (M13 - Inoviridae). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Miovirid faglar",
+   "content": [
+    "Myoviridae oilasi faglari qattiq qisqaruvchi dumga ega, ko'pchilik virulent: T4, Mu, P1. Ular katta genomli, ko'plab bakteriyalarni zararlaydi. Fagoterapiyada ishlatiladigan faglarning ko'pi shu oilaga mansub. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sifovirid faglar",
+   "content": [
+    "Siphoviridae oilasi faglari uzun, egiluvchan qisqarmaydigan dumli. Ko'pchilik mo'tadil (lambda, T5). Ular lizogeniya hosil qiladi va transduksiyada ishtirok etadi. Bu oila eng ko'p tarqalgan fag oilasi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Podovirid faglar",
+   "content": [
+    "Podoviridae oilasi faglarida dum qisqa va kalta. T7, T3, fi29 shu oilada. Ular tez ko'payadi va molekulyar biologiyada fermentlar manbai bo'lgan (T7 RNK polimeraza). [2, 4]"
+   ]
+  },
+  {
+   "heading": "Dumsiz faglar",
+   "content": [
+    "Mikrovirid (fiX174, bir ipli DNK), levivirid (MS2, Qbeta, bir ipli RNK), inovirid (M13, ipsimon) faglar dumsiz. Ular kichik, tuzilishi sodda. M13 bakteriyani o'ldirmaydi, fag displey texnologiyasida ishlatiladi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Fag oqsillari",
+   "content": [
+    "Fag oqsillari strukturaviy (kapsid, dum, tola) va nostrukturaviy (replikatsiya, transkripsiya, lizis fermentlari) bo'ladi. Endolizin (lizin) bakteriya devorini ichkaridan parchalaydi, xolin (holin) membranada teshik hosil qiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Tuzilishni o'rganish usullari",
+   "content": [
+    "Fag tuzilishi negativ kontrast bilan elektron mikroskopda (uranil asetat), krio-elektron mikroskopiya va rentgen kristallografiya bilan o'rganiladi. Genomi sekvenslanadi. Bu usullar fag tuzilmasini atom darajasida aniqlaydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "O'lchamlari",
+   "content": [
+    "Faglar kichik: bosh diametri 40-100 nm, dum uzunligi 100-200 nm. Elektron mikroskop talab qiladi, yorug'lik mikroskopida ko'rinmaydi, lekin bakteriya filtrlaridan o'tadi. Eng katta faglar (jumbo-faglar) genomi 200 ming juft asosdan oshadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy tarkibi",
+   "content": [
+    "Fag asosan oqsil (50 foiz) va nuklein kislotadan (50 foiz) iborat. Lipid qobiq kam faglarda (fi6). Tarkibi oddiy va barqaror. Oqsil nuklein kislotani himoya qiladi va retseptorni taniydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Fag chidamliligi tuzilishi bilan",
+   "content": [
+    "Fag kapsid oqsili va qobig'i uni tashqi muhitga chidamli qiladi. Dumsiz kichik faglar chidamliroq. Dum fag zararlanishida zaif bo'g'in. Fag tuzilishi tibbiy preparat saqlashga ta'sir qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Fagning antigen xossalari",
+   "content": [
+    "Fag oqsillari antigen xossaga ega, ularga qarshi antitelolar (antifag zardobi) fagni neytrallaydi. Bu terapiyada fag neytrallanishiga olib kelishi mumkin. Fag antigenlari serologik reaksiyalarda ishlatiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Tasnifi",
+   "content": [
+    "ICTV fag tasnifi morfologiya, genom, xo'jayin va ketma-ketlikka asoslangan. Caudovirales tartibi hozir sinflarga ajratildi. Yangi faglar genomiga qarab guruhlanadi. Nomenklatura yangilanib turadi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Xo'jayin doirasi",
+   "content": [
+    "Fag xo'jayin doirasi tor (bitta tur yoki shtamm) yoki keng (bir necha tur) bo'lishi mumkin. Retseptorning mavjudligi buni belgilaydi. Fagoterapiyada xo'jayin doirasini aniqlash muhim. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tuzilma va funksiya aloqasi",
+   "content": [
+    "Dum tolalari qanchalik moslashgan bo'lsa, fag shuncha tez bakteriyaga bog'lanadi. Qisqaruvchi dum genomni yuborishni ta'minlaydi. Kapsiddagi bosim genomni bakteriyaga itaradi. Tuzilma funksiyani aniqlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Fag nanotexnologiyada",
+   "content": [
+    "Fag displey (M13) peptid va antitelolarni tanlash uchun ishlatiladi, fag tuzilishi nanomaterial, sensor va yetkazib berish tizimlari uchun asos. Bu yo'nalish tibbiyot va diagnostika uchun istiqbolli. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Faglar odamga zararsiz, lekin laboratoriyada ular bakteriya kulturasini o'ldirishi mumkin. Fag ifloslanishi kulturalarni buzadi (sut sanoatida). Shu sababli fag bilan ishlaganda alohida joy, asbob va ehtiyotkorlik kerak. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Faglarning o'rganilishida elektron mikroskopiyaning roli",
+   "content": [
+    "Faglar tuzilishi birinchi marta 1940 yilda elektron mikroskop yordamida ko'rilgan (Ruska va hamkasblari). Mikroskop faglarning bosh, dum va tolalarini aniq ko'rsatdi, bu viruslarning haqiqiy zarracha ekanini isbotladi. Hozir krio-elektron mikroskopiya bu tuzilmalarni atom darajasida tasvirlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Fag zarrachasining qismlari vazifasi",
+   "content": [
+    "Bosh genomni saqlaydi va himoyalaydi, bo'yin bosh bilan dumni bog'laydi, dum nay va qobiq orqali genomni o'tkazadi, bazal plastinka va tolalar retseptorga bog'lanadi. Har bir qism aniq vazifani bajaradi, fag tuzilishi shu sababli yuqori darajada samarali. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Fag boshi (kapsid) nuklein kislotani saqlaydi, dumi va dum tolalari bakteriyaga bog'lanib genomni yuboradi. Fag shakllari: qisqaruvchi dumli, qisqarmaydigan dumli, qisqa dumli, dumsiz kubsimon va ipsimon. Genomi DNK yoki RNK. Tuzilma o'ziga xoslik va tasnifni belgilaydi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013."
+ ]
+}

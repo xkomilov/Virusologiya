@@ -1,0 +1,179 @@
+{
+ "number": 79,
+ "title": "79. Tug'ma, orttirilgan. Faol va passiv immunitet.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunitet - organizmning genetik jihatdan begona moddalar va mikroorganizmlardan himoyalanish qobiliyati. Immunitet kelib chiqishiga ko'ra tug'ma va orttirilgan, shakllanish usuliga ko'ra faol va passiv turlarga bo'linadi. Bu tasnif emlash va davo amaliyoti uchun muhim. [1, 2]",
+    "Ushbu mavzuda immunitet tasnifi, tug'ma (turga xos) immunitet, orttirilgan immunitet, faol va passiv immunitet, ularning tabiiy va sun'iy shakllari va amaliy ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immunitet ta'rifi",
+   "content": [
+    "Immunitet (lotincha immunitas - ozod bo'lish) - organizm gomeostazini saqlash, begona antigenlarni (mikrob, virus, toksin, o'zgargan hujayra) taniy olish va yo'qotish qobiliyati. Bu qobiliyat immun tizimi hujayralari, to'qimalari va molekulalari orqali amalga oshiriladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immunitet tasnifi",
+   "content": [
+    "Immunitet kelib chiqishiga ko'ra tug'ma (turga xos, irsiy) va orttirilgan, ta'sir doirasiga ko'ra antimikrob, antitoksik, antiviral; shakllanish usuliga ko'ra faol va passiv; tabiiy va sun'iy. Shuningdek, steril va nosteril, gumoral va hujayraviy immunitet farqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tug'ma immunitet",
+   "content": [
+    "Tug'ma (turga xos, konstitutsion) immunitet irsiy, tug'ilgandan beri mavjud, har bir tur uchun o'ziga xos. Odam it vabosi, qoramol vabosi, tovuq vabosi bilan kasallanmaydi, lekin odamga xos infeksiyalar (qizamiq, gonoreya) hayvonlarda yo'q. Bu mutlaq yoki nisbiy bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tug'ma immunitet mexanizmlari",
+   "content": [
+    "Tug'ma immunitet retseptorlarning yo'qligi (virus bog'lanishi uchun), fermentlar va fiziologik sharoit (harorat), anatomik to'siqlar va nospesifik omillar (lizotsim, komplement, fagotsitlar) bilan bog'liq. Odam tanasi harorati (37 °C) qushlar infeksiyasi bo'lgan kuydirgi uchun noqulay (tovuqda). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Orttirilgan immunitet",
+   "content": [
+    "Orttirilgan immunitet hayot davomida infeksiya yoki emlash natijasida shakllanadi, spesifik va irsiy emas. U antigenga xos (spesifik) va immun xotira bilan birga. Faol (organizmning o'zi hosil qilgan) va passiv (tayyor antitelo olgan) turlarga bo'linadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Faol immunitet",
+   "content": [
+    "Faol immunitet organizmning o'z immun tizimi antigen ta'sirida antitelolar va T-hujayralar hosil qilishi natijasida shakllanadi. U 1-2 haftada paydo bo'ladi, uzoq (yillar, umr bo'yi) saqlanadi, immun xotira bilan. Takroriy kontaktda tez javob beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tabiiy faol immunitet",
+   "content": [
+    "Tabiiy faol immunitet infeksion kasallikdan keyin shakllanadi (qizamiq, suvchechak, parotitdan keyingi umrbod immunitet) yoki belgisiz infeksiyadan. Ayrim kasalliklarda (gripp, kokk infeksiyalari) qisqa va nostabil. Bu immunitet organizmga tushgan mikrobga qarshi javob. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sun'iy faol immunitet",
+   "content": [
+    "Sun'iy faol immunitet emlash (vaksinatsiya) orqali shakllanadi: tirik susaytirilgan, o'ldirilgan, anatoksin, subbirlik, rekombinant va mRNK vaksinalar. Maqsad kasallik chaqirmasdan immun xotira hosil qilish. Emlash infeksiyalarning oldini oladigan eng samarali usul. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Passiv immunitet",
+   "content": [
+    "Passiv immunitet tayyor antitelolar (zardob, immunoglobulin) yoki hujayralar kiritilganda yoki onadan o'tganda hosil bo'ladi. Immunitet tez (soatlar ichida) paydo bo'ladi, lekin qisqa (2-4 hafta, antitelo parchalanguncha) davom etadi, xotira bo'lmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tabiiy passiv immunitet",
+   "content": [
+    "Tabiiy passiv immunitet homila ona IgG antitelolarini platsenta orqali olishi (homiladorlikning oxirgi oylarida) va ona suti (IgA, kolostrum) orqali yangi tug'ilgan bola oladi. Bu chaqaloqni 3-6 oy infeksiyadan himoya qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Sun'iy passiv immunitet",
+   "content": [
+    "Sun'iy passiv immunitet immun zardoblar yoki immunoglobulinlar yuborilganda hosil bo'ladi (qoqshol, difteriya, botulizm, quturish, gepatit B uchun). Tezkor himoya zarur bo'lganda yoki davo uchun ishlatiladi. Zardob allergiya xavfi bor. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Faol va passiv immunitetni taqqoslash",
+   "content": [
+    "Faol immunitet sekin shakllanadi, uzoq saqlanadi, xotira bor, antigen kiritish orqali. Passiv immunitet tez shakllanadi, qisqa muddatli, xotira yo'q, tayyor antitelo kiritish orqali. Amaliyotda ko'pincha ikkalasi birga (kontaktdan keyin vaksina va immunoglobulin). [1, 3]"
+   ]
+  },
+  {
+   "heading": "Faol-passiv immunizatsiya",
+   "content": [
+    "Qoqshol, quturish, gepatit B kontaktidan keyin bir vaqtda immunoglobulin (passiv, darhol himoya) va vaksina (faol, uzoq himoya) beriladi. Ular turli joylarga yuboriladi. Bu usul ham tezkor, ham uzoq muddatli himoya beradi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Steril va nosteril immunitet",
+   "content": [
+    "Steril immunitetda qo'zg'atuvchi organizmdan butunlay yo'qotiladi, immunitet saqlanadi (qizamiq, difteriya). Nosteril (infeksion) immunitet qo'zg'atuvchi organizmda bo'lgan paytdagina mavjud (sil, brutsellyoz, zaxm), mikrob yo'qolsa, himoya ham pasayadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antimikrob, antitoksik va antiviral immunitet",
+   "content": [
+    "Antimikrob immunitet bakteriyalarga qarshi (fagotsitoz, antitelolar), antitoksik toksinga qarshi (qoqshol, difteriya), antiviral viruslarga qarshi (interferon, T-hujayralar, antitelolar). Har bir turda himoya mexanizmi ustuvorligi farq qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Gumoral va hujayraviy immunitet",
+   "content": [
+    "Gumoral immunitet B-limfotsitlar va antitelolar bilan, hujayraviy immunitet T-limfotsitlar, makrofaglar va NK hujayralar bilan amalga oshadi. Hujayra ichi mikroblar (sil, virus) ga qarshi hujayraviy immunitet asosiy, hujayradan tashqari mikroblarga qarshi gumoral. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mahalliy va tizimli immunitet",
+   "content": [
+    "Mahalliy (shilliq qavat) immunitet kirish darvozasida sekretor IgA bilan ta'minlanadi: nafas yo'li, ichak, siydik-jinsiy yo'llar. Tizimli immunitet qon antitelolari va hujayralarga asoslangan. Og'iz orqali vaksina (polio, rotavirus) mahalliy immunitetni yaxshi hosil qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Guruh va jamoaviy immunitet",
+   "content": [
+    "Aholining yetarli qismi immun bo'lsa, qolganlar ham bilvosita himoyalanadi. Jamoaviy immunitet emlash qamroviga (95 foiz qizamiq uchun) bog'liq. Emlash mumkin bo'lmaganlar (chaqaloq, immun tanqisligi) uchun muhim. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Immunitet davomiyligi",
+   "content": [
+    "Immunitet davomiyligi turlicha: qizamiq, suvchechak - umrbod, difteriya, qoqshol - 10 yil (revaksinatsiya), gripp - 1 yil (antigen o'zgaradi), kokk infeksiyalari - qisqa. Vaksina davomiyligi tur, doza va jadvalga bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunitetni baholash",
+   "content": [
+    "Immunitet laborator antitelo titri (IgG), hujayraviy test (T-hujayra), teri sinamalari (Mantu, Shik) bilan baholanadi. Antitelo himoya miqdori (masalan, gepatit B uchun 10 mIU/ml) vaksina samaradorligini ko'rsatadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Immunitetga ta'sir qiluvchi omillar",
+   "content": [
+    "Yosh, oziqlanish, uyqu, stress, kasalliklar (OIV, qandli diabet), dori (steroidlar, kimyoterapiya), genetika, mikroflora, ekologiya va chekish immunitetni o'zgartiradi. Bolalar va keksalarda immunitet sustroq. Bu omillar emlash natijasiga ham ta'sir qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immunitet buzilishlari",
+   "content": [
+    "Immun tanqisliklar (tug'ma, orttirilgan), allergiya (me'yordan oshgan javob), autoimmun kasalliklar (o'z antigeniga qarshi) va immunoproliferativ kasalliklar immunitet buzilishi turlari. Ularda tashxis va davo maxsus bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immunitet va emlash kalendari",
+   "content": [
+    "Emlash jadvali bolalarda faol immunitetni shakllantirish uchun tuzilgan (BCG, gepatit B, polio, DTP, KPK va boshqalar). Kontaktdan keyin passiv himoya va xavf guruhlari uchun alohida sxemalar. Kalendar milliy darajada belgilanadi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Immunitetning amaliy ahamiyati",
+   "content": [
+    "Immunitet turlarini bilish emlash va seroterapiya tanlash, kasallik prognozini baholash, immunitetni tekshirish, immunoprofilaktika dasturini tuzishga yordam beradi. Shifokor har bir holatda mos usulni tanlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Immun preparatlar (vaksina, zardob) bilan ishlashda sovutish zanjiri, steril in'ektsiya, allergiya nazorati va chiqindi xavfsizligi saqlanadi. Tirik vaksinalar bilan ishlashda immuniteti susaygan xodimlar ehtiyot bo'ladi. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunitet tug'ma va orttirilgan, faol va passiv, tabiiy va sun'iy turlarga bo'linadi. Faol immunitet infeksiya yoki emlashdan keyin shakllanadi va uzoq saqlanadi, passiv immunitet tayyor antitelolar bilan tez, lekin qisqa muddatga. Ular profilaktika va davoda qo'llanadi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Emlashdan keyingi nojo'ya oqibatlar ustidan epidemiologik nazorat bo'yicha qo'llanma, № 012-3/328. Toshkent; xayrullokomilov.uz/kutubxona, material ID 1487, 2018.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "number": 84,
+ "title": "84. Spesifik orttirilgan immunitet, organizmning immun sistemasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Spesifik orttirilgan immunitet - organizmning ma'lum antigenga qarshi, hayot davomida hosil bo'ladigan va immun xotira bilan birga kechadigan himoyasi. U immun tizimi (a'zolar, hujayralar, molekulalar) tomonidan ta'minlanadi. Immun tizimi markaziy va periferik a'zolardan tashkil topgan. [1, 2]",
+    "Ushbu mavzuda immun tizimi tuzilishi, markaziy va periferik a'zolar, limfotsitlar, antigen taqdimi, birlamchi va ikkilamchi javob, immun xotira ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun tizimi tuzilishi",
+   "content": [
+    "Immun tizimi limfoid a'zolar (suyak ilik, timus, limfa tugunlari, taloq, shilliq qavat limfoid to'qimasi), hujayralar (limfotsitlar, makrofaglar, dendritik hujayralar, granulotsitlar) va molekulalar (antitelolar, sitokinlar, komplement) dan iborat. U butun tanaga tarqalgan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Markaziy immun a'zolar",
+   "content": [
+    "Markaziy a'zolar - suyak iligi va timus (ayrisimon bez). Suyak iligida barcha qon hujayralari, shu jumladan B-limfotsitlar yetiladi. Timusda T-limfotsitlar yetiladi va tanlanadi (musbat va manfiy tanlash). Bu a'zolarda antigen bilan kontakt bo'lmaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Suyak iligi",
+   "content": [
+    "Suyak iligi - qon hujayralarining manbai (gemopoetik ildiz hujayralar). Undan limfoid va miyeloid qatorlar rivojlanadi. B-limfotsitlar shu yerda retseptor (immunoglobulin) hosil qiladi va o'z antigenlariga qarshi hujayralar yo'qotiladi. Suyak iligi immun hujayralar donori ham. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Timus",
+   "content": [
+    "Timus qo'ltiq ostida ko'krak qafasida joylashgan, bolalikda eng faol, balog'atdan keyin kichrayadi. Timusda T-limfotsitlar yetiladi, MHC molekulalarini taniy oladiganlari saqlanadi, o'z antigeniga reaksiya beruvchilari yo'qotiladi (markaziy tolerantlik). Timus bo'lmasa T-immunitet yo'q. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Periferik immun a'zolar",
+   "content": [
+    "Periferik a'zolarga limfa tugunlari, taloq, bodomcha bezlar, Peyer pilakchalari, appendiks va shilliq qavat bilan bog'liq limfoid to'qima kiradi. Ularda yetilgan limfotsitlar antigen bilan uchrashadi va immun javob boshlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Limfa tugunlari",
+   "content": [
+    "Limfa tugunlari limfa oqimi yo'lida joylashgan, limfa orqali kelgan antigenlarni filtrlaydi. Ularda B-hujayralar follikullarda, T-hujayralar parakortikal zonada. Antigen taqdimi va limfotsit faollashishi shu yerda o'tadi. Infeksiyada tugunlar kattalashadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Taloq",
+   "content": [
+    "Taloq qon orqali kelgan antigenlarni filtrlaydi, eskirgan eritrotsitlarni yo'qotadi, kapsulali bakteriyalarga qarshi antitelolar hosil bo'lishida muhim. Taloq olingan bemorlarda og'ir sepsis xavfi ortadi (pnevmokokk, meningokokk, gemofil). [1, 2]"
+   ]
+  },
+  {
+   "heading": "Shilliq qavat bilan bog'liq limfoid to'qima",
+   "content": [
+    "MALT (shilliq qavat bilan bog'liq limfoid to'qima): bodomcha bezlar, Peyer pilakchalari, appendiks, nafas va siydik-jinsiy yo'llarida limfoid to'plamlar. U kirish darvozasida sekretor IgA hosil qiladi. Eng katta immun to'qima tanada. [1, 2]"
+   ]
+  },
+  {
+   "heading": "T-limfotsitlar",
+   "content": [
+    "T-limfotsitlar timusda yetiladi, hujayraviy immunitetni ta'minlaydi. Retseptori TCR, markerlari CD3. CD4 (yordamchi, Th) va CD8 (sitotoksik) sub-populyatsiyalar. Ular antigenni faqat MHC bilan birga taniydi. Qon limfotsitlarining 60-70 foizi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "CD4 yordamchi T-hujayralar",
+   "content": [
+    "CD4+ T-hujayralar MHC-II bilan antigenni taniydi va sitokinlar ishlab chiqaradi: Th1 (IFN-gamma, hujayra ichi infeksiyalar), Th2 (IL-4, IL-5, IL-13, antitelo va allergiya), Th17 (IL-17, zamburug' va bakteriya), Treg (immun javobni susaytiradi). Ular immun javobni boshqaradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "CD8 sitotoksik T-hujayralar",
+   "content": [
+    "CD8+ T-hujayralar MHC-I bilan taqdim etilgan virus yoki o'sma antigenlarni taniydi va zararlangan hujayralarni perforin va granzim bilan o'ldiradi. Virus infeksiyalari, o'sma va transplantatning rad etilishida asosiy. Immun xotirani hosil qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "B-limfotsitlar",
+   "content": [
+    "B-limfotsitlar suyak iligida yetiladi, gumoral immunitetni ta'minlaydi. Yuzasida immunoglobulin retseptori (BCR) bor. Antigen va T-yordam bilan plazmatik hujayralarga (antitelo ishlab chiqaradi) va xotira hujayralariga aylanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Plazmatik hujayralar",
+   "content": [
+    "Plazmatik hujayralar - antitelo ishlab chiqaruvchi yetuk B-hujayralar, sekundiga minglab antitelo molekulasi chiqaradi. Ular suyak iligi va shilliq qavatda uzoq yashaydi. Antitelo sinfi (IgM, IgG, IgA) almashinishi yuz beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antigen taqdim etuvchi hujayralar",
+   "content": [
+    "Dendritik hujayralar, makrofaglar va B-hujayralar antigenni qayta ishlab MHC molekulalari bilan T-hujayralarga taqdim etadi. Dendritik hujayralar eng samarali, ular limfa tugunlariga ko'chadi. Bu bosqich orttirilgan immunitetning boshlanishi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "MHC (HLA) tizimi",
+   "content": [
+    "Bosh gistomoslik kompleksi (odamda HLA) hujayra yuzasida antigen taqdim etuvchi molekulalarni kodlaydi: MHC-I (barcha yadroli hujayralarda), MHC-II (antigen taqdim etuvchi hujayralarda). Transplantatsiyada moslik, ba'zi kasalliklarga moyillikni belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun javob bosqichlari",
+   "content": [
+    "Immun javob: 1) antigenni tanish va qayta ishlash, 2) limfotsitlarning faollashishi va ko'payishi (klonal selektsiya), 3) effektor hujayralar va antitelolar hosil bo'lishi, 4) antigenni yo'qotish, 5) xotira shakllanishi va javobni susaytirish. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Klonal selektsiya",
+   "content": [
+    "Har bir limfotsit klon faqat bitta antigenga mos retseptorga ega. Antigen mos klonni tanlab faollashtiradi, u ko'payib effektor va xotira hujayralarni hosil qiladi (Burnet nazariyasi). Bu immun javobning spesifikligini tushuntiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Birlamchi immun javob",
+   "content": [
+    "Antigen bilan birinchi uchrashuvda javob sekin (5-10 kun yashirin davr), antitelo miqdori past, asosan IgM, qisqa muddat. Bu davrda xotira hujayralar hosil bo'ladi. Birinchi doz vaksina shu javobni beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ikkilamchi immun javob",
+   "content": [
+    "Takroriy uchrashuvda javob tez (1-3 kun), kuchli (antitelo ko'p), asosan IgG, uzoq muddat va yuqori afinlik bilan. Xotira hujayralari buning asosi. Revaksinatsiya (buster) shu tamoyilga asoslangan. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immun xotira",
+   "content": [
+    "Immun xotira - takroriy antigenga tez va kuchli javob berish qobiliyati. Uni xotira T va B hujayralari ta'minlaydi, ular yillab-o'nlab yil yashaydi. Vaksinalar xotira hosil qilishga asoslangan. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immunologik tolerantlik",
+   "content": [
+    "Tolerantlik - o'z antigenlariga immun javob yo'qligi. Markaziy (timus va suyak iligida o'z-reaktiv hujayralarning yo'qotilishi) va periferik (Treg, anergiya) mexanizmlar bilan ta'minlanadi. Tolerantlik buzilsa, autoimmun kasalliklar paydo bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun tizimining boshqarilishi",
+   "content": [
+    "Immun javob sitokinlar, Treg hujayralar, antitelo va idiotip tarmog'i, gormonlar va nerv tizimi bilan boshqariladi. Javob yetarli (infeksiyani yo'qotish) va nazoratli (to'qima zararlanishini oldini olish) bo'lishi kerak. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun tizimining yoshga bog'liq o'zgarishlari",
+   "content": [
+    "Chaqaloqda immun tizimi yetilmagan (ona antitelosi himoya qiladi), maktab yoshida to'liq rivojlanadi, keksalikda timus kichrayishi va hujayra faolligi pasayishi (immunosenessensiya) tufayli infeksiya va saratonga moyillik oshadi. Emlash natijasi ham yoshga bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Immun tanqisliklar",
+   "content": [
+    "Birlamchi (tug'ma: agammaglobulinemiya, SCID, DiJorj sindromi) va ikkilamchi (OIV, kimyoterapiya, steroidlar, qandli diabet) immun tanqisliklar takroriy va og'ir infeksiyalarga olib keladi. Tashxis immunologik tekshiruvlar bilan. Davo almashtiruvchi terapiya va transplantatsiya. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Immun tizimini baholash",
+   "content": [
+    "Immun holati leykotsit va limfotsitlar soni, CD markerlar, immunoglobulinlar (IgG, IgA, IgM, IgE), komplement, fagotsitoz va maxsus antitelolar bilan baholanadi. Natija yosh me'yoriga solishtiriladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Immun tekshiruvlarda qon va to'qima namunalari yuqumli deb qaraladi. Qo'lqop, xalat, himoya vositalari ishlatiladi, chiqindi zararsizlantiriladi. Xodimlar HBV ga emlangan bo'ladi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Spesifik orttirilgan immunitet immun tizimi - markaziy (suyak ilik, timus) va periferik (limfa tugunlari, taloq, MALT) a'zolar, T va B limfotsitlar, antigen taqdim etuvchi hujayralar va antitelolar bilan ta'minlanadi. Birlamchi va ikkilamchi javob hamda immun xotira emlashning asosi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

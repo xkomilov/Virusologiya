@@ -1,0 +1,542 @@
+{
+  "086": [
+    {
+      "q": "Konyugat antigen bilan birikkanidan so'ng qanday nur bilan qo'zg'atiladi?",
+      "c": "ultrabinafsha yoki ko'k nur",
+      "w": [
+        "qizil yoki yashil nur",
+        "yashil rangli chiroq nuri",
+        "qorong'i xonadagi oq nur"
+      ],
+      "x": "«Antigen bilan birikkan konyugat ultrabinafsha yoki ko'k nur bilan qo'zg'atilganda ma'lum uzunlikdagi yorug'lik chiqaradi»"
+    },
+    {
+      "q": "Qizil rangda porlaydigan floresent bo'yoqlar qaysilar?",
+      "c": "rodamin yoki teksas qizil",
+      "w": [
+        "fluorosein izotiotsianat",
+        "fosfat buferi",
+        "aseton yoki spirt"
+      ],
+      "x": "«rodamin yoki teksas qizil (qizil), shuningdek Alexa va boshqa zamonaviy floroforlar»"
+    },
+    {
+      "q": "To'g'ridan-to'g'ri usulda floresent bo'yoq nimaga biriktiriladi?",
+      "c": "virus antigeniga qarshi antiteloga",
+      "w": [
+        "antiteloga qarshi antivid zardobga",
+        "klinik namunadagi virus antigeniga",
+        "bemor zardobidagi antitelolarga"
+      ],
+      "x": "«To'g'ridan-to'g'ri usulda virus antigeniga qarshi antitelo bevosita floresent bo'yoq bilan belgilanadi.»"
+    },
+    {
+      "q": "Bilvosita usulning to'g'ridan-to'g'ri usulga nisbatan ustunligi nimada?",
+      "c": "signal kuchayadi",
+      "w": [
+        "nospesifik bog'lanish xavfi oshadi",
+        "natija miqdoriy bo'ladi",
+        "preparat uzoq saqlanadi"
+      ],
+      "x": "«Bu signalni kuchaytiradi va bitta konyugat ko'p reaksiya uchun ishlatiladi.»"
+    },
+    {
+      "q": "Immunofluoressensiyada zardobdagi antitelo titri qanday belgilanadi?",
+      "c": "porlash ko'ringan eng yuqori suyultirish",
+      "w": [
+        "porlagan hujayralar miqdori",
+        "porlash yo'qolgan eng past suyultirish",
+        "yadroda porlagan hujayralar miqdori"
+      ],
+      "x": "«Titr eng yuqori suyultirishda porlash bilan aniqlanadi.»"
+    },
+    {
+      "q": "Preparatni aseton yoki spirt bilan fiksatsiya qilish nimani ta'minlaydi?",
+      "c": "hujayra tuzilishi va antigenni saqlash",
+      "w": [
+        "nospesifik bog'langan antitelolarni yuvish",
+        "floresent signalni bir necha kuchaytirish",
+        "preparatni uzoq saqlash imkonini berish"
+      ],
+      "x": "«Fiksatsiya hujayra tuzilishini saqlaydi va antigenni biriktiradi.»"
+    },
+    {
+      "q": "Immunofluoressensiyada preparatni yuvish qanday maqsadda bajariladi?",
+      "c": "nospesifik bog'langan antitelolarni olib tashlash",
+      "w": [
+        "antigenni yuvib olib tashlash",
+        "hujayra o'z floresensiyasini kuchaytirish",
+        "konyugat titri va ish suyultirishini aniqlash"
+      ],
+      "x": "«Yuvish nospesifik bog'langan antitelolarni olib tashlaydi.»"
+    },
+    {
+      "q": "Gerpes viruslar bilan zararlangan hujayrada porlash qayerda kuzatiladi?",
+      "c": "yadroda",
+      "w": [
+        "sitoplazmadagi tanachalarda",
+        "hujayra membranasida",
+        "shilimshiq hujayralarda"
+      ],
+      "x": "«Joylashuv virusga xos bo'lishi mumkin: gerpes viruslar yadroda, RSV sitoplazmada tanachalar ko'rinishida.»"
+    },
+    {
+      "q": "Immunofluoressensiyaning sezgirligi qaysi usulga nisbatan past?",
+      "c": "polimeraza zanjir reaksiyasiga",
+      "w": [
+        "virus ajratish usuliga",
+        "hujayra kulturasi usuliga",
+        "oqim sitometriya usuliga"
+      ],
+      "x": "«Polimeraza zanjir reaksiyasiga nisbatan sezgirligi past.»"
+    },
+    {
+      "q": "Quturish tashxisida immunofluoressensiya uchun qaysi to'qima tekshiriladi?",
+      "c": "miya to'qimasi",
+      "w": [
+        "nafas yo'llari epiteliysi",
+        "orqa miya suyuqligi cho'kmasi",
+        "burun-halqum surtmasi"
+      ],
+      "x": "«Quturishda miya to'qimasida antigenni topish standart usullardan biri.»"
+    }
+  ],
+  "087": [
+    {
+      "q": "Virus indikatsiyasi qanday vazifani bajaradi?",
+      "c": "namunada virus borligini aniqlash",
+      "w": [
+        "virusning turini va tipini belgilash",
+        "virusning yuqumli dozasini hisoblash",
+        "virus genomini sekvenirlab o'qish"
+      ],
+      "x": "«Indikatsiya virus namunada borligini aniqlaydi, identifikatsiya esa uning turini va tipini belgilaydi.»"
+    },
+    {
+      "q": "Qizamiq va RSV hujayra kulturasida qanday sitopatik o'zgarish beradi?",
+      "c": "sinsitiy hosil qiladi",
+      "w": [
+        "yumaloqlab nobud qiladi",
+        "uzum shingili ko'rinishini beradi",
+        "blyashkalarni neytral qizilga bo'yaydi"
+      ],
+      "x": "«qizamiq va RSV sinsitiy hosil qiladi, adenovirus uzum shingili ko'rinishdagi hujayralar»"
+    },
+    {
+      "q": "Gemadsorbsiya reaksiyasi qanday hodisaga asoslanadi?",
+      "c": "zararlangan hujayralarga eritrotsitlar yopishishiga",
+      "w": [
+        "muhitdagi indikator rangining o'zgarishiga",
+        "monoqatlamda lizis zonalari hosil bo'lishiga",
+        "virus zarrachalarining mikroskopda ko'rinishiga"
+      ],
+      "x": "«Gemadsorbsiya reaksiyasi virus bilan zararlangan hujayralarga eritrotsitlar yopishishiga asoslanadi.»"
+    },
+    {
+      "q": "Gemagglyutinatsiya reaksiyasi qaysi suyuqliklarda o'tkaziladi?",
+      "c": "kultura yoki allantois suyuqligida",
+      "w": [
+        "elektron mikroskopiya namunasida",
+        "agar yoki metilsellyuloza qoplamasida",
+        "hujayra monoqatlami qoplamasida"
+      ],
+      "x": "«Reaksiya kultura suyuqligi yoki allantois suyuqligida o'tkaziladi: virus suyultirilib, eritrotsitlar qo'shiladi.»"
+    },
+    {
+      "q": "Rangli sinamada virus hujayra metabolizmini to'xtatsa, muhit rangi qanday bo'ladi?",
+      "c": "qizil bo'lib qoladi",
+      "w": [
+        "sariq rang beradi",
+        "neytral qizil bilan bo'yaladi",
+        "kislotali bo'lib qoladi"
+      ],
+      "x": "«Virus hujayra metabolizmini to'xtatsa, muhit rangi qizil bo'lib qoladi.»"
+    },
+    {
+      "q": "Blyashka usulida zararlangan monoqatlam qanday qoplama ostida saqlanadi?",
+      "c": "agar yoki metilsellyuloza",
+      "w": [
+        "neytral qizil yoki indikator",
+        "allantois yoki amnion suyuqligi",
+        "agar yoki eritrotsit suspenziyasi"
+      ],
+      "x": "«Blyashka usulida hujayralar monoqatlami agar yoki metilsellyuloza qoplamasi ostida zararlanadi.»"
+    },
+    {
+      "q": "Tovuq embrionida virus indikatsiyasi uchun necha kunlik embrion olinadi?",
+      "c": "9–11 kunlik",
+      "w": [
+        "5–7 kunlik",
+        "7–14 kunlik",
+        "33–37 kunlik"
+      ],
+      "x": "«Embrion 9–11 kunlik bo'ladi, 33–37 °C da inkubatsiya qilinadi.»"
+    },
+    {
+      "q": "Najas namunasida rotavirus zarrachalarini bevosita ko'rsatadigan usul qaysi?",
+      "c": "elektron mikroskopiya",
+      "w": [
+        "gemadsorbsiya reaksiyasi",
+        "rangli sinama",
+        "polimeraza zanjir reaksiyasi"
+      ],
+      "x": "«Elektron mikroskopiya namunada virus zarrachalarini bevosita ko'rsatadi, ayniqsa najas namunalarida rotavirus»"
+    },
+    {
+      "q": "Molekulyar indikatsiyaning musbat natijasi virus yuqumliligini nima uchun to'liq ko'rsatmaydi?",
+      "c": "nuklein kislota nofaol virusdan ham bo'lishi mumkin",
+      "w": [
+        "polimeraza zanjir reaksiyasi kultura talab qilmaydi",
+        "sezgirlik antigenni aniqlash usullaridan past",
+        "virus xossalari passajlarda o'zgarishi mumkin"
+      ],
+      "x": "«chunki ajratilgan nuklein kislota nofaol virusdan ham bo'lishi mumkin»"
+    },
+    {
+      "q": "Tovuq embrioni uchun virusning yuqumli dozasi qaysi birlikda ifodalanadi?",
+      "c": "EID50",
+      "w": [
+        "TCID50",
+        "LD50",
+        "PFU"
+      ],
+      "x": "«TCID50, ya'ni to'qima kulturasi yuqumli dozasi, EID50 embrion uchun, LD50 hayvon uchun, PFU blyashka usulida.»"
+    },
+    {
+      "q": "Passajlar soni nima uchun cheklanadi?",
+      "c": "virus xossalari o'zgarishi mumkin",
+      "w": [
+        "sitopatik ta'sir paydo bo'lmaydi",
+        "nazorat hujayralar kerak bo'lmaydi",
+        "virus miqdori kamayishi mumkin"
+      ],
+      "x": "«Passajlar soni cheklangan, chunki virus xossalari o'zgarishi mumkin.»"
+    }
+  ],
+  "088": [
+    {
+      "q": "Neytralizatsiya reaksiyasi nimaga asoslangan?",
+      "c": "antitelolarning virus yuqumliligini yo'qotishiga",
+      "w": [
+        "eritrotsitlarning virus bilan birikishiga",
+        "virus genomini molekulyar usulda aniqlashga",
+        "ma'lum antigenli immunoferment tahliliga"
+      ],
+      "x": "«Neytralizatsiya reaksiyasi virus yuqumliligini maxsus antitelolar yordamida yo'qotishga asoslangan serologik usul.»"
+    },
+    {
+      "q": "Neytrallovchi antitelolar virusga qanday ta'sir qiladi?",
+      "c": "hujayra retseptoriga birikishini to'sadi",
+      "w": [
+        "virus genomini yuza oqsilidan ajratadi",
+        "hujayraga kirgan virus titrini ko'taradi",
+        "virus oqsilini reportyor gen bilan almashtiradi"
+      ],
+      "x": "«Neytrallovchi antitelolar virus yuza oqsillariga bog'lanib, uning retseptorga birikishini yoki hujayraga kirishini to'sadi.»"
+    },
+    {
+      "q": "Neytralizatsiya uchun bemor zardobi qaysi rejimda inaktivatsiya qilinadi?",
+      "c": "56 °C da 30 daqiqa",
+      "w": [
+        "37 °C da 60 daqiqa",
+        "70 °C da 30 daqiqa",
+        "56 °C da 2 soat"
+      ],
+      "x": "«Komplement va nospesifik ingibitorlarni yo'qotish uchun zardob 56 °C da 30 daqiqa inaktivatsiya qilinadi.»"
+    },
+    {
+      "q": "Neytrallanish titri deb nimaga aytiladi?",
+      "c": "virus ta'sirini to'sgan eng yuqori suyultirishga",
+      "w": [
+        "virus ta'sirini to'sgan eng past suyultirishga",
+        "blyashkalar sonini hisoblagan suyultirishga",
+        "virus titrlash nazoratidagi eng yuqori suyultirishga"
+      ],
+      "x": "«Eng yuqori suyultirishda virus ta'sirini to'sgan zardob titri neytrallanish titri deb ataladi.»"
+    },
+    {
+      "q": "Juft zardoblarda titrning necha barobar ko'tarilishi yaqinda bo'lgan infeksiyani ko'rsatadi?",
+      "c": "kamida to'rt barobar",
+      "w": [
+        "kamida ikki barobar",
+        "kamida uch barobar",
+        "kamida bir barobar"
+      ],
+      "x": "«Titrning kamida to'rt barobar ko'tarilishi ostida yaqinda infeksiya bo'lganini ko'rsatadi.»"
+    },
+    {
+      "q": "PRNT testida neytrallanish qaysi ko'rsatkich bo'yicha hisoblanadi?",
+      "c": "blyashkalar sonining kamayishi",
+      "w": [
+        "sezgir hayvonlar o'limining kamayishi",
+        "reportyor gen signalining kamayishi",
+        "virus zardob aralashmasi titrining kamayishi"
+      ],
+      "x": "«Blyashka kamaytirish neytrallanish testi, ya'ni PRNT, blyashkalar sonining 50 yoki 90 foizga kamayishini hisoblaydi»"
+    },
+    {
+      "q": "Sobit zardob va o'zgaruvchan virus varianti qaysi maqsadda qo'llanadi?",
+      "c": "virusni titrlash",
+      "w": [
+        "antitelo titrini aniqlash",
+        "zardob komplementini yo'qotish",
+        "virus serotipini sekvenirlash"
+      ],
+      "x": "«Birinchisi virusni titrlash uchun, ikkinchisi antitelo titrini aniqlash uchun.»"
+    },
+    {
+      "q": "Xavfli viruslar uchun psevdovirus neytralizatsiya testi nima uchun xavfsiz?",
+      "c": "yuqumli virus ishlatilmaydi",
+      "w": [
+        "hujayra kulturasi talab qilinmaydi",
+        "zardob 56 °C da inaktivatsiya qilinadi",
+        "neytrallovchi antitelo qatnashmaydi"
+      ],
+      "x": "«Psevdovirus neytralizatsiya testi xavfli viruslar, masalan SARS-CoV-2, uchun xavfsiz usul, chunki yuqumli virus ishlatilmaydi.»"
+    },
+    {
+      "q": "Quturishga qarshi vaksina samaradorligi nima yordamida o'lchanadi?",
+      "c": "neytrallovchi antitelolar",
+      "w": [
+        "virus yuza oqsillari",
+        "zardob komplementi",
+        "nospesifik ingibitorlar"
+      ],
+      "x": "«Quturishga qarshi vaksina samaradorligi neytrallovchi antitelolar bilan o'lchanadi»"
+    },
+    {
+      "q": "Neytralizatsiya nazoratlarida zardob nazorati nimani tekshiradi?",
+      "c": "zardob toksikligini",
+      "w": [
+        "virusning ishchi titrini",
+        "zardobdagi antitelo titrini",
+        "ishchi hujayra sog'lomligini"
+      ],
+      "x": "«Nazoratlar: virus nazorati (zardobsiz), hujayra nazorati va zardob nazorati (toksiklik).»"
+    }
+  ],
+  "089": [
+    {
+      "q": "DNK-zond nima?",
+      "c": "ma'lum ketma-ketlikli belgilangan DNK bo'lagi",
+      "w": [
+        "virus yuza oqsiliga bog'lanadigan belgilangan antitelo",
+        "nishon DNK ni kesadigan restriktaza fermenti",
+        "nishon DNK ni ko'paytiradigan polimeraza fermenti"
+      ],
+      "x": "«DNK-zond ma'lum ketma-ketlikka ega, belgilangan qisqa DNK bo'lagi bo'lib, komplementar nuklein kislotani gibridizatsiya orqali topish uchun ishlatiladi.»"
+    },
+    {
+      "q": "Zond va nishon komplementar asoslari orasida qanday bog'lanish hosil bo'ladi?",
+      "c": "vodorod bog'lanishlar",
+      "w": [
+        "peptid bog'lanishlar",
+        "radioaktiv bog'lanishlar",
+        "fermentli bog'lanishlar"
+      ],
+      "x": "«Nishon bilan komplementar asoslar o'rtasida vodorod bog'lanishlar hosil bo'ladi, bu gibridizatsiya deyiladi.»"
+    },
+    {
+      "q": "RNK-zondlar qaysi jarayon yordamida olinadi?",
+      "c": "transkripsiya",
+      "w": [
+        "denaturatsiya",
+        "elektroforez",
+        "klonlash"
+      ],
+      "x": "«RNK-zondlar transkripsiya yo'li bilan olinadi.»"
+    },
+    {
+      "q": "Turga xos zond loyihalashda genomning qaysi joylari tanlanadi?",
+      "c": "o'zgaruvchan joylar",
+      "w": [
+        "saqlangan joylar",
+        "bog'lanmagan joylar",
+        "klonlangan joylar"
+      ],
+      "x": "«o'zgaruvchan joylar turga xos zond uchun»"
+    },
+    {
+      "q": "Zondni belgilashda qaysi radioaktiv izotop ishlatiladi?",
+      "c": "fosfor-32",
+      "w": [
+        "fosfor-31",
+        "digoksigenin",
+        "biotin"
+      ],
+      "x": "«Zond radioaktiv izotop, ya'ni fosfor-32, belgilangan bo'lishi mumkin»"
+    },
+    {
+      "q": "Sauzern blotda nishon molekula qaysi hisoblanadi?",
+      "c": "DNK",
+      "w": [
+        "RNK",
+        "oqsil",
+        "antitelo"
+      ],
+      "x": "«Sauzern blot DNK ni restriktaza bilan kesib, elektroforez bilan ajratib, membranaga ko'chirib, zond bilan aniqlaydi.»"
+    },
+    {
+      "q": "Dot-blot usulida namuna membranaga qanday joylashtiriladi?",
+      "c": "nuqta shaklida tomiziladi",
+      "w": [
+        "elektroforez bilan ajratib o'rnatiladi",
+        "koloniyalar orasidan topib o'rnatiladi",
+        "plastinada ming-minglab joylashtiriladi"
+      ],
+      "x": "«Dot-blot usulida namuna membranaga nuqta shaklida tomiziladi va zond bilan aniqlanadi.»"
+    },
+    {
+      "q": "Virus nuklein kislotasini to'qima kesmasida joyida aniqlaydigan usul qaysi?",
+      "c": "in situ gibridizatsiya",
+      "w": [
+        "dot-blot gibridizatsiyasi",
+        "koloniya gibridizatsiyasi",
+        "Sauzern blot gibridizatsiyasi"
+      ],
+      "x": "«In situ gibridizatsiya zond yordamida virus nuklein kislotasini to'qima kesmasi yoki hujayrada joyida aniqlaydi.»"
+    },
+    {
+      "q": "TaqMan zondining bir uchida reporter bo'yoq bo'lsa, ikkinchi uchida nima joylashadi?",
+      "c": "so'ndiruvchi",
+      "w": [
+        "ishqoriy fosfataza",
+        "biotin belgisi",
+        "digoksigenin belgisi"
+      ],
+      "x": "«Zondning bir uchida reporter bo'yoq, ikkinchisida so'ndiruvchi bor.»"
+    },
+    {
+      "q": "Real vaqtli PZR da gidroliz zondidan signal qachon paydo bo'ladi?",
+      "c": "polimeraza zondni parchalaganda",
+      "w": [
+        "nishon DNK membranaga o'rnatilganda",
+        "zond membranaga o'rnatilganda",
+        "nishon zanjirlar ajralganda"
+      ],
+      "x": "«Polimeraza zondni parchalaganda signal paydo bo'ladi.»"
+    },
+    {
+      "q": "Ko'p viruslarni bir vaqtda ming-minglab zond yordamida aniqlaydigan vosita qaysi?",
+      "c": "mikroarray",
+      "w": [
+        "Sauzern blot",
+        "in situ gibridizatsiya",
+        "gibrid ushlash testi"
+      ],
+      "x": "«Mikroarraylar ming-minglab zondni bir plastinada joylashtirib, ko'p viruslarni bir vaqtda aniqlaydi.»"
+    }
+  ],
+  "090": [
+    {
+      "q": "Poliomielit serologiyasida zardob nima maqsadda inaktivatsiya qilinadi?",
+      "c": "komplement va nospesifik ingibitorlarni yo'qotish",
+      "w": [
+        "antitelolarni denaturatsiya qilib yo'qotish",
+        "zardobdagi poliovirus titrini oshirish",
+        "IgG va IgM miqdorini kamaytirish"
+      ],
+      "x": "«Poliomielitni serologik tekshirishda bemor zardobi komplement va nospesifik ingibitorlarni yo'qotish uchun inaktivatsiya qilinadi.»"
+    },
+    {
+      "q": "Zardob inaktivatsiyasining standart rejimi qaysi?",
+      "c": "56 °C da 30 daqiqa",
+      "w": [
+        "37 °C da 30 daqiqa",
+        "65 °C da 10 daqiqa",
+        "56 °C da 60 daqiqa"
+      ],
+      "x": "«Standart rejim: 56 °C haroratda 30 daqiqa.»"
+    },
+    {
+      "q": "Inaktivatsiyada 30 daqiqalik vaqt qaysi paytdan hisoblanadi?",
+      "c": "zardob harorati 56 °C ga yetgandan",
+      "w": [
+        "probirka suv hammomiga qo'yilgandan",
+        "suv hammomi oldindan isitilgandan",
+        "zardob xona haroratigacha sovitilgandan"
+      ],
+      "x": "«30 daqiqa zardob harorati 56 °C ga yetganidan keyin hisoblanadi.»"
+    },
+    {
+      "q": "Suv hammomida inaktivatsiya paytida suv sathi qanday bo'lishi kerak?",
+      "c": "zardob sathidan yuqori",
+      "w": [
+        "zardob sathi bilan bir xil",
+        "zardob sathidan pastroq",
+        "probirka qopqog'i sathidan yuqori"
+      ],
+      "x": "«Suv hammomiga soviy qo'yiladi, suv sathi zardob sathidan yuqori.»"
+    },
+    {
+      "q": "Qizdirishda loyqalangan zardob qanday tozalanadi?",
+      "c": "markazdan qochirib",
+      "w": [
+        "qayta qizdirib",
+        "qaynatib aralashtirib",
+        "muzlatib eritib"
+      ],
+      "x": "«Qizdirishda zardob loyqalanishi mumkin, bu holda markazdan qochirib tozalanadi.»"
+    },
+    {
+      "q": "Juft zardoblarning ikkinchisi qachon olinadi?",
+      "c": "2–3 haftadan keyin",
+      "w": [
+        "5–7 kundan keyin",
+        "bir necha soatdan keyin",
+        "2–3 kundan keyin"
+      ],
+      "x": "«Birinchi zardob kasallik boshlanganda, ikkinchisi 2–3 haftadan keyin olinadi.»"
+    },
+    {
+      "q": "Poliomielitni laborator tashxislashda asosiy usul qaysi?",
+      "c": "najasdan virus ajratish",
+      "w": [
+        "juft zardoblarni serologik tekshirish",
+        "komplementni bog'lash reaksiyasi",
+        "zardobda IgM aniqlash"
+      ],
+      "x": "«Laborator tashxis najas namunalaridan virus ajratish bilan qo'yiladi, serologiya esa yordamchi»"
+    },
+    {
+      "q": "Zardobdagi nospesifik virus ingibitorlari qanday noto'g'ri natijaga olib kelishi mumkin?",
+      "c": "noto'g'ri musbat neytrallanish",
+      "w": [
+        "zardobning loyqalanishi",
+        "antitelo titrining pasayishi",
+        "virus titrining ko'tarilishi"
+      ],
+      "x": "«Ular hujayra kulturasida virus ko'payishini to'sib, noto'g'ri musbat neytrallanish natijasiga olib kelishi mumkin.»"
+    },
+    {
+      "q": "56 °C da zardobdagi qaysi tizim tarkibiy qismlari parchalanadi?",
+      "c": "komplement tizimi",
+      "w": [
+        "immunoglobulin tizimi",
+        "test-tizim oqsillari",
+        "antigen-antitelo kompleksi"
+      ],
+      "x": "«56 °C da komplement tarkibiy qismlari, ayniqsa C1 va C2 bo'laklar, parchalanadi.»"
+    },
+    {
+      "q": "Immunoferment tahlilida zardob inaktivatsiyasi bo'yicha qaysi qoida to'g'ri?",
+      "c": "ko'pincha talab qilinmaydi",
+      "w": [
+        "har doim 60 daqiqa talab qilinadi",
+        "zardob ikki marta inaktivatsiya qilinadi",
+        "faqat 56 °C haroratda talab qilinadi"
+      ],
+      "x": "«Immunoferment tahlilida inaktivatsiya ko'pincha talab qilinmaydi, lekin ba'zi ishlab chiqaruvchilar tavsiya etadi.»"
+    },
+    {
+      "q": "Poliovirusga neytrallanish reaksiyasining natijasi necha kunda o'qiladi?",
+      "c": "5–7 kunda",
+      "w": [
+        "1–2 kunda",
+        "10–14 kunda",
+        "2–3 haftada"
+      ],
+      "x": "«Natija 5–7 kunda o'qiladi. Titr SPT ni to'sgan eng yuqori suyultirish.»"
+    }
+  ]
+}

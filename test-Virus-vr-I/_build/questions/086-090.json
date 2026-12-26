@@ -1,0 +1,512 @@
+{
+  "086": [
+    {
+      "q": "MERS-CoV genomi qanday tuzilgan?",
+      "c": "Musbat qutbli bir zanjirli RNK",
+      "w": [
+        "Manfiy qutbli bir zanjirli RNK",
+        "Musbat qutbli ikki zanjirli RNK",
+        "Qobiqsiz musbat qutbli RNK"
+      ],
+      "x": "«U qobiqli, musbat qutbli bir zanjirli RNK virusi, genomi taxminan 30 ming nukleotid.»"
+    },
+    {
+      "q": "Tuyalarda virus qanday kasallik chaqiradi?",
+      "c": "Yengil nafas yo'llari kasalligi",
+      "w": [
+        "Og'ir zotiljam kasalligi",
+        "Buyrak yetishmovchiligi kasalligi",
+        "Belgisiz yoki yengil kasallik"
+      ],
+      "x": "«Virus tuyalarda keng tarqalgan, ularda yengil nafas yo'llari kasalligini chaqiradi.»"
+    },
+    {
+      "q": "MERS ning eng yirik chiqishi qayerda bo'lgan?",
+      "c": "Janubiy Koreyada",
+      "w": [
+        "Saudiya Arabistonida",
+        "Arabiston yarim orolida",
+        "Yaqin Sharq mamlakatlarida"
+      ],
+      "x": "«Eng yirik chiqish 2015-yilda Janubiy Koreyada kasalxona orqali bo'lgan.»"
+    },
+    {
+      "q": "MERS inkubatsiya davri necha kun davom etadi?",
+      "c": "Taxminan 2–14 kun",
+      "w": [
+        "Taxminan 2–8 kun",
+        "Taxminan 5–6 kun",
+        "Taxminan 14 kun"
+      ],
+      "x": "«Inkubatsiya davri 2–14 kun, odatda 5–6 kun.»"
+    },
+    {
+      "q": "MERS letalligi qancha?",
+      "c": "Taxminan 35 foiz",
+      "w": [
+        "Taxminan 5 foiz",
+        "Taxminan 14 foiz",
+        "Taxminan 2 foiz"
+      ],
+      "x": "«Kasallik isitma, yo'tal, nafas qisilishi va zotiljam bilan kechadi, letalligi taxminan 35 foiz.»"
+    },
+    {
+      "q": "Qaysi namunalar eng sezgir hisoblanadi?",
+      "c": "Pastki nafas yo'li namunalari",
+      "w": [
+        "Burun-halqum surtmasi namunalari",
+        "Qon zardobi namunalari",
+        "Najas va siydik namunalari"
+      ],
+      "x": "«Pastki nafas yo'li namunalari (balg'am, endotrakeal aspirat, bronxoalveolyar yuvindi) eng sezgir.»"
+    },
+    {
+      "q": "Polimeraza zanjir reaksiyasida natija qachon tasdiqlangan hisoblanadi?",
+      "c": "Ikki xil nishon musbat bo'lsa",
+      "w": [
+        "Birinchi natija musbat bo'lsa",
+        "Faqat N gen musbat bo'lsa",
+        "Takror tekshiruv manfiy bo'lsa"
+      ],
+      "x": "«Ikki xil nishon musbat bo'lsa, tasdiqlangan hisoblanadi.»"
+    },
+    {
+      "q": "Virus ajratish qaysi xavfsizlik darajasidagi laboratoriyalarda o'tkaziladi?",
+      "c": "Uchinchi daraja",
+      "w": [
+        "Ikkinchi daraja",
+        "Birinchi daraja",
+        "Pastki daraja"
+      ],
+      "x": "«U faqat uchinchi xavfsizlik darajasidagi laboratoriyalarda tadqiqot va referens maqsadlarida o'tkaziladi.»"
+    },
+    {
+      "q": "MERS davolashi qanday olib boriladi?",
+      "c": "Qo'llab-quvvatlovchi davolash",
+      "w": [
+        "Interferon bilan davolash",
+        "Ribavirin bilan davolash",
+        "Lopinavir bilan davolash"
+      ],
+      "x": "«Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, organ funksiyalarini ushlab turish.»"
+    },
+    {
+      "q": "Serologik tashxis uchun nima asos bo'ladi?",
+      "c": "Antitelolar to'rt barobar ko'tarilishi",
+      "w": [
+        "Antitelolar ikki barobar kamayishi",
+        "Antigen testi musbat bo'lishi",
+        "Virus ajratilishi"
+      ],
+      "x": "«Juft zardobda antitelolar paydo bo'lishi yoki to'rt barobar ko'tarilishi tashxis uchun asos.»"
+    }
+  ],
+  "087": [
+    {
+      "q": "Odamda gerpesvirusning nechta turi uchraydi?",
+      "c": "Sakkiz turi",
+      "w": [
+        "Ikki turi",
+        "Bir turi",
+        "50 dan ortiq turi"
+      ],
+      "x": "«Gerpesviruslar (Herpesviridae) qobiqli, ikosaedral kapsidli, katta ikki zanjirli DNK viruslari, sakkiz turi odamda: HSV-1, HSV-2, VZV, EBV, CMV, HHV-6, HHV-7, HHV-8.»"
+    },
+    {
+      "q": "Poksviruslar hujayraning qayerida ko'payadi?",
+      "c": "Sitoplazmada",
+      "w": [
+        "Yadroda",
+        "Hujayra membranasida",
+        "Limfoid to'qimada"
+      ],
+      "x": "«DNK viruslari genomini ko'pincha yadroda (poksviruslardan tashqari, ular sitoplazmada) ko'paytiradi, hujayra DNK polimerazasidan yoki o'zining polimerazasidan foydalanadi.»"
+    },
+    {
+      "q": "Qaysi oila eng kichik DNK viruslarini o'z ichiga oladi?",
+      "c": "Parvoviridae",
+      "w": [
+        "Poxviridae",
+        "Adenoviridae",
+        "Hepadnaviridae"
+      ],
+      "x": "«Parvoviruslar (Parvoviridae) eng kichik DNK viruslar, qobiqsiz, bir zanjirli chiziqli DNK saqlaydi.»"
+    },
+    {
+      "q": "Gepatit B virusi replikatsiyada qaysi fermentdan foydalanadi?",
+      "c": "Teskari transkriptazadan",
+      "w": [
+        "Hujayra DNK polimerazasidan",
+        "O'zining polimerazasidan",
+        "Transkripsiya fermentlaridan"
+      ],
+      "x": "«Gepatit B virusi (Hepadnaviridae) qisman ikki zanjirli aylana DNK saqlaydi va replikatsiyada teskari transkriptazadan foydalanadi.»"
+    },
+    {
+      "q": "EBV qaysi o'sma bilan bog'liq?",
+      "c": "Burkitt limfomasi",
+      "w": [
+        "Kaposhi sarkomasi",
+        "Jigar saratoni",
+        "Bachadon bo'yni saratoni"
+      ],
+      "x": "«Ko'p DNK viruslari onkogen: HPV (bachadon bo'yni saratoni), EBV (Burkitt limfomasi, nazofaringeal karsinoma), KSHV (Kaposhi sarkomasi), gepatit B (jigar saratoni), Merkel hujayrali poliomavirus.»"
+    },
+    {
+      "q": "Latentlik nima uchun davolashni qiyinlashtiradi?",
+      "c": "Dorilar faqat ko'payayotgan virusga ta'sir qiladi",
+      "w": [
+        "Qobiqsiz viruslar dezinfektantlarga chidamli",
+        "Genom hujayra siklini nazoratdan chiqaradi",
+        "Virus tashqi muhitda chidamli bo'ladi"
+      ],
+      "x": "«Latentlik davolashni qiyinlashtiradi: dorilar faqat ko'payayotgan virusga ta'sir qiladi.»"
+    },
+    {
+      "q": "Sitomegalovirusda qaysi dori qo'llanadi?",
+      "c": "Gansiklovir",
+      "w": [
+        "Asiklovir",
+        "Entekavir",
+        "Foskarnet"
+      ],
+      "x": "«Davolash asiklovir va analoglari, sitomegalovirusda gansiklovir.»"
+    },
+    {
+      "q": "Maymun chechagi uchun qaysi preparat qo'llanadi?",
+      "c": "Tekovirimat",
+      "w": [
+        "Sidofovir",
+        "Tenofovir",
+        "Valasiklovir"
+      ],
+      "x": "«Maymun chechagi 2022 yildan global tarqaldi, tekovirimat va vaksina qo'llanadi.»"
+    },
+    {
+      "q": "Chechak qanday usul orqali tugatilgan?",
+      "c": "Vaksinatsiya orqali",
+      "w": [
+        "Antiviral davolash orqali",
+        "Kontakt nazorati orqali",
+        "Qon xavfsizligi orqali"
+      ],
+      "x": "«Chechak vaksinatsiya orqali tugatilgan birinchi odam kasalligi.»"
+    },
+    {
+      "q": "Adenovirusga qarshi vaksina kimlar uchun mavjud?",
+      "c": "Harbiy yangi xodimlar",
+      "w": [
+        "Immuniteti susaygan bemorlar",
+        "Homilador ayollar",
+        "Gepatit B bemorlari"
+      ],
+      "x": "«Harbiy yangi xodimlar uchun vaksina bor.»"
+    }
+  ],
+  "088": [
+    {
+      "q": "Antigen dreyf nima tufayli yuzaga keladi?",
+      "c": "Mayda mutatsiyalar to'planishi",
+      "w": [
+        "Ultrabinafsha nur ta'siri",
+        "Replikatsiya jarayoni xatolari",
+        "Dori bosimi ta'siri"
+      ],
+      "x": "«Antigen dreyf gripp virusida HA va NA genlaridagi mayda mutatsiyalarning to'planishi tufayli antigenning asta o'zgarishi, shu sababli har yili vaksina yangilanadi.»"
+    },
+    {
+      "q": "Antigen shift qanday jarayon tufayli yuzaga keladi?",
+      "c": "Segmentlar almashinuvi",
+      "w": [
+        "Genotip o'zgarishi",
+        "Hujayra tuzatishi",
+        "Polimeraza korreksiyasi"
+      ],
+      "x": "«Antigen shift segmentlar almashinuvi (reassortatsiya) tufayli keskin o'zgarish, pandemiya sababchisi.»"
+    },
+    {
+      "q": "Reassortatsiya qaysi viruslarda uchraydi?",
+      "c": "Segmentlangan genomli viruslarda",
+      "w": [
+        "DNK viruslarida",
+        "Koronavirus, pikornavirus, OIV",
+        "Susaytirilgan vaksina shtammlarida"
+      ],
+      "x": "«Reassortatsiya segmentlangan genomli viruslarda (gripp, rotavirus, bunyaviruslar) bir hujayrada ikki xil virus bo'lganda segmentlar aralashishi.»"
+    },
+    {
+      "q": "RNK viruslarida mutatsiya tezligi nima uchun yuqori?",
+      "c": "Korreksiyalovchi ekzonukleazaga ega emas",
+      "w": [
+        "Hujayra fermentlaridan foydalanadi",
+        "Hujayra DNK ni tuzatadi",
+        "Bazani kesib olib tashlaydi"
+      ],
+      "x": "«RNK viruslari odatda korreksiyalovchi ekzonukleazaga ega emas, shu sababli mutatsiya tezligi 10 000 barobar yuqori.»"
+    },
+    {
+      "q": "Koronaviruslarda mutatsiya tezligini qaysi ferment pasaytiradi?",
+      "c": "nsp14 ekzonukleaza",
+      "w": [
+        "Teskari transkriptaza",
+        "Timidinkinaza",
+        "Proteaza fermenti"
+      ],
+      "x": "«Koronaviruslar nsp14 ekzonukleazaga ega, shu sababli ularning tezligi boshqa RNK viruslaridan pastroq.»"
+    },
+    {
+      "q": "Gripp virusida oseltamivirga chidamlilik qaysi mutatsiya bilan bog'liq?",
+      "c": "H275Y",
+      "w": [
+        "YMDD",
+        "NS5A",
+        "Timidinkinaza"
+      ],
+      "x": "«gepatit B (YMDD), gripp (oseltamivirga H275Y), gerpesviruslar (timidinkinaza), gepatit C (NS5A).»"
+    },
+    {
+      "q": "Kiritish yoki olib tashlashda ramkali siljish qachon yuz beradi?",
+      "c": "Son 3 ga karrali bo'lmasa",
+      "w": [
+        "Son 3 ga karrali bo'lsa",
+        "Bitta nukleotid almashsa",
+        "Jim mutatsiya bo'lsa"
+      ],
+      "x": "«Agar son 3 ga karrali bo'lmasa, o'qish ramkasi siljiydi (ramkali siljish), oqsil butunlay o'zgaradi yoki to'xtaydi.»"
+    },
+    {
+      "q": "Qaysi mutatsiya to'xtash kodonini hosil qilib oqsilni qisqartiradi?",
+      "c": "Nonsens mutatsiya",
+      "w": [
+        "Jim mutatsiya",
+        "Missens mutatsiya",
+        "Ramkali siljish"
+      ],
+      "x": "«nonsens mutatsiya to'xtash kodonini hosil qilib oqsilni qisqartiradi.»"
+    },
+    {
+      "q": "Virus genomlari va variantlarni kuzatishda qaysi usul asosiy?",
+      "c": "Sekvenirlash",
+      "w": [
+        "Gibridizatsiya usullari",
+        "Erish egri chizig'i",
+        "Allelga xos PZR"
+      ],
+      "x": "«Sekvenirlash virus genomlari va variantlarni kuzatishda asosiy.»"
+    },
+    {
+      "q": "Qaysi tadqiqotlar qat'iy nazoratga ega?",
+      "c": "Funksiyani kuchaytirish tadqiqotlari",
+      "w": [
+        "Filogenetik tahlil tadqiqotlari",
+        "Genotip va fenotip testlari",
+        "Vaksina kuzatuv tadqiqotlari"
+      ],
+      "x": "«Funksiyani kuchaytirish tadqiqotlari qat'iy nazoratga ega.»"
+    }
+  ],
+  "089": [
+    {
+      "q": "Transmission elektron mikroskop tasvirni qanday hosil qiladi?",
+      "c": "Namuna orqali o'tgan elektronlardan",
+      "w": [
+        "Ikkilamchi va qaytgan elektronlardan",
+        "Sirt relyefini nuqta-nuqta skanerlab",
+        "Atomlar chiqargan elektronlardan"
+      ],
+      "x": "«Transmission elektron mikroskop (TEM) ingichka namuna orqali o'tgan elektronlardan tasvir hosil qiladi.»"
+    },
+    {
+      "q": "Sirtning uch o'lchamli ko'rinishini qaysi usul beradi?",
+      "c": "SEM",
+      "w": [
+        "TEM",
+        "STEM",
+        "Krio-EM"
+      ],
+      "x": "«SEM sirtning uch o'lchamli ko'rinishini beradi.»"
+    },
+    {
+      "q": "Krio-elektron mikroskopiyada namuna qanday holatda tekshiriladi?",
+      "c": "Tabiiy holatda, bo'yoqsiz tekshiriladi",
+      "w": [
+        "Fiksatsiya va bo'yoq bilan tekshiriladi",
+        "Metall qoplama bilan tekshiriladi",
+        "Ultratonkli kesmada tekshiriladi"
+      ],
+      "x": "«Namuna tabiiy holatda, fiksatsiya va bo'yoqsiz tekshiriladi.»"
+    },
+    {
+      "q": "Skanerlovchi elektron mikroskopning ajrata olishi qancha?",
+      "c": "1–10 nm gacha",
+      "w": [
+        "0,1–0,2 nm gacha",
+        "0,2–0,3 nm gacha",
+        "10–15 nm gacha"
+      ],
+      "x": "«Ajrata olish ikki yaqin nuqtani alohida ko'rish qobiliyati: TEM da 0,1–0,2 nm, SEM da 1–10 nm, krio-elektron mikroskopiya 0,2–0,3 nm gacha.»"
+    },
+    {
+      "q": "Biologik namunada kontrast uchun nimalar ishlatiladi?",
+      "c": "Og'ir metall tuzlari",
+      "w": [
+        "Glutar aldegid va formalin",
+        "Lateks sharlar va kristallar",
+        "Immunooltin zarrachalari"
+      ],
+      "x": "«Biologik namunalar yengil atomlardan iborat, elektronni kuchsiz sochadi, shu sababli og'ir metall tuzlari (uranil atsetat, qo'rg'oshin sitrat, fosfovolfram kislota) kontrast uchun ishlatiladi.»"
+    },
+    {
+      "q": "Transmission mikroskopda namuna qalinligi qancha bo'lishi kerak?",
+      "c": "100 nm gacha",
+      "w": [
+        "10 nm gacha",
+        "200 nm gacha",
+        "300 nm gacha"
+      ],
+      "x": "«Namuna 100 nm dan ingichka bo'lishi kerak.»"
+    },
+    {
+      "q": "Elektronlar qanday muhitda harakat qiladi?",
+      "c": "Vakuumda",
+      "w": [
+        "Namuna ushlagichda",
+        "Shishasimon muzda",
+        "Tutatuvchi shkafda"
+      ],
+      "x": "«Elektronlar vakuumda harakat qiladi.»"
+    },
+    {
+      "q": "Yuqumli namunalar tayyorlashdan oldin nima bilan inaktivlanadi?",
+      "c": "Glutar aldegid, formalin",
+      "w": [
+        "Uranil atsetat, osmiy",
+        "Suyuq etan, azot",
+        "Qo'rg'oshin sitrat, qatron"
+      ],
+      "x": "«Yuqumli namunalar tayyorlashdan oldin inaktivlanadi (glutar aldegid, formalin, ultrabinafsha) yoki mos xavfsizlik darajasida ishlanadi.»"
+    },
+    {
+      "q": "Virion morfologiyasi qaysi usul bilan ko'riladi?",
+      "c": "Salbiy kontrast",
+      "w": [
+        "Oltin qoplama",
+        "Fazaviy plastinka",
+        "Vitrifikatsiya"
+      ],
+      "x": "«TEM virusologiyada eng ko'p ishlatiladi: salbiy kontrast bilan virion morfologiyasi, ultratonkli kesmalarda hujayra ichidagi viruslar, immunoelektron mikroskopiyada virus antigenlari aniqlanadi.»"
+    },
+    {
+      "q": "Viruslarning o'lchami qancha?",
+      "c": "Taxminan 20–300 nm",
+      "w": [
+        "Taxminan 0,1–0,2 nm",
+        "Taxminan 1–10 nm",
+        "Taxminan 10–15 nm"
+      ],
+      "x": "«Virus o'lchami 20–300 nm bo'lgani uchun elektron mikroskopiya zarur.»"
+    }
+  ],
+  "090": [
+    {
+      "q": "Yangi genotip uchun L1 geni ketma-ketligida qancha farq kerak?",
+      "c": "Kamida 10 foiz",
+      "w": [
+        "Kamida 70 foiz",
+        "Kamida 12 foiz",
+        "Kamida 90 foiz"
+      ],
+      "x": "«Papilloma virus genotiplari L1 geni ketma-ketligidagi farq bilan ajratiladi: yangi tur sifatida kamida 10 foiz farq kerak.»"
+    },
+    {
+      "q": "Bachadon bo'yni saratoni sababi sifatida nechta genotip to'liq tasdiqlangan?",
+      "c": "12 ta genotip",
+      "w": [
+        "68 ta genotip",
+        "6 ta genotip",
+        "200 ta genotip"
+      ],
+      "x": "«Xalqaro saraton tadqiqotlari agentligi bo'yicha, bachadon bo'yni saratonining sababi sifatida 12 ta genotip, ya'ni 16, 18, 31, 33, 35, 39, 45, 51, 52, 56, 58 va 59, to'liq tasdiqlangan.»"
+    },
+    {
+      "q": "Tanosil siyiliklarining taxminan 90 foizini qaysi genotiplar chaqiradi?",
+      "c": "6 va 11 genotiplar",
+      "w": [
+        "16 va 18 genotiplar",
+        "31 va 33 genotiplar",
+        "52 va 58 genotiplar"
+      ],
+      "x": "«6 va 11 genotiplar past xavfli turlar bo'lib, tanosil siyiliklarining taxminan 90 foizini va hiqildoqning takroriy papillomatozini chaqiradi.»"
+    },
+    {
+      "q": "Qaysi onkoprotein p53 ni parchalanishga yo'naltiradi?",
+      "c": "E6 oqsili",
+      "w": [
+        "E7 oqsili",
+        "L1 oqsili",
+        "E2 oqsili"
+      ],
+      "x": "«E6 oqsili hujayra p53 oqsilini parchalanishga yo'naltiradi va telomeraza faolligini oshiradi.»"
+    },
+    {
+      "q": "E7 oqsili qaysi oqsilni inaktivlaydi?",
+      "c": "Retinoblastoma oqsili",
+      "w": [
+        "p53 oqsili",
+        "E5 hujayra oqsili",
+        "L1 kapsid oqsili"
+      ],
+      "x": "«E7 oqsili retinoblastoma oqsili pRB ni inaktivlaydi, bu hujayra bo'linishini boshqarib turuvchi to'siqni olib tashlaydi.»"
+    },
+    {
+      "q": "Papilloma virusiga qarshi vaksinalar nimadan tayyorlangan?",
+      "c": "Virus o'xshash zarrachalardan",
+      "w": [
+        "E6 va E7 oqsillaridan",
+        "Genom saqlovchi zarrachalardan",
+        "p53 va pRB oqsillaridan"
+      ],
+      "x": "«Papilloma virusiga qarshi vaksinalar virus o'xshash zarrachalardan (L1 oqsili) tayyorlangan: ikki valentli (16, 18), to'rt valentli (6, 11, 16, 18) va to'qqiz valentli (6, 11, 16, 18, 31, 33, 45, 52, 58).»"
+    },
+    {
+      "q": "Papilloma infeksiyasini davolash nimaga qaratilgan?",
+      "c": "Saraton oldi o'zgarishlarni olib tashlashga",
+      "w": [
+        "Virusni antiviral dori bilan yo'qotishga",
+        "Virus DNK sini aniqlashga",
+        "Siyiliklarni davolashga"
+      ],
+      "x": "«Davolash saraton oldi o'zgarishlarni olib tashlashga qaratilgan: krioterapiya, lazer, konizatsiya, elektroeksiziya.»"
+    },
+    {
+      "q": "Surtma namunasi qayerdan olinadi?",
+      "c": "Bachadon bo'yni kanalidan",
+      "w": [
+        "Tanosil siyiliklaridan",
+        "Hiqildoq papillomalaridan",
+        "Teri papillomalaridan"
+      ],
+      "x": "«Surtma namunasi bachadon bo'yni kanalidan maxsus cho'tka bilan olinadi.»"
+    },
+    {
+      "q": "Molekulyar testlarda qaysi xavf yuqori?",
+      "c": "Kontaminatsiya xavfi",
+      "w": [
+        "Saraton xavfi",
+        "Genetik moyillik xavfi",
+        "Mikrojarohat xavfi"
+      ],
+      "x": "«Laboratoriyada molekulyar testlarda kontaminatsiya xavfi yuqori, chunki DNK mahsulotlari osonlik bilan tarqaladi.»"
+    },
+    {
+      "q": "Qaysi genotip yassi hujayrali saratonda ustun?",
+      "c": "16-genotip",
+      "w": [
+        "18-genotip",
+        "31-genotip",
+        "45-genotip"
+      ],
+      "x": "«16-genotip yassi hujayrali saratonda ustun, 18-genotip adenokarsinomada ham muhim.»"
+    }
+  ]
+}

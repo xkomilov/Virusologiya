@@ -1,0 +1,532 @@
+{
+ "096": [
+  {
+   "q": "Viruslar interferensiyasini o'rganib interferonni kashf etgan olimlar kimlar?",
+   "c": "Isaacs va Lindenmann",
+   "w": [
+    "Schneider va Rice",
+    "Muxamedov va Inoyatova",
+    "De Clercq va Li"
+   ],
+   "x": "«Interferonni 1957-yilda Isaacs va Lindenmann viruslar interferensiyasini o'rganib kashf etgan.»"
+  },
+  {
+   "q": "Gamma interferon qaysi hujayralar tomonidan ishlab chiqariladi?",
+   "c": "T-hujayralar va tabiiy killerlar",
+   "w": [
+    "Leykotsitlar va fibroblastlar",
+    "Epiteliy hujayralari va makrofaglar",
+    "B limfotsitlar va makrofaglar"
+   ],
+   "x": "«Alfa interferon leykotsitlar, beta fibroblastlar, gamma T-hujayralar va tabiiy killerlar tomonidan ishlab chiqariladi.»"
+  },
+  {
+   "q": "Qaysi hujayralar eng ko'p interferon-alfa ishlab chiqaradi?",
+   "c": "Plazmasitoid dendritik hujayralar",
+   "w": [
+    "Tabiiy killer hujayralar",
+    "Fibroblastlar va leykotsitlar",
+    "Epiteliy va makrofaglar"
+   ],
+   "x": "«Plazmasitoid dendritik hujayralar eng ko'p interferon-alfa ishlab chiqaradi.»"
+  },
+  {
+   "q": "Birinchi tip interferon retseptori qaysi JAK kinazalarni faollashtiradi?",
+   "c": "JAK1 va TYK2",
+   "w": [
+    "PKR va RNaza L",
+    "IRF3 va IRF7",
+    "RIG-I va MDA5"
+   ],
+   "x": "«Bu JAK kinazalarni, ya'ni JAK1 va TYK2, faollashtiradi.»"
+  },
+  {
+   "q": "Birinchi tip interferon signalida ishlaydigan transkripsion kompleks qaysi?",
+   "c": "ISGF3 kompleksi",
+   "w": [
+    "GAF dimeri",
+    "IFNGR retseptori",
+    "NF-kB kompleksi"
+   ],
+   "x": "«Birinchi tip signalida ISGF3 kompleksi, ikkinchi tipda GAF dimeri ishlaydi.»"
+  },
+  {
+   "q": "PKR faollashib eIF2-alfa ni fosforlaganda nima to'xtaydi?",
+   "c": "Oqsil sintezi",
+   "w": [
+    "Hujayra bo'linishi",
+    "Antigen taqdim etilishi",
+    "Apoptozni kuchaytirish"
+   ],
+   "x": "«Protein kinaza R, ya'ni PKR, ikki zanjirli RNK bilan faollashib, eIF2-alfa ni fosforlaydi va oqsil sintezini to'xtatadi.»"
+  },
+  {
+   "q": "Mx oqsillari virusning qaysi tuzilmasini tutib qoladi?",
+   "c": "Virus nukleokapsidini",
+   "w": [
+    "Virus RNKsini",
+    "Virus translyatsiyasini",
+    "Virus yig'ilishini"
+   ],
+   "x": "«Mx oqsillari virus nukleokapsidini tutib qoladi, ayniqsa gripp va rabdoviruslarda.»"
+  },
+  {
+   "q": "Gripp virusining NS1 oqsili interferon tizimining nimasini bostiradi?",
+   "c": "Interferon hosil bo'lishini",
+   "w": [
+    "Signal yo'lini",
+    "Retseptor bog'lanishini",
+    "Eruvchan retseptorni"
+   ],
+   "x": "«gripp NS1 oqsili interferon hosil bo'lishini, koronavirus nsp1 va ORF6 signal yo'lini to'sadi»"
+  },
+  {
+   "q": "Interferon-beta qaysi kasallik davosida ishlatiladi?",
+   "c": "Ko'p skleroz",
+   "w": [
+    "Surunkali granulematoz kasallik",
+    "Gepatit B, C va D",
+    "O'smalar"
+   ],
+   "x": "«Rekombinant interferon-alfa va peginterferon gepatit B, C va D ning davosida, o'smalarda, interferon-beta ko'p skleroz davosida, interferon-gamma surunkali granulematoz kasallikda ishlatiladi.»"
+  },
+  {
+   "q": "Interferon faolligi hujayra kulturasida qanday o'lchanadi?",
+   "c": "Virusning sitopatik ta'sirini bostirish",
+   "w": [
+    "Virus yuklamasini oshirish",
+    "Hujayra bo'linishini kuchaytirish",
+    "Hujayra bo'linishini sekinlashtirish"
+   ],
+   "x": "«Interferon faolligi hujayra kulturasida virusning sitopatik ta'sirini bostirish bilan o'lchanadi.»"
+  }
+ ],
+ "097": [
+  {
+   "q": "RNK dan oqsil hosil bo'lish jarayoni nima deyiladi?",
+   "c": "Translyatsiya",
+   "w": [
+    "Transkripsiya",
+    "Splaysing",
+    "Replikatsiya"
+   ],
+   "x": "«Genetik axborot oqimi DNK dan RNK ga (transkripsiya) va RNK dan oqsilga (translyatsiya) yo'nalgan.»"
+  },
+  {
+   "q": "Retroviruslarda markaziy dogmadan qanday istisno kuzatiladi?",
+   "c": "RNK dan DNK ga teskari transkripsiya",
+   "w": [
+    "DNK dan oqsilga bevosita translyatsiya",
+    "RNK dan RNK ga splaysing",
+    "Oqsildan RNK ga transkripsiya"
+   ],
+   "x": "«Istisnolar: retroviruslarda RNK dan DNK ga teskari transkripsiya va ba'zi viruslarda RNK replikatsiyasi.»"
+  },
+  {
+   "q": "Eukariotlarda pre-mRNK intronlarini olib tashlaydigan jarayon nima?",
+   "c": "Splaysing",
+   "w": [
+    "Transkripsiya",
+    "Teskari transkripsiya",
+    "Poliprotein qirqilishi"
+   ],
+   "x": "«Eukariotlarda hosil bo'lgan pre-mRNK kep, poli(A) dumi oladi va intronlari splaysing bilan olib tashlanadi.»"
+  },
+  {
+   "q": "Genetik kodning degenerativligi nimani bildiradi?",
+   "c": "Bir aminokislotaga bir necha kodon",
+   "w": [
+    "Bir kodonga bir necha aminokislota",
+    "Bir mRNK da bir necha ribosoma",
+    "Bir genga bir necha promotor"
+   ],
+   "x": "«Kod universal va degenerativ (bir aminokislotaga bir necha kodon).»"
+  },
+  {
+   "q": "Peptid bog'ni ribosomaning qaysi qismi hosil qiladi?",
+   "c": "Katta bo'lakning peptidiltransferaza markazi",
+   "w": [
+    "Kichik bo'lakning peptidiltransferaza markazi",
+    "Katta bo'lakning antikodon markazi",
+    "Kichik bo'lakning mRNK markazi"
+   ],
+   "x": "«Katta bo'lakning peptidiltransferaza markazi (rRNK) peptid bog' hosil qiladi.»"
+  },
+  {
+   "q": "Translyatsiya boshlanishida ribosomaga qaysi tRNK birikadi?",
+   "c": "Boshlovchi metionil-tRNK",
+   "w": [
+    "Aminoatsil-tRNK sintetaza",
+    "Ozod qiluvchi omil",
+    "Transport RNK antikodoni"
+   ],
+   "x": "«Boshlanishda ribosoma mRNK ga bog'lanib, AUG kodoni topiladi, boshlovchi metionil-tRNK birikadi.»"
+  },
+  {
+   "q": "Bir mRNK da bir vaqtda ishlaydigan bir necha ribosoma nima deyiladi?",
+   "c": "Polisoma",
+   "w": [
+    "Proteasoma",
+    "Kapsid",
+    "Shaperon"
+   ],
+   "x": "«Bir mRNK da bir necha ribosoma (polisoma) bir vaqtda ishlaydi»"
+  },
+  {
+   "q": "Noto'g'ri buklangan oqsillar hujayrada qayerda parchalanadi?",
+   "c": "Proteasomada",
+   "w": [
+    "Ribosomada",
+    "Yadroda",
+    "Sitoplazmada"
+   ],
+   "x": "«Noto'g'ri buklangan oqsillar proteasomada parchalanadi.»"
+  },
+  {
+   "q": "Qaysi viruslar genomi bevosita mRNK sifatida translyatsiya qilinadi?",
+   "c": "Musbat qutbli RNK viruslari",
+   "w": [
+    "Manfiy qutbli RNK viruslari",
+    "DNK viruslari",
+    "Retroviruslar"
+   ],
+   "x": "«Musbat qutbli RNK viruslarining genomi bevosita mRNK sifatida translyatsiya qilinadi.»"
+  },
+  {
+   "q": "Oqsil sintezini to'suvchi antibiotiklar qaysi tuzilmani nishonga oladi?",
+   "c": "Bakterial ribosomani",
+   "w": [
+    "Virus polimerazasini",
+    "Virus proteazasini",
+    "Hujayra yadrosini"
+   ],
+   "x": "«Antibiotiklar bakterial ribosomani nishonga oladi va viruslarga ta'sir qilmaydi.»"
+  },
+  {
+   "q": "Proteaza ingibitorlari virus oqsillarining qaysi jarayonini to'sadi?",
+   "c": "Virus oqsillarini qirqish",
+   "w": [
+    "Virus oqsillarini buklanishi",
+    "Virus mRNK ni splaysing",
+    "Virus oqsillarini glikozillanishi"
+   ],
+   "x": "«Virus oqsillarini qirqish (proteaza ingibitorlari) OIV, gepatit C va COVID-19 davolashda ishlatiladi.»"
+  }
+ ],
+ "098": [
+  {
+   "q": "HCV genomi qanday tuzilgan?",
+   "c": "Musbat qutbli bir zanjirli RNK",
+   "w": [
+    "Manfiy qutbli bir zanjirli RNK",
+    "Ikki zanjirli RNK",
+    "Musbat qutbli ikki zanjirli DNK"
+   ],
+   "x": "«Genomi musbat qutbli bir zanjirli RNK (taxminan 9,6 ming nukleotid), bitta poliprotein kodlaydi.»"
+  },
+  {
+   "q": "Sofosbuvir HCV ning qaysi oqsilini nishonga oladi?",
+   "c": "NS5B oqsili",
+   "w": [
+    "NS3/4A oqsili",
+    "NS5A oqsili",
+    "E2 oqsili"
+   ],
+   "x": "«to'g'ridan-to'g'ri ta'sir qiluvchi antiviral dorilarning (DAA) nishoni: sofosbuvir (NS5B), glekaprevir (NS3/4A), velpatasvir (NS5A).»"
+  },
+  {
+   "q": "HCV ning qaysi genotipi dunyoda eng ko'p tarqalgan?",
+   "c": "Genotip 1",
+   "w": [
+    "Genotip 3",
+    "Genotip 4",
+    "Genotip 8"
+   ],
+   "x": "«Genotip 1 dunyoda eng ko'p, 3 Janubiy Osiyoda, 4 Yaqin Sharqda va Afrikada keng.»"
+  },
+  {
+   "q": "HCV ning jinsiy va vertikal yo'llar bilan yuqish ulushi qancha?",
+   "c": "Taxminan 5 foiz",
+   "w": [
+    "Taxminan 50 foiz",
+    "Taxminan 70 foiz",
+    "Taxminan 95 foiz"
+   ],
+   "x": "«Jinsiy va vertikal yo'llar kam (5 foiz atrofida).»"
+  },
+  {
+   "q": "O'tkir gepatit C necha foiz holatda surunkali shaklga aylanadi?",
+   "c": "70–80 foiz holatda",
+   "w": [
+    "5 foiz holatda",
+    "50 foiz holatda",
+    "95 foiz holatda"
+   ],
+   "x": "«Ko'pincha belgisiz o'tadi va 70–80 foiz holatda surunkali shaklga aylanib, sirroz va jigar saratoniga olib keladi.»"
+  },
+  {
+   "q": "Anti-HCV musbat bo'lsa, faol infeksiyani tasdiqlash uchun nima tekshiriladi?",
+   "c": "HCV RNK (PZR)",
+   "w": [
+    "Anti-HCV IFT",
+    "Genotip va subtip",
+    "ALT va AST"
+   ],
+   "x": "«Musbat bo'lsa, faol infeksiyani tasdiqlash uchun HCV RNK (PZR) tekshiriladi: RNK musbat — faol infeksiya, manfiy — o'tgan yoki davolangan infeksiya.»"
+  },
+  {
+   "q": "Anti-HCV antitelolar infeksiyadan qancha vaqt o'tgach paydo bo'ladi?",
+   "c": "8–12 hafta o'tgach",
+   "w": [
+    "1–2 hafta o'tgach",
+    "4–6 hafta o'tgach",
+    "18 oy o'tgach"
+   ],
+   "x": "«Antitelolar infeksiyadan 8–12 hafta o'tgach paydo bo'ladi (oyna davri).»"
+  },
+  {
+   "q": "Real vaqtli RT-PZR oyna davrida infeksiyani qancha vaqtda topadi?",
+   "c": "1–2 haftada",
+   "w": [
+    "8–12 haftada",
+    "4–6 haftada",
+    "12 haftada"
+   ],
+   "x": "«U oyna davrida infeksiyani 1–2 haftada topadi, davolash samarasini (12 hafta keyin RNK manfiy bo'lishi, SVR12) baholaydi.»"
+  },
+  {
+   "q": "To'g'ridan-to'g'ri ta'sir qiluvchi dorilar bilan tuzalish ko'rsatkichi qancha?",
+   "c": "95 foizdan ortiq",
+   "w": [
+    "70–80 foiz atrofida",
+    "5 foiz atrofida",
+    "50 foizdan ortiq"
+   ],
+   "x": "«To'g'ridan-to'g'ri ta'sir qiluvchi antiviral dorilar (DAA): sofosbuvir/velpatasvir, glekaprevir/pibrentasvir, 8–12 hafta, 95 foizdan ortiq tuzalish (SVR).»"
+  },
+  {
+   "q": "Anti-HCV musbat onadan tug'ilgan chaqaloq RNK bilan qaysi yoshdan keyin tekshiriladi?",
+   "c": "2 oylikdan keyin",
+   "w": [
+    "18 oylikdan keyin",
+    "8 oylikdan keyin",
+    "4–6 haftadan keyin"
+   ],
+   "x": "«chaqaloq 18 oylikda anti-HCV yoki 2 oylikdan keyin RNK bilan tekshiriladi»"
+  },
+  {
+   "q": "HCV bilan ishlaganda asosiy xavf nima?",
+   "c": "O'tkir buyum jarohati",
+   "w": [
+    "Qo'l siqish orqali yuqish",
+    "Nafas orqali yuqish",
+    "Oziq-ovqat orqali yuqish"
+   ],
+   "x": "«HCV qon bilan yuqadi: o'tkir buyum jarohati asosiy xavf.»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Sitopatik ta'sir nima?",
+   "c": "Hujayra kulturasidagi morfologik o'zgarishlar",
+   "w": [
+    "Hujayra kulturasidagi virus titri",
+    "Hujayra kulturasidagi neytrallash reaksiyasi",
+    "Hujayra kulturasidagi mikoplazma ifloslanishi"
+   ],
+   "x": "«Sitopatik ta'sir (SPT, cytopathic effect) viruslarning hujayra kulturasida hujayralarni shikastlashi natijasida paydo bo'ladigan morfologik o'zgarishlar.»"
+  },
+  {
+   "q": "Sinsitiy qanday hujayralardan iborat?",
+   "c": "Ko'p yadroli gigant hujayralar",
+   "w": [
+    "Yumaloqlangan hujayralar",
+    "Inklyuziyali hujayralar",
+    "Sharsimon hujayralar"
+   ],
+   "x": "«sinsitiy (ko'p yadroli gigant hujayralar: RSV, qizamiq, parotit, gerpes)»"
+  },
+  {
+   "q": "Enteroviruslar SPT ni qaysi hujayralarda yaxshi ko'rsatadi?",
+   "c": "RD, Vero va HEp-2",
+   "w": [
+    "MRC-5, HeLa va MDCK",
+    "HeLa, MDCK va MRC-5",
+    "MDCK, MRC-5 va HeLa"
+   ],
+   "x": "«SPT RD, Vero va HEp-2 hujayralarida yaxshi ko'rinadi.»"
+  },
+  {
+   "q": "TCID50 usulida titrlashda nima baholanadi?",
+   "c": "SPT bor yoki yo'qligi",
+   "w": [
+    "Hujayra shikastlanishi foizi",
+    "Neytrallash titri",
+    "Zararlangan hujayralar foizi"
+   ],
+   "x": "«TCID50 (50% hujayra kulturasi infeksion doza) – suyultirilgan virus bilan hujayralar zararlanib, SPT bor yoki yo'qligi baholanadi»"
+  },
+  {
+   "q": "Neytralizatsiya reaksiyasida neytrallash titri qanday aniqlanadi?",
+   "c": "Eng yuqori suyultirma",
+   "w": [
+    "Eng past suyultirma",
+    "Eng ko'p blyashka",
+    "Eng kam SPT"
+   ],
+   "x": "«Zardob suyultirmalari bilan virus aralashtirilib, SPT bor-yo'qligi kuzatiladi. Eng yuqori suyultirma neytrallash titri.»"
+  },
+  {
+   "q": "Qaysi virus hujayra kulturasida SPT chaqirmaydi?",
+   "c": "Qizilcha virusi",
+   "w": [
+    "Qizamiq virusi",
+    "Parotit virusi",
+    "Poliovirus"
+   ],
+   "x": "«Ayrim viruslar kulturada SPT chaqirmaydi (qizilcha, ba'zi retroviruslar, gripp).»"
+  },
+  {
+   "q": "Rinovirus SPT ni qanday haroratda beradi?",
+   "c": "Past haroratda",
+   "w": [
+    "Yuqori haroratda",
+    "O'rtacha haroratda",
+    "Past passajda"
+   ],
+   "x": "«Rinovirus past haroratda (33 °C) SPT beradi.»"
+  },
+  {
+   "q": "Sitomegalovirus SPT si qancha vaqtda rivojlanadi?",
+   "c": "1–4 hafta",
+   "w": [
+    "1–3 kun",
+    "2–5 kun",
+    "3–10 kun"
+   ],
+   "x": "«SPT ning rivojlanish vaqti virus turiga bog'liq: enteroviruslarda 1–3 kun, gerpesda 2–5 kun, adenovirusda 3–10 kun, sitomegalovirusda 1–4 hafta.»"
+  },
+  {
+   "q": "Gripp virusini o'stirish uchun qaysi hujayra liniyasi ishlatiladi?",
+   "c": "MDCK liniyasi",
+   "w": [
+    "MRC-5 liniyasi",
+    "HEp-2 liniyasi",
+    "HeLa liniyasi"
+   ],
+   "x": "«SPT uchun hujayra liniyasi virusga sezgir bo'lishi kerak: Vero (maymun buyragi), HeLa, HEp-2, RD, MDCK (gripp), MRC-5 (diploid, gerpes va sitomegalovirus).»"
+  },
+  {
+   "q": "SPT miqdori qanday birliklarda baholanadi?",
+   "c": "Plyuslar yoki shikastlanish foizi",
+   "w": [
+    "Nazorat hujayralar soni va foizi",
+    "Suyultirma va infeksion doza",
+    "Virus titri va neytrallash"
+   ],
+   "x": "«SPT miqdori plyus-lar (+ dan ++++ gacha) yoki hujayra shikastlanishi foizi bilan baholanadi.»"
+  }
+ ],
+ "100": [
+  {
+   "q": "PFU qisqartmasi nimani bildiradi?",
+   "c": "Blyashka hosil qiluvchi birlik",
+   "w": [
+    "Fokus hosil qiluvchi birlik",
+    "Kultura infeksion doza",
+    "Genom nusxalari birligi"
+   ],
+   "x": "«PFU (plaque-forming unit, blyashka hosil qiluvchi birlik) – bir virus zarrachasi hosil qilgan blyashkalar soni»"
+  },
+  {
+   "q": "LD50 nimani ifodalaydi?",
+   "c": "Hayvonlarning yarmini o'ldiradigan doza",
+   "w": [
+    "Hujayralarning yarmini zararlaydigan doza",
+    "Chuqurchalarning yarmini zararlaydigan suyultirma",
+    "Fokus hosil qiluvchi birlik"
+   ],
+   "x": "«FFU (fokus hosil qiluvchi birlik) – immunofluoressent fokuslar; LD50 – hayvonlarning yarmini o'ldiradigan doza.»"
+  },
+  {
+   "q": "Blyashka usulida monoqatlam qanday qoplama bilan yopiladi?",
+   "c": "Yarim qattiq qoplama",
+   "w": [
+    "Hujayra kulturasi qoplamasi",
+    "Kristall binafsha qoplama",
+    "Filtrli qoplama"
+   ],
+   "x": "«Hujayra monoqatlami suyultirilgan virus bilan zararlanadi, so'ng yarim qattiq (agar, metilsellyuloza) qoplama bilan yopiladi»"
+  },
+  {
+   "q": "Fokus usulida nimalar sanaladi?",
+   "c": "Zararlangan hujayralar guruhlari",
+   "w": [
+    "Blyashkalar o'chog'i",
+    "SPT bor chuqurchalar",
+    "Agglyutinatsiya bo'lgan eritrotsitlar"
+   ],
+   "x": "«Immunofluoressensiya yoki immunoperoksidaza SPT bermaydigan yoki sekin viruslarda virus antigenini ko'rsatadi: zararlangan hujayralar guruhlari (fokuslar) sanaladi.»"
+  },
+  {
+   "q": "Gemagglyutinatsiya titri qanday suyultirma bilan ifodalanadi?",
+   "c": "Agglyutinatsiya bo'ladigan eng yuqori suyultirma",
+   "w": [
+    "Blyashka hosil bo'ladigan eng yuqori suyultirma",
+    "SPT bor chuqurchalar eng past suyultirmasi",
+    "Eritrotsitlar yo'qoladigan eng past suyultirma"
+   ],
+   "x": "«Virus suyultirmalari eritrotsitlar bilan aralashtiriladi, agglyutinatsiya bo'ladigan eng yuqori suyultirma gemagglyutinatsiya titri (GAB).»"
+  },
+  {
+   "q": "Fizik titr yuqumli titrdan nega ancha yuqori bo'ladi?",
+   "c": "Ko'p zarrachalar nuqsonli",
+   "w": [
+    "Ko'p zarrachalar blyashka hosil qiladi",
+    "Ko'p zarrachalar eritrotsitlarni zararlaydi",
+    "Hujayra sezgirligi yuqori bo'ladi"
+   ],
+   "x": "«Fizik titr (virion yoki genom soni) odatda yuqumli titrdan ancha yuqori, chunki ko'p zarrachalar nuqsonli.»"
+  },
+  {
+   "q": "Genom nusxalari yuqumli zarrachalardan necha barobar ko'p bo'lishi mumkin?",
+   "c": "10–10000 barobar",
+   "w": [
+    "3–5 barobar",
+    "10–1000 barobar",
+    "10 barobar"
+   ],
+   "x": "«Genom nusxalari soni yuqumli zarrachalardan 10–10000 barobar ko'p bo'lishi mumkin (nisbat virusga bog'liq).»"
+  },
+  {
+   "q": "Juft zardobda antitelo titrining qanday oshishi o'tkir infeksiyani bildiradi?",
+   "c": "4 barobar oshishi",
+   "w": [
+    "10 barobar oshishi",
+    "100 barobar oshishi",
+    "1000 barobar oshishi"
+   ],
+   "x": "«Juft zardobda titr 4 barobar oshishi o'tkir infeksiyani bildiradi.»"
+  },
+  {
+   "q": "Turli laboratoriya natijalarini solishtirish uchun qaysi birliklar ishlatiladi?",
+   "c": "Xalqaro birliklar (IU/ml)",
+   "w": [
+    "Blyashka hosil qiluvchi birliklar",
+    "Genom nusxalari soni",
+    "Hujayra kulturasi dozasi"
+   ],
+   "x": "«Xalqaro standartlar (JSST) virus miqdorini va antitelo faolligini qiyoslash uchun xalqaro birliklar (IU/ml) bilan ifodalanadi»"
+  },
+  {
+   "q": "Blyashka usulida hisoblash uchun nechta blyashkali suyultirma tanlanadi?",
+   "c": "10–100 blyashka",
+   "w": [
+    "1–10 blyashka",
+    "100–1000 blyashka",
+    "10–1000 blyashka"
+   ],
+   "x": "«Hisoblash uchun 10–100 blyashka bo'lgan suyultirma tanlanadi.»"
+  }
+ ]
+}

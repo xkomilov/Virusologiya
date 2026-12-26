@@ -1,0 +1,562 @@
+{
+ "041": [
+  {
+   "q": "Sekin infeksiyalarda yashirin davr qancha davom etadi?",
+   "c": "bir necha oydan o'nlab yillargacha",
+   "w": [
+    "bir-ikki yilda o'lim bilan tugaydi",
+    "bir necha yildan so'ng rivojlanadi",
+    "ayrim shakllarda uzoqroq davom etadi"
+   ],
+   "x": "«Sekin infeksiyalarda yashirin davr bir necha oydan o'nlab yillargacha davom etadi, kasallik asta-sekin rivojlanadi va o'lim bilan tugaydi»"
+  },
+  {
+   "q": "O'tkir osti sklerozlovchi panensefalit qaysi virus bilan bog'liq?",
+   "c": "qizamiq virusi",
+   "w": [
+    "JC poliomavirus",
+    "qizilcha virusi",
+    "OIV virusi"
+   ],
+   "x": "«Virusli sekin infeksiyalarga kiradi: o'tkir osti sklerozlovchi panensefalit (qizamiq virusi)»"
+  },
+  {
+   "q": "Prionlar qanday tuzilishga ega?",
+   "c": "nuklein kislotasiz yuqumli oqsil",
+   "w": [
+    "nuklein kislotali yuqumli kapsid",
+    "yallig'lanishsiz yuqumli oqsil",
+    "yuqumli o'zgargan konformatsiya"
+   ],
+   "x": "«Prionlar nuklein kislotasiz, o'zgargan konformatsiyali yuqumli oqsildir»"
+  },
+  {
+   "q": "Prionlarni faolsizlantirish uchun qanday usul talab etiladi?",
+   "c": "yuqori haroratdagi avtoklavlash",
+   "w": [
+    "oddiy dezinfeksiya va qaynatish",
+    "ultrabinafsha va dezinfeksiya",
+    "oddiy qaynatish va ultrabinafsha"
+   ],
+   "x": "«Maxsus rejimlar, masalan yuqori haroratdagi avtoklavlash yoki kuchli ishqor bilan ishlov berish talab etiladi»"
+  },
+  {
+   "q": "PrPSc normal oqsil bilan o'zaro ta'sirlashganda nima sodir bo'ladi?",
+   "c": "uning konformatsiyasini o'zgartiradi",
+   "w": [
+    "uning konformatsiyasini saqlaydi",
+    "uning proteazaga chidamliligi",
+    "neyronlar membranasini o'zgartiradi"
+   ],
+   "x": "«Patologik shakl PrPSc normal oqsil bilan o'zaro ta'sirlashib, uning konformatsiyasini o'zgartiradi va xuddi shunday patologik shaklga aylantiradi»"
+  },
+  {
+   "q": "Neyronlar o'lgach, miya to'qimasida nima paydo bo'ladi?",
+   "c": "vakuolalar, ya'ni g'ovaklar",
+   "w": [
+    "yallig'lanish belgilari",
+    "isitma belgilari",
+    "xarakterli davriy kompleks"
+   ],
+   "x": "«Neyronlar o'ladi, miya to'qimasida vakuolalar, ya'ni g'ovaklar paydo bo'ladi»"
+  },
+  {
+   "q": "Kuru kasalligi nima bilan bog'liq edi?",
+   "c": "marosimiy kannibalizm",
+   "w": [
+    "zararlangan oziqa iste'moli",
+    "ifloslangan jarrohlik asboblari",
+    "gormon preparatlari"
+   ],
+   "x": "«Kuru kasalligi marosimiy kannibalizm bilan bog'liq edi. Qoramol ensefalopatiyasi esa zararlangan oziqa orqali»"
+  },
+  {
+   "q": "Prion kasalliklarida orqa miya suyuqligida qaysi oqsil aniqlanadi?",
+   "c": "14-3-3 oqsili",
+   "w": [
+    "PrPC oqsili",
+    "amiloid oqsil",
+    "virus antigeni"
+   ],
+   "x": "«Prion kasalliklarida orqa miya suyuqligida 14-3-3 oqsili, elektroentsefalografiyada xarakterli davriy kompleks»"
+  },
+  {
+   "q": "Qaysi usul patologik oqsilning juda kam miqdorini tiriklik davrida aniqlaydi?",
+   "c": "kvaking-induksiyalangan konversiya",
+   "w": [
+    "miya to'qimasi biopsiyasi",
+    "immunoblot va immunogistokimyo",
+    "genetik tahlil"
+   ],
+   "x": "«Yangi usullar, masalan real vaqtli kvaking-induksiyalangan konversiya, orqa miya suyuqligida patologik oqsilning juda kam miqdorini aniqlaydi»"
+  },
+  {
+   "q": "Qoramol ensefalopatiyasi tarqalishini nima to'xtatgan?",
+   "c": "oziqaga hayvon qoldiqlari qo'shishni taqiqlash",
+   "w": [
+    "tibbiy asboblarni to'g'ri zararsizlantirish",
+    "bir martalik asbob-uskunalardan foydalanish",
+    "kuchli ishqor bilan ishlov berish"
+   ],
+   "x": "«Oziqaga hayvon qoldiqlari qo'shishni taqiqlash, xavfli to'qimalarni, ya'ni miya va orqa miyani iste'moldan chiqarish va nazorat tizimlari qoramol ensefalopatiyasi tarqalishini to'xtatgan»"
+  },
+  {
+   "q": "Prion infeksiyalarida davolash qanday bo'ladi?",
+   "c": "simptomatik davolash",
+   "w": [
+    "sababiy davolash",
+    "antiviral davolash",
+    "immunomodulyator davolash"
+   ],
+   "x": "«Prion va ko'pchilik sekin virusli infeksiyalarda sababiy davo yo'q. Davolash simptomatik: tutqanoqni boshqarish, parvarish va psixologik qo'llab-quvvatlash»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Zamonaviy to'rtinchi avlod skrining testlari nimani aniqlaydi?",
+   "c": "antitelolar va p24 antigenini",
+   "w": [
+    "antitelolar va virus RNKsini",
+    "virus RNKsi va proteaza",
+    "CD4 limfotsitlari va antigenni"
+   ],
+   "x": "«Zamonaviy to'rtinchi avlod testlari antitelolarni ham, p24 antigenini ham aniqlaydi»"
+  },
+  {
+   "q": "Tezkor testlar natijani qancha vaqtda beradi?",
+   "c": "taxminan 15–30 daqiqada",
+   "w": [
+    "taxminan o'n kunda",
+    "taxminan bir necha haftada",
+    "taxminan o'n sakkiz oyda"
+   ],
+   "x": "«Tezkor testlar xona haroratida qon, so'lak yoki zardobda 15–30 daqiqada natija beradi»"
+  },
+  {
+   "q": "Virus RNKsini aniqlash zararlanishdan qancha vaqt o'tgach musbat bo'ladi?",
+   "c": "taxminan o'n kundan keyin",
+   "w": [
+    "taxminan bir oydan keyin",
+    "taxminan o'n sakkiz oydan keyin",
+    "taxminan bir haftadan keyin"
+   ],
+   "x": "«Virus RNKsi miqdorini polimeraza zanjir reaksiyasi bilan aniqlash eng erta va sezgir usul. U zararlanishdan taxminan o'n kundan keyin musbat bo'ladi»"
+  },
+  {
+   "q": "CD4 limfotsitlarini sanash nimani ko'rsatadi?",
+   "c": "immun holatni va kasallik bosqichini",
+   "w": [
+    "virus yuklamasini va chidamlilikni",
+    "antitelo titrini va deraza davrini",
+    "dori sxemasini va mutatsiyalarni"
+   ],
+   "x": "«CD4 limfotsitlari soni immun holatni va kasallik bosqichini ko'rsatadi, davolashni boshlash va opportunistik infeksiyalar profilaktikasi shunga asoslanadi»"
+  },
+  {
+   "q": "Tug'ilgan bolada antitelo testi nima uchun ishonchli emas?",
+   "c": "ona antitelolari yo'ldosh orqali o'tadi",
+   "w": [
+    "virus yuklamasi juda past bo'ladi",
+    "bolada p24 antigeni yo'qoladi",
+    "soxta musbat natija kam bo'ladi"
+   ],
+   "x": "«OIV ona antitelolari yo'ldosh orqali o'tadi va chaqaloqda o'n sakkiz oygacha saqlanadi, shuning uchun antitelo testi tug'ilgan bolada ishonchli emas»"
+  },
+  {
+   "q": "Genotipik chidamlilik testida qaysi genlardagi mutatsiyalar aniqlanadi?",
+   "c": "teskari transkriptaza, proteaza va integraza",
+   "w": [
+    "CD4 va CD8 limfotsitlari, p24 antigeni",
+    "antitelo, antigen va virus yuklamasi",
+    "gemoliz, lipemiya va bakterial ifloslanish"
+   ],
+   "x": "«Sekvenirlash teskari transkriptaza, proteaza va integraza genlaridagi mutatsiyalarni aniqlaydi»"
+  },
+  {
+   "q": "Immunoblot nimani ajratib ko'rsatadi?",
+   "c": "OIV oqsillariga antitelolarni",
+   "w": [
+    "virus RNKsi miqdorini",
+    "immun holat ko'rsatkichini",
+    "virus genomidagi mutatsiyalarni"
+   ],
+   "x": "«Immunoblot OIV oqsillariga antitelolarni ajratib ko'rsatadi, uning musbat natijasi belgilangan antigenlar bantlari kombinatsiyasiga asoslanadi»"
+  },
+  {
+   "q": "OIV tekshiruvi qanday asosda o'tkaziladi?",
+   "c": "ixtiyoriy va bemorning roziligi asosida",
+   "w": [
+    "epidemiologik nazorat talabi asosida",
+    "xavf guruhlari ro'yxati asosida",
+    "laboratoriya xodimi qarori asosida"
+   ],
+   "x": "«Test ixtiyoriy, maslahat bilan, bemorning roziligi asosida o'tkaziladi»"
+  },
+  {
+   "q": "Diagnostik tekshiruvlar odatda qaysi darajali xavfsizlik sharoitida bajariladi?",
+   "c": "ikkinchi daraja",
+   "w": [
+    "birinchi daraja",
+    "to'rtinchi daraja",
+    "yuqori daraja"
+   ],
+   "x": "«Virusni o'stirish yuqori darajali xavfsizlik laboratoriyasida o'tkaziladi, ammo diagnostik tekshiruvlar odatda ikkinchi daraja sharoitida bajariladi»"
+  },
+  {
+   "q": "Manfiy natija qaysi davrda infeksiyani inkor qilmaydi?",
+   "c": "deraza davrida",
+   "w": [
+    "davolash davrida",
+    "kuzatuv davrida",
+    "emizish davrida"
+   ],
+   "x": "«Birinchi tekshiruv musbat bo'lsa, tasdiqlash usullariga o'tiladi. Manfiy natija deraza davrida infeksiyani inkor qilmaydi»"
+  },
+  {
+   "q": "Muvaffaqiyatli davolashda virus yuklamasi qanday darajaga tushadi?",
+   "c": "aniqlanmaydigan darajaga",
+   "w": [
+    "chegaraviy darajaga",
+    "kesish chegarasi darajasiga",
+    "noaniq darajaga"
+   ],
+   "x": "«Muvaffaqiyatli davolashda yuklama aniqlanmaydigan darajaga tushadi»"
+  }
+ ],
+ "043": [
+  {
+   "q": "Qobiqli viruslar hujayraga qanday kiradi?",
+   "c": "qobiqni hujayra membranasi bilan qo'shish orqali",
+   "w": [
+    "nuklein kislotasini bevosita yuborish orqali",
+    "hujayra devoridagi jarohat orqali",
+    "tashuvchi orqali"
+   ],
+   "x": "«Virus hujayraga retseptor vositali endotsitoz yoki qobiqli viruslarda qobiqlarni hujayra membranasi bilan qo'shish orqali kiradi»"
+  },
+  {
+   "q": "SARS-CoV-2 hujayra yuzasida qaysi retseptorga birikadi?",
+   "c": "ACE2",
+   "w": [
+    "sialik kislota",
+    "CD4 retseptori",
+    "xemokin retseptori"
+   ],
+   "x": "«masalan, OIV CD4 va xemokin retseptorlari, gripp viruslari sialik kislota, SARS-CoV-2 esa ACE2 ga birikadi»"
+  },
+  {
+   "q": "Amantadin gripp virusining qaysi tuzilmasini to'sadi?",
+   "c": "M2 ion kanalini",
+   "w": [
+    "neyraminidaza fermentini",
+    "teskari transkriptazani",
+    "proteaza fermentini"
+   ],
+   "x": "«Amantadin gripp virusining M2 ion kanalini to'sib, qobiqni yo'qotishni cheklaydi»"
+  },
+  {
+   "q": "Oseltamivir va zanamivir qaysi fermentni bloklaydi?",
+   "c": "neyraminidazani",
+   "w": [
+    "proteazani",
+    "polimerazani",
+    "integrazani"
+   ],
+   "x": "«Oseltamivir va zanamivir neyraminidazani bloklab, yangi virionlarning chiqishini cheklaydi»"
+  },
+  {
+   "q": "Qobiqli viruslar hujayradan qanday chiqadi?",
+   "c": "kurtaklanib chiqadi",
+   "w": [
+    "lizis orqali chiqadi",
+    "hujayrani parchalab chiqadi",
+    "endotsitoz orqali chiqadi"
+   ],
+   "x": "«Qobiqsiz viruslar hujayrani parchalab, lizis bilan chiqadi. Qobiqli viruslar kurtaklanib chiqadi, shunda hujayra ancha vaqt tirik qoladi»"
+  },
+  {
+   "q": "Poksviruslar hujayraning qayerida ko'payadi?",
+   "c": "sitoplazmada",
+   "w": [
+    "hujayra yadrosida",
+    "endosomada",
+    "xromosomada"
+   ],
+   "x": "«Poksviruslar esa sitoplazmada o'z fermentlari bilan ko'payadi»"
+  },
+  {
+   "q": "Retroviruslar DNK hosil qilishi uchun qaysi jarayondan foydalanadi?",
+   "c": "teskari transkripsiya",
+   "w": [
+    "genom translyatsiyasi",
+    "membrana birlashishi",
+    "genom replikatsiyasi"
+   ],
+   "x": "«Retroviruslar teskari transkripsiya bilan DNK hosil qiladi va xromosomaga integratsiyalanadi»"
+  },
+  {
+   "q": "Mo'tadil fag genomining xromosomaga qo'shilib profagga aylanishi nima deyiladi?",
+   "c": "lizogeniya",
+   "w": [
+    "eklips davri",
+    "hujayra tropizmi",
+    "profag lizisi"
+   ],
+   "x": "«mo'tadil fagda esa genom xromosomaga qo'shilib profagga aylanadi. Bu hodisa lizogeniya deyiladi»"
+  },
+  {
+   "q": "Eklips davri qaysi hodisadan boshlanadi?",
+   "c": "virion buziladi",
+   "w": [
+    "virion yig'iladi",
+    "virion chiqadi",
+    "genom ko'payadi"
+   ],
+   "x": "«Reproduksiya davomida virion buziladi, ya'ni eklips davri boshlanadi, keyin yangi zarrachalar paydo bo'ladi»"
+  },
+  {
+   "q": "Retseptorga bog'lanish virusning nimasini belgilaydi?",
+   "c": "hujayra tropizmini",
+   "w": [
+    "eklips davrini",
+    "yig'ilish joyini",
+    "o'sish egri chizig'ini"
+   ],
+   "x": "«Birinchi bosqichda virus yuza oqsili hujayra yuzasidagi o'ziga xos retseptorga bog'lanadi. Bu bog'lanish virusning hujayra tropizmini belgilaydi»"
+  },
+  {
+   "q": "Molekulyar tahlilda virusning faol ko'payishini nima isbotlaydi?",
+   "c": "replikativ oraliq shakl",
+   "w": [
+    "virus genomining borligi",
+    "hujayradagi virion",
+    "sitopatik ta'sir"
+   ],
+   "x": "«Molekulyar tahlil virus genomi transkripti va replikativ oraliq shaklini aniqlaydi, bu faol ko'payishni isbotlaydi»"
+  }
+ ],
+ "044": [
+  {
+   "q": "Paragripp viruslari yuzasida qaysi oqsillar bor?",
+   "c": "gemagglyutinin-neyraminidaza va fuziya oqsili",
+   "w": [
+    "gemagglyutinin va hujayra retseptor oqsili",
+    "neyraminidaza va qobiq oqsili",
+    "musbat va manfiy RNK"
+   ],
+   "x": "«Yuzasida gemagglyutinin-neyraminidaza va fuziya oqsili bor»"
+  },
+  {
+   "q": "Paragripp viruslari genomi qanday?",
+   "c": "bir zanjirli manfiy RNK",
+   "w": [
+    "bir zanjirli musbat RNK",
+    "qo'shaloq zanjirli RNK",
+    "musbat va manfiy RNK"
+   ],
+   "x": "«Paragripp viruslari qobiqli, plevromorf, o'lchami 150–250 nm, genomi bir zanjirli manfiy RNK»"
+  },
+  {
+   "q": "Odam uchun nechta asosiy paragripp virus turi ma'lum?",
+   "c": "to'rt tur",
+   "w": [
+    "ikki tur",
+    "besh tur",
+    "bir tur"
+   ],
+   "x": "«Odam uchun to'rt asosiy tur ma'lum: 1, 2, 3 va 4»"
+  },
+  {
+   "q": "Qaysi turlar hiqildoq va traxeyani shikastlab, krup chaqiradi?",
+   "c": "birinchi va ikkinchi turlar",
+   "w": [
+    "uchinchi va to'rtinchi turlar",
+    "uchinchi tur",
+    "to'rtinchi tur"
+   ],
+   "x": "«Birinchi va ikkinchi turlar hiqildoq va traxeyani shikastlab, krup chaqiradi»"
+  },
+  {
+   "q": "Paragripp infeksiyasida yashirin davr qancha davom etadi?",
+   "c": "bir-besh kun",
+   "w": [
+    "bir-ikki hafta",
+    "bir necha oy",
+    "bir necha yil"
+   ],
+   "x": "«Yashirin davr bir-besh kun. Kasallik burun oqishi, tomoq og'rig'i, yo'tal va uncha yuqori bo'lmagan isitma bilan boshlanadi»"
+  },
+  {
+   "q": "Immunofluoressensiya natijasi qancha vaqtda tayyor bo'ladi?",
+   "c": "bir-ikki soatda",
+   "w": [
+    "bir necha haftada",
+    "bir-besh kunlarda",
+    "bir necha kunlarda"
+   ],
+   "x": "«To'g'ridan-to'g'ri immunofluoressensiya burun-halqum aspiratidagi hujayralarda virus antigenini belgilangan antitelolar bilan aniqlaydi. Natija bir-ikki soatda tayyor bo'ladi»"
+  },
+  {
+   "q": "Paragripp turlarini ajratadigan eng sezgir va o'ziga xos usul qaysi?",
+   "c": "teskari transkripsiya polimeraza zanjir reaksiyasi",
+   "w": [
+    "to'g'ridan-to'g'ri immunofluoressensiya usuli",
+    "gemagglyutinatsiyani to'xtatish reaksiyasi",
+    "kompleksni bog'lash reaksiyasi"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi eng sezgir va o'ziga xos usul, to'rt turni ajratadi»"
+  },
+  {
+   "q": "Virusni ajratishda sitopatik ta'sir nima bilan namoyon bo'ladi?",
+   "c": "sinsitiy va hujayra yaxlitligi buzilishi",
+   "w": [
+    "shish va ajralma hosil bo'lishi",
+    "krup va stridor paydo bo'lishi",
+    "eritrotsitlar bog'lanishi va yig'ilishi"
+   ],
+   "x": "«Sitopatik ta'sir sinsitiy va hujayra yaxlitligi buzilishi bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "Juft zardoblarda antitelo titrining qanday oshishi yaqinda infeksiyani ko'rsatadi?",
+   "c": "to'rt barobar oshishi",
+   "w": [
+    "ikki barobar oshishi",
+    "besh barobar oshishi",
+    "bir barobar oshishi"
+   ],
+   "x": "«Juft zardoblarda gemagglyutinatsiyani to'xtatish, kompleksni bog'lash yoki immunoferment tahlili bilan antitelo titri aniqlanadi. Titrning to'rt barobar oshishi yaqinda infeksiyani ko'rsatadi»"
+  },
+  {
+   "q": "Difteriya krupi paragripp krupidan nimasi bilan farqlanadi?",
+   "c": "yopishgan parda va yuqori zaharlanish",
+   "w": [
+    "qichqiriqsimon yo'tal va stridor",
+    "burun oqishi va isitma",
+    "ovozning bo'g'iqligi va nafas qiyinlashuvi"
+   ],
+   "x": "«Krup uchun xarakterli yo'tal va stridor, lekin difteriyada yopishgan parda va yuqori zaharlanish bo'ladi»"
+  },
+  {
+   "q": "Paragripp profilaktikasi nimadan iborat?",
+   "c": "qo'l gigiyenasi va kasallarni ajratish",
+   "w": [
+    "maxsus vaksinani qo'llash",
+    "ribavirin va glyukokortikoidlar",
+    "adrenalin ingalyatsiyasi va namlash"
+   ],
+   "x": "«Maxsus vaksina yo'q. Profilaktika qo'l gigiyenasi, kasallarni ajratish, bolalar muassasalarida sirtlarni dezinfeksiya qilish va kasalxonada kontakt ehtiyot choralaridan iborat»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Poliovirus uchun qaysi retseptor xizmat qiladi?",
+   "c": "CD155",
+   "w": [
+    "sialik kislota",
+    "ACE2",
+    "CD4"
+   ],
+   "x": "«Poliovirus uchun CD155, OIV uchun CD4 va CCR5 yoki CXCR4, gripp uchun sialik kislotalar, SARS-CoV-2 uchun ACE2 retseptorlari xizmat qiladi»"
+  },
+  {
+   "q": "Enfuvirtid OIV da qaysi oqsilni to'sadi?",
+   "c": "gp41",
+   "w": [
+    "gp120",
+    "CCR5",
+    "CD4"
+   ],
+   "x": "«Ba'zi dori preparatlari retseptorni yoki fuziya oqsilini to'sadi: OIV da maravirok CCR5 ni, enfuvirtid gp41 ni»"
+  },
+  {
+   "q": "Endosoma ichida pH pasayganda virus oqsilida nima o'zgaradi?",
+   "c": "virus oqsili konformatsiyasi",
+   "w": [
+    "hujayra membranasi cho'kmasi",
+    "kletrin bilan qoplanish",
+    "retseptor-virus kompleksi"
+   ],
+   "x": "«Endosoma ichida pH pasayadi va virus oqsili konformatsiyasi o'zgaradi»"
+  },
+  {
+   "q": "Gripp virusi membranalari qayerda qo'shiladi?",
+   "c": "endosomada",
+   "w": [
+    "hujayra yuzasida",
+    "yadro g'ovakchalari yaqinida",
+    "sitoplazma ichida"
+   ],
+   "x": "«OIV va paramiksoviruslar hujayra yuzasida, neytral pH da qo'shiladi, gripp virusi esa endosomada»"
+  },
+  {
+   "q": "Qobiqsiz viruslar genomni sitoplazmaga qanday o'tkazadi?",
+   "c": "membranada teshik hosil qilib",
+   "w": [
+    "tikanli glikoproteinlar orqali",
+    "hujayra membranalarini qo'shib",
+    "dum qismini qisqartirib kiritib"
+   ],
+   "x": "«Qobiqsiz viruslar membranani birlashtira olmaydi, shuning uchun ularda kapsid oqsili konformatsiyasi o'zgarib, endosoma membranasida teshik hosil qiladi yoki uni buzadi»"
+  },
+  {
+   "q": "OIVning qanday o'ziga xos xususiyati bor?",
+   "c": "bo'linmaydigan hujayralarni zararlay oladi",
+   "w": [
+    "faqat bo'linayotgan hujayrani zararlaydi",
+    "yadro membranasi yo'qolganda kiradi",
+    "preintegratsiya kompleksi hosil qiladi"
+   ],
+   "x": "«OIV bo'linmaydigan hujayralarni ham zararlay oladi, bu uning o'ziga xos xususiyati»"
+  },
+  {
+   "q": "Hujayralar qo'shilishi natijasida paydo bo'ladigan ko'p yadroli yirik hujayralar nima deyiladi?",
+   "c": "sinsitiy",
+   "w": [
+    "endosoma",
+    "plasmid",
+    "kapsid"
+   ],
+   "x": "«Hujayralar qo'shilishi natijasida ko'p yadroli yirik hujayralar, sinsitiy, paydo bo'ladi»"
+  },
+  {
+   "q": "Bakteriofag DNKni kiritgandan keyin kapsid qayerda qoladi?",
+   "c": "tashqarida",
+   "w": [
+    "endosomada",
+    "sitoplazmada",
+    "yadroda"
+   ],
+   "x": "«Bakteriofag bakteriya devoriga o'z reseptor tolalari orqali bog'lanadi, dum qismi qisqarib, DNKni hujayra ichiga kiritadi. Kapsid tashqarida qoladi»"
+  },
+  {
+   "q": "Pseudotiplangan viruslar kirishni o'rganishda qanday imkon beradi?",
+   "c": "xavfli virus bilan ishlashdan qochish",
+   "w": [
+    "retseptor genini o'chirish usuli",
+    "bakteriofag kirishini o'rganish",
+    "hujayra kulturasida fuziya o'tkazish"
+   ],
+   "x": "«Bu xavfli virus bilan bevosita ishlashdan qochish va neytrallovchi antitelolarni baholash imkonini beradi»"
+  },
+  {
+   "q": "CRISPR bilan kirish uchun zarur omillar qanday aniqlanadi?",
+   "c": "retseptor genini o'chirib",
+   "w": [
+    "virus genomini o'chirib",
+    "fuziya oqsilini o'chirib",
+    "kapsid genini ko'paytirib"
+   ],
+   "x": "«CRISPR bilan retseptor genini o'chirib, virus kirishi uchun zarur omillar aniqlanadi»"
+  },
+  {
+   "q": "Retroviruslar yadroga qaysi shaklda yetadi?",
+   "c": "preintegratsiya kompleksi sifatida",
+   "w": [
+    "nukleokapsid kompleksi sifatida",
+    "hujayra motor oqsili sifatida",
+    "qobiqli virus zarrachasi sifatida"
+   ],
+   "x": "«DNK viruslari ko'pincha yadroga, RNK viruslari sitoplazmada, retroviruslar preintegratsiya kompleksi sifatida yadroga yetadi»"
+  }
+ ]
+}

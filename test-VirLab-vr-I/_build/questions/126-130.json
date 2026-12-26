@@ -1,0 +1,512 @@
+{
+  "126": [
+    {
+      "q": "Denge virusi nechta serotipga ega?",
+      "c": "To'rt serotip",
+      "w": [
+        "Bir serotip",
+        "Uch serotip",
+        "10 serotip"
+      ],
+      "x": "«Denge virusi Flaviviridae oilasi, Orthoflavivirus avlodiga mansub, Aedes chivinlari orqali yuqadigan, to'rt serotipli (DENV-1–4) RNK virusi.»"
+    },
+    {
+      "q": "Denge kasalligining kritik davri qachon boshlanadi?",
+      "c": "Isitma pasayishida",
+      "w": [
+        "Inkubatsiya davrida",
+        "Tiklanish davrida",
+        "Isitma davrida"
+      ],
+      "x": "«kritik (isitma pasayishida; plazma sizib chiqishi, qon ketishi, shok xavfi), tiklanish.»"
+    },
+    {
+      "q": "Virus uchun namuna kasallikning qaysi kunlarida olinadi?",
+      "c": "Birinchi 5–7 kunida",
+      "w": [
+        "Birinchi 4–10 kunida",
+        "1–9-kunlarda",
+        "2–3 hafta o'tgach"
+      ],
+      "x": "«Virus uchun namuna kasallikning birinchi 5–7 kunida, antitelolar uchun 5-kundan keyin olinadi.»"
+    },
+    {
+      "q": "Denge virusini aniqlashda qaysi usul eng sezgir va o'ziga xos hisoblanadi?",
+      "c": "RT-PZR",
+      "w": [
+        "NS1 antigen",
+        "IgM serologiya",
+        "Virus ajratish"
+      ],
+      "x": "«RT-PZR virus RNK sini kasallikning dastlabki 5–7 kunida aniqlaydi va serotipni ajratadi. U eng sezgir va o'ziga xos usul.»"
+    },
+    {
+      "q": "Birlamchi infeksiyada NS1 antigen testining sezgirligi qancha?",
+      "c": "80–90 foiz",
+      "w": [
+        "50–60 foiz",
+        "70–75 foiz",
+        "10–20 foiz"
+      ],
+      "x": "«Birlamchi infeksiyada sezgirlik yuqori (80–90 foiz), ikkilamchi infeksiyada pastroq, chunki antitelolar NS1 ni bog'laydi.»"
+    },
+    {
+      "q": "IgM antitelolar qancha vaqt saqlanadi?",
+      "c": "2–3 oy saqlanadi",
+      "w": [
+        "2–3 hafta saqlanadi",
+        "4–5 kun saqlanadi",
+        "5–7 kun saqlanadi"
+      ],
+      "x": "«IgM antitelolar 4–5-kundan keyin paydo bo'ladi, 2–3 oy saqlanadi.»"
+    },
+    {
+      "q": "Boshqa flaviviruslar bilan o'zaro reaksiya bo'lganda aniq turni qaysi test aniqlaydi?",
+      "c": "Neytralizatsiya testi",
+      "w": [
+        "NS1 antigen testi",
+        "IgM-capture immunoferment tahlili",
+        "Qon surtmasi tekshiruvi"
+      ],
+      "x": "«Aniq tur neytralizatsiya testi bilan, ya'ni blyashka kamayishi (PRNT), aniqlanadi.»"
+    },
+    {
+      "q": "Qon ketish xavfi tufayli denge davolashda qaysi dorilardan saqlaniladi?",
+      "c": "Aspirin va NSAID lardan",
+      "w": [
+        "Paratsetamoldan",
+        "Infuzion suyuqliklardan",
+        "Repellentlardan"
+      ],
+      "x": "«isitma tushirish (paratsetamol; aspirin va NSAID lardan qon ketish xavfi tufayli saqlanish).»"
+    },
+    {
+      "q": "Denge kasalligida qaysi belgi ogohlantiruvchi belgi hisoblanadi?",
+      "c": "Davomli qusish",
+      "w": [
+        "Toshma",
+        "Mushak og'rig'i",
+        "Bo'g'im og'rig'i"
+      ],
+      "x": "«qorin og'rig'i, davomli qusish, shilliq qavatdan qon ketishi, letargiya, jigar kattalashishi, gematokrit ko'tarilishi bilan trombotsitlar»"
+    },
+    {
+      "q": "Denge virusi ikkinchi infeksiyada nimani oshiradi?",
+      "c": "Og'ir kasallik xavfini",
+      "w": [
+        "Chivin chaqish xavfini",
+        "Gemoliz xavfini",
+        "Kontaminatsiya xavfini"
+      ],
+      "x": "«boshqalariga qisqa vaqt himoya. Ikkinchi infeksiya og'ir kasallik xavfini oshiradi (antitelo bog'liq kuchayish).»"
+    }
+  ],
+  "127": [
+    {
+      "q": "Translyatsiya mRNK dagi nukleotid ketma-ketligini qanday ketma-ketlikka aylantiradi?",
+      "c": "Aminokislotalar ketma-ketligiga",
+      "w": [
+        "Nukleotidlar ketma-ketligiga",
+        "Kodonlar ketma-ketligiga",
+        "Ribosomalar ketma-ketligiga"
+      ],
+      "x": "«U genetik axborot oqimining ikkinchi bosqichi bo'lib, nukleotid ketma-ketligini aminokislotalar ketma-ketligiga aylantiradi.»"
+    },
+    {
+      "q": "64 ta kodondan nechtasi aminokislotalarni kodlaydi?",
+      "c": "61 tasi",
+      "w": [
+        "64 tasi",
+        "3 tasi",
+        "20 tasi"
+      ],
+      "x": "«64 ta kodondan 61 tasi aminokislotalarni, 3 tasi (UAA, UAG, UGA) to'xtash signalini kodlaydi.»"
+    },
+    {
+      "q": "Qaysi kodon boshlanish kodoni hisoblanadi?",
+      "c": "AUG",
+      "w": [
+        "UAA",
+        "UAG",
+        "UGA"
+      ],
+      "x": "«3 tasi (UAA, UAG, UGA) to'xtash signalini kodlaydi. AUG boshlanish kodoni (metionin).»"
+    },
+    {
+      "q": "Eukariotlarda ribosoma o'lchami va bo'laklari qanday?",
+      "c": "80S (40S va 60S)",
+      "w": [
+        "70S (30S va 50S)",
+        "80S (30S va 50S)",
+        "70S (40S va 60S)"
+      ],
+      "x": "«Prokariotlarda 70S (30S va 50S), eukariotlarda 80S (40S va 60S).»"
+    },
+    {
+      "q": "Ribosomada peptid bog'ni nima hosil qiladi?",
+      "c": "Katta bo'lak rRNK",
+      "w": [
+        "Kichik bo'lak rRNK",
+        "Aminoatsil-tRNK sintetaza",
+        "Elongatsiya omillari"
+      ],
+      "x": "«Unda uch joy: A (aminoatsil), P (peptidil), E (chiqish). Peptid bog'ni katta bo'lak rRNK (ribozim) hosil qiladi.»"
+    },
+    {
+      "q": "Eukariotlarda cho'zilish tezligi soniyasiga necha aminokislota?",
+      "c": "3–5 aminokislota",
+      "w": [
+        "15–20 aminokislota",
+        "10–15 aminokislota",
+        "50 aminokislota"
+      ],
+      "x": "«Tezlik prokariotlarda soniyasiga 15–20 aminokislota, eukariotlarda 3–5.»"
+    },
+    {
+      "q": "Viruslar boshlanish omillarini o'zgartirib nimani to'xtatadi?",
+      "c": "Hujayra oqsili sintezini",
+      "w": [
+        "Virus oqsili sintezini",
+        "Poliprotein qirqilishini",
+        "Ramka siljishini"
+      ],
+      "x": "«Viruslar boshlanish omillarini o'zgartirib, hujayra oqsili sintezini to'xtatadi va virus oqsillarini ustuvor qiladi (host shutoff).»"
+    },
+    {
+      "q": "Pikornaviruslarda ichki ribosoma kirish joyi qanday translyatsiyani boshlaydi?",
+      "c": "Kep-mustaqil translyatsiya",
+      "w": [
+        "Ramka siljishi",
+        "Poliprotein qirqilishi",
+        "To'xtash kodonini o'qib o'tish"
+      ],
+      "x": "«ichki ribosoma kirish joyi (IRES) pikornaviruslarda kep-mustaqil translyatsiya boshlaydi.»"
+    },
+    {
+      "q": "Antibiotiklar tetratsiklin va makrolidlar kabi qaysi tuzilmani tanlab to'sadi?",
+      "c": "Bakterial ribosomani",
+      "w": [
+        "Eukariot ribosomasini",
+        "Virus poliproteinini",
+        "Hujayra yadrosini"
+      ],
+      "x": "«Antibiotiklar (tetratsiklin, makrolidlar, aminoglikozidlar, xloramfenikol) bakterial ribosomani tanlab to'sadi»"
+    },
+    {
+      "q": "Interferon tizimi virus translyatsiyasini qaysi yo'llar orqali to'xtatadi?",
+      "c": "PKR va OAS/RNaza L",
+      "w": [
+        "IRES va poliprotein",
+        "eIF va eRF",
+        "GTF va ATF"
+      ],
+      "x": "«Interferon tizimi PKR va OAS/RNaza L orqali virus translyatsiyasini to'xtatadi.»"
+    }
+  ],
+  "128": [
+    {
+      "q": "Ikkala virus qaysi retseptorga bog'lanadi?",
+      "c": "ACE2",
+      "w": [
+        "TMPRSS2",
+        "Katepsin L",
+        "Furin"
+      ],
+      "x": "«Ikkalasi ham ACE2 retseptoriga bog'lanadi va og'ir nafas kasalligini chaqiradi, lekin ular genetik tuzilishi, yuqumliligi, klinik kechishi va epidemik xususiyatlari bilan farq qiladi.»"
+    },
+    {
+      "q": "SARS-CoV-2 spaykidagi furin qirqilish joyi nimani oshiradi?",
+      "c": "Hujayraga kirishini",
+      "w": [
+        "Genom o'xshashligini",
+        "Ko'rshapalak yaqinligini",
+        "Letalligini"
+      ],
+      "x": "«SARS-CoV-2 da spayk oqsilida furin qirqilish joyi bor (S1/S2 chegarasida, ko'p asosli qoldiqlar), SARS-CoV da yo'q. Bu virusning hujayraga kirishini va yuqumliligini oshiradi.»"
+    },
+    {
+      "q": "SARS-CoV-2 spayk oqsili ACE2 ga qancha yuqoriroq yaqinlik bilan bog'lanadi?",
+      "c": "Taxminan 10–20 barobar",
+      "w": [
+        "Taxminan 2–3 barobar",
+        "Taxminan 7–10 barobar",
+        "Taxminan 79–80 barobar"
+      ],
+      "x": "«SARS-CoV-2 spayk oqsili ACE2 ga yuqoriroq yaqinlik (taxminan 10–20 barobar) bilan bog'lanadi.»"
+    },
+    {
+      "q": "Ikki virus genomi qancha foizga o'xshash?",
+      "c": "Taxminan 79–80 foiz",
+      "w": [
+        "Taxminan 76 foiz",
+        "Taxminan 50 foiz",
+        "Taxminan 10 foiz"
+      ],
+      "x": "«SARS-CoV 2002–2003 yillarda paydo bo'lgan, SARS-CoV-2 2019-yil oxirida. Ularning genomi taxminan 79–80 foiz o'xshash.»"
+    },
+    {
+      "q": "SARS-CoV bo'yicha umumiy letallik qancha?",
+      "c": "Taxminan 10 foiz",
+      "w": [
+        "Taxminan 1 foiz",
+        "Taxminan 50 foiz",
+        "Taxminan 29 foiz"
+      ],
+      "x": "«SARS-CoV bo'yicha umumiy letallik taxminan 10 foiz (keksalarda 50 foizdan ortiq), jami taxminan 8000 holat, taxminan 800 o'lim, 29 mamlakatda.»"
+    },
+    {
+      "q": "SARS-CoV da yuqumlilik asosan qachon yuqori bo'lgan?",
+      "c": "Kasallik avj davrida",
+      "w": [
+        "Belgilardan oldin",
+        "Belgilarsiz davrda",
+        "Epidemiya tugagandan keyin"
+      ],
+      "x": "«SARS-CoV da yuqumlilik asosan kasallik belgilari boshlangandan keyin, avj davrida (7–10-kun) edi»"
+    },
+    {
+      "q": "Qaysi holat SARS-CoV-2 ning keng tarqalishiga sabab bo'ldi?",
+      "c": "Belgisiz tashuvchilar",
+      "w": [
+        "Pastki nafas yo'llari zararlanishi",
+        "Palma mushugi",
+        "Yuqori letallik"
+      ],
+      "x": "«SARS-CoV-2 da virus yuqori nafas yo'llarida erta ko'payadi va belgisiz tashuvchilar tarqatadi.»"
+    },
+    {
+      "q": "SARS uchun qaysi dorilar qo'llanilgan, lekin samarasi isbotlanmagan?",
+      "c": "Ribavirin va interferon",
+      "w": [
+        "Nirmatrelvir va remdesivir",
+        "Molnupiravir va remdesivir",
+        "Monoklonal antitelolar"
+      ],
+      "x": "«SARS uchun maxsus davolash bo'lmagan: qo'llab-quvvatlovchi parvarish, kortikosteroidlar, ribavirin va interferon qo'llanilgan, samarasi isbotlanmagan.»"
+    },
+    {
+      "q": "SARS-CoV epidemiyasi qaysi yilda to'xtatilgan?",
+      "c": "2003-yilda",
+      "w": [
+        "2002-yilda",
+        "2004-yilda",
+        "2019-yilda"
+      ],
+      "x": "«SARS-CoV epidemiyasi 2003-yilda to'xtatilgan va 2004-yildan keyin yangi holat yo'q.»"
+    },
+    {
+      "q": "SARS-CoV-2 da qaysi yordamchi genlarda farqlar bor?",
+      "c": "ORF3b va ORF8",
+      "w": [
+        "ORF1ab va nukleokapsid",
+        "Spayk va membrana",
+        "Qobiq va ORF1ab"
+      ],
+      "x": "«Genom o'xshashligiga qaramay, SARS-CoV-2 da yordamchi gen ORF3b, ORF8 va boshqa joylarda farqlar bor.»"
+    }
+  ],
+  "129": [
+    {
+      "q": "RNK da timin o'rniga qaysi azot asosi bor?",
+      "c": "Uratsil",
+      "w": [
+        "Timin",
+        "Adenin",
+        "Guanin"
+      ],
+      "x": "«RNK nukleotidlardan iborat: azot asosi (adenin, guanin, sitozin, uratsil), riboza shakari va fosfat. DNK dan farqi: riboza (dezoksiriboza emas), uratsil (timin o'rniga)»"
+    },
+    {
+      "q": "mRNK hujayra RNK sining qancha qismini tashkil qiladi?",
+      "c": "3–5 foizi",
+      "w": [
+        "22 foizi",
+        "50 foizi",
+        "76 foizi"
+      ],
+      "x": "«Hujayra RNK sining taxminan 3–5 foizi.»"
+    },
+    {
+      "q": "Transport RNK taxminan necha nukleotiddan iborat?",
+      "c": "Taxminan 76–90 nukleotid",
+      "w": [
+        "Taxminan 22 nukleotid",
+        "200 dan ortiq nukleotid",
+        "Taxminan 3–5 nukleotid"
+      ],
+      "x": "«Transport RNK, ya'ni tRNK, aminokislotalarni ribosomaga yetkazadi. U kichik (taxminan 76–90 nukleotid)»"
+    },
+    {
+      "q": "Peptidiltransferaza markazini qaysi RNK hosil qiladi?",
+      "c": "rRNK",
+      "w": [
+        "tRNK",
+        "mRNK",
+        "miRNK"
+      ],
+      "x": "«rRNK peptid bog'ini hosil qiluvchi peptidiltransferaza markazini hosil qiladi.»"
+    },
+    {
+      "q": "MikroRNK qanday vazifani bajaruvchi kichik RNK?",
+      "c": "Gen ifodasini boshqaruvchi",
+      "w": [
+        "Aminokislotalarni yetkazuvchi",
+        "Intronlarni olib tashlovchi",
+        "Peptid bog'ini hosil qiluvchi"
+      ],
+      "x": "«MikroRNK (miRNK) taxminan 22 nukleotidli, gen ifodasini boshqaruvchi kichik RNK.»"
+    },
+    {
+      "q": "MikroRNK va siRNK qaysi ferment bilan hosil bo'ladi?",
+      "c": "Dicer",
+      "w": [
+        "RISC",
+        "Cas",
+        "RNKaza"
+      ],
+      "x": "«Ular Dicer fermenti bilan hosil bo'ladi, RISC kompleksiga kiradi.»"
+    },
+    {
+      "q": "Uzun kodlamaydigan RNK qancha nukleotid uzunlikda bo'ladi?",
+      "c": "200 dan ortiq nukleotid",
+      "w": [
+        "22 dan ortiq nukleotid",
+        "76 dan ortiq nukleotid",
+        "90 dan ortiq nukleotid"
+      ],
+      "x": "«Uzun kodlamaydigan RNK (lncRNK) 200 dan ortiq nukleotid uzunlikda, oqsilni kodlamaydi»"
+    },
+    {
+      "q": "Retroviruslar tRNK ni teskari transkripsiya uchun nima sifatida ishlatadi?",
+      "c": "Praymer",
+      "w": [
+        "Matritsa",
+        "Qalpoqcha",
+        "Antikodon"
+      ],
+      "x": "«Retroviruslar tRNK ni teskari transkripsiya uchun praymer sifatida ishlatadi (OIV da tRNK-Lys3).»"
+    },
+    {
+      "q": "CRISPR RNK bakteriyalarda nimani tanib yo'q qiladi?",
+      "c": "Fag DNK sini",
+      "w": [
+        "Transpozonlarni",
+        "Xromatinni",
+        "Virus RNK sini"
+      ],
+      "x": "«CRISPR RNK bakteriyalarda fag DNK sini tanib, Cas fermenti yordamida yo'q qiladi.»"
+    },
+    {
+      "q": "mRNK vaksinalarda immun javobni kamaytirish uchun qaysi nukleozid ishlatiladi?",
+      "c": "Psevdouridin",
+      "w": [
+        "Dezoksiriboza",
+        "Sitozin nukleotidi",
+        "Riboza shakari"
+      ],
+      "x": "«mRNK vaksinalarda psevdouridin (yoki N1-metilpsevdouridin) ishlatiladi, bu immun javobni kamaytirib, oqsil sintezini oshiradi.»"
+    }
+  ],
+  "130": [
+    {
+      "q": "Zika virusi dastlab qayerda ajratilgan?",
+      "c": "Ugandada",
+      "w": [
+        "Yap orolida",
+        "Braziliyada",
+        "Fransuz Polineziyasida"
+      ],
+      "x": "«Zika virusi Flaviviridae oilasi, Orthoflavivirus avlodiga mansub, asosan Aedes chivinlari orqali yuqadigan RNK virusi. U 1947-yilda Ugandada maymunlarda ajratilgan.»"
+    },
+    {
+      "q": "Zika infeksiyasi qancha qismida belgisiz kechadi?",
+      "c": "Taxminan 80 foiz",
+      "w": [
+        "Taxminan 50 foiz",
+        "Taxminan 14 foiz",
+        "Taxminan 70 foiz"
+      ],
+      "x": "«Zika infeksiyasi ko'pincha belgisiz (taxminan 80 foiz). Belgilar bo'lsa yengil: kam isitma, dog'li-papulali toshma, konyunktivit, bo'g'im og'rig'i, mushak og'rig'i, bosh og'rig'i.»"
+    },
+    {
+      "q": "Zika infeksiyasida inkubatsiya davri qancha?",
+      "c": "3–14 kun",
+      "w": [
+        "2–7 kun",
+        "4–5 kun",
+        "7–14 kun"
+      ],
+      "x": "«Kasallik 2–7 kun davom etadi. Inkubatsiya 3–14 kun.»"
+    },
+    {
+      "q": "Zika virusining qaysi yuqish yo'li isbotlanmagan?",
+      "c": "Ona suti orqali",
+      "w": [
+        "Platsenta orqali",
+        "Jinsiy aloqa orqali",
+        "Qon quyish orqali"
+      ],
+      "x": "«Boshqa yo'llar: homiladorlikda onadan homilaga platsenta orqali, jinsiy aloqa (virus sperma va jinsiy yo'llarda uzoq saqlanadi), qon quyish va laboratoriya xodimlarida jarohatlanish. Ona suti orqali yuqish isbotlanmagan.»"
+    },
+    {
+      "q": "Qaysi namunada Zika virusi RNK si ko'proq vaqt saqlanadi?",
+      "c": "Siydikda",
+      "w": [
+        "Zardobda",
+        "Plazmada",
+        "So'lakda"
+      ],
+      "x": "«Zardob yoki plazma (RNK va antitelolar uchun), siydik (virus RNK ko'proq vaqt saqlanadi), so'lak, sperma va to'liq qon.»"
+    },
+    {
+      "q": "Siydikda real vaqtli RT-PZR bilan virus RNK sini necha kungacha aniqlash mumkin?",
+      "c": "14 kungacha",
+      "w": [
+        "7 kungacha",
+        "4–5 kungacha",
+        "10 kungacha"
+      ],
+      "x": "«U Zika virusi RNK sini aniqlaydi, zardob va siydikda, kasallikning birinchi 7 kunida, siydikda 14 kungacha.»"
+    },
+    {
+      "q": "Qaysi serologik usul eng o'ziga xos hisoblanadi?",
+      "c": "Blyashka kamayishi neytralizatsiya testi",
+      "w": [
+        "IgM-capture immunoferment tahlili",
+        "Juft zardoblarda IgG ko'tarilishi",
+        "Real vaqtli RT-PZR"
+      ],
+      "x": "«Blyashka kamayishi neytralizatsiya testi (PRNT) eng o'ziga xos serologik usul.»"
+    },
+    {
+      "q": "Homiladorlikda Zika virusi homilaga o'tib qaysi sindromni chaqiradi?",
+      "c": "Tug'ma Zika sindromi",
+      "w": [
+        "Gilen-Barre sindromi",
+        "TORCH sindromi",
+        "Tug'ma qizilcha sindromi"
+      ],
+      "x": "«Homiladorlikda virus homilaga o'tib, tug'ma Zika sindromini chaqiradi: mikrosefaliya, bosh miya nuqsonlari, ko'z nuqsonlari, bo'g'imlar qotishi, eshitish buzilishi.»"
+    },
+    {
+      "q": "Homiladorlikning qaysi davrida homila zararlanish xavfi eng yuqori?",
+      "c": "Birinchi trimestrida",
+      "w": [
+        "Ikkinchi trimestrida",
+        "Uchinchi trimestrida",
+        "Ikkinchi-uchinchi trimestrida"
+      ],
+      "x": "«Xavf homiladorlikning birinchi trimestrida eng yuqori. Belgisiz infeksiyalarda ham homila zararlanishi mumkin.»"
+    },
+    {
+      "q": "Zika uchun isitma va og'riqda nima qo'llaniladi?",
+      "c": "Paratsetamol",
+      "w": [
+        "Aspirin",
+        "NSAID",
+        "Antiviral davo"
+      ],
+      "x": "«Davolash qo'llab-quvvatlovchi: dam olish, suyuqlik, isitma va og'riq uchun paratsetamol.»"
+    }
+  ]
+}

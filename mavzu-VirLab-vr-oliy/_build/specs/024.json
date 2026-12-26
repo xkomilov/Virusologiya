@@ -1,0 +1,114 @@
+{
+ "number": 24,
+ "title": "24. Viruslarni organizmning himoya omillari ta'siridan uzoqlashtiradigan mexanizmlar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar organizmning tug'ma va orttirilgan himoyasidan qochish yoki uni bostirish uchun ko'plab mexanizmlarni ishlab chiqqan. Bu moslashuvlar infeksiyaning surunkali kechishi, latentlik va qayta faollashish, vaksina samaradorligining pasayishi bilan bog'liq. Ularni bilish davolash va profilaktikani rejalashtirishda zarur. [1, 2]",
+    "Ushbu mavzuda virusning interferon tizimidan, komplement va antitelolardan, T-limfotsitlar va tabiiy killerlardan qochishi, antigen o'zgaruvchanligi, latentlik, immun hujayralarni zararlash va apoptozni boshqarish mexanizmlari ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Interferon javobini bostirish",
+   "content": [
+    "Hujayra virus nuklein kislotasini taniganda interferon sintezi boshlanadi. Ko'p viruslar bu signal yo'lini turli darajada to'xtatadi: tanuvchi oqsillarni parchalaydi, transkripsiya omillarini faolsizlantiradi yoki interferon retseptori orqali signal uzatishni bloklaydi. [1, 2]",
+    "Boshqa viruslar interferon bilan rag'batlangan genlar mahsulotini inaktivlaydi yoki virus RNKsini yashiradi. Natijada hujayra antiviral holatga o'ta olmaydi. Interferon sezgirligi viruslar orasida katta farq qiladi va u kasallik og'irligi bilan bog'liq. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Antigen o'zgaruvchanligi",
+   "content": [
+    "Antitelo va T-limfotsit tanuvchi epitoplarni o'zgartirish eng keng tarqalgan qochish usuli. Gripp virusida antigen dreyfi va shifti, OIV da teskari transkriptaza xatolari tufayli ko'p variantlar paydo bo'ladi. Natijada oldingi immunitet yangi variantga samarasiz bo'ladi. [1, 3]",
+    "Bu hodisa vaksinalarni muntazam yangilash yoki konservativ epitoplarga yo'naltirishni talab qiladi. Virus oqsilining muhim funksional joylari o'zgarishga chidamli bo'lgani uchun ular universal vaksina uchun istiqbolli nishon hisoblanadi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Latentlik va persistensiya",
+   "content": [
+    "Gerpesviruslar nerv tugunlari va limfotsitlarda genomi ifodalanmaydigan latent holatda saqlanadi, immun tizim uni ko'rmaydi. Immunitet susayganda, stress yoki jarohat bo'lganda virus qayta faollashadi. Gepatit B virusi yadroda kovalent yopiq DNK holida saqlanadi. [1, 6]",
+    "Retroviruslar genomi hujayra xromosomasiga qo'shiladi. Provirus ifodalanmasa, antiviral dori va immun tizimga ko'rinmaydi. Shu sababli OIV infeksiyasi to'liq tuzalmaydi, davolash esa umrbod davom etadi. [6, 7]"
+   ]
+  },
+  {
+   "heading": "Antitelolardan qochish",
+   "content": [
+    "Virus yuza oqsilini glikanlar bilan qoplab, antitelo uchun epitoplarni yashiradi. Ayrim viruslar hujayradan hujayraga to'g'ridan-to'g'ri o'tib, antitelo ta'siri ostida bo'lgan qon plazmasiga chiqmaydi. Antitelo ta'sirida virus kompleksi hujayralarga kirishi mumkin, bu denge isitmasida kasallik og'irlashuviga olib keladi. [1, 6]",
+    "Ba'zi viruslar Fc retseptorlariga o'xshash oqsillar sintezlab, antitelolarni bog'laydi. Ko'p viruslar neytrallovchi epitoplarni juda o'zgaruvchan, funksional joylardan tashqarida joylashtiradi. Bu antitelo javobining samarasini kamaytiradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Komplement tizimidan himoya",
+   "content": [
+    "Viruslar komplement faollashishini boshqaruvchi hujayra oqsillarini o'z qobig'iga kiritadi yoki o'zlari shunga o'xshash oqsillar sintezlaydi. Poksviruslar va gerpesviruslar komplement kaskadini to'xtatuvchi oqsillar hosil qiladi. Natijada virus komplement vositasidagi lizisdan himoyalanadi. [1, 6]",
+    "Bu mexanizm virusning qonda ko'proq saqlanishini va antitelo bilan birga ta'sir ko'rsatishini kamaytiradi. Zararlangan hujayra yuzasida ham shunday oqsillar bo'lsa, hujayra immun lizisdan qutuladi. [1]"
+   ]
+  },
+  {
+   "heading": "T-limfotsitlardan qochish",
+   "content": [
+    "Sitotoksik T-limfotsitlar virus peptidlarini bosh gistomoslik kompleksining birinchi sinfi bilan taniydi. Ko'p viruslar, masalan sitomegalovirus, gerpes va OIV, bu molekulalarning ifodalanishini kamaytiradi yoki ularni hujayra ichida ushlab turadi. Shu tufayli zararlangan hujayra T-limfotsitga ko'rinmaydi. [1, 6]",
+    "Bunga javoban tabiiy killerlar faollashadi, chunki ular bu molekulasi kam hujayralarni taniydi. Ayrim viruslar tabiiy killerlarni ham aldaydi: ularni inhibitor retseptorlari uchun ligand sintezlaydi. Natijada immun javob samarasiz bo'lib qoladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Immun hujayralarni zararlash",
+   "content": [
+    "OIV T-xelper hujayralarni zararlab, immun javobning markaziy bo'g'inini yo'q qiladi. Epshteyn-Barr virusi B-limfotsitlarni, sitomegalovirus esa monotsit va makrofaglarni zararlab, ularning funksiyasini buzadi. Qizamiq virusi vaqtinchalik immunosupressiyaga olib keladi. [1, 6]",
+    "Immunosupressiya ikkilamchi infeksiyalar xavfini oshiradi. Masalan, qizamiq tufayli kasallangan bolalarda bakterial zotiljam ko'proq uchraydi. Immun hujayralarda ko'payadigan viruslar o'z navbatida organizmda uzoq saqlanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Apoptozni boshqarish",
+   "content": [
+    "Hujayra virus ko'payishini to'xtatish uchun apoptoz yo'li bilan o'z-o'zini yo'q qilishi mumkin. Ko'p viruslar bu jarayonni bostiruvchi oqsillar sintezlaydi: adenoviruslar, gerpesviruslar va poksviruslar apoptozga qarshi oqsillar hosil qiladi. Shunda hujayra virus nasli yetilguncha yashaydi. [1, 6]",
+    "Boshqa viruslar jarayonning oxirida hujayra o'limini faollashtirib, tarqalishni osonlashtiradi. Apoptozni boshqarish onkogen viruslarda hujayra o'smasiga aylanishida ham muhim. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Anatomik va boshqa to'siqlardan foydalanish",
+   "content": [
+    "Viruslar immun tizimga kam tushadigan joylarda, masalan nerv to'qimasi, ko'z va moyaklarda saqlanishi mumkin. Quturish virusi nerv aksonlari bo'ylab harakatlanib, immun hujayralardan yashirinadi. Bu hodisa immun imtiyozli joylar deb nomlanadi. [1, 6]",
+    "Hujayralararo ko'prik orqali tarqalish antitelo ta'sirini chetlab o'tadi. Shuningdek, virus zarrachalarining ekzosomalar ichida tarqalishi ham mumkin. Laboratoriyada qochish mexanizmlari hujayra kulturasi va hayvon modelida o'rganiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Qochish mexanizmlarini bilish vaksina tarkibi, davolash va tashxis taktikasini belgilaydi. Variantlarga qarshi vaksinalar, immunitet tekshiruv nuqtalarini boshqaruvchi preparatlar va virusga qarshi dorilar bilan kombinatsiyalangan davolash shu bilimga asoslanadi. [5, 7]",
+    "Persistent infeksiyalarda laboratoriya nazorati antigen, antitelo va virus yuklamasini muntazam kuzatadi. Natijada immun javob va virus faolligi o'rtasidagi nisbat baholanadi, davolash qarori shunga tayanadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Qo'shimcha: virus-xo'jayin muvozanati",
+   "content": [
+    "Qochish mexanizmlari mutlaq emas: immun tizim va virus doimiy raqobatda bo'ladi. Ko'p infeksiyalarda virus bostirilmaydi, lekin nazorat ostida saqlanadi, bu ayniqsa gerpesviruslar va gepatit B da ko'rinadi. Muvozanat immunitet pasayganda, qarilik, o'sma yoki immunosupressiv davolash fonida buziladi va kasallik qaytadi. [1, 6]",
+    "Shu sababli transplantatsiya, onkologik davolash va OIV infeksiyasida qo'zg'atuvchilarni profilaktik monitoring qilish ishlatiladi. Davolash tanlovi bemorning immun holatini, virus yuklamasini va dori o'zaro ta'sirini baholashga tayanadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "Qochish mexanizmlarini tadqiq etish",
+   "content": [
+    "Virus oqsillarining immun tizimga ta'sirini o'rganish uchun mutant viruslar, hujayra kulturalari va gen o'chirilgan hayvon modellari qo'llanadi. Gen injeneriyasi bilan virus genidan qochish funksiyasi o'chirilsa, bunday virus ko'pincha susaygan bo'ladi. Bu usul attenuatsiyalangan vaksinalar yaratishga yo'l ochgan. [1, 9]",
+    "Antitelo va T-limfotsit javobini baholash neytrallash reaksiyasi, immunoferment tahlili va hujayra tekshiruvlari yordamida amalga oshiriladi. Natijada qaysi epitoplar o'zgaruvchan va qaysilari barqaror ekani aniqlanadi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Viruslar interferon, antitelo, komplement va T-limfotsitlardan qochishning ko'p yo'llarini ishlab chiqqan: antigen o'zgaruvchanligi, latentlik, hujayralarni zararlash va apoptoz nazorati shular jumlasidandir. Bu mexanizmlar surunkali infeksiyalar va vaksina samaradorligining cheklanishini tushuntiradi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Piret J., Boivin G. Viral interference between respiratory viruses. Emerging Infectious Diseases, 28(2): 273-281. DOI: 10.3201/eid2802.211727, 2022.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021."
+ ]
+}

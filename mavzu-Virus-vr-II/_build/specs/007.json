@@ -1,0 +1,150 @@
+{
+ "number": 7,
+ "title": "7. Vaksinalar (tirik, inaktivirlangan, sub'edinik, rekombinant, DNK-vaksinalar).",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Vaksinalar organizmda kasallikka qarshi maxsus immunitet hosil qiluvchi biologik preparatlar. Ular antigen tabiati va tayyorlash usuliga ko'ra turlarga bo'linadi: tirik, inaktivlangan, subbirlik, rekombinant va DNK vaksinalar. Har bir tur immunogenlik, xavfsizlik, saqlash va qo'llash jihatidan farqlanadi. [1, 2]",
+    "Ushbu mavzuda emlash tamoyili, har bir vaksina turi, afzalliklari va kamchiliklari, adjuvantlar, mRNK va vektorli vaksinalar, tanlash, sovuq zanjir, qarshi ko'rsatmalar, nazorat va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Emlash tamoyili",
+   "content": [
+    "Vaksina antigenni xavfsiz shaklda kiritib, immun xotirani hosil qiladi. Haqiqiy virus bilan uchrashganda javob tez va kuchli bo'ladi. Samarali vaksina neytrallovchi antitelo va, kerak bo'lsa, T-hujayra javobini hosil qiladi. [1, 2]",
+    "Emlash individual himoya bilan birga jamoaviy immunitetni ham yaratadi. Vaksina turi kasallik biologiyasiga mos tanlanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tirik vaksinalar",
+   "content": [
+    "Tirik susaytirilgan vaksina virulentligi kamaytirilgan, lekin ko'payish qobiliyatini saqlagan virusdan tayyorlanadi. Qizamiq, parotit, qizilcha, suvchechak, sariq isitma, Sabin poliomielit, rotavirus vaksinalari shu turda. Ular kuchli va uzoq immunitet beradi. [1, 4]",
+    "Kamchiliklari: immuniteti susaygan va homilador ayollarga mumkin emas, virulentlik tiklanishi xavfi (og'iz poliomielit vaksinasi), sovuq zanjirga sezgirlik. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Inaktivlangan vaksinalar",
+   "content": [
+    "Inaktivlangan vaksina virusni formalin yoki beta-propiolakton bilan o'ldirib tayyorlanadi: butun virionli, parchalangan yoki tozalangan. Salk poliomielit, quturish, gepatit A, gripp, kana ensefaliti, yapon ensefaliti vaksinalari shu turda. [1, 5]",
+    "Ular xavfsizroq, lekin immunitet qisqaroq, bir necha doza va adjuvant talab qiladi, hujayraviy javob kuchsizroq. Inaktivatsiya to'liq bo'lishi nazorat qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Subbirlik (sub'edinitsa) vaksinalari",
+   "content": [
+    "Subbirlik vaksinalar virusning faqat himoya beruvchi qismini (yuza oqsili) saqlaydi: gripp (HA va NA), HPV virus o'xshash zarrachalari, gepatit B (HBsAg), pnevmokokk polisaxarid va konyugat vaksinalar. Ular juda xavfsiz, nojo'ya ta'siri kam. [1, 6]",
+    "Immunogenlik adjuvant va konyugatsiya bilan oshiriladi. Tozalash va sifat nazorati talab qilinadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Rekombinant vaksinalar",
+   "content": [
+    "Rekombinant vaksina gen muhandisligi bilan olingan oqsildan tayyorlanadi: antigen geni xamirturush yoki hujayrada ifodalanadi. Gepatit B va HPV vaksinalari shu usulda. Ishlab chiqarish xavfsiz (virus ko'paytirilmaydi) va standartlashgan. [1, 6]",
+    "Rekombinant oqsil o'z-o'zidan virus o'xshash zarrachalarga yig'iladi, immunogenligi yuqori. Texnologiya yangi vaksinalar yaratishda keng qo'llanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "DNK vaksinalar",
+   "content": [
+    "DNK vaksina antigen genini saqlovchi plazmidni to'qimaga kiritadi, hujayra antigenni sintezlaydi va immun javob hosil bo'ladi. U gumoral va hujayraviy javob beradi, barqaror, ishlab chiqarish oson. Hayvonlar uchun vaksinalar mavjud (ot, baliq). [1, 8]",
+    "Odamlarda immunogenlik past bo'lgan, shu sababli elektroporatsiya va adjuvant ishlatiladi. Plazmidning genomga qo'shilishi nazariy xavf, hozirgacha tasdiqlanmagan. [1, 8]"
+   ]
+  },
+  {
+   "heading": "mRNK va vektorli vaksinalar",
+   "content": [
+    "mRNK vaksina lipid zarrachalarda antigen mRNK sini yetkazadi, hujayra oqsilni sintezlaydi. COVID-19 vaksinalari shu turda va ular tez ishlab chiqarilgan, kuchli javob bergan. Saqlash sovuq haroratni talab qiladi. [1, 9]",
+    "Vektorli vaksina zararsiz virusga (adenovirus, VSV) antigen genini kiritadi (Ebola, COVID-19). Ular kuchli hujayraviy javob beradi, vektorga qarshi immunitet takroriy qo'llashni cheklashi mumkin. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Adjuvantlar",
+   "content": [
+    "Adjuvantlar immun javobni kuchaytiruvchi moddalar: alyuminiy tuzlari, MF59 emulsiya, AS01, CpG. Ular antigen taqdimotini va sitokin chiqarilishini oshirib, dozani kamaytirishga imkon beradi. Inaktivlangan va subbirlik vaksinalarda zarur. [1, 2]",
+    "Adjuvantli vaksinalar muzlatilmaydi, chunki tuzilma buziladi. Xavfsizlik uzoq tekshiriladi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Vaksina turini tanlash",
+   "content": [
+    "Tanlov kasallik biologiyasiga bog'liq: antigeni barqaror viruslar (qizamiq) uchun tirik vaksina juda samarali, o'zgaruvchan viruslar (gripp) uchun yangilanuvchi vaksina, xavfli patogenlar uchun inaktivlangan yoki subbirlik. Aholi guruhi ham hisobga olinadi. [1, 12]",
+    "Yosh, immun holat, homiladorlik, xarajat va saqlash imkoniyatlari tanlovga ta'sir qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sovuq zanjir va saqlash",
+   "content": [
+    "Vaksinalar harorat va yorug'likka sezgir: ko'pchiligi 2–8 °C da, ayrimlari muzlatilgan holda saqlanadi. Sovuq zanjir ishlab chiqarishdan emlash joyigacha buzilmasligi kerak. Harorat datchiklari va jurnallar nazoratni ta'minlaydi. [1, 11]",
+    "Muddati o'tgan yoki harorati buzilgan vaksina ishlatilmaydi. Eritilgan tirik vaksinalar qisqa vaqtda sarflanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Qarshi ko'rsatmalar",
+   "content": [
+    "Umumiy qarshi ko'rsatma: oldingi dozaga og'ir allergik reaksiya. Tirik vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi. O'tkir og'ir kasallikda emlash keyinga qoldiriladi. Yengil kasallik to'siq emas. [1, 13]",
+    "Har bir vaksina uchun tarkibiga (tuxum, jelatin, antibiotik) allergiya tekshiriladi. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Nojo'ya ta'sirlar va xavfsizlik nazorati",
+   "content": [
+    "Tez-tez uchraydigan reaksiyalar: yuborish joyida og'riq, qizarish, isitma, holsizlik. Og'ir allergik reaksiya juda kam, shu sababli emlashdan keyin 15–30 daqiqa kuzatuv. Nojo'ya hodisalar maxsus tizimga xabar qilinadi. [1, 13]",
+    "Vaksinalar ishlab chiqarishda va undan keyin sifat nazoratidan o'tadi. Xavfsizlik ma'lumotlari ochiq e'lon qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Emlash kalendari va immunitetni baholash",
+   "content": [
+    "Vaksinalar milliy emlash kalendarida yosh bo'yicha beriladi, dozalar orasidagi masofalar saqlanadi. Tirik vaksinalarni bir kunda yoki kamida to'rt hafta oraliqda berish kerak. Qoldirilgan dozalar davom ettiriladi. [1, 3]",
+    "Himoya serologik (anti-HBs, qizamiq antitelolari) va epidemiologik ko'rsatkichlar bilan baholanadi. [1, 14]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Vaksina ishlab chiqarish tirik va inaktivlangan viruslarni ko'paytirishni talab qiladi, shu sababli xavfsizlik darajasi virusga mos bo'ladi. Inaktivlash to'liqligi tekshiriladi. [15, 16]",
+    "Emlash joyida o'tkir buyumlar xavfsizligi saqlanadi, chiqindi utilizatsiya qilinadi. Xodimlar emlanadi. [15, 17]"
+   ]
+  },
+  {
+   "heading": "Vaksina tarkibi va yordamchi moddalar",
+   "content": [
+    "Antigendan tashqari vaksina tarkibida stabilizatorlar (shakar, jelatin), konservantlar, buferlar va ishlab chiqarishdan qolgan oz miqdordagi qo'shimchalar bo'ladi. Ular mahsulot barqarorligi va xavfsizligini ta'minlaydi. Tarkib har bir vaksinaning yo'riqnomasida ko'rsatiladi. [1, 11]",
+    "Allergiyasi borlar uchun tarkib alohida tekshiriladi. Ko'p dozali flakonlarda konservant ishlatilishi mumkin. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Yuborish yo'llari",
+   "content": [
+    "Vaksinalar mushak ichiga, teri ostiga, teri ichiga yoki og'iz orqali beriladi. Yo'l antigen turi va kerakli javobga bog'liq: adjuvantli vaksinalar mushak ichiga, tirik virusli vaksinalar odatda teri ostiga. Burun orqali yuboriladigan vaksinalar shilliq qavat immunitetini beradi. [1, 2]",
+    "Noto'g'ri yuborish samaradorlikni kamaytiradi va nojo'ya reaksiyani oshiradi. Yuborish joyi va texnika standart bo'yicha. [1, 15]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Vaksinalar tirik, inaktivlangan, subbirlik, rekombinant, DNK, mRNK va vektorli turlarga bo'linadi. Tirik vaksinalar kuchli, inaktivlangan va subbirlik xavfsiz, rekombinant va DNK zamonaviy texnologiya mahsuloti; tanlov kasallik, aholi va xavfsizlikka bog'liq, sovuq zanjir va nazorat zarur. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

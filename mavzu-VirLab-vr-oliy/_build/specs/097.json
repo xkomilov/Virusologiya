@@ -1,0 +1,135 @@
+{
+ "number": 97,
+ "title": "97. Arbovirus infeksiyalarni virusologik tekshirish usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Arbovirus infeksiyalar artropodlar, ya'ni chivin, kana va pashsha, orqali yuqadigan viruslar keltirib chiqaradigan kasalliklar. Ularni virusologik tekshirish bemor namunalari, tashuvchi artropodlar va hayvon rezervuarlarini o'rganishni o'z ichiga oladi. Tashxis klinik, epidemiologik va laborator ma'lumotlarni birlashtiradi. [1, 2]",
+    "Ushbu mavzuda arbovirus guruhlari, namuna olish, virusni ajratish, molekulyar usullar, serologiya, antigenni aniqlash, artropodlarni tekshirish, hayvon namunalari, tashxis talqini, biologik xavfsizlik va epidemiologik kuzatuv ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Arbovirus guruhlari",
+   "content": [
+    "Arboviruslar asosan flaviviruslar (kana ensefaliti, G'arbiy Nil, denge, Zika, sariq isitma), togaviruslar (chikungunya), bunyaviruslar (Qrim-Kongo isitmasi, Rift vodiysi) va reoviruslarga mansub. Ularning ko'pchiligi RNK viruslari. [1, 3]",
+    "Har guruh turli tashuvchi va rezervuarga ega: kana, chivin, qushlar, kemiruvchilar, chorva. Klinik ko'rinishi isitma, toshma, artralgiya, ensefalit yoki gemorragik isitma bo'lishi mumkin. Tashxis kasallikka mos tanlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Birinchi hafta ichida qon yoki zardob viremiya paytida olinadi. Neyroinfeksiyada orqa miya suyuqligi, o'limdan keyin miya, jigar, taloq. Namunalar steril, sovuq zanjirda, tez laboratoriyaga yuboriladi. Juft zardoblar 2–3 hafta oralig'ida olinadi. [1, 4]",
+    "Namuna bilan klinik va epidemiologik ma'lumot beriladi: sayohat, kana chaqishi, mintaqa, kasallik boshlanishi sanasi. Bu laboratoriyaga tegishli tekshiruvlarni tanlashga yordam beradi. Xavfli patogenlar maxsus tartib bilan yuboriladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Virusni ajratish",
+   "content": [
+    "Virus hujayra kulturasida (Vero, BHK, C6/36 chivin hujayralari), emizikli sichqonchalarda yoki chivinlarda ajratiladi. Namuna kulturaga ekiladi, sitopatik ta'sir kuzatiladi, virus immunofluoressensiya, neytralizatsiya yoki polimeraza zanjir reaksiyasi bilan aniqlanadi. [1, 6]",
+    "Ajratish ko'p vaqt oladi va yuqori xavfsizlik talab qiladi, ayniqsa Qrim-Kongo va Ebola kabi viruslar. Shu sababli ajratish ixtisoslashtirilgan laboratoriyalarda, zarur biologik xavfsizlik darajasida, o'tkaziladi. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Molekulyar usullar",
+   "content": [
+    "Eng sezgir va tez usul teskari transkripsiya polimeraza zanjir reaksiyasi, ya'ni RT-PZR, qonda yoki to'qimada virus RNK ni aniqlaydi. Real vaqtli variant miqdoriy natija beradi. Guruhga xos va turga xos praymerlar ishlatiladi. [4, 8]",
+    "Sekvenirlash virus genotipi va kelib chiqishini aniqlaydi, yangi viruslarni topishga imkon beradi. Metagenomik tahlil noma'lum arboviruslarni aniqlashda qo'llanadi. Molekulyar usul kuchli, lekin namuna viremiya davrida olinishi kerak. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Serologik usullar",
+   "content": [
+    "Immunoferment tahlili IgM va IgG antitelolarni aniqlaydi. IgM yaqinda infeksiyani ko'rsatadi: taxminan 5-kundan paydo bo'ladi. Juft zardoblarda IgG titrining to'rt barobar ko'tarilishi tasdiq beradi. [2, 4]",
+    "Flaviviruslar o'rtasida o'zaro reaksiya bo'lishi mumkin, shu sababli musbat natija neytralizatsiya reaksiyasi bilan tasdiqlanadi. Blyashka kamayishi neytralizatsiya testi, ya'ni PRNT, eng o'ziga xos usul. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Antigenni aniqlash",
+   "content": [
+    "Ayrim arboviruslar uchun antigen testlari, masalan denge NS1 antigeni, kasallikning birinchi kunlarida qonda topiladi. Bu usul tezkor va sodda, endemik hududlarda ishlatiladi. Sezgirlik kasallik kunlariga bog'liq. [2, 4]",
+    "Immunofluoressensiya va immunogistokimyo to'qimalarda antigenni topadi, ayniqsa o'lim holatlarida. Natijalar boshqa usullar bilan taqqoslanadi. Tezkor test ijobiy bo'lsa, tasdiqlovchi tekshiruv kerak. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Artropodlarni tekshirish",
+   "content": [
+    "Tashuvchi artropodlar, ya'ni kana, chivin, tutib, turlarga ajratiladi va viruslarga tekshiriladi. Kanalar va chivinlar guruhlarga birlashtirilib, ya'ni pul, ezilib, polimeraza zanjir reaksiyasi yoki kultura bilan tekshiriladi. [1, 2]",
+    "Bu usul virus tarqalishini va tabiiy o'choqlarni aniqlaydi, epidemik xavfni oldindan baholaydi. Tutish usullari artropod turiga bog'liq: tuzoq, tortma bilan, bemor xonasida. Namunalar soviq saqlanadi yoki muzlatiladi. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Hayvon namunalari",
+   "content": [
+    "Rezervuar hayvonlar, ya'ni qushlar, kemiruvchilar, chorva, serologik va molekulyar usullar bilan tekshiriladi. Sentinel hayvonlar, ya'ni doimiy kuzatiladigan chorva yoki tovuqlar, virus aylanishini erta ko'rsatadi. O'lgan qushlar G'arbiy Nil uchun indikator. [2, 11]",
+    "Hayvon va odam namunalarini taqqoslash epidemiologik zanjirni tiklashga yordam beradi. Veterinariya va tibbiyot laboratoriyalari hamkorlik qiladi. Namuna olish ushbu xavfsizlik qoidalariga amal qiladi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Qrim-Kongo gemorragik isitmasi",
+   "content": [
+    "Qrim-Kongo gemorragik isitmasi Hyalomma kanalari orqali yuqadi va chorvadorlar, shuningdek kasalxonada, orasida uchraydi. Tashxis RT-PZR va serologiya bilan qo'yiladi. Namuna bilan ishlash yuqori xavfsizlikni talab qiladi, chunki virus III–IV xavf guruhiga mansub. [7, 12]",
+    "Bemor qon va ajratmalari yuqumli, shu sababli namuna olishda himoya vositalari ishlatiladi. Laboratoriya natijasi kutilguncha bemor izolyatsiya qilinadi. Davolash, ribavirin va simptomatik, shifokor tomonidan belgilanadi. [12, 13]"
+   ]
+  },
+  {
+   "heading": "Kana ensefaliti",
+   "content": [
+    "Kana ensefaliti kana chaqishidan keyin 7–14 kunda rivojlanadi. Tashxis zardobda IgM va IgG aniqlash, orqa miya suyuqligida antitelolar, qon va suyuqlikda RNK topishga asoslanadi. Kana o'zi ham virusga tekshirilishi mumkin. [1, 4]",
+    "Profilaktika emlash, kana chaqishidan himoya va kanalarga qarshi kurashdan iborat. Kana olingach, uni virusga tekshirish qaror qabul qilishga yordam beradi. Emlash endemik hududlarda xavf ostidagilarga qo'llanadi. [1, 14]"
+   ]
+  },
+  {
+   "heading": "Denge, Zika va chikungunya",
+   "content": [
+    "Bu viruslar Aedes chivinlari orqali yuqadi va o'xshash belgilar beradi: isitma, toshma, mushak va bo'g'im og'rig'i. Tashxis RT-PZR, NS1 antigen va serologiya bilan, kasallik kunlariga qarab, qo'yiladi. Differensial tashxis zarur. [2, 4]",
+    "Zika homiladorlarda homila nuqsonlariga olib kelishi mumkin, shu sababli homilador ayollarda tekshirish muhim. Chikungunya surunkali artralgiya qoldiradi. Bu kasalliklarda chivinlar nazorati asosiy. [2, 12]"
+   ]
+  },
+  {
+   "heading": "Tashxis talqini",
+   "content": [
+    "Natija bir usul bilan emas, bir nechta ma'lumot bilan baholanadi: kasallik kuni, namuna turi, usul sezgirligi, o'zaro reaksiyalar, emlash tarixi. Erta namunada antitelolar bo'lmasligi, kechda esa virus topilmasligi mumkin. [2, 4]",
+    "Tasdiqlangan holat RNK, virus ajratish yoki antitelolarning to'rt barobar ko'tarilishi bilan belgilanadi. Natijalar epidemiologik xizmatga xabar qilinadi. Laboratoriya sifat nazoratidan o'tishi kerak. [4, 15]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Arbovirus bilan ishlash xavfsizlik darajasi virus turiga bog'liq: ko'pchiligi ikkinchi daraja, kana ensefaliti va sariq isitma uchinchi, Qrim-Kongo to'rtinchi darajaga yaqin. Biologik xavfsizlik shkafi va himoya kiyimi shart. [5, 7]",
+    "Laboratoriyada ichki yuqish holatlari ma'lum, shu sababli o'tkir asboblar va aerozol hosil qilish operatsiyalari ehtiyot bilan bajariladi. Xodimlar emlanadi, agar vaksina mavjud bo'lsa. [5, 16]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik kuzatuv",
+   "content": [
+    "Laborator ma'lumotlar epidemik nazorat uchun qo'llanadi: faol o'choqlar, ko'payayotgan holatlar, tashuvchilar soni. Kuzatuv klinik holatlar, hayvon va artropod ma'lumotlarini birlashtiradi. Bu vector nazoratiga yo'naltirilgan choralar uchun. [2, 14]",
+    "Xalqaro hamkorlik va ma'lumot almashinuvi tarqalishini nazorat qiladi. Iqlim o'zgarishi va sayohat arbovirus tarqalishini kengaytirmoqda. Laboratoriyalar yangi viruslarni aniqlashga tayyor bo'lishi kerak. [2, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Arbovirus infeksiyalarini virusologik tekshirish viremiya davrida qon va to'qima namunalarida RT-PZR, virus ajratish va antigen aniqlash, keyinroq IgM va juft zardoblar serologiyasi, artropod va hayvon namunalarini tekshirishni o'z ichiga oladi. Natijalar kasallik kuniga qarab talqin qilinadi, xavfsizlik darajasi esa virusga bog'liq. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Rabies. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

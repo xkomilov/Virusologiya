@@ -1,0 +1,562 @@
+{
+ "046": [
+  {
+   "q": "Xantavirus virioni ichida qanday genom joylashgan?",
+   "c": "bir zanjirli manfiy RNK",
+   "w": [
+    "bir zanjirli musbat RNK",
+    "ikki zanjirli RNK",
+    "ikki zanjirli manfiy RNK"
+   ],
+   "x": "«Ichkarida nukleokapsid, bir zanjirli manfiy RNK va polimeraza bor.»"
+  },
+  {
+   "q": "Qizil to'ng'iz sichqoni bilan qaysi virus bog'liq?",
+   "c": "Puumala virusi",
+   "w": [
+    "Hantaan virusi",
+    "Seoul virusi",
+    "Dobrava virusi"
+   ],
+   "x": "«Hantaan virusi dala sichqoni, Puumala qizil to'ng'iz sichqoni, Seoul virusi kalamush, Sin Nombre esa kiyik sichqoni bilan bog'liq.»"
+  },
+  {
+   "q": "Xantavirus odamga asosan qaysi yo'l bilan yuqadi?",
+   "c": "zararlangan changni nafas olish",
+   "w": [
+    "odamdan odamga ko'p yuqish",
+    "artropodlar orqali yuqish",
+    "tishlash orqali ko'p yuqish"
+   ],
+   "x": "«Odam zararlangan changni nafas olish, kemiruvchi chiqindisi bilan kontakt, kamdan kam tishlash yoki ifloslangan oziq orqali kasallanadi.»"
+  },
+  {
+   "q": "Xantavirusli o'pka sindromini qaysi viruslar keltirib chiqaradi?",
+   "c": "Sin Nombre va unga yaqin viruslar",
+   "w": [
+    "Hantaan va Puumala viruslari",
+    "Seoul va Dobrava viruslari",
+    "Dobrava va unga yaqin viruslar"
+   ],
+   "x": "«Sin Nombre va unga yaqin viruslar o'tkir respirator distress sindromi va shokni keltirib chiqaradi.»"
+  },
+  {
+   "q": "Buyrak sindromli gemorragik isitmada oligouriyadan keyin qaysi davr kuzatiladi?",
+   "c": "poliuriya davri",
+   "w": [
+    "yashirin davr",
+    "isitma davri",
+    "shok davri"
+   ],
+   "x": "«Keyin gipotenziya, qon ketish, buyrak yetishmovchiligi va oligouriya, so'ngra poliuriya davri kuzatiladi.»"
+  },
+  {
+   "q": "Xantavirus chaqiradigan shikastlanish nima bilan bog'liq?",
+   "c": "immun javob va sitokinlar ta'siri",
+   "w": [
+    "virusning hujayrani nobud qilishi",
+    "segmentlar o'zaro almashishi",
+    "qobiq glikoproteinlarining almashishi"
+   ],
+   "x": "«Bu shikastlanish immun javob va sitokinlar ta'siri bilan bog'liq.»"
+  },
+  {
+   "q": "Serologik tashxisdagi eng muhim usul qaysi?",
+   "c": "IgM antitelolarini aniqlash",
+   "w": [
+    "IgG antitelolarini aniqlash",
+    "virus RNKsini aniqlash",
+    "neytrallash reaksiyasini o'tkazish"
+   ],
+   "x": "«Eng muhim usul IgM antitelolarini immunoferment tahlili bilan aniqlash.»"
+  },
+  {
+   "q": "Antitelolar turlar o'rtasida o'zaro reaksiya bergani uchun aniq tur qaysi usul bilan aniqlanadi?",
+   "c": "neytrallash usuli",
+   "w": [
+    "immunofluoressensiya usuli",
+    "sekvenirlash usuli",
+    "juft zardoblar usuli"
+   ],
+   "x": "«Antitelolar turlar o'rtasida o'zaro reaksiya beradi, aniq turni neytrallash usuli bilan aniqlash mumkin.»"
+  },
+  {
+   "q": "Ribavirin qaysi sindromda erta qo'llanganda foyda keltirgan?",
+   "c": "buyrak sindromida",
+   "w": [
+    "o'pka sindromida",
+    "respirator distress sindromida",
+    "epidemik nefropatiyada"
+   ],
+   "x": "«Ribavirin buyrak sindromida erta qo'llanganda foyda keltirgan, lekin o'pka sindromida samarasi isbotlanmagan.»"
+  },
+  {
+   "q": "Davolashda suyuqlik balansi nima uchun qat'iy hisoblanadi?",
+   "c": "ortiqcha suyuqlik o'pka shishiga olib keladi",
+   "w": [
+    "ortiqcha suyuqlik oligouriyani yo'qotadi",
+    "ortiqcha suyuqlik virusni faolsizlantiradi",
+    "ortiqcha suyuqlik qon ketishini to'xtatadi"
+   ],
+   "x": "«chunki ortiqcha suyuqlik o'pka shishiga olib keladi.»"
+  },
+  {
+   "q": "Xantavirus profilaktikasida asosiy chora nima?",
+   "c": "kemiruvchilar bilan aloqani kamaytirish",
+   "w": [
+    "artropodlar bilan aloqani kamaytirish",
+    "kemiruvchilar bilan aloqani oshirish",
+    "maxsus etiotrop davo o'tkazish"
+   ],
+   "x": "«Asosiy chora kemiruvchilar bilan aloqani kamaytirish»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Tirik vaksinalar nimadan tayyorlanadi?",
+   "c": "kuchsizlantirilgan viruslardan",
+   "w": [
+    "o'ldirilgan zarrachalardan",
+    "tozalangan komponentlardan",
+    "rekombinant oqsillardan"
+   ],
+   "x": "«Tiriklari kuchsizlantirilgan viruslardan, tirik bo'lmaganlari o'ldirilgan zarrachalar, tozalangan komponentlar, rekombinant oqsillar yoki nuklein kislotadan tayyorlanadi.»"
+  },
+  {
+   "q": "Tirik attenuatsiyalangan vaksinaning kamchiligi nima?",
+   "c": "qaytib virulent bo'lishi mumkin",
+   "w": [
+    "qayta emlash talab qiladi",
+    "yordamchi modda talab qiladi",
+    "ko'p dozali sxema kerak"
+   ],
+   "x": "«kuchsizlangan virus kamdan-kam hollarda qaytib virulent bo'lishi mumkin»"
+  },
+  {
+   "q": "Inaktivatsiyalangan vaksinalar qanday virusni saqlaydi?",
+   "c": "o'ldirilgan virusni",
+   "w": [
+    "kuchsizlantirilgan virusni",
+    "tirik virusni",
+    "genomsiz virusni"
+   ],
+   "x": "«Inaktivatsiyalangan vaksinalar kimyoviy yoki fizik usul bilan o'ldirilgan virusni saqlaydi.»"
+  },
+  {
+   "q": "Papilloma virusi vaksinasi nimadan tayyorlanadi?",
+   "c": "virus o'xshash zarrachalardan",
+   "w": [
+    "inaktivatsiyalangan virusdan",
+    "bakteriya toksinidan",
+    "kuchsizlantirilgan virusdan"
+   ],
+   "x": "«Papilloma virusi vaksinasi kapsid oqsilidan iborat virus o'xshash zarrachalardan tayyorlanadi.»"
+  },
+  {
+   "q": "Virus o'xshash zarrachalar qanday tuzilmalardir?",
+   "c": "genomsiz bo'sh tuzilmalar",
+   "w": [
+    "o'ldirilgan bo'sh tuzilmalar",
+    "tirik kuchsizlangan tuzilmalar",
+    "polisaxaridli tuzilmalar"
+   ],
+   "x": "«Virus o'xshash zarrachalar virus kapsid oqsilidan yig'ilgan, genomsiz bo'sh tuzilmalardir.»"
+  },
+  {
+   "q": "Konyugat vaksinalar polisaxarid antigenini qaysi tashuvchiga bog'laydi?",
+   "c": "oqsil tashuvchiga",
+   "w": [
+    "lipid tashuvchiga",
+    "adenovirus tashuvchiga",
+    "alyuminiy tashuvchiga"
+   ],
+   "x": "«Konyugat vaksinalar polisaxarid antigenini oqsil tashuvchiga bog'laydi, bu bolalarda immunitetni kuchaytiradi.»"
+  },
+  {
+   "q": "Vektorli vaksinalarda tashuvchi sifatida qaysi virus ishlatiladi?",
+   "c": "adenovirus",
+   "w": [
+    "qizamiq virusi",
+    "gripp virusi",
+    "parotit virusi"
+   ],
+   "x": "«Vektorli vaksinalar zararsiz virusni, masalan adenovirus, vesikulyar stomatit virusi yoki vaksina virusini tashuvchi sifatida ishlatib»"
+  },
+  {
+   "q": "Vektorli vaksinaning samarasini nima pasaytirishi mumkin?",
+   "c": "oldindan vektorga qarshi immunitet",
+   "w": [
+    "qisqa muddatli nojo'ya ta'sir",
+    "lipid nanozarrachalar",
+    "adyuvant dozasi"
+   ],
+   "x": "«Cheklovi: oldindan vektorga qarshi immunitet samarani pasaytirishi mumkin.»"
+  },
+  {
+   "q": "mRNK vaksinalari qanday zarrachalarda beriladi?",
+   "c": "lipid nanozarrachalarda",
+   "w": [
+    "alyuminiy tuzlarida",
+    "kapsid oqsilida",
+    "polisaxarid tashuvchida"
+   ],
+   "x": "«mRNK vaksinalari lipid nanozarrachalarda beriladi va COVID-19 pandemiyasida keng ishlatilgan.»"
+  },
+  {
+   "q": "Adyuvantlar qanday vazifani bajaradi?",
+   "c": "immun javobni kuchaytiradi",
+   "w": [
+    "toksinni zararsizlantiradi",
+    "virusni inaktivatsiya qiladi",
+    "antigen genini yetkazadi"
+   ],
+   "x": "«Adyuvantlar immun javobni kuchaytiradi: alyuminiy tuzlari, emulsiyalar»"
+  },
+  {
+   "q": "Polivalent vaksinalar nimani qoplaydi?",
+   "c": "bir kasallikning bir necha turini",
+   "w": [
+    "bir necha infeksiyaga qarshi antigenni",
+    "faqat bitta shtammni",
+    "toksin antigenini"
+   ],
+   "x": "«Polivalent vaksinalar bir kasallikning bir necha turini qoplaydi»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Gemadsorbsiya reaksiyasi nimaga asoslangan?",
+   "c": "zararlangan hujayralar yuzasiga eritrotsitlarning yopishishiga",
+   "w": [
+    "suyuq muhitda eritrotsitlar qatlam hosil qilishiga",
+    "immun zardob bilan antitelo bog'lanishiga",
+    "virus nuklein kislotasini aniqlashga"
+   ],
+   "x": "«Gemadsorbsiya reaksiyasi virus bilan zararlangan hujayralar yuzasiga eritrotsitlarning yopishishiga asoslangan virusologik usul.»"
+  },
+  {
+   "q": "Eritrotsitlar zararlangan hujayra yuzasiga qaysi retseptorlar tufayli yopishadi?",
+   "c": "gemagglyutininga komplementar retseptorlar",
+   "w": [
+    "sialik kislotaga komplementar antitelolar",
+    "eritrotsitga komplementar oqsillar",
+    "sitopatik ta'sirga komplementar oqsillar"
+   ],
+   "x": "«Eritrotsitlarda gemagglyutininga komplementar retseptorlar bor»"
+  },
+  {
+   "q": "Gripp viruslarida gemagglyutinin qaysi molekulaga bog'lanadi?",
+   "c": "sialik kislotaga",
+   "w": [
+    "nazorat kulturasiga",
+    "gemagglyutinin-neyraminidazaga",
+    "virus suspenziyasiga"
+   ],
+   "x": "«Gripp viruslarida u sialik kislota bilan bog'lanadi, paramiksoviruslarda gemagglyutinin-neyraminidaza.»"
+  },
+  {
+   "q": "Gripp viruslarida musbat natijada eritrotsitlar qanday shaklda joylashadi?",
+   "c": "rozetka shaklida",
+   "w": [
+    "marjon shodasi shaklida",
+    "tarqoq shaklda",
+    "qatlam shaklida"
+   ],
+   "x": "«Gripp viruslarida ular rozetka shaklida, paragripp viruslarida tarqoq, poksviruslarda esa hujayra atrofida marjon shodasi shaklida.»"
+  },
+  {
+   "q": "Reaksiya virusni nima uchun erta aniqlashga imkon beradi?",
+   "c": "sitopatik ta'sirdan oldin mumkin",
+   "w": [
+    "virus miqdorini suyuq muhitda ko'rsatadi",
+    "hujayra kulturasi talab qilinmaydi",
+    "zararlanmagan nazorat bilan solishtiriladi"
+   ],
+   "x": "«Reaksiya sitopatik ta'sir paydo bo'lishidan oldin mumkin»"
+  },
+  {
+   "q": "Reaksiya uchun eritrotsit qanday bo'lishi kerak?",
+   "c": "yangi olingan, yuvilgan",
+   "w": [
+    "gemolizlangan, eskirgan",
+    "zararlangan, gemolizlangan",
+    "zararlangan, eskirgan"
+   ],
+   "x": "«Eritrotsit yangi olingan, yuvilgan va fiziologik eritmada tayyorlangan bo'lishi kerak.»"
+  },
+  {
+   "q": "Zararlangan kulturaga nima qo'shilsa, gemadsorbsiya to'xtaydi?",
+   "c": "maxsus immun zardob",
+   "w": [
+    "yangi eritrotsit suspenziyasi",
+    "zararlanmagan nazorat kulturasi",
+    "virus suspenziyasi"
+   ],
+   "x": "«Zararlangan kulturaga maxsus immun zardob qo'shilsa, hujayralar eritrotsitlarni adsorbsiyalash qobiliyatini yo'qotadi.»"
+  },
+  {
+   "q": "Gemagglyutinatsiyadan farqli ravishda gemadsorbsiya qayerda bo'ladi?",
+   "c": "hujayra yuzasida",
+   "w": [
+    "suyuq muhitda",
+    "allantois suyuqligida",
+    "virus suspenziyasida"
+   ],
+   "x": "«Gemagglyutinatsiya reaksiyasida virus eritrotsitlarni suyuq muhitda yopishtiradi va qatlam yoki cho'kma hosil qiladi, gemadsorbsiya esa hujayra yuzasida bo'ladi.»"
+  },
+  {
+   "q": "Gemadsorbsiya qaysi viruslarni aniqlashda ishlaydi?",
+   "c": "gemagglyutinini bor viruslarni",
+   "w": [
+    "enteroviruslarning ko'pini",
+    "gerpes va enteroviruslarni",
+    "Qrim-Kongo isitmasi viruslarini"
+   ],
+   "x": "«Biroq u faqat gemagglyutinini bor viruslarda ishlaydi, sezgirligi molekulyar usullardan past»"
+  },
+  {
+   "q": "Qaysi virus eritrotsitni yopishtirmaydi?",
+   "c": "gerpes virusi",
+   "w": [
+    "gripp virusi",
+    "paragripp virusi",
+    "qizamiq virusi"
+   ],
+   "x": "«Qrim-Kongo isitmasi, gerpes va enteroviruslarning ko'pi eritrotsitni yopishtirmaydi.»"
+  },
+  {
+   "q": "Gemadsorbsiya titrlashda virus titri qanday birliklarda ifodalanadi?",
+   "c": "adsorbsiyalovchi birliklarda",
+   "w": [
+    "zararlangan hujayra birliklarida",
+    "virus zarrachalari birliklarida",
+    "antitelo titri birliklarida"
+   ],
+   "x": "«Natijada eritrotsitlarni adsorbsiyalovchi birliklar bo'yicha virus titri ifodalanadi.»"
+  }
+ ],
+ "049": [
+  {
+   "q": "Qaysi viruslar efirga chidamli bo'ladi?",
+   "c": "qobiqsiz viruslar",
+   "w": [
+    "qobiqli viruslar",
+    "lipid qobig'i bor viruslar",
+    "glikoproteinli viruslar"
+   ],
+   "x": "«Lipid qobig'i bor viruslar efirga sezgir, qobiqsiz viruslar esa efirga chidamli.»"
+  },
+  {
+   "q": "Efir sinovida qobiqli viruslarda nima yuz beradi?",
+   "c": "yuqumlilik yo'qoladi",
+   "w": [
+    "lipid qobig'i saqlanadi",
+    "faollik saqlanadi",
+    "kapsid oqsili saqlanadi"
+   ],
+   "x": "«Qobiqli viruslarda lipid qobig'i erib, yuqumlilik yo'qoladi.»"
+  },
+  {
+   "q": "Lipid qobig'i qaysi oqsillar bilan bog'liq?",
+   "c": "virus glikoproteinlari",
+   "w": [
+    "kapsid oqsillari",
+    "poliovirus oqsillari",
+    "adenovirus oqsillari"
+   ],
+   "x": "«Lipid qobig'i hujayra membranasidan olinadi va virus glikoproteinlari bilan bog'liq.»"
+  },
+  {
+   "q": "Qaysi virus efirga sezgir?",
+   "c": "koronaviruslar",
+   "w": [
+    "pikornaviruslar",
+    "adenoviruslar",
+    "reoviruslar"
+   ],
+   "x": "«Efirga sezgir viruslar gripp, qizamiq, parotit, gerpesviruslar, koronaviruslar, retroviruslar, rabdoviruslar, filoviruslar va flaviviruslarni o'z ichiga oladi.»"
+  },
+  {
+   "q": "Efirga chidamli viruslarning aksariyatida nima bor?",
+   "c": "ikosaedral kapsid",
+   "w": [
+    "lipid qobig'i",
+    "hujayra membranasi",
+    "virus glikoproteinlari"
+   ],
+   "x": "«Ularning aksariyatida ikosaedral kapsid bor.»"
+  },
+  {
+   "q": "Efirga chidamli viruslarning ko'pchiligi qaysi yo'l orqali yuqadi?",
+   "c": "ichak orqali",
+   "w": [
+    "orqa miya suyuqligi orqali",
+    "qon orqali",
+    "emlash orqali"
+   ],
+   "x": "«Bu guruhning ko'pchiligi ichak orqali yuqadi va oziq-ovqat, suv, qo'l orqali tarqaladi.»"
+  },
+  {
+   "q": "Chidamli viruslar qaysi kasallikni chaqiradi?",
+   "c": "norovirus gastroenteritlari",
+   "w": [
+    "qizamiq infeksiyalari",
+    "parotit infeksiyalari",
+    "gerpes infeksiyalari"
+   ],
+   "x": "«Chidamli viruslar ichak infeksiyalari, gepatit A, poliomielit, rotavirus va norovirus gastroenteritlari, adenovirus infeksiyalari va ko'pchilik respirator infeksiyalarni chaqiradi.»"
+  },
+  {
+   "q": "Qobiqsiz viruslarga qarshi qo'l gigiyenasida nima afzal bo'lishi mumkin?",
+   "c": "sovun bilan yuvish",
+   "w": [
+    "spirt va efir",
+    "kuchsiz dezinfektant",
+    "efir suspenziyasi"
+   ],
+   "x": "«Qo'l gigiyenasida sovun bilan yuvish mexanik tozalashga asoslanadi va qobiqsiz viruslarga qarshi spirtdan afzal bo'lishi mumkin.»"
+  },
+  {
+   "q": "Efirga chidamli viruslarga qarshi qaysi vosita samarali?",
+   "c": "xlor birikmalari",
+   "w": [
+    "spirtli qo'l antiseptiklari",
+    "kuchsiz dezinfektantlar",
+    "efir bilan ishlov"
+   ],
+   "x": "«Samarali vositalar: yuqori konsentratsiyali xlor birikmalari, peroksidlar, formaldegid, glutar aldegid, fenol hosilalari va yuqori harorat.»"
+  },
+  {
+   "q": "Qaysi qobiqli virus tashqi muhitda ancha barqaror?",
+   "c": "poksviruslar",
+   "w": [
+    "gripp viruslari",
+    "qizamiq viruslari",
+    "rabdoviruslar"
+   ],
+   "x": "«ayrim qobiqli viruslar, masalan poksviruslar va gepatit B virusi, tashqi muhitda ancha barqaror.»"
+  },
+  {
+   "q": "Axlat namunalari enterik viruslar tashxisini nima uchun qulay qiladi?",
+   "c": "ko'p miqdorda virus saqlaydi",
+   "w": [
+    "virusni faolsizlantiradi",
+    "efir bilan ishlanadi",
+    "ko'p miqdorda efir saqlaydi"
+   ],
+   "x": "«Axlat namunalari ko'p miqdorda virus saqlaydi»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Hozirda viruslar tasnifini qaysi tashkilot ishlab chiqadi?",
+   "c": "Viruslar taksonomiyasi xalqaro qo'mitasi",
+   "w": [
+    "Baltimor tasnifi qo'mitasi",
+    "Xalqaro filogenetika qo'mitasi",
+    "Xalqaro epidemiologik nazorat qo'mitasi"
+   ],
+   "x": "«Hozirda tasnifni Viruslar taksonomiyasi xalqaro qo'mitasi, ICTV, ishlab chiqadi.»"
+  },
+  {
+   "q": "Hozirgi tasnifda qaysi belgilar birlamchi hisoblanadi?",
+   "c": "genom ketma-ketligi va molekulyar belgilar",
+   "w": [
+    "kasallik va to'qima tropizmi",
+    "virion shakli va kapsid simmetriyasi",
+    "yuqish yo'li va xo'jayin doirasi"
+   ],
+   "x": "«Hozir genom ketma-ketligi va molekulyar belgilar birlamchi hisoblanadi.»"
+  },
+  {
+   "q": "Baltimor tasnifi viruslarni nechta sinfga ajratadi?",
+   "c": "yetti sinfga",
+   "w": [
+    "ikki sinfga",
+    "bir sinfga",
+    "ikki katta guruhga"
+   ],
+   "x": "«Baltimor tasnifi viruslarni genom turi va mRNK sintezi usuliga qarab yetti sinfga ajratadi»"
+  },
+  {
+   "q": "Baltimor tasnifi qanday tasnif hisoblanadi?",
+   "c": "funktsional tasnif",
+   "w": [
+    "taksonomik tasnif",
+    "filogenetik tasnif",
+    "serologik tasnif"
+   ],
+   "x": "«U taksonomik emas, balki funktsional tasnif bo'lib, ICTV tasnifini to'ldiradi»"
+  },
+  {
+   "q": "ICTV tasnifida oila nomi qaysi qo'shimchaga ega?",
+   "c": "-viridae qo'shimchasi",
+   "w": [
+    "-virales qo'shimchasi",
+    "-virinae qo'shimchasi",
+    "-virus qo'shimchasi"
+   ],
+   "x": "«Tartib nomi -virales, oila nomi -viridae, kenja oila -virinae, avlod -virus qo'shimchasi bilan tugaydi.»"
+  },
+  {
+   "q": "Virus ICTV tomonidan nomlansa, kasallik kim tomonidan nomlanadi?",
+   "c": "Jahon sog'liqni saqlash tashkiloti",
+   "w": [
+    "Baltimor tasnifi tashkiloti",
+    "Xalqaro sog'liqni saqlash qo'mitasi",
+    "Jahon taksonomiya tashkiloti"
+   ],
+   "x": "«virus ICTV tomonidan, kasallik esa Jahon sog'liqni saqlash tashkiloti tomonidan nomlanadi.»"
+  },
+  {
+   "q": "Viroidlar qanday tuzilishga ega?",
+   "c": "kichik halqasimon RNKdan iborat",
+   "w": [
+    "qobiqli ikki zanjirli DNKdan iborat",
+    "kapsidli bir zanjirli DNKdan iborat",
+    "yordamchi virus qobig'idan iborat"
+   ],
+   "x": "«Viroidlar o'simlik patogenlari bo'lib, kichik halqasimon RNKdan iborat, kapsidsiz.»"
+  },
+  {
+   "q": "Prionlar nimadan iborat?",
+   "c": "nuklein kislotasiz oqsillardan",
+   "w": [
+    "kichik halqasimon RNKdan",
+    "qobiqli bir zanjirli DNKdan",
+    "kapsidsiz virusoiddan"
+   ],
+   "x": "«Prionlar nuklein kislotasiz oqsillardir.»"
+  },
+  {
+   "q": "Gepatit D virusi ko'payishi uchun nimaga muhtoj?",
+   "c": "gepatit B virusi qobig'iga",
+   "w": [
+    "gepatit A virusi kapsidiga",
+    "gepatit B virusi polimerazasiga",
+    "retrovirus polimerazasiga"
+   ],
+   "x": "«Gepatit D virusi virusoidga o'xshaydi: gepatit B virusi qobig'iga muhtoj.»"
+  },
+  {
+   "q": "Rotaviruslar qaysi oqsillar bo'yicha tasnif qilinadi?",
+   "c": "VP7 va VP4",
+   "w": [
+    "gemagglyutinin va neyraminidaza",
+    "kapsid va qobiq",
+    "nukleoprotein va polimeraza"
+   ],
+   "x": "«Gripp viruslari gemagglyutinin va neyraminidaza bo'yicha, rotaviruslar VP7 va VP4 bo'yicha tasnif qilinadi.»"
+  },
+  {
+   "q": "Poksviruslar va bakteriofaglarda qanday tuzilmalar bor?",
+   "c": "murakkab tuzilmalar",
+   "w": [
+    "ikosaedral tuzilmalar",
+    "spiral tuzilmalar",
+    "tayoqchasimon tuzilmalar"
+   ],
+   "x": "«murakkab tuzilmalar esa poksviruslar va bakteriofaglarda.»"
+  }
+ ]
+}

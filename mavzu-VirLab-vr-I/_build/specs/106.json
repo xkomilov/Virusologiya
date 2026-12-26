@@ -1,0 +1,128 @@
+{
+ "number": 106,
+ "title": "106. Transkripsiya nima?.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Transkripsiya DNK dagi genetik ma'lumotning RNK molekulasiga ko'chirilishi jarayoni. Bu genetik axborot oqimining birinchi bosqichi bo'lib, gen ifodasini boshqaradi. Transkripsiya natijasida mRNK, tRNK, rRNK va boshqa RNK lar hosil bo'ladi. Viruslarda bu jarayon virus genomini ifodalash uchun asosiy. [1, 2]",
+    "Ushbu mavzuda transkripsiya tushunchasi, RNK polimeraza, bosqichlar (boshlanish, cho'zilish, tugash), prokariot va eukariotlardagi farq, promotor va transkripsiya omillari, RNK protsessingi, viruslarda transkripsiya, teskari transkripsiya, boshqarish, dori nishonlari va amaliy qo'llanilishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tushuncha va ahamiyati",
+   "content": [
+    "Transkripsiya DNK ning bir zanjiri (matritsa) asosida komplementar RNK sintezlanishi. Hosil bo'lgan RNK matritsa bilan komplementar, uratsil timin o'rnida. Gen ifodasi: DNK dan RNK ga (transkripsiya), RNK dan oqsilga (translyatsiya). Bu molekulyar biologiyaning markaziy dogmasi. [1, 3]",
+    "Transkripsiya hujayra qaysi genlarini ishlatishini belgilaydi, shu sababli rivojlanish, differensiatsiya va tashqi signallarga javobni boshqaradi. Uni buzilishi kasalliklarga olib keladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "RNK polimeraza",
+   "content": [
+    "Transkripsiya RNK polimeraza fermenti bilan amalga oshadi. Prokariotlarda bitta RNK polimeraza (sigma omili bilan), eukariotlarda uch turi: RNK polimeraza I (rRNK), II (mRNK va ko'p kichik RNK) va III (tRNK, 5S rRNK). Ferment matritsa DNK ni o'qib, nukleotidlarni 5' dan 3' ga qo'shadi. [1, 2]",
+    "RNK polimeraza DNK polimerazadan farqli, praymerga muhtoj emas va tuzatish funksiyasi kuchsiz (xatolar chastotasi yuqoriroq). Ferment oldin DNK ni ochadi, transkripsiya pufagini hosil qiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Promotor va boshlanish",
+   "content": [
+    "Promotor RNK polimeraza bog'lanadigan DNK ketma-ketligi bo'lib, transkripsiya boshlanadigan joyni belgilaydi. Prokariotlarda -10 (Pribnov) va -35 bloklar, eukariotlarda TATA qutisi va boshqa elementlar. Ferment promotorga bog'lanib, DNK ni ochadi va birinchi nukleotidlarni birlashtiradi. [1, 2]",
+    "Eukariotlarda umumiy transkripsiya omillari (TFIID, TFIIB va boshqalar) polimerazani promotorga yig'adi. Kuchaytiruvchilar (enhancer) va bostiruvchilar (silencer) uzoq masofadan ta'sir qiladi, transkripsiya omillari ularga bog'lanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Cho'zilish va tugash",
+   "content": [
+    "Cho'zilish bosqichida polimeraza DNK bo'ylab harakatlanib, RNK zanjirini uzaytiradi (har soniyada 20–80 nukleotid). DNK-RNK gibrid qisqa bo'lib, hosil bo'lgan RNK ajralib chiqadi. DNK ortida qayta yopiladi. [1, 2]",
+    "Tugash bosqichida polimeraza signal (prokariotlarda rho-bog'liq yoki rho-mustaqil shpilka, eukariotlarda poliadenillanish signali) bilan to'xtaydi va RNK ajraladi. Polimeraza qayta ishlatiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Prokariot va eukariotlardagi farqi",
+   "content": [
+    "Prokariotlarda transkripsiya va translyatsiya bir vaqtda sitoplazmada, mRNK ko'pincha polisistronli (bir necha gen). Eukariotlarda transkripsiya yadroda, RNK protsessingdan o'tadi va sitoplazmaga chiqadi, mRNK monosistronli. Eukariotlarda xromatin tuzilishi ham ta'sir qiladi. [1, 3]",
+    "Bu farqlar antibiotiklar nishoni (rifampitsin bakterial RNK polimerazani ingibitorlaydi) va viruslar uchun ahamiyatli. Viruslar o'z xo'jayinining mexanizmlaridan foydalanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "RNK protsessing",
+   "content": [
+    "Eukariotlarda birlamchi transkript (pre-mRNK) 5' uchida kep (7-metilguanozin) oladi, 3' uchida poli(A) dumi qo'shiladi va intronlar splaysing bilan olib tashlanadi (ekzonlar birlashadi). Alternativ splaysing bitta genda ko'p oqsil olishga imkon beradi. [1, 2]",
+    "Protsessing yadroda amalga oshadi, so'ng yetuk mRNK sitoplazmaga chiqadi. Ko'p DNK viruslari xo'jayin protsessing mexanizmidan foydalanadi, ba'zilari (poksviruslar) o'z kep va poli(A) fermentlariga ega. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Boshqarish",
+   "content": [
+    "Transkripsiya darajasida boshqariladi: transkripsiya omillari, yog'ona omillar, xromatin o'zgarishlari (metillanish, atsetillanish), signal yo'llari. Prokariotlarda operon modeli (lak operon) induksiya va repressiyani ko'rsatadi. Boshqarish gen ifodasini muhitga moslaydi. [1, 3]",
+    "Boshqaruv buzilishi o'smalarga, genetik kasalliklarga olib keladi. Viruslar hujayra transkripsiya omillarini o'zgartiradi (onkoviruslar, OIV Tat). [6, 7]"
+   ]
+  },
+  {
+   "heading": "Viruslarda transkripsiya",
+   "content": [
+    "DNK viruslarining ko'pchiligi xo'jayin RNK polimerazasi II dan foydalanadi (adeno, polioma, papilloma, gerpes), poksviruslar o'z RNK polimerazasini olib keladi. Transkripsiya vaqt bo'yicha boshqariladi: erta, oraliq va kech genlar. [1, 2]",
+    "RNK viruslarida mRNK sintezi virus RNK-bog'liq RNK polimerazasi bilan (manfiy qutbli viruslar, reoviruslar virion ichida polimerazani olib keladi), musbat qutbli viruslar genomi bevosita mRNK. Gripp virusi xo'jayin mRNK kepini «o'g'irlaydi». [2, 8]"
+   ]
+  },
+  {
+   "heading": "Teskari transkripsiya",
+   "content": [
+    "Retroviruslar (OIV, HTLV) va gepatit B virusi RNK dan DNK sintezlaydi (teskari transkripsiya) teskari transkriptaza fermenti yordamida. OIV da virus RNK si ikki zanjirli DNK ga aylanadi va hujayra genomiga qo'shiladi (provirus). Fermentda xatolar ko'p, shu sababli mutatsiya tezligi yuqori. [7, 9]",
+    "Teskari transkriptaza antiviral dorilar (zidovudin, tenofovir, lamivudin) nishoni. Laboratoriyada u RT-PZR uchun RNK ni cDNK ga aylantirish uchun ishlatiladi. [5, 10]"
+   ]
+  },
+  {
+   "heading": "Transkripsiya va PZR",
+   "content": [
+    "RT-PZR da RNK avval teskari transkriptaza bilan cDNK ga aylantiriladi, so'ng PZR bilan kuchaytiriladi. Bu RNK viruslari (gripp, SARS-CoV-2, OIV) ni aniqlash uchun asosiy. Transkripsiya ifodasini miqdoriy o'lchash (qRT-PZR) gen faolligini ko'rsatadi. [10, 11]",
+    "Transkriptomika (RNK-seq) butun hujayra transkriptini o'rganadi, infeksiyada ifodalanadigan viruslar va hujayra genlarini aniqlaydi. Bu virusning hujayra bilan o'zaro ta'sirini ochadi. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Dorilar va transkripsiya",
+   "content": [
+    "Transkripsiya mexanizmlari dori nishoni: rifampitsin (bakterial RNK polimeraza), remdesivir va favipiravir (virus RNK polimeraza), baloksavir (gripp polimeraza endonukleaza), integraza va teskari transkriptaza ingibitorlari (OIV). Ular virus polimerazalariga tanlab ta'sir qiladi. [5, 12]",
+    "Alfa-amanitin eukariot polimeraza II ni to'sadi (zahar). Dori chidamliligi polimeraza mutatsiyalari bilan paydo bo'ladi. Polimeraza yangi dorilar uchun istiqbolli nishon. [5, 7]"
+   ]
+  },
+  {
+   "heading": "Laborator ahamiyati",
+   "content": [
+    "Transkripsiya darajasini o'lchash: qRT-PZR, Nozern blotting, mikromassivlar, RNK-seq, in situ gibridizatsiya, reporter genlar. Natijalar virus infeksiyasida gen ifodasi o'zgarishini, antiviral javob va vaksina ta'sirini baholaydi. [4, 10]",
+    "mRNK vaksinalar hujayrada oqsilga translyatsiya qilinadigan sintetik mRNK dan foydalanadi, transkripsiya in vitro olinadi. Bu RNK sintezi va nazorati sifatini ahamiyatli qiladi. [12, 13]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "RNK bilan ishlashda RNKaza ifloslanishidan saqlanish zarur (qo'lqop, maxsus reagentlar). Virus transkripsiyasini o'rganishda yuqumli material xavf guruhiga mos xavfsizlik darajasida ishlanadi. Lizis bilan inaktivatsiya ishni xavfsizlashtiradi. [14, 15]",
+    "Ishlatilgan reagentlar (fenol, guanidin tiotsianat, etidiy bromid) zaharli, shu sababli tutatuvchi shkafda va himoya vositalarida ishlanadi. Chiqindi alohida yig'iladi. [14, 16]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Transkripsiya DNK matritsasi asosida RNK sintezlash jarayoni bo'lib, RNK polimeraza tomonidan promotordan boshlanadi, cho'ziladi va signal bilan tugaydi; eukariotlarda RNK protsessingdan o'tadi. Viruslar o'z yoki xo'jayin polimerazasidan, retroviruslar teskari transkriptazadan foydalanadi; bu mexanizmlar dori nishoni va RT-PZR tashxisi asosi. [1, 2, 5]"
+   ]
+  }
+ ],
+ "references": [
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

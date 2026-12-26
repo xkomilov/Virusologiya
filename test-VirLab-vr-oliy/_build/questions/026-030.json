@@ -1,0 +1,552 @@
+{
+ "026": [
+  {
+   "q": "Antiretrovirus profilaktika ekspozitsiyadan keyin eng kechi bilan qancha vaqt ichida boshlanadi?",
+   "c": "72 soatdan kechiktirmay",
+   "w": [
+    "24 soatdan kechiktirmay",
+    "28 soatdan kechiktirmay",
+    "28 soat ichida"
+   ],
+   "x": "«Antiretrovirus profilaktika ekspozitsiyadan keyin iloji boricha tezroq, ideal tarzda 24 soat ichida, lekin 72 soatdan kechiktirmay boshlanadi.»"
+  },
+  {
+   "q": "Profilaktik davolash necha kun davom etadi?",
+   "c": "28 kun",
+   "w": [
+    "72 kun",
+    "24 kun",
+    "14 kun"
+   ],
+   "x": "«Davolash 28 kun davom etadi. Uch preparatli sxema afzal, ikki preparatli sxema ham samarali bo'lishi mumkin.»"
+  },
+  {
+   "q": "Shilliq qavat va ko'z qanday eritma bilan chayiladi?",
+   "c": "Ko'p suv yoki fiziologik eritma",
+   "w": [
+    "Sovun va antiseptik eritma",
+    "Qon aralash suv va sovun",
+    "Antiseptik ishlov va kuydirish"
+   ],
+   "x": "«Shilliq qavat va ko'z ko'p suv yoki fiziologik eritma bilan chayiladi.»"
+  },
+  {
+   "q": "Qon aralashmagan bo'lsa, qaysi suyuqlikda OIV yuqish xavfi past hisoblanadi?",
+   "c": "So'lak",
+   "w": [
+    "Sperma",
+    "Qin ajralmasi",
+    "Orqa miya suyuqligi"
+   ],
+   "x": "«Siydik, axlat, so'lak, ter, ko'z yoshi va balg'am, agar qon aralashmagan bo'lsa, odatda yuqish xavfi past yoki yo'q deb baholanadi.»"
+  },
+  {
+   "q": "Past xavfli suyuqlikka qon aralashgan bo'lsa, xavf qanday baholanadi?",
+   "c": "Qon kabi baholanadi",
+   "w": [
+    "Past deb baholanadi",
+    "Yo'q deb baholanadi",
+    "Ahamiyatga ega emas"
+   ],
+   "x": "«Biroq bunday suyuqlikka qon aralashgan bo'lsa, xavf mos ravishda qon kabi baholanadi.»"
+  },
+  {
+   "q": "Qaysi ekspozitsiya turida yuqish xavfi nisbatan past?",
+   "c": "Shikastlangan teri bilan kontakt",
+   "w": [
+    "Igna bilan chuqur jarohat",
+    "Ichi bo'sh igna bilan jarohat",
+    "Bevosita tomirga tushishi"
+   ],
+   "x": "«Shilliq qavat va shikastlangan teri bilan kontakt xavfi nisbatan past.»"
+  },
+  {
+   "q": "Igna jarohatida gepatit B va C yuqish xavfi OIV ga nisbatan qanday?",
+   "c": "OIV dan yuqoriroq",
+   "w": [
+    "OIV dan past",
+    "OIV dan ancha past",
+    "OIV dan xavfi past"
+   ],
+   "x": "«Igna jarohati OIV dan tashqari gepatit B va C viruslarini ham yuqtirishi mumkin, ularning yuqish xavfi OIV dan yuqoriroq.»"
+  },
+  {
+   "q": "Gepatit C ekspozitsiyasida asosiy chora nima?",
+   "c": "Kuzatuv va erta davolash",
+   "w": [
+    "Profilaktik emlash",
+    "Gepatit B vaksinasi",
+    "Immunoglobulin yuborish"
+   ],
+   "x": "«Gepatit C uchun profilaktik emlash yo'q, shuning uchun kuzatuv va erta davolash asosiy chora.»"
+  },
+  {
+   "q": "Xodimda gripp o'xshash kasallik paydo bo'lsa, qonda nima tekshiriladi?",
+   "c": "Virus RNKsi",
+   "w": [
+    "OIV antitelolari",
+    "Gepatit antitelolari",
+    "Virus yuklamasi"
+   ],
+   "x": "«Xodimda bir necha haftada gripp o'xshash kasallik paydo bo'lsa, qonda virus RNKsi tekshiriladi.»"
+  },
+  {
+   "q": "Ekspozitsiyadan eng samarali himoya qaysi?",
+   "c": "Umumiy ehtiyot choralariga rioya qilish",
+   "w": [
+    "Birinchi yordam tezligi",
+    "Profilaktik davolashni boshlash",
+    "Xodimlarni gepatitga emlash"
+   ],
+   "x": "«Eng samarali himoya umumiy ehtiyot choralariga rioya qilish: o'tkir buyumlarni xavfsiz yig'ish, igna qopqog'ini qayta kiydirmaslik, qo'lqop va himoya ko'zoynagi ishlatish, xavfsiz konteynerlar.»"
+  },
+  {
+   "q": "Ixtiyoriy tekshiruv va davolash uchun nima olinadi?",
+   "c": "Yozma rozilik",
+   "w": [
+    "Yozma maslahat",
+    "Rahbarning roziligi",
+    "Manba shaxs roziligi"
+   ],
+   "x": "«Ixtiyoriy tekshiruv va davolash uchun yozma rozilik olinadi.»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Viruslar qayerda ko'payadi?",
+   "c": "Faqat tirik hujayrada",
+   "w": [
+    "Oziq agarida",
+    "Sun'iy oziq muhitida",
+    "Hujayra devorida"
+   ],
+   "x": "«Bakteriyalar mustaqil yashovchi hujayra tuzilmali prokariotlar, viruslar esa hujayrasiz, faqat tirik hujayrada ko'payadigan zarrachalardir.»"
+  },
+  {
+   "q": "Bakteriyada qaysi nuklein kislotalar mavjud?",
+   "c": "Ham DNK, ham RNK",
+   "w": [
+    "Bitta turdagi nuklein kislota",
+    "Faqat DNK",
+    "RNK va kapsid"
+   ],
+   "x": "«Bakteriyada ham DNK, ham RNK mavjud: DNK genetik axborotni saqlaydi, RNK uni oqsil sintezida amalga oshiradi.»"
+  },
+  {
+   "q": "Viruslarni qaysi mikroskopda ko'rish mumkin?",
+   "c": "Elektron mikroskopda",
+   "w": [
+    "Yorug'lik mikroskopida",
+    "Bakteriya filtrida",
+    "Biokimyoviy sinovda"
+   ],
+   "x": "«Viruslar nanometr o'lchamida, yorug'lik mikroskopida ko'rinmaydi, ularni elektron mikroskopda ko'rish mumkin.»"
+  },
+  {
+   "q": "Bakteriyalar qanday ko'payadi?",
+   "c": "Ikkiga bo'linish orqali",
+   "w": [
+    "Genomini ko'paytirish orqali",
+    "Hujayraga kirish orqali",
+    "Kapsid oqsillarini sintezlash orqali"
+   ],
+   "x": "«Bakteriyalar ikkiga bo'linish orqali ko'payadi va vegetativ hujayra o'z-o'zidan yangi hujayra hosil qiladi.»"
+  },
+  {
+   "q": "Virus ko'payishining birinchi bosqichi qaysi?",
+   "c": "Adsorbsiya",
+   "w": [
+    "Biosintez",
+    "Yig'ilish",
+    "Genomning ajralishi"
+   ],
+   "x": "«Virus ko'payishi bosqichlari: adsorbsiya, kirish, genomning ajralishi, biosintez, yig'ilish va chiqish.»"
+  },
+  {
+   "q": "Antibiotiklar virusli infeksiyalarda nima uchun samarasiz?",
+   "c": "Viruslarda bunday nishonlar yo'q",
+   "w": [
+    "Bakteriya chidamliligi oshiradi",
+    "Hujayra devori mavjud",
+    "Virus oziq agarida o'smaydi"
+   ],
+   "x": "«Viruslarda bunday nishonlar yo'q, shuning uchun antibiotiklar virusli infeksiyalarda samarasiz.»"
+  },
+  {
+   "q": "Viruslarni o'stirish uchun nima ishlatiladi?",
+   "c": "Hujayra kulturasi",
+   "w": [
+    "Oziq agari, bo'yash usullari",
+    "Sun'iy oziq muhitida o'stirish",
+    "Biokimyoviy sinovlar va bo'yash"
+   ],
+   "x": "«Viruslarni o'stirish uchun hujayra kulturasi, tovuq embrioni yoki laboratoriya hayvoni ishlatiladi.»"
+  },
+  {
+   "q": "Viruslarga qarshi immunitetda qaysi omillar asosiy rol o'ynaydi?",
+   "c": "Interferon va tabiiy killerlar",
+   "w": [
+    "Antitelo va fagotsitoz",
+    "Toksoid va polisaxarid",
+    "Leykotsitoz va neytrofiliya"
+   ],
+   "x": "«Viruslarga qarshi immunitetda interferon, tabiiy killerlar va sitotoksik T-limfotsitlar asosiy rol o'ynaydi.»"
+  },
+  {
+   "q": "Virusli vaksinalarda qaysi preparatlar ko'proq ishlatiladi?",
+   "c": "Tirik attenuatsiyalangan",
+   "w": [
+    "Toksoid preparatlari",
+    "Polisaxarid vaksinalar",
+    "Konyugat vaksinalar"
+   ],
+   "x": "«Emlash ikkala holatda ham profilaktika vositasi, lekin virusli vaksinalarda tirik attenuatsiyalangan preparatlar ko'proq ishlatiladi.»"
+  },
+  {
+   "q": "Virusli infeksiyalarda qanday qon o'zgarishi kuzatiladi?",
+   "c": "Leykopeniya yoki limfotsitoz",
+   "w": [
+    "Leykotsitoz va neytrofiliya",
+    "Mahalliy yiringli o'choq",
+    "Faqat neytrofiliya"
+   ],
+   "x": "«Virusli infeksiyalarda odatda leykopeniya yoki limfotsitoz kuzatiladi, kasallik ko'pincha o'z-o'zidan tuzaladi.»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Gamma interferon qaysi hujayralar tomonidan hosil bo'ladi?",
+   "c": "T-limfotsit va tabiiy killerlar",
+   "w": [
+    "Deyarli barcha hujayralar",
+    "B-limfotsit va makrofaglar",
+    "Zararlangan jigar hujayralari"
+   ],
+   "x": "«ikkinchi tip, gamma, T-limfotsit va tabiiy killerlar tomonidan hosil bo'ladi.»"
+  },
+  {
+   "q": "Tabiiy killerlar zararlangan hujayrani nima bilan parchalaydi?",
+   "c": "Sitotoksik granulalar",
+   "w": [
+    "Neytrallovchi antitelolar",
+    "Komplement tizimi",
+    "Interferon genlari"
+   ],
+   "x": "«Tabiiy killerlar virusga zararlangan yoki gistomoslik molekulasini yo'qotgan hujayralarni taniydi va ularni sitotoksik granulalar bilan parchalaydi.»"
+  },
+  {
+   "q": "Antitelolar virusni qanday neytrallaydi?",
+   "c": "Retseptoriga birikishini to'sadi",
+   "w": [
+    "Virus RNKsini parchalaydi",
+    "Zararlangan hujayrani parchalaydi",
+    "Oqsil sintezini to'xtatadi"
+   ],
+   "x": "«Virusga qarshi antitelolar virus yuza oqsiliga bog'lanib, uning hujayra retseptoriga birikishini to'sadi, ya'ni neytrallaydi.»"
+  },
+  {
+   "q": "Qaysi antitelo shilliq qavatni himoya qiladi?",
+   "c": "Sekretor IgA",
+   "w": [
+    "IgM",
+    "Komplement",
+    "Interferon gamma"
+   ],
+   "x": "«Ular komplement va fagotsitoz yordamida virusni yo'q qiladi va qayta zararlanishning oldini oladi. Eng muhimi sekretor IgA shilliq qavatni himoya qiladi.»"
+  },
+  {
+   "q": "Sitotoksik T-limfotsitlar virus peptidini nima bilan taniydi?",
+   "c": "Bosh gistomoslik kompleksi",
+   "w": [
+    "Hujayra yuza retseptori",
+    "Virus yuza oqsili",
+    "Sitokin to'foni signali"
+   ],
+   "x": "«Sitotoksik T-limfotsitlar virus peptidini bosh gistomoslik kompleksi bilan taniydi va zararlangan hujayrani parchalaydi.»"
+  },
+  {
+   "q": "Qaysi infeksiyada immunitet umrbod saqlanadi?",
+   "c": "Qizamiq",
+   "w": [
+    "Gripp",
+    "Respirator sinsitial virus",
+    "Gepatit B"
+   ],
+   "x": "«Ba'zi infeksiyalarda, masalan qizamiq, suvchechak, immunitet umrbod saqlanadi.»"
+  },
+  {
+   "q": "Gepatit B da jigar hujayralari nima sabab shikastlanadi?",
+   "c": "T-hujayra javobi",
+   "w": [
+    "Virusning o'zi",
+    "Sitokin to'foni",
+    "Interferon ta'siri"
+   ],
+   "x": "«Gepatit B da jigar hujayralari virus tufayli emas, T-hujayra javobi sabab shikastlanadi.»"
+  },
+  {
+   "q": "Immun komplekslar qaysi kasalliklar rivojlanishida ahamiyatga ega?",
+   "c": "Glomerulonefrit va vaskulit",
+   "w": [
+    "Gepatit B va gripp",
+    "Gerpes va gripp",
+    "Qizamiq va suvchechak"
+   ],
+   "x": "«Antitelo bilan bog'liq kuchayish denge isitmasida, immun komplekslar esa glomerulonefrit va vaskulit rivojlanishida ahamiyatga ega.»"
+  },
+  {
+   "q": "Viruslarning immunitetdan qochish mexanizmlariga qaysi biri kiradi?",
+   "c": "Antigenini o'zgartirish",
+   "w": [
+    "Interferon ishlab chiqarish",
+    "Antitelo hosil qilish",
+    "Fagotsitoz qilish"
+   ],
+   "x": "«Viruslar interferon signalini to'sadi, antigenini o'zgartiradi, gistomoslik molekulalari ifodasini kamaytiradi va latent holatda yashirinadi.»"
+  },
+  {
+   "q": "Vaksina qanday immunitetni hosil qiladi?",
+   "c": "Faol immunitetni",
+   "w": [
+    "Passiv immunitetni",
+    "Tug'ma immunitetni",
+    "Qisqa muddatli immunitetni"
+   ],
+   "x": "«Vaksina faol immunitetni, ya'ni antitelo va xotira hujayralarini hosil qiladi.»"
+  },
+  {
+   "q": "Quturish va gepatit B ekspozitsiyasida immunoglobulin nima beradi?",
+   "c": "Darhol himoya",
+   "w": [
+    "Uzoq muddatli immunitet",
+    "Umrbod immun xotira",
+    "Faol immunitet"
+   ],
+   "x": "«Quturish va gepatit B ekspozitsiyasida faol va passiv immunizatsiya birga qo'llanadi: immunoglobulin darhol himoya beradi, vaksina esa uzoq muddatli immunitetni shakllantiradi.»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Poliovirus genomi qanday tuzilgan?",
+   "c": "Musbat bir zanjirli RNK",
+   "w": [
+    "Manfiy bir zanjirli RNK",
+    "Ikki zanjirli RNK",
+    "Musbat ikki zanjirli RNK"
+   ],
+   "x": "«Virion qobiqsiz, ikosaedral, diametri taxminan 27 nm, genomi bitta musbat bir zanjirli RNK.»"
+  },
+  {
+   "q": "Poliovirusning nechta serotipi mavjud?",
+   "c": "Uch serotip",
+   "w": [
+    "Ikki serotip",
+    "Besh serotip",
+    "Bitta serotip"
+   ],
+   "x": "«Uch serotipi mavjud: 1, 2 va 3. Birinchi serotip epidemiyalarda ko'p uchraydi.»"
+  },
+  {
+   "q": "Poliovirus asosan qaysi yo'l bilan yuqadi?",
+   "c": "Fekal-oral yo'l",
+   "w": [
+    "Havo-tomchi yo'li",
+    "Qon orqali",
+    "Tashqi muhit orqali"
+   ],
+   "x": "«Virus asosan fekal-oral yo'l bilan, kamroq havo-tomchi orqali yuqadi va ichakda ko'payib, axlat bilan ajraladi.»"
+  },
+  {
+   "q": "Kasallik asosan qaysi yoshdagi bolalarda uchraydi?",
+   "c": "Besh yoshgacha",
+   "w": [
+    "Ikki yoshgacha",
+    "Bir yoshgacha",
+    "Uch yoshgacha"
+   ],
+   "x": "«Kasallik yoz-kuz oylarida ko'p, asosan besh yoshgacha bolalarda uchraydi.»"
+  },
+  {
+   "q": "Poliovirus og'iz orqali kirgach, avval qayerda ko'payadi?",
+   "c": "Halqum va ichak limfa to'qimasida",
+   "w": [
+    "Orqa miya old shoxida",
+    "Uzunchoq miya neyronlarida",
+    "Qonga o'tadi"
+   ],
+   "x": "«Virus og'iz orqali kirib, halqum va ichak limfa to'qimasida ko'payadi, so'ng qonga o'tadi.»"
+  },
+  {
+   "q": "Paralitik shakl qancha holatda rivojlanadi?",
+   "c": "Taxminan bir foiz",
+   "w": [
+    "Taxminan besh foiz",
+    "Taxminan uch foiz",
+    "Taxminan ikki foiz"
+   ],
+   "x": "«Paralitik shakl taxminan bir foiz holatda rivojlanadi, kasallikning uchinchi-beshinchi kunlarida falaj paydo bo'ladi.»"
+  },
+  {
+   "q": "Tashxis uchun nechta axlat namunasi olinadi?",
+   "c": "Ikki axlat namunasi",
+   "w": [
+    "Bitta axlat namunasi",
+    "Uch axlat namunasi",
+    "Besh axlat namunasi"
+   ],
+   "x": "«Tashxis uchun ikki axlat namunasi olinadi, ular o'tkir falaj boshlangandan keyin 14 kun ichida, bir-biridan kamida 24 soat farq bilan olinadi.»"
+  },
+  {
+   "q": "Poliomielitda eng sezgir va asosiy usul qaysi?",
+   "c": "Virusni ajratish",
+   "w": [
+    "Serologik tashxis",
+    "Rangli sinama",
+    "Differensial tashxis"
+   ],
+   "x": "«Virusni ajratish eng sezgir va asosiy usul bo'lib, maxsus polio laboratoriyalarida o'tkaziladi.»"
+  },
+  {
+   "q": "Ajratilgan virus serotipi qaysi reaksiya bilan aniqlanadi?",
+   "c": "Neytrallash reaksiyasi",
+   "w": [
+    "Polimeraza zanjir reaksiyasi",
+    "Sitopatik ta'sir",
+    "Teskari transkripsiya"
+   ],
+   "x": "«Ajratilgan virus neytrallash reaksiyasi bilan serotipi bo'yicha aniqlanadi.»"
+  },
+  {
+   "q": "Molekulyar usullar virusni qaysi jihatdan farqlashga imkon beradi?",
+   "c": "Yovvoyi va vaksina shtammlari",
+   "w": [
+    "Falaj og'irligi bo'yicha",
+    "Antitelo titri bo'yicha",
+    "Namuna olish muddati bo'yicha"
+   ],
+   "x": "«Molekulyar usullar, teskari transkripsiya polimeraza zanjir reaksiyasi va sekvenirlash, virusni yovvoyi, vaksina yoki vaksinadan kelib chiqqan shtammlar sifatida farqlashga imkon beradi.»"
+  },
+  {
+   "q": "Juft zardobda titr kamida necha marta oshishi yaqin infeksiyani ko'rsatadi?",
+   "c": "To'rt marta",
+   "w": [
+    "Ikki marta",
+    "Uch marta",
+    "Besh marta"
+   ],
+   "x": "«Titr kamida to'rt marta oshishi yaqin infeksiyani ko'rsatadi.»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Sitomegalovirus qaysi nomli inson gerpesvirusi hisoblanadi?",
+   "c": "Inson gerpesvirusi 5",
+   "w": [
+    "Inson gerpesvirusi 1",
+    "Inson gerpesvirusi 3",
+    "Inson gerpesvirusi 8"
+   ],
+   "x": "«Sitomegalovirus, ya'ni inson gerpesvirusi 5, gerpesviruslarning eng yiriklaridan biri.»"
+  },
+  {
+   "q": "Sitomegalovirus qanday genom saqlaydi?",
+   "c": "Chiziqli ikki zanjirli DNK",
+   "w": [
+    "Chiziqli bir zanjirli DNK",
+    "Bir zanjirli DNK",
+    "Qobiqli bir zanjirli DNK"
+   ],
+   "x": "«Qobiqli, ikosaedral kapsidli, chiziqli ikki zanjirli DNK saqlaydi.»"
+  },
+  {
+   "q": "Sitomegalovirus kulturasida qaysi hujayralar ishlatiladi?",
+   "c": "Odam fibroblastlari",
+   "w": [
+    "Odam monotsitlari",
+    "Buyrak va so'lak bezlari",
+    "Buyrak hujayralari"
+   ],
+   "x": "«Virus odam hujayralaridagina ko'payadi, shuning uchun kulturada odam fibroblastlari ishlatiladi.»"
+  },
+  {
+   "q": "Chaqaloqda tug'ma infeksiya qaysi materiallar bilan tasdiqlanadi?",
+   "c": "Siydik yoki so'lak",
+   "w": [
+    "Ko'krak suti yoki qon",
+    "Bronxoalveolyar yuvindi",
+    "Jinsiy suyuqliklar"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqda tug'ma infeksiya hayotning dastlabki uch haftasida siydik yoki so'lak bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Qon polimeraza zanjir reaksiyasi uchun qaysi material ishlatiladi?",
+   "c": "Plazma yoki to'liq qon",
+   "w": [
+    "Siydik cho'kmasi",
+    "So'lak surtmasi",
+    "Biopsiya materiali"
+   ],
+   "x": "«Qon polimeraza zanjir reaksiyasi uchun EDTA li probirkada olinadi va ajratilgan plazma yoki to'liq qon ishlatiladi.»"
+  },
+  {
+   "q": "Mikroskopiyada manfiy natija nimani anglatadi?",
+   "c": "Infeksiyani inkor qilmaydi",
+   "w": [
+    "Infeksiyani inkor qiladi",
+    "Infeksiya latent holatda",
+    "Soxta musbat natijadir"
+   ],
+   "x": "«Mikroskopiya sezgirligi past bo'lgani uchun manfiy natija infeksiyani inkor qilmaydi.»"
+  },
+  {
+   "q": "Virus kulturasi hozir qaysi maqsadda foydali?",
+   "c": "Chidamlilikni fenotipik o'rganish",
+   "w": [
+    "Virus yuklamasini beradi",
+    "Homiladorlikda serologiya",
+    "Tug'ma infeksiyani tasdiqlash"
+   ],
+   "x": "«U hanuzgacha davolashga chidamlilikni fenotipik o'rganish uchun foydali.»"
+  },
+  {
+   "q": "IgG antitelolari nimani ko'rsatadi?",
+   "c": "Oldingi zararlanishni",
+   "w": [
+    "Yaqinda zararlanishni",
+    "Qayta faollashgan infeksiyani",
+    "Tug'ma infeksiyani"
+   ],
+   "x": "«IgM antitelolarini aniqlash yaqinda yoki qayta faollashgan infeksiyani ko'rsatadi, IgG esa oldingi zararlanishni.»"
+  },
+  {
+   "q": "Sitomegalovirusda eng sezgir va asosiy usul qaysi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Mikroskopiya va biopsiya",
+    "Serologiya va ultratovush",
+    "Kultura va virusni ajratish"
+   ],
+   "x": "«Qonda, plazmada, siydikda yoki orqa miya suyuqligida virus DNKsini polimeraza zanjir reaksiyasi bilan aniqlash eng sezgir va asosiy usul.»"
+  },
+  {
+   "q": "Miqdoriy real vaqtli usul nimani beradi?",
+   "c": "Virus yuklamasini",
+   "w": [
+    "Sitopatik ta'sirni",
+    "Antitelo titrini",
+    "IgG avidligini"
+   ],
+   "x": "«Miqdoriy real vaqtli usul virus yuklamasini beradi va davolashni nazorat qilishda ishlatiladi.»"
+  },
+  {
+   "q": "Davolashga javob bo'lmasa, chidamlilikni aniqlash uchun nima o'tkaziladi?",
+   "c": "Sekvenirlash",
+   "w": [
+    "Serologik tekshiruv",
+    "Mikroskopiya",
+    "Shell-vial usuli"
+   ],
+   "x": "«Davolashga javob bo'lmasa, UL97 va UL54 genlaridagi mutatsiyalarni aniqlash uchun sekvenirlash o'tkaziladi.»"
+  }
+ ]
+}

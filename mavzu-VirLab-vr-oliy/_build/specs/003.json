@@ -1,0 +1,89 @@
+{
+ "number": 3,
+ "title": "3. Gen terapiya.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gen terapiya kasallikni davolash maqsadida bemor hujayralariga genetik material kiritish yoki mavjud genomni maqsadli o'zgartirishga asoslangan usuldir. U nasliy kasalliklar, o'sma kasalliklari va ayrim surunkali infeksiyalarda belgilarni emas, balki kasallikning molekulyar sababini bartaraf etishga qaratilgan. [1, 2]",
+    "Ushbu mavzuda gen terapiyaning turlari, genni yetkazish usullari, genomni tahrirlash texnologiyalari, amaliyotdagi yutuqlar, xavf-xatarlar va laboratoriya nazorati ko'rib chiqiladi. Virusologiya bu sohada asosiy o'rin tutadi, chunki eng samarali yetkazish vositalari o'zgartirilgan viruslardir. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Asosiy yo'nalishlar",
+   "content": [
+    "Gen terapiyada bir necha yondashuv farqlanadi. Yetishmayotgan yoki nuqsonli gen o'rniga faol nusxa kiritiladi, zararli gen ifodasi susaytiriladi yoki nuqsonli ketma-ketlik tuzatiladi. O'sma kasalliklarida immun hujayralarga yangi retseptor beruvchi genlar kiritish ham keng qo'llanadi. [1, 2]",
+    "Tibbiyotda faqat somatik hujayralar gen terapiyasi qo'llaniladi, ya'ni o'zgarish bemorning o'zida qoladi va avlodga o'tmaydi. Jinsiy hujayra va embrionlar genomini davolash maqsadida o'zgartirish xavfsizlik va axloqiy sabablarga ko'ra ko'pchilik mamlakatlarda taqiqlangan yoki qat'iy cheklangan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ex vivo va in vivo usullar",
+   "content": [
+    "Ex vivo usulida bemordan hujayralar olinadi, laboratoriyada ularga gen kiritiladi yoki genomi tahrirlanadi, so'ng tekshirilgan hujayralar bemorga qaytariladi. Gematopoetik ildiz hujayralar va T-limfotsitlar bunday ishlov uchun qulay. Bu yo'l kiritilgan o'zgarishni yuborishdan oldin nazorat qilish imkonini beradi. [1, 2]",
+    "In vivo usulida vektor to'g'ridan-to'g'ri organizmga yuboriladi: venaga, mushakka, ko'z to'r pardasi ostiga yoki markaziy asab tizimiga. Usul texnik jihatdan qisqaroq, biroq vektorning maqsadli to'qimaga yetishi va immun tizim tomonidan zararsizlantirilishi natijaga kuchli ta'sir ko'rsatadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virusli yetkazish tizimlari",
+   "content": [
+    "Adenoassotsiatsiyalangan virus vektorlari bo'linmayotgan hujayralarda uzoq ifoda bergani uchun in vivo davolashda yetakchi o'rin tutadi. Lentivirus vektorlari genni xromosomaga qo'shib, bo'linuvchi hujayralar avlodida saqlanishini ta'minlaydi. Adenovirus vektorlari yuqori, ammo vaqtinchalik ifoda talab qilinganda tanlanadi. [1, 3]",
+    "Vektor tanlashda genning hajmi, hujayra turi, zarur ifoda muddati va aholida mavjud antitelolar hisobga olinadi. Davolashdan oldin bemor zardobida vektor kapsidiga qarshi neytrallovchi antitelolar tekshirilishi mumkin, chunki yuqori titr genning hujayraga yetib borishiga to'sqinlik qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Virussiz usullar",
+   "content": [
+    "Genetik material lipid nanozarrachalar, plazmida DNKsi, elektroporatsiya va boshqa fizik yoki kimyoviy usullar yordamida ham kiritiladi. Bu vositalar virus oqsillariga bog'liq immun javobni kamaytiradi va ishlab chiqarishi nisbatan sodda. Ammo ularda to'qimaga tanlab yetkazish va uzoq ifoda muammosi saqlanadi. [2, 3]",
+    "Qisqa interferensiyalovchi RNK va antisens oligonukleotidlar genni o'zgartirmasdan, uning mahsuloti hosil bo'lishini susaytiradi yoki RNK splaysingini o'zgartiradi. Ularning ta'siri vaqtinchalik bo'lgani sababli takroriy yuborish kerak. Bu xususiyat zarur paytda davolashni to'xtatish imkonini ham beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genomni tahrirlash",
+   "content": [
+    "CRISPR-Cas9 tizimida yo'naltiruvchi RNK fermentni DNKning kerakli qismiga olib boradi va u yerda uzilish hosil qilinadi. Hujayra uzilishni tiklash jarayonida genni o'chiradi yoki berilgan qolip asosida tuzatadi. Asosli va praym tahrirlash usullari ikki zanjirni to'liq kesmasdan o'zgartirish imkonini beradi. [2, 3]",
+    "Tahrirlash aniqligi muhim xavfsizlik ko'rsatkichidir. Maqsaddan tashqari joylardagi o'zgarishlar, yirik deletsiyalar va xromosoma qayta tuzilishlari sekvenirlash yordamida qidiriladi. O'roqsimon hujayrali anemiya va beta-talassemiyada bemorning ildiz hujayralarini tahrirlashga asoslangan davolash klinik amaliyotga kirib keldi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Klinik yutuqlar",
+   "content": [
+    "Orqa miya mushak atrofiyasida, ayrim nasliy to'r parda distrofiyasida va gemofiliyada adenoassotsiatsiyalangan virus asosidagi preparatlar qo'llanilmoqda. Og'ir kombinatsiyalangan immun tanqisligining ayrim shakllarida gematopoetik ildiz hujayralarni genetik tuzatish immunitetni tiklashga erishdi. [1, 2]",
+    "Onkogematologiyada CAR-T terapiyasi muhim natija berdi. Bemorning T-limfotsitlariga lentivirus yoki retrovirus vektori bilan o'sma antigenini taniydigan ximer retseptor geni kiritiladi. Bunday hujayralar o'smani maqsadli yo'qotadi, lekin sitokinlar ajralishi sindromi va nevrologik toksiklik kuzatilishi mumkin. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xavf va asoratlar",
+   "content": [
+    "Asosiy xavflar vektorga immun javob, jigar toksikligi, integratsion mutagenez va genom tahrirlashdagi kutilmagan o'zgarishlardir. Davolash qimmatligi va uzoq muddatli samaradorlik haqidagi ma'lumot cheklanganligi ham jiddiy muammo hisoblanadi. Shu sababli har bir bemorda foyda va xavf alohida baholanadi. [1, 2]",
+    "Laboratoriya nazorati vektor genomining to'qimalarda taqsimlanishi, gen ifodasi, immun ko'rsatkichlar va integratsiya joylarini kuzatishni o'z ichiga oladi. Polimeraza zanjir reaksiyasi hamda sekvenirlash asosiy vosita hisoblanadi. Replikatsiyaga qodir virus paydo bo'lmaganini tekshirish ham nazoratning muhim qismidir. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Qisqacha rivojlanish tarixi",
+   "content": [
+    "Birinchi klinik sinovlar o'tgan asrning to'qsoninchi yillarida adenozin dezaminaza tanqisligi bo'lgan bolalarda o'tkazilgan. Keyingi yillarda og'ir immun reaksiya tufayli bemor o'limi va retrovirus vektoridan keyin leykoz rivojlanishi sohaga ishonchni pasaytirdi hamda xavfsizlik talablarini tubdan kuchaytirdi. [1, 2]",
+    "Vektorlarning takomillashtirilishi, immun javobni chuqur o'rganish va aniq tahrirlash vositalarining paydo bo'lishi yo'nalishni qayta jonlantirdi. Bugungi kunda bir qator gen preparatlari klinik qo'llanishga ruxsat olgan, ko'plab boshqalari esa klinik sinovlarning turli bosqichlarida o'rganilmoqda. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Bemorni tanlash va kuzatuv",
+   "content": [
+    "Davolashdan oldin kasallikning genetik sababi molekulyar tekshiruv bilan tasdiqlanadi. A'zolarning holati, ayniqsa jigar faoliyati, mavjud infeksiyalar va vektorga qarshi antitelolar baholanadi. Bemor va uning yaqinlariga kutiladigan foyda, noma'lum jihatlar va ehtimoliy asoratlar to'liq tushuntirilib, yozma rozilik olinadi. [1, 2]",
+    "Davolashdan keyin dastlabki haftalarda qon ko'rsatkichlari va jigar fermentlari tez-tez tekshiriladi, chunki immun reaksiya aynan shu davrda boshlanadi. Integratsiyalanuvchi vektor qo'llanganda uzoq muddatli kuzatuv yillar davomida olib boriladi. Kuzatuv natijalari keyingi bemorlar uchun xavfsizlikni oshirishga xizmat qiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gen terapiya kasallikning genetik asosiga ta'sir qiluvchi tez rivojlanayotgan yo'nalishdir. Uning muvaffaqiyati yetkazish tizimining tanlanishi, tahrirlash aniqligi va uzoq muddatli kuzatuvga bog'liq. Virus vektorlari haqidagi chuqur bilim virusologni bu jarayonlarda sifat va xavfsizlik nazoratining muhim ishtirokchisiga aylantiradi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Naldini L. Gene therapy returns to centre stage. Nature, 526(7573): 351-360. DOI: 10.1038/nature15818, 2015.",
+  "Dunbar C.E., High K.A., Joung J.K. et al. Gene therapy comes of age. Science, 359(6372). DOI: 10.1126/science.aan4672, 2018.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "U.S. Food and Drug Administration. FDA approves first gene therapies to treat patients with sickle cell disease. https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease, 2023.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017."
+ ]
+}

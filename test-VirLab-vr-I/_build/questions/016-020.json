@@ -1,0 +1,562 @@
+{
+ "016": [
+  {
+   "q": "RNKli viruslarning polimerazalari nima sababdan har replikatsiyada ko'p xato to'playdi?",
+   "c": "Xatoni tuzatish faolligiga ega emas",
+   "w": [
+    "Xatoni tuzatish faolligi juda kuchli",
+    "Hujayra nazorati mexanizmlariga ega",
+    "Genomi segmentlardan iborat"
+   ],
+   "x": "«RNKli viruslarning polimerazalari xatoni tuzatish faolligiga ega emas, shuning uchun har replikatsiyada xatolar ko'p.»"
+  },
+  {
+   "q": "Koronaviruslar RNKli bo'lsa ham xatoni qisman qaysi yo'l bilan tuzatadi?",
+   "c": "Ekzonukleaza orqali",
+   "w": [
+    "Reassortatsiya orqali",
+    "Komplementatsiya orqali",
+    "Rekombinatsiya orqali"
+   ],
+   "x": "«Koronaviruslar esa RNKli bo'lsa ham, ekzonukleaza orqali xatoni qisman tuzatadi.»"
+  },
+  {
+   "q": "RNKli virus populyatsiyasini tashkil etuvchi bir-biriga yaqin variantlar to'plami nima deb ataladi?",
+   "c": "Kvazitur",
+   "w": [
+    "Antigen dreyfi",
+    "Antigen shifti",
+    "Psevdotiplash"
+   ],
+   "x": "«Natijada RNKli virus populyatsiyasi bir xil emas, balki bir-biriga yaqin variantlar to'plamidan iborat bo'lib, kvazitur deb ataladi.»"
+  },
+  {
+   "q": "Antigen dreyfi nimadan iborat?",
+   "c": "Yuza oqsillaridagi nuqtali mutatsiyalarning to'planishi",
+   "w": [
+    "Turli ota-onadan segmentlar tushishi",
+    "Ikkita virus genomi qismlarining birlashishi",
+    "Qobiq oqsilini ataylab almashtirish"
+   ],
+   "x": "«Antigen dreyfi yuza oqsillaridagi nuqtali mutatsiyalarning asta-sekin to'planishidir.»"
+  },
+  {
+   "q": "A grippi virusida antigen shifti qachon yuzaga keladi?",
+   "c": "Segmentlar almashib, yangi gemagglyutinin paydo bo'lsa",
+   "w": [
+    "Nuqtali mutatsiyalar asta-sekin to'planib borsa",
+    "Polimeraza bir qolipdan boshqasiga sakrasa",
+    "Qobiq oqsili ataylab almashtirilgan bo'lsa"
+   ],
+   "x": "«A grippi virusida hayvon va odam shtammlari segmentlari almashib, mutlaqo yangi gemagglyutinin paydo bo'lsa, antigen shifti yuzaga keladi.»"
+  },
+  {
+   "q": "Gepatit D virusi qobig'ini qaysi virusning yuza antigenidan oladi?",
+   "c": "Gepatit B virusining yuza antigenidan",
+   "w": [
+    "Gripp virusining yuza antigenidan",
+    "Poliomielit virusining yuza antigenidan",
+    "Rotavirusning yuza antigenidan"
+   ],
+   "x": "«Gepatit D virusi qobig'ini gepatit B virusining yuza antigenidan oladi»"
+  },
+  {
+   "q": "Ko'p sonli zararlanishda shikastlangan genomlar qaysi yo'l bilan tiklanishi mumkin?",
+   "c": "Rekombinatsiya yoki komplementatsiya orqali",
+   "w": [
+    "Mutatsiya yoki reassortatsiya orqali",
+    "Antigen dreyfi yoki shifti orqali",
+    "Psevdotiplash yoki passaj orqali"
+   ],
+   "x": "«Ko'p sonli zararlanishda shikastlangan genomlar rekombinatsiya yoki komplementatsiya orqali tiklanishi mumkin, bu ko'p karrali reaktivatsiya deb ataladi.»"
+  },
+  {
+   "q": "Fenotipik aralashgan zarracha keyingi avlodda qanday oqsillarni hosil qiladi?",
+   "c": "O'z genomiga mos oqsillarni",
+   "w": [
+    "Boshqa virus kapsidi oqsillarini",
+    "Vaksina shtammi oqsillarini",
+    "Yangi gemagglyutinin oqsillarini"
+   ],
+   "x": "«Fenotipik aralashgan zarracha vaqtincha boshqa hujayra doirasiga ega bo'ladi, lekin keyingi avlodda o'z genomiga mos oqsillarni hosil qiladi.»"
+  },
+  {
+   "q": "Virus ko'p marta ketma-ket passaj qilinganda dastlabki xo'jayinga nisbatan nima o'zgarishi mumkin?",
+   "c": "Virulentligi kamayishi mumkin",
+   "w": [
+    "Virulentligi keskin ortadi",
+    "Genomi segmentlarga bo'linadi",
+    "Xo'jayin doirasi kengayadi"
+   ],
+   "x": "«Virus hujayra kulturasi yoki laboratoriya hayvonida ko'p marta ketma-ket passaj qilinganda yangi sharoitga moslashadi va dastlabki xo'jayinga nisbatan virulentligi kamayishi mumkin.»"
+  },
+  {
+   "q": "Teskari genetikada aniq o'zgarishlarni o'rganish uchun nima qilinadi?",
+   "c": "DNK nusxasida kerakli mutatsiya kiritiladi",
+   "w": [
+    "Genom segmentlari boshqa virusdan olinadi",
+    "Qobiq oqsili ataylab almashtiriladi",
+    "Virus ketma-ket passaj qilinadi"
+   ],
+   "x": "«Aniq o'zgarishlarni o'rganish uchun teskari genetika qo'llanadi: virus genomi DNK nusxasida kerakli mutatsiya kiritiladi va undan yuqumli virus tiklanadi.»"
+  },
+  {
+   "q": "Aksariyat mutatsiyalar virusga qanday ta'sir qiladi?",
+   "c": "Zararli yoki neytral",
+   "w": [
+    "Foydali yoki neytral",
+    "Moslashuv ustunligi beradi",
+    "Halokatli yoki foydali"
+   ],
+   "x": "«Aksariyat mutatsiyalar virusga zararli yoki neytral, faqat ayrimlari moslashuv ustunligi beradi.»"
+  }
+ ],
+ "017": [
+  {
+   "q": "Kana ensefaliti virusining genomi qanday tuzilgan?",
+   "c": "Bir zanjirli musbat RNK",
+   "w": [
+    "Bir zanjirli manfiy RNK",
+    "Ikki zanjirli RNK",
+    "Ikki zanjirli musbat RNK"
+   ],
+   "x": "«Virus Orthoflavivirus avlodiga kiradi, diametri taxminan 50 nm, lipid qobiqli va bir zanjirli musbat RNK genomiga ega.»"
+  },
+  {
+   "q": "Kana ensefaliti virusi uchun odam qanday xo'jayin hisoblanadi?",
+   "c": "Tasodifiy xo'jayin",
+   "w": [
+    "Asosiy xo'jayin",
+    "Asosiy tashuvchi",
+    "Tabiiy xo'jayin"
+   ],
+   "x": "«Odam tasodifiy xo'jayin hisoblanadi va odatda boshqalarga yuqtirmaydi.»"
+  },
+  {
+   "q": "Yevropa variantida kasallik ko'pincha qanday kechadi?",
+   "c": "Ikki to'lqinli kechish",
+   "w": [
+    "Surunkali kechish",
+    "Belgisiz kechish",
+    "Og'ir shaklli kechish"
+   ],
+   "x": "«Yevropa variantida kasallik ko'pincha ikki to'lqinli: avval isitma, holsizlik va mushak og'rig'i, keyin qisqa tinchlanish va asab tizimi belgilari paydo bo'ladi.»"
+  },
+  {
+   "q": "Qaysi variantlarda og'ir shakllar ko'proq kuzatiladi?",
+   "c": "Sharqiy variantlar",
+   "w": [
+    "Yevropa varianti",
+    "Sibir varianti",
+    "G'arbiy variantlar"
+   ],
+   "x": "«Ular geografik tarqalishi va klinik kechishi bilan farqlanadi: Sharqiy variantlarda og'ir shakllar ko'proq»"
+  },
+  {
+   "q": "Qaynatilmagan echki yoki sigir suti orqali qanday kasallanish uchraydi?",
+   "c": "Oilaviy guruhli kasallanishlar",
+   "w": [
+    "Ovchilar guruhli kasallanishlar",
+    "Sayyohlar guruhli kasallanishlar",
+    "Qishloq guruhli kasallanishlar"
+   ],
+   "x": "«Qaynatilmagan echki yoki sigir suti orqali oilaviy guruhli kasallanishlar uchraydi.»"
+  },
+  {
+   "q": "Qon zardobi juft holda qachon olinadi?",
+   "c": "Kasallik boshida va ikki-uch haftadan keyin",
+   "w": [
+    "Kasallik boshida va bir-ikki haftadan keyin",
+    "Yashirin davr oxirida va bahorda",
+    "Nevrologik davr boshida va oxirida"
+   ],
+   "x": "«Qon zardobi juft holda, kasallik boshida va ikki-uch haftadan keyin olinadi.»"
+  },
+  {
+   "q": "Nevrologik davr boshlanganda zardobda odatda qaysi antitelolar mavjud bo'ladi?",
+   "c": "IgM va IgG antitelolar",
+   "w": [
+    "IgM va neytrallovchi antitelolar",
+    "IgG va borreliyalarga antitelolar",
+    "Borreliyalarga antitelolar"
+   ],
+   "x": "«Nevrologik davr boshlanganda odatda zardobda IgM va IgG antitelolar mavjud bo'ladi.»"
+  },
+  {
+   "q": "Kesishuvchi reaksiyalar va emlanganlik hisobga olinsa, shubhali natijalar qaysi reaksiyada tasdiqlanadi?",
+   "c": "Neytrallash reaksiyasida",
+   "w": [
+    "Immunofluoressensiya reaksiyasida",
+    "Hujayra kulturasida ajratishda",
+    "Lyumbal punksiyada"
+   ],
+   "x": "«Kesishuvchi reaksiyalar va emlanganlik hisobga olinib, shubhali natijalar neytrallash reaksiyasida tasdiqlanadi.»"
+  },
+  {
+   "q": "Teskari transkripsiya polimeraza zanjir reaksiyasi virus RNKsini qaysi davrda qonda aniqlashi mumkin?",
+   "c": "Birinchi, isitmali davrida",
+   "w": [
+    "Nevrologik davrida",
+    "Yashirin davrida",
+    "Qoldiq belgilar davrida"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi virus RNKsini kasallikning birinchi, isitmali davrida qonda aniqlashi mumkin.»"
+  },
+  {
+   "q": "Orqa miya suyuqligidagi o'zgarishlar nimani ko'rsatadi?",
+   "c": "Markaziy asab tizimi yallig'lanishini",
+   "w": [
+    "Qo'zg'atuvchi etiologiyani aniqlaydi",
+    "Antitelolar mavjudligini ko'rsatadi",
+    "Kana ensefalitiga xos o'zgarishlarni"
+   ],
+   "x": "«Bu o'zgarishlar etiologiyani aniqlamaydi, lekin markaziy asab tizimi yallig'lanishini ko'rsatadi.»"
+  },
+  {
+   "q": "Kana ensefalitini davolash asosan qanday olib boriladi?",
+   "c": "Qo'llab-quvvatlovchi davolash",
+   "w": [
+    "Maxsus etiotrop davolash",
+    "Borreliyalarga qarshi davolash",
+    "Faqat kanani olib tashlash"
+   ],
+   "x": "«Kana ensefalitiga qarshi maxsus etiotrop preparat mavjud emas, davolash asosan qo'llab-quvvatlovchi»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Nospesifik immunitet javobi qayta uchrashuvda qanday bo'ladi?",
+   "c": "Javob kuchaymaydi",
+   "w": [
+    "Javob sekin kuchayadi",
+    "Javob antigenga xos bo'ladi",
+    "Javob xotira hosil qiladi"
+   ],
+   "x": "«Uning javobi antigenga xos emas va qayta uchrashuvda kuchaymaydi.»"
+  },
+  {
+   "q": "NK-hujayralar qanday hujayralarni taniydi?",
+   "c": "MHC-I kam bo'lgan hujayralarni",
+   "w": [
+    "MHC-I ko'p bo'lgan hujayralarni",
+    "Antitelo bog'lagan hujayralarni",
+    "Opsonizatsiyalangan hujayralarni"
+   ],
+   "x": "«Ular MHC-I molekulalari kam bo'lgan hujayralarni taniydi»"
+  },
+  {
+   "q": "NK-hujayralar zararlangan va o'sma hujayralarini qanday o'ldiradi?",
+   "c": "Oldindan sensibilizatsiyasiz",
+   "w": [
+    "Antitelo va komplement yordamida",
+    "Opsonizatsiya va fagotsitoz orqali",
+    "Komplement orqali yemirish"
+   ],
+   "x": "«Tabiiy killer (NK) hujayralar zararlangan va o'sma hujayralarini oldindan sensibilizatsiyasiz o'ldiradi.»"
+  },
+  {
+   "q": "TLR3 retseptori qaysi nuklein kislotani taniydi?",
+   "c": "Ikki zanjirli RNK",
+   "w": [
+    "Bir zanjirli RNK",
+    "Sitoplazmatik RNK",
+    "Sitoplazmatik DNK"
+   ],
+   "x": "«TLR3 – ikki zanjirli RNK, TLR7/8 – bir zanjirli RNK, TLR9 – DNK»"
+  },
+  {
+   "q": "III tur interferonlar qayerda ishlaydi?",
+   "c": "Shilliq qavatda",
+   "w": [
+    "Jigarda",
+    "Gipotalamusda",
+    "Qon tomirlarida"
+   ],
+   "x": "«III tur interferonlar (IFN-λ) shilliq qavatda ishlaydi.»"
+  },
+  {
+   "q": "Interferon ta'sirida qo'shni hujayralar qanday holatga o'tadi?",
+   "c": "Virusga qarshi holat",
+   "w": [
+    "Fagotsitoz holati",
+    "Yallig'lanish holati",
+    "Opsonizatsiya holati"
+   ],
+   "x": "«Ular qo'shni hujayralarni virusga qarshi holatga o'tkazadi»"
+  },
+  {
+   "q": "Komplement nospesifik qaysi yo'llar bilan faollashadi?",
+   "c": "Alternativ va lektin yo'llar",
+   "w": [
+    "Alternativ va opsonin yo'llar",
+    "Lektin va interferon yo'llar",
+    "Alternativ va PRR yo'llar"
+   ],
+   "x": "«Komplement alternativ va lektin yo'llar bilan nospesifik faollashadi»"
+  },
+  {
+   "q": "Sitokinlar qon tomirlari o'tkazuvchanligiga qanday ta'sir qiladi?",
+   "c": "O'tkazuvchanligini oshiradi",
+   "w": [
+    "O'tkazuvchanligini kamaytiradi",
+    "Qon tomirlarini yemiradi",
+    "Komplement tizimini yemiradi"
+   ],
+   "x": "«Sitokinlar (IL-1, IL-6, TNF-α) qon tomirlari o'tkazuvchanligini oshiradi, isitma va o'tkir faza oqsillarini (S-reaktiv oqsil) chaqiradi.»"
+  },
+  {
+   "q": "Prokalsitonin qaysi infeksiyada odatda past bo'ladi?",
+   "c": "Virusli infeksiyada",
+   "w": [
+    "Bakterial infeksiyada",
+    "Takroriy infeksiyada",
+    "Og'ir infeksiyada"
+   ],
+   "x": "«Viruslarda prokalsitonin odatda past, bakterial infeksiyada yuqori bo'ladi, bu farqlashga yordam beradi.»"
+  },
+  {
+   "q": "Gripp virusining interferon signalini to'sadigan oqsili qaysi?",
+   "c": "NS1",
+   "w": [
+    "VP35",
+    "nsp1",
+    "NS3/4A"
+   ],
+   "x": "«Viruslar interferon ishlab chiqarilishini yoki signalini to'sadi: gripp NS1, koronavirus nsp1 va ORF6, Ebola VP35 va VP24, gepatit C NS3/4A.»"
+  },
+  {
+   "q": "Isitma qanday sitokinlar ta'sirida paydo bo'ladi?",
+   "c": "Pirogen sitokinlar",
+   "w": [
+    "Anafilatoksinlar",
+    "Defensinlar",
+    "Lizotsim"
+   ],
+   "x": "«Isitma pirogen sitokinlar (IL-1, IL-6, TNF) gipotalamusga ta'siri bilan paydo bo'ladi»"
+  }
+ ],
+ "019": [
+  {
+   "q": "Laboratoriya sifat tizimining asosi nima?",
+   "c": "Rahbariyat javobgarligi va sifat siyosati",
+   "w": [
+    "Jihoz pasporti va ish daftari",
+    "Xodimlar malakasi va o'qitilishi",
+    "Ichki nazorat va tashqi baholash"
+   ],
+   "x": "«Tizimning asosi laboratoriya rahbariyatining javobgarligi, sifat siyosati va maqsadlarining aniq belgilanishidir.»"
+  },
+  {
+   "q": "Malaka oshirish va o'qitish yozuvlari qaysi holatlarda talab qilinadi?",
+   "c": "Tekshiruv va akkreditatsiyada",
+   "w": [
+    "Namunani qabul qilishda",
+    "Natijani tekshirishda",
+    "Haroratni qayd etishda"
+   ],
+   "x": "«Malaka oshirish va o'qitish yozuvlari saqlanadi, chunki ular tekshiruv va akkreditatsiyada talab qilinadi.»"
+  },
+  {
+   "q": "Reagent va namuna saqlanadigan muzlatgichlarda qaysi ko'rsatkichni qayd etish kundalik majburiy nazoratga kiradi?",
+   "c": "Haroratni qayd etish",
+   "w": [
+    "Namlikni qayd etish",
+    "Kalibrlashni qayd etish",
+    "Havo oqimini qayd etish"
+   ],
+   "x": "«Haroratni qayd etish, ayniqsa reagent va namuna saqlanadigan muzlatgichlarda, kundalik majburiy nazoratga kiradi.»"
+  },
+  {
+   "q": "Reagentlar qaysi tamoyil bo'yicha ishlatiladi?",
+   "c": "Birinchi kelgan birinchi ishlatiladi",
+   "w": [
+    "Oxirgi kelgan birinchi ishlatiladi",
+    "Eng yangi seriya birinchi ishlatiladi",
+    "Yaroqlilik muddati uzun birinchi ishlatiladi"
+   ],
+   "x": "«birinchi kelgan birinchi ishlatiladi tamoyili, seriya raqamini natija bilan bog'lash va noqulay seriyani qaytarish tartibi belgilanadi.»"
+  },
+  {
+   "q": "Qabul mezonlariga javob bermagan namuna qanday hal qilinadi?",
+   "c": "Rad etiladi yoki tekshiriladi",
+   "w": [
+    "Bemorga natija yetkaziladi",
+    "Zaxira nusxa olinadi",
+    "Natija tekshiriladi"
+   ],
+   "x": "«mezonga javob bermagan namuna rad etiladi yoki izoh bilan tekshiriladi.»"
+  },
+  {
+   "q": "Qizamiq va OIV tashxisida natijani nima belgilaydi?",
+   "c": "Namuna olish muddati",
+   "w": [
+    "Reagent saqlash muddati",
+    "Natija berish muddati",
+    "Namuna rad etilishi ulushi"
+   ],
+   "x": "«Qizamiq va OIV tashxisida namuna olish muddati natijani belgilovchi omildir.»"
+  },
+  {
+   "q": "Nomuvofiqlik deb nima hisoblanadi?",
+   "c": "Belgilangan talabdan chetga chiqish",
+   "w": [
+    "Nazorat chegarasida ishlash",
+    "Mijozlar fikri",
+    "Natijani mijozga yetkazish"
+   ],
+   "x": "«Nomuvofiqlik deb belgilangan talabdan chetga chiqish hisoblanadi: noto'g'ri natija, yo'qolgan namuna, nazorat chegarasidan chiqish.»"
+  },
+  {
+   "q": "Tashqi sifat baholash nimani ko'rsatadi?",
+   "c": "Boshqa laboratoriyalar bilan mosligini",
+   "w": [
+    "Tahlil davomiyligini va nazoratini",
+    "Xodimlar malakasini va o'qitilishini",
+    "Jihoz kalibrlanishi va nazoratini"
+   ],
+   "x": "«Ichki nazorat tahlil davomiyligini, tashqi baholash esa laboratoriya natijasining boshqa laboratoriyalar bilan mosligini ko'rsatadi.»"
+  },
+  {
+   "q": "Akkreditatsiya laboratoriyaning nimasini tashqi tomondan tasdiqlaydi?",
+   "c": "Kompetentligini",
+   "w": [
+    "Reagentlar sifatini",
+    "Jihoz kalibrlanishini",
+    "Xodimlar o'qitilishini"
+   ],
+   "x": "«Akkreditatsiya yoki attestatsiya baholashning yuqori darajasi bo'lib, laboratoriyaning kompetentligini tashqi tomondan tasdiqlaydi.»"
+  },
+  {
+   "q": "Molekulyar tekshiruvlarda qaysi zonalar ajratiladi?",
+   "c": "Toza va ifloslangan zonalar",
+   "w": [
+    "Namuna va reagent zonalar",
+    "Jihoz va xodim zonalar",
+    "Tahlil va audit zonalar"
+   ],
+   "x": "«Molekulyar tekshiruvlarda toza va ifloslangan zonalar ajratiladi, ish yo'nalishi bir tomonlama bo'ladi, havo oqimi nazorat qilinadi.»"
+  },
+  {
+   "q": "Doimiy yaxshilash rejasida har bir chora uchun nimalar belgilanadi?",
+   "c": "Mas'ul, muddat va kutiladigan natija",
+   "w": [
+    "Jihoz, reagent va seriya raqami",
+    "Namuna, yo'llanma va talqin",
+    "Audit, nazorat va xavfsizlik"
+   ],
+   "x": "«Har bir chora uchun mas'ul, muddat va kutiladigan natija belgilanadi.»"
+  }
+ ],
+ "020": [
+  {
+   "q": "Qizamiq virusining genomi qanday tuzilgan?",
+   "c": "Bir zanjirli manfiy RNK",
+   "w": [
+    "Bir zanjirli musbat RNK",
+    "Qobiqli bir zanjirli musbat RNK",
+    "Ko'p yadroli manfiy RNK"
+   ],
+   "x": "«Qizamiq virusi Morbillivirus avlodiga mansub, genomi bir zanjirli manfiy RNKdan iborat.»"
+  },
+  {
+   "q": "Qizamiqdan keyingi immunitet nima sababdan umrbod saqlanadi?",
+   "c": "Bitta serotipga ega",
+   "w": [
+    "Bir necha serotipga ega",
+    "Maymun eritrositlarini agglyutinatsiyalaydi",
+    "Ko'p yadroli hujayralar hosil qiladi"
+   ],
+   "x": "«Bitta serotipga ega bo'lgani sababli emlash yoki kasallikdan keyin hosil bo'lgan immunitet umrbod saqlanadi.»"
+  },
+  {
+   "q": "Bemor toshma chiqishidan qancha oldin va keyin yuqumli bo'ladi?",
+   "c": "Taxminan to'rt kun oldin va keyin",
+   "w": [
+    "Taxminan yetti kun oldin va keyin",
+    "Taxminan besh kun oldin va keyin",
+    "Taxminan 48 soat oldin va keyin"
+   ],
+   "x": "«Bemor toshma chiqishidan taxminan to'rt kun oldin va to'rt kun keyin yuqumli bo'ladi.»"
+  },
+  {
+   "q": "Qaysi tekshiruv tasdiqlash uchun oltin standart hisoblanadi?",
+   "c": "IgM antitelolarni aniqlash",
+   "w": [
+    "IgG antitelolarni aniqlash",
+    "Virusni hujayra kulturasida ajratish",
+    "Virusni neytrallash reaksiyasi"
+   ],
+   "x": "«Immunoferment tahlilida IgM antitelolarni aniqlash tasdiqlash uchun oltin standart hisoblanadi.»"
+  },
+  {
+   "q": "Qon qachon olinsa, natija ishonchliroq bo'ladi?",
+   "c": "Toshmadan keyin 4 kundan 28 kungacha",
+   "w": [
+    "Toshmadan oldin 4 kundan 28 kungacha",
+    "Toshmadan keyin 28 kundan 48 kungacha",
+    "Toshmadan oldin 4 kun ichida"
+   ],
+   "x": "«Qon toshma chiqqandan keyin 4 kundan 28 kungacha olinsa, natija ishonchliroq bo'ladi.»"
+  },
+  {
+   "q": "Zardobni yetkazib bo'lmasa, necha soat ichida sentrifugalab ajratiladi?",
+   "c": "24 soat ichida",
+   "w": [
+    "48 soat ichida",
+    "4 kun ichida",
+    "Yetti kun ichida"
+   ],
+   "x": "«Yetkazib bo'lmasa, 24 soat ichida sentrifugalab zardob ajratiladi.»"
+  },
+  {
+   "q": "Virus ajratish uchun siydik toshma boshlanganidan keyin qachongacha olinadi?",
+   "c": "Besh kunigacha",
+   "w": [
+    "To'rt kunigacha",
+    "28 kungacha",
+    "48 soatgacha"
+   ],
+   "x": "«Siydik kasallikning dastlabki, toshma boshlanganidan keyingi besh kunigacha olinganda ajratish muvaffaqiyatli bo'ladi.»"
+  },
+  {
+   "q": "Musbat namunalar genotiplash uchun qaysi gen qismini sekvenirlashga yuboriladi?",
+   "c": "Nukleoprotein geni qismini",
+   "w": [
+    "Gemagglyutinin geni qismini",
+    "Polimeraza geni qismini",
+    "Qobiq oqsili geni qismini"
+   ],
+   "x": "«Musbat namunalar genotiplash uchun nukleoprotein geni qismini sekvenirlashga yuboriladi.»"
+  },
+  {
+   "q": "Genotip aniqlash nimaga imkon beradi?",
+   "c": "Vaksina shtammini yovvoyi virusdan ajratish",
+   "w": [
+    "Qizilchani qizamiqdan farqlash",
+    "Emlanganlik tarixini baholash",
+    "Antitelolarni juft zardobda aniqlash"
+   ],
+   "x": "«Genotip aniqlash mahalliy yoki import holatini farqlash, tarqalish zanjirini kuzatish va vaksina shtammini yovvoyi virusdan ajratishga imkon beradi.»"
+  },
+  {
+   "q": "Toshmali kasalliklarda qizamiq bilan birga qaysi kasallikka tekshiruv o'tkaziladi?",
+   "c": "Qizilcha",
+   "w": [
+    "Denge",
+    "Parvovirus B19",
+    "Enterovirus infeksiyasi"
+   ],
+   "x": "«Toshmali kasalliklarda qizamiq va qizilcha uchun birga tekshiruv o'tkaziladi, bu noto'g'ri tashxis xavfini kamaytiradi.»"
+  },
+  {
+   "q": "Yaqinda emlangan shaxsda nima natijani chalkashtirishi mumkin?",
+   "c": "Vaksina virusi",
+   "w": [
+    "Qizilcha virusi",
+    "Parvovirus B19",
+    "Dori toshmalari"
+   ],
+   "x": "«Yaqinda emlangan shaxsda vaksina virusi natijani chalkashtirishi mumkin.»"
+  }
+ ]
+}

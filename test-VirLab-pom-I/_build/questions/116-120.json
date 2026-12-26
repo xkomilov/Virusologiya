@@ -1,0 +1,562 @@
+{
+ "116": [
+  {
+   "q": "Stafilokokk kasalliklarida bakteriologik tekshirishning umumiy davomiyligi qancha?",
+   "c": "2-4 kun",
+   "w": [
+    "1-2 kun",
+    "1-4 kun",
+    "18-24 soat"
+   ],
+   "x": "«Har bosqich o'z vaqti va maqsadiga ega. Umumiy davomiyligi 2-4 kun.»"
+  },
+  {
+   "q": "Gold usulida yiring necha sektorga ekiladi?",
+   "c": "3 ta sektor",
+   "w": [
+    "2 ta sektor",
+    "4 ta sektor",
+    "5 ta sektor"
+   ],
+   "x": "«Yiring bakteriologik sirtmoq bilan Gold usulida (3 ta sektor) ekiladi, alohida koloniyalar olish uchun.»"
+  },
+  {
+   "q": "Sarg'ish-tuzli agarda mannit musbat koloniyalar nima hosil qiladi?",
+   "c": "sariq zona",
+   "w": [
+    "gemoliz zonasi",
+    "sof kultura",
+    "aralash o'sish"
+   ],
+   "x": "«Sarg'ish-tuzli agarda mannit musbat koloniyalar sariq zona beradi.»"
+  },
+  {
+   "q": "Antibiogramma uchun sof kultura suspenziyasi qaysi agarga ekiladi?",
+   "c": "Myuller-Xinton agariga",
+   "w": [
+    "qonli agarga",
+    "sarg'ish-tuzli agarga",
+    "shokolad agarga"
+   ],
+   "x": "«Sof kulturadan 0,5 Makfarland suspenziya tayyorlanib, Myuller-Xinton agariga ekiladi, antibiotik disklari»"
+  },
+  {
+   "q": "Mikroskopiya uchun surtma qaysi usulda bo'yaladi?",
+   "c": "Gram usulida",
+   "w": [
+    "Gold usulida",
+    "E-test usulida",
+    "D-test usulida"
+   ],
+   "x": "«Material (yiring, balg'am) surtma tayyorlanib, havoda quritiladi, alangada mustahkamlanadi va Gram usulida bo'yaladi.»"
+  },
+  {
+   "q": "Siydikda qanday miqdor ahamiyatli bakteriuriya hisoblanadi?",
+   "c": "10 ning 5 darajasi KHB/ml",
+   "w": [
+    "10 ning 3 darajasi KHB/ml",
+    "10 ning 2 darajasi KHB/ml",
+    "0,001 KHB/ml"
+   ],
+   "x": "«10 ning 5 darajasi KHB/ml va undan ko'p ahamiyatli bakteriuriya.»"
+  },
+  {
+   "q": "S. saprophyticus qaysi test bilan aniqlanadi?",
+   "c": "novobiotsin sezgirligi",
+   "w": [
+    "mannit va fosfataza",
+    "gemoliz va DNK-aza",
+    "katalaza va koagulaza"
+   ],
+   "x": "«gemoliz, novobiotsin sezgirligi (S. saprophyticus).»"
+  },
+  {
+   "q": "Qon shishachalari qaysi tizimda inkubatsiya qilinadi?",
+   "c": "avtomatik tizimda",
+   "w": [
+    "qonli agarda",
+    "himoya shkafida",
+    "boyitish bulyonida"
+   ],
+   "x": "«Qon shishachalari avtomatik tizimda (BACTEC, BacT/ALERT) inkubatsiya qilinadi.»"
+  },
+  {
+   "q": "Ajratilgan shtammlar uzoq muddat qaysi haroratda saqlanadi?",
+   "c": "-80 °C (uzoq muddat)",
+   "w": [
+    "4 °C (nazorat)",
+    "-20 °C (glitserin)",
+    "37 °C (inkubatsiya)"
+   ],
+   "x": "«Ajratilgan shtammlar epidemiologik va nazorat maqsadida 4 °C yoki -20 °C (glitserin), uzoq muddat -80 °C da saqlanadi.»"
+  },
+  {
+   "q": "Likvor tekshiruvi natijasi nima uchun shoshilinch beriladi?",
+   "c": "meningit hayot uchun xavfli",
+   "w": [
+    "toksin hosil bo'lishi mumkin",
+    "aralash o'sish ehtimoli bor",
+    "normal flora ko'p uchraydi"
+   ],
+   "x": "«Natija shoshilinch beriladi, chunki meningit hayot uchun xavfli.»"
+  },
+  {
+   "q": "Tezkor usullar tashxis muddatini qancha qisqartiradi?",
+   "c": "1-2 kunga",
+   "w": [
+    "2-4 kunga",
+    "1-4 kunga",
+    "3-4 kunga"
+   ],
+   "x": "«tashxis muddatini 1-2 kunga qisqartiradi. Bu og'ir infeksiyalarda davoni erta to'g'rilash uchun muhim.»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Alfa-toksin gemolitik, dermonekrotik va yana qanday ta'sirga ega?",
+   "c": "letal ta'sirli",
+   "w": [
+    "sitopatik ta'sirli",
+    "antitoksik ta'sirli",
+    "toksik ta'sirli"
+   ],
+   "x": "«U gemolitik, dermonekrotik va letal ta'sirli.»"
+  },
+  {
+   "q": "Biologik usulda qaysi doza aniqlanadi?",
+   "c": "minimal letal doza",
+   "w": [
+    "gemolitik birlik",
+    "dermonekrotik birlik",
+    "gemolitik faollik birligi"
+   ],
+   "x": "«O'lim yoki toksik belgilar kuzatiladi, minimal letal doza (MLD) aniqlanadi.»"
+  },
+  {
+   "q": "Neytralizatsiya sinovida hayvon tirik qolsa, nima isbotlanadi?",
+   "c": "toksin spesifik ekanligi",
+   "w": [
+    "toksin issiqlikka chidamli ekanligi",
+    "toksin gemolitik ekanligi",
+    "shtamm virulent ekanligi"
+   ],
+   "x": "«hayvon tirik qolsa, toksin spesifik ekanligi isbotlanadi.»"
+  },
+  {
+   "q": "Qonli agarda alfa-toksin quyon qonida qanday zona beradi?",
+   "c": "keng tiniq zona",
+   "w": [
+    "kichik zona",
+    "issiq-sovuq gemoliz",
+    "gemoliz zonasi kichik"
+   ],
+   "x": "«Alfa-toksin quyon qonida keng tiniq zona (to'liq), qo'y qonida kichik zona beradi.»"
+  },
+  {
+   "q": "Hujayra madaniyatida sitotoksiklik qaysi testlar bilan o'lchanadi?",
+   "c": "MTT va LDH testlari",
+   "w": [
+    "ELISA va PZR testlari",
+    "MLD va MNd testlari",
+    "PZR va LDH testlari"
+   ],
+   "x": "«hujayralar o'limi (sitopatik ta'sir) o'lchanadi (MTT, LDH testlari).»"
+  },
+  {
+   "q": "PZR bilan hla geni qaysi toksinni aniqlaydi?",
+   "c": "alfa-toksin",
+   "w": [
+    "PVL toksini",
+    "beta-toksin",
+    "enterotoksin"
+   ],
+   "x": "«Toksin genlari (hla - alfa-toksin, lukS/lukF-PV, tst, sea-see) PZR bilan aniqlanadi.»"
+  },
+  {
+   "q": "Alfa-toksin qaysi haroratda inaktiv bo'ladi?",
+   "c": "60 °C da inaktiv",
+   "w": [
+    "37 °C da inaktiv",
+    "100 °C da inaktiv",
+    "20 °C da inaktiv"
+   ],
+   "x": "«Alfa-toksin issiqlikka nisbatan sezgir (60 °C da inaktiv), formalin bilan anatoksinga aylanadi.»"
+  },
+  {
+   "q": "Anatoksin olish uchun toksin qancha formalin bilan zararsizlantiriladi?",
+   "c": "0,3-0,4 foiz formalin",
+   "w": [
+    "5-10 foiz formalin",
+    "3-4 foiz formalin",
+    "0,22 foiz formalin"
+   ],
+   "x": "«Toksin 0,3-0,4 foiz formalin bilan 37-39 °C da 3-4 hafta zararsizlantirilib, anatoksin olinadi.»"
+  },
+  {
+   "q": "Anatoksin ishlab chiqarishda qanday shtamm tanlanadi?",
+   "c": "toksin ko'p hosil qiluvchi shtamm",
+   "w": [
+    "toksin kam hosil qiluvchi shtamm",
+    "aralash kultura shtammi",
+    "hayvonda zararsiz shtamm"
+   ],
+   "x": "«Anatoksin ishlab chiqarishda toksin ko'p hosil qiluvchi shtamm (masalan, Vud-46) tanlanadi.»"
+  },
+  {
+   "q": "Laboratoriya hayvonlari bilan ishlashda 3R qoidasi nimalardan iborat?",
+   "c": "almashtirish, kamaytirish, takomillashtirish",
+   "w": [
+    "almashtirish, filtrlash, suyultirish",
+    "kamaytirish, inaktivatsiya, filtrlash",
+    "suyultirish, kamaytirish, neytralizatsiya"
+   ],
+   "x": "«3R qoidasi (almashtirish, kamaytirish, takomillashtirish)»"
+  },
+  {
+   "q": "Qaysi preparatlar toksin sintezini kamaytiradi?",
+   "c": "klindamitsin va linezolid",
+   "w": [
+    "formalin va gipoxlorit",
+    "anatoksin va immunoglobulin",
+    "ELISA va PZR"
+   ],
+   "x": "«Klindamitsin va linezolid toksin sintezini kamaytiradi.»"
+  }
+ ],
+ "118": [
+  {
+   "q": "Enterotoksin termostabil oqsil bo'lib, nimani chaqiradi?",
+   "c": "qusish",
+   "w": [
+    "diareya",
+    "agglyutinatsiya",
+    "presipitatsiya"
+   ],
+   "x": "«Enterotoksin termostabil oqsil bo'lib, qusish chaqiradi.»"
+  },
+  {
+   "q": "Enterotoksinlar qaynatishga qancha vaqt chidaydi?",
+   "c": "30 daqiqa",
+   "w": [
+    "15-20 daqiqa",
+    "20-30 daqiqa",
+    "1-2 daqiqa"
+   ],
+   "x": "«qaynatishga 30 daqiqa chidaydi, proteolitik fermentlarga chidamli, superantigen xossali.»"
+  },
+  {
+   "q": "Zaharlanishlarning asosiy sababchisi qaysi enterotoksin?",
+   "c": "SEA",
+   "w": [
+    "SEB",
+    "SED",
+    "SEE"
+   ],
+   "x": "«SEA zaharlanishlarning asosiy sababchisi (80 foiz), keyin SED va SEB.»"
+  },
+  {
+   "q": "Immunodiffuziya usulining kamchiligi nima?",
+   "c": "sezgirligi past",
+   "w": [
+    "sezgirligi yuqori",
+    "axloqiy muammolari",
+    "miqdoriy aniqlashi"
+   ],
+   "x": "«Bu oddiy, toksin turini ham ko'rsatadi, ammo sezgirligi past.»"
+  },
+  {
+   "q": "ELISA oziq-ovqatda qancha toksinni aniqlay oladi?",
+   "c": "1 ng/g dan kam",
+   "w": [
+    "5 ng/g dan kam",
+    "10 ng/g dan kam",
+    "30 ng/g dan kam"
+   ],
+   "x": "«Oziq-ovqatda 1 ng/g dan kam aniqlash mumkin.»"
+  },
+  {
+   "q": "Immunoxromatografik test natijasi qanday ifodalanadi?",
+   "c": "sifat jihatidan",
+   "w": [
+    "optik zichlikda",
+    "standart egri chiziqda",
+    "kesish chegarasida"
+   ],
+   "x": "«Natija sifat jihatidan (musbat/manfiy), tasdiqlash ELISA yoki PZR bilan o'tkaziladi.»"
+  },
+  {
+   "q": "Enterotoksin geni mavjudligi nimani ko'rsatadi?",
+   "c": "shtammning potentsial toksigenligi",
+   "w": [
+    "toksin ifodasining isboti",
+    "shtammning molekulyar tipi",
+    "oziq-ovqat ifloslanishi darajasi"
+   ],
+   "x": "«Genning mavjudligi shtammning potentsial toksigenligini ko'rsatadi, ifoda ELISA bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Enterotoksin qaysi haroratda uzoq ishlov bilan parchalanadi?",
+   "c": "121 °C (avtoklav)",
+   "w": [
+    "100 °C (qaynatish)",
+    "60 °C (pasterizatsiya)",
+    "37 °C (optimal)"
+   ],
+   "x": "«Faqat 121 °C da uzoq (avtoklav) yoki kuchli kimyoviy ishlov bilan parchalanadi.»"
+  },
+  {
+   "q": "Toksin hosil bo'lishining oldini olish uchun mahsulotlar qaysi haroratdan past saqlanadi?",
+   "c": "5 °C dan past",
+   "w": [
+    "10 °C dan past",
+    "20 °C dan past",
+    "45 °C dan past"
+   ],
+   "x": "«mahsulotlar 5 °C dan past saqlanadi, 60 °C dan yuqori iliq tutiladi»"
+  },
+  {
+   "q": "Toksin hosil bo'lishi tuzning qancha konsentratsiyasigacha mumkin?",
+   "c": "10 foizgacha",
+   "w": [
+    "5 foizgacha",
+    "20 foizgacha",
+    "1 foizgacha"
+   ],
+   "x": "«Toksin hosil bo'lishi harorat (20-45 °C, optimal 37 °C), pH (5-9), tuz (10 foizgacha), suv faolligi va oziq tarkibiga bog'liq.»"
+  },
+  {
+   "q": "Qaysi enterotoksin biologik qurol xavfi ro'yxatida?",
+   "c": "enterotoksin B",
+   "w": [
+    "enterotoksin A",
+    "enterotoksin D",
+    "enterotoksin E"
+   ],
+   "x": "«Enterotoksin B biologik qurol xavfi ro'yxatida, shu sababli ehtiyotkorlik talab etiladi.»"
+  }
+ ],
+ "119": [
+  {
+   "q": "Dermonekrotik ta'sir asosan qaysi toksinga xos?",
+   "c": "alfa-toksin (alfa-gemolizin)",
+   "w": [
+    "beta-toksin, PVL toksini",
+    "eksfoliativ toksin, PVL",
+    "beta-toksin, eksfoliatin"
+   ],
+   "x": "«Dermonekrotik ta'sir asosan alfa-toksinga (alfa-gemolizin) xos»"
+  },
+  {
+   "q": "Dermonekrotik teri sinovi qaysi hayvonlarda o'tkaziladi?",
+   "c": "quyon yoki dengiz cho'chqasi",
+   "w": [
+    "yangi tug'ilgan sichqon",
+    "embrional tovuq terisi",
+    "odam yoki quyon"
+   ],
+   "x": "«kulgich tizimi bilan tozalangan quyon yoki dengiz cho'chqasi (oqartirilgan) ishlatiladi.»"
+  },
+  {
+   "q": "Toksin suyultirishlari teri ichiga qanday hajmda yuboriladi?",
+   "c": "0,1-0,2 ml teri ichiga",
+   "w": [
+    "1-2 ml teri ichiga",
+    "0,5 ml teri ichiga",
+    "2 ml teri ichiga"
+   ],
+   "x": "«Toksin suyultirishlari (0,1-0,2 ml) teri ichiga (intradermal) turli nuqtalarga yuboriladi.»"
+  },
+  {
+   "q": "Yuborilgan joylarda nekroz qancha vaqtdan keyin o'lchanadi?",
+   "c": "24-48 soatdan keyin",
+   "w": [
+    "30-60 daqiqadan keyin",
+    "1-2 soatdan keyin",
+    "3-4 soatdan keyin"
+   ],
+   "x": "«24-48 soatdan keyin yuborilgan joylarda qizarish, shish, qon quyilishi va nekroz o'lchanadi (mm).»"
+  },
+  {
+   "q": "Minimal nekrotik doza nima?",
+   "c": "1 sm nekroz beradigan eng kichik doza",
+   "w": [
+    "toksinni neytrallaydigan eng kichik doza",
+    "qizarish beradigan eng kichik doza",
+    "shish beradigan eng kichik doza"
+   ],
+   "x": "«Minimal nekrotik doza (MND) - 48 soatda 1 sm nekroz beradigan eng kichik doza.»"
+  },
+  {
+   "q": "Toksin antitoksik zardob bilan qancha vaqt aralashtiriladi?",
+   "c": "30-60 daqiqa",
+   "w": [
+    "10-20 daqiqa",
+    "1-4 soat",
+    "24-48 soat"
+   ],
+   "x": "«Toksin antitoksik zardob bilan 30-60 daqiqa aralashtirilib, teriga yuboriladi.»"
+  },
+  {
+   "q": "Eksfoliativ toksin terida nima qiladi?",
+   "c": "teri yuza qatlamini ajratadi",
+   "w": [
+    "to'qimani nekrozga uchratadi",
+    "qon quyilishi chaqiradi",
+    "hujayra o'limini oshiradi"
+   ],
+   "x": "«Eksfoliativ toksin teri yuza qatlamini ajratadi (nekroz yo'q), dermonekrotik toksin esa to'qimani nekrozga uchratadi.»"
+  },
+  {
+   "q": "Teri infeksiyalarida PVL qanday ta'sir qiladi?",
+   "c": "leykotsitlarni yo'qotadi",
+   "w": [
+    "to'qima nekrozini kuchaytiradi",
+    "yallig'lanishni kuchaytiradi",
+    "endotelial hujayralarni zararlaydi"
+   ],
+   "x": "«alfa-toksin to'qima nekrozi va yallig'lanishni kuchaytiradi, PVL leykotsitlarni yo'qotadi, eksfoliatin esa terini qatlamlarga ajratadi.»"
+  },
+  {
+   "q": "Rangli indikator usulida ko'k dog' diametri nimani ifodalaydi?",
+   "c": "toksin faolligini",
+   "w": [
+    "nekroz diametrini",
+    "antitoksin titrini",
+    "hayvon sezgirligini"
+   ],
+   "x": "«Dog' diametri toksin faolligini miqdoriy ifodalaydi.»"
+  },
+  {
+   "q": "Quyon alfa-toksinga juda sezgir, odam esa qanday?",
+   "c": "kamroq sezgir",
+   "w": [
+    "juda sezgir",
+    "ko'proq sezgir",
+    "nekroz bermaydi"
+   ],
+   "x": "«quyon alfa-toksinga juda sezgir, odam kamroq.»"
+  },
+  {
+   "q": "PVL-musbat shtammlar (CA-MRSA) qanday infeksiyalar bilan bog'liq?",
+   "c": "jamoadagi teri infeksiyalari",
+   "w": [
+    "hayvon sinovi xatolari",
+    "antitoksin titri baholash",
+    "yumshoq to'qima nekrozi"
+   ],
+   "x": "«Dermonekrotik va PVL-musbat shtammlar (CA-MRSA) jamoada tarqalayotgan teri infeksiyalari bilan bog'liq.»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Bog'langan koagulaza qanday ham ataladi?",
+   "c": "klumping omil",
+   "w": [
+    "erkin koagulaza",
+    "fibrinolizin omil",
+    "stafilotrombin omil"
+   ],
+   "x": "«bog'langan koagulaza (klumping omil, hujayra yuzasida, fibrinogenni to'g'ridan-to'g'ri bog'lab, kultura zarrachalarini agglyutinatsiya qiladi)»"
+  },
+  {
+   "q": "S. epidermidis ko'pincha qaysi holatlar bilan bog'liq?",
+   "c": "kateter va protez",
+   "w": [
+    "siydik va plazma",
+    "endokardit va abssess",
+    "sepsis va fibrin"
+   ],
+   "x": "«S. epidermidis (kateter, protez), S. saprophyticus (siydik), S. haemolyticus, S. hominis kabi turlar koagulaza-manfiy.»"
+  },
+  {
+   "q": "Shisha usulida agglyutinat qancha vaqtda hosil bo'ladi?",
+   "c": "10-20 soniyada",
+   "w": [
+    "1-2 daqiqada",
+    "30-60 daqiqada",
+    "10-20 daqiqada"
+   ],
+   "x": "«10-20 soniyada hosil bo'ladigan donador agglyutinat (yopishqoq cho'kma) bog'langan koagulaza borligini ko'rsatadi.»"
+  },
+  {
+   "q": "Quyon plazmasi fiziologik eritmada qanday nisbatda suyultiriladi?",
+   "c": "1:3-1:5 fiziologik eritmada",
+   "w": [
+    "1:1-1:2 fiziologik eritmada",
+    "1:10-1:20 fiziologik eritmada",
+    "1:20-1:50 fiziologik eritmada"
+   ],
+   "x": "«Plazma fiziologik eritmada 1:3-1:5 suyultiriladi.»"
+  },
+  {
+   "q": "Probirka usulida kuzatuv qaysi soatlarda o'tkaziladi?",
+   "c": "1, 2, 4, 6 va 24 soatda",
+   "w": [
+    "1, 2, 3, 5 va 12 soatda",
+    "2, 4, 8 va 12 soatda",
+    "1, 6 va 48 soatda"
+   ],
+   "x": "«Kuzatuv 1, 2, 4, 6 va 24 soatda o'tkaziladi.»"
+  },
+  {
+   "q": "Ivigan plazma probirka necha daraja og'dirilganda harakatlanmaydi?",
+   "c": "45 daraja",
+   "w": [
+    "30 daraja",
+    "90 daraja",
+    "60 daraja"
+   ],
+   "x": "«Probirkani 45 daraja og'dirilganda ivigan plazma harakatlanmaydi (musbat).»"
+  },
+  {
+   "q": "Qaysi turlar koagulaza-manfiy hisoblanadi?",
+   "c": "S. hominis va S. haemolyticus",
+   "w": [
+    "S. aureus va S. delphini",
+    "S. intermedius va S. hyicus",
+    "S. schleiferi va S. aureus"
+   ],
+   "x": "«S. epidermidis (kateter, protez), S. saprophyticus (siydik), S. haemolyticus, S. hominis kabi turlar koagulaza-manfiy.»"
+  },
+  {
+   "q": "Lateks zarrachalari qaysi moddalar bilan qoplanadi?",
+   "c": "fibrinogen va IgG",
+   "w": [
+    "plazma va EDTA",
+    "sitrat va fibrin",
+    "protrombin va sitrat"
+   ],
+   "x": "«Lateks zarrachalari fibrinogen va IgG bilan qoplangan: koagulaza (klumping omil) va A oqsili bilan agglyutinatsiya hosil qiladi.»"
+  },
+  {
+   "q": "Qaysi bakteriyalar sitratni parchalab plazmani ivitadi?",
+   "c": "enterokokk, psevdomonad",
+   "w": [
+    "S. aureus, S. intermedius",
+    "S. epidermidis, S. hominis",
+    "stafilokokk, stafilokinaza"
+   ],
+   "x": "«sitratni parchalovchi bakteriyalar plazmani ivitadi, masalan, enterokokk, psevdomonad»"
+  },
+  {
+   "q": "Stafilokinaza ivigan plazmani qancha vaqtda eritishi mumkin?",
+   "c": "18-24 soatda",
+   "w": [
+    "4-6 soatda",
+    "1-4 soatda",
+    "6-12 soatda"
+   ],
+   "x": "«Stafilokinaza (fibrinolizin) hosil qiluvchi shtammlar ivigan plazmani 18-24 soatda eritishi mumkin.»"
+  },
+  {
+   "q": "Koagulaza testida qaysi shtamm manfiy nazorat bo'ladi?",
+   "c": "S. epidermidis ATCC 12228",
+   "w": [
+    "S. aureus ATCC 25923",
+    "S. aureus ATCC 12228",
+    "S. epidermidis ATCC 25923"
+   ],
+   "x": "«nazorat shtammlar (S. aureus ATCC 25923 musbat, S. epidermidis ATCC 12228 manfiy)»"
+  }
+ ]
+}

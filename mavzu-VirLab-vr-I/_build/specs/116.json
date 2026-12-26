@@ -1,0 +1,127 @@
+{
+ "number": 116,
+ "title": "116. PZRning asosiy bosqichlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Polimeraza zanjir reaksiyasi, ya'ni PZR, nuklein kislotaning aniq qismini in vitro ko'p marta ko'paytirish usuli. U Kerri Mullis tomonidan 1983-yilda ixtiro qilingan. Reaksiya harorat tsikllarida takrorlanuvchi uch bosqichdan iborat: denaturatsiya, praymerlar birikishi va uzayish. [1, 2]",
+    "Ushbu mavzuda tamoyil, komponentlar, uch bosqich, tsikllar, kinetika, namuna tayyorlash, teskari transkripsiya, real vaqtli PZR, nazorat, kontaminatsiya, tahlil va qo'llanishi ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tamoyil",
+   "content": [
+    "PZR nishon DNK qismining eksponensial ko'payishiga asoslangan: har tsiklda nusxalar soni ikki barobar oshadi. 30–40 tsiklda nishon million va milliardlab nusxaga ko'payadi. Reaksiya issiqlikka chidamli DNK polimeraza (Taq polimeraza) yordamida bajariladi. [1, 2]",
+    "Usul juda sezgir va aniq: namunada bitta nusxa ham aniqlanishi mumkin. Spetsifiklik praymerlar ketma-ketligi bilan belgilanadi. PZR virusologiyada tashxis, miqdorlash, genotiplash va sekvenirlashning asosiga aylangan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Reaksiya komponentlari",
+   "content": [
+    "Reaksiya aralashmasi: nishon DNK (shablon), ikkita praymer (to'g'ri va teskari, 18–25 nukleotid), termostabil DNK polimeraza, dNTP lar (to'rt nukleotid), magniy ionlari va bufer. Hajmi odatda 10–50 mikrolitr. [1, 2]",
+    "Praymerlar nishon ketma-ketligining qarama-qarshi zanjirlarida uning ikki chekkasiga komplementar bo'lishi, GC tarkibi 40–60 foiz va o'zaro birikmasligi kerak. Mahsulot uzunligi praymerlar orasidagi masofa bilan belgilanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Birinchi bosqich: denaturatsiya",
+   "content": [
+    "Aralashma 94–95 °C gacha qizdiriladi, ikki zanjirli DNK vodorod bog'lanishlari uzilib, ikkita bir zanjirli DNK ga ajraladi. Bu bosqich 15–60 soniya davom etadi. Boshlang'ich denaturatsiya uzunroq, 2–5 daqiqa, polimerazani faollashtirish uchun. [1, 2]",
+    "Haroratning yetarli bo'lmasligi zanjirlarning to'liq ajralmasligiga va samaradorlik pasayishiga olib keladi. Haddan tashqari yuqori harorat va vaqt polimeraza faolligini kamaytiradi. Bu bosqich har tsiklda takrorlanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Ikkinchi bosqich: praymerlarning birikishi",
+   "content": [
+    "Harorat 50–65 °C gacha tushiriladi, praymerlar bir zanjirli DNK ning komplementar qismiga birikadi (annealing). Harorat praymerlarning erish haroratiga bog'liq: odatda erish haroratidan 3–5 °C past. Bu bosqich 15–60 soniya. [1, 2]",
+    "Pastroq harorat nospesifik birikishga, ya'ni noto'g'ri mahsulotlarga, olib keladi, yuqoriroq esa praymer birikishini kamaytiradi. Shu sababli optimal harorat tajribada tanlanadi. Spetsifiklik shu bosqichda belgilanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Uchinchi bosqich: uzayish",
+   "content": [
+    "Harorat 72 °C ga ko'tariladi, Taq polimeraza praymerning 3' uchidan boshlab dNTP larni qo'shib, yangi komplementar zanjir sintezlaydi (extension). Polimeraza tezligi taxminan 1000 nukleotid/daqiqa. Vaqt mahsulot uzunligiga bog'liq: 1000 juft nukleotidga 1 daqiqa. [1, 2]",
+    "Yakuniy uzayish (5–10 daqiqa) barcha mahsulotlarning to'liq uzayishini ta'minlaydi. Qisqa mahsulotlar uchun denaturatsiya-uzayish ikki bosqichli tsikl ham qo'llanadi. Natijada har zanjirdan ikki zanjirli DNK hosil bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tsikllar va kinetika",
+   "content": [
+    "Uchta bosqich tsikl hosil qiladi, u 25–40 marta takrorlanadi. Dastlabki tsikllarda mahsulot eksponensial ko'payadi, keyin reagentlar kamayishi va mahsulot ingibitsiyasi tufayli plato holatiga o'tadi. Plato fazasida miqdoriy xulosa qilish noto'g'ri. [1, 2]",
+    "Nazariy ko'payish 2^n, amalda samaradorlik 100 foizdan past. Reaksiya samaradorligi namuna sifati, ingibitorlar va optimallashtirishga bog'liq. Haddan tashqari ko'p tsikl nospesifik mahsulot va kontaminatsiya xavfini oshiradi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "PZR dan oldin nuklein kislota ajratiladi: lizis, oqsil va ingibitorlarni tozalash, DNK yoki RNK ni cho'ktirish yoki kolonka bilan ushlash. Qon, najas va to'qima ingibitorlar, ya'ni gem, heparin, safro tuzlari, saqlaydi. Sifatli ekstraksiya natija uchun muhim. [1, 2]",
+    "Ichki nazorat, ya'ni namunaga qo'shiladigan nishon, ekstraksiya va ingibitorlarni nazorat qiladi. Nuklein kislota miqdori va tozaligi baholanadi. RNK beqaror, shuning uchun RNKaza ingibitorlari bilan ishlanadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Teskari transkripsiya PZR",
+   "content": [
+    "RNK viruslari uchun avval teskari transkriptaza RNK dan komplementar DNK, ya'ni cDNA, sintezlaydi, so'ng PZR amalga oshadi. Bu RT-PZR deyiladi. Bir bosqichli va ikki bosqichli variantlar bor. Teskari transkripsiya bosqichi 42–55 °C da 10–30 daqiqa. [1, 2]",
+    "RT-PZR gripp, SARS-CoV-2, OIV, gepatit C, qizamiq va boshqa RNK viruslarini aniqlashda keng qo'llanadi. Bir bosqichli usul tezroq va kontaminatsiya xavfi kamroq, ikki bosqichli usul esa cDNA ni bir necha tekshiruvda ishlatishga imkon beradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Real vaqtli PZR",
+   "content": [
+    "Real vaqtli PZR (qPZR) mahsulot miqdorini har tsiklda floresensiya orqali kuzatadi. Florescent bo'yoq (SYBR Green) ikki zanjirli DNK ga bog'lanadi yoki zond (TaqMan) polimeraza tomonidan parchalanganda signal chiqaradi. Floresensiya ma'lum chegaradan o'tgan tsikl (Ct) nusxalar soniga teskari mutanosib. [1, 2]",
+    "Usul miqdoriy: kalibrovka egri chizig'i yoki standartlar bilan virus yuklamasi aniqlanadi. Gel elektroforez kerak emas, yopiq naychada o'tadi va kontaminatsiya xavfi kamayadi. Natija bir necha soatda. Eng ko'p ishlatiladigan tashxis shakli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mahsulotni tahlil qilish",
+   "content": [
+    "An'anaviy PZR da mahsulot agaroza yoki poliakrilamid gel elektroforezida o'lchami bilan tahlil qilinadi, bo'yoq (etidiy bromid yoki xavfsiz alternativ) bilan ko'rsatiladi. Kutilgan uzunlikdagi chiziq musbat natija. Qo'shimcha chiziqlar nospesifik mahsulot. [1, 2]",
+    "Sekvenirlash mahsulot ketma-ketligini tasdiqlaydi. Zamonaviy tizimlarda tahlil avtomatik. Natija nazorat bilan solishtiriladi, talqin qilinadi va hujjatlashtiriladi. Polimeraza zanjir reaksiyasi turli variantlarga ega: ichki, multipleks, miqdoriy. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Nazorat va sifat",
+   "content": [
+    "Har ishda musbat nazorat (nishon bor), manfiy nazorat (nishonsiz suv) va ichki nazorat bo'lishi shart. Musbat nazorat reaksiya ishlashini, manfiy nazorat kontaminatsiyani, ichki nazorat ingibitor va ekstraksiya sifatini ko'rsatadi. [2, 3]",
+    "Reagentlar muddati, asbob kalibrovkasi va xodimlar malakasi nazorat qilinadi. Natijalar sifat nazorati diagrammalarida kuzatiladi. Tashqi sifat baholash dasturlarida ishtirok etiladi. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Kontaminatsiya va uni oldini olish",
+   "content": [
+    "PZR juda sezgir, shu sababli oldingi reaksiya mahsuloti (amplikon) kontaminatsiyasi noto'g'ri musbat natija beradi. Oldini olish: laboratoriya zonalarini ajratish (reagent tayyorlash, namuna, kuchaytirish, tahlil), bir yo'nalishli ish oqimi, filtr uchli pipetka. [2, 3]",
+    "Uratsil-DNK-glikozilaza tizimi oldingi amplikonlarni parchalaydi. Sirtlar dezinfeksiya qilinadi, ochilgan naychalar kuchaytirishdan keyin ochilmaydi (real vaqtli usulda). Xodimlar zonadan zonaga o'tishda kiyim va qo'lqop almashtiradi. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Qo'llanishi",
+   "content": [
+    "PZR virusologiyada infeksiyani aniqlash, virus yuklamasini o'lchash (OIV, gepatit B va C), genotiplash (papilloma, gepatit C), dori chidamliligini aniqlash, sekvenirlash va epidemiologik kuzatuvda ishlatiladi. U kulturaga nisbatan tez va sezgir. [1, 2]",
+    "Shuningdek PZR genetik kasalliklarni, onkologiyani, sud tibbiyotini, mikrobiologiyani va fundamental tadqiqotlarni qamrab oladi. COVID-19 pandemiyasida eng asosiy tashxis usuli bo'ldi. Zamonaviy variantlar: raqamli PZR, izotermik kuchaytirish. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "PZR faqat nuklein kislotani aniqlaydi, virus tirikligi yoki yuqumliligini bildirmaydi. Nishon ketma-ketligi mutatsiyaga uchrasa, praymerlar bog'lanmay, noto'g'ri manfiy natija mumkin. Ingibitorlar natijani buzadi. [1, 8]",
+    "Usul uskunalar, reagentlar va malakali xodim talab qiladi. Namuna sifati va kontaminatsiya xavfi hal qiluvchi. Natijani klinik va epidemiologik ma'lumot bilan baholash zarur. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Polimeraza zanjir reaksiyasi denaturatsiya (94–95 °C), praymerlar birikishi (50–65 °C) va uzayish (72 °C) bosqichlarini 25–40 marta takrorlab, nishon DNK ni eksponensial ko'paytiradi. RNK viruslari uchun teskari transkripsiya qo'shiladi, real vaqtli variant miqdorlaydi, nazorat va kontaminatsiyadan himoya natija ishonchliligini ta'minlaydi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016."
+ ]
+}

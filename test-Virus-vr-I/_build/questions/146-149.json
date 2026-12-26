@@ -1,0 +1,450 @@
+{
+ "146": [
+  {
+   "q": "Biologik himoya patogen materialni nimadan saqlaydi?",
+   "c": "Ruxsatsiz ishlatishdan",
+   "w": [
+    "Harorat buzilishidan",
+    "Elektr uzilishidan",
+    "Suv va yong'indan"
+   ],
+   "x": "«Biologik himoya patogen materialni o'g'irlash, suiiste'mol qilish yoki ruxsatsiz ishlatishdan saqlaydi»"
+  },
+  {
+   "q": "Xavfni baholash natijalarini kim tasdiqlaydi?",
+   "c": "Rahbariyat",
+   "w": [
+    "Komissiya",
+    "Ishlatuvchi xodim",
+    "Qabul qiluvchi"
+   ],
+   "x": "«Natijalar hujjatlashtiriladi va rahbariyat tomonidan tasdiqlanadi»"
+  },
+  {
+   "q": "Saqlash tizimini kim nazorat qiladi?",
+   "c": "Mas'ul va laboratoriya rahbari",
+   "w": [
+    "Saqlovchi va o'rinbosar",
+    "Ishlatuvchi va saqlovchi",
+    "Komissiya va rahbariyat"
+   ],
+   "x": "«Biologik xavfsizlik mas'uli va laboratoriya rahbari nazorat qiladi»"
+  },
+  {
+   "q": "Mas'ul shaxs ro'yxat yuritishdan tashqari nimani boshqaradi?",
+   "c": "Kirishni",
+   "w": [
+    "Yo'q qilishni",
+    "Jo'natmani",
+    "Avtoklavlashni"
+   ],
+   "x": "«Mas'ul shaxs ro'yxatni yuritadi, kirishni boshqaradi, ishlatishni nazorat qiladi»"
+  },
+  {
+   "q": "Patogen materiallar qanday joyda saqlanadi?",
+   "c": "Qulflanadigan muzlatgich yoki seyf",
+   "w": [
+    "Zaxira saqlash xonasi",
+    "Boshqa muzlatgich",
+    "Boshqa materiallar bilan aralash"
+   ],
+   "x": "«Materiallar maxsus belgilangan, qulflanadigan muzlatgich, sovutgich, saqlash xonasi yoki seyfda saqlanadi»"
+  },
+  {
+   "q": "Begonalarni saqlash joyida kim kuzatadi?",
+   "c": "Kuzatuvchi",
+   "w": [
+    "Saqlovchi",
+    "Mas'ul shaxs",
+    "Video kuzatuv"
+   ],
+   "x": "«Begonalar kuzatuvchi bilan kiradi va yozib boriladi»"
+  },
+  {
+   "q": "Inventarizatsiya amaldagi miqdorni nima bilan solishtiradi?",
+   "c": "Ro'yxat",
+   "w": [
+    "Harorat yozuvlari",
+    "Avariya to'plami",
+    "Tashish qoidalari"
+   ],
+   "x": "«Muntazam inventarizatsiya (odatda yiliga bir marta yoki kerak bo'lganda) amaldagi miqdorni ro'yxat bilan solishtiradi»"
+  },
+  {
+   "q": "Materialni jo'natishda qanday qadoq talab qilinadi?",
+   "c": "Uch qatlamli qadoq",
+   "w": [
+    "Ikki qatlamli qadoq",
+    "Bir qatlamli qadoq",
+    "Germetik qadoq"
+   ],
+   "x": "«Materialni boshqa laboratoriyaga yoki tashqariga yuborish rahbariyat ruxsati, qabul qiluvchining tayyorligi va tashish qoidalariga (uch qatlamli qadoq, hujjatlar) muvofiq»"
+  },
+  {
+   "q": "Harorat kunlik nazorat qilinganda qanday tizim qo'llanadi?",
+   "c": "Datchik va signal tizimi",
+   "w": [
+    "Video kuzatuv tizimi",
+    "Kirish va chiqish jurnali",
+    "Biometrik tizim"
+   ],
+   "x": "«Harorat kunlik nazorat qilinadi, datchik va signal tizimi bilan»"
+  },
+  {
+   "q": "Muzlatgich buzilsa, materiallar qayerga o'tkaziladi?",
+   "c": "Zaxira muzlatgichga",
+   "w": [
+    "Avtoklavga",
+    "Saqlash xonasiga",
+    "Boshqa laboratoriyaga"
+   ],
+   "x": "«Muzlatgich buzilsa, materiallar zaxira muzlatgichga o'tkaziladi»"
+  },
+  {
+   "q": "Yo'q qilishdan keyin qaysi hujjat tuziladi?",
+   "c": "Dalolatnoma",
+   "w": [
+    "Bayonnoma",
+    "Yozma so'rov",
+    "Kirish jurnali"
+   ],
+   "x": "«Yo'q qilish dalolatnoma bilan hujjatlashtiriladi, ro'yxatdan chiqariladi»"
+  }
+ ],
+ "147": [
+  {
+   "q": "Ebola va Marburg viruslari bilan qaysi darajada ishlanadi?",
+   "c": "BSL-4",
+   "w": [
+    "BSL-1",
+    "BSL-2",
+    "BSL-3"
+   ],
+   "x": "«BSL-4 (hayot uchun xavfli, davolash yo'q viruslar: Ebola, Marburg)»"
+  },
+  {
+   "q": "BSL-3 da qanday patogenlar bilan ishlanadi?",
+   "c": "Jiddiy patogenlar",
+   "w": [
+    "Xavfsiz mikroorganizmlar",
+    "O'rtacha xavfli klinik viruslar",
+    "Davolash yo'q viruslar"
+   ],
+   "x": "«BSL-3 (havo yo'li bilan yuqadigan jiddiy patogenlar, SARS-CoV-2 ko'paytirish)»"
+  },
+  {
+   "q": "Namuna laboratoriyaga qaysi tomondan kiradi?",
+   "c": "Toza tomondan",
+   "w": [
+    "Iflos tomondan",
+    "Chiqindi yo'lidan",
+    "Avtoklav orqali"
+   ],
+   "x": "«namuna toza tomondan kiradi, chiqindi iflos tomondan chiqadi, kesishmasdan»"
+  },
+  {
+   "q": "PZR laboratoriyasi nechta alohida xonaga bo'linadi?",
+   "c": "3 ta xonaga",
+   "w": [
+    "2 ta xonaga",
+    "4 ta xonaga",
+    "5 ta xonaga"
+   ],
+   "x": "«PZR laboratoriyasi bir yo'nalishda uch alohida xonaga (namuna tayyorlash, reagent aralashtirish, amplifikatsiya va tahlil) bo'linadi»"
+  },
+  {
+   "q": "BSL-3 da havo almashinuvi soatiga necha marta bo'ladi?",
+   "c": "Soatiga 6–12 marta",
+   "w": [
+    "Soatiga 2–6 marta",
+    "Soatiga 12–20 marta",
+    "Soatiga 1–3 marta"
+   ],
+   "x": "«havo qayta aylantirilmaydi, chiqayotgan havo HEPA filtr orqali tashqariga chiqariladi. Havo almashinuvi soatiga 6–12 marta»"
+  },
+  {
+   "q": "Yuqori darajali laboratoriyalarda qanday bosim saqlanadi?",
+   "c": "Manfiy bosim",
+   "w": [
+    "Musbat bosim",
+    "Bosim farqi",
+    "Doimiy bosim"
+   ],
+   "x": "«Yuqori darajali laboratoriyalar ichida boshqa xonalarga nisbatan manfiy bosim saqlanadi»"
+  },
+  {
+   "q": "Yuqori xavfli viruslar bilan ishda qaysi sinf shkafi ishlatiladi?",
+   "c": "III sinf",
+   "w": [
+    "I sinf",
+    "II sinf",
+    "IV sinf"
+   ],
+   "x": "«Yuqumli material bilan ish biologik xavfsizlik shkafida (II sinf, aerozol xavfida; III sinf, yuqori xavfli viruslarda) o'tkaziladi»"
+  },
+  {
+   "q": "BSL-3 laboratoriyasidagi avtoklav nechta eshikli bo'ladi?",
+   "c": "Ikki eshikli",
+   "w": [
+    "Bir eshikli",
+    "Uch eshikli",
+    "Eshiksiz"
+   ],
+   "x": "«Avtoklav laboratoriya ichida yoki unga yaqin (BSL-3 da ikki eshikli, devor orqali, ifloslangan tomondan yuklash, toza tomondan olish) joylashtiriladi»"
+  },
+  {
+   "q": "Laboratoriya kiyimi qayerga chiqarilmaydi?",
+   "c": "Ish xonasidan tashqariga",
+   "w": [
+    "Kiyim almashtirish xonasiga",
+    "Saqlash va avtoklav xonasiga",
+    "Dush va avtoklav xonasiga"
+   ],
+   "x": "«Laboratoriya kiyimi ish xonasidan tashqariga chiqarilmaydi»"
+  },
+  {
+   "q": "BSL-4 da xodimlar qanday kostyumda ishlaydi?",
+   "c": "Musbat bosimli kostyumda",
+   "w": [
+    "Manfiy bosimli kostyumda",
+    "Yopiq xalatda",
+    "Himoya kiyimsiz"
+   ],
+   "x": "«BSL-4: alohida bino yoki izolyatsiyalangan zona, kimyoviy dush, kostyumli (musbat bosimli kostyum) yoki III sinf shkaflari»"
+  },
+  {
+   "q": "Laboratoriyani qayta sertifikatlash qanday muddatda o'tkaziladi?",
+   "c": "Yiliga bir marta",
+   "w": [
+    "Yiliga ikki marta",
+    "Yiliga uch marta",
+    "Faqat foydalanishdan oldin"
+   ],
+   "x": "«Muntazam texnik xizmat va qayta sertifikatlash (yiliga bir marta) o'tkaziladi»"
+  }
+ ],
+ "148": [
+  {
+   "q": "OIV genomi qanday nuklein kislotadan iborat?",
+   "c": "Musbat qutbli bir zanjirli RNK",
+   "w": [
+    "Manfiy qutbli bir zanjirli RNK",
+    "Ikki zanjirli DNK",
+    "Bir zanjirli DNK"
+   ],
+   "x": "«Virion ikki nusxa bir xil musbat qutbli bir zanjirli RNK ni (taxminan 9,2 ming nukleotid) saqlaydi»"
+  },
+  {
+   "q": "OIV virionining diametri qancha?",
+   "c": "Taxminan 100–120 nm",
+   "w": [
+    "Taxminan 10–14 nm",
+    "Taxminan 56–70 nm",
+    "Taxminan 20–30 nm"
+   ],
+   "x": "«Virion sharsimon, diametri taxminan 100–120 nm»"
+  },
+  {
+   "q": "gp120 qaysi retseptor bilan bog'lanadi?",
+   "c": "CD4 va koretseptorlar",
+   "w": [
+    "HLA-I va aktin",
+    "APOBEC3G va tetherin",
+    "Integraza va proteaza"
+   ],
+   "x": "«gp120 hujayra retseptori CD4 va koretseptorlar (CCR5, CXCR4) bilan bog'lanadi»"
+  },
+  {
+   "q": "gp41 qaysi jarayonni boshqaradi?",
+   "c": "Membrana qo'shilishini",
+   "w": [
+    "Virion yetilishini",
+    "RNK eksportini",
+    "Transkripsiyani"
+   ],
+   "x": "«gp41 membrana qo'shilishini boshqaradi»"
+  },
+  {
+   "q": "Matriks oqsili virionning qayerida joylashadi?",
+   "c": "Lipid qobiqning ichki yuzasida",
+   "w": [
+    "Konussimon kapsid ichida",
+    "Nukleokapsid ichida",
+    "Qobiqning tashqi yuzasida"
+   ],
+   "x": "«Matriks oqsili (p17, MA) lipid qobiqning ichki yuzasiga yopishgan qatlam hosil qiladi»"
+  },
+  {
+   "q": "Tashxis uchun eng muhim antigen qaysi oqsil?",
+   "c": "Kapsid oqsili p24",
+   "w": [
+    "Matriks oqsili p17",
+    "Nukleokapsid oqsili p7",
+    "Glikoprotein gp41"
+   ],
+   "x": "«p24 eng ko'p virion oqsili va tashxis uchun eng muhim antigen»"
+  },
+  {
+   "q": "RNK dan DNK sintezlaydigan virion fermenti qaysi?",
+   "c": "Teskari transkriptaza",
+   "w": [
+    "Integraza fermenti",
+    "Proteaza fermenti",
+    "Gag poliproteini"
+   ],
+   "x": "«teskari transkriptaza (RT, RNK dan DNK sintezlaydi, RNKaza H faolligi ham bor)»"
+  },
+  {
+   "q": "Darunavir qaysi ferment ingibitori hisoblanadi?",
+   "c": "Proteaza ingibitori",
+   "w": [
+    "Integraza ingibitori",
+    "Kapsid ingibitori",
+    "Kirish ingibitori"
+   ],
+   "x": "«proteaza ingibitorlari (darunavir), integraza ingibitorlari (dolutegravir)»"
+  },
+  {
+   "q": "Enfuvirtid qaysi oqsilga qarshi ta'sir qiladi?",
+   "c": "gp41",
+   "w": [
+    "CCR5",
+    "CD4",
+    "gp120"
+   ],
+   "x": "«maravirok CCR5 uchun, enfuvirtid gp41 uchun, ibalizumab CD4 uchun»"
+  },
+  {
+   "q": "Dezinfeksiyada gipoxlorit qanday konsentratsiyada ishlatiladi?",
+   "c": "0,5 foizli",
+   "w": [
+    "70 foizli",
+    "10 foizli",
+    "1 foizli"
+   ],
+   "x": "«dezinfeksiyada 0,5 foizli gipoxlorit va 70 foizli spirt ishlatiladi»"
+  },
+  {
+   "q": "Lipid qobiq OIV ni nimaga sezgir qiladi?",
+   "c": "Dezinfektantlar va quritishga",
+   "w": [
+    "Antitelolarga va glikozillanishga",
+    "Proteaza ingibitorlariga",
+    "Kirish ingibitorlariga"
+   ],
+   "x": "«Lipid qobiq virusni dezinfektantlar (spirt, sovun) va quritishga sezgir qiladi»"
+  }
+ ],
+ "149": [
+  {
+   "q": "Kana ensefaliti virusining diametri qancha?",
+   "c": "Taxminan 40–50 nm",
+   "w": [
+    "Taxminan 20–30 nm",
+    "Taxminan 80–100 nm",
+    "Taxminan 11 ming nm"
+   ],
+   "x": "«Flavivirus avlodiga mansub qobiqli, sharsimon (40–50 nm), musbat qutbli bir zanjirli RNK (taxminan 11 ming nukleotid)»"
+  },
+  {
+   "q": "Yevropa subtipida o'lim qancha foizni tashkil qiladi?",
+   "c": "1–2 foiz",
+   "w": [
+    "20 foizgacha",
+    "10 foizgacha",
+    "5 foizgacha"
+   ],
+   "x": "«Yevropa (TBEV-Eu, kasallik yengilroq, ikki fazali, o'lim 1–2 foiz)»"
+  },
+  {
+   "q": "Qaysi subtipda surunkali shakllar ehtimoli bor?",
+   "c": "Sibir subtipida",
+   "w": [
+    "Yevropa subtipida",
+    "Uzoq Sharq subtipida",
+    "Omsk subtipida"
+   ],
+   "x": "«Sibir (TBEV-Sib, surunkali shakllar ehtimoli)»"
+  },
+  {
+   "q": "Kanalar virusni qaysi yo'l bilan saqlaydi?",
+   "c": "Transstadial va transovarial",
+   "w": [
+    "Alimentar va aerozol",
+    "Qon quyish va ezilish",
+    "Qushlar va kemiruvchilar"
+   ],
+   "x": "«Kanalar virusni transstadial va transovarial saqlaydi»"
+  },
+  {
+   "q": "Tabiiy o'choqda virus rezervuari kim hisoblanadi?",
+   "c": "Mayda kemiruvchilar",
+   "w": [
+    "Yirik hayvonlar",
+    "Qushlar",
+    "Qo'y va sigir"
+   ],
+   "x": "«Rezervuar: mayda kemiruvchilar (tabiiy o'choqda virus aylanishi), yirik hayvonlar kanalarni oziqlantiradi»"
+  },
+  {
+   "q": "Kana chaqishidan keyingi ikkinchi yuqish yo'li qaysi?",
+   "c": "Xom sut orqali alimentar",
+   "w": [
+    "Odamdan odamga",
+    "Laboratoriya aerozoli orqali",
+    "Qon quyish orqali"
+   ],
+   "x": "«Ikkinchi yo'l zararlangan xom sut (echki, qo'y, sigir) va sut mahsulotlari bilan alimentar»"
+  },
+  {
+   "q": "Inkubatsiya davri qancha davom etadi?",
+   "c": "7–14 kun",
+   "w": [
+    "2–7 kun",
+    "3–5 kun",
+    "14–28 kun"
+   ],
+   "x": "«Inkubatsiya 7–14 kun (2–28). Birinchi faza (virus faza): isitma, bosh og'rig'i, holsizlik, mushak og'rig'i, 2–7 kun»"
+  },
+  {
+   "q": "Tashxisning asosiy serologik usuli qaysi?",
+   "c": "IFT bilan IgM va IgG aniqlash",
+   "w": [
+    "RT-PZR bilan RNK aniqlash",
+    "Sichqonda virus ajratish",
+    "Kanani PZR bilan tekshirish"
+   ],
+   "x": "«Asosiy usul zardobda va orqa miya suyuqligida TBEV ga qarshi IgM va IgG antitelolarini IFT bilan aniqlash»"
+  },
+  {
+   "q": "RT-PZR ikkinchi fazada nega ko'pincha manfiy bo'ladi?",
+   "c": "Viremiya tugaydi",
+   "w": [
+    "Antitelolar bog'laydi",
+    "Antitelolar ko'payadi",
+    "Virus nobud bo'ladi"
+   ],
+   "x": "«Birinchi faza oxiriga kelib viremiya tugaydi, ikkinchi fazada RNK qonda ko'pincha aniqlanmaydi»"
+  },
+  {
+   "q": "Orqa miya suyuqligida pleotsitoz qancha bo'ladi?",
+   "c": "10–500 hujayra/mkl",
+   "w": [
+    "2–28 hujayra/mkl",
+    "20–50 hujayra/mkl",
+    "50–500 hujayra/mkl"
+   ],
+   "x": "«Orqa miya suyuqligida limfotsitar pleotsitoz (10–500 hujayra/mkl), oqsil biroz oshgan, glyukoza me'yorda»"
+  },
+  {
+   "q": "Kana ensefalitida davo qanday bo'ladi?",
+   "c": "Qo'llab-quvvatlovchi davo",
+   "w": [
+    "Maxsus antiviral davo",
+    "Antibiotik bilan davo",
+    "Kortikosteroid bilan davo"
+   ],
+   "x": "«Maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi: yotoq rejimi, suyuqlik, isitma tushirish, miya shishi davolash»"
+  }
+ ]
+}

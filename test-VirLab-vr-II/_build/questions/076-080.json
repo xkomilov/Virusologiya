@@ -1,0 +1,562 @@
+{
+ "076": [
+  {
+   "q": "Qisqa muddatli saqlash (kunlar-haftalar) qayerda amalga oshiriladi?",
+   "c": "Sovutgichda",
+   "w": [
+    "Muzlatgichda",
+    "Suyuq azotda",
+    "Quruq muzda"
+   ],
+   "x": "«Qisqa muddatli saqlash (kunlar-haftalar) sovutgichda (2–8 °C), o'rta muddatli (oylar) minus 20 °C da»"
+  },
+  {
+   "q": "Oddiy muzlatgich o'rta muddat saqlash uchun qaysi viruslarga yetarli emas?",
+   "c": "RNK viruslariga",
+   "w": [
+    "DNK viruslariga",
+    "Qobiqsiz viruslarga",
+    "Vaksina shtammlariga"
+   ],
+   "x": "«Oddiy muzlatgich ko'p virus namunalari uchun o'rta muddat yetarli, lekin RNK viruslari uchun yetarli emas.»"
+  },
+  {
+   "q": "Suyuq azot bug'lanib kislorodni siqib chiqargani uchun kislorod miqdorini qaysi vosita nazorat qiladi?",
+   "c": "Kislorod sensori",
+   "w": [
+    "Harorat datchigi",
+    "Harorat yozuvchisi",
+    "Yuz himoyasi"
+   ],
+   "x": "«Xavfsizlik: azot bug'lanib kislorodni siqib chiqaradi, shuning uchun shamollatish, kislorod sensori va yuz himoyasi zarur.»"
+  },
+  {
+   "q": "Muzlatib quritish virusni qayerda suvsizlantiradi?",
+   "c": "Vakuumda",
+   "w": [
+    "Sovutgichda",
+    "Muzlatgichda",
+    "Suyuq azotda"
+   ],
+   "x": "«Muzlatib quritish virusni vakuumda suvsizlantiradi, natijada u xona yoki sovutgich haroratida uzoq saqlanadi, tashish oson.»"
+  },
+  {
+   "q": "Quyidagi viruslardan qaysi biri qobiqli viruslarga kiradi?",
+   "c": "Gripp",
+   "w": [
+    "Rinovirus",
+    "Entero",
+    "Adeno"
+   ],
+   "x": "«Qobiqli viruslar (gripp, gerpes, OIV, koronavirus) harorat o'zgarishiga va muzlatish-eritishga sezgir»"
+  },
+  {
+   "q": "Muzlatish muhitida glitserin qancha miqdorgacha ishlatiladi?",
+   "c": "10 foizgacha",
+   "w": [
+    "5 foizgacha",
+    "5–10 foiz",
+    "30 foizgacha"
+   ],
+   "x": "«Muzlatish muhiti virusni muz kristallaridan himoya qiladi: glitserin (10 foizgacha), DMSO (5–10 foiz), saxaroza»"
+  },
+  {
+   "q": "Elektr uzilishiga qarshi zaxira muzlatgich va generator bilan birga nima mavjud bo'ladi?",
+   "c": "Quruq muz",
+   "w": [
+    "Avtomatik eritish",
+    "Harorat jurnali",
+    "Ro'yxat xaritasi"
+   ],
+   "x": "«Elektr uzilishiga qarshi zaxira generator, zaxira muzlatgich va quruq muz mavjud bo'ladi.»"
+  },
+  {
+   "q": "Ro'yxat yuritishda muddatli yaroqlilik sinovi qaysi atama bilan yuritiladi?",
+   "c": "Viabillik",
+   "w": [
+    "Titr",
+    "Passaj",
+    "Aliqvot"
+   ],
+   "x": "«Materialning chiqarilishi va ishlatilishi jurnalda. Muddatli yaroqlilik sinovi (viabillik) o'tkaziladi.»"
+  },
+  {
+   "q": "Nima uchun shtamm passajlari soni cheklanadi?",
+   "c": "Mutatsiyalarga olib keladi",
+   "w": [
+    "Namunalarni buzadi",
+    "Identifikatsiyani buzadi",
+    "Harorat o'zgaradi"
+   ],
+   "x": "«Passajlar soni cheklanadi, chunki ko'p passaj mutatsiyalarga olib keladi.»"
+  },
+  {
+   "q": "Krioprobirka qachon portlashi mumkin?",
+   "c": "Azotdan chiqqach",
+   "w": [
+    "Quruq muzdan chiqqach",
+    "Sovutgichdan chiqqach",
+    "Vakuumdan chiqqach"
+   ],
+   "x": "«Krioprobirka portlashi mumkin (azotdan chiqqach), shuning uchun himoya qalqoni kerak.»"
+  },
+  {
+   "q": "Harorat signal tizimi kimga xabar beradi?",
+   "c": "Mas'ul xodimga",
+   "w": [
+    "Qabul qiluvchiga",
+    "Ikkinchi xodimga",
+    "Referens markazga"
+   ],
+   "x": "«Harorat signal tizimi mas'ul xodimga xabar beradi, tungi va dam olish kunlari ham.»"
+  }
+ ],
+ "077": [
+  {
+   "q": "RNK viruslari Baltimor tasnifida qaysi guruhlarga kiradi?",
+   "c": "III–VI guruhlar",
+   "w": [
+    "I–III guruhlar",
+    "II–V guruhlar",
+    "III–V guruhlar"
+   ],
+   "x": "«teskari transkripsiyali (OIV, HTLV) guruhlarga bo'linadi. Baltimor tasnifida III–VI guruhlar.»"
+  },
+  {
+   "q": "Musbat qutbli RNK genomi hujayrada qanday vazifani bajaradi?",
+   "c": "mRNK vazifasini",
+   "w": [
+    "Transkriptaza vazifasini",
+    "Proteaza vazifasini",
+    "Integraza vazifasini"
+   ],
+   "x": "«Musbat qutbli genom to'g'ridan-to'g'ri mRNK vazifasini bajaradi: hujayraga kirgach darhol translyatsiya qilinadi»"
+  },
+  {
+   "q": "Manfiy qutbli RNK virioni ichida qaysi ferment bo'ladi?",
+   "c": "RNK-bog'liq RNK-polimeraza",
+   "w": [
+    "DNK-bog'liq RNK-polimeraza",
+    "Nukleoprotein",
+    "Ribonukleoprotein"
+   ],
+   "x": "«virionning ichida RNK-bog'liq RNK-polimeraza (transkriptaza) bo'ladi va hujayraga u bilan kiradi.»"
+  },
+  {
+   "q": "Rotavirus genomi nechta segmentdan iborat?",
+   "c": "11 segment",
+   "w": [
+    "2 segment",
+    "10 segment",
+    "30 segment"
+   ],
+   "x": "«Ikki zanjirli RNK viruslari (rotavirus, reovirus) segmentli genomga (rotavirusda 11 segment) ega.»"
+  },
+  {
+   "q": "Retroviruslar nechta nusxa musbat qutbli RNKga ega?",
+   "c": "Ikki nusxa",
+   "w": [
+    "Bir nusxa",
+    "Segmentli genom",
+    "Musbat zanjir"
+   ],
+   "x": "«Retroviruslar (OIV) ikki nusxa musbat qutbli RNKga ega, teskari transkriptaza yordamida RNKdan DNK hosil qiladi»"
+  },
+  {
+   "q": "Qaysi virus eng katta RNK genomiga ega?",
+   "c": "Koronavirus",
+   "w": [
+    "Gripp",
+    "Rotavirus",
+    "Ebola"
+   ],
+   "x": "«RNK viruslarining genomi odatda kichik: 2–30 ming nukleotid (koronavirus 30 ming, eng katta RNK genomi).»"
+  },
+  {
+   "q": "Koronaviruslarda polimeraza xatosini qaysi ferment tuzatadi?",
+   "c": "Ekzonukleaza",
+   "w": [
+    "Proteaza",
+    "Transkriptaza",
+    "Polimeraza"
+   ],
+   "x": "«faolligiga ega emas (koronaviruslar bundan mustasno, ekzonukleaza bor)»"
+  },
+  {
+   "q": "Bir bemordagi bir-biriga yaqin variantlar to'dasi nima deb ataladi?",
+   "c": "Kvazituryalar",
+   "w": [
+    "Provirus",
+    "Satellitlar",
+    "Viroidlar"
+   ],
+   "x": "«viruslar bir bemorda bir-biriga yaqin, lekin bir xil bo'lmagan variantlar to'dasi (kvazituryalar) bo'lib mavjud bo'ladi.»"
+  },
+  {
+   "q": "Segmentlarni almashish qanday atanadi?",
+   "c": "Reassortatsiya",
+   "w": [
+    "Rekombinatsiya",
+    "Replikatsiya",
+    "Translyatsiya"
+   ],
+   "x": "«Rekombinatsiya (RNK zanjirlarini almashish: koronavirus, enterovirus, OIV) va reassortatsiya (segmentlarni almashish: gripp, rotavirus) yangi variantlar hosil qiladi»"
+  },
+  {
+   "q": "Antigen o'zgaruvchanligi tufayli immunitetdan qaysi virus qochadi?",
+   "c": "Gripp",
+   "w": [
+    "Qizamiq",
+    "Qizilcha",
+    "Rotavirus"
+   ],
+   "x": "«Gripp (drift va shift), OIV, gepatit C, koronaviruslar antigen o'zgaruvchanligi tufayli immunitetdan qochadi»"
+  },
+  {
+   "q": "Remdesivir qaysi dori nishoniga ta'sir qiladi?",
+   "c": "Viruslar RNK-polimerazasi",
+   "w": [
+    "Teskari transkriptaza",
+    "Integraza",
+    "Neyraminidaza"
+   ],
+   "x": "«Viruslar RNK-polimerazasi (remdesivir, sofosbuvir, favipiravir), teskari transkriptaza (tenofovir, zidovudin), proteaza (nirmatrelvir, darunavir)»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Edvard Jenner sigir chechagi materialini bolaga qaysi yilda yuborgan?",
+   "c": "1796 yilda",
+   "w": [
+    "1885 yilda",
+    "1892 yilda",
+    "1898 yilda"
+   ],
+   "x": "«1796 yilda ingliz shifokori Edvard Jenner sigir chechagi materialini bolaga yuborib, inson chechakdan himoyalanishini ko'rsatdi.»"
+  },
+  {
+   "q": "Lui Paster birinchi laborator vaksinani qaysi kasallik uchun yaratdi?",
+   "c": "Quturish",
+   "w": [
+    "Chechak",
+    "Poliomielit",
+    "Sariq isitma"
+   ],
+   "x": "«quturish uchun birinchi laborator vaksinani (1885, Jozef Meyster bolasida) yaratdi»"
+  },
+  {
+   "q": "Yuqumli kasallik sababini isbotlash mezonlarini kim ishlab chiqdi?",
+   "c": "Robert Kox",
+   "w": [
+    "Lui Paster",
+    "Edvard Jenner",
+    "Dmitriy Ivanovskiy"
+   ],
+   "x": "«Robert Kox mikrobiologiyaning asosiy usullarini (sof kultura, bo'yash) yaratdi va yuqumli kasalliklar sababini isbotlash mezonlarini (Kox postulatlari) ishlab chiqdi.»"
+  },
+  {
+   "q": "Dmitriy Ivanovskiy 1892 yilda qaysi kasallik qo'zg'atuvchisini o'rgandi?",
+   "c": "Tamaki mozaikasi",
+   "w": [
+    "Oyoq-og'iz kasalligi",
+    "Tovuq sarkomasi",
+    "Sariq isitma"
+   ],
+   "x": "«1892 yilda rus olimi Dmitriy Ivanovskiy tamaki mozaika kasalligi qo'zg'atuvchisi bakteriyalarni ushlovchi chinni filtrdan o'tishini ko'rsatdi.»"
+  },
+  {
+   "q": "Beyerink 1898 yilda qaysi tushunchani ilmiy muomalaga kiritdi?",
+   "c": "Virus tushunchasini",
+   "w": [
+    "Vaksina tushunchasini",
+    "Postulat tushunchasini",
+    "Miazma tushunchasini"
+   ],
+   "x": "«tushunchasini ilmiy muomalaga kiritdi.»"
+  },
+  {
+   "q": "Bakteriofaglarni kimlar kashf etdi?",
+   "c": "Tuort va d'Erell",
+   "w": [
+    "Leffler va Frosh",
+    "Xershi va Chase",
+    "Enders va Uoller"
+   ],
+   "x": "«Frederik Tuort (1915) va Feliks d'Erell (1917) bakteriyalarni yo'qotuvchi viruslar — bakteriofaglarni kashf etdi.»"
+  },
+  {
+   "q": "Hujayra kulturasida poliovirusni 1949 yilda kimlar ko'paytirdi?",
+   "c": "Enders, Uoller, Robbins",
+   "w": [
+    "Jonas Sol va Sabin",
+    "Tuort va d'Erell",
+    "Leffler va Frosh"
+   ],
+   "x": "«Enders, Uoller va Robbins (1949) hujayra kulturasida poliovirusni ko'paytirdi (Nobel mukofoti, 1954).»"
+  },
+  {
+   "q": "Inaktivlangan poliomielit vaksinasini 1955 yilda kim yaratdi?",
+   "c": "Jonas Sol",
+   "w": [
+    "Albert Sabin",
+    "Lui Paster",
+    "Robert Gallo"
+   ],
+   "x": "«Jonas Sol 1955 yilda inaktivlangan, Albert Sabin 1960-yillarda jonli og'iz poliomielit vaksinasini yaratdi.»"
+  },
+  {
+   "q": "Elektron mikroskopni kim yaratdi?",
+   "c": "Ernst Ruska",
+   "w": [
+    "Uendell Stenli",
+    "Frederik Tuort",
+    "Xovard Temin"
+   ],
+   "x": "«Ernst Ruska va hamkasblari 1931–1933 yillarda elektron mikroskopni yaratdi. 1939 yilda tamaki mozaika virusi birinchi marta ko'rindi.»"
+  },
+  {
+   "q": "Teskari transkriptazani 1970 yilda kimlar kashf etdi?",
+   "c": "Baltimor va Temin",
+   "w": [
+    "Xershi va Chase",
+    "Uotson va Krik",
+    "Epshteyn va Barr"
+   ],
+   "x": "«Devid Baltimor va Xovard Temin 1970 yilda teskari transkriptazani kashf etdi»"
+  },
+  {
+   "q": "PZRni 1983 yilda kim ixtiro qildi?",
+   "c": "Keri Mullis",
+   "w": [
+    "Frederik Sanger",
+    "Peyton Rous",
+    "Devid Baltimor"
+   ],
+   "x": "«Keri Mullis 1983 yilda PZRni ixtiro qildi (Nobel, 1993), Frederik Sanger DNK sekvenslash usulini yaratdi (Nobel, 1980).»"
+  }
+ ],
+ "079": [
+  {
+   "q": "Tug'ma javob qaysi vaqtda ishga tushadi?",
+   "c": "Daqiqalar-soatlarda",
+   "w": [
+    "Birinchi haftada",
+    "Umr bo'yi",
+    "Hafta davomida"
+   ],
+   "x": "«Tug'ma javob birinchi daqiqalar-soatlarda ishga tushadi. Hujayra ichidagi retseptorlar (RIG-I, TLR3, TLR7, cGAS) virus nuklein kislotasini taniydi»"
+  },
+  {
+   "q": "Virusga qarshi asosiy tug'ma omil bo'lgan interferonlar qaysi turlarga kiradi?",
+   "c": "I va III tur",
+   "w": [
+    "II va III tur",
+    "I va II tur",
+    "II va IV tur"
+   ],
+   "x": "«I va III tur interferonlar virusga qarshi asosiy tug'ma omil»"
+  },
+  {
+   "q": "Neytrallovchi antitelolar virusning nimasiga bog'lanadi?",
+   "c": "Virus yuzasi oqsillariga",
+   "w": [
+    "Virus nuklein kislotasiga",
+    "Hujayra yuzasi retseptoriga",
+    "Virus peptidi kompleksiga"
+   ],
+   "x": "«Antitelolar virus yuzasi oqsillariga bog'lanib, retseptor bog'lanishi yoki membrana qo'shilishini to'sadi (neytralizatsiya).»"
+  },
+  {
+   "q": "CD8 T-hujayralar zararlangan hujayrani qaysi moddalar bilan o'ldiradi?",
+   "c": "Perforin va granzimlar",
+   "w": [
+    "Interferon va TNF",
+    "Antitelo va komplement",
+    "Sitokin va interferon"
+   ],
+   "x": "«hujayrani perforin va granzimlar yoki Fas yo'li bilan o'ldiradi.»"
+  },
+  {
+   "q": "CD4 T-yordamchilar B-hujayralarga nimada yordam beradi?",
+   "c": "Antitelo ishlab chiqarishda",
+   "w": [
+    "Perforin ishlab chiqarishda",
+    "Interferon yo'lini to'sishda",
+    "Membrana qo'shilishini to'sishda"
+   ],
+   "x": "«CD4 T-yordamchilar B-hujayralarga antitelo ishlab chiqarishda (Tfh), CD8 T-hujayralarga yordam beradi»"
+  },
+  {
+   "q": "Shilliq qavatda birinchi chiziqni qaysi antitelo ta'minlaydi?",
+   "c": "Sekretor IgA",
+   "w": [
+    "IgG antitelo",
+    "IgM antitelo",
+    "Komplement"
+   ],
+   "x": "«Shilliq qavatdagi sekretor IgA, mahalliy T-hujayralar (to'qima xotira hujayralari) va interferon birinchi chiziqni ta'minlaydi.»"
+  },
+  {
+   "q": "Qaysi infeksiyalarda immun xotira umr bo'yi saqlanadi?",
+   "c": "Qizamiq va suvchechak",
+   "w": [
+    "Gripp va koronavirus",
+    "Gripp va OIV",
+    "Gepatit C va gripp"
+   ],
+   "x": "«Davomiylik virus turiga bog'liq: qizamiq va suvchechak uzoq (umr bo'yi), gripp va koronaviruslar uchun qisqa»"
+  },
+  {
+   "q": "Qaysi virus MHC-I ni kamaytirib immun nazoratdan qochadi?",
+   "c": "Sitomegalovirus",
+   "w": [
+    "Gripp virusi",
+    "Qizamiq virusi",
+    "Gepatit B virusi"
+   ],
+   "x": "«MHC-I ni kamaytirish (sitomegalovirus, OIV Nef), interferon yo'lini to'sish (NS1, VP35)»"
+  },
+  {
+   "q": "Gepatit B va C da immunokomplekslar qaysi holatlarni chaqiradi?",
+   "c": "Vaskulit va glomerulonefrit",
+   "w": [
+    "Opportunistik infeksiyalar",
+    "Sitokin to'foni",
+    "Qayta faollashish"
+   ],
+   "x": "«immunokomplekslar (gepatit B, C da vaskulit, glomerulonefrit), autoimmunitet (infeksiyadan keyin).»"
+  },
+  {
+   "q": "Himoya korrelyatlari nimani baholaydi?",
+   "c": "Vaksina samarasini",
+   "w": [
+    "Virus titrini",
+    "Infeksiya bosqichini",
+    "Immun tanqislikni"
+   ],
+   "x": "«Himoya korrelyatlari (anti-HBs, qizamiq antitelolari) vaksina samarasini baholaydi.»"
+  },
+  {
+   "q": "Qaysi vosita zudlik bilan himoya beradi?",
+   "c": "Passiv immunitet",
+   "w": [
+    "Immun xotira",
+    "Booster dozalar",
+    "Sekretor IgA"
+   ],
+   "x": "«Passiv immunitet (immunoglobulin, monoklonal antitelolar) zudlik bilan himoya beradi.»"
+  }
+ ],
+ "080": [
+  {
+   "q": "Faol immunitet qancha vaqtda rivojlanadi?",
+   "c": "Bir necha hafta",
+   "w": [
+    "Bir necha daqiqa",
+    "Bir necha soat",
+    "Bir necha oy"
+   ],
+   "x": "«Faol immunitet sekin rivojlanadi (bir necha hafta), lekin uzoq davom etadi va immun xotira hosil qiladi.»"
+  },
+  {
+   "q": "Tirik susaytirilgan vaksina turiga qaysi vaksina kiradi?",
+   "c": "Qizamiq",
+   "w": [
+    "Gepatit A",
+    "Quturish",
+    "Gepatit B"
+   ],
+   "x": "«Tirik susaytirilgan (qizamiq, parotit, qizilcha, suvchechak, sariq isitma, Sabin poliomielit, rotavirus)»"
+  },
+  {
+   "q": "Gepatit B vaksinasi uch doza bilan qancha himoya beradi?",
+   "c": "95 foizdan ortiq",
+   "w": [
+    "10 foizdan ortiq",
+    "72 foizdan ortiq",
+    "30 foizdan ortiq"
+   ],
+   "x": "«Gepatit B vaksinasi uch doza bilan 95 foizdan ortiq himoya beradi.»"
+  },
+  {
+   "q": "Adjuvantlar nimani kuchaytiradi?",
+   "c": "Immun javobni",
+   "w": [
+    "Antigen miqdorini",
+    "Nojo'ya ta'sirni",
+    "Qamrovni"
+   ],
+   "x": "«Adjuvantlar (alyuminiy tuzlari, MF59, AS04) immun javobni kuchaytiradi, antigen miqdorini kamaytiradi.»"
+  },
+  {
+   "q": "Qizamiq uchun jamoaviy immunitet qancha emlash qamrovida hosil bo'ladi?",
+   "c": "95 foiz",
+   "w": [
+    "72 foiz",
+    "30 foiz",
+    "10 foiz"
+   ],
+   "x": "«Aholining yuqori ulushi emlansa (qizamiq uchun 95 foiz), virus tarqalishi to'xtaydi»"
+  },
+  {
+   "q": "Qizamiqda ta'sirdan keyin emlash qancha vaqt ichida himoya beradi?",
+   "c": "72 soat ichida",
+   "w": [
+    "15 daqiqa ichida",
+    "30 daqiqa ichida",
+    "2 soat ichida"
+   ],
+   "x": "«quturish (tishlashdan keyin immunoglobulin bilan birga), gepatit B, qizamiq (72 soat ichida), suvchechak»"
+  },
+  {
+   "q": "Emlashdan keyin qaysi og'ir reaksiya juda kam uchraydi?",
+   "c": "Anafilaksiya",
+   "w": [
+    "Past isitma",
+    "Qizarish",
+    "Og'riq"
+   ],
+   "x": "«Odatda yengil va qisqa: yuborish joyida og'riq, qizarish, past isitma. Og'ir reaksiyalar (anafilaksiya) juda kam»"
+  },
+  {
+   "q": "Tirik vaksinalar qaysi holatda berilmaydi?",
+   "c": "Homiladorlikda",
+   "w": [
+    "Yengil shamollashda",
+    "Past isitmada",
+    "Tug'ilganda"
+   ],
+   "x": "«Tirik vaksinalar og'ir immun tanqisligi va homiladorlikda berilmaydi.»"
+  },
+  {
+   "q": "Sovuq zanjirda qaysi vaksinalar yorug'lik va issiqlikka ayniqsa sezgir?",
+   "c": "Tirik vaksinalar",
+   "w": [
+    "Inaktivlangan vaksinalar",
+    "Subbirlik vaksinalar",
+    "Vektorli vaksinalar"
+   ],
+   "x": "«Buzilgan vaksina ishlatilmaydi. Tirik vaksinalar yorug'lik va issiqlikka ayniqsa sezgir.»"
+  },
+  {
+   "q": "Qizamiq vaksinasi qayerga yuboriladi?",
+   "c": "Teri ostiga",
+   "w": [
+    "Mushak ichiga",
+    "Teri ichiga",
+    "Og'iz orqali"
+   ],
+   "x": "«Vaksina mushak ichiga (gepatit B, gripp), teri ostiga (qizamiq), teri ichiga (BCG) yoki og'iz orqali beriladi.»"
+  },
+  {
+   "q": "Emlashdan keyin antitelo titri past bo'lsa, nima beriladi?",
+   "c": "Qo'shimcha doza",
+   "w": [
+    "Immunoglobulin",
+    "Adjuvant",
+    "Birlamchi doza"
+   ],
+   "x": "«qizamiq, qizilcha va quturish uchun neytrallovchi antitelolar. Titri past bo'lsa, qo'shimcha doza beriladi.»"
+  }
+ ]
+}

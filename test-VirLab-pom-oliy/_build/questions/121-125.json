@@ -1,0 +1,512 @@
+{
+  "121": [
+    {
+      "q": "A guruh streptokokkining asosiy virulentlik omili qaysi?",
+      "c": "M oqsili",
+      "w": [
+        "C-polisaxarid",
+        "Lipoteyxoy kislota",
+        "R oqsili"
+      ],
+      "x": "«M oqsili A guruh streptokokkining asosiy virulentlik omili: fagotsitozga qarshi turadi, 100 dan ortiq serotipga ega.»"
+    },
+    {
+      "q": "Qaysi bakteriya optoxinga sezgir va safroda eriydi?",
+      "c": "Pnevmokokk",
+      "w": [
+        "Viridans streptokokk",
+        "Enterokokk",
+        "S. pyogenes"
+      ],
+      "x": "«Pnevmokokk optoxinga sezgir va safroda eriydi, viridans streptokokklar chidamli.»"
+    },
+    {
+      "q": "Bacitracin diskiga qaysi guruh streptokokklari sezgir?",
+      "c": "A guruh",
+      "w": [
+        "B guruh",
+        "C guruh",
+        "D guruh"
+      ],
+      "x": "«A guruh streptokokklar bacitracin (0,04 birlik) diskiga sezgir (zona), boshqa beta-gemolitik streptokokklar chidamli.»"
+    },
+    {
+      "q": "CAMP-testi qaysi streptokokklar uchun musbat?",
+      "c": "B guruh streptokokklari",
+      "w": [
+        "A guruh streptokokklari",
+        "Pnevmokokk",
+        "Enterokokk"
+      ],
+      "x": "«B guruh streptokokklari (S. agalactiae) stafilokokk beta-gemolizini kuchaytiradi (CAMP omili)»"
+    },
+    {
+      "q": "Qaysi streptolizin kislorodga chidamli va antigen emas?",
+      "c": "Streptolizin S",
+      "w": [
+        "Streptolizin O",
+        "Streptokinaza",
+        "Eritrogen toksin"
+      ],
+      "x": "«streptolizin S (kislorodga chidamli, antigen emas) eritrotsit, leykotsit va trombotsitlarni eritadi.»"
+    },
+    {
+      "q": "Streptokinaza plazminogenni qaysi moddaga aylantiradi?",
+      "c": "Plazminga",
+      "w": [
+        "Fibringa",
+        "Gialuronga",
+        "Peptidoglikanga"
+      ],
+      "x": "«Streptokinaza plazminogenni plazminga aylantirib, fibrinni eritadi va infeksiyani tarqatadi.»"
+    },
+    {
+      "q": "CO2 streptokokklar o'sishiga qanday ta'sir qiladi?",
+      "c": "O'sishni yaxshilaydi",
+      "w": [
+        "O'sishni yaxshilamaydi",
+        "Zanjirni uzun qiladi",
+        "Koloniyani quritadi"
+      ],
+      "x": "«CO2 o'sishni yaxshilaydi.»"
+    },
+    {
+      "q": "Alfa-gemoliz zonasi qanday ko'rinadi?",
+      "c": "To'liqsiz, yashil zona",
+      "w": [
+        "To'liq, tiniq zona",
+        "Gemoliz yo'q",
+        "To'liqsiz, tiniq zona"
+      ],
+      "x": "«alfa-gemoliz (to'liqsiz, yashil zona - viridans, pnevmokokk)»"
+    },
+    {
+      "q": "Lensfild guruhlari qaysi antigen asosida ajratiladi?",
+      "c": "Hujayra devori C-polisaxaridi",
+      "w": [
+        "Hujayra devori M oqsili",
+        "Lipoteyxoy kislota",
+        "Kapsula gialuroni"
+      ],
+      "x": "«Lensfild bo'yicha guruhlar (A, B, C, D, G va boshqa, hujayra devori C-polisaxaridi asosida)»"
+    },
+    {
+      "q": "A guruh streptokokklar qaysi antibiotikka sezgir?",
+      "c": "Benzilpenitsillin",
+      "w": [
+        "Klindamitsin",
+        "Makrolid antibiotik",
+        "Bacitracin disklari"
+      ],
+      "x": "«A guruh streptokokklar benzilpenitsillin va aminopenitsillinlarga sezgir»"
+    }
+  ],
+  "122": [
+    {
+      "q": "Streptolizin O hujayra membranasida nima hosil qiladi?",
+      "c": "Teshik hosil qiladi",
+      "w": [
+        "Kapsula hosil qiladi",
+        "Gemoliz hosil qiladi",
+        "Koloniya hosil qiladi"
+      ],
+      "x": "«Streptolizin O (SLO) kislorodga sezgir, kolesterolga bog'lanib, hujayra membranasida teshik hosil qiladi»"
+    },
+    {
+      "q": "Streptolizin S zardobdagi qaysi moddalar tomonidan inaktivlanadi?",
+      "c": "Lipoproteidlar",
+      "w": [
+        "Antitelolar",
+        "Fibrinogen",
+        "Leykotsitlar"
+      ],
+      "x": "«Zardobdagi lipoproteidlar tomonidan inaktivlanadi.»"
+    },
+    {
+      "q": "Eritrogen toksinlar qaysi omil orqali kodlanadi?",
+      "c": "Lizogen fag",
+      "w": [
+        "Xromosoma",
+        "Kapsula",
+        "Stafilokokk"
+      ],
+      "x": "«Eritrogen toksinlar (SpeA, SpeB, SpeC) pirogen va superantigen xossali, lizogen fag orqali kodlanadi.»"
+    },
+    {
+      "q": "Dik reaksiyasida teriga nima yuboriladi?",
+      "c": "Eritrogen toksinning kichik dozasi",
+      "w": [
+        "Streptolizin O kichik dozasi",
+        "Streptokinaza kichik dozasi",
+        "Gialuronidaza kichik dozasi"
+      ],
+      "x": "«Dik reaksiyasi - eritrogen toksinning kichik dozasini teriga yuborib, qizarish paydo bo'lishini ko'rsatish»"
+    },
+    {
+      "q": "Toksik shok sindromida o'lim darajasi qancha?",
+      "c": "30-60 foiz",
+      "w": [
+        "10-30 foiz",
+        "60-80 foiz",
+        "1-3 foiz"
+      ],
+      "x": "«Ko'pincha yumshoq to'qima infeksiyasi (nekrotik fasiit) bilan. O'lim 30-60 foiz.»"
+    },
+    {
+      "q": "ASLO titri qaysi qiymatdan yuqori bo'lsa patologik hisoblanadi?",
+      "c": "200 IU/ml",
+      "w": [
+        "250 IU/ml",
+        "333 IU/ml",
+        "100 IU/ml"
+      ],
+      "x": "«titr 200 IU/ml dan yuqori (bolalarda 250-333) patologik.»"
+    },
+    {
+      "q": "A guruh streptokokk kapsulasi qaysi moddadan iborat?",
+      "c": "Gialuron kislotasi",
+      "w": [
+        "Peptidoglikan",
+        "Streptokinaza",
+        "Streptolizin O"
+      ],
+      "x": "«A guruh streptokokk kapsulasi gialuron kislotasidan iborat, odam to'qimasiga o'xshashligi sababli immunogen emas.»"
+    },
+    {
+      "q": "Klindamitsin streptokokk toksinlariga qanday ta'sir qiladi?",
+      "c": "Toksin sintezini to'sadi",
+      "w": [
+        "Bakteriyani o'ldiradi",
+        "Fagotsitozni to'sadi",
+        "Eritrotsitlarni eritadi"
+      ],
+      "x": "«penitsillin + klindamitsin (toksin sintezini to'sadi), suyuqlik, venadan immunoglobulin, jarrohlik debridman.»"
+    },
+    {
+      "q": "S5a peptidaza komplementning qaysi omilini parchalaydi?",
+      "c": "Xemotaktik C5a omilini",
+      "w": [
+        "Gialuron kislotasini",
+        "Fibrinni",
+        "Kolesterolni"
+      ],
+      "x": "«S5a peptidaza komplementning xemotaktik C5a omilini parchalab, neytrofillarning jalb qilinishini kamaytiradi.»"
+    },
+    {
+      "q": "Oziq-ovqat zaharlanishining asosiy sababi qaysi enterotoksinlar?",
+      "c": "Stafilokokk enterotoksinlari",
+      "w": [
+        "Streptokokk enterotoksinlari",
+        "Eritrogen toksinlar",
+        "Superantigenlar"
+      ],
+      "x": "«Asosiy zaharlanish stafilokokk enterotoksinlari bilan bog'liq.»"
+    }
+  ],
+  "123": [
+    {
+      "q": "Chaqaloq sepsisi va meningitining sababchisi qaysi?",
+      "c": "S. agalactiae",
+      "w": [
+        "S. pyogenes",
+        "S. pneumoniae",
+        "E. faecium"
+      ],
+      "x": "«S. agalactiae (B guruh) - chaqaloq sepsisi va meningiti, homilador ayollarda infeksiya.»"
+    },
+    {
+      "q": "Rojista (erizipelas) qanday kasallik?",
+      "c": "Terining o'tkir yallig'lanishi",
+      "w": [
+        "Teri osti kletchatkasi yallig'lanishi",
+        "Terining yuza yiringli infeksiyasi",
+        "Yurak klapani yallig'lanishi"
+      ],
+      "x": "«Rojista (erizipelas) - terining o'tkir yallig'lanishi: aniq chegarali qizil, issiq, og'riqli dog', isitma.»"
+    },
+    {
+      "q": "Revmatizm anginadan necha hafta keyin rivojlanadi?",
+      "c": "2-4 hafta",
+      "w": [
+        "5-15 hafta",
+        "7-10 hafta",
+        "10-30 hafta"
+      ],
+      "x": "«Revmatizm (o'tkir revmatik isitma) A guruh streptokokk anginasidan 2-4 hafta keyin yurak (kardit), bo'g'im (artrit), asab (xoreya), teri (halqasimon eritema) zararlanishi.»"
+    },
+    {
+      "q": "Post-streptokokk glomerulonefritda qaysi belgilar paydo bo'ladi?",
+      "c": "Gematuriya, shish, gipertoniya",
+      "w": [
+        "Kardit, artrit, xoreya",
+        "Toshma, isitma, angina",
+        "Pufakchalar, qobiq, selyulit"
+      ],
+      "x": "«immun komplekslar buyrak glomerulalarida cho'kib, gematuriya, shish, gipertoniya chaqiradi.»"
+    },
+    {
+      "q": "Enterokokk infeksiyasida qaysi dorilar davo hisoblanadi?",
+      "c": "Ampitsillin yoki vankomitsin",
+      "w": [
+        "Klindamitsin yoki makrolid",
+        "Sefalosporin yoki makrolid",
+        "Benzatin penitsillin"
+      ],
+      "x": "«Ular ko'p antibiotikka tabiiy chidamli, VRE xavfli. Davo ampitsillin yoki vankomitsin.»"
+    },
+    {
+      "q": "Viridans streptokokklar qaysi kasalliklar sababchisi?",
+      "c": "Tish kariesi, endokardit",
+      "w": [
+        "Rojista, impetigo",
+        "Skarlatina, angina",
+        "Tug'ruq sepsisi, meningit"
+      ],
+      "x": "«Viridans guruhi (S. mutans, S. sanguinis, S. mitis) og'iz mikroflorasi, tish kariesi va infeksion endokardit (yurak klapani) sababchisi.»"
+    },
+    {
+      "q": "B guruh streptokokkining kech shaklida chaqaloqda qaysi kasallik rivojlanadi?",
+      "c": "Meningit",
+      "w": [
+        "Sepsis",
+        "Pnevmoniya",
+        "Rojista"
+      ],
+      "x": "«B guruh streptokokki chaqaloqlarda erta (0-7 kun, sepsis, pnevmoniya) va kech (7 kundan keyin, meningit) kasallik chaqiradi.»"
+    },
+    {
+      "q": "Streptokokk infeksiyasini davolashda tanlangan dori qaysi?",
+      "c": "Penitsillin",
+      "w": [
+        "Makrolid",
+        "Sefalosporin",
+        "Klindamitsin"
+      ],
+      "x": "«Penitsillin (benzilpenitsillin, fenoksimetilpenitsillin, benzatin penitsillin) - tanlangan dori.»"
+    },
+    {
+      "q": "Invaziv A guruh infeksiyasida o'lim darajasi qancha?",
+      "c": "10-30 foiz",
+      "w": [
+        "5-20 foiz",
+        "30-60 foiz",
+        "1-3 foiz"
+      ],
+      "x": "«Invaziv A guruh streptokokk infeksiyasi: bakteriemiya, pnevmoniya, toksik shok, nekrotik fasiit. O'lim 10-30 foiz.»"
+    },
+    {
+      "q": "S. pyogenesning yagona rezervuari kim?",
+      "c": "Odam",
+      "w": [
+        "Hasharot",
+        "Sut",
+        "Tuxum salati"
+      ],
+      "x": "«M-tiplari xilma-xil, virulent. Odam yagona rezervuar.»"
+    }
+  ],
+  "124": [
+    {
+      "q": "Skarlatina toksiniga qarshi antitoksik immunitet qancha saqlanadi?",
+      "c": "Umrbod",
+      "w": [
+        "2-3 hafta",
+        "3-4 hafta",
+        "7-10 kun"
+      ],
+      "x": "«Skarlatina eritrogen toksiniga qarshi antitoksik immunitet umrbod saqlanadi»"
+    },
+    {
+      "q": "M oqsilining nechta tipidan ortiq mavjud?",
+      "c": "100 dan ortiq",
+      "w": [
+        "10 dan ortiq",
+        "35 dan ortiq",
+        "60 dan ortiq"
+      ],
+      "x": "«M-tiplar ko'p (100 dan ortiq), shu sababli boshqa tip bilan qayta infeksiya mumkin.»"
+    },
+    {
+      "q": "Revmatizmning ikkilamchi profilaktikasida benzatin penitsillin qanday muddatda beriladi?",
+      "c": "Har 3-4 hafta",
+      "w": [
+        "Har 10 kun",
+        "Har 7 kun",
+        "Har 2-3 kun"
+      ],
+      "x": "«Ikkilamchi - revmatizm bilan og'rigan bemorlarga benzatin penitsillin har 3-4 haftada»"
+    },
+    {
+      "q": "Revmatizmning birlamchi profilaktikasi nimadan iborat?",
+      "c": "Anginani to'liq davolash",
+      "w": [
+        "Tashuvchilarni sanatsiya qilish",
+        "Kontaktlarni kuzatish",
+        "Xonalarni shamollatish"
+      ],
+      "x": "«Birlamchi profilaktika - anginani to'liq davolash (10 kun penitsillin).»"
+    },
+    {
+      "q": "B guruh uchun skrining homiladorlikning qaysi muddatida o'tkaziladi?",
+      "c": "35-37 hafta",
+      "w": [
+        "2-4 hafta",
+        "7-10 hafta",
+        "20-30 hafta"
+      ],
+      "x": "«Homilador ayollar 35-37 haftada B guruh uchun skrining (qin-rektal surtma) qilinadi.»"
+    },
+    {
+      "q": "Halqum tashuvchilari sanatsiyasi necha kun davom etadi?",
+      "c": "10 kun",
+      "w": [
+        "7 kun",
+        "3 kun",
+        "14 kun"
+      ],
+      "x": "«Halqum tashuvchilari penitsillin yoki sefalosporin (10 kun) bilan sanatsiya qilinadi.»"
+    },
+    {
+      "q": "Toksik shok va nekrotik fasiitda penitsillinga qaysi dori qo'shiladi?",
+      "c": "Klindamitsin",
+      "w": [
+        "Gentamitsin",
+        "Linezolid",
+        "Ampitsillin"
+      ],
+      "x": "«Toksik shok va nekrotik fasiitda yuqori doza benzilpenitsillin + klindamitsin (toksin sintezini to'sadi)»"
+    },
+    {
+      "q": "Enterokokk endokarditi qaysi antibiotiklar bilan davolanadi?",
+      "c": "Ampitsillin + gentamitsin",
+      "w": [
+        "Linezolid + daptomitsin",
+        "Sefalosporin + makrolid",
+        "Penitsillin + makrolid"
+      ],
+      "x": "«enterokokk endokarditi ampitsillin + gentamitsin bilan»"
+    },
+    {
+      "q": "A guruh streptokokkining qaysi antibiotiklarga chidamliligi ortmoqda?",
+      "c": "Makrolid va klindamitsin",
+      "w": [
+        "Penitsillin va ampitsillin",
+        "Sefalosporin va gentamitsin",
+        "Linezolid va daptomitsin"
+      ],
+      "x": "«A guruh streptokokkida penitsillinga chidamlilik yo'q, ammo makrolid va klindamitsinga chidamlilik ortmoqda.»"
+    },
+    {
+      "q": "Streptokokk vaksinalari qaysi qism asosida tadqiq qilinmoqda?",
+      "c": "M oqsilining C-qismi",
+      "w": [
+        "Streptolizin O",
+        "Eritrogen toksin",
+        "C5a peptidaza"
+      ],
+      "x": "«Shuning uchun vaksinalar xavfsiz epitoplar (M oqsilining C-qismi) asosida tadqiq qilinmoqda.»"
+    }
+  ],
+  "125": [
+    {
+      "q": "Halqum surtmasi qachon olinadi?",
+      "c": "Antibiotikdan oldin",
+      "w": [
+        "Ovqatdan oldin",
+        "Antibiotik qabulidan keyin",
+        "Tashishdan keyin"
+      ],
+      "x": "«Surtma och qoringa yoki ovqatdan 2 soat keyin, antibiotikdan oldin, steril paxta tamponi bilan»"
+    },
+    {
+      "q": "Material laboratoriyaga qancha vaqt ichida yetkaziladi?",
+      "c": "2 soat ichida",
+      "w": [
+        "24 soat ichida",
+        "10 daqiqa ichida",
+        "18 soat ichida"
+      ],
+      "x": "«Material 2 soat ichida laboratoriyaga yetkaziladi»"
+    },
+    {
+      "q": "Lateks va immunoxromatografiya testlari natijani qancha vaqtda beradi?",
+      "c": "10-15 daqiqa",
+      "w": [
+        "8-10 daqiqa",
+        "2 daqiqa",
+        "3 soat"
+      ],
+      "x": "«A guruh streptokokk antigenini halqum surtmasidan aniqlash (lateks, immunoxromatografiya) 10-15 daqiqada natija beradi.»"
+    },
+    {
+      "q": "Ekilgan material 37 °C da necha soat o'stiriladi?",
+      "c": "18-24 soat",
+      "w": [
+        "8-10 soat",
+        "1-3 soat",
+        "2-4 soat"
+      ],
+      "x": "«37 °C da 18-24 soat CO2 muhitida (yoki anaerob inkubatsiya) o'stiriladi.»"
+    },
+    {
+      "q": "B guruh uchun qaysi boyitish bulyoni ishlatiladi?",
+      "c": "Todd-Xyuitt",
+      "w": [
+        "Emes",
+        "Stuart",
+        "Kolistin-nalidiksin"
+      ],
+      "x": "«B guruh uchun boyitish bulyoni (Todd-Xyuitt) ishlatiladi.»"
+    },
+    {
+      "q": "Pnevmokokkni aniqlashda qaysi sinama ishlatiladi?",
+      "c": "Optoxin",
+      "w": [
+        "D-test",
+        "ASLO",
+        "PYR testi"
+      ],
+      "x": "«safro-eskulin (D, enterokokk), optoxin (pnevmokokk).»"
+    },
+    {
+      "q": "Enterokokk qaysi test bilan aniqlanadi?",
+      "c": "Safro-eskulin",
+      "w": [
+        "CAMP-test",
+        "Bacitracin sezgirligi",
+        "Oksasillin diski"
+      ],
+      "x": "«CAMP-test (B guruh), safro-eskulin (D, enterokokk), optoxin (pnevmokokk).»"
+    },
+    {
+      "q": "Juft zardobda titr necha barobar o'sishi muhim?",
+      "c": "2 barobar va undan ko'p",
+      "w": [
+        "5 barobar va undan ko'p",
+        "10 barobar va undan ko'p",
+        "3 barobar va undan ko'p"
+      ],
+      "x": "«Juft zardobda 2 barobar va undan ko'p titr o'sishi muhim.»"
+    },
+    {
+      "q": "Endokarditda qon necha marta olinadi?",
+      "c": "3 marta",
+      "w": [
+        "2 marta",
+        "5 marta",
+        "10 marta"
+      ],
+      "x": "«Endokarditda 3 marta, turli vaqtda qon olinadi.»"
+    },
+    {
+      "q": "Streptokokk topilishi qaysi materialda ahamiyatli?",
+      "c": "Qon, likvor, yiring",
+      "w": [
+        "Halqum surtmasi, burun surtmasi",
+        "Sut, havo, sirtlar",
+        "Siydik, balg'am"
+      ],
+      "x": "«Steril joyda (qon, likvor, yiring) streptokokk topilishi ahamiyatli.»"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+ "number": 1,
+ "title": "1. Gumoral immunitet.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Gumoral immunitet antitelolar va boshqa eruvchan omillar vositasida amalga oshadigan immun javob bo'lib, B-limfotsitlar bilan bog'liq. U hujayradan tashqaridagi viruslarni, toksinlarni va bakteriyalarni neytrallaydi va yo'q qilishga yordam beradi. Gumoral javob serologik tashxis va emlash samaradorligining asosi. [1, 2]",
+    "Ushbu mavzuda gumoral immunitet tushunchasi, B-hujayralar rivojlanishi, antitelo sinflari, birlamchi va ikkilamchi javob, T-bog'liq javob, virusga qarshi ta'sir, komplement, xotira hujayralar, passiv immunitet, laborator baholash va klinik ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Gumoral immunitet tushunchasi",
+   "content": [
+    "Gumoral immunitet «gumor», ya'ni tana suyuqliklari, so'zidan olingan, chunki antitelolar qon zardobi va to'qima suyuqliklarida bo'ladi. U hujayraviy immunitetdan (T-hujayralar) farqli, eruvchan molekulalar orqali ishlaydi. Ikkalasi o'zaro bog'liq va birgalikda himoya beradi. [1, 2]",
+    "Gumoral javob asosan hujayradan tashqari patogenlarga qarshi samarali. Viruslarga qarshi u hujayraga kirishdan oldin virusni to'sishi mumkin. Hujayra ichiga kirgan virusga qarshi hujayraviy immunitet ustun. [1, 3]"
+   ]
+  },
+  {
+   "heading": "B-limfotsitlar",
+   "content": [
+    "B-limfotsitlar suyak ko'migida hosil bo'ladi va yetiladi. Har bir B-hujayra o'ziga xos antigenni taniydigan yuza immunoglobulin retseptoriga ega. Antigen bilan uchrashganda hujayra faollashadi, ko'payadi va plazma hujayrasiga yoki xotira hujayraga aylanadi. [1, 3]",
+    "Plazma hujayralari antitelolarni katta miqdorda ishlab chiqaradi (sekundiga ming molekula). Xotira B-hujayralar uzoq yashaydi va qayta uchrashuvda tez javob beradi. B-hujayralar antigenni taqdim etish bilan ham T-hujayralarga ta'sir qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Antitelolar tuzilishi va sinflari",
+   "content": [
+    "Antitelolar, ya'ni immunoglobulinlar, ikkita og'ir va ikkita yengil zanjirdan iborat. Fab qismi antigenni bog'laydi, Fc qismi effektor vazifalarni bajaradi. Sinflar: IgG, IgM, IgA, IgE, IgD, ularning vazifalari farq qiladi. [1, 3]",
+    "IgM birinchi paydo bo'ladi, IgG ikkilamchi javobda ustun va platsentadan o'tadi, sekretor IgA shilliq qavatni himoya qiladi, IgE allergiya va parazitlarda ishtirok etadi. Sinf almashinuvi T-hujayralar yordamida bo'ladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Birlamchi va ikkilamchi javob",
+   "content": [
+    "Birlamchi javob birinchi antigen uchrashuvida sekin (5–10 kun), kam miqdorda va asosan IgM bilan. Ikkilamchi javob tezroq (1–3 kun), kuchliroq va IgG bilan, chunki xotira hujayralar mavjud. Bu emlash va booster dozalar asosi. [1, 4]",
+    "Antitelolar affinitetining yetilishi (somatik mutatsiya) va sinf almashinuvi germinal markazlarda bo'ladi. Natijada ikkilamchi javob sifat jihatidan ham yaxshi. Antitelolar darajasi vaqt o'tishi bilan pasayadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "T-bog'liq va T-mustaqil javob",
+   "content": [
+    "Oqsil antigenlarga javob T-yordamchi hujayralarga bog'liq: B-hujayra antigenni taqdim etadi, T-hujayra CD40L va sitokinlar bilan uni faollashtiradi. Bu IgG hosil bo'lishi va xotira uchun zarur. [1, 3]",
+    "Polisaxaridlar va ba'zi antigenlar T-mustaqil javob chaqiradi: asosan IgM, xotirasiz. Konyugat vaksinalar polisaxaridni oqsil bilan birlashtirib, T-bog'liq javobga aylantiradi (pnevmokokk, meningokokk). [1, 4]"
+   ]
+  },
+  {
+   "heading": "Virusga qarshi ta'sir",
+   "content": [
+    "Neytrallovchi antitelolar virus yuzasi oqsillariga bog'lanib, retseptorga bog'lanishni yoki membrana qo'shilishini to'sadi. Virionlar agglyutinatsiyasi va opsonizatsiya fagotsitozni yengillashtiradi. Neytralizatsiya himoyaning asosiy ko'rsatkichi. [1, 4]",
+    "Fc-vositali mexanizmlar: antitelo bog'liq hujayra sitotoksikligi, komplementni faollashtirish. Ba'zi hollarda antitelolar infeksiyani kuchaytirishi mumkin (denge viruslarida antitelo bog'liq kuchayish). [1, 5]"
+   ]
+  },
+  {
+   "heading": "Komplement tizimi",
+   "content": [
+    "Komplement zardobdagi oqsillar kaskadi bo'lib, antitelo bog'langanda klassik yo'l bilan faollashadi. U virus qobig'ini yemirishi, opsonizatsiya va yallig'lanishni kuchaytirishi mumkin. Qobiqli viruslar komplementga sezgir. [1, 2]",
+    "Viruslar komplementdan qochish uchun regulyator oqsillarni (masalan, gerpesvirus) ishlab chiqarishi yoki xo'jayin regulyatorlarini olishi mumkin. Komplement faolligi tashxis reaksiyasi (komplementni bog'lash) uchun ham ishlatilgan. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Shilliq qavat immuniteti",
+   "content": [
+    "Sekretor IgA nafas yo'llari, ichak va jinsiy yo'llarda birinchi to'siq. U viruslarni epiteliyga yopishishdan to'sadi. Tirik og'iz vaksinalari (poliomielit, rotavirus) shilliq qavat IgA javobini ham hosil qiladi. [1, 4]",
+    "Burundan beriladigan gripp vaksinasi ham mahalliy IgA ni rag'batlantiradi. Shilliq qavat himoyasi inyeksion vaksinalarda kuchsizroq. Ona sutidagi IgA chaqaloqni himoya qiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Xotira va uzoq muddatli himoya",
+   "content": [
+    "Uzoq yashovchi plazma hujayralari suyak ko'migida antitelolar ishlab chiqarishni davom ettiradi, xotira B-hujayralar esa qayta uchrashuvda faollashadi. Shu sababli qizamiq va sariq isitma kabi infeksiyalarga immunitet yillar davom etadi. [1, 7]",
+    "Ba'zi viruslarga (gripp, koronavirus, RSV) antitelolar tezroq pasayadi va virus o'zgaradi, shuning uchun himoya qisqa. Booster dozalar xotirani yangilaydi. Uzoq davom etishi antigen tabiatiga bog'liq. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Passiv gumoral immunitet",
+   "content": [
+    "Onadan platsenta orqali o'tgan IgG chaqaloqni 3–6 oy himoyalaydi. Immunoglobulin preparatlari va monoklonal antitelolar passiv himoya beradi. Bu davomiylik cheklangan, lekin darhol ta'sir qiladi. Emlash jadvalini rejalashtirishda hisobga olinadi. [4, 9]",
+    "Passiv antitelolar tirik vaksinalar javobiga xalaqit berishi mumkin (qizamiq). Shuning uchun emlash va immunoglobulin orasida muddat saqlanadi. Serologik natijalar talqinida ham ona antitelolari hisobga olinadi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator baholash",
+   "content": [
+    "Gumoral immunitet antitelolarni aniqlash bilan baholanadi: immunoferment tahlili, xemilyuminessent usullar, neytralizatsiya, gemagglyutinatsiyani to'sish, immunoblotting. IgM yaqinda infeksiyani, IgG o'tgan infeksiya yoki emlashni ko'rsatadi. [2, 6]",
+    "Juft zardobda titr to'rt barobar ko'tarilishi infeksiyani tasdiqlaydi. Immunoglobulin miqdori elektroforez va nefelometriyada o'lchanadi. Immun tanqislikda antitelolar kam. Natijalar klinik ma'lumot bilan talqin qilinadi. [6, 10]"
+   ]
+  },
+  {
+   "heading": "Patologiya",
+   "content": [
+    "Gumoral javob buzilishlari: agammaglobulinemiya, tanlab IgA tanqisligi, umumiy o'zgaruvchan immun tanqisligi (takroriy infeksiyalar). Autoimmun kasalliklarda autoantitelolar hosil bo'ladi. Allergiyada IgE ishtirok etadi. [1, 9]",
+    "Virus infeksiyalarida immunokomplekslar to'planishi to'qima shikastlanishiga olib kelishi mumkin (gepatit B, C). Davolashda immunoglobulin o'rnini bosuvchi terapiya qo'llanadi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Serologik tekshiruv uchun zardob olishda va uni ishlatishda barcha namunalar yuqumli deb qaraladi. Universal ehtiyot choralari, himoya vositalari va jarohat profilaktikasi qo'llanadi. Namunalar maxfiylik qoidalariga muvofiq saqlanadi. [12, 13]",
+    "Chiqindi dezinfeksiya qilinadi. Xodimlar gepatit B ga qarshi emlanadi. Reagent va kontrol zardoblarni ishlatishda ham ehtiyotkorlik saqlanadi. [10, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Gumoral immunitet B-limfotsitlar va ularning antitelolari orqali hujayradan tashqaridagi viruslarni neytrallash, komplementni faollashtirish va opsonizatsiya bilan himoya qiladi. U birlamchi va ikkilamchi javobga, xotiraga asoslanadi, serologik tashxis va emlash samaradorligini baholash uchun asosiy ko'rsatkich bo'lib xizmat qiladi. [1, 4, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

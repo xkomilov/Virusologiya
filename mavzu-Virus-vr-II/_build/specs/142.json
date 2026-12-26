@@ -1,0 +1,148 @@
+{
+ "number": 142,
+ "title": "142. Zika virusi. Laborator tashxisoti.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Zika virusi Flaviviridae oilasi, Orthoflavivirus avlodiga mansub, asosan Aedes chivinlari orqali yuqadigan RNK virusi. U 1947-yilda Ugandada maymunlarda ajratilgan. 2015–2016 yillarda Amerikada keng tarqalib, homiladorlikda tug'ma nuqsonlar, ya'ni mikrosefaliya, va Gilen-Barre sindromi bilan bog'liqligi aniqlangan. [1, 2]",
+    "Ushbu mavzuda virus tavsifi, epidemiologiyasi, yuqish yo'llari, klinik ko'rinishi, tug'ma Zika sindromi, namuna olish, RT-PZR, serologiya, neytralizatsiya, virus ajratish, talqin, differensial tashxis, davolash, profilaktika va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virus tavsifi",
+   "content": [
+    "Zika virusi qobiqli, ikosaedral, diametri taxminan 50 nm, musbat qutbli bir zanjirli RNK (taxminan 10,8 ming nukleotid). Genomi bitta poliproteinni kodlaydi: strukturaviy (C, prM, E) va strukturaviy bo'lmagan (NS1–NS5) oqsillar. Afrika va Osiyo genotiplari mavjud. [2, 3]",
+    "Virus denge, sariq isitma, G'arbiy Nil va yapon ensefaliti viruslari bilan qarindosh, shu sababli serologik o'zaro reaksiya muhim muammo. Virus tropizmi neyronlar o'tmishdoshi hujayralar va platsenta hujayralariga yo'naltirilgan. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Epidemiologiya",
+   "content": [
+    "Zika virusi tropik va subtropik mintaqalarda, Afrika, Osiyo, Amerika va Tinch okeani orollarida uchraydi. Tashuvchilar Aedes aegypti va Aedes albopictus. Epidemik chiqishlar 2007-yilda Yap orolida, 2013-yilda Fransuz Polineziyasida, 2015-yilda Braziliyada. [1, 5]",
+    "Hozirda tarqalish kamaygan, lekin virus aylanishda davom etadi. Sayohatchilar orqali boshqa hududlarga olib kelinishi mumkin. Aedes chivinlari bor hududlarda mahalliy yuqish xavfi saqlanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Yuqish yo'llari",
+   "content": [
+    "Asosiy yo'l: zararlangan Aedes chivini chaqishi. Boshqa yo'llar: homiladorlikda onadan homilaga platsenta orqali, jinsiy aloqa (virus sperma va jinsiy yo'llarda uzoq saqlanadi), qon quyish va laboratoriya xodimlarida jarohatlanish. Ona suti orqali yuqish isbotlanmagan. [1, 5]",
+    "Spermada virus RNK si oylar davomida topilishi mumkin, shu sababli homiladorlikni rejalashtirgan juftliklarga muddatli ehtiyot choralari tavsiya etiladi. Kontakt xavfi hududga va bemor holatiga qarab baholanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Klinik ko'rinish",
+   "content": [
+    "Zika infeksiyasi ko'pincha belgisiz (taxminan 80 foiz). Belgilar bo'lsa yengil: kam isitma, dog'li-papulali toshma, konyunktivit, bo'g'im og'rig'i, mushak og'rig'i, bosh og'rig'i. Kasallik 2–7 kun davom etadi. Inkubatsiya 3–14 kun. [1, 2]",
+    "Belgilar denge va chikungunyaga o'xshash, shu sababli klinik tashxis qiyin. Konyunktivit va yengil isitma Zika uchun ko'proq xos. Og'ir kasallik kam, lekin asoratlar muhim. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Asoratlar va tug'ma Zika sindromi",
+   "content": [
+    "Zika virusi Gilen-Barre sindromi va boshqa nevrologik asoratlar bilan bog'liq. Homiladorlikda virus homilaga o'tib, tug'ma Zika sindromini chaqiradi: mikrosefaliya, bosh miya nuqsonlari, ko'z nuqsonlari, bo'g'imlar qotishi, eshitish buzilishi. [1, 5]",
+    "Xavf homiladorlikning birinchi trimestrida eng yuqori. Belgisiz infeksiyalarda ham homila zararlanishi mumkin. Shu sababli homilador ayollarni va yangi tug'ilganlarni tekshirish muhim. Bolalarda rivojlanish kuzatiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Namuna olish",
+   "content": [
+    "Zardob yoki plazma (RNK va antitelolar uchun), siydik (virus RNK ko'proq vaqt saqlanadi), so'lak, sperma va to'liq qon. Birinchi 7 kunda zardob va siydik, undan keyin siydik va serologiya. Homilador ayollarda amnion suyuqligi va platsenta. [1, 7]",
+    "Yangi tug'ilgan chaqaloqlarda kindik qoni, zardob, siydik, orqa miya suyuqligi va platsenta tekshiriladi. Namunalar 2–8 °C da tez yuboriladi, uzoq saqlash uchun minus 70 °C. Klinik va epidemiologik ma'lumot (sayohat, homiladorlik) ilova qilinadi. [7, 8]"
+   ]
+  },
+  {
+   "heading": "RT-PZR",
+   "content": [
+    "Eng aniq usul real vaqtli RT-PZR. U Zika virusi RNK sini aniqlaydi, zardob va siydikda, kasallikning birinchi 7 kunida, siydikda 14 kungacha. Zika, denge va chikungunyani bir vaqtda aniqlovchi multipleks testlar mavjud. [1, 7]",
+    "Musbat natija tasdiq beradi. Manfiy natija viremiya o'tgan bo'lsa, kasallikni istisno qilmaydi, shu sababli serologiya qo'shiladi. Homiladorlarda virus RNK uzoq saqlanishi mumkin. Kontaminatsiya nazorati zarur. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Serologiya",
+   "content": [
+    "IgM antitelolar kasallikning dastlabki kunlaridan (4–5) paydo bo'ladi va bir necha oy saqlanadi. IgM-capture immunoferment tahlili asosiy usul. IgG ko'tarilishi juft zardoblarda tasdiq beradi. [1, 7]",
+    "Flaviviruslar (denge, sariq isitma, G'arbiy Nil, yapon ensefaliti) bilan kuchli o'zaro reaksiya mavjud, shu sababli musbat IgM natija neytralizatsiya testi bilan tasdiqlanadi. Denge hududlarida va emlanganlarda talqin murakkab. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Neytralizatsiya",
+   "content": [
+    "Blyashka kamayishi neytralizatsiya testi (PRNT) eng o'ziga xos serologik usul. U Zika va boshqa flaviviruslarga neytrallovchi antitelolarni solishtirib, infeksiya turini ajratadi. Titr nisbatlari talqin qilinadi. [1, 10]",
+    "Test murakkab, yuqori xavfsizlik va tajriba talab qiladi, shu sababli referens laboratoriyalarda. Natija bir necha kun oladi. Psevdovirus neytralizatsiya testi xavfsizroq alternativ. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Virus ajratish",
+   "content": [
+    "Virus Vero, C6/36 hujayralarida yoki chivinlarda ajratiladi. Sitopatik ta'sir bo'lishi mumkin. Ajratish rutin emas, tadqiqot va referens laboratoriyalarda. Sekvenirlash genotip va tarqalish yo'lini aniqlaydi. [2, 13]",
+    "Zika virusi ikkinchi xavf guruhi, laboratoriyada ishlash ikkinchi-uchinchi daraja. Aerozol va o'tkir asbob xavfi. Ajratilgan virus bilan ishlashda chivin kirishidan himoya zarur. [11, 14]"
+   ]
+  },
+  {
+   "heading": "Tashxis algoritmi",
+   "content": [
+    "Kasallikning birinchi 7 kunida RT-PZR (zardob va siydik), keyin IgM va neytralizatsiya. Homiladorlarda tekshiruv xavf va belgilarga qarab, ultratovush kuzatuvi bilan birga. Yangi tug'ilgan chaqaloqlarda RNK va IgM tekshiriladi. [1, 7]",
+    "Tashxis epidemiologik ma'lumotni hisobga oladi: endemik hududlarda yashash yoki sayohat, jinsiy kontakt. Natija sifat nazorati bilan tasdiqlanadi va epidemiologik xizmatga xabar qilinadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Differensial tashxis",
+   "content": [
+    "Zika denge, chikungunya, sariq isitma, G'arbiy Nil, bezgak, leptospiroz, qizilcha, parvovirus B19, sitomegalovirus, riketsioz va boshqa toshmali isitmalardan farqlanadi. Bir hududda ko'p arbovirus aylanishi mumkin, ular birga infeksiya bo'lishi mumkin. [1, 2]",
+    "Tug'ma nuqsonlar differensial tashxisida TORCH infeksiyalari (toksoplazmoz, qizilcha, sitomegalovirus, gerpes) va genetik sabablar ko'rib chiqiladi. Laboratoriya tekshiruvi bilan farqlanadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Davolash",
+   "content": [
+    "Zika uchun maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi: dam olish, suyuqlik, isitma va og'riq uchun paratsetamol. Aspirin va NSAID lar qon ketish xavfi tufayli, denge istisno qilinmaguncha, qo'llanmaydi. [1, 6]",
+    "Gilen-Barre sindromi va tug'ma Zika sindromi uchun ixtisoslashgan tibbiy yordam, reabilitatsiya, kuzatuv zarur. Homilador bemorlar kuzatuv ostida. Davolash shifokor tomonidan amaldagi klinik ko'rsatmalarga muvofiq. [2, 6]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Zika vaksinasi hozircha tasdiqlanmagan (klinik sinovlarda). Profilaktika chivin nazorati (urchish joylarini yo'qotish, insektitsid, to'rlar), repellentlar, yopiq kiyim, ayniqsa homiladorlar uchun. Endemik hududlarga sayohat homiladorlar uchun xavfli. [1, 4]",
+    "Jinsiy yo'l bilan yuqishni oldini olish uchun prezervativlar yoki jinsiy aloqadan saqlanish, homiladorlikni kechiktirish muddatlari, ushbu hududdan qaytganlar uchun kuzatiladi. Aholi bilan ma'lumot ishlari olib boriladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik nazorat",
+   "content": [
+    "Kuzatuv tizimi Zika holatlarini, homilador ayollarni, tug'ma sindromni va Gilen-Barre holatlarini ro'yxatga oladi. Laboratoriya tasdig'i bilan holatlar tasniflanadi. Chivin kuzatuvi va insektitsidlarga sezgirlik tekshiriladi. [1, 4]",
+    "Epidemik chiqishlarda tashuvchilarga qarshi kurash kuchaytiriladi, aholi ogohlantiriladi. Xalqaro hamkorlik va sekvenirlash tarqalishni kuzatadi. Sayohatchilar uchun ma'lumot yangilanadi. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Zika virusi bilan ishlash ikkinchi darajada, ajratish ikkinchi-uchinchi darajada. Klinik namunalar yuqumli deb qaraladi. Biologik xavfsizlik shkafi va himoya vositalari ishlatiladi. Laboratoriyada jinsiy yo'l va qon orqali yuqishi, shuningdek jarohat xavfi eslab qolinadi. [11, 14]",
+    "Chiqindi avtoklavlanadi. Homilador xodimlar uchun xavf alohida baholanadi. Namunalarni tashish yuqumli moddalar qoidalariga muvofiq. Chivinlar kirishining oldi olinadi. [11, 15]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Zika virusi Aedes chivinlari, jinsiy yo'l va platsenta orqali yuqadigan flavivirus bo'lib, ko'pincha belgisiz, lekin homiladorlikda tug'ma nuqsonlar chaqiradi. Tashxis RT-PZR (zardob, siydik), IgM serologiya va neytralizatsiya bilan qo'yiladi, maxsus davo yo'q, profilaktika chivin nazorati va xavfsiz jinsiy aloqaga asoslanadi. [1, 6, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. West Nile virus. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/west-nile-virus",
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "World Health Organization. Crimean-Congo haemorrhagic fever. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/crimean-congo-haemorrhagic-fever",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

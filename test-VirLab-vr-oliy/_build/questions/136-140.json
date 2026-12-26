@@ -1,0 +1,562 @@
+{
+  "136": [
+    {
+      "q": "IXLT da o'lchanadigan signal nima?",
+      "c": "Kimyoviy reaksiyada hosil bo'ladigan yorug'lik",
+      "w": [
+        "Ferment ta'sirida hosil bo'ladigan rang",
+        "Qo'zg'atuvchi nur bilan floresensiya",
+        "Radioaktiv nurlanish"
+      ],
+      "x": "«Farqi shundaki, o'lchanadigan signal rang emas, balki xemilyuminessensiya, ya'ni kimyoviy reaksiyada hosil bo'ladigan yorug'lik.»"
+    },
+    {
+      "q": "Xemilyuminessensiya signali qaysi birliklarda o'lchanadi?",
+      "c": "Nisbiy yorug'lik birliklarida",
+      "w": [
+        "Kesish nuqtasi indeksida",
+        "Pikogramm/ml darajasida",
+        "Titr birliklarida"
+      ],
+      "x": "«Yorug'lik luminometr yordamida nisbiy yorug'lik birliklarida (RLU) o'lchanadi.»"
+    },
+    {
+      "q": "Bevosita xemilyuminessent belgi molekulalari qaysilar?",
+      "c": "Akridinium efirlari",
+      "w": [
+        "Gorchitsa peroksidazasi",
+        "Ishqoriy fosfataza",
+        "Luminol hosilalari"
+      ],
+      "x": "«Belgi sifatida bevosita xemilyuminessent molekulalar (akridinium efirlari) yoki ferment belgilar (gorchitsa peroksidazasi, ishqoriy fosfataza) ishlatiladi.»"
+    },
+    {
+      "q": "Zamonaviy tizimlarda qattiq faza sifatida nima ishlatiladi?",
+      "c": "Paramagnit mikrozarrachalar",
+      "w": [
+        "Plastinkali immunoferment tahlili",
+        "Reagent kartridjlari",
+        "Sendvich format plastinkasi"
+      ],
+      "x": "«Zamonaviy tizimlarda qattiq faza sifatida paramagnit mikrozarrachalar ishlatiladi.»"
+    },
+    {
+      "q": "Sendvich format nimani aniqlash uchun ishlatiladi?",
+      "c": "Antigenni (masalan, p24, HBsAg)",
+      "w": [
+        "Zardobdagi antitelolarni",
+        "Bitta epitopli analitlarni",
+        "Neytrallovchi antitelolarni"
+      ],
+      "x": "«Sendvich format antigenni (masalan, p24, HBsAg) aniqlash uchun ishlatiladi.»"
+    },
+    {
+      "q": "IgM aniqlashda qaysi format ishlatiladi?",
+      "c": "Antitelo-ushlash formati",
+      "w": [
+        "Raqobatli analog formati",
+        "Bilvosita antigen formati",
+        "Sendvich antitelo formati"
+      ],
+      "x": "«IgM aniqlashda antitelo-ushlash (m-capture) formati ishlatiladi: qattiq fazadagi anti-IgM antitelo namunadagi IgM ni ushlaydi, so'ng belgilangan antigen bilan aniqlanadi.»"
+    },
+    {
+      "q": "Raqobatli formatda signal analit miqdoriga qanday bog'liq?",
+      "c": "Teskari mutanosib",
+      "w": [
+        "To'g'ri mutanosib",
+        "Namunaga mutanosib",
+        "Kalibratorga mutanosib"
+      ],
+      "x": "«Namunadagi analit belgilangan analog bilan antitelo uchun raqobatlashadi. Signal analit miqdoriga teskari mutanosib.»"
+    },
+    {
+      "q": "Xemilyuminessensiya signalining dinamik diapazoni qancha tartibni tashkil qiladi?",
+      "c": "4–6 tartib",
+      "w": [
+        "2–3 tartib",
+        "8–10 tartib",
+        "10–12 tartib"
+      ],
+      "x": "«Xemilyuminessensiya signali keng dinamik diapazonni (4–6 tartib) beradi.»"
+    },
+    {
+      "q": "Noto'g'ri musbat natijaga qaysi omil sabab bo'lishi mumkin?",
+      "c": "Geterofil antitelolar",
+      "w": [
+        "Hook effekti hodisasi",
+        "Erta infeksiya davri",
+        "Past kalibrator signali"
+      ],
+      "x": "«Noto'g'ri musbat natija o'zaro reaksiya, revmatoid omil, geterofil antitelolar va autoantitelolar tufayli bo'lishi mumkin.»"
+    },
+    {
+      "q": "Radioimmun tahlil sezgir bo'lsa-da, qanday kamchilikka ega?",
+      "c": "Radioaktiv bo'lishi",
+      "w": [
+        "Subyektiv bo'lishi",
+        "Diapazoni pastroq bo'lishi",
+        "Yopiq tizimli bo'lishi"
+      ],
+      "x": "«Floresent usullar (immunofluoressensiya) subyektiv. Radioimmun tahlil sezgir, lekin radioaktiv.»"
+    },
+    {
+      "q": "Sifat nazorati natijalari qaysi diagrammalarda kuzatiladi?",
+      "c": "Levi-Jennings diagrammalarida",
+      "w": [
+        "Kalibrovka egri chizig'ida",
+        "Titr diagrammalarida",
+        "Kalibrator diagrammalarida"
+      ],
+      "x": "«Har bir seriyada kalibratorlar va ichki nazorat namunalari (past, o'rta, yuqori musbat va manfiy) ishlatiladi. Natijalar Levi-Jennings diagrammalarida kuzatiladi.»"
+    }
+  ],
+  "137": [
+    {
+      "q": "Faol immunizatsiyaning asosiy ustunligi nima?",
+      "c": "Himoya davomiyligi",
+      "w": [
+        "Himoyaning darhol boshlanishi",
+        "Tayyor antitelolar kiritilishi",
+        "Immunoglobulin arzonligi"
+      ],
+      "x": "«Faol immunizatsiyaning birinchi va asosiy ustunligi himoya davomiyligi: yillar, ba'zan umr bo'yi (qizamiq, qizilcha, sariq isitma, gepatit B).»"
+    },
+    {
+      "q": "Passiv immunizatsiyaning ustunligi nimada?",
+      "c": "Darhol himoya boshlanishi",
+      "w": [
+        "Immun xotira hosil qilishi",
+        "Jamoaviy immunitet yaratishi",
+        "Uzoq muddatli himoya"
+      ],
+      "x": "«Passiv immunizatsiyaning ustunligi darhol himoya: kontaktdan keyin (quturish, gepatit B, suvchechak, qoqshol), immun tanqislikda va emlashga ulgurmagan hollarda.»"
+    },
+    {
+      "q": "IgG ning yarim yemirilish davri qancha?",
+      "c": "Taxminan 21 kun",
+      "w": [
+        "Taxminan 7 kun",
+        "Taxminan 60 kun",
+        "Taxminan 90 kun"
+      ],
+      "x": "«Antitelolar parchalanadi (IgG yarim yemirilish davri taxminan 21 kun)»"
+    },
+    {
+      "q": "Passiv immunizatsiyada antitelolar yo'qolgach nima bo'ladi?",
+      "c": "Himoya tugaydi",
+      "w": [
+        "Himoya mustahkamlanadi",
+        "Xotira hujayralar faollashadi",
+        "Himoya uzoq saqlanadi"
+      ],
+      "x": "«Passiv immunizatsiya xotira hosil qilmaydi, antitelolar yo'qolgach himoya tugaydi.»"
+    },
+    {
+      "q": "Yuqori qamrovli faol immunizatsiya qaysi himoyani hosil qiladi?",
+      "c": "Jamoaviy immunitetni",
+      "w": [
+        "Passiv immunitetni",
+        "Vaqtinchalik immunitetni",
+        "Tabiiy passiv immunitetni"
+      ],
+      "x": "«Faol immunizatsiya yuqori qamrovda jamoaviy immunitet hosil qiladi: sezgir odamlar himoyalanadi, chunki infeksiya tarqalishi pasayadi.»"
+    },
+    {
+      "q": "Qaysi preparat nisbatan arzon va ommaviy qo'llanadi?",
+      "c": "Vaksina",
+      "w": [
+        "Immunoglobulin",
+        "Monoklonal antitelolar",
+        "Gipermmun zardob"
+      ],
+      "x": "«Vaksina nisbatan arzon va ommaviy qo'llash mumkin: bir necha doza uzoq muddatli himoya beradi.»"
+    },
+    {
+      "q": "Hayvon zardobi qo'llanganda qaysi asorat xavfi bor?",
+      "c": "Sarum kasalligi",
+      "w": [
+        "Non-responder holati",
+        "Mahalliy reaksiya",
+        "Immun xotira yo'qolishi"
+      ],
+      "x": "«Passiv immunizatsiya sarum kasalligi (hayvon zardobida), allergik reaksiyalar, anafilaksiya va kam hollarda donor qon bilan infeksiya yuqish (zamonaviy tozalash bilan juda kam) xavfini tug'diradi.»"
+    },
+    {
+      "q": "Immunoglobulin vaksina antigenini neytrallamasligi uchun qanday qo'yiladi?",
+      "c": "Turli joylarga qo'yiladi",
+      "w": [
+        "Bir necha haftadan keyin qo'yiladi",
+        "Uzoq vaqtdan keyin qo'yiladi",
+        "Bir necha oydan keyin qo'yiladi"
+      ],
+      "x": "«Immunoglobulin vaksina antigenini neytrallamasligi uchun turli joylarga qo'yiladi.»"
+    },
+    {
+      "q": "Immunoglobulin olgandan keyin tirik vaksinalar qancha muddatga kechiktiriladi?",
+      "c": "Bir necha oy",
+      "w": [
+        "Bir necha kun",
+        "Bir necha hafta",
+        "Bir necha yillar"
+      ],
+      "x": "«Tirik vaksinalar (qizamiq, suvchechak) immunoglobulin olgandan keyin bir necha oy kechiktiriladi.»"
+    },
+    {
+      "q": "Gepatit B ga qarshi emlash samaradorligi uchun anti-HBs titri qanday bo'lishi kerak?",
+      "c": "10 mIU/ml dan yuqori",
+      "w": [
+        "0,5 IU/ml dan yuqori",
+        "100 mIU/ml dan yuqori",
+        "10 mIU/ml dan past"
+      ],
+      "x": "«Faol immunizatsiya samaradorligi antitelolar titri bilan baholanadi: gepatit B uchun anti-HBs (10 mIU/ml dan yuqori), qizamiq, qizilcha IgG, quturish neytrallovchi antitelolari (0,5 IU/ml).»"
+    },
+    {
+      "q": "Nirsevimab qanday himoya beradi?",
+      "c": "Bir mavsumlik passiv himoya",
+      "w": [
+        "Umr bo'yi faol himoya",
+        "Jamoaviy faol immunitet",
+        "Bir yillik faol xotira"
+      ],
+      "x": "«Monoklonal antitelolar uzoq yarim yemirilish davri bilan (nirsevimab) bir mavsumlik passiv himoya beradi va faol emlash bilan to'ldiradi.»"
+    }
+  ],
+  "138": [
+    {
+      "q": "Rekombinatsiya natijasida nima hosil bo'ladi?",
+      "c": "Yangi genetik kombinatsiyalar",
+      "w": [
+        "Yangi virus segmentlari",
+        "Yangi qadoqlash signallari",
+        "Yangi nuklein kislota turlari"
+      ],
+      "x": "«Viruslar rekombinatsiyasi turli virus genomlari yoki bir virusning ikki xil genomi orasida nuklein kislota bo'laklarining almashinuvi natijasida yangi genetik kombinatsiyalar hosil bo'lishi.»"
+    },
+    {
+      "q": "Rekombinatsiya qanday sharoitda sodir bo'ladi?",
+      "c": "Ikki genom bir hujayrada bo'lganda",
+      "w": [
+        "Ikki genom turli hujayrada bo'lganda",
+        "Virus genomi mutatsiyaga uchraganda",
+        "Virus latent holatda bo'lganda"
+      ],
+      "x": "«Rekombinatsiya ikkita genom bir hujayrada bo'lganda sodir bo'ladi (aralash infeksiya).»"
+    },
+    {
+      "q": "Genotip o'zgarmaydigan rekombinatsiya turi qaysi?",
+      "c": "Fenotipik aralashuv",
+      "w": [
+        "Gomolog rekombinatsiya",
+        "Gomolog bo'lmagan rekombinatsiya",
+        "Haqiqiy rekombinatsiya"
+      ],
+      "x": "«reassortatsiya (segmentlangan genomlarda segmentlar almashinuvi), fenotipik aralashuv (genotip o'zgarmaydi).»"
+    },
+    {
+      "q": "RNK viruslarida rekombinatsiya asosan qaysi mexanizm bilan sodir bo'ladi?",
+      "c": "Nusxa tanlash",
+      "w": [
+        "Segmentlar almashinuvi",
+        "Genom izomerlari hosil bo'lishi",
+        "Fenotipik aralashuv"
+      ],
+      "x": "«RNK viruslarida rekombinatsiya asosan nusxa tanlash (copy-choice) mexanizmi bilan: RNK polimeraza matritsa RNK dan sintez paytida boshqa matritsaga sakraydi va sintezni davom ettiradi.»"
+    },
+    {
+      "q": "Gripp virusining antigen shifti qaysi jarayon natijasi?",
+      "c": "Reassortatsiya",
+      "w": [
+        "Genom inversiyasi",
+        "Teskari transkripsiya",
+        "Aralash infeksiya"
+      ],
+      "x": "«Gripp virusining antigen shifti reassortatsiya natijasi: qush, cho'chqa va odam gripp segmentlarining aralashuvi pandemik shtammlar (1957, 1968, 2009) hosil qilgan.»"
+    },
+    {
+      "q": "Bir bemorning ikki xil subtip bilan zararlanishi nima deyiladi?",
+      "c": "Superinfeksiya holati",
+      "w": [
+        "Haqiqiy rekombinatsiya",
+        "Reassortatsiya turi",
+        "Gomolog rekombinatsiya"
+      ],
+      "x": "«Bir bemorning ikki xil subtip bilan zararlanishi (superinfeksiya) rekombinant shakllarni (CRF, URF) hosil qiladi.»"
+    },
+    {
+      "q": "Poliovirusning aylanuvchi vaksina shtammlarini oldini olish uchun qaysi vaksina ishlab chiqildi?",
+      "c": "Yangi barqaror og'iz vaksina",
+      "w": [
+        "Tirik og'iz vaksina (Sabin)",
+        "Vaksinia vektor vaksina",
+        "Reassortant gripp vaksina"
+      ],
+      "x": "«Bunday holatlarni oldini olish uchun emlash qamrovi yuqori ushlab turiladi, yangi barqaror og'iz vaksina (nOPV2) ishlab chiqildi.»"
+    },
+    {
+      "q": "Rekombinant XBB varianti nimaning rekombinatsiyasidan paydo bo'lgan?",
+      "c": "Ikki omikron variantining",
+      "w": [
+        "Koronavirus va gripp genomining",
+        "Ko'rshapalak va odam virusining",
+        "Ikki ko'rshapalak koronavirusining"
+      ],
+      "x": "«SARS-CoV-2 ning ayrim variantlari (rekombinant XBB) ikki omikron variantining rekombinatsiyasi natijasida paydo bo'lgan.»"
+    },
+    {
+      "q": "Rekombinatsiyaning qaysi belgisi filogenetik tahlilda ko'rinadi?",
+      "c": "Daraxtlarda mos kelmasligi",
+      "w": [
+        "Genom uzunligi o'zgarishi",
+        "Virulentlik o'zgarishi",
+        "Antigen o'zgarishi"
+      ],
+      "x": "«Turli genom sohalarining filogenetik daraxtlarda mos kelmasligi rekombinatsiya belgisi.»"
+    },
+    {
+      "q": "Retroviruslar hujayra onkogenlarini qo'shib qanday viruslar hosil qiladi?",
+      "c": "O'tkir transformatsiyalovchi viruslar",
+      "w": [
+        "Rekombinant vaksina viruslari",
+        "Onkolitik viruslar",
+        "Defektiv zarrachalar"
+      ],
+      "x": "«Retroviruslar hujayra onkogenlarini rekombinatsiya orqali o'z genomiga qo'shib, o'tkir transformatsiyalovchi viruslar hosil qiladi.»"
+    },
+    {
+      "q": "Gomolog bo'lmagan rekombinatsiya viruslarga nimani beradi?",
+      "c": "Hujayra yoki virus genlarini olish imkonini",
+      "w": [
+        "Genom uzunligini saqlash imkonini",
+        "Segmentlarni aralashtirish imkonini",
+        "Kesishish nuqtasini aniqlash imkonini"
+      ],
+      "x": "«Gomolog bo'lmagan rekombinatsiya ketma-ketlik o'xshashligi bo'lmagan genom qismlarini birlashtiradi. Bunday hodisalar viruslarga yangi genlar (hujayra yoki boshqa virus genlari) olishga imkon beradi.»"
+    }
+  ],
+  "139": [
+    {
+      "q": "Alfa varianti qayerda aniqlangan?",
+      "c": "Buyuk Britaniyada",
+      "w": [
+        "Janubiy Afrikada",
+        "Braziliyada",
+        "Hindistonda"
+      ],
+      "x": "«Alfa (B.1.1.7) 2020-yil sentabrda Buyuk Britaniyada aniqlangan. Spaykda N501Y, 69–70 delesiya va P681H mutatsiyalari bor.»"
+    },
+    {
+      "q": "Beta variantida immunitetdan qochishni oshirgan mutatsiya qaysi?",
+      "c": "E484K",
+      "w": [
+        "L452R",
+        "T478K",
+        "R203K"
+      ],
+      "x": "«E484K antitelolarga qarshi immunitetdan qochishni oshirdi, ba'zi vaksinalar va monoklonal antitelolar samarasi pasaydi.»"
+    },
+    {
+      "q": "Delta variantining spayk mutatsiyalari qaysilar?",
+      "c": "L452R, T478K, P681R",
+      "w": [
+        "N501Y, E484K, K417T",
+        "N501Y, 69–70 delesiya, P681H",
+        "D614G, N440K, F486P"
+      ],
+      "x": "«Spaykda L452R, T478K, P681R mutatsiyalari, viremiya yuqori, alfaga nisbatan yuqumliroq va og'irroq kasallik (kasalxonaga yotqizish) bilan bog'liq.»"
+    },
+    {
+      "q": "Omikron variantining spaykida nechta mutatsiya bor?",
+      "c": "30 dan ortiq mutatsiya",
+      "w": [
+        "10 dan ortiq mutatsiya",
+        "3 dan ortiq mutatsiya",
+        "100 dan ortiq mutatsiya"
+      ],
+      "x": "«Spaykda 30 dan ortiq mutatsiya, jumladan retseptor bog'lanish domenida ko'p o'zgarishlar.»"
+    },
+    {
+      "q": "JSST yunon harflari bilan nomlashni qaysi yilda joriy qildi?",
+      "c": "2021-yilda",
+      "w": [
+        "2019-yilda",
+        "2020-yilda",
+        "2022-yilda"
+      ],
+      "x": "«JSST 2021-yilda variantlarni yunon alifbosi harflari bilan nomlashni joriy qildi (alfa, beta, gamma, delta, omikron)»"
+    },
+    {
+      "q": "Qaysi mutatsiya ACE2 bilan bog'lanishga tegishli?",
+      "c": "N501Y",
+      "w": [
+        "D614G",
+        "P681H",
+        "K417N"
+      ],
+      "x": "«Muhim spayk mutatsiyalari: D614G (yuqumlilik), N501Y (ACE2 bilan bog'lanish), E484K/E484A (immunitetdan qochish), K417N/T, L452R, P681H/R (furin joyi), 69–70 delesiya, N440K, F486P va boshqalar.»"
+    },
+    {
+      "q": "Qaysi mutatsiya PZR da S-gen nishonining tushishiga olib keldi?",
+      "c": "69–70 delesiya",
+      "w": [
+        "N501Y mutatsiyasi",
+        "E484K mutatsiyasi",
+        "P681R mutatsiyasi"
+      ],
+      "x": "«69–70 delesiya PZR da S-gen nishonining tushishiga olib keldi, bu kuzatuvda ishlatildi.»"
+    },
+    {
+      "q": "Omikron qaysi nafas yo'llarida yaxshiroq ko'payadi?",
+      "c": "Yuqori nafas yo'llarida",
+      "w": [
+        "Pastki nafas yo'llarida",
+        "Barcha nafas yo'llarida",
+        "Pastki yo'llarda yaxshiroq"
+      ],
+      "x": "«Omikron yuqori nafas yo'llarida yaxshiroq ko'payadi, pastki yo'llarda kamroq»"
+    },
+    {
+      "q": "Qaysi variantga qarshi monoklonal antitelolar samarasini yo'qotdi?",
+      "c": "Omikron varianti",
+      "w": [
+        "Alfa varianti",
+        "Delta varianti",
+        "Gamma varianti"
+      ],
+      "x": "«Monoklonal antitelolar ayrim variantlarga (omikron) samarasini yo'qotdi.»"
+    },
+    {
+      "q": "Nirmatrelvir, remdesivir va molnupiravir qaysi fermentlarga qaratilgan?",
+      "c": "Polimeraza va proteazaga",
+      "w": [
+        "Spayk va nukleokapsidga",
+        "Furin va ACE2 oqsiliga",
+        "Nukleokapsid va furinga"
+      ],
+      "x": "«Antiviral dorilar (nirmatrelvir, remdesivir, molnupiravir) polimeraza va proteazaga qaratilgan, ular ko'pchilik variantlarda faol.»"
+    },
+    {
+      "q": "Virusni ko'paytirish qaysi darajadagi xavfsizlikda bajariladi?",
+      "c": "Uchinchi darajada",
+      "w": [
+        "Birinchi darajada",
+        "Ikkinchi darajada",
+        "Past darajada"
+      ],
+      "x": "«SARS-CoV-2 klinik namunalari bilan ishlash ikkinchi darajada, virusni ko'paytirish uchinchi darajada.»"
+    }
+  ],
+  "140": [
+    {
+      "q": "MikroRNK taxminan necha nukleotid uzunlikda?",
+      "c": "Taxminan 18–25 nukleotid",
+      "w": [
+        "Taxminan 70 nukleotid",
+        "Taxminan 2–8 nukleotid",
+        "Taxminan 2000 nukleotid"
+      ],
+      "x": "«MikroRNK (miRNK) taxminan 18–25 nukleotid uzunlikdagi, oqsilni kodlamaydigan, gen ifodasini posttranskripsion darajada boshqaradigan kichik RNK molekulalari.»"
+    },
+    {
+      "q": "Birinchi mikroRNK (lin-4) qaysi yilda topilgan?",
+      "c": "1993-yilda",
+      "w": [
+        "2000-yilda",
+        "2024-yilda",
+        "2000-yildan keyin"
+      ],
+      "x": "«Birinchi mikroRNK (lin-4) 1993-yilda Caenorhabditis elegans nematodasida topilgan.»"
+    },
+    {
+      "q": "Yadroda pri-miRNK ni qirqib pre-miRNK hosil qiluvchi kompleks qaysi?",
+      "c": "Drosha-DGCR8 kompleksi",
+      "w": [
+        "Argonaute oqsili",
+        "RNK polimeraza II",
+        "RISC kompleksi"
+      ],
+      "x": "«Drosha-DGCR8 kompleksi uni qirqib, ~70 nukleotidli pre-miRNK hosil qiladi.»"
+    },
+    {
+      "q": "Sitoplazmada pre-miRNK ni qaysi ferment qirqadi?",
+      "c": "Dicer fermenti",
+      "w": [
+        "Drosha fermenti",
+        "Eksportin-5 oqsili",
+        "Argonaute fermenti"
+      ],
+      "x": "«Sitoplazmada Dicer fermenti pre-miRNK ni qirqib, ~22 nukleotidli ikki zanjirli miRNK dupleksini hosil qiladi.»"
+    },
+    {
+      "q": "RISC kompleksi mRNK ning qaysi hududidagi ketma-ketlikni topadi?",
+      "c": "3' tarjima qilinmaydigan hududidagi",
+      "w": [
+        "5' tarjima qilinmaydigan hududdagi",
+        "Pre-miRNK hududidagi",
+        "Shpilka tuzilmali hududdagi"
+      ],
+      "x": "«RISC kompleksi mikroRNK yordamida nishon mRNK ning 3' tarjima qilinmaydigan hududidagi komplementar ketma-ketlikni topadi.»"
+    },
+    {
+      "q": "Qisman komplementarlikda nima sodir bo'ladi?",
+      "c": "Translyatsiya to'xtatiladi",
+      "w": [
+        "mRNK parchalanadi",
+        "Nishon mRNK ko'payadi",
+        "Genom replikatsiyasi to'xtaydi"
+      ],
+      "x": "«To'liq komplementarlikda mRNK parchalanadi, qisman komplementarlikda translyatsiya to'xtatiladi yoki mRNK barqarorligi kamayadi.»"
+    },
+    {
+      "q": "Gepatit C virusi qaysi mikroRNK ga bog'lanib replikatsiyani oshiradi?",
+      "c": "Jigar miR-122 si",
+      "w": [
+        "Immun miR-155 si",
+        "Yallig'lanish miR-21 si",
+        "O'sma bostiruvchi miR-34 si"
+      ],
+      "x": "«Misol: gepatit C virusi jigar miR-122 siga bog'lanib, RNK barqarorligi va replikatsiyani oshiradi»"
+    },
+    {
+      "q": "Birinchi virus mikroRNK lari qaysi virusda topilgan?",
+      "c": "EBV virusida",
+      "w": [
+        "Papilloma virusida",
+        "Sitomegalovirusda",
+        "Adenovirusda"
+      ],
+      "x": "«EBV birinchi virus mikroRNK lari topilgan virus bo'lib, o'nlab mikroRNK kodlaydi.»"
+    },
+    {
+      "q": "Miravirsen qaysi infeksiyada o'rganilgan?",
+      "c": "Gepatit C infeksiyasida",
+      "w": [
+        "Gepatit B infeksiyasida",
+        "OIV infeksiyasida",
+        "COVID-19 infeksiyasida"
+      ],
+      "x": "«Miravirsen (miR-122 ingibitori) gepatit C da o'rganilgan.»"
+    },
+    {
+      "q": "siRNK mikroRNK dan farqli nechta mRNK ni parchalaydi?",
+      "c": "Bitta mRNK",
+      "w": [
+        "Yuzlab mRNK",
+        "Ko'p mRNK",
+        "Minglab mRNK"
+      ],
+      "x": "«Kichik interferensiyalovchi RNK (siRNK) to'liq komplementar bo'lib, bitta mRNK ni parchalaydi, mikroRNK esa qisman komplementar va ko'p mRNK ni boshqaradi.»"
+    },
+    {
+      "q": "piRNK nimani bostiradi?",
+      "c": "Transpozonlarni",
+      "w": [
+        "Onkogenlarni",
+        "Virus RNK sini",
+        "Passenger zanjirni"
+      ],
+      "x": "«PIWI-o'zaro ta'sirlashuvchi RNK (piRNK) transpozonlarni bostiradi, asosan jinsiy hujayralarda.»"
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+ "016": [
+  {
+   "q": "Suvchechakda tekshirish uchun qaysi material eng yaxshi hisoblanadi?",
+   "c": "Yangi pufakcha suyuqligi",
+   "w": [
+    "Halqum surtmasi",
+    "Bronxoalveolyar yuvindi",
+    "Likvor va qon"
+   ],
+   "x": "«Material: pufakcha suyuqligi yoki qirmasi (eng yaxshi, yangi pufakchadan), pustula va qobiq»"
+  },
+  {
+   "q": "Pufakcha materiali qaysi muddatda olinganda eng yaxshi namuna bo'ladi?",
+   "c": "Birinchi 3-4 kunda",
+   "w": [
+    "Birinchi 10 kunda",
+    "Birinchi 24-48 soatda",
+    "5 kundan so'ng"
+   ],
+   "x": "«Birinchi 3-4 kunda olingan namuna eng yaxshi. Qobiq steril idishga solinadi.»"
+  },
+  {
+   "q": "Materialni uzoq saqlash uchun qanday harorat kerak?",
+   "c": "Uzoq saqlash uchun -70 °C",
+   "w": [
+    "Tashish uchun 2-8 °C",
+    "Saqlash uchun -20 °C",
+    "Muzlatish uchun 50 °C"
+   ],
+   "x": "«Uzoq saqlash uchun -70 °C. Muzlatish-erishtirish takrorlanmaydi. Yo'naltirish varaqasi to'ldiriladi.»"
+  },
+  {
+   "q": "Tsank testida ko'rinadigan yadro ichi kiritmalar qanday nomlanadi?",
+   "c": "Kauder tanachalari",
+   "w": [
+    "Ulkan hujayralar",
+    "Gerpesvirus zarrachalari",
+    "Sitopatik o'choq"
+   ],
+   "x": "«ko'p yadroli ulkan hujayralar va yadro ichi kiritmalar (Kauder tanachalari) ko'rinadi»"
+  },
+  {
+   "q": "To'g'ridan-to'g'ri immunofluoressensiyada natija qancha vaqtda olinadi?",
+   "c": "2-3 soatda",
+   "w": [
+    "2-4 soatda",
+    "24-48 soatda",
+    "5 kundan so'ng"
+   ],
+   "x": "«Sezgirlik 80-90 foiz, natija 2-3 soatda. HSV dan farqlash mumkin.»"
+  },
+  {
+   "q": "Pufakcha suyuqligi, qobiq, likvor va qonda VZV DNK sini aniqlaydigan usul qaysi?",
+   "c": "Real-vaqt PZR",
+   "w": [
+    "Tsanka sitologik testi",
+    "Virus ajratish",
+    "Elektron mikroskopiya"
+   ],
+   "x": "«PZR (real-vaqt) pufakcha suyuqligi, qobiq, likvor, qon va boshqa materialda VZV DNK sini aniqlaydi.»"
+  },
+  {
+   "q": "Hujayra kulturasida sitopatik ta'sir qancha vaqtda ko'rinadi?",
+   "c": "3-14 kunda",
+   "w": [
+    "3-4 kunda",
+    "1-2 kunda",
+    "60 kunda"
+   ],
+   "x": "«Sitopatik ta'sir (yumaloq hujayralar o'chog'i) 3-14 kunda ko'rinadi.»"
+  },
+  {
+   "q": "Suvchechakda IgM antitelolar qaysi usul bilan aniqlanadi?",
+   "c": "ELISA usuli",
+   "w": [
+    "Tsanka testi",
+    "Virus ajratish",
+    "Elektron mikroskopiya"
+   ],
+   "x": "«IgM antitelolar (ELISA) birlamchi infeksiya va ba'zi zosterda aniqlanadi (5 kundan so'ng).»"
+  },
+  {
+   "q": "Homilador ayol suvchechak bilan kontaktda bo'lib, IgG manfiy bo'lsa, VZIG qancha muddatda beriladi?",
+   "c": "10 kun ichida",
+   "w": [
+    "24-48 soat ichida",
+    "3-4 kun ichida",
+    "14 kun ichida"
+   ],
+   "x": "«Homilador ayol suvchechak bilan kontaktda bo'lsa, IgG tekshiriladi. IgG manfiy bo'lsa, 10 kun ichida VZIG beriladi.»"
+  },
+  {
+   "q": "Zosterda tashxis klinik bo'lsa, PZR bilan qaysi holatlarda tasdiqlanadi?",
+   "c": "Atipik holatlarda",
+   "w": [
+    "Bir dermatomdagi toshmada",
+    "Pufakchasiz og'riqda",
+    "Kontakt aniqlanganda"
+   ],
+   "x": "«ammo atipik holatlarda (toshmasiz zoster, immuniteti past bemorlarda tarqalgan shakl, ko'z zoster) PZR bilan tasdiqlanadi»"
+  }
+ ],
+ "017": [
+  {
+   "q": "Parotitda bemorning eng yuqumli davri qachon?",
+   "c": "Shishdan 2 kun oldin va 4 kun keyin",
+   "w": [
+    "Shishdan 7 kun oldin va 9 kun keyin",
+    "Shish boshlanganidan keyin 5 kun",
+    "Prodromdan 1-2 kun oldin"
+   ],
+   "x": "«ammo eng yuqumli davr shish boshlanishidan 2 kun oldin va 4 kun keyin»"
+  },
+  {
+   "q": "Parotit virusi asosan qaysi yo'l bilan yuqadi?",
+   "c": "Havo-tomchi yo'li",
+   "w": [
+    "Transplatsentar yo'l",
+    "Siydik orqali yo'l",
+    "Ifloslangan buyum orqali kontakt"
+   ],
+   "x": "«Asosiy yo'l - havo-tomchi (yo'tal, aksirish, so'lak tomchilari), kamroq so'lak bilan ifloslangan buyum (idish, o'yinchoq) orqali kontakt.»"
+  },
+  {
+   "q": "Parotitda inkubatsiya davri qancha davom etadi?",
+   "c": "12-25 kun",
+   "w": [
+    "7-10 kun",
+    "1-2 kun",
+    "3-5 kun"
+   ],
+   "x": "«Inkubatsiya 12-25 kun (o'rtacha 16-18). Prodrom (isitma, bosh og'rig'i, holsizlik, mushak og'rig'i) 1-2 kun»"
+  },
+  {
+   "q": "Parotit virusi organizmga tushgach dastlab qayerda ko'payadi?",
+   "c": "Nafas yo'llari epiteliysida",
+   "w": [
+    "Mahalliy limfa tugunlarida",
+    "So'lak bezlarida",
+    "Markaziy nerv sistemasida"
+   ],
+   "x": "«Virus yuqori nafas yo'llari epiteliysida ko'payadi, mahalliy limfa tugunlariga tushib, viremiya hosil qiladi»"
+  },
+  {
+   "q": "Postpubertat erkaklarda orxit necha foizda uchraydi?",
+   "c": "20-30 foiz",
+   "w": [
+    "5-15 foiz",
+    "5 foiz",
+    "88 foiz"
+   ],
+   "x": "«Postpubertat erkaklarda 20-30 foiz moyak yallig'lanishi (orxit): og'riqli shish, isitma, qorin pastida og'riq.»"
+  },
+  {
+   "q": "Parotitda eshitish buzilishi (karlik) odatda qanday bo'ladi?",
+   "c": "Bir tomonlama",
+   "w": [
+    "Ikki tomonlama",
+    "Vaqtincha",
+    "Asoratsiz tuzaladi"
+   ],
+   "x": "«eshitish buzilishi (kar bo'lish, odatda bir tomonlama) parotitning og'ir asoratlari»"
+  },
+  {
+   "q": "Homiladorlikning birinchi trimestrida parotit infeksiyasi qaysi xavfni oshiradi?",
+   "c": "Spontan abort xavfini",
+   "w": [
+    "Eshitish buzilishi xavfini",
+    "Meningit xavfini",
+    "Orxit xavfini"
+   ],
+   "x": "«Homiladorlikning birinchi trimestrida infeksiya spontan abort xavfini oshiradi.»"
+  },
+  {
+   "q": "Parotit vaksinasining qaysi shtammi kam hollarda aseptik meningit chaqiradi?",
+   "c": "Urabe shtammi",
+   "w": [
+    "Jeryl Lynn shtammi",
+    "RIT 4385 shtammi",
+    "Vaksina shtammi"
+   ],
+   "x": "«kam hollarda aseptik meningit (Urabe shtammida), febril tutqanoq. Og'ir allergiya juda kam.»"
+  },
+  {
+   "q": "Kazarma va yotoqxonada chiqish bo'lsa, qanday qo'shimcha chora sinab ko'riladi?",
+   "c": "Uchinchi doza MMR",
+   "w": [
+    "Maxsus virusga qarshi davo",
+    "Antibiotik davo",
+    "Orxitda sovuq bog'lam"
+   ],
+   "x": "«qo'shimcha (uchinchi) doza MMR sinab ko'riladi, kasallar ajratiladi.»"
+  },
+  {
+   "q": "Parotitda so'lak yoki halqum surtmasida eng sezgir laboratoriya usuli qaysi?",
+   "c": "So'lak RT-PZR",
+   "w": [
+    "IgM antitelolar ELISA",
+    "IgG serokonversiya",
+    "Virus ajratish"
+   ],
+   "x": "«so'lak yoki halqum surtmasida RT-PZR (eng sezgir, kasallikning 3 kunida)»"
+  },
+  {
+   "q": "Parotit virusining genomi qanday tuzilgan?",
+   "c": "Bir zanjirli manfiy qutbli RNK",
+   "w": [
+    "Ikki zanjirli manfiy RNK",
+    "Bir zanjirli o'ramli RNK",
+    "Bir zanjirli manfiy DNK"
+   ],
+   "x": "«Virion o'ramli, 100-600 nm, bir zanjirli manfiy qutbli RNK genomli»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Poliovirus nechta serotipga bo'linadi?",
+   "c": "3 serotipga",
+   "w": [
+    "2 serotipga",
+    "1 serotipga",
+    "4 serotipga"
+   ],
+   "x": "«Poliovirus Enterovirus C turiga kiradi va 3 serotipga (1, 2, 3) bo'linadi.»"
+  },
+  {
+   "q": "Poliovirusda asosiy neytrallovchi antigen qaysi oqsil?",
+   "c": "VP1 oqsili",
+   "w": [
+    "VP2 oqsili",
+    "VP3 oqsili",
+    "VP4 oqsili"
+   ],
+   "x": "«VP1 asosiy neytrallovchi antigen va retseptor bog'lovchi.»"
+  },
+  {
+   "q": "Poliovirus genomi qanday tuzilgan?",
+   "c": "Bir zanjirli musbat qutbli RNK",
+   "w": [
+    "Ikki zanjirli musbat qutbli RNK",
+    "Bir zanjirli musbat qutbli DNK",
+    "Bir zanjirli manfiy qutbli RNK"
+   ],
+   "x": "«Genom - 7,5 ming nukleotidli bir zanjirli, musbat qutbli RNK, 5' uchida VPg, 3' uchida poli-A.»"
+  },
+  {
+   "q": "Poliovirus retseptori faqat qaysi hujayralarda mavjud?",
+   "c": "Primatlar hujayrasida",
+   "w": [
+    "Sichqon hujayrasida",
+    "Quyon hujayrasida",
+    "Oddiy hayvon hujayrasida"
+   ],
+   "x": "«CD155 (poliovirus retseptori, PVR), immunoglobulinga o'xshash oqsil, faqat primatlar hujayrasida mavjud.»"
+  },
+  {
+   "q": "Vaksina immunogenligi qaysi antigen miqdoriga bog'liq?",
+   "c": "D-antigen",
+   "w": [
+    "C-antigen",
+    "VP4 antigeni",
+    "Neytrallovchi antitelo"
+   ],
+   "x": "«D-antigen (to'liq virion, immunogen) va C-antigen (bo'sh kapsid, immunogen emas) farqlanadi. Vaksina immunogenligi D-antigen miqdoriga bog'liq.»"
+  },
+  {
+   "q": "Poliovirusni inaktivlashda qaysi dezinfektant samarali?",
+   "c": "Xlorli dezinfektant",
+   "w": [
+    "Spirtli dezinfektant",
+    "Yuvish vositalari",
+    "Efir va xloroform"
+   ],
+   "x": "«Poliovirus uchun xlorli dezinfektant (0,5-1 foiz), formalin, glutaraldegid, vodorod peroksid, yuqori harorat (qaynatish, avtoklav) samarali. Spirtli dezinfektantlar kam samarali.»"
+  },
+  {
+   "q": "Qaysi hayvonlar poliovirus bilan zararlanmaydi?",
+   "c": "Oddiy sichqon va quyonlar",
+   "w": [
+    "Maymunlar",
+    "Transgen sichqonlar",
+    "Intraserebral zararlangan maymunlar"
+   ],
+   "x": "«Transgen sichqonlar (CD155) ham sezgir. Oddiy sichqon va quyonlar zararlanmaydi.»"
+  },
+  {
+   "q": "Poliovirus infeksiyasi qancha foizda belgisiz kechadi?",
+   "c": "90-95 foizi belgisiz",
+   "w": [
+    "1-5 foizi belgisiz",
+    "0,1-1 foizi belgisiz",
+    "99,9 foizi belgisiz"
+   ],
+   "x": "«Infeksiyaning 90-95 foizi belgisiz, 1 foizdan kamida falaj.»"
+  },
+  {
+   "q": "Qaysi serotip yovvoyi virusi 2019 yilda yo'qotilgan deb e'lon qilingan?",
+   "c": "Serotip 3",
+   "w": [
+    "Serotip 1",
+    "Serotip 2",
+    "Serotip 4"
+   ],
+   "x": "«serotip 2 yovvoyi virusi 2015 yilda, serotip 3 virusi 2019 yilda yo'qotilgan deb e'lon qilingan.»"
+  },
+  {
+   "q": "Serotip 2 uchun VP1 genidagi qancha farq VDPV ni ko'rsatadi?",
+   "c": "0,6 foizdan ko'p",
+   "w": [
+    "1 foizdan ko'p",
+    "0,3 foizdan ko'p",
+    "0,5 foizdan ko'p"
+   ],
+   "x": "«VP1 da 1 foizdan ko'p (serotip 1, 3) yoki 0,6 foizdan ko'p (serotip 2) farq VDPV ni ko'rsatadi.»"
+  },
+  {
+   "q": "Paralitik poliomielitda falaj qanday xususiyatga ega?",
+   "c": "Asimmetrik va yumshoq",
+   "w": [
+    "Simmetrik va yumshoq",
+    "Asimmetrik, sezuvchanlik yo'qoladi",
+    "Asimmetrik, refleks saqlanadi"
+   ],
+   "x": "«Falaj asimmetrik, yumshoq, sezuvchanlik saqlanadi.»"
+  }
+ ],
+ "019": [
+  {
+   "q": "Poliomielitda immunitet qanday xususiyatga ega?",
+   "c": "Serotip-spesifik umrbod",
+   "w": [
+    "Bir serotip boshqasini himoya qiladi",
+    "Faqat hujayraviy immunitet",
+    "Gumoral immunitet bo'lmaydi"
+   ],
+   "x": "«Infeksiya yoki emlashdan keyin umrbod yoki juda uzoq muddatli serotip-spesifik immunitet shakllanadi.»"
+  },
+  {
+   "q": "Neytralizatsiya reaksiyasida himoya titri qancha bo'lishi kerak?",
+   "c": "1:8 va undan yuqori",
+   "w": [
+    "1:4 va undan yuqori",
+    "1:100 va undan yuqori",
+    "1:2 va undan yuqori"
+   ],
+   "x": "«Himoya titri neytralizatsiya reaksiyasida 1:8 va undan yuqori.»"
+  },
+  {
+   "q": "Onadan olingan antitelo chaqaloqni qancha muddat himoya qiladi?",
+   "c": "3-6 oy himoya qiladi",
+   "w": [
+    "6-18 oy himoya qiladi",
+    "2-4 oy himoya qiladi",
+    "15-40 yil himoya qiladi"
+   ],
+   "x": "«Onadan olingan antitelo chaqaloqni 3-6 oy himoya qiladi.»"
+  },
+  {
+   "q": "Ichak shilliq qavatida virus ko'payishini qaysi antitelo cheklaydi?",
+   "c": "Sekretor IgA",
+   "w": [
+    "Zardobdagi IgG",
+    "Neytrallovchi IgG",
+    "T-hujayralar"
+   ],
+   "x": "«Ichak shilliq qavatidagi sekretor IgA virusning ichakda ko'payishi va najas bilan ajralishini cheklaydi.»"
+  },
+  {
+   "q": "Qaysi bemorlarda OPV virusi uzoq vaqt ko'payib, iVDPV ajratishi mumkin?",
+   "c": "Antitelo tanqisligi bor bemorlarda",
+   "w": [
+    "Emlangan sog'lom bolalarda",
+    "Onadan antitelo olgan chaqaloqlarda",
+    "Reabilitatsiyadagi bemorlarda"
+   ],
+   "x": "«Antitelo tanqisligi (agammaglobulinemiya) bor bemorlarda OPV virusi uzoq vaqt ko'payib, immun tanqislik bilan bog'liq VDPV (iVDPV) ajratishi mumkin.»"
+  },
+  {
+   "q": "IPV qanday virionlardan iborat?",
+   "c": "Formalin bilan inaktivlangan 3 serotip",
+   "w": [
+    "Jonli susaytirilgan 3 serotip",
+    "Jonli susaytirilgan bivalent virus",
+    "Streptomitsin bilan inaktivlangan"
+   ],
+   "x": "«Inaktivlangan poliomielit vaksinasi (IPV, Salk) formalin bilan inaktivlangan 3 serotip virionlaridan iborat»"
+  },
+  {
+   "q": "OPV vaksinasi qanday yo'l bilan beriladi?",
+   "c": "Og'iz orqali tomchi",
+   "w": [
+    "Mushak ichiga",
+    "Teri ichiga",
+    "Intramuskulyar in'ektsiya"
+   ],
+   "x": "«OPV (Sabin) jonli susaytirilgan virus, og'iz orqali beriladi (tomchi).»"
+  },
+  {
+   "q": "OPV bilan bog'liq VAPP chastotasi qancha?",
+   "c": "Million dozaga 2-4",
+   "w": [
+    "100000 bolaga 1",
+    "Million dozaga 99",
+    "Million dozaga 95-99"
+   ],
+   "x": "«Kamchilik - juda kam hollarda VAPP (million dozaga 2-4) va cVDPV.»"
+  },
+  {
+   "q": "Emlash qamrovi qancha foizdan yuqori bo'lsa, jamoaviy immunitet virus tarqalishini to'xtatadi?",
+   "c": "95 foizdan yuqori",
+   "w": [
+    "99 foizdan yuqori",
+    "60 foizdan yuqori",
+    "50 foizdan yuqori"
+   ],
+   "x": "«Emlash qamrovi 95 foizdan yuqori bo'lsa, jamoaviy immunitet virus tarqalishini to'xtatadi.»"
+  },
+  {
+   "q": "Immuniteti past bolalarga qaysi vaksina beriladi?",
+   "c": "IPV vaksinasi",
+   "w": [
+    "OPV vaksinasi",
+    "Bivalent OPV",
+    "Sabin OPV"
+   ],
+   "x": "«Immuniteti past bolalar OPV olmaydi (VAPP xavfi), faqat IPV.»"
+  },
+  {
+   "q": "Klinik holat bo'lmasa ham aholi o'rtasida virus aylanishini qaysi kuzatuv ko'rsatadi?",
+   "c": "Kanalizatsiya kuzatuvi",
+   "w": [
+    "Najas tekshiruvi",
+    "Serologik tadqiqot",
+    "Klinik holat kuzatuvi"
+   ],
+   "x": "«Kanalizatsiya suvlarida poliovirus kuzatuvi aholi o'rtasida virus aylanishini ko'rsatadi, hatto klinik holat bo'lmasa.»"
+  }
+ ],
+ "020": [
+  {
+   "q": "Qizamiq virusi nechta serotipga ega?",
+   "c": "Bitta serotip",
+   "w": [
+    "3 serotip",
+    "24 serotip",
+    "6 serotip"
+   ],
+   "x": "«Bitta serotip, 24 genotip (A-H guruhlari). Antigen o'zgaruvchanligi kam»"
+  },
+  {
+   "q": "Qizamiq virusi genomi qanday tuzilgan?",
+   "c": "Bir zanjirli manfiy qutbli RNK",
+   "w": [
+    "Bir zanjirli musbat qutbli RNK",
+    "Ikki zanjirli manfiy RNK",
+    "Bo'lakli bir zanjirli RNK"
+   ],
+   "x": "«Genom - 15,9 ming nukleotidli bir zanjirli manfiy qutbli RNK, 6 gen va 8 oqsilni kodlaydi»"
+  },
+  {
+   "q": "SLAM retseptori virusning qaysi hujayralarga kirishini ta'minlaydi?",
+   "c": "Limfotsit va makrofaglarga",
+   "w": [
+    "Nafas yo'llari epiteliysiga",
+    "Ko'p yadroli hujayralarga",
+    "Maymun eritrotsitlariga"
+   ],
+   "x": "«SLAM virusning limfotsit va makrofaglarga kirishini, nektin-4 nafas yo'llari epiteliysini zararlashini ta'minlaydi.»"
+  },
+  {
+   "q": "Qizamiq virusida qaysi ferment faolligi yo'q?",
+   "c": "Neyraminidaza faolligi",
+   "w": [
+    "Polimeraza faolligi",
+    "Gemagglyutinin faolligi",
+    "Replikatsiya faolligi"
+   ],
+   "x": "«Qizamiq virusi maymun eritrotsitlarini agglyutinatsiya (gemagglyutinatsiya) va ba'zan gemoliz qiladi. Neyraminidaza faolligi yo'q.»"
+  },
+  {
+   "q": "Qizamiq virusi 56 °C da qancha vaqtda inaktivlanadi?",
+   "c": "30 daqiqa ichida",
+   "w": [
+    "2 soat ichida",
+    "4 kun ichida",
+    "5-7 kun ichida"
+   ],
+   "x": "«Qizamiq virusi tashqi muhitda beqaror: 56 °C da 30 daqiqada, quyosh nurida, ultrabinafsha»"
+  },
+  {
+   "q": "Qizamiq virusi aerozol holatida havoda qancha vaqtgacha yuqumli?",
+   "c": "2 soatgacha",
+   "w": [
+    "30 daqiqagacha",
+    "12 soatgacha",
+    "24 soatgacha"
+   ],
+   "x": "«Havoda aerozol holatida 2 soatgacha yuqumli. Past haroratda va yuqori namlikda uzoq saqlanadi.»"
+  },
+  {
+   "q": "Emlanmagan aholida bitta qizamiq bemori nechta sezuvchan kishini zararlaydi?",
+   "c": "12-18 sezuvchan kishini",
+   "w": [
+    "3-4 sezuvchan kishini",
+    "8-12 sezuvchan kishini",
+    "24 sezuvchan kishini"
+   ],
+   "x": "«Qizamiq emlanmagan aholida eng yuqumli kasalliklardan biri: bitta bemor 12-18 sezuvchan kishini zararlaydi.»"
+  },
+  {
+   "q": "Filatov-Koplik dog'lari qayerda ko'rinadi?",
+   "c": "Lunj shilliq qavatida",
+   "w": [
+    "Quloq orqasida",
+    "Nafas yo'llari epiteliysida",
+    "Limfa tugunlarida"
+   ],
+   "x": "«Filatov-Koplik dog'lari (lunj shilliq qavatida oq dog'lar).»"
+  },
+  {
+   "q": "Qizamiq asoratlaridan qaysi biri ko'p o'limga sabab bo'ladi?",
+   "c": "Pnevmoniya rivojlanishi",
+   "w": [
+    "O'rta otit rivojlanishi",
+    "Diareya rivojlanishi",
+    "Ensefalit rivojlanishi"
+   ],
+   "x": "«o'rta otit, pnevmoniya (ko'p o'limga sabab), diareya, ensefalit (1:1000)»"
+  },
+  {
+   "q": "Qizamiq immun amneziyani qaysi hujayralarni yo'qotib chaqiradi?",
+   "c": "Xotira B va T-hujayralarni",
+   "w": [
+    "Nafas yo'llari epiteliysini",
+    "Eritrotsitlarni va makrofaglarni",
+    "Sinsitiy hujayralarini"
+   ],
+   "x": "«Qizamiq xotira B va T-hujayralarni yo'qotib, oldingi immunitetni»"
+  },
+  {
+   "q": "Emlanmagan kontaktlarga qancha muddatda vaksina beriladi?",
+   "c": "72 soat ichida",
+   "w": [
+    "24 soat ichida",
+    "21 kun ichida",
+    "2 kun ichida"
+   ],
+   "x": "«emlanmagan kontaktlarga 72 soat ichida vaksina yoki 6 kun ichida immunoglobulin.»"
+  }
+ ]
+}

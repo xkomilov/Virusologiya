@@ -1,0 +1,532 @@
+{
+ "081": [
+  {
+   "q": "Enteroviruslar genomi qanday RNKdan iborat?",
+   "c": "Musbat qutbli bir zanjirli RNK",
+   "w": [
+    "Musbat qutbli ikki zanjirli RNK",
+    "Qobiqsiz ikki zanjirli RNK",
+    "Qobiqsiz manfiy qutbli RNK"
+   ],
+   "x": "«kichik qobiqsiz, musbat qutbli bir zanjirli RNK viruslari»"
+  },
+  {
+   "q": "Enterovirus genomi qancha nukleotiddan iborat?",
+   "c": "Taxminan 7,4 ming nukleotid",
+   "w": [
+    "Taxminan 27 ming nukleotid",
+    "Taxminan 60 ming nukleotid",
+    "Taxminan 100 ming nukleotid"
+   ],
+   "x": "«Genomi taxminan 7,4 ming nukleotidli musbat qutbli RNK»"
+  },
+  {
+   "q": "Genomning 5' uchida translyatsiyani nima boshlaydi?",
+   "c": "IRES",
+   "w": [
+    "VPg oqsili",
+    "Poli(A) dumi",
+    "Polimeraza 3D"
+   ],
+   "x": "«Genomning 5' uchida IRES translyatsiyani boshlaydi.»"
+  },
+  {
+   "q": "Poliovirus enteroviruslarning qaysi turiga kiradi?",
+   "c": "C turi",
+   "w": [
+    "A turi",
+    "B turi",
+    "D turi"
+   ],
+   "x": "«C turi: poliovirus, ayrim Koksaki A»"
+  },
+  {
+   "q": "Enterovirus replikatsiya sikli qancha davom etadi?",
+   "c": "6–8 soat",
+   "w": [
+    "24–48 soat",
+    "Uzoq haftalar",
+    "Birinchi oylar"
+   ],
+   "x": "«Yangi zarrachalar hujayra lizisi bilan chiqadi. Sikl 6–8 soat.»"
+  },
+  {
+   "q": "Enteroviruslarning asosiy yuqish yo'li qaysi?",
+   "c": "Fekal-oral yo'li",
+   "w": [
+    "Nafas tomchilari",
+    "Kontakt yo'li",
+    "Homiladorlikda yuqishi"
+   ],
+   "x": "«Asosiy yuqish yo'li fekal-oral, shuningdek nafas tomchilari va kontakt.»"
+  },
+  {
+   "q": "Poliovirus falaj chaqirganda qaysi hujayralar zararlanadi?",
+   "c": "Orqa miya oldingi shoxlari motoneyronlari",
+   "w": [
+    "Ichak shilliq qavati hujayralari",
+    "Halqum limfoid to'qimasi hujayralari",
+    "Retikuloendotelial tizim hujayralari"
+   ],
+   "x": "«orqa miya oldingi shoxlari motoneyronlari zararlanib, bo'shashgan falaj rivojlanadi»"
+  },
+  {
+   "q": "Miokardit va perikarditni qaysi virus chaqiradi?",
+   "c": "Koksaki B",
+   "w": [
+    "Koksaki A",
+    "EV-D70",
+    "EV-D68"
+   ],
+   "x": "«Koksaki B: miokardit va perikardit, plevrodiniya (epidemik miozit), aseptik meningit»"
+  },
+  {
+   "q": "Enteroviruslarni aniqlashning eng sezgir usuli qaysi?",
+   "c": "RT-PZR",
+   "w": [
+    "Serologiya",
+    "Neytralizatsiya",
+    "IgM tekshiruvi"
+   ],
+   "x": "«Eng sezgir usul RT-PZR (panenterovirus PZR va genotiplash).»"
+  },
+  {
+   "q": "Ichak shilliq qavatida virus ajralishini nima kamaytiradi?",
+   "c": "Sekretor IgA",
+   "w": [
+    "Neytrallovchi IgG",
+    "Hujayraviy immunitet",
+    "IgM antitelolar"
+   ],
+   "x": "«Ichak shilliq qavatida sekretor IgA virus ajralishini kamaytiradi.»"
+  },
+  {
+   "q": "Og'ir enterovirus infeksiyalarida tomir ichiga nima yuboriladi?",
+   "c": "Immunoglobulin",
+   "w": [
+    "Antibiotiklar",
+    "Pleconaril",
+    "Vaksina"
+   ],
+   "x": "«Og'ir holatlarda (yangi tug'ilganlar sepsisi, ensefalit, miokardit) intensiv davolash, tomir ichiga immunoglobulin.»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Passiv profilaktikada yuborilgan antitelolar qancha vaqtda yo'qoladi?",
+   "c": "3–6 haftada",
+   "w": [
+    "6 kun ichida",
+    "72 soatda",
+    "28 kun davomida"
+   ],
+   "x": "«lekin antitelolar parchalanib, 3–6 haftada yo'qoladi.»"
+  },
+  {
+   "q": "Giperimmun preparatlar qanday antitelolarga ega?",
+   "c": "Yuqori titrli antitelolar",
+   "w": [
+    "Past titrli antitelolar",
+    "Bitta epitopga qarshi",
+    "Hayvon manbasidagi antitelolar"
+   ],
+   "x": "«Giperimmun preparatlar yuqori titrli antitelolarga ega.»"
+  },
+  {
+   "q": "RSV ga qarshi qaysi monoklonal antitelo ishlatiladi?",
+   "c": "Palivizumab",
+   "w": [
+    "Ansuvimab",
+    "Atoltivimab",
+    "Tekovirimat"
+   ],
+   "x": "«Ular RSV (palivizumab, nirsevimab), Ebola (atoltivimab/maftivimab, ansuvimab)»"
+  },
+  {
+   "q": "Qizamiq uchun normal immunoglobulin kontaktdan keyin qachongacha beriladi?",
+   "c": "6 kun ichida",
+   "w": [
+    "28 kun ichida",
+    "2 soat ichida",
+    "48 soat ichida"
+   ],
+   "x": "«qizamiq (immunoglobulin 6 kun ichida)»"
+  },
+  {
+   "q": "Quturish immunoglobulinining bir qismi qayerga yuboriladi?",
+   "c": "Yaraning atrofiga",
+   "w": [
+    "Yaraning ichiga",
+    "Vena qon ichiga",
+    "Vena va qon ichiga"
+   ],
+   "x": "«immunoglobulin yaraning atrofiga va qolgani mushak ichiga.»"
+  },
+  {
+   "q": "HBsAg musbat onadan tug'ilgan chaqaloqqa gepatit B immunoglobulini qachon beriladi?",
+   "c": "12–24 soat ichida",
+   "w": [
+    "72 soat ichida",
+    "24–48 soat ichida",
+    "3–6 soat ichida"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloq HBsAg musbat onadan tug'ilsa, 12–24 soat ichida gepatit B immunoglobulini va vaksina beriladi.»"
+  },
+  {
+   "q": "OIV postekspozitsion profilaktikasi qancha davom etadi?",
+   "c": "28 kun davomida",
+   "w": [
+    "6 kun davomida",
+    "72 soat davomida",
+    "2 soat davomida"
+   ],
+   "x": "«imkon qadar tez (2 soatdan keyin, 72 soatgacha) 28 kun davomida beriladi.»"
+  },
+  {
+   "q": "Gerpes ensefaliti uchun vena ichiga qaysi dori beriladi?",
+   "c": "Asiklovir",
+   "w": [
+    "Oseltamivir",
+    "Remdesivir",
+    "Baloksavir"
+   ],
+   "x": "«gerpes ensefaliti uchun vena ichiga asiklovir»"
+  },
+  {
+   "q": "Chechak va maymun chechagida qaysi preparat qo'llanadi?",
+   "c": "Tekovirimat",
+   "w": [
+    "Ribavirin",
+    "Peginterferon",
+    "Palivizumab"
+   ],
+   "x": "«chechak va maymun chechagida tekovirimat va vaksina.»"
+  },
+  {
+   "q": "Tirik vaksina immunoglobulin bilan birga berilsa, nima bo'ladi?",
+   "c": "Samarasi pasayadi",
+   "w": [
+    "Samarasi pasaymaydi",
+    "Himoya darhol boshlanadi",
+    "Zardob kasalligi rivojlanadi"
+   ],
+   "x": "«Tirik vaksina immunoglobulin bilan birga berilsa, samarasi pasayadi.»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Uch qatlamli qadoqning ikkilamchi idishi ichida nima bo'ladi?",
+   "c": "Yutuvchi material",
+   "w": [
+    "Quruq muz",
+    "Sovutish elementlari",
+    "Harorat yozuvchisi"
+   ],
+   "x": "«Ikkinchi qatlam: sizmaydigan ikkilamchi idish, ichida yutuvchi material (butun suyuqlikni so'radigan).»"
+  },
+  {
+   "q": "UN2814 (A toifa) qaysi infeksion moddalarni o'z ichiga oladi?",
+   "c": "Ebola, Qrim-Kongo, chechak",
+   "w": [
+    "Ebola, Qrim-Kongo, OIV",
+    "Ko'p viruslar, klinik namunalar",
+    "Boshqa tashxis namunalari"
+   ],
+   "x": "«UN2814 (A toifa): odam va hayvonga hayotiy xavfli kasallik chaqirishi mumkin bo'lgan infeksion moddalar (Ebola, Qrim-Kongo, chechak)»"
+  },
+  {
+   "q": "Muzlatilgan namuna qanday muz bilan tashiladi?",
+   "c": "Quruq muz",
+   "w": [
+    "Sovutish elementlari",
+    "Yutuvchi material",
+    "Harorat yozuvchisi"
+   ],
+   "x": "«yoki muzlatilgan holda (quruq muz) tashiladi.»"
+  },
+  {
+   "q": "Yo'llanma uch qatlamli qadoqning qayerga solinadi?",
+   "c": "Ikkinchi va uchinchi qatlam orasiga",
+   "w": [
+    "Birinchi va uchinchi qatlam orasiga",
+    "Birinchi va ikkinchi qatlam orasiga",
+    "Mustahkam tashqi quti ichiga"
+   ],
+   "x": "«Yo'llanma ikkinchi va uchinchi qatlam orasiga yoki tashqariga solinadi.»"
+  },
+  {
+   "q": "Maxfiylik uchun namuna idishi ustiga nima yoziladi?",
+   "c": "Faqat identifikator",
+   "w": [
+    "Bemorning to'liq ismi",
+    "Klinik tashxis",
+    "Kontaktlar ro'yxati"
+   ],
+   "x": "«Yo'llanma namunadan alohida (tashqi qadoqning yopiq qismida) ishlatiladi, idish ustida faqat identifikator.»"
+  },
+  {
+   "q": "Qabulda qadoq sizishi aniqlansa, namuna bilan nima qilinadi?",
+   "c": "Namuna alohida ajratiladi",
+   "w": [
+    "Namuna darhol tahlil qilinadi",
+    "Namuna sovuq saqlanadi",
+    "Namuna jurnalga yoziladi"
+   ],
+   "x": "«Nomuvofiqlik yoki sizish aniqlansa, namuna alohida ajratiladi, avariya algoritmi ishga tushadi»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasiga shubha bo'lsa, namuna qayerga yuboriladi?",
+   "c": "Referens laboratoriyaga",
+   "w": [
+    "Mahalliy laboratoriyaga",
+    "Boshqa laboratoriyaga",
+    "Yuboruvchi laboratoriyaga"
+   ],
+   "x": "«faqat vakolatli xizmat tomonidan referens laboratoriyaga yuboriladi.»"
+  },
+  {
+   "q": "To'kilishda qadoq va ifloslangan materiallar nimaga solinadi?",
+   "c": "Xavfli chiqindiga",
+   "w": [
+    "Yutuvchi materialga",
+    "Avariya to'plamiga",
+    "Sizmaydigan idishga"
+   ],
+   "x": "«qadoq va ifloslangan materiallar xavfli chiqindiga solinadi»"
+  },
+  {
+   "q": "Qaysi hujjat A toifa uchun alohida talab qilinadi?",
+   "c": "Shipper deklaratsiyasi",
+   "w": [
+    "Yuk xati",
+    "Namunalar ro'yxati",
+    "Tegishli ruxsatnomalar"
+   ],
+   "x": "«A toifa uchun shipper deklaratsiyasi bo'ladi.»"
+  },
+  {
+   "q": "Izlanuvchanlik nimani kafolatlaydi?",
+   "c": "Natijani bemorga bog'lashni",
+   "w": [
+    "Tashish tezligini",
+    "Qadoq butunligini",
+    "Harorat o'zgarmasligini"
+   ],
+   "x": "«Izlanuvchanlik natijani bemorga bog'lashni kafolatlaydi.»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Optik mikroskopning ajrata olish chegarasi qancha?",
+   "c": "Taxminan 0,2 mikrometr",
+   "w": [
+    "Taxminan 300 mikrometr",
+    "Taxminan 20 mikrometr",
+    "Taxminan 300 nm"
+   ],
+   "x": "«Optik mikroskopning ajrata olish chegarasi taxminan 0,2 mikrometr (200 nm)»"
+  },
+  {
+   "q": "Bo'yalmagan tirik hujayralarni ko'rishga qaysi usul imkon beradi?",
+   "c": "Faza kontrasti",
+   "w": [
+    "Yorug'lik maydoni",
+    "Floressent mikroskopiya",
+    "Konfokal mikroskopiya"
+   ],
+   "x": "«Faza kontrasti bo'yalmagan tirik hujayralarni ko'rishga imkon beradi»"
+  },
+  {
+   "q": "Immunofluoressensiya reaksiyasi hujayrada nimani aniqlaydi?",
+   "c": "Virus antigenini",
+   "w": [
+    "Virus genomini",
+    "Inklyuziya tanachalarini",
+    "Sitopatik ta'sirni"
+   ],
+   "x": "«Immunofluoressensiya reaksiyasi virus antigenini hujayrada aniqlaydi»"
+  },
+  {
+   "q": "Quturishda yorug'lik mikroskopida qaysi inklyuziyalar ko'rinadi?",
+   "c": "Negri tanachalari",
+   "w": [
+    "Kauldri A tipi",
+    "Adenovirus yadro inklyuziyalari",
+    "Boyqush ko'zi inklyuziyalari"
+   ],
+   "x": "«quturishda Negri tanachalari, adenovirusda yadro inklyuziyalari, gerpesda Kauldri A tipi»"
+  },
+  {
+   "q": "Immunofluoressensiya uchun qaysi fiksator ko'pincha tanlanadi?",
+   "c": "Aseton",
+   "w": [
+    "Formalin",
+    "Metanol",
+    "Glutaraldegid"
+   ],
+   "x": "«Immunofluoressensiya uchun aseton ko'pincha tanlanadi, chunki antigenni yaxshi saqlaydi.»"
+  },
+  {
+   "q": "Papanikolau bo'yog'i qaysi preparat uchun ishlatiladi?",
+   "c": "Bachadon bo'yni surtmasi",
+   "w": [
+    "Yupqa to'qima kesmalari",
+    "Qon va hujayralar surtmasi",
+    "Antigenni ko'rish preparati"
+   ],
+   "x": "«Papanikolau bachadon bo'yni surtmasi uchun»"
+  },
+  {
+   "q": "Immersion moy nimani oshiradi?",
+   "c": "Ajratish qobiliyatini",
+   "w": [
+    "Yoritish tizimini",
+    "Preparat fiksatsiyasini",
+    "Kattalashtirishni"
+   ],
+   "x": "«Immersion moy ajratish qobiliyatini oshiradi.»"
+  },
+  {
+   "q": "Umumiy kattalashtirish nimaga teng?",
+   "c": "Obyektiv va okulyar ko'paytmasi",
+   "w": [
+    "Okulyar va kondensor ko'paytmasi",
+    "Obyektiv va diafragma ko'paytmasi",
+    "Lampa va okulyar ko'paytmasi"
+   ],
+   "x": "«Obyektiv preparat tasvirini kattalashtiradi, okulyar yana kattalashtirib, ko'zga yetkazadi. Umumiy kattalashtirish ularning ko'paytmasiga teng.»"
+  },
+  {
+   "q": "Hujayralar soni qaysi kamerada hisoblanadi?",
+   "c": "Goryaev kamerasi",
+   "w": [
+    "Kyoler kamerasi",
+    "Raqamli kamera",
+    "Okulyar kamera"
+   ],
+   "x": "«hujayralar soni (Goryaev kamerasi), hujayra zichligi va kulturadagi sitopatik ta'sirning foizi baholanadi»"
+  },
+  {
+   "q": "Yoritish tizimi qaysi usul bilan sozlanadi?",
+   "c": "Kyoler usuli",
+   "w": [
+    "Romanovskiy usuli",
+    "Gimza usuli",
+    "Papanikolau usuli"
+   ],
+   "x": "«Yoritish tizimi (Kyoler usuli) sozlanadi.»"
+  }
+ ],
+ "085": [
+  {
+   "q": "Eng yuqori xavfli viruslar uchun qaysi sinf boks ishlatiladi?",
+   "c": "III sinf",
+   "w": [
+    "I sinf",
+    "II sinf",
+    "B2 sinf"
+   ],
+   "x": "«III sinf (gaz o'tkazmaydigan, qo'lqopli) eng yuqori xavfli viruslar uchun.»"
+  },
+  {
+   "q": "I sinf boks nimani himoyalamaydi?",
+   "c": "Namunani",
+   "w": [
+    "Xodimni",
+    "Muhitni",
+    "Havo oqimini"
+   ],
+   "x": "«I sinf xodim va muhitni himoyalaydi, lekin namunani emas.»"
+  },
+  {
+   "q": "Boksda namunani qaysi oqim himoya qiladi?",
+   "c": "Pastga laminar oqim",
+   "w": [
+    "Oldingi kirish oqimi",
+    "Chiqarish havosi oqimi",
+    "Yon laminar oqim"
+   ],
+   "x": "«HEPA filtr orqali pastga laminar oqim (namunani himoya qiladi)»"
+  },
+  {
+   "q": "UV lampa ishlatilsa, u qachon o'chiriladi?",
+   "c": "Ishlayotgan vaqtda",
+   "w": [
+    "Ishdan oldin",
+    "Ish tugagach",
+    "Sertifikatlash vaqtida"
+   ],
+   "x": "«UV lampa ishlatilsa, ishlayotgan vaqtda o'chiriladi.»"
+  },
+  {
+   "q": "Gipoxloritdan keyin boks yuzasi nima bilan artiladi?",
+   "c": "Suv",
+   "w": [
+    "70 foizli spirt",
+    "Virusga mos dezinfektant",
+    "Dezinfektant"
+   ],
+   "x": "«Gipoxlorit ishlatilsa, keyin suv bilan artiladi, chunki metallni zanglatadi.»"
+  },
+  {
+   "q": "Boks ichida ochiq olov nima uchun ishlatilmaydi?",
+   "c": "Havo oqimini buzadi",
+   "w": [
+    "Aerozol xavfini oshiradi",
+    "Metallni zanglatadi",
+    "Ishchi yuzani ifloslaydi"
+   ],
+   "x": "«Ochiq olov (gorelka) ishlatilmaydi, havo oqimini buzadi va filtrni shikastlaydi.»"
+  },
+  {
+   "q": "Boks ichida to'kilish bo'lsa, boks bilan nima qilinadi?",
+   "c": "O'chirilmaydi",
+   "w": [
+    "Boks o'chiriladi",
+    "Oyna ko'tariladi",
+    "Filtr almashtiriladi"
+   ],
+   "x": "«Boks ichida to'kilish bo'lsa, boks o'chirilmaydi, to'kilgan joy dezinfektant bilan namlangan material bilan yopiladi»"
+  },
+  {
+   "q": "Chiqindi idishi qayerda turadi?",
+   "c": "Boks ichida",
+   "w": [
+    "Boks tashqarisida",
+    "Laboratoriya eshigi yonida",
+    "Panjara ostida"
+   ],
+   "x": "«Chiqindi idishi boks ichida, ishchi yuzada yoki yon tomonda turadi»"
+  },
+  {
+   "q": "Boks qanchalik tez-tez sertifikatlanadi?",
+   "c": "Har yili",
+   "w": [
+    "Kundalik",
+    "Har ishdan oldin",
+    "Har ishdan keyin"
+   ],
+   "x": "«Boks o'rnatilgandan keyin, ko'chirilgandan keyin va har yili sertifikatlanadi»"
+  },
+  {
+   "q": "Boks qanday joyda o'rnatiladi?",
+   "c": "Havo harakati kam joyda",
+   "w": [
+    "Eshiklar yonida",
+    "Derazalar yonida",
+    "Harakatlanuvchi yo'laklar yonida"
+   ],
+   "x": "«shamollatish oqimlaridan uzoqda, havo harakati kam joyda o'rnatiladi.»"
+  },
+  {
+   "q": "Ochiq Petri likopchalari bilan havo ifloslanishi qaysi usulda baholanadi?",
+   "c": "Sedimentatsiya",
+   "w": [
+    "Sertifikatlash",
+    "Fumigatsiya",
+    "Dezinfeksiya"
+   ],
+   "x": "«ochiq Petri likopchalari (sedimentatsiya), havo namuna oluvchilar va yuza surtmalari bilan havo va yuzaning ifloslanishi baholanadi»"
+  }
+ ]
+}

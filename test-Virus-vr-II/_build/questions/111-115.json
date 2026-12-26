@@ -1,0 +1,562 @@
+{
+ "111": [
+  {
+   "q": "Filtr butunligi qachon tekshiriladi?",
+   "c": "Sertifikatlashda",
+   "w": [
+    "Dezinfeksiyada",
+    "Joylashtirishda",
+    "Ishga tushirishda"
+   ],
+   "x": "«Filtr butunligi sertifikatlashda tekshiriladi.»"
+  },
+  {
+   "q": "I sinf shkafi nima sababdan namunani himoya qilmaydi?",
+   "c": "xonadan kirgan havo namunaga tegadi",
+   "w": [
+    "ishchi yuzaga toza havo tushadi",
+    "chiqish havosi filtrlanmaydi",
+    "old panjara yopiq turadi"
+   ],
+   "x": "«chunki xonadan kirgan havo namunaga tegadi»"
+  },
+  {
+   "q": "Qaysi sinf shkafi eng keng tarqalgan?",
+   "c": "II sinf shkafi",
+   "w": [
+    "I sinf shkafi",
+    "III sinf shkafi",
+    "A1 turi"
+   ],
+   "x": "«II sinf shkafi eng keng tarqalgan: u xodim, mahsulot va atrof-muhitni himoya qiladi.»"
+  },
+  {
+   "q": "III sinf shkafi ichida qanday bosim saqlanadi?",
+   "c": "manfiy bosim",
+   "w": [
+    "yuqori bosim",
+    "past bosim",
+    "tashqi bosim"
+   ],
+   "x": "«shkaf ichida manfiy bosim saqlanadi»"
+  },
+  {
+   "q": "III sinf shkafi qaysi xavfsizlik darajasidagi patogenlar uchun ishlatiladi?",
+   "c": "to'rtinchi xavfsizlik darajasi",
+   "w": [
+    "birinchi xavfsizlik darajasi",
+    "ikkinchi xavfsizlik darajasi",
+    "uchinchi xavfsizlik darajasi"
+   ],
+   "x": "«U eng xavfli patogenlar, to'rtinchi xavfsizlik darajasi, uchun ishlatiladi.»"
+  },
+  {
+   "q": "Shkaf ichida gaz gorelkasi nima sababdan ishlatilmaydi?",
+   "c": "oqimni buzadi, filtrlarni shikastlashi mumkin",
+   "w": [
+    "oqimni barqarorlashtiradi, filtrlarni dezinfeksiya qiladi",
+    "ishchi yuzani toza saqlaydi, oqimni yo'naltiradi",
+    "aerozolni kamaytiradi, mahsulotni himoya qiladi"
+   ],
+   "x": "«u oqimni buzadi va filtrlarni shikastlashi mumkin»"
+  },
+  {
+   "q": "Uchuvchan kimyoviy moddalar bilan ishlash uchun qaysi turlar kerak?",
+   "c": "tashqariga chiqaruvchi turlar",
+   "w": [
+    "havoni aylantiruvchi turlar",
+    "laminar oqimli turlar",
+    "qo'lqopli turlar"
+   ],
+   "x": "«B2 kabi tashqariga chiqaruvchi turlar kerak»"
+  },
+  {
+   "q": "Tozalik shkafi, ya'ni toza havo stoli, nimani himoya qiladi?",
+   "c": "mahsulotni",
+   "w": [
+    "xodimni",
+    "atrof-muhitni",
+    "xodim va atrof-muhitni"
+   ],
+   "x": "«faqat mahsulotni himoya qiladi: filtrlangan havo xodimga tomon oqadi.»"
+  },
+  {
+   "q": "Shkafda oqim tezligi yuqori bo'lsa, nima hosil bo'ladi?",
+   "c": "turbulentlik",
+   "w": [
+    "sokin oqim",
+    "filtr to'lishi",
+    "laminar oqim"
+   ],
+   "x": "«yuqori tezlikda turbulentlik hosil bo'ladi»"
+  },
+  {
+   "q": "Uchinchi xavfsizlik darajasida II sinf shkaf qaysi ishlar uchun majburiy?",
+   "c": "barcha ishlar",
+   "w": [
+    "aerozol hosil qiluvchi protseduralar",
+    "kimyoviy moddalarni ushlab turish",
+    "markazdan qochirish ishlari"
+   ],
+   "x": "«uchinchi darajada barcha ishlar uchun majburiy.»"
+  },
+  {
+   "q": "Tutun sinovi nimani ko'rsatadi?",
+   "c": "yo'nalishni",
+   "w": [
+    "tezlikni",
+    "butunlikni",
+    "shovqinni"
+   ],
+   "x": "«Tutun sinovi yo'nalishni ko'rsatadi.»"
+  }
+ ],
+ "112": [
+  {
+   "q": "Chiqindi ajratishning eng muhim qadami qayerda bajariladi?",
+   "c": "paydo bo'lgan joyda",
+   "w": [
+    "saqlash joyida",
+    "avtoklav yonida",
+    "tashish yo'lida"
+   ],
+   "x": "«Chiqindi paydo bo'lgan joyda ajratiladi, bu eng muhim qadam.»"
+  },
+  {
+   "q": "O'tkir buyumlar uchun qanday idish ishlatiladi?",
+   "c": "teshilmaydigan qattiq idish",
+   "w": [
+    "avtoklavga chidamli qop",
+    "yopiq aravacha",
+    "sizmaydigan umumiy idish"
+   ],
+   "x": "«o'tkir buyumlar uchun teshilmaydigan qattiq idish»"
+  },
+  {
+   "q": "Yuqumli chiqindi avtoklavda kamida necha daqiqa ishlanadi?",
+   "c": "kamida 30 daqiqa",
+   "w": [
+    "kamida 24 daqiqa",
+    "kamida 72 daqiqa",
+    "kamida 121 daqiqa"
+   ],
+   "x": "«121 °C da kamida 30 daqiqa»"
+  },
+  {
+   "q": "Avtoklav samaradorligi nima bilan tekshiriladi?",
+   "c": "kimyoviy va biologik indikatorlar",
+   "w": [
+    "harorat, bosim va vaqt jurnali",
+    "yuklama zichligi va miqdori",
+    "dalolatnoma va yuk xati"
+   ],
+   "x": "«Samaradorlik kimyoviy va biologik indikatorlar bilan tekshiriladi.»"
+  },
+  {
+   "q": "Chiqindini yo'q qilishning eng ishonchli usuli qaysi?",
+   "c": "yuqori haroratda yoqish",
+   "w": [
+    "kanalizatsiyaga tashlash",
+    "gipoxlorit bilan dezinfeksiya",
+    "yopiq idishda saqlash"
+   ],
+   "x": "«yuqori haroratda (800–1100 °C) yoqiladi, bu eng ishonchli usul»"
+  },
+  {
+   "q": "Ishlov berilmagan yuqumli suyuqlik qayerga tashlanmaydi?",
+   "c": "kanalizatsiyaga",
+   "w": [
+    "avtoklavlanadigan qopga",
+    "o'tkir buyum idishiga",
+    "yopiq aravachaga"
+   ],
+   "x": "«Kanalizatsiyaga ishlov berilmagan yuqumli suyuqlik tashlanmaydi.»"
+  },
+  {
+   "q": "Mos kelmaydigan kimyoviy chiqindilar qanday saqlanadi?",
+   "c": "ajratilib, belgilangan idishlarda",
+   "w": [
+    "umumiy chiqindi idishlarda",
+    "avtoklavda yopiq idishlarda",
+    "kimyoviy dezinfektant idishlarda"
+   ],
+   "x": "«ajratilib, belgilangan idishlarda saqlanadi»"
+  },
+  {
+   "q": "Jarohat bo'lsa, xodim qanday harakat qiladi?",
+   "c": "darhol yuviladi va xabar beriladi",
+   "w": [
+    "dezinfektant bilan yopiladi",
+    "jurnalga yoziladi, saqlanadi",
+    "qopga solinib, yoqiladi"
+   ],
+   "x": "«Jarohat bo'lsa, darhol yuviladi va xabar beriladi.»"
+  },
+  {
+   "q": "Laboratoriya hayvonlarining jasadlari qayerda saqlanadi?",
+   "c": "muzlatgichda",
+   "w": [
+    "avtoklavda",
+    "kanalizatsiyada",
+    "qulflanadigan joyda"
+   ],
+   "x": "«Jasadlar muzlatgichda saqlanadi, so'ng yoqiladi.»"
+  },
+  {
+   "q": "Qayta ishlatiladigan shisha idishlar yuvishdan oldin nima qilinadi?",
+   "c": "dezinfeksiya yoki avtoklavlash",
+   "w": [
+    "sterilizatsiya yoki yoqish",
+    "yoqish yoki kanalizatsiya",
+    "dalolatnoma yoki yuk xati"
+   ],
+   "x": "«avval dezinfeksiya (yoki avtoklavlash), keyin yuviladi va sterilizatsiya qilinadi»"
+  },
+  {
+   "q": "Avtoklav ishlashi qayerda yoziladi?",
+   "c": "jurnalda",
+   "w": [
+    "dalolatnomada",
+    "avariya to'plamida",
+    "saqlash joyida"
+   ],
+   "x": "«Avtoklav ishlashi (haroratni, bosim, vaqt) jurnalda.»"
+  }
+ ],
+ "113": [
+  {
+   "q": "Birinchi darajali laboratoriyada ish qayerda bajariladi?",
+   "c": "ochiq stolda",
+   "w": [
+    "biologik xavfsizlik shkafida",
+    "III sinf shkafida",
+    "avtoklavda"
+   ],
+   "x": "«Ish ochiq stolda bajariladi, maxsus shkaf kerak emas.»"
+  },
+  {
+   "q": "Gepatit B va gripp qaysi darajadagi laboratoriyada ishlanadi?",
+   "c": "ikkinchi daraja",
+   "w": [
+    "birinchi daraja",
+    "uchinchi daraja",
+    "to'rtinchi daraja"
+   ],
+   "x": "«Ikkinchi daraja (BSL-2) inson kasalligini chaqirishi mumkin, lekin og'ir xavf tug'dirmaydigan va davolash yoki emlash mavjud patogenlar uchun: gepatit B, gripp»"
+  },
+  {
+   "q": "Uchinchi darajali laboratoriyada kirish qanday bo'ladi?",
+   "c": "ikki eshikli",
+   "w": [
+    "ikki bosqichli",
+    "qat'iy nazoratli",
+    "yo'naltirilgan"
+   ],
+   "x": "«Talablar: ikki eshikli kirish, manfiy bosim»"
+  },
+  {
+   "q": "To'rtinchi darajada ish III sinf shkafida yoki nimada bajariladi?",
+   "c": "ijobiy bosimli himoya kostyumida",
+   "w": [
+    "manfiy bosimli himoya kostyumida",
+    "biologik xavfsizlik shkafida",
+    "ochiq stolda"
+   ],
+   "x": "«Ish III sinf shkafida yoki ijobiy bosimli himoya kostyumida bajariladi.»"
+  },
+  {
+   "q": "Qaysi patogen to'rtinchi darajali laboratoriyada ishlanadi?",
+   "c": "Nipah",
+   "w": [
+    "salmonella",
+    "gerpes",
+    "gripp"
+   ],
+   "x": "«Ebola, Marburg, Lassa, Qrim-Kongo isitmasi, Nipah, chechak.»"
+  },
+  {
+   "q": "Virusni ko'paytirish klinik namuna bilan ishlashga nisbatan qanday daraja talab qiladi?",
+   "c": "yuqoriroq daraja",
+   "w": [
+    "past daraja",
+    "birinchi daraja",
+    "o'rtacha daraja"
+   ],
+   "x": "«klinik namuna bilan ishlash past daraja, virusni ko'paytirish yuqoriroq.»"
+  },
+  {
+   "q": "Mikrobiologik amaliyotda pipetkani nima orqali so'rish taqiqlanadi?",
+   "c": "og'iz orqali",
+   "w": [
+    "qo'lqop orqali",
+    "filtr orqali",
+    "shkaf orqali"
+   ],
+   "x": "«pipetkani og'iz bilan so'rish taqiqlanadi»"
+  },
+  {
+   "q": "Birlamchi to'siq jihozlariga nima kiradi?",
+   "c": "biologik xavfsizlik shkaflari",
+   "w": [
+    "bino va ventilyatsiya tizimi",
+    "eshiklar va manfiy bosim",
+    "ventilyatsiya tizimi va filtrlar"
+   ],
+   "x": "«Birlamchi to'siq jihozlar: biologik xavfsizlik shkaflari, yopiq markazdan qochirma stakanlar, himoya vositalari.»"
+  },
+  {
+   "q": "Amaliyot va jihozdan qaysi biri muhimroq?",
+   "c": "amaliyot",
+   "w": [
+    "jihoz",
+    "bino",
+    "ventilyatsiya"
+   ],
+   "x": "«Amaliyot jihozdan muhimroq: yaxshi jihozlangan laboratoriyada ham noto'g'ri harakat xavfli.»"
+  },
+  {
+   "q": "Kontaktdan keyingi profilaktika qaysi infeksiyalarda muhim?",
+   "c": "OIV va gepatit B",
+   "w": [
+    "gripp va gerpes",
+    "sil va quturish",
+    "salmonella va MERS"
+   ],
+   "x": "«Kontaktdan keyingi profilaktika OIV va gepatit B da muhim.»"
+  },
+  {
+   "q": "Qaysi xavf guruhi yuqori shaxsiy, o'rtacha jamoat xavfiga ega?",
+   "c": "uchinchi guruh",
+   "w": [
+    "birinchi guruh",
+    "ikkinchi guruh",
+    "to'rtinchi guruh"
+   ],
+   "x": "«uchinchi guruh yuqori shaxsiy, o'rtacha jamoat xavfi»"
+  }
+ ],
+ "114": [
+  {
+   "q": "Qo'zg'atuvchisi noma'lum material qaysi xavf guruhiga kiritiladi?",
+   "c": "eng xavfli guruhga",
+   "w": [
+    "kam xavfli guruhga",
+    "aniqlangan guruhga",
+    "eng past guruhga"
+   ],
+   "x": "«uni mumkin bo'lgan eng xavfli guruhga kiritib, ehtiyot choralari ko'riladi»"
+  },
+  {
+   "q": "Noma'lum material odatda qaysi eng past biologik xavfsizlik darajasida ishlanadi?",
+   "c": "II daraja",
+   "w": [
+    "I daraja",
+    "III daraja",
+    "IV daraja"
+   ],
+   "x": "«Noma'lum material odatda kamida II biologik xavfsizlik darajasidagi laboratoriyada»"
+  },
+  {
+   "q": "Virus inaktivatsiyasi qaysi usul bilan amalga oshiriladi?",
+   "c": "lizis buferi",
+   "w": [
+    "metagenomik sekvenslash",
+    "filtrli uchlar",
+    "germetik stakan"
+   ],
+   "x": "«virus inaktivatsiyasi lizis buferi (guanidin), qizdirish yoki kimyoviy usul bilan amalga oshiriladi»"
+  },
+  {
+   "q": "Namuna qadog'i qayerda ochiladi?",
+   "c": "biologik xavfsizlik shkafida",
+   "w": [
+    "qulflanadigan muzlatgichda",
+    "referens laboratoriyada",
+    "yopiq idishlarda"
+   ],
+   "x": "«Qadoq biologik xavfsizlik shkafida ochiladi, tashqi idish dezinfeksiya qilinadi.»"
+  },
+  {
+   "q": "Noma'lum materialda qaysi jihoz bilan ishlash taqiqlanadi?",
+   "c": "ochiq blender, ultratovush",
+   "w": [
+    "filtrli pipetka uchlari",
+    "germetik sentrifuga stakani",
+    "yopiq vorteks idishlari"
+   ],
+   "x": "«Ochiq jihoz (blender, ultratovush) bilan ishlash taqiqlanadi.»"
+  },
+  {
+   "q": "Metagenomik sekvenslash nimani aniqlaydi?",
+   "c": "ma'lum va yangi patogenlarni",
+   "w": [
+    "antigen va serologiyani",
+    "qadoq butunligini",
+    "inaktivatsiya samarasini"
+   ],
+   "x": "«Metagenomik sekvenslash namunadagi barcha nuklein kislotalarni o'qib, ma'lum va yangi patogenlarni aniqlaydi.»"
+  },
+  {
+   "q": "Namuna referens laboratoriyaga qaysi toifa qadoqda yuboriladi?",
+   "c": "A toifa qadoq",
+   "w": [
+    "B toifa qadoq",
+    "I toifa qadoq",
+    "II toifa qadoq"
+   ],
+   "x": "«A toifa qadoq qoidalariga muvofiq yuboriladi»"
+  },
+  {
+   "q": "Salbiy PZR natijasi nimani istisno qilmaydi?",
+   "c": "noma'lum etiologiyani",
+   "w": [
+    "namuna sifatini",
+    "klinik manzarani",
+    "metagenomik tahlilni"
+   ],
+   "x": "«Salbiy PZR natijasi noma'lum etiologiyani istisno qilmaydi»"
+  },
+  {
+   "q": "Noma'lum material bilan aloqada bo'lgan chiqindi qanday hisoblanadi?",
+   "c": "yuqumli",
+   "w": [
+    "xavfsiz",
+    "kimyoviy",
+    "inaktivlangan"
+   ],
+   "x": "«Noma'lum material bilan aloqada bo'lgan barcha chiqindi yuqumli hisoblanadi»"
+  },
+  {
+   "q": "Noaniq holatda qaysi variant qabul qilinadi?",
+   "c": "eng xavfli variant",
+   "w": [
+    "eng kam xavfli variant",
+    "past xavfli variant",
+    "aniqlangan variant"
+   ],
+   "x": "«Noaniq holatda eng xavfli variant qabul qilinadi.»"
+  },
+  {
+   "q": "Noma'lum material to'kilsa, aerozol cho'kishi uchun necha daqiqa kutiladi?",
+   "c": "30–60 daqiqa",
+   "w": [
+    "14–21 daqiqa",
+    "30–60 kun",
+    "14–21 kun"
+   ],
+   "x": "«aerozol cho'kishi uchun 30–60 daqiqa kutiladi»"
+  }
+ ],
+ "115": [
+  {
+   "q": "SARS ning eng ilk holatlari qaysi yilda kuzatilgan?",
+   "c": "2002 yil",
+   "w": [
+    "2003 yil",
+    "2004 yil",
+    "2012 yil"
+   ],
+   "x": "«Eng ilk holatlar 2002 yil noyabrda (16 noyabr atrofida) Xitoyning Guandun viloyati Foshan shahrida»"
+  },
+  {
+   "q": "Atipik pnevmoniya atamasi nimani bildiradi?",
+   "c": "noma'lum qo'zg'atuvchili guruhini",
+   "w": [
+    "pnevmokokk qo'zg'atuvchili guruhini",
+    "mikoplazma qo'zg'atuvchili guruhini",
+    "bakteriya qo'zg'atuvchili guruhini"
+   ],
+   "x": "«Atipik pnevmoniya atamasi o'tkir respirator kasalliklarning noma'lum qo'zg'atuvchili guruhini bildiradi.»"
+  },
+  {
+   "q": "2003 yil fevral oxirida bir kasal ko'plab odamlarni qayerda yuqtirdi?",
+   "c": "Gonkongdagi mehmonxonada",
+   "w": [
+    "Kanadadagi kasalxonada",
+    "Singapurdagi laboratoriyada",
+    "Vetnamdagi bozorda"
+   ],
+   "x": "«2003 yil fevral oxirida Gonkongdagi mehmonxonada bir kasal ko'plab odamlarni yuqtirdi»"
+  },
+  {
+   "q": "JSST global ogohlantirishni qachon bergan?",
+   "c": "2003 yil 12 mart",
+   "w": [
+    "2003 yil 15 mart",
+    "2002 yil 16 noyabr",
+    "2003 yil iyul"
+   ],
+   "x": "«2003 yil 12 mart JSST global ogohlantirish berdi»"
+  },
+  {
+   "q": "SARS epidemiyasida taxminan necha kishi vafot etdi?",
+   "c": "taxminan 770 kishi",
+   "w": [
+    "taxminan 8000 kishi",
+    "taxminan 29 kishi",
+    "taxminan 50 kishi"
+   ],
+   "x": "«taxminan 770 kishi vafot etdi»"
+  },
+  {
+   "q": "SARS-CoV qaysi avlodga mansub?",
+   "c": "Betacoronavirus avlodiga",
+   "w": [
+    "Coronaviridae avlodiga",
+    "Paguma avlodiga",
+    "ACE2 avlodiga"
+   ],
+   "x": "«Coronaviridae oilasi, Betacoronavirus avlodiga mansub»"
+  },
+  {
+   "q": "SARS-CoV ning oraliq xo'jayini kim?",
+   "c": "pal'ma sivetasi",
+   "w": [
+    "ko'rshapalaklar",
+    "primatlar",
+    "tibbiyot xodimlari"
+   ],
+   "x": "«oraliq xo'jayin esa pal'ma sivetasi (Paguma larvata)»"
+  },
+  {
+   "q": "SARS qaysi choralar bilan to'xtatilgan?",
+   "c": "izolyatsiya, karantin va nazorat choralari",
+   "w": [
+    "vaksina va ribavirin",
+    "antiviral dori va emlash",
+    "kortikosteroidlar va ventilyatsiya"
+   ],
+   "x": "«izolyatsiya, karantin va nazorat choralari bilan to'xtatilgan»"
+  },
+  {
+   "q": "Epidemiya qachon to'xtatilgani e'lon qilindi?",
+   "c": "2003 yil iyul oyida",
+   "w": [
+    "2003 yil mart oyida",
+    "2004 yil iyul oyida",
+    "2002 yil noyabr oyida"
+   ],
+   "x": "«2003 yil iyul oyida epidemiya to'xtatilgani e'lon qilindi»"
+  },
+  {
+   "q": "MERS-CoV qaysi yilda paydo bo'ldi?",
+   "c": "2012 yilda",
+   "w": [
+    "2003 yilda",
+    "2019 yilda",
+    "2002 yilda"
+   ],
+   "x": "«2012 yilda MERS-CoV (Yaqin Sharq respirator sindromi) paydo bo'ldi»"
+  },
+  {
+   "q": "Tirik SARS-CoV bilan ishlash qaysi darajadagi laboratoriyani talab qiladi?",
+   "c": "3-biologik xavfsizlik darajasidagi",
+   "w": [
+    "2-biologik xavfsizlik darajasidagi",
+    "1-biologik xavfsizlik darajasidagi",
+    "4-biologik xavfsizlik darajasidagi"
+   ],
+   "x": "«SARS-CoV tirik virusi bilan ishlash 3-biologik xavfsizlik darajasidagi laboratoriyani talab qiladi»"
+  }
+ ]
+}

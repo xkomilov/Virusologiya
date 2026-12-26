@@ -1,0 +1,512 @@
+{
+ "041": [
+  {
+   "q": "Mikrobiologiya atamasidagi mikros so'zi nimani anglatadi?",
+   "c": "kichik",
+   "w": [
+    "hayot",
+    "ta'limot",
+    "kasallik"
+   ],
+   "x": "«Mikrobiologiya yunoncha mikros (kichik), bios (hayot), logos (ta'limot) so'zlaridan.»"
+  },
+  {
+   "q": "Immunologiya va virusologiya mikrobiologiyaga nisbatan qanday fanlar hisoblanadi?",
+   "c": "mustaqil fanlar",
+   "w": [
+    "klinik fanlar",
+    "tabiiy fanlar",
+    "tibbiy fanlar"
+   ],
+   "x": "«Immunologiya va virusologiya undan ajralib chiqqan mustaqil fanlar.»"
+  },
+  {
+   "q": "Patogenlik mikroblarning qanday belgisi hisoblanadi?",
+   "c": "turga xos belgi",
+   "w": [
+    "shtammning darajasi",
+    "virulentlik darajasi",
+    "immunitet darajasi"
+   ],
+   "x": "«Patogenlik turga xos belgi, virulentlik esa shtammning darajasi.»"
+  },
+  {
+   "q": "Shartli patogen mikroblar qachon kasallik chaqiradi?",
+   "c": "immunitet pasayganda",
+   "w": [
+    "sog'lom odamda",
+    "tuproqda yashaganda",
+    "hayvon tanasida"
+   ],
+   "x": "«Patogen mikroblar sog'lom odamda kasallik chaqiradi, shartli patogenlar immunitet pasayganda, saprofitlar kasallik chaqirmaydi.»"
+  },
+  {
+   "q": "Sanitariya mikrobiologiyasida ifloslanishni aniqlovchi ko'rsatkich mikroorganizm qaysi?",
+   "c": "ichak tayoqchasi",
+   "w": [
+    "ichak mikrobiotasi",
+    "sil tayoqchasi",
+    "tuproq mikroblari"
+   ],
+   "x": "«Ko'rsatkich mikroorganizmlar (ichak tayoqchasi, umumiy mikrob soni) orqali ifloslanish aniqlanadi.»"
+  },
+  {
+   "q": "Antibiotiklarning noto'g'ri qo'llanishi nimaga olib kelmoqda?",
+   "c": "chidamli bakteriyalar ko'payishiga",
+   "w": [
+    "saprofitlar ko'payishiga",
+    "foydali mikroblar ko'payishiga",
+    "zararsiz bakteriyalar ko'payishiga"
+   ],
+   "x": "«Antibiotiklarning noto'g'ri qo'llanishi chidamli bakteriyalar (MRSA, BLRS, karbapenemaza) ko'payishiga olib kelmoqda.»"
+  },
+  {
+   "q": "Ichak mikrobiotasining buzilishi qanday nomlanadi?",
+   "c": "disbakterioz",
+   "w": [
+    "patogenlik",
+    "virulentlik",
+    "antibiogramma"
+   ],
+   "x": "«Uning buzilishi (disbakterioz) turli kasalliklar bilan bog'liq.»"
+  },
+  {
+   "q": "Rekombinant DNK usullari qaysi fan asosida paydo bo'ldi?",
+   "c": "mikrobiologiya",
+   "w": [
+    "immunologiya",
+    "virusologiya",
+    "epidemiologiya"
+   ],
+   "x": "«Rekombinant DNK usullari mikrobiologiya asosida paydo bo'ldi.»"
+  },
+  {
+   "q": "Mikrobiologik laboratoriyada qaysi usullar molekulyar usullarga kiradi?",
+   "c": "PZR, sekvenslash",
+   "w": [
+    "mikroskopiya, ekish",
+    "sof kultura ajratish",
+    "serologik identifikatsiya"
+   ],
+   "x": "«biokimyoviy va serologik identifikatsiya, molekulyar (PZR, sekvenslash) usullar bilan qo'zg'atuvchini aniqlaydi.»"
+  },
+  {
+   "q": "Qaysi kasallik millionlab odamni halok qiladi?",
+   "c": "bezgak",
+   "w": [
+    "chechak",
+    "poliomielit",
+    "difteriya"
+   ],
+   "x": "«Sil, bezgak, OIV, pnevmoniya va diareyali kasalliklar millionlab odamni halok qiladi.»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Levenguk bakteriyalarni qaysi yilda birinchi marta ko'rdi?",
+   "c": "1676 yilda",
+   "w": [
+    "1632 yilda",
+    "1723 yilda",
+    "1892 yilda"
+   ],
+   "x": "«XVII asrda Antoni van Levenguk (1632-1723) linzali mikroskop yasab, 1676 yilda bakteriya, sodda hayvonlar va xamirturushni birinchi marta ko'rdi»"
+  },
+  {
+   "q": "Paster tajribalari bilan qaysi tushunchani rad etdi?",
+   "c": "o'z-o'zidan paydo bo'lishni",
+   "w": [
+    "fagotsitoz nazariyasini",
+    "gumoral nazariyani",
+    "jonli kontagiy g'oyasini"
+   ],
+   "x": "«Lui Paster (1822-1895) mikroblar bijg'ishni chaqirishini isbotladi, o'z-o'zidan paydo bo'lishni rad etdi»"
+  },
+  {
+   "q": "Robert Kox sil qo'zg'atuvchisini qaysi yilda topdi?",
+   "c": "1882 yilda",
+   "w": [
+    "1876 yilda",
+    "1883 yilda",
+    "1909 yilda"
+   ],
+   "x": "«Robert Kox (1843-1910) qattiq oziq muhitlar va sof kultura usulini yaratdi, kuydirgi (1876), sil (1882) va vabo (1883) qo'zg'atuvchilarini topdi.»"
+  },
+  {
+   "q": "Ivanovskiy tamaki mozaikasi sababchisini qanday agent deb ko'rsatdi?",
+   "c": "filtridan o'tuvchi",
+   "w": [
+    "jonli suyuq kontagiy",
+    "susaytirilgan kultura",
+    "jonli mavjudotlar"
+   ],
+   "x": "«Dmitriy Ivanovskiy (1892) tamaki mozaikasi sababchisi bakteriya filtridan o'tuvchi agent ekanini ko'rsatdi»"
+  },
+  {
+   "q": "Emil Bering birinchi Nobel mukofotini qaysi yilda oldi?",
+   "c": "1901 yilda",
+   "w": [
+    "1908 yilda",
+    "1890 yilda",
+    "1928 yilda"
+   ],
+   "x": "«Bering birinchi Nobel mukofotini (1901) oldi.»"
+  },
+  {
+   "q": "Penitsillinni qaysi olim topdi?",
+   "c": "Aleksandr Fleming",
+   "w": [
+    "Zelman Vaksman",
+    "Pol Erlix",
+    "Emil Bering"
+   ],
+   "x": "«Aleksandr Fleming (1928) penitsillinni topdi, Flori va Chen (1940) uni tozaladi.»"
+  },
+  {
+   "q": "Pol Erlix zaxm uchun qaysi preparatni yaratdi?",
+   "c": "salvarsanni",
+   "w": [
+    "penitsillinni",
+    "streptomitsinni",
+    "sulfanilamidlarni"
+   ],
+   "x": "«Pol Erlix salvarsanni (1909, zaxm), Domagk sulfanilamidlarni (1935) yaratdi.»"
+  },
+  {
+   "q": "DNK irsiyat tashuvchisi ekanini qaysi olimlar isbotladi?",
+   "c": "Avery, Maklayod, Makkarti",
+   "w": [
+    "Uotson, Krik, Lederberg",
+    "Lederberg, Zinder, Berg",
+    "Berg, Koen, Mullis"
+   ],
+   "x": "«Avery, Maklayod va Makkarti (1944) DNK irsiyat tashuvchisi ekanini isbotladi.»"
+  },
+  {
+   "q": "Mullis PZR usulini qaysi yilda yaratdi?",
+   "c": "1983 yilda",
+   "w": [
+    "1944 yilda",
+    "1953 yilda",
+    "1935 yilda"
+   ],
+   "x": "«Restriksiya fermentlari (1970-yillar), rekombinant DNK (Berg, Koen, Boyer) va PZR (Mullis, 1983) mikroblarni o'rganish va tashxisni o'zgartirdi.»"
+  },
+  {
+   "q": "Zemmelveys qaysi usulni joriy etdi?",
+   "c": "qo'l yuvishni",
+   "w": [
+    "pasterizatsiyani",
+    "antisepsisni",
+    "karantinni"
+   ],
+   "x": "«Jozef Lister (1867) karbol kislotasi bilan antisepsis, Zemmelveys qo'l yuvishni (tug'ruq isitmasi) joriy etdi.»"
+  }
+ ],
+ "043": [
+  {
+   "q": "Robert Guk kuzatuvlari qaysi nazariyaga asos bo'ldi?",
+   "c": "hujayra nazariyasiga",
+   "w": [
+    "mikrob nazariyasiga",
+    "ikkilik nomenklaturaga",
+    "tasnif nazariyasiga"
+   ],
+   "x": "«Bu hujayra nazariyasiga asos bo'ldi.»"
+  },
+  {
+   "q": "Levenguk qaysi yillarda mikroblarni ko'rdi va chizdi?",
+   "c": "1676-1683 yillarda",
+   "w": [
+    "1635-1703 yillarda",
+    "1730-1784 yillarda",
+    "1795-1876 yillarda"
+   ],
+   "x": "«1676-1683 yillarda tish karashi, yomg'ir suvi, najas va qondagi bakteriya, sodda hayvonlar, xamirturushlarni ko'rdi va chizdi.»"
+  },
+  {
+   "q": "Bakteriyalarni birinchi marta kim tasnifladi?",
+   "c": "Otto Myuller",
+   "w": [
+    "Robert Guk",
+    "Kristian Erenberg",
+    "Xristian Gram"
+   ],
+   "x": "«Daniya olimi Otto Myuller (1730-1784) bakteriyalarni birinchi marta tasnifladi»"
+  },
+  {
+   "q": "Karl Linney qaysi tizimni yaratdi?",
+   "c": "ikkilik nomenklaturani",
+   "w": [
+    "Gram bo'yash usulini",
+    "hujayra nazariyasini",
+    "immersiya optikasini"
+   ],
+   "x": "«Karl Linney (1707-1778) biologik ikkilik nomenklaturani yaratdi»"
+  },
+  {
+   "q": "Sporalarning qaysi xossasini Ferdinand Kon ko'rsatdi?",
+   "c": "issiqqa chidamliligini",
+   "w": [
+    "kislotaga chidamliligini",
+    "harakatchanligini",
+    "tasnifini"
+   ],
+   "x": "«Ferdinand Kon (1828-1898) bakteriyalarni o'simliklar olamiga kiritdi, ularning tasnifini yaratdi, sporalarni tasvirladi va ularning issiqqa chidamliligini ko'rsatdi.»"
+  },
+  {
+   "q": "Gram bakteriyalarni bo'yash usulini qaysi yilda taklif qildi?",
+   "c": "1884 yilda",
+   "w": [
+    "1847 yilda",
+    "1840 yilda",
+    "1898 yilda"
+   ],
+   "x": "«Xristian Gram (1853-1938) 1884 yilda bakteriyalarni gensian binafsha va yod bilan bo'yab»"
+  },
+  {
+   "q": "Gram usulida bakteriyalar qanday guruhlarga ajratiladi?",
+   "c": "grammusbat va grammanfiy",
+   "w": [
+    "sharsimon va tayoqchasimon",
+    "kokk va vibrion",
+    "bakteriya va basilla"
+   ],
+   "x": "«spirt bilan yuvishga qarab ikki guruhga ajratdi: grammusbat va grammanfiy.»"
+  },
+  {
+   "q": "Zemmelveys qo'l yuvish bilan qaysi kasallik o'limini kamaytirdi?",
+   "c": "tug'ruq isitmasi",
+   "w": [
+    "ipak qurti kasalligi",
+    "infeksion kasalliklar",
+    "kuydirgi"
+   ],
+   "x": "«Zemmelveys (1847) qo'l yuvish bilan tug'ruq isitmasi o'limini kamaytirdi»"
+  },
+  {
+   "q": "Bassi ipak qurti kasalligini qaysi mikroorganizm bilan bog'ladi?",
+   "c": "zamburug'",
+   "w": [
+    "bakteriya",
+    "xamirturush",
+    "sodda hayvonlar"
+   ],
+   "x": "«Bassi ipak qurti kasalligini zamburug' bilan bog'ladi.»"
+  },
+  {
+   "q": "Vibrion, spirilla va spiroxeta bakteriyalarning qaysi shakliga kiradi?",
+   "c": "egri",
+   "w": [
+    "sharsimon",
+    "tayoqchasimon",
+    "spiralsimon"
+   ],
+   "x": "«egri (vibrion, spirilla, spiroxeta) guruhlarga ajratildi.»"
+  }
+ ],
+ "044": [
+  {
+   "q": "Taksonomiyada asosiy birlik qaysi kategoriya?",
+   "c": "tur",
+   "w": [
+    "avlod",
+    "oila",
+    "tartib"
+   ],
+   "x": "«Tur - asosiy birlik.»"
+  },
+  {
+   "q": "Karl Vez uch domenni qaysi belgilar asosida taklif qildi?",
+   "c": "rRNK ketma-ketliklari",
+   "w": [
+    "DNK-DNK gibridlanish",
+    "butun genom taqqoslash",
+    "G+C foizi"
+   ],
+   "x": "«Karl Vez (1977) rRNK ketma-ketliklari asosida uch domen taklif qildi»"
+  },
+  {
+   "q": "Antibiotiklar ko'pincha qaysi ribosomaga tanlab ta'sir qiladi?",
+   "c": "prokariot ribosomasiga",
+   "w": [
+    "eukariot ribosomasiga",
+    "mitoxondriya ribosomasiga",
+    "zamburug' ribosomasiga"
+   ],
+   "x": "«Antibiotiklar ko'pincha prokariot ribosomasiga tanlab ta'sir qiladi.»"
+  },
+  {
+   "q": "Sil va leproz bakteriyalarni qaysi usul aniqlaydi?",
+   "c": "Sil-Nilsen usuli",
+   "w": [
+    "Gram usuli",
+    "Lensfild usuli",
+    "Baltimor usuli"
+   ],
+   "x": "«Sil va leproz bakteriyalar kislotaga chidamli, ularni Sil-Nilsen usuli aniqlaydi.»"
+  },
+  {
+   "q": "O'ta xavfli mikroblar qaysi xavf guruhiga kiradi?",
+   "c": "IV guruh",
+   "w": [
+    "I guruh",
+    "II guruh",
+    "III guruh"
+   ],
+   "x": "«IV guruh - o'ta xavfli (Ebola, vabo, chin chechak)»"
+  },
+  {
+   "q": "Baltimor tizimi viruslarning nechta sinfini ajratadi?",
+   "c": "yetti sinfni",
+   "w": [
+    "ikki sinfni",
+    "uch sinfni",
+    "bir sinfni"
+   ],
+   "x": "«Baltimor tizimi yetti sinfni ajratadi.»"
+  },
+  {
+   "q": "Plasmodium va Toxoplasma sodda hayvonlarning qaysi guruhiga kiradi?",
+   "c": "sporalilar",
+   "w": [
+    "amyobalar",
+    "xivchinlilar",
+    "kiprikchalilar"
+   ],
+   "x": "«sporalilar (Plasmodium, Toxoplasma) va kiprikchalilar (Balantidium).»"
+  },
+  {
+   "q": "Qaysi bakteriyalar guruhida hujayra devori yo'q?",
+   "c": "mikoplazmalar",
+   "w": [
+    "spiroxetalar",
+    "rikketsiyalar",
+    "xlamidiyalar"
+   ],
+   "x": "«Mikoplazmalar hujayra devori yo'q, juda mayda.»"
+  },
+  {
+   "q": "Bakteriyalarning o'lchami qancha?",
+   "c": "0,2-10 mkm",
+   "w": [
+    "20-300 nm",
+    "5-100 mkm",
+    "100 mkm"
+   ],
+   "x": "«Viruslar 20-300 nm, bakteriyalar 0,2-10 mkm, zamburug' va sodda hayvonlar 5-100 mkm va undan katta.»"
+  },
+  {
+   "q": "Haroratga qarab bakteriyalar qanday guruhlarga bo'linadi?",
+   "c": "psixrofil, mezofil, termofil",
+   "w": [
+    "avtotroflar va geterotroflar",
+    "aeroblar va anaeroblar",
+    "patogen va saprofit"
+   ],
+   "x": "«Haroratga qarab psixrofil, mezofil, termofil.»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Bakteriya hujayra devorining asosiy komponenti nima?",
+   "c": "peptidoglikan",
+   "w": [
+    "lipopolisaxarid",
+    "fosfolipid",
+    "mikol kislotasi"
+   ],
+   "x": "«Asosiy komponenti peptidoglikan (murein).»"
+  },
+  {
+   "q": "Grammusbat bakteriyalar devorining qalinligi qancha?",
+   "c": "qalin 20-80 nm",
+   "w": [
+    "qalin 0,1-0,3 mkm",
+    "qalin 0,5-1,5 mkm",
+    "qalin 1-10 mkm"
+   ],
+   "x": "«Grammusbat bakteriyalar devori qalin (20-80 nm) peptidoglikan qatlamidan iborat»"
+  },
+  {
+   "q": "Bakteriya ribosomalari qaysi tipda?",
+   "c": "70S ribosomalar",
+   "w": [
+    "ribosoma bo'lakchasi",
+    "30S ribosomalar",
+    "50S ribosomalar"
+   ],
+   "x": "«Bakteriya ribosomalari 70S (30S va 50S bo'lakchalar).»"
+  },
+  {
+   "q": "Neyser bo'yashi difteriya tayoqchasida qaysi donachalarni ajratadi?",
+   "c": "volyutin",
+   "w": [
+    "glikogen",
+    "yog' tomchilari",
+    "ribosomalar"
+   ],
+   "x": "«Volyutin (metaxromatin) donachalari polifosfatdan iborat zaxira modda, difteriya tayoqchasida ajratib turadigan belgi (Neyser bo'yash).»"
+  },
+  {
+   "q": "LPS ning toksik qismi qaysi?",
+   "c": "lipid A",
+   "w": [
+    "O-antigen",
+    "o'zak polisaxarid",
+    "poringlar"
+   ],
+   "x": "«Lipid A toksik: isitma, shok, DIC chaqiradi.»"
+  },
+  {
+   "q": "Kapsula bakteriyani qaysi jarayondan himoya qiladi?",
+   "c": "fagotsitozdan",
+   "w": [
+    "adgeziyadan",
+    "konyugatsiyadan",
+    "replikatsiyadan"
+   ],
+   "x": "«U fagotsitozdan himoya qiladi, virulentlik omili.»"
+  },
+  {
+   "q": "Xivchinlar qaysi oqsildan iborat?",
+   "c": "flagellin",
+   "w": [
+    "teyxoy kislota",
+    "polifosfat",
+    "lizotsim"
+   ],
+   "x": "«Xivchinlar oqsil (flagellin) dan iborat spiral iplar, harakat organi.»"
+  },
+  {
+   "q": "Spora hosil qiluvchi bakteriya avlodlari qaysilar?",
+   "c": "Bacillus va Clostridium",
+   "w": [
+    "Pnevmokokk va Klebsiella",
+    "Klebsiella va Mikoplazma",
+    "Mikoplazma va spiroxeta"
+   ],
+   "x": "«Spora - noqulay sharoitda ayrim grammusbat bakteriyalar (Bacillus, Clostridium) hosil qiladigan chidamli tuzilma.»"
+  },
+  {
+   "q": "Polimiksin antibiotigi bakteriyaning nimasini buzadi?",
+   "c": "membranani",
+   "w": [
+    "ribosomalarni",
+    "nuklein kislotalarni",
+    "devor sintezini"
+   ],
+   "x": "«Antibiotiklar hujayra devori sintezini (penitsillinlar, vankomitsin), ribosomalarni (aminoglikozidlar, makrolidlar), nuklein kislotalarni (xinolonlar, rifampitsin), membranani (polimiksin) buzadi.»"
+  },
+  {
+   "q": "Nukleoid xromosomasi qanday shaklda?",
+   "c": "halqasimon",
+   "w": [
+    "spiralsimon",
+    "tayoqchasimon",
+    "sharsimon"
+   ],
+   "x": "«Nukleoid - bakteriya xromosomasi, halqasimon ikki zanjirli DNK, yadro membranasi yo'q.»"
+  }
+ ]
+}

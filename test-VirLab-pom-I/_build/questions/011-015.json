@@ -1,0 +1,532 @@
+{
+ "011": [
+  {
+   "q": "Koksaki infeksiyasidan keyin hosil bo'ladigan immunitet qanday xususiyatga ega?",
+   "c": "Serotip-spesifik",
+   "w": [
+    "Seroguruh darajasida kross",
+    "Interferonga bog'liq",
+    "Komplementga bog'liq"
+   ],
+   "x": "«Immunitet serotip-spesifik, maxsus virusga qarshi davo yo'q, profilaktika asosan sanitariya-gigiyena choralariga tayanadi.»"
+  },
+  {
+   "q": "IgM antitelolar infeksiyadan necha kun keyin paydo bo'ladi?",
+   "c": "5-7 kun",
+   "w": [
+    "7-10 kun",
+    "2-3 kun",
+    "29 kun"
+   ],
+   "x": "«IgM antitelolar infeksiyadan 5-7 kun keyin paydo bo'lib, 2-3 oy saqlanadi, IgG uzoq muddat qoladi.»"
+  },
+  {
+   "q": "Shilliq qavatdagi qaysi antitelo ichak kolonizatsiyasini kamaytiradi?",
+   "c": "Sekretor IgA",
+   "w": [
+    "IgM antitelolar",
+    "IgG antitelolar",
+    "Neytrallovchi antitelolar"
+   ],
+   "x": "«Shilliq qavatdagi sekretor IgA ichak kolonizatsiyasini kamaytiradi.»"
+  },
+  {
+   "q": "Koksaki infeksiyasida davo qanday yondashuvga asoslanadi?",
+   "c": "Simptomatik davo",
+   "w": [
+    "Virusga qarshi davo",
+    "Antibiotik bilan davo",
+    "Vaksina bilan davo"
+   ],
+   "x": "«Koksaki infeksiyasida maxsus virusga qarshi dori yo'q. Davo simptomatik: isitma pasaytirish (parasetamol), suyuqlik, og'riq qoldirish, og'iz bo'shlig'i parvarishi.»"
+  },
+  {
+   "q": "Pleconaril virusga qanday ta'sir qiladi?",
+   "c": "Kapsidga bog'lanib kirishni to'sadi",
+   "w": [
+    "Interferon hosil bo'lishini oshiradi",
+    "Genom ozod bo'lishini tezlashtiradi",
+    "Komplementga bog'lanadi"
+   ],
+   "x": "«Pleconaril kapsidga bog'lanib virusning hujayraga kirishi va genom ozod bo'lishini to'sadi»"
+  },
+  {
+   "q": "Koksaki infeksiyasining yengil shakllari necha kunda o'tadi?",
+   "c": "7-10 kunda",
+   "w": [
+    "5-7 kunda",
+    "2-3 kunda",
+    "29 kunda"
+   ],
+   "x": "«Yengil shakllar 7-10 kunda o'tadi.»"
+  },
+  {
+   "q": "Enteroviruslar qaysi moddaga nisbatan chidamli hisoblanadi?",
+   "c": "Xlorga",
+   "w": [
+    "Formalinga",
+    "Sovunga",
+    "Interferonga"
+   ],
+   "x": "«Enteroviruslar xlorga nisbatan chidamli, shu sababli xlor miqdori yetarli bo'lishi shart.»"
+  },
+  {
+   "q": "Inaktivlangan vaksinalar qaysi enterovirus uchun ishlatiladi?",
+   "c": "EV-A71",
+   "w": [
+    "Koksaki A16",
+    "Koksaki A6",
+    "Poliomielit"
+   ],
+   "x": "«Boshqa enterovirus (EV-A71) uchun inaktivlangan vaksinalar Xitoy va boshqa mamlakatlarda ishlatiladi, lekin Koksaki A16 va A6 uchun himoya bermaydi.»"
+  },
+  {
+   "q": "Kattalarda Koksaki infeksiyasi qanday kechadi?",
+   "c": "Yengil yoki belgisiz o'tadi",
+   "w": [
+    "Miokardit bilan o'tadi",
+    "Meningit bilan o'tadi",
+    "Falaj bilan o'tadi"
+   ],
+   "x": "«Kattalarda ko'plab serotiplarga antitelo hosil bo'lgan, infeksiya yengil yoki belgisiz o'tadi.»"
+  },
+  {
+   "q": "Titr o'sishi 4 barobar va undan ko'p bo'lishi qaysi reaksiyada aniqlanadi?",
+   "c": "Neytralizatsiya reaksiyasi",
+   "w": [
+    "Komplement reaksiyasi",
+    "Interferon reaksiyasi",
+    "Immunitet reaksiyasi"
+   ],
+   "x": "«Koksaki infeksiyasida immunitet holati zardobda neytralizatsiya reaksiyasi (titr o'sishi 4 barobar va undan ko'p), ELISA (IgM va IgG) bilan baholanadi.»"
+  }
+ ],
+ "012": [
+  {
+   "q": "ECHO nomidagi orphan so'zi nimani bildiradi?",
+   "c": "Yetim, kasallikka bog'lanmagan",
+   "w": [
+    "Hujayra kulturasida sitopatik",
+    "Ichak, kasallik chaqiruvchi",
+    "Odam, kasallikka bog'langan"
+   ],
+   "x": "«enteric (ichak), cytopathogenic (hujayra kulturasida sitopatik), human (odam), orphan (yetim, kasallikka bog'lanmagan)»"
+  },
+  {
+   "q": "ECHO serotiplari asosan qaysi turda joylashgan?",
+   "c": "Enterovirus B",
+   "w": [
+    "Enterovirus A",
+    "Enterovirus C",
+    "Rinovirus"
+   ],
+   "x": "«Ular Enterovirus B (asosan) va Enterovirus A, C turlarida joylashgan.»"
+  },
+  {
+   "q": "ECHO kapsidi nechta kapsomerdan tuzilgan?",
+   "c": "60 kapsomer",
+   "w": [
+    "24 kapsomer",
+    "30 kapsomer",
+    "40 kapsomer"
+   ],
+   "x": "«Kapsid 60 kapsomer, VP1-VP4 oqsillardan tuzilgan.»"
+  },
+  {
+   "q": "ECHO genomi qanday tuzilgan?",
+   "c": "Bir zanjirli musbat RNK",
+   "w": [
+    "Bir zanjirli manfiy RNK",
+    "Bir zanjirli o'ramli RNK",
+    "Bir zanjirli ikosaedral RNK"
+   ],
+   "x": "«Genom bir zanjirli, musbat qutbli, 7,4 ming nukleotidli RNK, 5' uchida VPg, 3' uchida poli-A.»"
+  },
+  {
+   "q": "ECHO-1 serotipi qaysi serotiplar bilan kross-reaksiya beradi?",
+   "c": "ECHO-8 va ECHO-12",
+   "w": [
+    "ECHO-3 va ECHO-6",
+    "ECHO-9 va ECHO-11",
+    "ECHO-4 va ECHO-30"
+   ],
+   "x": "«Ayrim serotiplar o'rtasida kross-reaksiya mavjud (ECHO-1 va ECHO-8, ECHO-12).»"
+  },
+  {
+   "q": "ECHO viruslari dezinfeksiyasida qaysi eritma qo'llanadi?",
+   "c": "Xlorli eritma",
+   "w": [
+    "Spirtli eritma",
+    "Efir eritmasi",
+    "Yuvish vositalari"
+   ],
+   "x": "«Dezinfeksiya 0,5-1 foiz xlorli eritma, formalin, qaynatish va ultrabinafsha bilan amalga oshiriladi.»"
+  },
+  {
+   "q": "ECHO viruslari qaysi hayvonda odatda kasallik chaqirmaydi?",
+   "c": "Yangi tug'ilgan sichqonda",
+   "w": [
+    "Maymun va shimpanzeda",
+    "Maymunda ayrim serotiplarda",
+    "Shimpanzeda ayrim serotiplarda"
+   ],
+   "x": "«ECHO viruslari odatda yangi tug'ilgan sichqonda kasallik chaqirmaydi, bu ularni Koksaki viruslaridan ajratishda ishlatiladi.»"
+  },
+  {
+   "q": "ECHO infeksiyasining inkubatsiya davri qancha?",
+   "c": "3-6 kun",
+   "w": [
+    "1-2 hafta",
+    "3-6 hafta",
+    "2-5 kun"
+   ],
+   "x": "«Inkubatsiya 3-6 kun. Virus halqumdan 1-2 hafta, najasdan 3-6 hafta ajraladi.»"
+  },
+  {
+   "q": "Aseptik meningitda likvorda qaysi ko'rsatkich normal bo'ladi?",
+   "c": "Glyukoza",
+   "w": [
+    "Oqsil",
+    "Bo'yin qotishi",
+    "Pleotsitoz"
+   ],
+   "x": "«Likvorda limfotsitar pleotsitoz, glyukoza normal, oqsil yengil ko'tarilgan.»"
+  },
+  {
+   "q": "Likvorda aseptik meningit tashxisining standarti qaysi usul?",
+   "c": "RT-PZR",
+   "w": [
+    "VP1 sekvenslash",
+    "ELISA IgM",
+    "Neytralizatsiya"
+   ],
+   "x": "«Usullar: hujayra kulturasida ajratish, RT-PZR (likvorda 2-4 soatda), neytralizatsiya (tipizatsiya), VP1 sekvenslash, ELISA IgM. RT-PZR likvorda aseptik meningit tashxisining standarti.»"
+  },
+  {
+   "q": "Yangi viruslar necha soatda hujayra lizisi bilan chiqadi?",
+   "c": "6-10 soatda",
+   "w": [
+    "2-4 soatda",
+    "3-6 soatda",
+    "2-5 soatda"
+   ],
+   "x": "«6-10 soatda yangi viruslar hujayra lizisi bilan chiqadi.»"
+  }
+ ],
+ "013": [
+  {
+   "q": "ECHO infeksiyasidan keyin odam nima sababli bir necha marta kasallanishi mumkin?",
+   "c": "30 ga yaqin serotip borligi",
+   "w": [
+    "Interferon tanqisligi",
+    "Antitelo tanqisligi",
+    "Kapsid oqsillari"
+   ],
+   "x": "«Ammo 30 ga yaqin serotip borligi sababli odam bir necha marta kasallanishi mumkin.»"
+  },
+  {
+   "q": "IgM antitelolar qancha muddat saqlanadi?",
+   "c": "1-2 oy saqlanadi",
+   "w": [
+    "Uzoq muddat qoladi",
+    "Dastlabki haftada o'tadi",
+    "Haftalab saqlanadi"
+   ],
+   "x": "«IgM antitelolar kasallikning dastlabki haftasida paydo bo'lib, 1-2 oy saqlanadi, IgG uzoq muddat qoladi.»"
+  },
+  {
+   "q": "Agammaglobulinemiyada ECHO viruslari qanday surunkali kasallik chaqirishi mumkin?",
+   "c": "Meningoensefalit",
+   "w": [
+    "Miokardit",
+    "Koagulopatiya",
+    "Sepsis"
+   ],
+   "x": "«Antitelo hosil qilish qobiliyati yetishmagan bemorlarda ECHO viruslari markaziy asab tizimida surunkali meningoensefalit chaqirishi mumkin.»"
+  },
+  {
+   "q": "Aseptik meningit odatda necha kunda o'z-o'zidan o'tadi?",
+   "c": "7-10 kunda",
+   "w": [
+    "2-5 kunda",
+    "1-2 kunda",
+    "10-21 kunda"
+   ],
+   "x": "«Aseptik meningit odatda 7-10 kunda o'z-o'zidan o'tadi.»"
+  },
+  {
+   "q": "Immunoglobulin profilaktika uchun qaysi bemorlarda ishlatiladi?",
+   "c": "Antitelo tanqisligi bor bemorlar",
+   "w": [
+    "Umumiy aholi",
+    "Bolalar muassasalari xodimlari",
+    "Sog'lom chaqaloqlar"
+   ],
+   "x": "«Immunoglobulin antitelo tanqisligi bor bemorlarda profilaktika uchun ishlatiladi.»"
+  },
+  {
+   "q": "Qaysi omil ECHO ga qarshi vaksina yaratishni qiyinlashtiradi?",
+   "c": "Serotiplarning ko'pligi",
+   "w": [
+    "Poliomielit vaksinasi",
+    "Chaqaloqlar sepsisi",
+    "Xlorli dezinfektant"
+   ],
+   "x": "«ECHO viruslariga qarshi litsenziyalangan vaksina yo'q. Serotiplarning ko'pligi vaksina yaratishni qiyinlashtiradi.»"
+  },
+  {
+   "q": "Suv xlorlashda qaysi shartlar yetarli bo'lishi kerak?",
+   "c": "Qoldiq xlor va kontakt vaqti",
+   "w": [
+    "Qoldiq xlor va filtrlash",
+    "Kontakt vaqti va avtoklav",
+    "Xlorli dezinfektant va suv"
+   ],
+   "x": "«Suv xlorlash (yetarli qoldiq xlor va kontakt vaqti), filtrlash, ultrabinafsha bilan tozalanadi.»"
+  },
+  {
+   "q": "Bolalar bog'chasida chiqish aniqlansa, xonalar nima bilan dezinfeksiya qilinadi?",
+   "c": "Xlorli eritma",
+   "w": [
+    "Sovunli eritma",
+    "Ultrabinafsha",
+    "Antibiotik eritmasi"
+   ],
+   "x": "«bemorlar ajratiladi, guruh nazoratga olinadi, xonalar xlorli eritma bilan dezinfeksiya qilinadi, shamollatiladi.»"
+  },
+  {
+   "q": "Davo boshlashdan oldin qaysi meningit istisno qilinadi?",
+   "c": "Bakterial meningit",
+   "w": [
+    "Limfotsitar xoriomeningit",
+    "Parotit meningiti",
+    "Gerpes meningiti"
+   ],
+   "x": "«Davo boshlashdan oldin bakterial meningit istisno qilinadi.»"
+  },
+  {
+   "q": "Kasal bola oilada qanday saqlanadi?",
+   "c": "Alohida xonada",
+   "w": [
+    "Umumiy guruhda",
+    "Bolalar bog'chasida",
+    "Chaqaloqlar bo'limida"
+   ],
+   "x": "«Kasal bola alohida xonada saqlanadi, uning idishi, sochiq va o'yinchoqlari alohida ishlatiladi.»"
+  }
+ ],
+ "014": [
+  {
+   "q": "Chin chechak infeksiyasining yagona manbai kim?",
+   "c": "Kasal odam",
+   "w": [
+    "Tashuvchi odam",
+    "Hayvon rezervuari",
+    "Kasal sigir"
+   ],
+   "x": "«Yagona manba - kasal odam. Hayvon rezervuari yo'q, tashuvchilik kuzatilmagan»"
+  },
+  {
+   "q": "Bemor toshma paydo bo'lgandan keyin qancha muddat yuqumli?",
+   "c": "3-4 hafta",
+   "w": [
+    "7-17 kun",
+    "2-4 kun",
+    "1-2 hafta"
+   ],
+   "x": "«Bemor toshma paydo bo'lgan kundan to qobiqlar tushguncha (3-4 hafta) yuqumli, eng yuqumli davri toshmaning dastlabki haftasi.»"
+  },
+  {
+   "q": "Chin chechakda asosiy yuqish yo'li qaysi?",
+   "c": "Havo-tomchi yo'li",
+   "w": [
+    "Fomit orqali yuqish",
+    "Aerozol orqali uzoqqa",
+    "Homilaga o'tish"
+   ],
+   "x": "«Asosiy yo'l - havo-tomchi (kasal bilan yaqin kontakt, yo'tal va nafas bilan, orofaringeal yaralardan ajraladigan virus).»"
+  },
+  {
+   "q": "Chin chechakning inkubatsiya davri qancha?",
+   "c": "7-17 kun",
+   "w": [
+    "2-4 kun",
+    "3-4 hafta",
+    "4 kun"
+   ],
+   "x": "«Inkubatsiya 7-17 kun (o'rtacha 12-14). Bu davrda bemor yuqumli emas.»"
+  },
+  {
+   "q": "Emlashdan keyingi immunitet necha yil himoya qiladi?",
+   "c": "5-10 yil",
+   "w": [
+    "12-14 yil",
+    "30 yil",
+    "3-4 yil"
+   ],
+   "x": "«Emlashdan keyingi immunitet 5-10 yil himoya qiladi (to'liq himoya yo'qoladi)»"
+  },
+  {
+   "q": "Yassi (malignant) chechakda o'lim darajasi qancha?",
+   "c": "95 foiz",
+   "w": [
+    "30 foiz",
+    "1 foiz",
+    "10 foiz"
+   ],
+   "x": "«yassi (malignant) chechak (o'lim 95 foiz), modifikatsiyalangan (emlanganlarda, yengil).»"
+  },
+  {
+   "q": "Jahon sog'liqni saqlash tashkiloti chin chechak yo'qotilganini qaysi yilda e'lon qildi?",
+   "c": "1980 yil",
+   "w": [
+    "1796 yil",
+    "1967 yil",
+    "1977 yil"
+   ],
+   "x": "«Jahon sog'liqni saqlash tashkiloti 1980 yilda chin chechak dunyo bo'yicha yo'qotilganini rasman e'lon qildi.»"
+  },
+  {
+   "q": "Halqa emlash strategiyasida kimlar emlanadi?",
+   "c": "Kontaktlar va atrofdagi aholi",
+   "w": [
+    "Faqat bemor va xodimlar",
+    "Emlanmagan kontaktlar va bemor",
+    "Bemor va emlangan aholi"
+   ],
+   "x": "«bemor aniqlanadi, ajratiladi, uning kontaktlari va atrofdagi aholi emlanadi.»"
+  },
+  {
+   "q": "Poksvirus VP37 ingibitori qaysi dori hisoblanadi?",
+   "c": "Tekovirimat",
+   "w": [
+    "Brinsidofovir",
+    "ACAM2000",
+    "MVA-BN"
+   ],
+   "x": "«Tekovirimat (poksvirus VP37 ingibitori) va brinsidofovir chin chechak uchun FDA ruxsati olgan.»"
+  },
+  {
+   "q": "Ekspozitsiyadan keyin necha kun ichida emlash kasallikni oldini oladi?",
+   "c": "4 kun",
+   "w": [
+    "2 kun",
+    "7 kun",
+    "12 kun"
+   ],
+   "x": "«Ekspozitsiyadan keyin 4 kun ichida emlash kasallikni oldini oladi yoki yengillashtiradi.»"
+  }
+ ],
+ "015": [
+  {
+   "q": "VZV ikosaedral kapsidi nechta kapsomerdan iborat?",
+   "c": "162 kapsomer",
+   "w": [
+    "125 kapsomer",
+    "150 kapsomer",
+    "200 kapsomer"
+   ],
+   "x": "«VZV tuzilishi: yadro (DNK), ikosaedral kapsid (162 kapsomer), tegument qavati, lipid o'ram va glikoproteinlar»"
+  },
+  {
+   "q": "VZV genomining hajmi qancha?",
+   "c": "125 ming juft nukleotid",
+   "w": [
+    "150 ming juft nukleotid",
+    "162 ming juft nukleotid",
+    "200 ming juft nukleotid"
+   ],
+   "x": "«125 ming juft nukleotidli ikki zanjirli DNK genomga ega»"
+  },
+  {
+   "q": "Qaysi glikoprotein eng ko'p ifodalanadi va vaksina antigeni hisoblanadi?",
+   "c": "gE glikoprotein",
+   "w": [
+    "gB glikoprotein",
+    "gC glikoprotein",
+    "gH glikoprotein"
+   ],
+   "x": "«gE eng ko'p ifodalanadigan va vaksina antigeni. Glikoproteinlar hujayraga kirish va hujayradan hujayraga tarqalishda ishtirok etadi.»"
+  },
+  {
+   "q": "Virusning tashqi muhitda beqarorligiga qaysi tuzilish xususiyati sabab?",
+   "c": "O'ramli virion",
+   "w": [
+    "Ikosaedral kapsid",
+    "Tegument qavati",
+    "Ikki zanjirli DNK"
+   ],
+   "x": "«Virus tashqi muhitda beqaror: o'ramli bo'lgani uchun quritishda, efir, spirt, yuvish vositalarida»"
+  },
+  {
+   "q": "Past haroratda (-70 °C) virus qancha saqlanadi?",
+   "c": "Yillar davomida",
+   "w": [
+    "Bir necha soat",
+    "1-2 kun",
+    "5-7 kun"
+   ],
+   "x": "«Pufakcha suyuqligida bir necha soat saqlanadi. Past haroratda (-70 °C) yillar davomida saqlanadi.»"
+  },
+  {
+   "q": "Birlamchi infeksiyadan keyin virus qaysi hujayralarda yashirin qoladi?",
+   "c": "Sensor nerv hujayralarida",
+   "w": [
+    "Teri hujayralarida",
+    "Taloq va jigar hujayralarida",
+    "T-limfotsitlarda"
+   ],
+   "x": "«Birlamchi infeksiyadan keyin virus sensor nerv hujayralarida (dorsal ildiz gangliyalari, kranial nervlar) yashirin holda qoladi.»"
+  },
+  {
+   "q": "Zoster qaysi yoshdan keyin ko'p uchraydi?",
+   "c": "50 yoshdan keyin",
+   "w": [
+    "10 yoshdan keyin",
+    "20 yoshdan keyin",
+    "4-6 yoshdan keyin"
+   ],
+   "x": "«Zoster - bir dermatomda og'riqli pufakchali toshma. 50 yoshdan keyin va immuniteti pasayganlarda ko'p.»"
+  },
+  {
+   "q": "Suvchechakning inkubatsiya davri qancha?",
+   "c": "10-21 kun",
+   "w": [
+    "5-7 kun",
+    "7-10 kun",
+    "8-21 kun"
+   ],
+   "x": "«Inkubatsiya 10-21 kun (o'rtacha 14-16).»"
+  },
+  {
+   "q": "Tug'ma suvchechak sindromi homiladorlikning qaysi davrida xavfli?",
+   "c": "Dastlabki 20 hafta",
+   "w": [
+    "Tug'ruqdan 5 kun oldin",
+    "Tug'ruqdan 2 kun keyin",
+    "Ekspozitsiyadan keyin 96 soat"
+   ],
+   "x": "«Homiladorlikning dastlabki 20 haftasida infeksiya tug'ma suvchechak sindromiga (teri chandiqlari, ko'z va oyoq-qo'l nuqsoni, miya shikastlanishi) olib kelishi mumkin.»"
+  },
+  {
+   "q": "Asiklovir bilan davo necha soat ichida boshlanishi muhim?",
+   "c": "72 soat",
+   "w": [
+    "96 soat",
+    "12 soat",
+    "21 soat"
+   ],
+   "x": "«antivirus dorilar suvchechakni va zosterni davolashda ishlatiladi. Davo erta (72 soat ichida) boshlanishi muhim.»"
+  },
+  {
+   "q": "Jonli vaksina bolalarda nechta doza beriladi?",
+   "c": "2 doza",
+   "w": [
+    "1 doza",
+    "3 doza",
+    "5 doza"
+   ],
+   "x": "«Profilaktika vaksinasi (jonli susaytirilgan Oka shtammi) bolalarda 2 doza (12-15 oy va 4-6 yosh) beriladi, 90 foiz himoya.»"
+  }
+ ]
+}

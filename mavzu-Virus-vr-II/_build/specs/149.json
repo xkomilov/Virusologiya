@@ -1,0 +1,151 @@
+{
+ "number": 149,
+ "title": "149. MikroRNK. Aniqlash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "MikroRNK (miRNK, miR) uzunligi taxminan 21–23 nukleotid bo'lgan qisqa kodlanmaydigan RNK molekulalari bo'lib, gen ifodasini tartibga soladi. Ular mRNK ga bog'lanib, translyatsiyani to'xtatadi yoki mRNK ni parchalaydi. Virusologiyada mikroRNKlar virus infeksiyasi, hujayra javobi va biomarker sifatida o'rganiladi. [1, 2]",
+    "Ushbu mavzuda miRNK biogenezi, ta'sir mexanizmi, viruslar bilan bog'liqligi, namuna olish, RNK ajratish, aniqlash usullari (RT-qPZR, mikromassiv, sekvenslash, Northern, in situ), normalizatsiya, sifat nazorati, talqin va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biogenez",
+   "content": [
+    "MikroRNK genlari yadroda transkripsiya qilinib, birlamchi miRNK (pri-miRNK) hosil bo'ladi. Drosha/DGCR8 kompleksi uni prekursor (pre-miRNK, ~70 nt) ga kesadi, Eksportin-5 uni sitoplazmaga chiqaradi, Dicer yetuk ikki zanjirli miRNK ga aylantiradi. Bir zanjir RISC kompleksiga kiradi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ta'sir mexanizmi",
+   "content": [
+    "Yetuk miRNK RISC kompleksi (Argonaute) bilan mRNK ning 3'-UTR sohasidagi komplementar ketma-ketlikka bog'lanib, translyatsiyani bostiradi yoki mRNK ni parchalaydi. Bitta miRNK yuzlab genni, bir gen ko'p miRNK ni boshqaradi. Bu juda keng tartibga solish tarmog'ini hosil qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Viruslar va mikroRNK",
+   "content": [
+    "Hujayra miRNKlari virus ko'payishiga ta'sir qiladi: miR-122 gepatit C virusi replikatsiyasi uchun zarur (davolash nishoni bo'lgan miravirsen). Ba'zi viruslar (gerpes, EBV, KSHV) o'z miRNK larini kodlaydi, ular hujayra va immun javobni boshqaradi. Virus infeksiyasi hujayra miRNK profilini o'zgartiradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Biomarker sifatida",
+   "content": [
+    "MikroRNKlar qon, so'lak, siydik va boshqa suyuqliklarda barqaror (ekzosomalarga o'ralgan yoki oqsillarga bog'langan) bo'lib, tashxis, prognoz va davolash monitoringi uchun biomarker sifatida o'rganiladi. Masalan, virusli gepatitlarda miR-122 va miR-21, OIV da va saraton (HPV, HBV bilan bog'liq) da. Hali standart klinik testlar kam. [5, 6]"
+   ]
+  },
+  {
+   "heading": "Namuna turlari",
+   "content": [
+    "Aniqlash uchun zardob, plazma, to'qima (parafin bloklar), hujayralar, so'lak, siydik, ekzosoma ishlatiladi. Plazma uchun EDTA yoki sitrat (geparin PZR ni inhibirlaydi). Namuna olish va saqlash standartlashtiriladi, chunki preanalitik o'zgarishlar miRNK miqdoriga ta'sir qiladi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Namuna saqlash",
+   "content": [
+    "Namuna olingandan keyin tez (2 soat ichida) markazdan qochirilib, plazma ajratiladi va −80 °C da saqlanadi. Qayta muzlatish-eritish kamaytiriladi. Gemoliz miRNK miqdorini o'zgartiradi (qizil qon hujayralari ko'p miRNK saqlaydi), shu sababli gemoliz nazorat qilinadi. [3, 7]"
+   ]
+  },
+  {
+   "heading": "RNK ajratish",
+   "content": [
+    "Kichik RNKlarni samarali ajratish uchun maxsus to'plamlar (fenol-xloroform asosli, kolonkali, magnit zarrachali) ishlatiladi, ular qisqa RNK ni saqlab qoladi. RNKaza yo'qotilishi uchun qo'lqop, RNKaza bo'lmagan reagentlar va plastik. Sifat va miqdor spektrofotometr yoki florimetr bilan. [3, 7]"
+   ]
+  },
+  {
+   "heading": "Aniqlash usullari: umumiy ko'rinish",
+   "content": [
+    "miRNK ni aniqlash usullari: kvantitativ RT-PZR (qPZR), mikromassiv (microarray), keyingi avlod sekvenslash (NGS), Northern blot, in situ gibridizatsiya, droplet digital PZR (ddPZR), biosensorlar. Tanlov maqsadga (aniqlik, ommaviy skrining, ketma-ketlik) va resursga bog'liq. [3, 8]"
+   ]
+  },
+  {
+   "heading": "RT-qPZR: stem-loop",
+   "content": [
+    "MikroRNK qisqa bo'lgani uchun oddiy primer yetmaydi. Stem-loop (halqa) primer yordamida teskari transkripsiya miRNK ni uzaytiradi, keyin qPZR TaqMan zond yoki SYBR Green bilan o'tkaziladi. Bu usul sezgir, o'ziga xos va keng tarqalgan «oltin standart». [1, 3]"
+   ]
+  },
+  {
+   "heading": "RT-qPZR: poli(A) usuli",
+   "content": [
+    "Muqobil usulda miRNK ga poli(A) polimeraza bilan poli(A) dumi qo'shiladi, teskari transkripsiya oligo-dT primer bilan o'tkaziladi, qPZR da miRNK-xos primer ishlatiladi. Bu usul ko'p miRNK ni bitta reaksiyada o'zgartirishga imkon beradi va panel tekshirishda qulay. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Mikromassiv",
+   "content": [
+    "Mikromassivda minglab miRNK zondlari chipga biriktirilgan, belgilangan namuna gibridizatsiya qilinib, signal o'lchanadi. Usul ko'p miRNK ni bir vaqtda skrining qiladi, lekin sezgirligi qPZR dan past va yangi miRNK ni topa olmaydi. Natijalar qPZR bilan tasdiqlanadi. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Keyingi avlod sekvenslash",
+   "content": [
+    "Kichik RNK sekvenslash (small RNA-seq) barcha miRNK, shu jumladan yangi va izoformalarni (isomiR) aniqlaydi, miqdorni ham o'lchaydi. Kutubxona tayyorlash adapter ulash va PZR ni o'z ichiga oladi. Bioinformatika tahlili murakkab, ammo bu eng to'liq usul. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Digital PZR",
+   "content": [
+    "Droplet digital PZR namunani minglab tomchilarga bo'lib, mutlaq nusxalar sonini standart egri chiziqsiz aniqlaydi. U kam miqdordagi miRNK uchun sezgir va aniq, normalizatsiyaga ehtiyoj kam. Qimmat va yuqori o'tkazuvchanlik past. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Northern blot va in situ",
+   "content": [
+    "Northern blot elektroforezdan keyin membranaga ko'chirilgan RNK ni belgilangan zond bilan aniqlaydi, hajm va miqdorni ko'rsatadi, lekin sezgirligi past, ko'p RNK talab qiladi. In situ gibridizatsiya (LNA zondlar) miRNK ning to'qima va hujayra ichidagi joylashuvini ko'rsatadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Biosensorlar va yangi usullar",
+   "content": [
+    "Elektrokimyoviy, optik, nanozarrachali biosensorlar, CRISPR asosli aniqlash va izotermik amplifikatsiya (LAMP) tez va portativ aniqlashni maqsad qiladi. Ular hozircha tadqiqot bosqichida, standart klinik amaliyotga kirmagan. [3, 8]"
+   ]
+  },
+  {
+   "heading": "Normalizatsiya",
+   "content": [
+    "Natijani to'g'ri talqin qilish uchun qPZR da normalizatsiya zarur: ichki nazorat miRNK (U6, miR-16, miR-39 spike-in) yoki spike-in sintetik miRNK ishlatiladi. Plazmada ishonchli ichki nazorat topish qiyin, shu sababli spike-in tavsiya etiladi. Nisbiy ifoda ΔΔCt usuli bilan hisoblanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Nazorat: manfiy (shablonsiz), musbat, teskari transkripsiyasiz nazorat, miRNK samarasi, takrorlanuvchanlik (3 parallel). Gemoliz markerlari (miR-451 va miR-23a nisbati). Natijalar jurnalga to'liq yoziladi. Standartlashtirish yo'qligi klinik qo'llanishni cheklaydi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Talqin va cheklovlar",
+   "content": [
+    "MikroRNK ko'rsatkichlari ko'pincha shaxslararo o'zgaruvchan, kasallik va jarayonga xos emas, bir miRNK ko'p kasallikda o'zgaradi. Natijani klinik ma'lumot va boshqa testlar bilan birga baholash zarur. Tashxis uchun mustaqil test sifatida hali keng qabul qilinmagan. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Terapevtik ahamiyat",
+   "content": [
+    "MikroRNK ni nishon sifatida ishlatish (anti-miR, miRNK mimiklari) rivojlanmoqda: miravirsen (anti-miR-122) gepatit C da sinaldi. Bu yondashuv antiviral davoda yangi yo'nalish bo'lishi mumkin, lekin xavfsizlik va yetkazib berish muammolari bor. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Yuqumli namunalardan miRNK ajratishda virus avval inaktivlanadi (lizis buferi), ish biologik xavfsizlik shkafida. Qo'lqop, xalat, himoya vositalari. Ajratilgan RNK xavfsizroq, lekin ifloslanishdan va parchalanishdan saqlanadi. [3, 10]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "MikroRNK gen ifodasini tartibga soluvchi qisqa RNK bo'lib, virus infeksiyasi va biomarker sifatida o'rganiladi. Aniqlash usullari: stem-loop RT-qPZR (asosiy), mikromassiv, NGS, digital PZR, Northern va in situ. Natija uchun to'g'ri namuna, normalizatsiya va sifat nazorati zarur. [1, 3, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Hepatitis B. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/hepatitis-b",
+  "World Health Organization. Human papillomavirus and cancer. Fact sheet; International Agency for Research on Cancer. Biological agents. IARC Monographs, vol. 100B. Lyon: IARC, 2012.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "number": 146,
+ "title": "146. RNKning DNKdan strukturaviy farqi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "RNK (ribonuklein kislota) va DNK (dezoksiribonuklein kislota) hujayra va virus genetik materialini tashkil etadi, lekin ular tuzilishi, tarkibi va vazifasi bo'yicha farq qiladi. Bu farqlar virusologiyada muhim: viruslar genomi DNK yoki RNK bo'lishi mumkin va ular o'ziga xos replikatsiya va tashxis usullarini belgilaydi. [1, 2]",
+    "Ushbu mavzuda monomer tarkibi (shakar, azot asoslari), zanjir soni, fazoviy tuzilishi, barqarorlik, vazifalar, turlari, viruslarda genom, replikatsiya, mutatsiya tezligi, tashxisdagi ahamiyati va laboratoriyada ishlash qoidalari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Umumiy tuzilish",
+   "content": [
+    "Ikkala nuklein kislota ham nukleotidlar polimeri bo'lib, har nukleotid shakar, fosfat guruhi va azot asosidan iborat. Nukleotidlar fosfodiefir bog'lari bilan 5'-3' yo'nalishda bog'lanadi. Asosiy farqlar shakar tarkibi, bir azot asosi va zanjirlar soni. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Shakar komponenti",
+   "content": [
+    "RNK da pentoza shakar riboza (2' holatida gidroksil guruhi bor), DNK da dezoksiriboza (2' holatida gidroksil yo'q). Bu bitta kislorod atomi farqi RNK ni kimyoviy faolroq va kamroq barqaror qiladi, chunki 2'-OH gidrolizga olib kelishi mumkin. DNK esa barqaror va genetik ma'lumotni uzoq saqlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Azot asoslari",
+   "content": [
+    "Ikkalasida ham adenin (A), guanin (G) va sitozin (C) bor. DNK da to'rtinchi asos timin (T), RNK da esa uratsil (U). Timin uratsilning metillangan shakli. Bu farq DNK ni tuzatish tizimlariga uratsilni (sitozin dezaminlanishi mahsuloti) xato sifatida aniqlashga imkon beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zanjir soni va fazoviy shakl",
+   "content": [
+    "DNK odatda ikki zanjirli, komplementar (A-T, G-C) zanjirlar qo'sh spiral hosil qiladi. RNK ko'pincha bir zanjirli, lekin o'z ichida komplementar uchastkalar bilan murakkab ikkilamchi tuzilma (soch tolasi, halqa) hosil qiladi. Ayrim viruslarda RNK ikki zanjirli bo'ladi (reoviruslar). [1, 3]"
+   ]
+  },
+  {
+   "heading": "Barqarorlik",
+   "content": [
+    "DNK RNK ga qaraganda ancha barqaror: 2'-OH yo'qligi gidrolizga chidamlilikni oshiradi, qo'sh spiral esa asoslarni himoya qiladi. RNK oson parchalanadi va ribonukleazalar (RNKazalar) hamma joyda mavjud. Shu sababli RNK namunalari maxsus ehtiyotkorlik va sovuq saqlashni talab qiladi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Hajm va uzunlik",
+   "content": [
+    "Hujayra DNK si juda uzun (inson genomi taxminan 3 milliard juft asos), RNK esa ancha qisqa (mRNK yuzlab-minglab nukleotid, tRNK ~76, rRNK uzunroq). Virus genomlari turli: DNK viruslari 2 ming nukleotiddan (sirkovirus) yuzlab ming juft asosgacha (poks), RNK viruslari ~7 mingdan 32 minggacha (koronavirus). [1, 5]"
+   ]
+  },
+  {
+   "heading": "Turlari va vazifalari",
+   "content": [
+    "DNK genetik ma'lumotning uzoq muddatli saqlovchisi. RNK turlari: mRNK (oqsil sintezi matritsasi), tRNK (aminokislota tashuvchi), rRNK (ribosoma tarkibi), kichik tartibga soluvchi RNKlar (mikroRNK, siRNK), virus genomi sifatida va ribozim (katalitik RNK). RNK ko'p funksiyali. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Markaziy dogma",
+   "content": [
+    "Genetik ma'lumot oqimi odatda DNK → RNK → oqsil. Transkripsiya DNK dan RNK sintezi, translyatsiya RNK dan oqsil sintezi. Retroviruslarda teskari oqim ham bor: RNK → DNK (teskari transkriptaza). Bu viruslar ma'lumot oqimining standart yo'lini kengaytiradi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya fermentlari",
+   "content": [
+    "DNK replikatsiyasini DNK-polimeraza bajaradi va u xatolarni tuzatadi (korrektura). RNK viruslari RNK-bog'liq RNK-polimeraza (RdRp) ishlatadi, u odatda korrekturaga ega emas (koronaviruslarda ekzonukleaza bor). Natijada RNK viruslarining mutatsiya tezligi ancha yuqori. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Mutatsiya tezligi",
+   "content": [
+    "RNK viruslarida har bir genom replikatsiyasida 10⁻⁴–10⁻⁶ xato bo'ladi, DNK viruslarida 10⁻⁸–10⁻¹⁰. Shu sababli RNK viruslari (gripp, OIV) tez o'zgaradi, vaksina va dori chidamliligi tez paydo bo'ladi. Bu virus evolyutsiyasi va epidemiologiyasiga katta ta'sir qiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "DNK viruslari",
+   "content": [
+    "DNK viruslari (gerpes, adenovirus, poks, papilloma, gepatit B (qisman)) genomi DNK. Ko'pi yadroda hujayra fermentlari bilan ko'payadi, nisbatan barqaror, mutatsiya kam. Poks viruslar sitoplazmada o'z fermentlari bilan. Latent infeksiya xos. [1, 5]"
+   ]
+  },
+  {
+   "heading": "RNK viruslari",
+   "content": [
+    "RNK viruslari (gripp, koronavirus, OIV, gepatit C, poliovirus) genomi RNK. Musbat qutbli RNK to'g'ridan-to'g'ri mRNK vazifasini bajaradi, manfiy qutbli avval transkripsiya qilinadi. Retroviruslar RNK ni DNK ga o'giradi. Ko'p RNK viruslari sitoplazmada ko'payadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Genom shakllari",
+   "content": [
+    "Virus genomi chiziqli yoki halqasimon, bir bo'lakli yoki segmentlangan (gripp 8 segment) bo'lishi mumkin. Segmentlangan RNK genomlar reassortatsiyaga imkon beradi: ikki gripp virusi aralashib yangi variant (pandemik) hosil qiladi. Bu DNK viruslarida kam. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Tashxisdagi farqlar",
+   "content": [
+    "DNK viruslarini PZR bilan to'g'ridan-to'g'ri aniqlash mumkin. RNK viruslari uchun avval RNK DNK ga o'giriladi (teskari transkripsiya, RT-PZR). RNK namunalari tezda parchalanadi, shu sababli sovuq zanjir va RNKaza bo'lmagan reagentlar zarur. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotani ajratish",
+   "content": [
+    "DNK ajratish nisbatan sodda va barqaror. RNK ajratishda RNKazalarni inaktivlovchi guanidin buferi ishlatiladi, namuna tez muzlatiladi yoki stabilizatorga solinadi. RNK ajratilgandan keyin DNKazali ishlov berish mumkin. Sifat spektrofotometriya va elektroforez bilan tekshiriladi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Tekshirish uchun farqlovchi usullar",
+   "content": [
+    "RNK va DNK ni farqlash uchun DNKaza va RNKaza fermentlari ishlatiladi: DNKaza DNK ni, RNKaza RNK ni parchalaydi. Orsinol reaksiyasi (riboza), difenilamin (dezoksiriboza) kimyoviy aniqlash. Spektrofotometriyada ikkalasi 260 nm da yutadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Antiviral dorilar va nishonlar",
+   "content": [
+    "Nukleozid analoglar (asiklovir DNK uchun, sofosbuvir va remdesivir RNK uchun) DNK yoki RNK polimerazalarini nishonga oladi. Farq virus polimerazalarining turi bo'yicha. Mutatsiya tezligi farqi RNK viruslarida dori chidamliligi rivojini tezlashtiradi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Vaksinalarda qo'llanish",
+   "content": [
+    "DNK vaksinalar va mRNK vaksinalar yangi platformalar. mRNK vaksinalar (COVID-19) tez ishlab chiqiladi, lekin saqlash uchun sovuq zanjir talab qilinadi, chunki RNK beqaror. Lipid nanozarrachalar RNK ni himoya qiladi. DNK vaksinalar barqarorroq. [11, 12]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "RNKaza bilan ifloslanishning oldini olish uchun qo'lqop, toza reagentlar, filtrli uchlar ishlatiladi, ish joyi RNKaza yo'qotuvchi vosita bilan artiladi. Yuqumli RNK va DNK virus namunalari biologik xavfsizlik shkafida lizis buferi bilan inaktivlanadi. [4, 13]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "RNK va DNK shakar (riboza va dezoksiriboza), asos (uratsil va timin), zanjir soni (bir va ikki zanjirli), barqarorlik va vazifa bo'yicha farqlanadi. Bu farqlar virus genomi, replikatsiya fermentlari, mutatsiya tezligi, tashxis (RT-PZR), saqlash va dori nishonlarini belgilaydi. [1, 2, 4]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

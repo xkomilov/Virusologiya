@@ -1,0 +1,562 @@
+{
+ "021": [
+  {
+   "q": "Virion qanday tarkibiy qismlardan iborat?",
+   "c": "Nuklein kislota va oqsil qavat",
+   "w": [
+    "Ribosoma va oqsil qavat",
+    "Metabolizm va lipid qobiq",
+    "DNK va RNK ribosomasi"
+   ],
+   "x": "«Virion virusning hujayradan tashqaridagi to'liq shakllangan, yuqumli zarrachasi bo'lib, nuklein kislota va uni o'rovchi oqsil qavatidan iborat.»"
+  },
+  {
+   "q": "Virus hujayra ichida virion ko'rinishida bo'lmasa, qaysi shakl xo'jayin DNKsiga qo'shilgan bo'ladi?",
+   "c": "Provirus shakli",
+   "w": [
+    "Viroplazma shakli",
+    "Replikativ kompleks",
+    "Nukleokapsid shakli"
+   ],
+   "x": "«Virus hujayra ichida virion ko'rinishida bo'lmasligi mumkin, masalan, provirus xo'jayin DNK siga qo'shilgan.»"
+  },
+  {
+   "q": "Genomi yuz minglab nukleotidgacha yetadigan viruslar qaysilar?",
+   "c": "Poksvirus va gigant viruslar",
+   "w": [
+    "Parvovirus va adeno viruslar",
+    "Gripp va gerpes viruslar",
+    "Filoviruslar va rabdoviruslar"
+   ],
+   "x": "«Genom bir yoki ikki zanjirli DNK yoki RNK bo'lib, uzunligi bir necha ming nukleotiddan (parvovirus) yuz minglabgacha (poksvirus, gigant viruslar).»"
+  },
+  {
+   "q": "Parvovirus virionining o'lchami qancha?",
+   "c": "20–30 nm gacha",
+   "w": [
+    "200–400 nm gacha",
+    "1 mikrometrdan katta",
+    "30–200 nm gacha"
+   ],
+   "x": "«O'lchami 20–30 nm (parvovirus) dan 200–400 nm gacha, ba'zi gigant viruslarda 1 mikrometrdan katta.»"
+  },
+  {
+   "q": "Hujayrada virion ko'rinishi yo'qolib, kapsid ajraladigan faza qanday ataladi?",
+   "c": "Eclipse fazasi",
+   "w": [
+    "Replikatsiya fazasi",
+    "Yig'ilish bosqichi",
+    "Kirish bosqichi"
+   ],
+   "x": "«Hujayrada virion ko'rinishi yo'qoladi (eclipse fazasi): kapsid ajraladi va genom replikatsiya qiladi.»"
+  },
+  {
+   "q": "Virionning hujayradan chiqish yo'llari qaysilar?",
+   "c": "Kurtaklanish yoki hujayra lizisi",
+   "w": [
+    "Endotsitoz yoki qo'shilish",
+    "Yig'ilish yoki ifoda",
+    "Kapsiddan ajralish yoki replikatsiya"
+   ],
+   "x": "«chiqish (kurtaklanish yoki hujayra lizisi)»"
+  },
+  {
+   "q": "Defektiv interferensiyalovchi zarrachalar nimani kamaytiradi?",
+   "c": "To'liq virus ko'payishini",
+   "w": [
+    "Noyuqumli zarrachalar nisbati",
+    "Genomi qisqargan zarrachalar",
+    "Virus o'xshash zarrachalar"
+   ],
+   "x": "«Defektiv interferensiyalovchi zarrachalar genomi qisqargan, o'zi ko'paymaydi, lekin to'liq virus ko'payishini kamaytiradi.»"
+  },
+  {
+   "q": "Virus o'xshash zarrachalar (VLP) qaysi vaksinalar uchun ishlatiladi?",
+   "c": "Papilloma va gepatit B",
+   "w": [
+    "Gripp va gerpes viruslar",
+    "OIV va gripp viruslar",
+    "Pikorna va adeno viruslar"
+   ],
+   "x": "«VLP vaksinalar (papilloma, gepatit B) uchun ishlatiladi: ular yuqumli emas, lekin immunogen.»"
+  },
+  {
+   "q": "Quritish va dezinfektantlarga sezgir viruslar qaysilar?",
+   "c": "Qobiqli viruslar",
+   "w": [
+    "Qobiqsiz viruslar",
+    "Gigant viruslar",
+    "Defektiv viruslar"
+   ],
+   "x": "«qobiqli viruslar (gripp, gerpes) quritish, issiqlik va dezinfektantlarga sezgir.»"
+  },
+  {
+   "q": "Yuqumli virion qaysi usul bilan aniqlanadi?",
+   "c": "Hujayra kulturasida",
+   "w": [
+    "Elektron mikroskopiyada",
+    "Sedimentatsiya va filtrlash",
+    "Antigen testlarida"
+   ],
+   "x": "«Yuqumli virion faqat hujayra kulturasida aniqlanadi, PZR esa nuklein kislotani (virion yoki hujayra ichidagi genomni) ko'rsatadi.»"
+  },
+  {
+   "q": "Prion nimadan iborat?",
+   "c": "Nuklein kislotasiz oqsil",
+   "w": [
+    "Yalang'och halqasimon RNK",
+    "Genom va kapsid",
+    "Lipid qobiq va glikoproteinlar"
+   ],
+   "x": "«viroid yalang'och halqasimon RNK, prion — nuklein kislotasiz oqsil.»"
+  }
+ ],
+ "022": [
+  {
+   "q": "OIV virionida genom qanday zanjirlardan iborat?",
+   "c": "Ikkita bir xil musbat RNK zanjiri",
+   "w": [
+    "Bitta musbat RNK zanjiri",
+    "Ikkita manfiy RNK zanjiri",
+    "Ikkita bir xil DNK zanjiri"
+   ],
+   "x": "«Virion qobiqli, ikkita bir xil musbat RNK zanjiri, teskari transkriptaza, integraza va proteazani saqlaydi.»"
+  },
+  {
+   "q": "OIV-2 kasallikning kechishi bo'yicha qanday xususiyatga ega?",
+   "c": "Engilroq kechadi",
+   "w": [
+    "Asosiy qo'zg'atuvchi hisoblanadi",
+    "Barcha hududlarda uchraydi",
+    "CD4 hujayralar kamayadi"
+   ],
+   "x": "«OIV-2 esa Afrikaning g'arbiy hududlarida uchraydi va engilroq kechadi.»"
+  },
+  {
+   "q": "Provirus DNK hujayra xromosomasida qancha vaqt saqlanadi?",
+   "c": "Umrbod saqlanadi",
+   "w": [
+    "Bir necha haftagacha saqlanadi",
+    "Deraza davrida saqlanadi",
+    "18 oygacha saqlanadi"
+   ],
+   "x": "«Teskari transkripsiya natijasida provirus DNK hujayra xromosomasiga qo'shilib, umrbod saqlanadi.»"
+  },
+  {
+   "q": "Zararlanishdan keyin antitelo paydo bo'lmagan davr nima deb ataladi?",
+   "c": "Deraza davri",
+   "w": [
+    "Surunkali bosqich",
+    "Gumonli davr",
+    "Tasdiqlash davri"
+   ],
+   "x": "«Antitelo paydo bo'lmagan davr deraza davri deb ataladi.»"
+  },
+  {
+   "q": "To'rtinchi avlod tizimlari nimani birga aniqlaydi?",
+   "c": "Antitelo va p24 antigenini",
+   "w": [
+    "Antitelo va virus RNKsini",
+    "Provirus DNKsi va CD4 hujayralarni",
+    "Virus yuklamasi va antitelolarni"
+   ],
+   "x": "«Hozirgi to'rtinchi avlod tizimlari antitelo va p24 antigenini birga aniqlab, deraza davrini qisqartiradi.»"
+  },
+  {
+   "q": "Ikki marta gumonli natija olinganda qon qaysi usul bilan tekshiriladi?",
+   "c": "Polimeraza zanjir reaksiyasi",
+   "w": [
+    "Immunoferment tahlil usuli",
+    "Immunoblot tasdiqlash usuli",
+    "Chidamlilik sekvenirlash usuli"
+   ],
+   "x": "«Ikki marta gumonli natija olinganda qon polimeraza zanjir reaksiyasi bilan tekshiriladi.»"
+  },
+  {
+   "q": "Onadan o'tgan antitelolar bolada qancha muddatgacha aniqlanishi mumkin?",
+   "c": "18 oygacha",
+   "w": [
+    "12 oygacha",
+    "6 oygacha",
+    "24 oygacha"
+   ],
+   "x": "«Antitelolar 18 oygacha onadan o'tgan bo'lishi mumkin.»"
+  },
+  {
+   "q": "Donor qoni qaysi tizimda skrining qilinadi?",
+   "c": "To'rtinchi avlod immunoferment tizimida",
+   "w": [
+    "Uchinchi avlod immunoferment tizimida",
+    "Immunoblot tasdiqlash tizimida",
+    "Sekvenirlash tizimida"
+   ],
+   "x": "«Donor qoni to'rtinchi avlod immunoferment tizimida skrining qilinadi.»"
+  },
+  {
+   "q": "Zardoblar yakuniy natija chiqquncha qanday haroratda saqlanadi?",
+   "c": "Minus 20 darajada",
+   "w": [
+    "Minus 18 darajada",
+    "Minus 2 darajada",
+    "Minus 70 darajada"
+   ],
+   "x": "«Zardoblar yakuniy natija chiqquncha minus 20 darajada saqlanadi.»"
+  },
+  {
+   "q": "Immunoblotda faqat bitta zaif chiziq bo'lsa, natija qanday baholanadi?",
+   "c": "Gumonli deb baholanadi",
+   "w": [
+    "Musbat deb baholanadi",
+    "Manfiy deb baholanadi",
+    "Tasdiqlangan deb baholanadi"
+   ],
+   "x": "«Faqat bitta zaif chiziq bo'lsa, natija gumonli deb baholanadi va qayta tekshiruv rejalashtiriladi.»"
+  },
+  {
+   "q": "Soxta manfiy natija qaysi davrda kuzatiladi?",
+   "c": "Deraza davrida",
+   "w": [
+    "Surunkali bosqichda",
+    "Immunoblot davrida",
+    "Bolalik davrida"
+   ],
+   "x": "«Soxta manfiy natija deraza davrida kuzatiladi.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Ferment bilan belgilangan konyugatdan keyin lunkaga nima qo'shiladi?",
+   "c": "Substrat eritmasi",
+   "w": [
+    "To'xtatuvchi eritma",
+    "Yuvish eritmasi",
+    "Namunani suyultirish buferi"
+   ],
+   "x": "«ferment bilan belgilangan konyugat qo'shiladi, substrat rang beradi va optik zichlik o'lchanadi.»"
+  },
+  {
+   "q": "Antigenni aniqlash uchun IFTning qaysi varianti ishlatiladi?",
+   "c": "Sendvich tahlil",
+   "w": [
+    "Bilvosita tahlil",
+    "Raqobatli tahlil",
+    "Antitelo-ushlash tahlili"
+   ],
+   "x": "«sendvich (antigen uchun)»"
+  },
+  {
+   "q": "Plastinka ishlatishdan oldin qaysi haroratga keltiriladi?",
+   "c": "18–25 °C haroratiga keltiriladi",
+   "w": [
+    "37 °C haroratiga keltiriladi",
+    "minus 20 °C haroratiga keltiriladi",
+    "10–30 °C haroratiga keltiriladi"
+   ],
+   "x": "«ishlatishdan oldin xona haroratiga (18–25 °C) keltiriladi»"
+  },
+  {
+   "q": "IFT to'plami qaysi haroratda saqlanadi?",
+   "c": "2–8 °C da saqlanadi",
+   "w": [
+    "minus 20 °C da saqlanadi",
+    "37 °C da saqlanadi",
+    "18–25 °C da saqlanadi"
+   ],
+   "x": "«Odatda 2–8 °C da saqlanadi, muzlatilmaydi.»"
+  },
+  {
+   "q": "To'xtatuvchi eritma qo'shilgandan keyin plastinka qancha vaqt ichida o'qiladi?",
+   "c": "15–30 daqiqa ichida",
+   "w": [
+    "10–30 daqiqa ichida",
+    "3–5 daqiqa ichida",
+    "1–2 daqiqa ichida"
+   ],
+   "x": "«reaksiya to'xtatuvchi eritma bilan to'xtatiladi va 15–30 daqiqa ichida o'qiladi.»"
+  },
+  {
+   "q": "Qaysi namunalar IFT natijasini buzishi mumkin?",
+   "c": "Gemolizlangan va lipemik namunalar",
+   "w": [
+    "Zardob va plazma namunalari",
+    "Etiketlangan va ro'yxatga olingan namunalar",
+    "Markazdan qochirilgan namunalar"
+   ],
+   "x": "«gemolizlangan, lipemik, bakterial ifloslangan yoki ko'p marta muzlatilgan namunalar natijani buzishi mumkin.»"
+  },
+  {
+   "q": "Yetarli yuvilmasa, IFTda nima bo'ladi?",
+   "c": "Fon yuqori",
+   "w": [
+    "Signal pasayadi",
+    "Konyugat bog'lanmaydi",
+    "Rang intensivligi pasayadi"
+   ],
+   "x": "«Yetarli yuvilmasa, fon yuqori; ortiqcha yuvilsa, signal pasayadi.»"
+  },
+  {
+   "q": "Yuvish odatda necha marta o'tkaziladi?",
+   "c": "3–5 marta",
+   "w": [
+    "1–2 marta",
+    "10–30 marta",
+    "15–30 marta"
+   ],
+   "x": "«Yuvish soni va hajmi ko'rsatma bo'yicha (odatda 3–5 marta).»"
+  },
+  {
+   "q": "Har bir plastinkada kamida qaysi nazoratlar ishlatiladi?",
+   "c": "Manfiy va musbat nazorat",
+   "w": [
+    "Kalibrator va kesish nuqtasi",
+    "Ichki sifat nazorati namunalari",
+    "Past musbat nazorat"
+   ],
+   "x": "«Har bir plastinkada kamida manfiy va musbat nazorat, ba'zan kalibrator va kesish nuqtasi nazorati ishlatiladi.»"
+  },
+  {
+   "q": "IFT natijasi qaysi qiymat yordamida hisoblanadi?",
+   "c": "Kesish nuqtasi",
+   "w": [
+    "Nazorat diagrammasi",
+    "Namuna hajmi",
+    "Inkubatsiya vaqti"
+   ],
+   "x": "«Natija kesish nuqtasi (cut-off) yordamida hisoblanadi»"
+  },
+  {
+   "q": "Natriy azid metall quvurlar bilan qanday birikma hosil qilishi mumkin?",
+   "c": "Portlovchi birikma",
+   "w": [
+    "Yuqumli birikma",
+    "Inaktivlangan birikma",
+    "Kristall birikma"
+   ],
+   "x": "«natriy azid metall quvurlar bilan portlovchi birikma hosil qilishi mumkin.»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Ichki nazorat natijasi qabul qilinadigan oraliqdan chiqsa, nima qilinadi?",
+   "c": "Tahlil to'xtatiladi, natijalar berilmaydi",
+   "w": [
+    "Tahlil davom etadi, natijalar beriladi",
+    "Chegaralar qayta aniqlanadi",
+    "Nazorat materiali muzlatiladi"
+   ],
+   "x": "«Agar nazorat natijasi qabul qilinadigan oraliqdan chiqsa, shu seriyadagi bemor natijalari berilmaydi va sabab topilgunicha tahlil to'xtatiladi.»"
+  },
+  {
+   "q": "Nazorat natijalari qaysi diagrammada vaqt bo'yicha qayd etiladi?",
+   "c": "Levi-Jennings diagrammasi",
+   "w": [
+    "Westgard diagrammasi",
+    "Tendensiya diagrammasi",
+    "Standart og'ish diagrammasi"
+   ],
+   "x": "«Nazorat natijalari Levi-Jennings diagrammasida vaqt bo'yicha qayd etiladi.»"
+  },
+  {
+   "q": "O'rtacha va og'ish kamida nechta o'lchashdan keyin hisoblanadi?",
+   "c": "Kamida 20 o'lchashdan keyin",
+   "w": [
+    "Kamida 2 o'lchashdan keyin",
+    "Kamida 10 o'lchashdan keyin",
+    "Kamida 3 o'lchashdan keyin"
+   ],
+   "x": "«O'rtacha va og'ish laboratoriyaning o'z ma'lumotlari asosida, kamida 20 o'lchashdan keyin hisoblanadi.»"
+  },
+  {
+   "q": "Westgard tizimida 4-1s va 10x qoidalari qaysi xatoni bildiradi?",
+   "c": "Muntazam xato",
+   "w": [
+    "Tasodifiy xato",
+    "Ogohlantirish xatosi",
+    "Rad etish xatosi"
+   ],
+   "x": "«R-4s (tasodifiy xato), 4-1s va 10x (muntazam xato) qoidalari.»"
+  },
+  {
+   "q": "Tasodifiy xato natijalarga qanday ta'sir qiladi?",
+   "c": "Natijalar tarqoqligini oshiradi",
+   "w": [
+    "Natijalarni bir tomonga siljitadi",
+    "Chegaralarni qayta aniqlaydi",
+    "Tendensiya hosil qiladi"
+   ],
+   "x": "«Tasodifiy xato natijalar tarqoqligini oshiradi (pipetka xatosi, aralashtirish, ifloslanish).»"
+  },
+  {
+   "q": "PZRda manfiy nazorat nimani ko'rsatadi?",
+   "c": "Kontaminatsiyani ko'rsatadi",
+   "w": [
+    "Reaksiya ishlashini ko'rsatadi",
+    "Ekstraksiyani ko'rsatadi",
+    "Ingibitorlarni ko'rsatadi"
+   ],
+   "x": "«PZR da manfiy nazorat kontaminatsiyani, musbat nazorat reaksiya ishlashini, ichki nazorat esa ekstraksiya va ingibitorlarni ko'rsatadi.»"
+  },
+  {
+   "q": "Molekulyar tahlilda alohida nazorat qilinadigan kontaminatsiya turi qaysi?",
+   "c": "Amplikon kontaminatsiyasi",
+   "w": [
+    "Reagent kontaminatsiyasi",
+    "Namuna kontaminatsiyasi",
+    "Zardob kontaminatsiyasi"
+   ],
+   "x": "«Molekulyar tahlilda amplikon kontaminatsiyasi alohida nazorat qilinadi.»"
+  },
+  {
+   "q": "Tashqi sifat baholash nimani ta'minlaydi?",
+   "c": "Natijalarni boshqa laboratoriyalar bilan solishtirish",
+   "w": [
+    "Natijalarning kundalik izchilligini kuzatish",
+    "Nazorat diagrammasi bilan ishlash",
+    "Reagent muddati va saqlash"
+   ],
+   "x": "«tashqi sifat baholash esa laboratoriya natijalarini boshqa laboratoriyalar bilan solishtirishni ta'minlaydi.»"
+  },
+  {
+   "q": "Nazorat qabul qilinmaganda qaysi bemor natijalari xavf ostida bo'lishi mumkin?",
+   "c": "Oxirgi nazoratdan keyingi natijalar",
+   "w": [
+    "Birinchi nazoratdan oldingi natijalar",
+    "Tashqi baholashdagi natijalar",
+    "Yangi partiyadagi nazorat natijalari"
+   ],
+   "x": "«Oxirgi qabul qilingan nazoratdan keyingi bemor natijalari xavf ostida bo'lishi mumkin»"
+  },
+  {
+   "q": "Davriy ko'rib chiqishda qaysi umumiy ko'rsatkichlar baholanadi?",
+   "c": "Noaniqlik va rad etish chastotasi",
+   "w": [
+    "Aniqlik va to'g'rilik",
+    "Kalibratorlar va standartlar",
+    "Tashqi baholash natijalari"
+   ],
+   "x": "«nazoratning umumiy ko'rsatkichlarini, ya'ni noaniqlik va rad etish chastotasini, baholaydi.»"
+  },
+  {
+   "q": "Nazoratni kim tashkil etadi va tahlil qiladi?",
+   "c": "Sifat menejeri",
+   "w": [
+    "Tashqi baholash xodimi",
+    "Nazorat materiali ishlab chiqaruvchisi",
+    "Axborot tizimi"
+   ],
+   "x": "«Sifat menejeri nazoratni tashkil etadi va tahlil qiladi.»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Qizilcha virusi qaysi oilaga kiradi?",
+   "c": "Togaviridae oilasi",
+   "w": [
+    "Rubivirus oilasi",
+    "Parvovirus oilasi",
+    "Enterovirus oilasi"
+   ],
+   "x": "«Qizilcha virusi Togaviridae oilasiga kiradi, sharsimon shaklga ega, genomi segmentlanmagan bir zanjirli RNKdan iborat.»"
+  },
+  {
+   "q": "E1 glikoproteini qaysi hujayralarni agglyutinatsiyalaydi?",
+   "c": "Tovuq eritrositlarini",
+   "w": [
+    "Odam eritrositlarini",
+    "Odam amnion hujayralari",
+    "Quyon va maymun buyragi"
+   ],
+   "x": "«E1 tovuq eritrositlarini agglyutinatsiyalaydi, E2 hujayra bilan aloqada retseptor vazifasini bajaradi.»"
+  },
+  {
+   "q": "Qizilchaning yashirin davri qancha davom etadi?",
+   "c": "11–23 kun",
+   "w": [
+    "1–2 kun",
+    "28 kun",
+    "6–9 kun"
+   ],
+   "x": "«Yashirin davr 11–23 kun, prodromal davr bir necha soatdan bir-ikki kungacha davom etadi.»"
+  },
+  {
+   "q": "Kattalarda qizilchada qaysi asoratlar kuzatilishi mumkin?",
+   "c": "Artrit va ensefalit",
+   "w": [
+    "Katarakta va glaukoma",
+    "Karlik va yurak nuqsoni",
+    "Toksoplazmoz va gerpes"
+   ],
+   "x": "«Kattalarda qizilcha artriti va ensefalit kuzatilishi mumkin.»"
+  },
+  {
+   "q": "Tug'ma qizilcha sindromining klassik belgilari qaysilar?",
+   "c": "Katarakta, yurak nuqsoni, karlik",
+   "w": [
+    "Otit, bronxit, zotiljam",
+    "Toshma va limfadenopatiya",
+    "Artrit, polinevrit, zotiljam"
+   ],
+   "x": "«Klassik belgilar: katarakta yoki glaukoma, tug'ma yurak nuqsoni, karlik.»"
+  },
+  {
+   "q": "Homila nuqsonlari xavfi qaysi davrda eng yuqori bo'ladi?",
+   "c": "Homiladorlikning dastlabki oylarida",
+   "w": [
+    "Homiladorlikning keyingi oylarida",
+    "Emlashdan keyingi oylarda",
+    "Tuzalgandan keyin"
+   ],
+   "x": "«Homiladorlikning dastlabki oylarida zararlanishda homila nuqsonlari xavfi juda yuqori»"
+  },
+  {
+   "q": "Homilador ayolda antitelolar topilmasa, qancha vaqtdan keyin qayta tekshiriladi?",
+   "c": "Taxminan 28 kundan keyin",
+   "w": [
+    "Taxminan 11 kundan keyin",
+    "Taxminan 23 kundan keyin",
+    "Taxminan 9 kundan keyin"
+   ],
+   "x": "«Antitelolar topilmasa, taxminan 28 kundan keyin qayta tekshiriladi»"
+  },
+  {
+   "q": "IgM antitelolarini aniqlash qanday infeksiyani ko'rsatadi?",
+   "c": "Yaqinda yoki hozirgi infeksiya",
+   "w": [
+    "Oldingi infeksiya",
+    "Emlashdan keyingi himoya",
+    "Tug'ma infeksiya"
+   ],
+   "x": "«IgM antitelolarini aniqlash yaqinda yoki hozirgi infeksiyani ko'rsatadi.»"
+  },
+  {
+   "q": "Qaysi ko'rsatkich o'tkir va oldingi infeksiyani farqlashga yordam beradi?",
+   "c": "IgG avidligi",
+   "w": [
+    "IgM titri",
+    "Emlash tarixi",
+    "Namuna sanasi"
+   ],
+   "x": "«IgG avidligi o'tkir va oldingi infeksiyani farqlashga yordam beradi.»"
+  },
+  {
+   "q": "Qizilchaga qarshi asosiy profilaktika chorasi nima?",
+   "c": "Tirik attenuatsiyalangan vaksina",
+   "w": [
+    "Immunoglobulin yuborish",
+    "Kasal bola ajratiladi",
+    "Karantin chorasi tashkil qilinadi"
+   ],
+   "x": "«Asosiy chora tirik attenuatsiyalangan vaksina bilan emlash.»"
+  },
+  {
+   "q": "Qizilcha virusi ko'p kulturalarda qanday ta'sir bermaydi?",
+   "c": "Sitopatik ta'sir",
+   "w": [
+    "Teratogen ta'sir",
+    "Interferensiya ta'siri",
+    "Agglyutinatsiya ta'siri"
+   ],
+   "x": "«Ko'p kulturalarda virus sitopatik ta'sir bermaydi, lekin sitopatogen virusga qarshi interferensiya holatini yuzaga keltiradi.»"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "number": 1,
+ "title": "1. Viruslarning strukturasi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Viruslar hujayrasiz tuzilgan, faqat tirik hujayra ichida ko'payadigan eng mayda infeksion zarrachalardir. Ularning tuzilishi oddiy: nuklein kislota va uni o'rab turuvchi oqsil qobig'idan iborat, ayrimlarida qo'shimcha lipid qavati bo'ladi. Struktura virusning barqarorligini, yuqish usulini va kasallik chaqirish xususiyatini belgilaydi. [1, 2]",
+    "Ushbu mavzuda virion tuzilishi, genom turlari, kapsid simmetriyasi, o'ram (suprakapsid), virus oqsillari, o'lchamlari va strukturani o'rganish usullari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virion tushunchasi",
+   "content": [
+    "Virion - to'liq shakllangan, hujayradan tashqarida mavjud va yuqish qobiliyatiga ega virus zarrachasi. U genom va oqsil qobig'idan tashkil topgan. Virion moddalar almashinuvi va o'sishga ega emas, faqat xo'jayin hujayrada replikatsiya qilinadi. Virus zarrachasi oddiy bakteriyalardan tubdan farq qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "O'lchami va shakli",
+   "content": [
+    "Viruslarning o'lchami 20 dan 300 nm gacha, ayrim ulkan viruslar (mimivirus) 400 nm dan oshadi. Shakllari: sferik (ikosaedr), tayoqchasimon, spiral, o'qsimon, zarrachasimon va murakkab (chechak virusi - g'isht shaklida, bakteriofag - dumli). Shakl kapsid simmetriyasi bilan belgilanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Genom tuzilishi",
+   "content": [
+    "Virus genomi DNK yoki RNK dan iborat bo'lib, ikkalasi birgalikda uchramaydi. Genom bir yoki ikki zanjirli, chiziqli, halqasimon yoki bo'lakli bo'lishi mumkin. Uning hajmi 2 mingdan 2 milliongacha nukleotid, ya'ni bir necha genga ega bo'lib, har biri aniq oqsilni kodlaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "DNK tutuvchi viruslar",
+   "content": [
+    "DNK genomli viruslar ikki zanjirli (gerpesvirus, adenovirus, poksvirus, papillomavirus) yoki bir zanjirli (parvovirus) bo'ladi. Ular odatda xo'jayin hujayra yadrosida replikatsiya qilinadi, poksviruslar esa sitoplazmada. DNK viruslar nisbatan barqaror genomga ega. [1, 3]"
+   ]
+  },
+  {
+   "heading": "RNK tutuvchi viruslar",
+   "content": [
+    "RNK genomli viruslar musbat (pikornavirus, flavivirus, koronavirus), manfiy (gripp, quturish, qizamiq) yoki ikki zanjirli (reovirus) tipda uchraydi. Retroviruslar teskari transkriptaza yordamida RNK dan DNK nusxasini hosil qiladi. RNK viruslarda mutatsiya tez yuz beradi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Bo'lakli genom",
+   "content": [
+    "Ayrim viruslarning genomi bir necha bo'lakdan iborat: gripp virusida 8 ta, reovirusda 10-12 ta, arenavirusda 2 ta bo'lak bor. Bo'lakli genom turli shtammlar o'rtasida qayta guruhlanish (reassortatsiya) imkonini beradi. Shu sababli gripp pandemiyalari paydo bo'ladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Kapsid",
+   "content": [
+    "Kapsid - genomni o'rab turuvchi oqsil qobig'i bo'lib, kapsomerlar deb ataluvchi takrorlanuvchi bo'laklardan quriladi. U genomni nukleazalardan, fizik va kimyoviy ta'sirdan saqlaydi hamda hujayraga yopishishda qatnashadi. Kapsid va nuklein kislota birgalikda nukleokapsidni hosil qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ikosaedral simmetriya",
+   "content": [
+    "Ikosaedral kapsid 20 ta uchburchak yoqdan, 12 uchdan va 30 qirradan iborat. Kapsomerlar uchlarda pentonlar, yoqlarda geksonlar shaklida joylashadi. Shu simmetriya adenovirus, gerpesvirus, pikornavirus va reovirusga xos. Bu eng tejamkor tuzilish hisoblanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Spiral simmetriya",
+   "content": [
+    "Spiral simmetriyada kapsomerlar nuklein kislota atrofida spiral shaklida o'ralib, ichi kovak tayoqcha hosil qiladi. Bunday tuzilish tamaku mozaika virusi, gripp, qizamiq, quturish va koronaviruslar nukleokapsidiga xos. Spiral uzunligi genom uzunligiga bog'liq. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Murakkab simmetriya",
+   "content": [
+    "Murakkab tuzilishli viruslarda bir necha tuzilma birlashadi. Poksvirus ichki yadro va yon tanachalardan, bakteriofag esa ikosaedral boshcha, tayanch va dum iplaridan iborat. Bunday viruslar nisbatan katta va murakkab tarkibga ega. [1, 6]"
+   ]
+  },
+  {
+   "heading": "O'ram (suprakapsid)",
+   "content": [
+    "Ayrim viruslar nukleokapsid tashqarisida lipid qavatli o'ramga ega. U xo'jayin hujayra membranasidan kurtaklanish orqali olinadi. O'ramli viruslarga gripp, gerpes, OIV, qizamiq, qizilcha, koronavirus kiradi. Ular efir, spirt, detergent va quritishga sezgir. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Yalang'och viruslar",
+   "content": [
+    "O'ramsiz (yalang'och) viruslarda nukleokapsid tashqi qobiq vazifasini bajaradi. Pikornavirus, adenovirus, reovirus, rotavirus, norovirus va gepatit A virusi bunga misol. Ular quritish, kislota, efir va yuvish vositalariga chidamli bo'lib, tashqi muhitda uzoq saqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Glikoprotein o'simtalari",
+   "content": [
+    "O'ramdagi glikoprotein o'simtalari (peplomerlar) virusning hujayra retseptoriga yopishishi uchun javob beradi. Gripp virusida gemagglyutinin va neyraminidaza, koronavirusda spayk oqsili, OIV da gp120 va gp41 shunday vazifani bajaradi. Ular asosiy antigen hisoblanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Matriks oqsili",
+   "content": [
+    "Matriks (M) oqsili o'ram bilan nukleokapsid o'rtasida joylashgan bo'lib, virionning shakllanishida, yig'ilishida va hujayradan chiqishida muhim. U ko'pchilik manfiy zanjirli RNK viruslarda mavjud. Matriks oqsili asosiy tarkibiy qism va tur antigenidir. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ichki oqsillar va fermentlar",
+   "content": [
+    "Ayrim viruslar virion ichida fermentlarni olib yuradi: retroviruslarda teskari transkriptaza, integraza va proteaza; gripp virusida RNK-polimeraza; poksvirusda DNK-ga bog'liq RNK-polimeraza. Bu fermentlar xo'jayin hujayrada replikatsiyani boshlash uchun zarur. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Strukturaviy va strukturaviy bo'lmagan oqsillar",
+   "content": [
+    "Virus oqsillari strukturaviy (virionga kiradi) va strukturaviy bo'lmagan (faqat hujayra ichida replikatsiyada ishtirok etadi) turlarga bo'linadi. Ikkinchisiga proteazalar, polimerazalar, interferon antagonistlari kiradi. Ular dori maqsadi hisoblanadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Viroidlar va prionlar",
+   "content": [
+    "Viroidlar faqat halqasimon RNK dan iborat, oqsil qobiqsiz o'simlik patogenlari. Prionlar - nuklein kislotasiz, noto'g'ri buklangan oqsil bo'lib, ensefalopatiya (qutirgan sigir kasalligi, Kreytsfeldt-Yakob) chaqiradi. Ular klassik viruslardan farq qiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virusoidlar va sun'iy virusga o'xshash zarrachalar",
+   "content": [
+    "Virusoidlar yordamchi virusga muhtoj kichik RNK lardir. Virusga o'xshash zarrachalar (VLP) genomsiz bo'sh kapsid bo'lib, vaksina (papillomavirus, gepatit B) ishlab chiqarishda ishlatiladi. Ular yuqori immunogenlikka ega, ammo yuqmaydi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Strukturaning chidamlilikka ta'siri",
+   "content": [
+    "O'ramli viruslar tashqi muhitda beqaror: quritish, yuvish vositalari va spirt ularni inaktivatsiya qiladi. Yalang'och viruslar esa chidamli. Shu sababli epidemiologik nazoratda dezinfeksiya usuli virus tuzilishiga qarab tanlanadi. [4, 11]"
+   ]
+  },
+  {
+   "heading": "Strukturaning immun javobga ta'siri",
+   "content": [
+    "Kapsid va o'ram oqsillari neytrallovchi antitelolarni hosil qiluvchi asosiy antigenlardir. Strukturaviy o'zgarishlar (antigen drift va shift) immunitetdan qochishga olib keladi. Shuning uchun vaksinalar doimiy yangilanadi. [9, 12]"
+   ]
+  },
+  {
+   "heading": "Strukturani o'rganish usullari",
+   "content": [
+    "Virion tuzilishi elektron mikroskopiya (negativ kontrast), krio-elektron mikroskopiya, rentgen-struktura tahlili va yadro magnit-rezonansi yordamida o'rganiladi. Zamonaviy krio-EM virionni atom darajasida ko'rsatadi va dori hamda vaksina loyihalashga yordam beradi. [1, 13]"
+   ]
+  },
+  {
+   "heading": "Viruslarni tozalash",
+   "content": [
+    "Viruslar yuqori tezlikdagi (ultra) sentrifugalash, zichlik gradienti, ultrafiltratsiya va xromatografiya bilan tozalanadi. Tozalangan zarrachalar strukturani, kimyoviy tarkibni va antigenlikni o'rganishga imkon beradi. Ish BSL talablariga muvofiq bajariladi. [1, 11]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy tarkibi",
+   "content": [
+    "Virion oqsil (50-90 foiz), nuklein kislota (1-50 foiz), lipid va uglevodlardan tashkil topgan. O'ramli viruslarda lipid va glikoprotein ko'p. Nuklein kislota ulushi kichik viruslarda yuqori. Kimyoviy tarkib virusning zichligi va sedimentatsiya tezligini belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Virus nomenklaturasi",
+   "content": [
+    "Viruslar ICTV tasnifiga ko'ra genom turi, tuzilishi, replikatsiya strategiyasi va filogenetik yaqinligi asosida nomlanadi va tasniflanadi. Baltimor sinflari genomning mRNK hosil qilish yo'liga qarab 7 guruhga bo'linadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Strukturani bilishning amaliy ahamiyati",
+   "content": [
+    "Virus tuzilishini bilish tashxis usulini (antigen, nuklein kislota aniqlash), vaksina turini, dori maqsadini (proteaza, polimeraza, neyraminidaza) va dezinfeksiya usulini tanlashga yordam beradi. Bu amaliyot va laboratoriya xavfsizligining asosidir. [8, 9]"
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Virus kulturalari va tozalangan zarrachalar bilan ishlashda BSL darajasiga mos himoya vositalari, bioxavfsizlik shkafi va chiqindini avtoklavlash qo'llanadi. Elektron mikroskopiya uchun namuna inaktivatsiya qilinadi. [11, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virion genom (DNK yoki RNK) va kapsiddan iborat, ayrimlari lipid o'ramiga ega. Kapsid ikosaedral, spiral yoki murakkab simmetriyada bo'ladi. Struktura virusning chidamliligi, antigenligi va yuqish yo'lini belgilaydi, tashxis, vaksina va dori yaratishga asos bo'ladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "Salmond G.P.C., Fineran P.C. A century of the phage: past, present and future. Nature Reviews Microbiology, 13(12): 777-786. DOI: 10.1038/nrmicro3564, 2015.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

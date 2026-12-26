@@ -1,0 +1,512 @@
+{
+ "041": [
+  {
+   "q": "Qaysi gripp tipi pandemiyalar sababchisi hisoblanadi?",
+   "c": "A tipi",
+   "w": [
+    "B tipi",
+    "C tipi",
+    "D tipi"
+   ],
+   "x": "«Farqlar: A tipi keng xo'jayin diapazoni, subtiplari, shift va pandemiyalar»"
+  },
+  {
+   "q": "Gripp A va B tiplarida genom nechta segmentdan iborat?",
+   "c": "8 segment",
+   "w": [
+    "7 segment",
+    "10 segment",
+    "5 segment"
+   ],
+   "x": "«A va B tiplarida 8 segment, C tipida 7 segment»"
+  },
+  {
+   "q": "Gripp A va B viruslari qobig'i yuzasida qaysi oqsillar bo'ladi?",
+   "c": "gemagglyutinin va neyraminidaza",
+   "w": [
+    "NP va M oqsillari",
+    "polimeraza kompleksi oqsillari",
+    "NS va M oqsillari"
+   ],
+   "x": "«Qobiq yuzasida gemagglyutinin (HA) va neyraminidaza (NA), C tipida bitta gemagglyutinin-esteraza-fuziya oqsili»"
+  },
+  {
+   "q": "Odamda hozir qaysi gripp A subtiplari aylanadi?",
+   "c": "H1N1pdm09 va H3N2",
+   "w": [
+    "H5N1 va H7N9",
+    "Viktoriya va Yamagata",
+    "H3N2 va H5N1"
+   ],
+   "x": "«Odamda hozir H1N1pdm09 va H3N2 aylanadi»"
+  },
+  {
+   "q": "Gripp C virusi odamda qanday kasallik chaqiradi?",
+   "c": "yengil nafas kasalligi",
+   "w": [
+    "og'ir pnevmoniya",
+    "mavsumiy epidemiyalar",
+    "pandemiyalar sababchisi"
+   ],
+   "x": "«asosan yengil nafas kasalligi (ayniqsa bolalarda) chaqiradi, epidemiyalar chaqirmaydi»"
+  },
+  {
+   "q": "Tezkor antigen testlarining sezgirligi qancha?",
+   "c": "o'rtacha 50–70 foiz",
+   "w": [
+    "o'rtacha 10–30 foiz",
+    "o'rtacha 5–10 foiz",
+    "o'rtacha 1–4 foiz"
+   ],
+   "x": "«Ular amaliyotda qulay, lekin sezgirligi o'rtacha (50–70 foiz, bolalarda yuqoriroq), o'ziga xosligi yuqori»"
+  },
+  {
+   "q": "Real vaqtli RT-PZR natijasi qancha vaqtda chiqadi?",
+   "c": "2–4 soatda",
+   "w": [
+    "10–30 daqiqada",
+    "3–10 kun",
+    "5–7 kun"
+   ],
+   "x": "«Natija 2–4 soatda. Multipleks panellar grippni boshqa viruslar (RSV, SARS-CoV-2) bilan bir vaqtda tekshiradi»"
+  },
+  {
+   "q": "Virus ajratish usuli qancha vaqt davom etadi?",
+   "c": "3–10 kun",
+   "w": [
+    "5–7 kun",
+    "1–4 kun",
+    "2–4 soat"
+   ],
+   "x": "«Usul sekin (3–10 kun) va tashxis uchun rutin emas»"
+  },
+  {
+   "q": "Antiviral dorilar kasallik boshlanganidan qancha vaqt ichida samaraliroq?",
+   "c": "48 soat ichida",
+   "w": [
+    "72 soat ichida",
+    "3–4 kun ichida",
+    "5–7 kun ichida"
+   ],
+   "x": "«Ular kasallik boshlanganidan 48 soat ichida samaraliroq»"
+  },
+  {
+   "q": "Aspirin bolalarda nima sababdan ishlatilmaydi?",
+   "c": "Reye sindromi xavfi tufayli",
+   "w": [
+    "miokardit xavfi tufayli",
+    "ensefalit xavfi tufayli",
+    "pnevmoniya xavfi tufayli"
+   ],
+   "x": "«Aspirin bolalarda Reye sindromi xavfi tufayli ishlatilmaydi»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Virusga qarshi dori chidamliligi qanday jarayon natijasida paydo bo'ladi?",
+   "c": "mutant variantlarning tanlanishi",
+   "w": [
+    "dori kombinatsiyalarining qo'llanishi",
+    "virus yuklamasining kamayishi",
+    "namunaning muzlatilishi"
+   ],
+   "x": "«virus populyatsiyasida dori ta'sirida ko'payishni davom ettiruvchi mutant variantlarning tanlanishi natijasida paydo bo'ladi»"
+  },
+  {
+   "q": "Birlamchi chidamlilik qanday holatda uchraydi?",
+   "c": "dorini hech qachon olmagan bemorda",
+   "w": [
+    "davolash paytida paydo bo'lganda",
+    "dori to'xtatilgach",
+    "aralash populyatsiyada aniqlanganda"
+   ],
+   "x": "«Chidamlilik birlamchi (dorini hech qachon olmagan bemorda, chidamli virus yuqishi) va ikkilamchi (davolash paytida) bo'ladi»"
+  },
+  {
+   "q": "Genotipik usulning cheklovi nima?",
+   "c": "noma'lum mutatsiyalar talqini",
+   "w": [
+    "murakkab, qimmat va sekin",
+    "tirik virus talab qilinishi",
+    "IC50 o'lchanishi"
+   ],
+   "x": "«Cheklovlari: noma'lum mutatsiyalar talqini, aralash populyatsiyada kam chastotali variantlar sezilmasligi»"
+  },
+  {
+   "q": "Genotipik tahlil nimani aniqlaydi?",
+   "c": "dori nishoni genidagi mutatsiyalarni",
+   "w": [
+    "virus dori sezgirligini",
+    "IC50 yoki katlama o'zgarishini",
+    "tropizm testini"
+   ],
+   "x": "«Genotipik tahlil dori nishoni genidagi mutatsiyalarni aniqlaydi: sekvenirlash (Sanger yoki keyingi avlod), maxsus PZR, gibridizatsiya»"
+  },
+  {
+   "q": "Fenotipik tahlil natijasi qanday ko'rsatkich sifatida beriladi?",
+   "c": "IC50 yoki katlama o'zgarishi",
+   "w": [
+    "mutatsiyalar ro'yxati",
+    "virus yuklamasi nusxa/ml",
+    "yuqori darajada chidamli"
+   ],
+   "x": "«Natija IC50 yoki katlama o'zgarishi sifatida beriladi»"
+  },
+  {
+   "q": "OIV da K65R mutatsiyasi qaysi dori bilan bog'liq?",
+   "c": "tenofovir",
+   "w": [
+    "lamivudin",
+    "efavirenz",
+    "nevirapin"
+   ],
+   "x": "«Misol mutatsiyalar: M184V (lamivudin, emtritsitabin), K103N (efavirenz, nevirapin), K65R (tenofovir), integraza: Q148H, N155H»"
+  },
+  {
+   "q": "Gepatit B da lamivudin va adefovirga chidamlilik qaysi mutatsiya bilan bog'liq?",
+   "c": "YMDD mutatsiyasi",
+   "w": [
+    "M184V mutatsiyasi",
+    "K103N mutatsiyasi",
+    "Q148H mutatsiyasi"
+   ],
+   "x": "«lamivudin va adefovirga chidamlilik YMDD (rtM204V/I) va boshqa polimeraza mutatsiyalari bilan»"
+  },
+  {
+   "q": "Baloksavirga chidamlilik gripp virusida qaysi o'rinbosar bilan bog'liq?",
+   "c": "PA I38T o'rinbosari",
+   "w": [
+    "H275Y o'rinbosari",
+    "S31N o'rinbosari",
+    "K65R o'rinbosari"
+   ],
+   "x": "«neyraminidaza ingibitorlariga (oseltamivir) chidamlilik H275Y (N1) mutatsiyasi bilan, baloksavirga PA I38T o'rinbosari bilan, M2 ingibitorlariga (adamantanlar) S31N bilan bog'liq»"
+  },
+  {
+   "q": "Sitomegalovirusda gansiklovirga chidamlilik qaysi genlar mutatsiyasi bilan bog'liq?",
+   "c": "UL97 kinaza va UL54 polimeraza",
+   "w": [
+    "timidinkinaza va polimeraza",
+    "NS3/4A va NS5A",
+    "proteaza va integraza"
+   ],
+   "x": "«Sitomegalovirusda gansiklovirga chidamlilik UL97 kinaza va UL54 polimeraza mutatsiyalari bilan»"
+  },
+  {
+   "q": "Chidamlilikni oldini olish uchun nima tavsiya etiladi?",
+   "c": "davolashga rioya qilish",
+   "w": [
+    "ortiqcha antiviral qo'llash",
+    "davolashni to'xtatish",
+    "chidamli virus tarqalishi"
+   ],
+   "x": "«Chidamlilikni oldini olish: davolashga rioya qilish (adherentlik), kombinatsiyalangan davo, dorilarni oqilona qo'llash, monitoring, ortiqcha antiviral qo'llashdan saqlanish»"
+  }
+ ],
+ "043": [
+  {
+   "q": "Hozirgi gepatit B vaksinasi nimadan iborat?",
+   "c": "rekombinant yuza antigenidan",
+   "w": [
+    "tashuvchilar qonidan olingan plazma",
+    "qon mahsulotlaridan tayyorlangan antigen",
+    "pre-S antigenidan"
+   ],
+   "x": "«Hozirgi gepatit B vaksinasi rekombinant, ya'ni gen injeneriyasi bilan olingan yuza antigenidan iborat»"
+  },
+  {
+   "q": "Emlash sxemasi buzilsa, emlash qanday davom ettiriladi?",
+   "c": "qolgan dozalar beriladi",
+   "w": [
+    "emlash boshidan boshlanadi",
+    "birinchi doza takrorlanadi",
+    "yuqori doza beriladi"
+   ],
+   "x": "«Sxemani buzgan holatlarda emlash boshidan boshlanmaydi, qolgan dozalar belgilangan oraliq bilan davom ettiriladi»"
+  },
+  {
+   "q": "Dumba mushagiga yuborish emlashga qanday ta'sir qiladi?",
+   "c": "samaradorlikni pasaytiradi",
+   "w": [
+    "javobni kuchaytiradi",
+    "yuqori doza kerak bo'ladi",
+    "yengil isitma beradi"
+   ],
+   "x": "«Bolalarda son mushagi, kattalarda yelka mushagi (deltasimon) tanlanadi. Dumba mushagiga yuborish samaradorlikni pasaytiradi»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqqa birinchi doza qancha vaqt ichida beriladi?",
+   "c": "24 soat ichida",
+   "w": [
+    "1 oy ichida",
+    "6 oy ichida",
+    "bir-ikki oy ichida"
+   ],
+   "x": "«Tug'ruqdan keyin dastlabki 24 soat ichida birinchi dozaning berilishi onadan bolaga yuqishning oldini olishda hal qiluvchi»"
+  },
+  {
+   "q": "HBsAg musbat ona bolasiga vaksina bilan birga nima yuboriladi?",
+   "c": "gepatit B immunoglobulini",
+   "w": [
+    "alyuminiy adyuvanti",
+    "kombinatsiyalangan vaksina",
+    "pre-S antigeni"
+   ],
+   "x": "«HBsAg musbat ona bolasiga vaksina bilan birga maxsus gepatit B immunoglobulini ham yuboriladi»"
+  },
+  {
+   "q": "Emlanganlarning qancha qismi yetarli antitelo hosil qilmaydi?",
+   "c": "5–10 foizi",
+   "w": [
+    "90 foizdan ortiq",
+    "10 foizdan ortiq",
+    "90 foizdan kam"
+   ],
+   "x": "«Emlanganlarning 5–10 foizi yetarli antitelo hosil qilmaydi»"
+  },
+  {
+   "q": "Emlanmagan odam igna jarohatidan keyin nima oladi?",
+   "c": "immunoglobulin va birinchi doza",
+   "w": [
+    "kuchaytiruvchi doza va titr",
+    "plazma vaksinasining ikki dozasi",
+    "faqat titr tekshiruvi"
+   ],
+   "x": "«Emlanmagan yoki titri noma'lum odam xavfli kontaktdan keyin, ya'ni igna jarohati yoki jinsiy aloqa, gepatit B immunoglobulini va birinchi vaksina dozasini iloji boricha tezroq, 24 soat ichida oladi»"
+  },
+  {
+   "q": "Vaksina nima sababdan muzlatilmaydi?",
+   "c": "alyuminiy adyuvanti buziladi",
+   "w": [
+    "muddati o'tgan flakon",
+    "qon mahsulotlari buziladi",
+    "sovuq zanjir buziladi"
+   ],
+   "x": "«Vaksina 2–8 °C da saqlanadi, muzlatilmaydi, chunki alyuminiy adyuvanti buziladi va faolligi pasayadi»"
+  },
+  {
+   "q": "Qaysi holat gepatit B emlashiga qarshi ko'rsatma bo'ladi?",
+   "c": "oldingi dozaga og'ir allergiya",
+   "w": [
+    "yengil shamollash",
+    "yuborilgan joyda qizarish",
+    "vaqtinchalik isitma"
+   ],
+   "x": "«Qarshi ko'rsatmalar: oldingi dozaga yoki tarkibiga og'ir allergiya, o'tkir og'ir isitmali kasallik»"
+  },
+  {
+   "q": "Emlashdan keyin bemor qancha vaqt kuzatiladi?",
+   "c": "yarim soat",
+   "w": [
+    "24 soat ichida",
+    "bir-ikki oy",
+    "kamida o'n yil"
+   ],
+   "x": "«Emlashdan keyin bemor yarim soat kuzatiladi, chunki og'ir allergik reaksiya darhol rivojlanishi mumkin»"
+  }
+ ],
+ "044": [
+  {
+   "q": "Qaysi ferment kesilgan DNK bo'laklarini fosfodiefir bog'i orqali tutashtiradi?",
+   "c": "DNK ligaza",
+   "w": [
+    "restriktaza",
+    "teskari transkriptaza",
+    "DNK polimeraza"
+   ],
+   "x": "«DNK ligaza kesilgan bo'laklarni fosfodiefir bog'i orqali tutashtiradi, polimerazalar esa DNKni sintezlaydi yoki tugallaydi»"
+  },
+  {
+   "q": "Gen injeneriyasida eng oddiy vektor qaysi?",
+   "c": "halqasimon DNK plazmida",
+   "w": [
+    "kosmida vektori",
+    "sun'iy xromosoma",
+    "lentivirus vektori"
+   ],
+   "x": "«Eng oddiy vektor plazmida bo'lib, bakteriyada mustaqil replikatsiyalanadigan halqasimon DNKdir»"
+  },
+  {
+   "q": "Eukariot hujayralar uchun qaysi vektorlar qo'llanadi?",
+   "c": "virus vektorlari",
+   "w": [
+    "sun'iy xromosomalar",
+    "kosmida vektorlari",
+    "bakteriofag vektorlari"
+   ],
+   "x": "«Katta DNK bo'laklari uchun bakteriofag, kosmida yoki sun'iy xromosomalar, eukariot hujayralar uchun esa virus vektorlari qo'llanadi»"
+  },
+  {
+   "q": "Gen klonlash deb nimaga aytiladi?",
+   "c": "bitta hujayradan nasl olish",
+   "w": [
+    "genni vektordan ajratib olish",
+    "genni sun'iy sintezlash",
+    "RNKdan teskari transkripsiya"
+   ],
+   "x": "«Gen klonlash deb bitta rekombinant hujayradan nasl olish va shu orqali genni ko'paytirishga aytiladi»"
+  },
+  {
+   "q": "Aniqlangan klonlarda xato mutatsiyalar yo'qligi nima bilan tasdiqlanadi?",
+   "c": "sekvenirlash tekshiruvi",
+   "w": [
+    "antibiotik tanlovi",
+    "rang belgisi",
+    "polimeraza zanjir reaksiyasi"
+   ],
+   "x": "«Aniqlangan klonlarning ketma-ketligi sekvenirlash yordamida tekshirilib, xato mutatsiyalari yo'qligi tasdiqlanadi»"
+  },
+  {
+   "q": "Gepatit B vaksinasi uchun yuza antigen qaysi hujayrada olinadi?",
+   "c": "achitqi hujayrasida",
+   "w": [
+    "bakteriya hujayrasida",
+    "hasharot hujayrasida",
+    "sut emizuvchi hujayrasida"
+   ],
+   "x": "«Gepatit B vaksinasi uchun yuza antigen achitqida, papilloma virusiga qarshi vaksinada virussimon zarrachalar hasharot yoki achitqi hujayrasida olinadi»"
+  },
+  {
+   "q": "Teskari genetika usulida virus genomining DNK nusxasidan nima hosil qilinadi?",
+   "c": "yuqumli virus",
+   "w": [
+    "rekombinant plazmida",
+    "monoklonal antitelo",
+    "restriksion bo'lak"
+   ],
+   "x": "«virus genomining DNK nusxasi hujayraga kiritilib, undan yuqumli virus hosil qilinadi»"
+  },
+  {
+   "q": "Nasliy kasalliklarni davolashda qaysi vektorlar qo'llanadi?",
+   "c": "adenoassotsiatsiyalangan virus",
+   "w": [
+    "bakteriofag, kosmida, plazmida",
+    "sun'iy xromosomalar va plazmida",
+    "restriktaza va ligaza fermentlari"
+   ],
+   "x": "«Gen terapiyasi preparatlari, jumladan adenoassotsiatsiyalangan virus va lentivirus vektorlari, nasliy kasalliklarni davolashda klinik qo'llanishga kirib kelgan»"
+  },
+  {
+   "q": "Virusologiyada CRISPR nimani aniqlashda ishlatiladi?",
+   "c": "ko'payishi uchun zarur omillarni",
+   "w": [
+    "plazmida barqarorligi va faolligini",
+    "oqsil miqdori va faolligini",
+    "replikatsiyaga qodir virusni"
+   ],
+   "x": "«Virusologiyada CRISPR hujayra genlarini o'chirib, virus ko'payishi uchun zarur omillarni aniqlashda ishlatiladi»"
+  },
+  {
+   "q": "Gen injeneriyasida eng katta axloqiy masala nima?",
+   "c": "embrion genomini o'zgartirish",
+   "w": [
+    "somatik gen terapiyasi",
+    "plazmida barqarorligi",
+    "bemorning ongli roziligi"
+   ],
+   "x": "«Axloqiy jihatdan eng katta masala jinsiy hujayralar va embrion genomini o'zgartirishdir»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Gumoral immunitet qaysi hujayralar vositasida amalga oshadi?",
+   "c": "B-limfotsitlar",
+   "w": [
+    "T-limfotsitlar",
+    "dendrit hujayralar",
+    "makrofaglar"
+   ],
+   "x": "«U B-limfotsitlar (gumoral) va T-limfotsitlar (hujayraviy) vositasida amalga oshadi»"
+  },
+  {
+   "q": "Timusda qaysi hujayralar yetiladi?",
+   "c": "T-hujayralar",
+   "w": [
+    "B-hujayralar",
+    "dendrit hujayralar",
+    "plazma hujayralari"
+   ],
+   "x": "«Markaziy a'zolar: suyak ko'migi (B-hujayralar yetiladi) va timus (T-hujayralar yetiladi)»"
+  },
+  {
+   "q": "MHC I sinf molekulalari antigenni qaysi hujayralarga ko'rsatadi?",
+   "c": "CD8 T-hujayralarga",
+   "w": [
+    "CD4 T-hujayralarga",
+    "B-hujayralarga",
+    "NK-hujayralarga"
+   ],
+   "x": "«I sinf molekulalari barcha yadroli hujayralarda, hujayra ichi antigenlarni (virus peptidlari) CD8 T-hujayralarga ko'rsatadi»"
+  },
+  {
+   "q": "Faollashgan dendrit hujayralar limfa tuguniga ko'chib, qaysi hujayralarni faollashtiradi?",
+   "c": "naiv T-hujayralarni",
+   "w": [
+    "xotira B-hujayralarni",
+    "regulyator T-hujayralarni",
+    "zararlangan hujayralarni"
+   ],
+   "x": "«Faollashgan dendrit hujayralar limfa tuguniga ko'chib, naiv T-hujayralarni faollashtiradi»"
+  },
+  {
+   "q": "Zararlangan hujayralarni qaysi T-hujayralar o'ldiradi?",
+   "c": "CD8 sitotoksik T-hujayralar",
+   "w": [
+    "CD4 T-yordamchilar",
+    "regulyator T-hujayralar",
+    "xotira B-hujayralar"
+   ],
+   "x": "«CD8 sitotoksik T-hujayralar zararlangan hujayralarni o'ldiradi; regulyator T-hujayralar javobni cheklaydi»"
+  },
+  {
+   "q": "OIV qaysi hujayralarni zararlab, immun tizimni buzadi?",
+   "c": "CD4 T-hujayralarni",
+   "w": [
+    "CD8 T-hujayralarni",
+    "B-hujayralarni",
+    "dendrit hujayralarni"
+   ],
+   "x": "«CD4 T-hujayralar B-hujayralarga yordam beradi. OIV CD4 T-hujayralarni zararlab, immun tizimni buzadi»"
+  },
+  {
+   "q": "Germinal markazlarda qanday jarayonlar sodir bo'ladi?",
+   "c": "affinitet yetilishi",
+   "w": [
+    "tolerantlik va anergiya",
+    "perforin va granzimlar",
+    "opsonizatsiya va neytrallash"
+   ],
+   "x": "«Germinal markazlarda affinitet yetilishi va sinf almashinuvi sodir bo'ladi, xotira B-hujayralar va uzoq yashovchi plazma hujayralari hosil bo'ladi»"
+  },
+  {
+   "q": "Qaysi infeksiyalarda immun xotira uzoq davom etadi?",
+   "c": "qizamiq, sariq isitma",
+   "w": [
+    "gripp, koronavirus",
+    "gripp, sariq isitma",
+    "qizamiq, koronavirus"
+   ],
+   "x": "«Xotira davomiyligi antigen turiga bog'liq: qizamiq, sariq isitma uzoq, gripp, koronavirus qisqa»"
+  },
+  {
+   "q": "Gripp va OIV spesifik immunitetdan qanday qochadi?",
+   "c": "antigen o'zgaruvchanlik",
+   "w": [
+    "latentlik (gerpesviruslar)",
+    "MHC ni kamaytirish",
+    "immun hujayralarni zararlash"
+   ],
+   "x": "«Ba'zi viruslar spesifik immunitetdan qochadi: antigen o'zgaruvchanlik (gripp, OIV), latentlik (gerpesviruslar), immun hujayralarni zararlash (OIV, EBV), MHC ni kamaytirish»"
+  },
+  {
+   "q": "Immun tanqisligi bor odamlarga qaysi vaksinalar qarshi ko'rsatma hisoblanadi?",
+   "c": "tirik vaksinalar",
+   "w": [
+    "inaktivlangan vaksinalar",
+    "mRNK vaksinalar",
+    "booster dozalar"
+   ],
+   "x": "«Immun tanqisligi bor odamlar tirik vaksinalarga qarshi ko'rsatmaga ega»"
+  }
+ ]
+}

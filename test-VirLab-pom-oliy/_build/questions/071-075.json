@@ -1,0 +1,522 @@
+{
+ "071": [
+  {
+   "q": "Qo'zg'atuvchi doimiy saqlanadigan va ko'payadigan joy nima deyiladi?",
+   "c": "rezervuar",
+   "w": [
+    "infeksiya manbai",
+    "yuqish mexanizmi",
+    "tashuvchi odam"
+   ],
+   "x": "«Rezervuar qo'zg'atuvchi doimiy saqlanadigan va ko'payadigan joy (hayvonlar, tuproq, suv).»"
+  },
+  {
+   "q": "Manbasi tashqi muhit bo'lgan infeksiyalar guruhi qanday nomlanadi?",
+   "c": "sapronozlar",
+   "w": [
+    "antroponozlar",
+    "zoonozlar",
+    "aralash guruhlar"
+   ],
+   "x": "«Manbaga qarab infeksiyalar uch guruhga bo'linadi: antroponozlar (manba odam), zoonozlar (manba hayvon) va sapronozlar (manba tashqi muhit).»"
+  },
+  {
+   "q": "Qizamiqda bemor toshmadan qancha vaqt oldin yuqumli bo'ladi?",
+   "c": "4 kun",
+   "w": [
+    "5-7 kun",
+    "bir necha hafta",
+    "3 oygacha"
+   ],
+   "x": "«qizamiq - toshmadan 4 kun oldin va 4 kun keyin, gripp - 5-7 kun, tifo - bir necha hafta, gepatit B - uzoq (tashuvchilarda yillar).»"
+  },
+  {
+   "q": "Surunkali tashuvchilik qancha davom etadi?",
+   "c": "3 oydan ortiq",
+   "w": [
+    "3 oygacha",
+    "bir necha oy",
+    "uzoq muddat"
+   ],
+   "x": "«Davomiyligiga qarab o'tkir (3 oygacha) va surunkali (3 oydan ortiq).»"
+  },
+  {
+   "q": "Hech qachon kasallanmagan, belgisiz qo'zg'atuvchi ajratadigan tashuvchi qanday nomlanadi?",
+   "c": "sog'lom tashuvchi",
+   "w": [
+    "rekonvalessent tashuvchi",
+    "transitor tashuvchi",
+    "surunkali tashuvchi"
+   ],
+   "x": "«U rekonvalessent (tuzalgandan keyingi), sog'lom (hech qachon kasallanmagan) va transitor turlarga bo'linadi.»"
+  },
+  {
+   "q": "Tifo tashuvchilari qaysi holat bilan bog'liq?",
+   "c": "o't pufagidagi infeksiya",
+   "w": [
+    "tomoqdagi infeksiya",
+    "ichakdagi infeksiya",
+    "najasdagi infeksiya"
+   ],
+   "x": "«Tifo tashuvchilari o't pufagidagi infeksiya bilan bog'liq, ularni Vi-antitelo bilan ham tekshiriladi.»"
+  },
+  {
+   "q": "Surunkali tashuvchilik qiyin tuzalganda ba'zan nima kerak bo'ladi?",
+   "c": "o't pufagini olib tashlash",
+   "w": [
+    "hayvonlarni emlash",
+    "muhitni zararsizlantirish",
+    "kontaktlarni kuzatish"
+   ],
+   "x": "«Surunkali tashuvchilik qiyin tuzaladi, ba'zan jarrohlik (o't pufagini olib tashlash) kerak.»"
+  },
+  {
+   "q": "Kalamush va sichqonlar qo'zg'atuvchini qaysi yo'l bilan oziq-ovqatga tushiradi?",
+   "c": "siydik va najas orqali",
+   "w": [
+    "tupuk va sut orqali",
+    "teri va go'sht orqali",
+    "suv va tuproq orqali"
+   ],
+   "x": "«Ular qo'zg'atuvchini siydik va najas orqali oziq-ovqatni ifloslantiradi.»"
+  },
+  {
+   "q": "Tabiiy o'choqli infeksiyalarda odam qachon zararlanadi?",
+   "c": "o'choqqa kirganda",
+   "w": [
+    "hayvonlar kasallanganda",
+    "landshaft o'zgarganda",
+    "izolyatsiya qilinganda"
+   ],
+   "x": "«Odam tasodifan, o'choqqa kirganda zararlanadi.»"
+  },
+  {
+   "q": "Tuproqda spora hosil qiluvchi bakteriyalar qancha saqlanadi?",
+   "c": "yillab saqlanadi",
+   "w": [
+    "4 kun saqlanadi",
+    "3 oygacha saqlanadi",
+    "5-7 kun saqlanadi"
+   ],
+   "x": "«Tuproqda spora hosil qiluvchi bakteriyalar (qoqshol, botulizm, kuydirgi, gaz gangrenasi) yillab saqlanadi.»"
+  },
+  {
+   "q": "Epidemik jarayon qaysi uch bo'g'inga tayanadi?",
+   "c": "infeksiya manbai, yuqish mexanizmi, moyil aholi",
+   "w": [
+    "infeksiya manbai, rezervuar, tashuvchi",
+    "kasal odam, hayvon, tashqi muhit",
+    "izolyatsiya, karantin, emlash"
+   ],
+   "x": "«Epidemik jarayon uch bo'g'inga: infeksiya manbai, yuqish mexanizmi va moyil aholiga tayanadi.»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Nafas yo'lida joylashgan qo'zg'atuvchi qaysi mexanizm bilan yuqadi?",
+   "c": "aerogen mexanizm",
+   "w": [
+    "fekal-oral mexanizm",
+    "transmissiv mexanizm",
+    "parenteral mexanizm"
+   ],
+   "x": "«Har mexanizm qo'zg'atuvchi organizmda joylashgan joyiga bog'liq: nafas yo'li - aerogen, ichak - fekal-oral, qon - transmissiv.»"
+  },
+  {
+   "q": "Yirik tomchilar necha metrgacha tarqaladi?",
+   "c": "1-2 metrgacha",
+   "w": [
+    "5 metrgacha",
+    "20-40 metrgacha",
+    "4-7 metrgacha"
+   ],
+   "x": "«Yirik tomchilar (5 mkm dan katta) 1-2 metrgacha tarqaladi, mayda aerozollar (5 mkm dan kichik) havoda uzoq turadi va chuqur nafas yo'liga kiradi.»"
+  },
+  {
+   "q": "Qurigan balg'am va chang orqali qaysi yo'l amalga oshadi?",
+   "c": "havo-chang yo'li",
+   "w": [
+    "havo-tomchi yo'li",
+    "suv yo'li",
+    "oziq-ovqat yo'li"
+   ],
+   "x": "«Yo'llari: havo-tomchi (yo'tal, aksirish, yaqin kontaktda) va havo-chang (qurigan balg'am, chang).»"
+  },
+  {
+   "q": "Kontakt-maishiy yo'lda eng samarali chora nima?",
+   "c": "qo'l gigienasi",
+   "w": [
+    "shamollatish va niqob",
+    "vektor nazorati",
+    "bir martalik asbob"
+   ],
+   "x": "«Bolalar muassasalari, kasalxonalarda ahamiyatli. Shigella, gepatit A, stafilokokk, qo'tir shunday tarqaladi. Qo'l gigienasi eng samarali chora.»"
+  },
+  {
+   "q": "Qo'zg'atuvchi faqat o'tkaziladigan hasharot qanday vektor hisoblanadi?",
+   "c": "mexanik vektor",
+   "w": [
+    "biologik vektor",
+    "obligat vektor",
+    "fakultativ vektor"
+   ],
+   "x": "«Biologik vektorda qo'zg'atuvchi ko'payadi yoki rivojlanadi, mexanik vektorda faqat o'tkaziladi.»"
+  },
+  {
+   "q": "Qo'zg'atuvchi onadan bolaga qaysi davrlarda o'tadi?",
+   "c": "homiladorlik, tug'ruq va emizish davrida",
+   "w": [
+    "operatsiya, in'ektsiya va dializ paytida",
+    "yo'tal, aksirish va yaqin kontaktda",
+    "qon quyish va tatuirovka paytida"
+   ],
+   "x": "«Qo'zg'atuvchi onadan bolaga homiladorlik (transplatsentar), tug'ruq va emizish davrida o'tadi.»"
+  },
+  {
+   "q": "Tibbiy muolajalar paytida yuqadigan infeksiyalar qaysi yo'l bilan bog'liq?",
+   "c": "iatrogen yo'l",
+   "w": [
+    "transmissiv yo'l",
+    "fekal-oral yo'l",
+    "aerogen yo'l"
+   ],
+   "x": "«Tibbiy muolajalar (operatsiya, in'ektsiya, endoskopiya, dializ, qon quyish) paytida yuqadigan infeksiyalar iatrogen deyiladi.»"
+  },
+  {
+   "q": "Sovun va suv bilan qo'l yuvish qancha vaqt davom etadi?",
+   "c": "20-40 soniya",
+   "w": [
+    "1-2 soniya",
+    "5-7 soniya",
+    "50-60 soniya"
+   ],
+   "x": "«Qo'l gigienasi ko'p yuqish yo'llarini uzadi: sovun va suv bilan 20-40 soniya yoki spirtli antiseptik.»"
+  },
+  {
+   "q": "Oziq-ovqat epidemiyalari kimlar orasida paydo bo'ladi?",
+   "c": "bir xil mahsulotni iste'mol qilgan odamlar",
+   "w": [
+    "xavf guruhidagi kasal odamlar",
+    "suv iste'mol qilgan hududdagi odamlar",
+    "bolalar muassasalari xodimlari"
+   ],
+   "x": "«Oziq-ovqat epidemiyalari bir xil mahsulotni iste'mol qilgan odamlar o'rtasida paydo bo'ladi.»"
+  },
+  {
+   "q": "Transmissiv infeksiyalarning tarqalishi nimaga bog'liq bo'ladi?",
+   "c": "vektor yashaydigan joy",
+   "w": [
+    "suv va sanitariya",
+    "mavsumiy sanitariya",
+    "xavf guruhlari"
+   ],
+   "x": "«aerogen yo'l tez va keng, fekal-oral mavsumiy va sanitariyaga bog'liq, transmissiv hududiy (vektor yashaydigan joy), parenteral esa sekin, xavf guruhlarida.»"
+  }
+ ],
+ "073": [
+  {
+   "q": "Gripp virusi qaysi joydan kirib kasallik chaqiradi?",
+   "c": "nafas yo'lidan",
+   "w": [
+    "hazm yo'lidan",
+    "yara yuzasidan",
+    "ko'z konyunktivasidan"
+   ],
+   "x": "«tifo bakteriyasi ichakdan, qoqshol sporasi yaradan, gripp virusi nafas yo'lidan.»"
+  },
+  {
+   "q": "Adgeziya nima?",
+   "c": "mikrobning xo'jayin hujayrasiga yopishishi",
+   "w": [
+    "mikrobning to'qimalarga kirishi",
+    "mikrobning hujayra ichida ko'payishi",
+    "mikrobning toksin chiqarishi"
+   ],
+   "x": "«Adgeziya - mikrobning xo'jayin hujayrasiga yopishishi. Pililar, adgezinlar, kapsula, teyxoy kislotalar bunda ishtirok etadi.»"
+  },
+  {
+   "q": "Invaziyada mikrobga yordam beradigan fermentlar qaysilar?",
+   "c": "gialuronidaza, kollagenaza, neyraminidaza",
+   "w": [
+    "pililar, adgezinlar, teyxoy kislotalar",
+    "lizotsim, IgA, alveolyar makrofaglar",
+    "retseptorlar ACE2, CD4, sialik kislota"
+   ],
+   "x": "«Fermentlar (gialuronidaza, kollagenaza, neyraminidaza), invazinlar va ichkariga olish mexanizmlari yordam beradi.»"
+  },
+  {
+   "q": "Qo'zg'atuvchining retseptorlar orqali o'z darvozasiga moslashuvi nima deyiladi?",
+   "c": "to'qima tropizmi",
+   "w": [
+    "mukotsiliar transport",
+    "adgeziya bosqichi",
+    "infeksion doza"
+   ],
+   "x": "«Retseptor to'qimada bo'lmasa, infeksiya rivojlanmaydi. Bu to'qima tropizmi deyiladi.»"
+  },
+  {
+   "q": "Nafas yo'llari himoyasini qaysi omillar buzadi?",
+   "c": "chekish, sovuq va viruslar",
+   "w": [
+    "yo'tal, aksirish, lizotsim",
+    "burun tuklari, shilimshiq",
+    "IgA va makrofaglar"
+   ],
+   "x": "«Burun tuklari, shilimshiq qavat, kirpikchali epiteliy (mukotsiliar transport), yo'tal, aksirish, lizotsim, IgA va alveolyar makrofaglar mikrobni tutadi va chiqaradi. Chekish, sovuq va viruslar bu himoyani buzadi.»"
+  },
+  {
+   "q": "Vabo vibrioni ichakda qanday ta'sir qiladi?",
+   "c": "yuzada qolib toksin chiqaradi",
+   "w": [
+    "epiteliy hujayrasiga kirib ko'payadi",
+    "hujayra yuzasini o'zgartiradi",
+    "pili bilan yopishib qoladi"
+   ],
+   "x": "«Shigella epiteliy hujayrasiga kirib ko'payadi (invaziya), vabo vibrioni yuzada qolib toksin chiqaradi, ichak tayoqchasi (EPEC) hujayra yuzasini o'zgartiradi.»"
+  },
+  {
+   "q": "Siydik yo'li infeksiyasi qaysi yo'l bilan rivojlanadi?",
+   "c": "ko'tariluvchi yo'l",
+   "w": [
+    "qon yo'li",
+    "platsenta orqali yo'l",
+    "jinsiy aloqa yo'li"
+   ],
+   "x": "«Siydik yo'li infeksiyasi (ichak tayoqchasi) ko'tariluvchi yo'l bilan.»"
+  },
+  {
+   "q": "Kuydirgi qaysi darvozalardan kirishi mumkin?",
+   "c": "teri, o'pka, ichak",
+   "w": [
+    "teri, ko'z, o'pka",
+    "teri-bubon, o'pka",
+    "yara, qon"
+   ],
+   "x": "«kuydirgi (teri, o'pka, ichak), vabo bubon (teri-bubon, o'pka), tulyaremiya (teri, ko'z, o'pka, ichak).»"
+  },
+  {
+   "q": "Kuydirgi sporalari qaysi yo'l bilan kirganda kam doza yetarli?",
+   "c": "teri orqali",
+   "w": [
+    "o'pka orqali",
+    "ichak orqali",
+    "qon orqali"
+   ],
+   "x": "«teri orqali kuydirgi sporalari (teri shakli) kam doza yetarli, o'pka orqali ko'p.»"
+  },
+  {
+   "q": "Zaxmda birlamchi o'choq qanday nomlanadi?",
+   "c": "qattiq shankr",
+   "w": [
+    "birlamchi ta'sir",
+    "gonoblenoreya",
+    "traxoma"
+   ],
+   "x": "«Birlamchi o'choq kirish joyida paydo bo'ladi (qattiq shankr zaxmda, birlamchi ta'sir kuydirgida), so'ng tarqaladi.»"
+  }
+ ],
+ "074": [
+  {
+   "q": "Viremiya nima?",
+   "c": "viruslarning qonda bo'lishi",
+   "w": [
+    "bakteriyaning qonda vaqtincha bo'lishi",
+    "toksinlarning qonda bo'lishi",
+    "qonda doimiy ko'payish"
+   ],
+   "x": "«Bakteriemiya - qonda bakteriyaning vaqtincha bo'lishi, sepsis - qonda doimiy ko'payish va tizimli yallig'lanish. Viremiya - viruslarning qonda bo'lishi.»"
+  },
+  {
+   "q": "Toksinemiyada mikroblar qayerda qoladi?",
+   "c": "kirish joyida",
+   "w": [
+    "limfa tugunlarida",
+    "qon-miya to'sig'ida",
+    "jigar va taloqda"
+   ],
+   "x": "«Mikroblar o'zi kirish joyida qoladi, toksin qon orqali tarqaladi: qoqshol (yaradan), difteriya (tomoqdan), botulizm (ichakdan).»"
+  },
+  {
+   "q": "Qoqshol toksini motor nervlar bo'ylab qanday ko'tariladi?",
+   "c": "retrograd, orqa miyaga",
+   "w": [
+    "qon orqali jigarga",
+    "limfa orqali taloqqa",
+    "bronxlar orqali o'pkaga"
+   ],
+   "x": "«motor nervlar bo'ylab retrograd (orqaga) orqa miyaga ko'tariladi va tormozlovchi neyronlarni zararlaydi.»"
+  },
+  {
+   "q": "Bubon vabosida kasallik joyi qaysi tuzilmalar bo'ladi?",
+   "c": "limfa tugunlari",
+   "w": [
+    "taloq va jigar",
+    "qon-miya to'sig'i",
+    "yurak qopqog'i"
+   ],
+   "x": "«Bubon vabosida, tulyaremiyada, sil, qizilda limfa tugunlari kasallik joyi.»"
+  },
+  {
+   "q": "Septikopiemiyada qanday o'choqlar bo'ladi?",
+   "c": "turli a'zolarda yiringli o'choqlar",
+   "w": [
+    "metastatik o'choqsiz qonda ko'payish",
+    "kirish joyidagi mahalliy o'choq",
+    "mahalliy yallig'lanish o'choqlari"
+   ],
+   "x": "«Septitsemiya - qonda mikroblarning ko'payishi, metastatik o'choqsiz, septikopiemiya - turli a'zolarda yiringli o'choqlar bilan.»"
+  },
+  {
+   "q": "Taloq ayniqsa qaysi bakteriyalarni olib tashlaydi?",
+   "c": "kapsulali bakteriyalarni",
+   "w": [
+    "toksin hosil qiluvchi bakteriyalarni",
+    "limfa tugunlaridagi bakteriyalarni",
+    "hujayra ichidagi bakteriyalarni"
+   ],
+   "x": "«Taloq ayniqsa kapsulali bakteriyalarni olib tashlaydi»"
+  },
+  {
+   "q": "Streptokinaza qaysi moddani eritadi?",
+   "c": "fibrinni eritadi",
+   "w": [
+    "kollagenni parchalaydi",
+    "shilimshiqni buzadi",
+    "bog'lovchi moddani parchalaydi"
+   ],
+   "x": "«Gialuronidaza to'qima bog'lovchi moddasini parchalaydi, kollagenaza kollagenni, streptokinaza fibrinni eritadi, neyraminidaza shilimshiqni buzadi.»"
+  },
+  {
+   "q": "Shigella va listeriya qo'shni hujayralarga nima yordamida o'tadi?",
+   "c": "aktin dumlari",
+   "w": [
+    "sinsitiy ko'priklar",
+    "antitelolar ta'siri",
+    "metastatik o'choqlar"
+   ],
+   "x": "«Shigella, listeriya hujayra ichida aktin dumlari bilan qo'shni hujayralarga o'tadi, hujayradan tashqarida antitelolar ta'siriga uchramaydi.»"
+  },
+  {
+   "q": "Ikkilamchi viremiya qachon kuchli bo'ladi?",
+   "c": "a'zolarda ko'payib, qayta qonga chiqqanda",
+   "w": [
+    "kirish joyida ko'payib, qonga o'tganda",
+    "toksin yo'qolganda",
+    "toksin qonda aniqlanganda"
+   ],
+   "x": "«Birlamchi viremiya virus kirish joyida ko'payib, qonga o'tganda qisqa, ikkilamchi viremiya a'zolarda ko'payib, qayta qonga chiqqanda kuchli bo'ladi.»"
+  },
+  {
+   "q": "Jigar Kupfer hujayralari nimani tozalaydi?",
+   "c": "endotoksin va bakteriyalarni",
+   "w": [
+    "antitoksin va antibiotiklarni",
+    "fibrin va kollagenni",
+    "toksin va viruslarni"
+   ],
+   "x": "«Jigar Kupfer hujayralari endotoksin va bakteriyalarni tozalaydi.»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Infeksion kasallik qaysi davrlardan o'tadi?",
+   "c": "inkubatsiya, prodromal, avj, tuzalish",
+   "w": [
+    "inkubatsiya, prodromal, avj, qaytalanish",
+    "prodromal, avj, asorat, surunkalilashuv",
+    "inkubatsiya, latentlik, avj, oqibat"
+   ],
+   "x": "«Infeksion kasallik odatda to'rt davrdan o'tadi: inkubatsiya (yashirin) davri, prodromal (kasallik boshlanish), asosiy belgilar (avj) davri va tuzalish (rekonvalessensiya).»"
+  },
+  {
+   "q": "Stafilokokk enterotoksinida inkubatsiya davri qancha?",
+   "c": "1-6 soat",
+   "w": [
+    "1-3 kun",
+    "2-7 kun",
+    "7-14 kun"
+   ],
+   "x": "«Stafilokokk enterotoksini - 1-6 soat, grippda 1-3 kun, difteriyada 2-7 kun, qizamiqda 7-14 kun, tifoda 10-14 kun»"
+  },
+  {
+   "q": "Gepatit B inkubatsiya davri qancha davom etadi?",
+   "c": "45-180 kun",
+   "w": [
+    "15-50 kun",
+    "10-14 kun",
+    "20-30 kun"
+   ],
+   "x": "«gepatit A 15-50 kun, gepatit B 45-180 kun, quturish 1-3 oy (ba'zan yillar), OIV yillar.»"
+  },
+  {
+   "q": "Prodromal davr qanday belgilar bilan boshlanadi?",
+   "c": "holsizlik, bosh og'rig'i, past isitma",
+   "w": [
+    "yuqori isitma, toshma, sariqlik",
+    "ich ketishi, sariqlik, toshma",
+    "taxikardiya, ong buzilishi"
+   ],
+   "x": "«Prodromal davr - kasallikning noaniq birinchi belgilari (holsizlik, bosh og'rig'i, past isitma, ishtaha yo'qligi) bilan boshlanadi.»"
+  },
+  {
+   "q": "Avj davrida belgilarning susayishi qanday bosqich deyiladi?",
+   "c": "stadium decrementi",
+   "w": [
+    "stadium incrementi",
+    "akme bosqichi",
+    "plato bosqichi"
+   ],
+   "x": "«Avj davri bosqichlari: belgilarning ortishi (stadium incrementi), eng yuqori nuqta (akme) va susayish (stadium decrementi).»"
+  },
+  {
+   "q": "Bezgakda qanday isitma turi bo'ladi?",
+   "c": "intermittirlovchi isitma",
+   "w": [
+    "doimiy isitma",
+    "to'lqinsimon isitma",
+    "qaytalanuvchi isitma"
+   ],
+   "x": "«doimiy (tifo), remittirlovchi, intermittirlovchi (bezgak), qaytalanuvchi (qaytalama tif), to'lqinsimon (brutsellyoz)»"
+  },
+  {
+   "q": "Qaytalanish (residiv) nima?",
+   "c": "belgilarning qayta paydo bo'lishi",
+   "w": [
+    "kasallikning surunkali shaklga o'tishi",
+    "inkubatsiya oxirida yuqumlilik",
+    "tuzalgandan keyingi qoldiq hodisalar"
+   ],
+   "x": "«Qaytalanish (residiv) - tuzalish davrida kasallik belgilari qayta paydo bo'lishi (qaytalama tif, brutsellyoz, malyariya, gerpes).»"
+  },
+  {
+   "q": "Asoratlar nima?",
+   "c": "asosiy kasallikka qo'shilgan yangi patologiya",
+   "w": [
+    "qo'zg'atuvchining belgisiz saqlanishi",
+    "mikroblarning birlamchi o'chokda ko'payishi",
+    "qo'zg'atuvchi ajralishining davom etishi"
+   ],
+   "x": "«Asoratlar - asosiy kasallikka qo'shilgan yangi patologiya: pnevmoniya (qizamiq, gripp), miokardit (difteriya), nevrit, buyrak yetishmovchiligi, sepsis.»"
+  },
+  {
+   "q": "Yuqori isitma qaysi haroratdan xavfli hisoblanadi?",
+   "c": "41 °C dan yuqori",
+   "w": [
+    "37 °C dan yuqori",
+    "39 °C dan yuqori",
+    "40 °C dan yuqori"
+   ],
+   "x": "«Keraksiz pasaytirish har doim zarur emas. Yuqori isitma (41 °C dan) xavfli.»"
+  },
+  {
+   "q": "Inkubatsiya davri qaysi muddatni belgilaydi?",
+   "c": "karantin muddatini",
+   "w": [
+    "izolyatsiya boshlanishini",
+    "tashuvchilik nazoratini",
+    "reabilitatsiya muddatini"
+   ],
+   "x": "«Inkubatsiya davri karantin muddatini, avj davri izolyatsiyaning boshlanishini, tuzalish davri tashuvchilik nazoratini belgilaydi.»"
+  }
+ ]
+}

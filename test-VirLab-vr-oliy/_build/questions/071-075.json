@@ -1,0 +1,512 @@
+{
+ "071": [
+  {
+   "q": "Integraza fermenti fag DNKsini xromosomaning qaysi qismiga qo'shadi?",
+   "c": "xromosomaning maxsus joyiga",
+   "w": [
+    "bakteriya tashqi membranasiga",
+    "dum tolalarining retseptoriga",
+    "hujayra devori oqsiliga"
+   ],
+   "x": "«Integraza fermenti fag DNKsini bakteriya xromosomasining maxsus joyiga qo'shadi va profag hosil bo'ladi»"
+  },
+  {
+   "q": "Qaysi oqsil lizogen yo'lni qo'llab-quvvatlaydi?",
+   "c": "C2 oqsili",
+   "w": [
+    "Cro oqsili",
+    "endolizin oqsili",
+    "holin oqsili"
+   ],
+   "x": "«C2 oqsili lizogenlikni, Cro oqsili litik yo'lni qo'llab-quvvatlaydi»"
+  },
+  {
+   "q": "Lambda fag uchun bakteriya yuzasidagi retseptor qaysi?",
+   "c": "maltoza tashuvchi oqsil",
+   "w": [
+    "dum tolalari oqsili",
+    "kapsid tashuvchi oqsili",
+    "repressor tashuvchi oqsil"
+   ],
+   "x": "«masalan lambda uchun maltoza tashuvchi oqsil»"
+  },
+  {
+   "q": "Lizogen tsikldan litik tsiklga o'tish nima deb ataladi?",
+   "c": "induksiya",
+   "w": [
+    "integratsiya",
+    "adsorbsiya",
+    "lizogen konversiya"
+   ],
+   "x": "«Lizogen tsikldan litik tsiklga o'tish induksiya deb ataladi»"
+  },
+  {
+   "q": "Noto'g'ri ajralish natijasida qanday jarayon yuzaga keladi?",
+   "c": "maxsus transduksiya",
+   "w": [
+    "lizogen konversiya",
+    "fag immuniteti",
+    "spontan induksiya"
+   ],
+   "x": "«Noto'g'ri ajralish natijasida fag o'z genomiga qo'shni bakteriya genlarini olishi mumkin, bu maxsus transduksiyaga olib keladi»"
+  },
+  {
+   "q": "Qaysi oqsillar hujayra devorini parchalab, yetilgan faglarni chiqaradi?",
+   "c": "endolizin va holin",
+   "w": [
+    "integraza va eksizionaza",
+    "repressor va Cro",
+    "C2 va Cro"
+   ],
+   "x": "«Endolizin va holin oqsillari hujayra devorini parchalab, yetilgan faglarni chiqaradi»"
+  },
+  {
+   "q": "Lizogen konversiyada profag genlari bakteriyaning nimasini o'zgartiradi?",
+   "c": "bakteriya fenotipini",
+   "w": [
+    "bakteriya xromosomasini",
+    "fag kapsidini",
+    "bakteriya retseptorini"
+   ],
+   "x": "«Profag genlari bakteriya fenotipini o'zgartirishi mumkin»"
+  },
+  {
+   "q": "Ba'zi shtammlarda profaglar bakteriya genomining qancha qismini tashkil qiladi?",
+   "c": "10–20 foizgacha",
+   "w": [
+    "40–50 foizgacha",
+    "60–70 foizgacha",
+    "1–2 foizgacha"
+   ],
+   "x": "«ba'zi shtammlarda 10–20 foizgacha»"
+  },
+  {
+   "q": "Mo'tadil fag pocklari nima uchun xira bo'ladi?",
+   "c": "lizogen hujayralar o'sib ketadi",
+   "w": [
+    "hujayralar parchalanib ketadi",
+    "repressor sintezi to'xtaydi",
+    "litik genlar ifodalanadi"
+   ],
+   "x": "«Mo'tadil fag pocklari xira, chunki lizogen hujayralar o'sib ketadi»"
+  },
+  {
+   "q": "Fag terapiyasi uchun qanday fag tanlanadi?",
+   "c": "toksin tashimaydigan litik fag",
+   "w": [
+    "profag hosil qiluvchi fag",
+    "integraza kodlovchi mo'tadil fag",
+    "lizogen tsiklli mo'tadil fag"
+   ],
+   "x": "«Fag terapiyasi uchun faqat litik, toksin va chidamlilik genlarini tashimaydigan fag tanlanadi»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Virus tomonidagi bog'lanish molekulalari nima deyiladi?",
+   "c": "antiretseptorlar",
+   "w": [
+    "retseptorlar",
+    "koretseptorlar",
+    "antitelolar"
+   ],
+   "x": "«Hujayra tomonidagi molekulalar retseptorlar, virus tomonidagi esa antiretseptorlar deyiladi»"
+  },
+  {
+   "q": "Adsorbsiyaning birinchi bosqichi qanday xususiyatga ega?",
+   "c": "nospetsifik va qaytar",
+   "w": [
+    "o'ziga xos va qaytmas",
+    "o'ziga xos va qaytar",
+    "nospetsifik va qaytmas"
+   ],
+   "x": "«birinchi bosqich nospetsifik, qaytar, elektrostatik kuchlar bilan virion hujayra yuzasiga yaqinlashadi»"
+  },
+  {
+   "q": "OIV birinchi bo'lib qaysi retseptorga bog'lanadi?",
+   "c": "CD4 retseptori",
+   "w": [
+    "CD155 retseptori",
+    "ACE2 retseptori",
+    "CAR retseptori"
+   ],
+   "x": "«OIV CD4 retseptoriga bog'lanadi, so'ng CCR5 yoki CXCR4 koretseptorga»"
+  },
+  {
+   "q": "Gripp virusi qaysi molekulaga bog'lanadi?",
+   "c": "sialik kislotaga",
+   "w": [
+    "geparan sulfatga",
+    "CD150 molekulasiga",
+    "NTCP oqsiliga"
+   ],
+   "x": "«Gripp virusi sialik kislotaga, qizamiq virusi CD150 va nektin-4 ga»"
+  },
+  {
+   "q": "Ko'p viruslar uchun birinchi nospetsifik bog'lanish joyi nima?",
+   "c": "geparan sulfat",
+   "w": [
+    "gangliozidlar",
+    "sialik kislota",
+    "CD155 oqsili"
+   ],
+   "x": "«Glikozaminoglikanlar, ya'ni geparan sulfat, ko'p viruslar uchun birinchi nospetsifik bog'lanish joyi»"
+  },
+  {
+   "q": "OIV uchun koretseptor vazifasini qaysi molekulalar bajaradi?",
+   "c": "CCR5 yoki CXCR4",
+   "w": [
+    "CD4 yoki CD155",
+    "ICAM-1 yoki CAR",
+    "NTCP yoki CD150"
+   ],
+   "x": "«OIV CD4 retseptoriga bog'lanadi, so'ng CCR5 yoki CXCR4 koretseptorga»"
+  },
+  {
+   "q": "CCR5 geni delta 32 mutatsiyasi nima beradi?",
+   "c": "OIV ga qarshi turg'unlik",
+   "w": [
+    "gripp virusiga sezgirlik",
+    "poliovirusga chidamlilik",
+    "qizamiqqa turg'unlik"
+   ],
+   "x": "«CCR5 geni delta 32 mutatsiyasi OIV ga qarshi tabiiy turg'unlik beradi»"
+  },
+  {
+   "q": "Qobiqli viruslarda antiretseptor qanday tuzilma bo'ladi?",
+   "c": "tikan shaklidagi glikoprotein",
+   "w": [
+    "kapsid yuzasidagi chuqurcha",
+    "kapsid oqsilidagi tola",
+    "glikolipid retseptor"
+   ],
+   "x": "«Qobiqsiz viruslarda bu kapsid oqsili yoki chuqurcha, tola, qobiqli viruslarda tikan shaklidagi glikoprotein»"
+  },
+  {
+   "q": "Qaysi sichqon odam poliovirusiga sezgir bo'ladi?",
+   "c": "odam retseptorini ifodalovchi transgen",
+   "w": [
+    "retseptori bo'lmagan sichqon",
+    "antitelo ifodalovchi transgen",
+    "interferon ifodalovchi transgen"
+   ],
+   "x": "«lekin odam retseptorini ifodalovchi transgen sichqon sezgir bo'ladi»"
+  },
+  {
+   "q": "Adsorbsiya tajribasida nazorat vazifasini qaysi hujayralar bajaradi?",
+   "c": "retseptor bo'lmagan hujayralar",
+   "w": [
+    "retseptor ifodalovchi hujayralar",
+    "koretseptori ko'p hujayralar",
+    "geparan sulfatli hujayralar"
+   ],
+   "x": "«Retseptor bo'lmagan hujayralar nazorat bo'ladi»"
+  }
+ ],
+ "073": [
+  {
+   "q": "Birinchi tip interferonlar qaysi retseptorga bog'lanadi?",
+   "c": "IFNAR1 va IFNAR2",
+   "w": [
+    "TLR3 va TLR7",
+    "RIG-I va MDA5",
+    "JAK1 va TYK2"
+   ],
+   "x": "«interferon-alfa/beta hujayra yuzasidagi IFNAR1 va IFNAR2 retseptoriga bog'lanadi»"
+  },
+  {
+   "q": "JAK1 va TYK2 kinazalar qaysi oqsillarni fosforlaydi?",
+   "c": "STAT1 va STAT2",
+   "w": [
+    "IRF3 va IRF7",
+    "PKR va RNaza L",
+    "Mx va ISG15"
+   ],
+   "x": "«Ular STAT1 va STAT2 oqsillarini fosforlaydi»"
+  },
+  {
+   "q": "ISGF3 kompleksi qaysi oqsillardan tuzilgan?",
+   "c": "STAT1, STAT2 va IRF9",
+   "w": [
+    "STAT1, IRF3 va IRF7",
+    "JAK1, TYK2 va STAT2",
+    "IRF3, IRF7 va IRF9"
+   ],
+   "x": "«STAT1, STAT2 va IRF9 kompleksi, ya'ni ISGF3»"
+  },
+  {
+   "q": "Virus DNKsini qaysi tizim aniqlaydi?",
+   "c": "cGAS-STING tizimi",
+   "w": [
+    "RIG-I tizimi",
+    "MDA5 tizimi",
+    "JAK-STAT tizimi"
+   ],
+   "x": "«DNK ni cGAS-STING tizimi aniqlaydi»"
+  },
+  {
+   "q": "Protein kinaza R faollashgach nimani fosforlaydi?",
+   "c": "eIF2-alfa",
+   "w": [
+    "STAT1",
+    "RNaza L",
+    "IRF9"
+   ],
+   "x": "«Protein kinaza R, ya'ni PKR, ikki zanjirli RNK bilan faollashib, eIF2-alfa ni fosforlaydi va oqsil sintezini to'xtatadi»"
+  },
+  {
+   "q": "Mx oqsillari ayniqsa qaysi virusga qarshi ta'sir qiladi?",
+   "c": "gripp virusiga",
+   "w": [
+    "gerpesvirusga",
+    "qizamiq virusiga",
+    "koronavirusga"
+   ],
+   "x": "«ayniqsa gripp virusiga qarshi»"
+  },
+  {
+   "q": "Interferon birligi qancha foiz himoya beruvchi eng yuqori suyultirishga to'g'ri keladi?",
+   "c": "50 foiz himoya",
+   "w": [
+    "20 foiz himoya",
+    "80 foiz himoya",
+    "90 foiz himoya"
+   ],
+   "x": "«virus ta'siriga 50 foiz himoya beruvchi eng yuqori suyultirish»"
+  },
+  {
+   "q": "Gripp virusining interferonga qarshi oqsili qaysi?",
+   "c": "NS1 oqsili",
+   "w": [
+    "ICP0 oqsili",
+    "V oqsili",
+    "ORF6 oqsili"
+   ],
+   "x": "«gripp NS1, koronavirus nsp1 va ORF6, gerpesvirus ICP0»"
+  },
+  {
+   "q": "Interferon beta qaysi kasallik davosida ishlatiladi?",
+   "c": "ko'p skleroz",
+   "w": [
+    "surunkali gepatit B",
+    "surunkali gepatit C",
+    "og'ir zotiljam"
+   ],
+   "x": "«Interferon beta ko'p skleroz davosida ishlatiladi»"
+  },
+  {
+   "q": "Interferon-beta asosan qaysi hujayralarda sintezlanadi?",
+   "c": "fibroblastlarda",
+   "w": [
+    "leykotsitlarda",
+    "epiteliy hujayralarida",
+    "immun hujayralarda"
+   ],
+   "x": "«alfa asosan leykotsitlarda, beta fibroblastlarda»"
+  }
+ ],
+ "074": [
+  {
+   "q": "O'tkir infeksiyada virus organizmda qancha vaqt ko'payadi?",
+   "c": "kunlar yoki haftalar ichida",
+   "w": [
+    "oylar va yillar davomida",
+    "o'nlab yillar davomida",
+    "bir necha oy davomida"
+   ],
+   "x": "«O'tkir infeksiyada virus qisqa vaqtda, kunlar yoki haftalar ichida, ko'payadi»"
+  },
+  {
+   "q": "Qaysi virus surunkali infeksiya chaqiradi?",
+   "c": "gepatit B va C",
+   "w": [
+    "gripp va qizamiq",
+    "suvchechak va poliomielit",
+    "zoster va qizilcha"
+   ],
+   "x": "«surunkali infeksiya (virus doimo ko'payadi, gepatit B va C)»"
+  },
+  {
+   "q": "Latent infeksiyada virus qanday holatda bo'ladi?",
+   "c": "yuqumli zarrachalar hosil qilinmaydi",
+   "w": [
+    "doimo ko'payib, hujayrani buzadi",
+    "virus qisqa vaqt ko'p ajraladi",
+    "yuqumli zarrachalar ko'p ajraladi"
+   ],
+   "x": "«Latent infeksiyada virus genomi hujayrada saqlanadi, lekin yuqumli zarrachalar hosil qilinmaydi»"
+  },
+  {
+   "q": "Suvchechak virusi qayta faollashganda qaysi kasallik rivojlanadi?",
+   "c": "belbog' o'ralgan temiratki",
+   "w": [
+    "gerpes labialisi",
+    "sitomegalovirus pnevmoniti",
+    "o'tkir gepatit A"
+   ],
+   "x": "«suvchechakdan keyin qayta faollashganda belbog' o'ralgan temiratki, ya'ni zoster, rivojlanadi»"
+  },
+  {
+   "q": "Sekin infeksiyada yashirin davr qancha davom etadi?",
+   "c": "oylardan o'nlab yillargacha",
+   "w": [
+    "bir necha kun ichida",
+    "qisqa vaqt ichida",
+    "kunlar yoki oylar ichida"
+   ],
+   "x": "«Sekin infeksiyada yashirin davr juda uzoq, oylardan o'nlab yillargacha»"
+  },
+  {
+   "q": "Transformatsiyalovchi infeksiyada hujayra nimaga aylanadi?",
+   "c": "xavfli o'smaga",
+   "w": [
+    "latent hujayraga",
+    "nuqsonli zarrachaga",
+    "tolerant hujayraga"
+   ],
+   "x": "«virus genomi hujayra genomi bilan o'zaro ta'sirlashib, hujayrani xavfli o'smaga aylantiradi»"
+  },
+  {
+   "q": "Abortiv infeksiyada nima hosil bo'lmaydi?",
+   "c": "yangi yuqumli zarrachalar",
+   "w": [
+    "latent virus genomi",
+    "immun javob hosil",
+    "antigen o'zgaruvchanligi"
+   ],
+   "x": "«Abortiv infeksiyada virus hujayraga kiradi, lekin yangi yuqumli zarrachalar hosil bo'lmaydi»"
+  },
+  {
+   "q": "Gepatit B tashuvchilari qonida HBsAg qancha vaqt aniqlanadi?",
+   "c": "olti oydan ortiq",
+   "w": [
+    "bir hafta ichida",
+    "olti hafta ichida",
+    "bir oy ichida"
+   ],
+   "x": "«HBsAg uzoq, olti oydan ortiq, aniqlanadi»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqda gepatit B qanday kechadi?",
+   "c": "surunkali bo'ladi",
+   "w": [
+    "o'tkir kechadi",
+    "tuzalish bilan tugaydi",
+    "latent bo'ladi"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqda gepatit B surunkali bo'ladi, kattalarda esa ko'pincha tuzaladi»"
+  },
+  {
+   "q": "Latent virusni qayta faollashtiruvchi omillar qaysilar?",
+   "c": "stress, isitma, immunosupressiya",
+   "w": [
+    "emlash, gigiyena",
+    "skrining, profilaktika",
+    "tolerantlik, tashuvchilik"
+   ],
+   "x": "«Stress, isitma, immunosupressiya virusni qayta faollashtiradi»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Kapsomer nima?",
+   "c": "kapsidning morfologik birligi",
+   "w": [
+    "genomni o'rab turuvchi oqsil qobiq",
+    "virionni o'rab turuvchi lipoprotein membrana",
+    "oqsil zanjirdan iborat birlik"
+   ],
+   "x": "«Kapsomer kapsidning morfologik birligi»"
+  },
+  {
+   "q": "Nuklein kislota va unga bog'langan kapsid oqsillari majmuasi nima deyiladi?",
+   "c": "nukleokapsid",
+   "w": [
+    "kapsomer birligi",
+    "protomer birligi",
+    "peplomer qatlami"
+   ],
+   "x": "«Nukleokapsid nuklein kislota va unga bog'langan kapsid oqsillari majmuasi»"
+  },
+  {
+   "q": "Peplomer nima?",
+   "c": "qobiq yuzasidagi o'simta",
+   "w": [
+    "kapsidning strukturaviy birligi",
+    "virionni o'rab turuvchi membrana",
+    "ikosaedr uchlaridagi kapsomer"
+   ],
+   "x": "«Peplomer qobiq yuzasidagi o'simta, ya'ni tikan»"
+  },
+  {
+   "q": "Ikosaedral kapsid nechta yoqli bo'ladi?",
+   "c": "20 yoq",
+   "w": [
+    "12 yoq",
+    "30 yoq",
+    "60 yoq"
+   ],
+   "x": "«Ikosaedral kapsid 12 uch, 20 yoq va 30 qirrali»"
+  },
+  {
+   "q": "Adenovirusda nechta penton ajratiladi?",
+   "c": "12 penton",
+   "w": [
+    "20 penton",
+    "30 penton",
+    "240 penton"
+   ],
+   "x": "«Adenovirusda 12 penton va 240 geksonni ajratish mumkin»"
+  },
+  {
+   "q": "T=3 bo'lgan kapsid nechta subbirlikdan iborat?",
+   "c": "180 subbirlik",
+   "w": [
+    "60 subbirlik",
+    "420 subbirlik",
+    "240 subbirlik"
+   ],
+   "x": "«T=1 da kapsid 60 subbirlikdan iborat, T=3 da 180, T=7 da 420 va hokazo»"
+  },
+  {
+   "q": "Gerpesviruslarda kapsid va qobiq o'rtasida qanday qatlam bor?",
+   "c": "tegument",
+   "w": [
+    "matriks",
+    "peplomer",
+    "nukleoid"
+   ],
+   "x": "«Gerpesviruslarda kapsid va qobiq o'rtasida tegument, ya'ni oqsil qatlam bor»"
+  },
+  {
+   "q": "Gripp virusidagi ikki turdagi tikan qaysilar?",
+   "c": "gemagglyutinin va neyraminidaza",
+   "w": [
+    "nukleokapsid va tegument",
+    "matriks va peplomerlar",
+    "protomer va kapsomer"
+   ],
+   "x": "«Gripp virusida ikki turdagi tikan: gemagglyutinin va neyraminidaza»"
+  },
+  {
+   "q": "Retroviruslar virioni qaysi fermentlarni olib yuradi?",
+   "c": "teskari transkriptaza, integraza va proteaza",
+   "w": [
+    "neyraminidaza, integraza va tikan",
+    "RNK-bog'liq RNK polimeraza",
+    "transkripsiya fermentlari va tegument"
+   ],
+   "x": "«retroviruslarda teskari transkriptaza, integraza va proteaza»"
+  },
+  {
+   "q": "Qobiqli viruslar qaysi vositalarga sezgir?",
+   "c": "lipid eritgichlarga",
+   "w": [
+    "oqsil eritgichlarga",
+    "nuklein kislota eritgichlarga",
+    "glikoprotein eritgichlarga"
+   ],
+   "x": "«Qobiqli viruslar lipid eritgichlarga sezgir, qobiqsizlar chidamli»"
+  }
+ ]
+}

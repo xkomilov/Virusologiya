@@ -1,0 +1,134 @@
+{
+ "number": 121,
+ "title": "121. Virus genomlarini sekvenslash.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus genomlarini sekvenslash viruslar nuklein kislotasidagi nukleotidlarning aniq ketma-ketligini aniqlash jarayoni. U virus identifikatsiyasi, genotiplash, mutatsiyalar va dori chidamliligini aniqlash, epidemik kuzatuv va yangi viruslarni kashf qilishda asosiy usul. Zamonaviy texnologiyalar butun genomni tezda o'qishga imkon beradi. [1, 2]",
+    "Ushbu mavzuda sekvenslash maqsadlari, namuna tayyorlash, Sanger usuli, keyingi avlod sekvenirlash (NGS), uzun o'qishli texnologiyalar, kutubxona tayyorlash, bioinformatik tahlil, metagenomika, sifat nazorati, qo'llanishi, cheklovlar va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Maqsad va qo'llanilishi",
+   "content": [
+    "Sekvenslash virus turi va genotipini aniqlash (gepatit B, C, OIV, HPV), mutatsiyalar va dori chidamliligini topish, epidemik chiqishlarni kuzatish, yangi variantlarni aniqlash (SARS-CoV-2), vaksina shtammlarini tanlash (gripp), noma'lum qo'zg'atuvchini topish va evolyutsiyani o'rganish uchun ishlatiladi. [1, 2]",
+    "Genomik kuzatuv jamoat salomatligi xizmatlariga tarqalish zanjirlari, kirib kelgan variantlar va mahalliy aylanishni aniqlashga yordam beradi. Natijalar xalqaro ma'lumotlar bazalariga yuboriladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Namuna tayyorlash",
+   "content": [
+    "Namuna sifati natija sifatini belgilaydi. Virus nuklein kislotasi ajratiladi: RNK viruslari uchun RNK, DNK viruslari uchun DNK. RNK teskari transkripsiya bilan komplementar DNK ga aylantiriladi. Namuna virus miqdori yetarli (past tsikl chegarasi, Ct) bo'lishi kerak. [1, 4]",
+    "Host nuklein kislotasini kamaytirish yoki virus nuklein kislotasini boyitish (nishonli PZR, gibridizatsion tutish) sezgirlikni oshiradi. Ifloslanishning oldini olish uchun toza sharoit va manfiy nazorat zarur. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Sanger sekvenirlash",
+   "content": [
+    "Sanger usuli (zanjirni tugatish) DNK polimeraza va floresent belgilangan dideoksinukleotidlar yordamida kapillyar elektroforezda ketma-ketlikni o'qiydi. Uzunligi 500–1000 nukleotid, yuqori aniqlik. Virusning ma'lum genlarini (masalan, OIV pol, gepatit B P) sekvenslashda keng ishlatiladi. [1, 2]",
+    "Usul arzon va aniq, lekin kichik hajmli va butun genom uchun mehnat talab qiladi. Aralash populyatsiyalarni (kvazituri) aniqlashda sezgirligi past (taxminan 20 foiz). U tasdiqlash uchun hozir ham qo'llanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Keyingi avlod sekvenslash",
+   "content": [
+    "Keyingi avlod sekvenslash (NGS) millionlab qisqa fragmentni parallel o'qiydi. Asosiy platformalar: sintez orqali sekvenslash (Illumina, qisqa o'qishlar 50–300), ion yarim o'tkazgich. Bu butun genomni yuqori qamrov va chuqurlikda tez va arzon o'qiydi. [1, 7]",
+    "NGS aralash variantlarni (minor variantlar) aniqlaydi, shu sababli dori chidamliligi va ichki xo'jayin evolyutsiyasi tahlilida muhim. Ko'p namunalar bir vaqtda (barkodlash, multipleksirlash) o'qiladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Uzun o'qishli texnologiyalar",
+   "content": [
+    "Uchinchi avlod texnologiyalari (Oxford Nanopore, PacBio) o'nlab va yuzlab ming nukleotidli uzun o'qishlarni beradi. Nanopore kichik ko'chma qurilmalar bilan dala sharoitida real vaqtda sekvenslashga imkon beradi (Ebola, Zika, SARS-CoV-2 kuzatuvida ishlatilgan). [1, 8]",
+    "Uzun o'qishlar genomni yig'ishni osonlashtiradi, qaytarilishlar va strukturaviy o'zgarishlarni aniqlaydi, RNK ni to'g'ridan-to'g'ri o'qiy oladi. Xatolik tezligi yuqoriroq bo'lishi mumkin, lekin yaxshilanmoqda. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Kutubxona tayyorlash",
+   "content": [
+    "Kutubxona tayyorlashda nuklein kislota bo'laklanadi, uchlariga adapterlar ulanadi, indekslar (barkodlar) qo'shiladi, PZR bilan kuchaytiriladi va tozalanadi. Virus uchun amplikon yondashuv (nishonli PZR, ARTIC) yoki gibridizatsion tutish ishlatiladi. [1, 4]",
+    "Amplikon sekvenslashda primerlar virus variantlariga mos kelmasa, hududlar tushib qolishi mumkin. Shu sababli primer sxemalari yangilanadi. Kutubxona miqdori va sifati o'lchanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Bioinformatik tahlil",
+   "content": [
+    "O'qishlar sifat nazoratidan o'tadi (adapterlarni olib tashlash), referens genomga moslanadi yoki de novo yig'iladi. Variantlar (SNP, indel) aniqlanadi, konsensus ketma-ketlik tuziladi. Qamrov chuqurligi (masalan, kamida 10–30x) ishonchli chaqiruvni ta'minlaydi. [1, 7]",
+    "Filogenetik daraxtlar kelib chiqish va tarqalishni ko'rsatadi. Liniyalar tasnifi (Pango, Nextclade) variantlarni nomlaydi. Dasturlar standartlashgan va validatsiyalangan bo'lishi kerak. [1, 9]"
+   ]
+  },
+  {
+   "heading": "Metagenomik sekvenslash",
+   "content": [
+    "Metagenomik sekvenslash namunadagi barcha nuklein kislotalarni taxminsiz o'qiydi va noma'lum yoki kutilmagan viruslarni aniqlaydi. U kelib chiqishi noma'lum ensefalit, isitma va epidemiyalarda ishlatiladi. Natijalarni talqin qilish murakkab, fon va ifloslanish muammosi bor. [1, 2]",
+    "Metagenomika yangi viruslarni kashf qilishda (masalan, ko'plab yangi viruslar) muhim rol o'ynagan. Sezgirlik virus miqdoriga bog'liq. Natijalar PZR yoki boshqa usul bilan tasdiqlanadi. [1, 10]"
+   ]
+  },
+  {
+   "heading": "Dori chidamliligini aniqlash",
+   "content": [
+    "OIV, gepatit B va C, sitomegalovirus, gripp uchun sekvenslash chidamlilik mutatsiyalarini aniqlaydi. Natija dori tanlashga yordam beradi (genotipik chidamlilik testi). Mutatsiyalar maxsus ma'lumotlar bazalari bilan talqin qilinadi. [6, 11]",
+    "Past chastotali (minor) variantlar uchun NGS afzal. Natija klinik vaziyat va davolash tarixi bilan birga baholanadi. Muntazam monitoring chidamlilik tarqalishini kuzatadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik kuzatuv",
+   "content": [
+    "Genomik epidemiologiya virus genomlarini bemorlar o'rtasida solishtirib, bog'liq holatlarni aniqlaydi, kirib kelish manbalari va tarqalish zanjirlarini ko'rsatadi, epidemik chiqish tugagani yoki davom etayotganini baholaydi. [1, 3]",
+    "SARS-CoV-2, Ebola, gripp va poliovirus kuzatuvida sekvenslash ommaviy qo'llangan. Ma'lumotlar tezkor almashinuvi (GISAID) javob choralarini yaxshiladi. [9, 12]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Sekvenslash sifat nazorati: manfiy va musbat nazorat (ma'lum virus), ichki standartlar, qamrov va chuqurlik mezonlari, kontaminatsiyaning oldini olish. Platforma validatsiyasi, xodim malakasi va tashqi baholash (laboratoriyalararo sinov) o'tkaziladi. [5, 13]",
+    "Ma'lumotlar yaxlitligi, saqlanishi va izlanuvchanligi ta'minlanadi. Natijalar hisobotida usul, qamrov va cheklovlar ko'rsatiladi. [5, 13]"
+   ]
+  },
+  {
+   "heading": "Cheklovlar",
+   "content": [
+    "Cheklovlar: past virus miqdorida muvaffaqiyatsizlik, primer mos kelmasligi, xatolar (ayniqsa uzun o'qishlarda), bioinformatik murakkablik, qimmat uskuna va reagentlar, kechikish (kunlar), ma'lumotlar hajmi, tahlilda xodim malakasi zarurligi. [1, 7]",
+    "Sekvenslash rutin tashxis o'rniga emas, balki kuzatuv, chuqur tahlil va tasdiqlash uchun. Tezkor tashxisda PZR ustun. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Etik va ma'lumotlar masalalari",
+   "content": [
+    "Genomik ma'lumotlarda bemor identifikatsiyasi yashirilishi (anonimlashtirish) kerak. Xalqaro almashinuv, intellektual mulk va ma'lumotlardan adolatli foydalanish masalalari bor. Ma'lumotlar tezkor va ochiq almashinsa, jamoat salomatligi yutadi. [1, 3]",
+    "Xavfli viruslar ketma-ketligining ochiq nashr etilishi biologik xavfsizlik jihatidan ehtiyotkorlikni talab qiladi. Tegishli qoidalarga rioya qilinadi. [7, 14]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Sekvenslash uchun nuklein kislota ajratishdan oldin namuna odatda lizis bufer bilan inaktivlanadi, bu keyingi ishlarni xavfsizroq qiladi, lekin bu inaktivatsiya tasdiqlangan bo'lishi kerak. Yuqumli material bilan ishlash xavf guruhiga mos darajada. [14, 15]",
+    "Amplikon kontaminatsiyasi oldini olish uchun ish zonalari ajratiladi (tayyorlash, amplifikatsiya, kutubxona). Chiqindi dezinfeksiya qilinadi. [5, 14]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus genomlarini sekvenslash Sanger, keyingi avlod va uzun o'qishli texnologiyalar bilan nuklein kislota ketma-ketligini aniqlaydi va genotiplash, chidamlilik mutatsiyalari, genomik epidemiologiya va noma'lum viruslarni topishda qo'llanadi. U sifatli namuna, bioinformatik tahlil va sifat nazoratini talab qiladi, rutin tashxisdan ko'ra kuzatuv va chuqur tahlil uchun mos. [1, 2, 7]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "МУ 1.3.1794-03. Организация работы при исследованиях методом ПЦР материала, инфицированного микроорганизмами I-II групп патогенности. Методические указания. Москва: Минздрав России; xayrullokomilov.uz/kutubxona, material ID 2184, 2004.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003."
+ ]
+}

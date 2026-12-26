@@ -1,0 +1,115 @@
+{
+ "number": 40,
+ "title": "40. Immunoblot.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Immunoblot, ya'ni Western-blot usuli oqsillarni elektroforez bilan ajratib, membranaga ko'chirish va ularni antitelolar yordamida aniqlashga asoslangan. Usul antigen yoki antitelo borligini oqsil darajasida tasdiqlaydi. Virusologiyada u OIV tashxisida tasdiqlovchi sinov sifatida ishlatilgan. [1, 2]",
+    "Ushbu mavzuda usul tamoyili, bosqichlari, reagentlar, natijani talqin qilish, tashxisdagi o'rni, afzalliklari va cheklovlari, sifat nazorati va zamonaviy muqobillar ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Usul tamoyili",
+   "content": [
+    "Usul uchta bosqichga asoslanadi: oqsillar molekulyar massasi bo'yicha gelda ajratiladi, membranaga o'tkaziladi va membranadagi oqsillar belgilangan antitelolar bilan aniqlanadi. Natijada har bir antigenning o'rni va miqdori qayd etiladi. [1, 2]",
+    "Usulning o'ziga xosligi shundan iboratki, bir namunada ko'p antigenlarga antitelolar alohida ajratiladi. Shuning uchun immunoferment tahlilida bir umumiy signal bergan natija immunoblotda qaysi oqsillarga antitelo borligini ko'rsatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Elektroforez bosqichi",
+   "content": [
+    "Virus oqsillari natriy dodetsilsulfat bilan ishlanib denaturatsiyalanadi va poliakrilamid gelda elektr maydonida ajratiladi. Kichik molekulalar tez, yirik molekulalar sekin harakatlanadi. Molekulyar massa markerlari yordamida har bir band massasi aniqlanadi. [2, 3]",
+    "Gel zichligi oqsillar hajmiga qarab tanlanadi. Namuna buferi oqsillarni bir xil zaryadga keltiradi. Elektroforez sharoiti, ya'ni kuchlanish va vaqt har bir ish uchun belgilangan tartibda nazorat qilinadi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Ko'chirish bosqichi",
+   "content": [
+    "Gel dagi oqsillar elektr maydoni yordamida nitrotsellyuloza yoki PVDF membranaga o'tkaziladi. Membranada oqsillar gelda joylashganidek tartibda saqlanadi. Ko'chirish samarasi odatda tasdiqlanadi, masalan membranani qaytariladigan bo'yoq bilan bo'yab. [2, 3]",
+    "Keyin membranadagi bo'sh joylar sut oqsili yoki albumin kabi blokatsiyalovchi eritma bilan to'ldiriladi. Bu antitelolarning membranaga nospetsifik yopishishini kamaytiradi. Blokatsiya sharoitlari soxta musbat signal paydo bo'lishini cheklaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Aniqlash bosqichi",
+   "content": [
+    "Membrana tekshiriladigan zardob yoki birlamchi antitelo bilan inkubatsiya qilinadi, yuvilgandan keyin fermentga, masalan peroksidazaga, bog'langan ikkilamchi antitelo qo'shiladi. Substrat qo'shilganda oqsil joylashgan joyda rangli yoki yorug'lik beruvchi band paydo bo'ladi. [2, 3]",
+    "Yuvish bosqichlari muhim, chunki bog'lanmagan antitelolar fonni oshiradi. Natija rangli chiziqlar, xemilyuminessensiya yoki floresensiya bilan qayd etiladi va tasvirga olinadi. Nazorat bantlari tekshiruv to'g'ri o'tganini ko'rsatadi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "OIV immunoblot",
+   "content": [
+    "OIV immunoblotida virus lizati gelda ajratilib, oqsil bantlari paydo bo'ladi: gp160, gp120, gp41 (qobiq), p66, p51, p31 (polimeraza), p55, p24, p17 (gag). Bemor zardobi bu oqsillarga qarshi antitelolarni bantlar tarzida ko'rsatadi. [1, 5]",
+    "Natija o'rnatilgan mezonlar bilan talqin qilinadi: ma'lum bantlar kombinatsiyasi musbat, bantlar yo'q manfiy, qisman ko'rsatilgan natija noaniq hisoblanadi. Mezonlar tashkilot va test ishlab chiqaruvchisiga bog'liq, shuning uchun test yo'riqnomasiga amal qilinadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Noaniq natija",
+   "content": [
+    "Noaniq natija qisman bantlar bilan, masalan faqat p24 yoki faqat gp41 bilan kuzatiladi. Sabab: serokonversiyaning boshlanishi, o'zaro reaksiya, avtoimmun kasalliklar, homiladorlik yoki boshqa omillar. Ular infeksiyani inkor ham qilmaydi, tasdiqlamaydi ham. [1, 6]",
+    "Bunday holda tekshiruv ikki-to'rt haftadan keyin takrorlanadi, molekulyar usul bilan virus RNKsi aniqlanadi. Bemor klinik kuzatuvda qoladi. Natijani bemorga tushuntirishda maslahat berish va maxfiylikka rioya qilish talab etiladi. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Boshqa viruslarda qo'llanishi",
+   "content": [
+    "Immunoblot gepatit C, gerpes, sitomegalovirus, Epshteyn-Barr virusi va boshqa infeksiyalarda tasdiqlovchi sifatida ishlatilishi mumkin. Rekombinant oqsillardan tayyorlangan chiziqli immunoblot, ya'ni line-blot, antitelolarni bir necha antigenga aniqlaydi. [1, 2]",
+    "Usul yangi viruslarni o'rganishda virus oqsillarini aniqlash, antigen tuzilishini baholash va monoklonal antitelolarning o'ziga xosligini tasdiqlash uchun ham keng qo'llanadi. Ko'p laboratoriyada u tadqiqot uchun asosiy usullardan biri. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Afzalliklari va cheklovlari",
+   "content": [
+    "Afzalligi yuqori o'ziga xoslik va antigen darajasida natija berishidir. Kamchiligi qimmat, murakkab, ko'p vaqt oladigan va natijani sub'ektiv talqin qilinishidir. Past sezgirlik erta infeksiyani, ya'ni serokonversiyadan avvalgi davrni aniqlashga to'sqinlik qiladi. [1, 2]",
+    "Shu sababli OIV tashxisida immunoblot zamonaviy algoritmlarda kamroq ishlatiladi. Ko'p mamlakatlarda u ikkita yoki uchta turdagi immunoferment tahlili, antigen-antitelo kombinatsiyalangan testlar va nuklein kislotani aniqlash bilan almashtirilgan. [6, 8]"
+   ]
+  },
+  {
+   "heading": "Sifat nazorati",
+   "content": [
+    "Har bir seriyada musbat, kuchsiz musbat va manfiy nazorat namunalari ishlatiladi. Nazorat bantlari kutilgan holatda bo'lmasa, natija yaroqsiz. Reagentlarning yaroqlilik muddati, saqlash sharoiti va membrana sifati nazorat qilinadi. [4, 9]",
+    "Natijani ikki mustaqil xodim talqin qiladi yoki raqamli tasvirdan foydalaniladi. Tashqi sifat baholash dasturida ishtirok etish laboratoriyaning ishonchliligini oshiradi. Barcha qadamlar yozib boriladi, namuna va natija kuzatiladi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Amaliy bosqichma-bosqich tartib",
+   "content": [
+    "Laboratoriya texnik shaxsiy himoya vositalarida, xavfsizlik qoidalariga rioya qilib ishlaydi: virus lizati bo'lsa, xavf bo'lishi mumkin, shuning uchun zararsizlantirish va chiqindilarni boshqarish talablari qo'llanadi. Sinov boshlanishidan oldin barcha reagentlar xona haroratiga keltiriladi. [4, 10]",
+    "Tashxis xulosasi natija, usul nomi, ishlab chiqaruvchi, nazorat natijasi va sana bilan rasmiylashtiriladi. Musbat natija milliy tartibda bemorni davolash muassasasiga yo'naltirish bilan birga beriladi. [4, 6]"
+   ]
+  },
+  {
+   "heading": "Immunoblot turlari",
+   "content": [
+    "Klassik Western-blot virus lizati yoki rekombinant oqsillar bilan, chiziqli immunoblot, ya'ni line-blot, membranaga oldindan chiziq ko'rinishida joylashtirilgan antigenlar bilan ishlaydi. Ikkinchisi tayyor sinov tizimi bo'lib, standartlashtirilgan va tezroq. [1, 2]",
+    "Qaytma immunoblot, ya'ni antigenni aniqlash uchun, tekshiriladigan oqsil zardob bilan emas, balki antitelo bilan ko'rsatiladi. U virus oqsillarini hujayra lizatida aniqlashda va ularning o'zgarishini kuzatishda qo'llanadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Natijaning ishonchliligi",
+   "content": [
+    "Immunoblotning o'ziga xosligi yuqori, lekin antitelo sifati va membrana tayyorlash texnikasiga bog'liq. Past sifatli birlamchi antitelo soxta bantlar beradi, ortiqcha inkubatsiya esa fonni oshiradi. Shu sababli har bir yangi seriya sinab ko'riladi. [2, 4]",
+    "Natijani yozishda tasvir saqlanadi va barcha parametrlar qayd etiladi. Takrorlanish tekshiriladi: bir namuna ikki marta, turli kunlarda o'tkazilganda natija mos kelishi kerak. Bu laboratoriya natijalarining izchilligini ta'minlaydi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Immunoblot oqsillarni elektroforez bilan ajratib, membranada antitelolar bilan aniqlaydigan, yuqori o'ziga xosli tasdiqlovchi usul. U OIV va boshqa infeksiyalar tashxisida qo'llangan, lekin murakkabligi va erta davrdagi past sezgirligi tufayli zamonaviy algoritmlarda molekulyar usullar bilan to'ldirilmoqda. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Guidelines for HIV post-exposure prophylaxis. Geneva: WHO, ISBN 978-92-4-009513-7, 2024.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020."
+ ]
+}

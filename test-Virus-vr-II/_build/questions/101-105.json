@@ -1,0 +1,562 @@
+{
+ "101": [
+  {
+   "q": "Laboratoriyaning iflos zonasida qanday ventilyatsiya turi qo'llanadi?",
+   "c": "Mexanik kirish-chiqish ventilyatsiyasi",
+   "w": [
+    "Deraza orqali shamollatish",
+    "Qayta ishlatiladigan havo tizimi",
+    "Faqat kirish ventilyatsiyasi"
+   ],
+   "x": "«Iflos zonada kirish-chiqish ventilyatsiyasi, ya'ni mexanik motivli, qo'llanadi.»"
+  },
+  {
+   "q": "Iflos zonada havo qaysi yo'nalishda harakatlanadi?",
+   "c": "Toza zonadan iflos zonaga",
+   "w": [
+    "Iflos zonadan toza zonaga",
+    "Shkaf xonasidan toza zonaga",
+    "Sanitar o'tkazgichdan tashqariga"
+   ],
+   "x": "«Havo toza zonadan iflos zonaga, past xavfdan yuqori xavfli joyga qarab harakatlanadi.»"
+  },
+  {
+   "q": "Iflos zonaning xonasida qanday bosim saqlanadi?",
+   "c": "Manfiy bosim",
+   "w": [
+    "Yuqori bosim",
+    "Doimiy bosim",
+    "Kattaroq bosim"
+   ],
+   "x": "«Chiqarish havosi kirish havosidan ko'proq bo'lib, xonada siyraklanish, ya'ni manfiy bosim, saqlanadi.»"
+  },
+  {
+   "q": "Qaysi xona eng past bosimga ega?",
+   "c": "Biologik xavfsizlik shkafi xonasi",
+   "w": [
+    "Kiyim almashtirish xonasi",
+    "Sanitar o'tkazgich xonasi",
+    "Hujjat bilan ishlash xonasi"
+   ],
+   "x": "«Eng yuqori xavfli xona, ya'ni biologik xavfsizlik shkafi xonasi, eng past bosimga ega.»"
+  },
+  {
+   "q": "HEPA filtri 0,3 mikrometrli zarrachalarning necha foizini ushlaydi?",
+   "c": "99,97 foizini",
+   "w": [
+    "97 foizini",
+    "70 foizini",
+    "30 foizini"
+   ],
+   "x": "«HEPA filtri 0,3 mikrometrli zarrachalarning 99,97 foizini ushlaydi.»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkafi sertifikatlanganda nimalar tekshiriladi?",
+   "c": "Oqim tezligi va filtr butunligi",
+   "w": [
+    "Shovqin va namlik darajasi",
+    "Bosim farqi va eshiklar",
+    "Harorat va signalizatsiya"
+   ],
+   "x": "«Shkaf har yili sertifikatlanadi: oqim tezligi va filtr butunligi tekshiriladi.»"
+  },
+  {
+   "q": "Manfiy bosim yo'qolganda qanday harakat qilinadi?",
+   "c": "Ish to'xtatiladi",
+   "w": [
+    "Kirish cheklanmaydi",
+    "Eshiklar ochiq turadi",
+    "Deraza ochiladi"
+   ],
+   "x": "«Bu holatda ish to'xtatiladi, materiallar yopiladi va javobgar shaxsga xabar beriladi.»"
+  },
+  {
+   "q": "Elektr o'chganda ventilyatsiya ishlashini nima saqlab turadi?",
+   "c": "Zaxira energiya manbai",
+   "w": [
+    "Chiqarish ventilyatori",
+    "Shkafning o'z filtri",
+    "Signalizatsiya tizimi"
+   ],
+   "x": "«Zaxira energiya manbai ishlashni saqlab turadi. Elektr o'chganda manfiy bosim saqlanishi kerak.»"
+  },
+  {
+   "q": "Aerozol chiqishi yoki idish sinishi sodir bo'lsa, birinchi navbatda nima qilinadi?",
+   "c": "Aerozol cho'kishini kutish",
+   "w": [
+    "Xonaga qaytib kirish",
+    "Tabiiy shamollatish",
+    "Eshik va deraza ochish"
+   ],
+   "x": "«Aerozol chiqishi yoki idish sinishi sodir bo'lsa, xonada yetarlicha vaqt turib, aerozol cho'kishini kutish, so'ng dezinfeksiya qilish zarur.»"
+  },
+  {
+   "q": "To'rtinchi xavfsizlik darajasida qanday talab bor?",
+   "c": "To'liq izolyatsiya va dush",
+   "w": [
+    "Faqat chiqarish havosi filtri",
+    "Eshik va deraza yopiq bo'lishi",
+    "Tabiiy ventilyatsiya"
+   ],
+   "x": "«To'rtinchi darajada ikkala kirish va chiqarish havosi filtrlanadi, xonalar bosim ketma-ketligi bilan ajratilgan, to'liq izolyatsiya va dush talab qilinadi.»"
+  },
+  {
+   "q": "Qaysi xavfsizlik darajasida majburiy mexanik, manfiy bosimli va filtrli tizim talab qilinadi?",
+   "c": "Uchinchi darajada",
+   "w": [
+    "Birinchi darajada",
+    "Ikkinchi darajada",
+    "To'rtinchi darajada"
+   ],
+   "x": "«Uchinchi darajada majburiy mexanik, manfiy bosimli va filtrli tizim.»"
+  }
+ ],
+ "102": [
+  {
+   "q": "UV-C lampalar 8000–9000 soatdan keyin quvvatining necha foizigacha tushadi?",
+   "c": "70–80 foizgacha",
+   "w": [
+    "30–60 foizgacha",
+    "1–2 foizgacha",
+    "6 foizgacha"
+   ],
+   "x": "«UV-C lampalar vaqt o'tishi bilan nur chiqarishini kamaytiradi: odatda 8000–9000 soatdan keyin quvvati 70–80 foizga tushadi.»"
+  },
+  {
+   "q": "Ultrabinafsha nur DNK va RNK da nimani hosil qiladi?",
+   "c": "Timin dimerlarini",
+   "w": [
+    "Ozon hosil qilishni",
+    "Organik qatlamni",
+    "Chang qatlamini"
+   ],
+   "x": "«mikroorganizmlarning DNK va RNK sida timin dimerlarini hosil qilib, ularning ko'payishini to'xtatadi.»"
+  },
+  {
+   "q": "UV-C samaradorligi nima bilan belgilanadi?",
+   "c": "Intensivlik va vaqt",
+   "w": [
+    "Ishlash jurnali va pasporti",
+    "Xona va shkaf hajmi",
+    "Chiroq turi va hajmi"
+   ],
+   "x": "«Samaradorlik doza (intensivlik × vaqt) bilan belgilanadi.»"
+  },
+  {
+   "q": "Bakterisid chiroqni yoqish va o'chirishni nazorat qilish uchun nimalar ishlatiladi?",
+   "c": "Jurnal va taymer",
+   "w": [
+    "Radiometr va retsirkulyator",
+    "Petri likopchasi va surtma",
+    "Pasport va sertifikat"
+   ],
+   "x": "«Yoqish va o'chirish jurnalga yoziladi, taymer ishlatiladi.»"
+  },
+  {
+   "q": "Chiroq lampasi qanday mato bilan artiladi?",
+   "c": "Spirt bilan namlangan mato",
+   "w": [
+    "Dezinfektant bilan namlangan mato",
+    "Changsiz yumshoq mato",
+    "Suv bilan namlangan mato"
+   ],
+   "x": "«o'chirilgan va sovigan holda spirt bilan namlangan yumshoq mato bilan artiladi»"
+  },
+  {
+   "q": "Lampani almashtirishda qo'lqop kiyishdan maqsad nima?",
+   "c": "Barmoq izi tushmasligi",
+   "w": [
+    "Ozon chiqishini kamaytirish",
+    "Simob chiqishini kamaytirish",
+    "Chang qatlamini kamaytirish"
+   ],
+   "x": "«Almashtirish chiroq o'chirilgan holda, qo'lqopda (lampa yuzasiga barmoq izi tushmasligi uchun) bajariladi.»"
+  },
+  {
+   "q": "Eski lampa simob saqlagani uchun qanday chiqindi sifatida utilizatsiya qilinadi?",
+   "c": "Maxsus chiqindi",
+   "w": [
+    "Biologik chiqindi",
+    "Ozon chiqindisi",
+    "Organik chiqindi"
+   ],
+   "x": "«Eski lampa simob saqlagani uchun maxsus chiqindi sifatida utilizatsiya qilinadi.»"
+  },
+  {
+   "q": "UV radiometr bilan nima o'lchanadi?",
+   "c": "Chiroq intensivligi",
+   "w": [
+    "Ishlash soati",
+    "Xona changlanishi",
+    "Mikroblar soni"
+   ],
+   "x": "«Chiroq intensivligini UV radiometr bilan o'lchash (mkVt/sm²) uning samarasini ko'rsatadi»"
+  },
+  {
+   "q": "Bakterisid ishlov samarasi nima bilan baholanadi?",
+   "c": "Yuza yoki havo namunalarini ekish",
+   "w": [
+    "Radiometr bilan intensivlikni o'lchash",
+    "Ishlash soatini hisoblash",
+    "Jurnal va pasportni tekshirish"
+   ],
+   "x": "«Bakterisid ishlov samarasi yuza yoki havo namunalarini (Petri likopchalari, surtmalar) ekish bilan baholanadi»"
+  },
+  {
+   "q": "UV-C qanday yuzalarni dezinfeksiya qiladi?",
+   "c": "Nur tushadigan ochiq yuzalarni",
+   "w": [
+    "Shkaf ostidagi soya joylarni",
+    "Buyumlar orqasidagi soya joylarni",
+    "Organik ifloslik ostidagi joylarni"
+   ],
+   "x": "«UV-C faqat ochiq, nur tushadigan yuzalarni va havoni dezinfeksiya qiladi, organik ifloslik (qon, chang) ostida ishlamaydi»"
+  },
+  {
+   "q": "Ayrim chiroqlar chiqaradigan ozon nimani bezovta qiladi?",
+   "c": "Nafas yo'llarini",
+   "w": [
+    "Lampa yuzasini",
+    "Qobiq yuzasini",
+    "Chiroq qobig'ini"
+   ],
+   "x": "«Ayrim chiroqlar ozon chiqaradi, u nafas yo'llarini bezovta qiladi, shu sababli xona shamollatiladi.»"
+  }
+ ],
+ "103": [
+  {
+   "q": "Aerozol cho'kishi uchun sachrashdan keyin xonada qancha kutiladi?",
+   "c": "Kamida 30 daqiqa",
+   "w": [
+    "Kamida 2 soat",
+    "Kamida 6 hafta",
+    "Kamida 3 oy"
+   ],
+   "x": "«aerozol cho'kishi uchun kamida 30 daqiqa kutiladi.»"
+  },
+  {
+   "q": "Ifloslangan teri sovun va oqar suv bilan qancha yuviladi?",
+   "c": "Kamida 15 daqiqa",
+   "w": [
+    "Kamida 72 soat",
+    "Kamida 6 oy",
+    "Kamida 3 hafta"
+   ],
+   "x": "«Ifloslangan xodimning terisi sovun va oqar suv bilan kamida 15 daqiqa yuviladi, antiseptik qo'llanadi.»"
+  },
+  {
+   "q": "Sachragan material nima bilan yopiladi?",
+   "c": "Namlangan yutuvchi material",
+   "w": [
+    "Qisqich va cho'tka",
+    "Toza suv bilan artish",
+    "Chiqindi qoplari"
+   ],
+   "x": "«Sachragan material dezinfektantga namlangan yutuvchi materialdan qoplama bilan yopiladi»"
+  },
+  {
+   "q": "O'tkir parchalar nima yordamida olinadi?",
+   "c": "Qisqich yoki cho'tka",
+   "w": [
+    "Qo'lqopli qo'l",
+    "Yutuvchi salfetkalar",
+    "Ko'z yuvish vositasi"
+   ],
+   "x": "«o'tkir parchalar qisqich yoki cho'tka bilan olinadi (qo'l bilan emas) va xavfli chiqindi idishiga solinadi.»"
+  },
+  {
+   "q": "Biologik xavfsizlik shkafi ichida sachrash bo'lganda shkaf bilan nima bo'ladi?",
+   "c": "Ishlashda qoladi",
+   "w": [
+    "Darhol to'xtatiladi",
+    "Filtri almashtiriladi",
+    "Havo oqimi to'xtatiladi"
+   ],
+   "x": "«Shkaf ichida sachrash bo'lsa, shkaf ishlashda qoladi (to'xtatilmaydi)»"
+  },
+  {
+   "q": "Ebola, Qrim-Kongo va chechak bilan avariyada qaysi daraja laboratoriyasining rejasi bajariladi?",
+   "c": "To'rtinchi daraja",
+   "w": [
+    "Birinchi daraja",
+    "Ikkinchi daraja",
+    "Maxsus daraja"
+   ],
+   "x": "«Yuqori xavfli viruslar (Ebola, Qrim-Kongo, chechak) bilan avariyada oldindan belgilangan maxsus reja (to'rtinchi daraja laboratoriyasi) bajariladi»"
+  },
+  {
+   "q": "Qon bilan sachrash qaysi viruslar xavfi tufayli alohida ehtiyot talab qiladi?",
+   "c": "OIV, gepatit B va C",
+   "w": [
+    "Ebola, Qrim-Kongo, chechak",
+    "OIV va chechak",
+    "Gepatit C va Ebola"
+   ],
+   "x": "«Qon bilan sachrash OIV, gepatit B va C xavfi tufayli alohida ehtiyot talab qiladi.»"
+  },
+  {
+   "q": "Ta'sirga uchragan xodimda serologik tekshiruvlar qachon o'tkaziladi?",
+   "c": "6 hafta, 3 va 6 oy",
+   "w": [
+    "2 soat, 72 soat",
+    "15 daqiqa, 30 daqiqa",
+    "30 daqiqa, 6 oy"
+   ],
+   "x": "«boshlang'ich va keyingi serologik tekshiruvlar (6 hafta, 3 va 6 oy)»"
+  },
+  {
+   "q": "Aerozol xavfi bo'lsa, qaysi himoya vositasi majburiy?",
+   "c": "Respirator",
+   "w": [
+    "Bahila",
+    "Ko'zoynak",
+    "Qo'lqop"
+   ],
+   "x": "«Aerozol xavfi bo'lsa, respirator (N95/FFP2 yoki FFP3) majburiy.»"
+  },
+  {
+   "q": "Sachrash haqida xabar berish qanday bo'lishi kerak?",
+   "c": "Aniq va to'liq",
+   "w": [
+    "Yashirin va maxfiy",
+    "Faqat yozma shaklda",
+    "Sukut saqlash"
+   ],
+   "x": "«Xabar berish vaqtini yo'qotmasdan, aniq va to'liq bo'lishi kerak»"
+  },
+  {
+   "q": "Ifloslangan kiyim va himoya vositalari qanday yechiladi?",
+   "c": "Tashqi tomoni ichkariga",
+   "w": [
+    "Ichki tomoni tashqariga",
+    "Qo'lqopsiz holda",
+    "Tashqi tomoni tashqariga"
+   ],
+   "x": "«Ifloslangan kiyim va himoya vositalari ehtiyotkorlik bilan (tashqi tomoni ichkariga) yechiladi»"
+  }
+ ],
+ "104": [
+  {
+   "q": "Aptechkadagi antiseptik etil spirt necha foizli bo'ladi?",
+   "c": "70 foizli",
+   "w": [
+    "5 foizli",
+    "3 foizli",
+    "15 foizli"
+   ],
+   "x": "«70 foizli etil spirt, yodning spirtli eritmasi (5 foiz), brilliant yashil, vodorod peroksid (3 foiz), xlorgeksidin, povidon-yod.»"
+  },
+  {
+   "q": "Ko'zga va yara ichiga qaysi antiseptiklar ishlatilmaydi?",
+   "c": "Spirt va yod",
+   "w": [
+    "Vodorod peroksid va xlorgeksidin",
+    "Brilliant yashil va peroksid",
+    "Steril sho'r eritma"
+   ],
+   "x": "«Ko'zga va yara ichiga spirt va yod ishlatilmaydi.»"
+  },
+  {
+   "q": "Anafilaksiyada mushak ichiga birinchi tanlov dori qaysi?",
+   "c": "Adrenalin",
+   "w": [
+    "Loratadin",
+    "Deksametazon",
+    "Paratsetamol"
+   ],
+   "x": "«Anafilaksiyada adrenalin mushak ichiga birinchi tanlov.»"
+  },
+  {
+   "q": "Hushdan ketishda qaysi eritma ishlatiladi?",
+   "c": "Ammiak (novshadil) eritmasi",
+   "w": [
+    "Steril sho'r eritma",
+    "Vodorod peroksid eritmasi",
+    "Yodning spirtli eritmasi"
+   ],
+   "x": "«Hushdan ketishda ammiak (novshadil) eritmasi, sovuq suv.»"
+  },
+  {
+   "q": "Ko'zga yuqumli yoki kimyoviy modda tushganda ko'z qancha yuviladi?",
+   "c": "15 daqiqa davomida",
+   "w": [
+    "2 daqiqa davomida",
+    "5 daqiqa davomida",
+    "3 daqiqa davomida"
+   ],
+   "x": "«ko'zga yuqumli yoki kimyoviy modda tushganda 15 daqiqa davomida yuvish uchun.»"
+  },
+  {
+   "q": "OIV postekspozitsion profilaktika dorilari qayerda saqlanadi?",
+   "c": "Maxsus muassasada (OITS markazi)",
+   "w": [
+    "Birinchi yordam qutisida (aptechka)",
+    "Ko'z yuvish stansiyasi yonida",
+    "Laboratoriya jurnali yonida"
+   ],
+   "x": "«Bu dorilar aptechkada emas, balki maxsus muassasada (OITS markazi) saqlanadi»"
+  },
+  {
+   "q": "Gepatit B ga emlanmagan xodimga nima beriladi?",
+   "c": "Immunoglobulin va vaksina",
+   "w": [
+    "Antiretrovirus dorilar",
+    "Antigistamin va kortikosteroid",
+    "Paratsetamol va ibuprofen"
+   ],
+   "x": "«Gepatit B ga emlanmagan yoki titri past xodimga immunoglobulin va vaksina beriladi»"
+  },
+  {
+   "q": "Aptechka tarkibi qanday davriylikda tekshiriladi?",
+   "c": "Oyiga bir marta",
+   "w": [
+    "Smenada bir marta",
+    "Har kuni",
+    "Jarohat bo'lganda"
+   ],
+   "x": "«Tarkibi ro'yxat bilan oyiga bir marta yoki ishlatilgandan keyin tekshiriladi»"
+  },
+  {
+   "q": "Aptechka qanday belgi bilan aniq belgilanadi?",
+   "c": "Yashil xoch",
+   "w": [
+    "Jarohat jurnali",
+    "Xabar berish belgisi",
+    "Antiseptik belgisi"
+   ],
+   "x": "«Aptechka laboratoriya hajmi va xavfiga mos, aniq belgilangan (yashil xoch), oson ochiladigan»"
+  },
+  {
+   "q": "Yordam ko'rsatuvchi avvalo nimani ta'minlaydi?",
+   "c": "O'z xavfsizligini",
+   "w": [
+    "Jabrlanuvchi xavfsizligini",
+    "Qon to'xtatilishini",
+    "Jarohat yuvilishini"
+   ],
+   "x": "«Yordam ko'rsatuvchi avvalo o'z xavfsizligini ta'minlaydi (qo'lqop, niqob)»"
+  },
+  {
+   "q": "Avtoklavdan kuyishda nimalar ishlatiladi?",
+   "c": "Sovuq suv va steril bog'lam",
+   "w": [
+    "Neytrallovchi vositalar va suv",
+    "Spirt va yod eritmasi",
+    "Kislota va ishqor to'plami"
+   ],
+   "x": "«avtoklavdan kuyish uchun sovuq suv va steril bog'lam»"
+  }
+ ],
+ "105": [
+  {
+   "q": "Virusni topish uchun namuna kasallikning qaysi davrida olinadi?",
+   "c": "Birinchi kunlarida",
+   "w": [
+    "10–21 kunida",
+    "Titr o'zgarganda",
+    "Antitelolar paydo bo'lganda"
+   ],
+   "x": "«Virusni topish uchun namuna kasallikning birinchi kunlarida, simptomlar boshlangandan keyin imkon qadar erta, olinadi»"
+  },
+  {
+   "q": "Serologiyada ikkinchi zardob necha kundan keyin olinadi?",
+   "c": "10–21 kundan keyin",
+   "w": [
+    "3–5 kundan keyin",
+    "5–7 kundan keyin",
+    "14 kundan keyin"
+   ],
+   "x": "«birinchisi kasallikning dastlabki kunlarida, ikkinchisi 10–21 kundan keyin.»"
+  },
+  {
+   "q": "Qaysi o'zgarish yaqinda infeksiyani tasdiqlaydi?",
+   "c": "Titrning kamida to'rt barobar oshishi",
+   "w": [
+    "Titrning to'rt barobar kamayishi",
+    "Titrning o'zgarmasligi",
+    "Titrning kamida ikki barobar oshishi"
+   ],
+   "x": "«Titrning kamida to'rt barobar oshishi yaqinda infeksiyani tasdiqlaydi.»"
+  },
+  {
+   "q": "Gripp uchun burun-halqum surtmasi kasallikning qaysi kunlarida olinadi?",
+   "c": "Birinchi 3–5 kunida",
+   "w": [
+    "Birinchi 5–7 kunida",
+    "Birinchi 14 kunida",
+    "Birinchi 4–10 kunida"
+   ],
+   "x": "«burun-halqum surtmasi yoki yuvindisi kasallikning birinchi 3–5 kunida olinadi.»"
+  },
+  {
+   "q": "Poliomielitda falaj boshlanishidan keyin najas namunalari necha kun ichida olinadi?",
+   "c": "14 kun ichida",
+   "w": [
+    "5 kun ichida",
+    "28 kun ichida",
+    "3 kun ichida"
+   ],
+   "x": "«Poliomielitga gumon qilinganda falaj boshlanishidan keyin 14 kun ichida 24–48 soat oraliqda ikki najas namunasi olinadi.»"
+  },
+  {
+   "q": "Quturishda o'limdan keyin qaysi to'qima tekshiriladi?",
+   "c": "Miya to'qimasi",
+   "w": [
+    "Ensa terisi",
+    "So'lak",
+    "Orqa miya suyuqligi"
+   ],
+   "x": "«tiriklik davrida so'lak, ensa terisi biopsiyasi va orqa miya suyuqligi, o'limdan keyin miya to'qimasi tekshiriladi.»"
+  },
+  {
+   "q": "Qizamiq va qizilchada IgM antitelolar toshmadan keyin qaysi kunlarda aniqlanadi?",
+   "c": "4-kundan 28-kungacha",
+   "w": [
+    "5-kundan 7-kungacha",
+    "4-kundan 10-kungacha",
+    "14-kundan 28-kungacha"
+   ],
+   "x": "«Qizamiq va qizilchada zardobda IgM antitelolar toshma paydo bo'lgandan keyin 4-kundan 28-kungacha aniqlanadi»"
+  },
+  {
+   "q": "Gepatit A tashxisi uchun qaysi marker aniqlanadi?",
+   "c": "Anti-HAV IgM",
+   "w": [
+    "HBsAg",
+    "Anti-HBc IgM",
+    "Anti-HAV RNK"
+   ],
+   "x": "«Gepatit A tashxisi uchun anti-HAV IgM kasallikning o'tkir davrida, birinchi belgilar paydo bo'lganda, aniqlanadi.»"
+  },
+  {
+   "q": "OIV infeksiyasida zararlanish oynasi davrida nima erta aniqlaydi?",
+   "c": "RNK tekshiruvi",
+   "w": [
+    "Antitelolar tekshiruvi",
+    "Juft zardob tekshiruvi",
+    "Skrining antigeni"
+   ],
+   "x": "«Yangi zararlanish oynasi davrida antitelolar bo'lmaydi: RNK tekshiruvi erta aniqlaydi.»"
+  },
+  {
+   "q": "Virus namunalari uzoqroq saqlash uchun qaysi haroratda saqlanadi?",
+   "c": "Minus 70 °C",
+   "w": [
+    "Minus 20 °C",
+    "Muzli sovutgichda",
+    "Birlamchi idishda"
+   ],
+   "x": "«Uzoqroq saqlash uchun minus 70 °C.»"
+  },
+  {
+   "q": "Namunalarni tashish qanday qadoqlash tizimida o'tkaziladi?",
+   "c": "Uch qavatli qadoqlash",
+   "w": [
+    "Bir qavatli qadoqlash",
+    "Ikkilamchi idishli qadoqlash",
+    "Tashqi qadoq tizimi"
+   ],
+   "x": "«Tashish uch qavatli qadoqlash tizimida, ya'ni birlamchi idish, ikkilamchi idish va tashqi qadoq, o'tkaziladi.»"
+  }
+ ]
+}

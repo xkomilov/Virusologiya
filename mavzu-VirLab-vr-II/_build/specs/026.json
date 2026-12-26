@@ -1,0 +1,110 @@
+{
+ "number": 26,
+ "title": "26. Sifatni tashqi baholash usullari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Sifatni tashqi baholash laboratoriya natijalarini tashqi tashkilot yoki boshqa laboratoriyalar bilan solishtirib tekshiradigan tizimdir. U ichki nazoratdan farqli ravishda laboratoriyaning boshqalar bilan mosligini va usulning umumiy ishonchliligini baholaydi. [1, 2]",
+    "Ushbu mavzuda tashqi baholash turlari, malaka sinovi, laboratoriyalararo taqqoslash, qayta tekshirish usuli, namunalar bilan ishlash, natijalarni baholash, qoniqarsiz natijada amallar va virusologiya laboratoriyasidagi o'ziga xosliklar bayon etiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Maqsad va ahamiyati",
+   "content": [
+    "Tashqi baholash laboratoriyaga o'z natijalarini boshqalar bilan solishtirish, tizimli xatoni topish va usul yoki jihozdagi muammolarni aniqlash imkonini beradi. Akkreditatsiya yoki attestatsiyadan o'tgan va o'tishni rejalashtirgan laboratoriyalar uchun qatnashish majburiy. [1, 2]",
+    "Mijoz va rahbariyat uchun bu laboratoriya natijalariga ishonchning mustaqil dalilidir. Ichki nazorat ijobiy bo'lib, tashqi baholash qoniqarsiz bo'lsa, tizimli muammo yoki to'g'ri bo'lmagan kalibrlash mavjudligini ko'rsatadi. [1]"
+   ]
+  },
+  {
+   "heading": "Malaka sinovi",
+   "content": [
+    "Malaka sinovi tashkilotchi laboratoriyalarga bir xil namunalar to'plamini yuborib, natijalarni yig'ib, umumlashtiradi va qatnashuvchilarga baho beradigan dasturdir. Namunalar bemor namunasi kabi tekshiriladi va natijalar belgilangan muddatda yuboriladi. [1, 2]",
+    "Dastur natijalarni maqsadli qiymat yoki konsensus qiymati bilan solishtiradi. Laboratoriya o'z natijasi bahosini oladi. Virusologiyada namunalar inaktivatsiyalangan viruslar, nuklein kislota aralashmalari yoki antitelo saqlovchi zardoblardan iborat bo'lishi mumkin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Laboratoriyalararo taqqoslash",
+   "content": [
+    "Dastur mavjud bo'lmaganda laboratoriyalar o'zaro namunalar almashadi. Bir xil namuna bir necha laboratoriyada tekshirilib, natijalar solishtiriladi. Bu usul malaka sinoviga qaraganda kamroq standartlangan, ammo muhim ma'lumot beradi. [1, 2]",
+    "Tanlangan hamkor laboratoriyalar o'xshash usul va jihoz bilan ishlashi, kompetent bo'lishi kerak. Namunalar aniq va barqaror, natijalar esa kelishilgan tartibda qayd etiladi. Natijalarni solishtirishda aniq maqsadli qiymat bo'lmagani sababli baho nisbiy. [1]"
+   ]
+  },
+  {
+   "heading": "Qayta tekshirish usuli",
+   "content": [
+    "Qayta tekshirishda laboratoriya o'z namunalarining bir qismini boshqa, ko'pincha yuqori darajadagi yoki referens laboratoriyaga yuboradi. Musbat namunalar va ma'lum ulushdagi manfiy namunalar tanlanib, natijalar solishtiriladi. Mos kelmaslik sabablari tahlil qilinadi. [1, 4]",
+    "Bu usul OIV, qizamiq va qizilcha kabi infeksiyalarda tasdiqlash va nazorat uchun qo'llanadi. Tasdiqlovchi markaz natijalarni ro'yxatdan o'tkazadi va tegishli laboratoriyaga qaytaradi. Genotiplash va sekvenirlash kabi murakkab tekshiruvlar referens laboratoriyada bajariladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Namunalar bilan ishlash",
+   "content": [
+    "Baholash namunalari bemor namunasi kabi ro'yxatga olinadi, to'g'ri saqlanadi va odatiy usulda tekshiriladi. Ularga alohida e'tibor berilmaydi, natija odatiy xodim tomonidan, odatiy usul bilan olinadi, shunda laboratoriyaning haqiqiy ishi baholanadi. [1]",
+    "Namunalar ayrim hollarda bemor namunasi sifatida kodlangan holda yuboriladi. Natija ushbu namunalarni boshqa laboratoriyaga yuborish bilan o'zgartirilmaydi. Baholash namunalari qoldig'i keyingi tekshiruvlar uchun saqlanadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Natijani baholash",
+   "content": [
+    "Sifatli natijalar kutilgan natija bilan mos kelishi bo'yicha baholanadi. Miqdoriy natijalar uchun og'ish ko'rsatkichi, ya'ni laboratoriya qiymati va maqsadli qiymat farqining qabul qilingan standart og'ishga nisbati hisoblanadi. Qabul qilinadigan chegaralar oldindan belgilanadi. [1]",
+    "Baholash natijasi qoniqarli, gumonli va qoniqarsiz toifalarga bo'linadi. Bir necha davr natijalari birgalikda tahlil qilinib, tizimli siljish yoki barqaror yuqori og'ish aniqlanadi. Natijalar rahbariyat tomonidan ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Qoniqarsiz natijada amallar",
+   "content": [
+    "Qoniqarsiz natija nomuvofiqlik sifatida qayd etiladi va sabab qidiriladi. Eng ko'p sabablar: transkripsion xato, noto'g'ri namuna ishlov, reagent yoki jihoz nosozligi, usulning cheklovi. Sabab aniqlanmaguncha tegishli tekshiruv natijalari ehtiyotkorlik bilan beriladi. [1, 2]",
+    "Tuzatuvchi chora, uning bajarilishi va samaradorligi hujjatlashtiriladi. Zarur bo'lsa, qo'shimcha namunalar bilan qayta tekshiruv o'tkaziladi, xodim qayta o'qitiladi. Bunday yondashuv muammoning takrorlanishining oldini oladi. [1]"
+   ]
+  },
+  {
+   "heading": "Virusologiya laboratoriyasidagi xususiyatlar",
+   "content": [
+    "Virusologiyada namunalar kam barqaror, ko'plab tekshiruvlar miqdoriy emas, sifatli yoki yarim miqdoriy bo'ladi. Molekulyar tekshiruvlar uchun xalqaro dasturlar mavjud, serologiya uchun esa ayrim infeksiyalarga mo'ljallangan. Qatnashish dasturi tekshiruv ro'yxatiga mos tanlanadi. [1, 3]",
+    "Referens laboratoriyalar, masalan JSST tarmog'iga kiruvchi qizamiq va qizilcha laboratoriyalari va milliy OIV tasdiqlash laboratoriyasi, tashqi baholash o'tkazadi va genotiplash yoki tasdiqlashni bajaradi. Bu tarmoqlar natijalarning xalqaro darajada solishtirilishini ta'minlaydi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Namuna to'plamini tayyorlash",
+   "content": [
+    "Tashkilotchi namunalarning bir xilligi va barqarorligini tekshiradi. Namunalar yetarli miqdorda tayyorlanib, aliquotlarga bo'linadi va tarqatishdan oldin tasodifiy tanlab tekshiriladi. Natija ishonchli bo'lishi uchun namunalar tashish davomida o'zgarmasligi lozim. [1, 2]",
+    "Virusologiyada namunalar ko'pincha inaktivatsiyalangan material bo'lib, yuqumli virus xavfi yo'q, lekin nuklein kislota yoki antigen xususiyati saqlanadi. Namunada turli konsentratsiya va xilma-xil virus turlari bo'lishi dasturning amaliy ahamiyatini oshiradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Qatnashuvchi laboratoriya vazifalari",
+   "content": [
+    "Laboratoriya dasturda qatnashish uchun mas'ul xodimni tayinlaydi, namunalarni qabul qilish va saqlash tartibini belgilaydi. Natijalarni yuborish muddati kuzatiladi, shaklda xatolarning oldi olinadi. Namuna qayd etilib, odatiy usulda tekshiriladi. [1, 2]",
+    "Natijalar olingandan keyin xodimlar bilan muhokama qilinadi. Hisobot tahlil qilinib, o'qish uchun jamoaga ko'rsatiladi. Yaxshi natija tizimni ishonchli deb tasdiqlaydi, yomon natija esa yaxshilash imkoniyati sifatida qaraladi. [1]"
+   ]
+  },
+  {
+   "heading": "Hisobot va tahlil",
+   "content": [
+    "Dastur hisoboti laboratoriya natijasi, maqsadli qiymat, guruh natijalari va baho bilan birga beriladi. Laboratoriya o'z natijasini boshqa laboratoriyalar guruhi bilan solishtirib, o'z o'rnini aniqlaydi. Usul yoki to'plam bo'yicha alohida guruhlar ham ko'rsatiladi. [1]",
+    "Bir necha davr natijalari birga tahlil qilinsa, doimiy siljish yoki tarqoqlik aniq ko'rinadi. Bu ma'lumotlar jihoz almashtirish, usulni o'zgartirish, xodimni qayta o'qitish va yangi reagent tanlash qarorlarini qo'llab-quvvatlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Akkreditatsiya va attestatsiya",
+   "content": [
+    "Medik laboratoriyalar uchun xalqaro talablar tashqi sifat baholashda ishtirok etishni nazarda tutadi. Dastur mavjud bo'lmasa, laboratoriyalararo taqqoslash yoki boshqa muqobil usul qo'llanadi. Natijalarni rahbariyat kuzatib, tuzatuvchi choralarda qatnashadi. [1, 2]",
+    "Milliy tizimda sanitariya-epidemiologiya laboratoriyalari attestatsiyadan o'tadi, bu jarayonda sifat tizimi, jihoz va xodim malakasi baholanadi. Tashqi baholash natijalari bu baholashning ajralmas qismi sifatida ko'rib chiqiladi. [1]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Tashqi sifat baholash malaka sinovi, laboratoriyalararo taqqoslash va qayta tekshirish orqali laboratoriyaning boshqalar bilan mosligini tekshiradi. U ichki nazoratni to'ldirib, tizimli xatolarni ochadi va akkreditatsiya uchun majburiy dalil beradi. Qoniqarsiz natijada sabab tahlil qilinib, tuzatish choralari ko'riladi. [1, 2]"
+   ]
+  }
+ ],
+ "references": [
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligining buyrug'i № 219 (OIV infeksiyasini oldini olish chora-tadbirlari va tibbiy yordamni tashkil etishni takomillashtirish to'g'risida), 06.09.2021; xayrullokomilov.uz/kutubxona, material ID 459, 2021.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Qizamiq va qizilcha kasalligiga chalingan bemorlardan olingan namunalarni yig'ish, saqlash va transportirovkasi bo'yicha uslubiy ko'rsatma (buyruqqa 6-ilova); xayrullokomilov.uz/kutubxona, material ID 1892, 2015."
+ ]
+}

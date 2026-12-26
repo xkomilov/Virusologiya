@@ -1,0 +1,562 @@
+{
+ "116": [
+  {
+   "q": "Havo oqimi qaysi yo'nalishda yo'naltiriladi?",
+   "c": "Toza zonadan ifloslangan zonaga",
+   "w": [
+    "Ifloslangan zonadan toza zonaga",
+    "Ofis xonasidan kiyim-kechak xonasiga",
+    "Chiqish yo'lidan kirish joyiga"
+   ],
+   "x": "«Havo oqimi toza zonadan ifloslangan zonaga yo'naltiriladi: ifloslangan xonada bosim pastroq (manfiy bosim).»"
+  },
+  {
+   "q": "Chiqarish havosi qaysi filtrdan o'tkaziladi?",
+   "c": "HEPA filtrdan",
+   "w": [
+    "Kimyoviy filtrdan",
+    "Shlyuz filtridan",
+    "Avtoklav filtridan"
+   ],
+   "x": "«Chiqarish havosi HEPA filtrdan o'tkaziladi.»"
+  },
+  {
+   "q": "PZR laboratoriyasida qaysi zona eng iflos hisoblanadi?",
+   "c": "Amplifikatsiya zonasi",
+   "w": [
+    "Reagent tayyorlash zonasi",
+    "Namuna tayyorlash zonasi",
+    "Kiyim-kechak xonasi"
+   ],
+   "x": "«amplifikatsiya va natijani tahlil qilish (amplikonlar bor, eng iflos)»"
+  },
+  {
+   "q": "Xavfli zonaga kimlar kiradi?",
+   "c": "O'qitilgan va ruxsat etilgan xodimlar",
+   "w": [
+    "Tashrif buyuruvchilar va bolalar",
+    "Begonalar va hayvonlar",
+    "Yangi xodimlar nazorat ostida"
+   ],
+   "x": "«Xavfli zonaga faqat o'qitilgan va ruxsat etilgan xodimlar kiradi, kirish karta yoki kalit bilan, jurnal yuritiladi.»"
+  },
+  {
+   "q": "4-darajali laboratoriyada zonalash qanday kuchayadi?",
+   "c": "Alohida bino va kimyoviy dush",
+   "w": [
+    "Ochiq stol va shkaf",
+    "Shlyuz va manfiy bosim",
+    "Ikkilamchi kirish va jurnal"
+   ],
+   "x": "«2-darajali laboratoriyada ochiq stol va shkaf yetarli, 3-darajada shlyuz, manfiy bosim, 4-darajada alohida bino va kimyoviy dush.»"
+  },
+  {
+   "q": "Namuna va chiqindi yo'llari qanday bo'lishi kerak?",
+   "c": "Kesishmasligi kerak",
+   "w": [
+    "Bir-biriga yaqin bo'lishi kerak",
+    "Toza zona orqali o'tishi kerak",
+    "Avtoklav orqali qaytishi kerak"
+   ],
+   "x": "«Namuna va chiqindi yo'llari kesishmasligi kerak.»"
+  },
+  {
+   "q": "Kompyuter va hujjatlar qaysi zonada joylashtiriladi?",
+   "c": "Toza zonada",
+   "w": [
+    "Ifloslangan zonada",
+    "Oraliq zonada",
+    "Avtoklav oldi zonasida"
+   ],
+   "x": "«biologik xavfsizlik shkafi, sentrifuga va inkubator ifloslangan zonada, kompyuter va hujjatlar toza zonada.»"
+  },
+  {
+   "q": "Ikki tomonlama avtoklavda ifloslangan tomonda nima bajariladi?",
+   "c": "Yuklash",
+   "w": [
+    "Tushirish",
+    "Tozalash",
+    "Dezinfeksiya"
+   ],
+   "x": "«Avtoklav ikki tomonlama (ifloslangan tomonda yuklash, toza tomonda tushirish) bo'lsa, o'zaro ifloslanish xavfi kamayadi.»"
+  },
+  {
+   "q": "Tozalash qaysi yo'nalishda olib boriladi?",
+   "c": "Toza zonadan ifloslanganga",
+   "w": [
+    "Ifloslangan zonadan toza zonaga",
+    "Chiqish yo'lidan shlyuzga",
+    "Oraliq zonadan avtoklavga"
+   ],
+   "x": "«Tozalash toza zonadan boshlab ifloslanganga qarab olib boriladi.»"
+  },
+  {
+   "q": "Ifloslangan zonada ovqatlanish qanday?",
+   "c": "Taqiqlanadi",
+   "w": [
+    "Ruxsat etiladi",
+    "Kuzatuv ostida ruxsat etiladi",
+    "Dam olish vaqtida ruxsat etiladi"
+   ],
+   "x": "«Toza zonada ovqatlanish va dam olish ruxsat etiladi, ifloslangan zonada taqiqlanadi.»"
+  },
+  {
+   "q": "Mikrobiologik nazorat nima bilan o'tkaziladi?",
+   "c": "Havo sifati va yuza surtmalari",
+   "w": [
+    "Bosim va shlyuz tekshiruvi",
+    "Belgilar va tozalik",
+    "Ichki audit buzilishlari"
+   ],
+   "x": "«Havo sifati va yuza surtmalari bilan mikrobiologik nazorat o'tkaziladi.»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Avtoklavlash qanday haroratda va vaqtda o'tkaziladi?",
+   "c": "121 °C da kamida 30 daqiqa",
+   "w": [
+    "134 °C da kamida 1 soat",
+    "100 °C da 20–30 daqiqa",
+    "160–180 °C da 1–2 soat"
+   ],
+   "x": "«Avtoklav (bug' ostida bosim) eng ishonchli usul: 121 °C da kamida 30 daqiqa (zich yuklama yoki katta hajmda uzoqroq)»"
+  },
+  {
+   "q": "Prionlar uchun qanday rejim talab qilinadi?",
+   "c": "134 °C da 1 soat avtoklav",
+   "w": [
+    "121 °C da 20 daqiqa avtoklav",
+    "100 °C da 30 daqiqa qaynatish",
+    "160 °C da 2 soat kuydirish"
+   ],
+   "x": "«Prionlar (transmissiv ensefalopatiyalar) standart dezinfeksiyaga chidamli: maxsus rejim (134 °C da 1 soat avtoklav yoki 1N NaOH) talab qilinadi.»"
+  },
+  {
+   "q": "Kimyoviy indikator qanday shaklda bo'ladi?",
+   "c": "Lenta yoki chiziq",
+   "w": [
+    "Eritma yoki tomchi",
+    "Geobacillus sporalari",
+    "Harorat jurnali"
+   ],
+   "x": "«kimyoviy indikator (lenta, chiziq) va biologik indikator (Geobacillus stearothermophilus sporalari) davriy.»"
+  },
+  {
+   "q": "Qon bilan ifloslangan yuza uchun gipoxlorit konsentratsiyasi qancha?",
+   "c": "0,5–1 foiz",
+   "w": [
+    "0,05–0,1 foiz",
+    "70 foiz",
+    "24 foiz"
+   ],
+   "x": "«Konsentratsiya ifloslikka qarab: toza yuza 0,05–0,1 foiz, qon bilan ifloslangan 0,5–1 foiz.»"
+  },
+  {
+   "q": "Gipoxlorit eritmasi qancha vaqtda buziladi?",
+   "c": "24 soatda",
+   "w": [
+    "30 daqiqada",
+    "1 soatda",
+    "2 soatda"
+   ],
+   "x": "«Eritma yangi tayyorlanadi (24 soatda buziladi), metallni zanglatadi»"
+  },
+  {
+   "q": "Qaynatish qaysi mikroorganizmlarni yo'qotmaydi?",
+   "c": "Sporalarni",
+   "w": [
+    "Viruslarni",
+    "Bakteriyalarni",
+    "Mikoplazmani"
+   ],
+   "x": "«Qaynatish (100 °C, 20–30 daqiqa) avtoklav bo'lmaganda ishlatiladi, lekin sporalarni yo'qotmaydi.»"
+  },
+  {
+   "q": "Quruq issiqlik qaysi buyumlar uchun ishlatiladi?",
+   "c": "Shisha va metall buyumlar",
+   "w": [
+    "Plastik probirkalar va flakonlar",
+    "Rezina probkalar va qopqoqlar",
+    "Bir martalik pipetka uchlari"
+   ],
+   "x": "«Quruq issiqlik (kuydirish) shisha va metall buyumlar uchun (160–180 °C, 1–2 soat).»"
+  },
+  {
+   "q": "Bir martalik idishlar ishlatilgandan keyin qanday yo'q qilinadi?",
+   "c": "Xavfli chiqindi sifatida",
+   "w": [
+    "Yuvilib qayta ishlatiladi",
+    "Kanalizatsiyaga to'kiladi",
+    "Yopiq paketda saqlanadi"
+   ],
+   "x": "«ishlatilgandan keyin dekontaminatsiya qilinadi (avtoklav yoki dezinfektant) va xavfli chiqindi sifatida yo'q qilinadi»"
+  },
+  {
+   "q": "Dekontaminatsiya nimani anglatadi?",
+   "c": "Xavfsiz ishlov beradigan darajaga keltirish",
+   "w": [
+    "Barcha mikroorganizmlarni yo'qotish",
+    "Idishni yuvish va chayish",
+    "Sporalarni to'liq yo'qotish"
+   ],
+   "x": "«Dekontaminatsiya xavfsiz ishlov beradigan darajaga keltirishdir.»"
+  },
+  {
+   "q": "Ifloslangan suyuqlik nima uchun lavaboga tashlanmaydi?",
+   "c": "Aerozol va sachrash xavfi bor",
+   "w": [
+    "Metallni zanglatish xavfi bor",
+    "Qoldiq detergent zararli",
+    "Shisha sinish xavfi bor"
+   ],
+   "x": "«Ifloslangan suyuqlik to'g'ridan-to'g'ri lavaboga tashlanmaydi, chunki aerozol va sachrash xavfi bor.»"
+  },
+  {
+   "q": "Dezinfektantning samaradorligini nima kamaytiradi?",
+   "c": "Organik ifloslik",
+   "w": [
+    "Kontakt vaqti",
+    "Yuqori konsentratsiya",
+    "Eritmani yangi tayyorlash"
+   ],
+   "x": "«Organik ifloslik (qon, zardob) dezinfektantni kamaytiradi»"
+  }
+ ],
+ "118": [
+  {
+   "q": "SARS-CoV, MERS-CoV va SARS-CoV-2 qaysi patogenlik guruhiga kiritiladi?",
+   "c": "III guruhga",
+   "w": [
+    "II guruhga",
+    "IV guruhga",
+    "I guruhga"
+   ],
+   "x": "«Patogenlik (xavf) guruhi bo'yicha ular odatda III guruhga (yuqori shaxsiy xavf, cheklangan jamoat xavfi) kiritiladi»"
+  },
+  {
+   "q": "Tirik virus bilan ishlash uchun qaysi biologik xavfsizlik darajasi talab qilinadi?",
+   "c": "BSL-3",
+   "w": [
+    "BSL-2",
+    "BSL-4",
+    "BSL-1"
+   ],
+   "x": "«tirik virus bilan ishlash uchun 3-biologik xavfsizlik darajasi (BSL-3) talab qilinadi.»"
+  },
+  {
+   "q": "Koronavirus genomi necha nukleotiddan iborat?",
+   "c": "26–32 ming nukleotid",
+   "w": [
+    "2–5 ming nukleotid",
+    "10–12 ming nukleotid",
+    "50 ming nukleotidgacha"
+   ],
+   "x": "«genomi ~26–32 ming nukleotid (RNK viruslari ichida eng kattasi).»"
+  },
+  {
+   "q": "SARS-CoV o'lim darajasi qancha?",
+   "c": "Taxminan 10 foiz",
+   "w": [
+    "Taxminan 35 foiz",
+    "3 foiz",
+    "2 foiz"
+   ],
+   "x": "«O'lim darajasi taxminan 10 foiz.»"
+  },
+  {
+   "q": "MERS-CoV qaysi yilda aniqlangan?",
+   "c": "2012 yilda",
+   "w": [
+    "2002 yilda",
+    "2003 yilda",
+    "2019 yil oxirida"
+   ],
+   "x": "«MERS-CoV 2012 yilda Saudiya Arabistonida aniqlangan Betacoronavirus (Merbecovirus)»"
+  },
+  {
+   "q": "Ko'p mamlakatlarda klinik namunalar bilan qaysi darajada ishlanadi?",
+   "c": "BSL-2 darajasi",
+   "w": [
+    "BSL-3 darajasi",
+    "BSL-4 darajasi",
+    "BSL-1 darajasi"
+   ],
+   "x": "«Ko'p mamlakatlarda klinik namunalar bilan ishlash BSL-2 da.»"
+  },
+  {
+   "q": "Koronaviruslar nima uchun IV guruhga kiritilmaydi?",
+   "c": "Davolash va nazorat imkoni bor",
+   "w": [
+    "Aerozol xavfi yo'q",
+    "Odamlarda yengil kasallik chaqiradi",
+    "Laboratoriya infeksiyalari kuzatilmagan"
+   ],
+   "x": "«lekin davolash va nazorat imkoni (izolyatsiya, qo'llab-quvvatlovchi davo, SARS-CoV-2 uchun vaksina va antiviral dorilar) bor.»"
+  },
+  {
+   "q": "BSL-3 laboratoriyasida nafas himoyasi uchun nima ishlatiladi?",
+   "c": "Respirator",
+   "w": [
+    "Manfiy bosim",
+    "Maxsus kiyim",
+    "Ikki eshikli shlyuz"
+   ],
+   "x": "«biologik xavfsizlik shkafi, nafas himoyasi (respirator), maxsus kiyim, avtoklav ichkarida»"
+  },
+  {
+   "q": "229E, OC43, NL63 va HKU1 koronaviruslari qanday kasallik chaqiradi?",
+   "c": "Yengil kasallik",
+   "w": [
+    "Og'ir kasallik",
+    "Yuqori xavfli kasallik",
+    "Jamoat xavfi yuqori"
+   ],
+   "x": "«229E, OC43, NL63 va HKU1 odatda yengil kasallik chaqiradi, II guruh (xavf guruhi 2) deb hisoblanadi»"
+  },
+  {
+   "q": "Inaktivlangan material past darajada ishlanishi uchun nima shart?",
+   "c": "Inaktivatsiya samarasi tasdiqlanishi",
+   "w": [
+    "Xodim emlangan bo'lishi",
+    "Virus konsentratsiyasi past bo'lishi",
+    "Xodim malakasi yuqori bo'lishi"
+   ],
+   "x": "«Inaktivatsiya samarasi tasdiqlanishi shart.»"
+  },
+  {
+   "q": "Klinik namuna transporti qaysi toifaga kiradi?",
+   "c": "B toifa",
+   "w": [
+    "A toifa",
+    "C toifa",
+    "III toifa"
+   ],
+   "x": "«Namuna transporti B toifa (UN3373).»"
+  }
+ ],
+ "119": [
+  {
+   "q": "MERS-CoV qaysi retseptordan foydalanadi?",
+   "c": "Dipeptidil peptidaza 4",
+   "w": [
+    "Teskari transkriptaza",
+    "Neytrallovchi antitelolar",
+    "Virus transport muhiti"
+   ],
+   "x": "«Retseptor sifatida dipeptidil peptidaza 4 ishlatadi.»"
+  },
+  {
+   "q": "MERS inkubatsiya davri qancha davom etadi?",
+   "c": "2–14 kun",
+   "w": [
+    "1–3 kun",
+    "20–30 kun",
+    "2 hafta"
+   ],
+   "x": "«Inkubatsiya davri 2–14 kun, odatda 5–6 kun.»"
+  },
+  {
+   "q": "MERSning eng yirik chiqishi qayerda bo'lgan?",
+   "c": "Janubiy Koreyada",
+   "w": [
+    "Arabiston yarim orolida",
+    "Hajga boruvchilar orasida",
+    "Oilada yaqin kontaktda"
+   ],
+   "x": "«Eng yirik chiqish 2015-yilda Janubiy Koreyada kasalxona orqali bo'lgan.»"
+  },
+  {
+   "q": "MERS-CoV uchun qaysi namunalar eng sezgir hisoblanadi?",
+   "c": "Pastki nafas yo'li namunalari",
+   "w": [
+    "Burun-halqum surtmasi namunasi",
+    "Najas va siydik namunalari",
+    "Qon zardobi namunalari"
+   ],
+   "x": "«Pastki nafas yo'li namunalari (balg'am, endotrakeal aspirat, bronxoalveolyar yuvindi) eng sezgir.»"
+  },
+  {
+   "q": "RT-PZR natijasi tasdiqlangan hisoblanishi uchun nima kerak?",
+   "c": "Ikki xil nishon musbat bo'lishi",
+   "w": [
+    "Bitta nishon musbat bo'lishi",
+    "Antigen testi musbat bo'lishi",
+    "Virus ajratilishi"
+   ],
+   "x": "«Ikki xil nishon musbat bo'lsa, tasdiqlangan hisoblanadi.»"
+  },
+  {
+   "q": "Birinchi manfiy natijadan keyin nima qilinadi?",
+   "c": "Takror tekshiruv o'tkaziladi",
+   "w": [
+    "Kasallik istisno qilinadi",
+    "Virus ajratiladi",
+    "Namuna yo'q qilinadi"
+   ],
+   "x": "«Birinchi manfiy natija kasallikni istisno qilmaydi, takror tekshiruv kerak.»"
+  },
+  {
+   "q": "MERS-CoV ajratish qaysi xavfsizlik darajasida o'tkaziladi?",
+   "c": "Uchinchi xavfsizlik darajasida",
+   "w": [
+    "Ikkinchi xavfsizlik darajasida",
+    "Biologik xavfsizlik shkafida",
+    "Rutin tashxis laboratoriyasida"
+   ],
+   "x": "«U faqat uchinchi xavfsizlik darajasidagi laboratoriyalarda tadqiqot va referens maqsadlarida o'tkaziladi.»"
+  },
+  {
+   "q": "MERS davolash qanday amalga oshiriladi?",
+   "c": "Qo'llab-quvvatlovchi davolash",
+   "w": [
+    "Interferon bilan maxsus davo",
+    "Ribavirin bilan davolash",
+    "Vaksina bilan davolash"
+   ],
+   "x": "«Davolash qo'llab-quvvatlovchi: kislorod, suyuqlik, organ funksiyalarini ushlab turish.»"
+  },
+  {
+   "q": "Qaysi serologik test eng o'ziga xos hisoblanadi?",
+   "c": "Neytralizatsiya testi",
+   "w": [
+    "Immunoferment tahlili",
+    "Immunofluoressensiya",
+    "Juft zardob testi"
+   ],
+   "x": "«Neytralizatsiya testi eng o'ziga xos, lekin yuqori xavfsizlik talab qiladi.»"
+  },
+  {
+   "q": "Sekvenirlash nima uchun qo'llanadi?",
+   "c": "Tarqalish zanjirini aniqlash",
+   "w": [
+    "Kontaktlarni kuzatuvga olish",
+    "Antitelolar paydo bo'lishi",
+    "Tuyalarni emlash va nazorat"
+   ],
+   "x": "«genom sekvenirlash virus tasdiqlash, filogenetik tahlil va tarqalish zanjirini aniqlash uchun qo'llanadi.»"
+  },
+  {
+   "q": "Tuyalarda MERS-CoV qanday kasallik chaqiradi?",
+   "c": "Yengil nafas yo'llari kasalligi",
+   "w": [
+    "Og'ir zotiljam va nafas qisilishi",
+    "Buyrak yetishmovchiligi",
+    "Ich ketishi va isitma"
+   ],
+   "x": "«Virus tuyalarda keng tarqalgan, ularda yengil nafas yo'llari kasalligini chaqiradi.»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Poksviruslar qayerda ko'payadi?",
+   "c": "Sitoplazmada",
+   "w": [
+    "Hujayra yadrosida",
+    "Limfoid to'qimada",
+    "Eritroid prekursorlarda"
+   ],
+   "x": "«DNK viruslari genomini ko'pincha yadroda (poksviruslardan tashqari, ular sitoplazmada) ko'paytiradi»"
+  },
+  {
+   "q": "Baltimor tasnifining VII sinfiga qaysi virus kiradi?",
+   "c": "Gepatit B virusi",
+   "w": [
+    "Parvoviruslar guruhi",
+    "Adenoviruslar guruhi",
+    "Poksviruslar guruhi"
+   ],
+   "x": "«II (bir zanjirli DNK: parvovirus) va VII (teskari transkripsiyali ikki zanjirli DNK: gepatit B) sinflariga kiradi»"
+  },
+  {
+   "q": "Adenoviruslar kapsid yuzasida nimaga ega?",
+   "c": "Fibrillar (pentonlar)",
+   "w": [
+    "Teskari transkriptaza",
+    "Ikki zanjirli aylana DNK",
+    "G'ishtsimon shakl"
+   ],
+   "x": "«Adenoviruslar qobiqsiz, ikosaedral, ikki zanjirli chiziqli DNK saqlaydi, kapsid yuzasida fibrillar (pentonlar) bor.»"
+  },
+  {
+   "q": "Odamda nechta gerpesvirus turi bor?",
+   "c": "8 turi",
+   "w": [
+    "7 turi",
+    "6 turi",
+    "3 turi"
+   ],
+   "x": "«sakkiz turi odamda: HSV-1, HSV-2, VZV, EBV, CMV, HHV-6, HHV-7, HHV-8.»"
+  },
+  {
+   "q": "Gerpesviruslar tuzalgandan keyin qanday holatda saqlanadi?",
+   "c": "Umr bo'yi latent holda",
+   "w": [
+    "Yadroda ko'payadi",
+    "Sitoplazmada ko'payadi",
+    "Transformatsiyalovchi holda saqlanadi"
+   ],
+   "x": "«Barchasi tuzalgandan keyin umr bo'yi latent holda saqlanadi va qayta faollashishi mumkin.»"
+  },
+  {
+   "q": "Vaksinatsiya orqali tugatilgan birinchi odam kasalligi qaysi?",
+   "c": "Chechak",
+   "w": [
+    "Suvchechak",
+    "Maymun chechagi",
+    "Gepatit B"
+   ],
+   "x": "«Chechak vaksinatsiya orqali tugatilgan birinchi odam kasalligi.»"
+  },
+  {
+   "q": "Gepatit B virusi qaysi saratonni chaqiradi?",
+   "c": "Jigar saratoni",
+   "w": [
+    "Bachadon bo'yni saratoni",
+    "Burkitt limfomasi",
+    "Kaposhi sarkomasi"
+   ],
+   "x": "«HPV (bachadon bo'yni saratoni), EBV (Burkitt limfomasi, nazofaringeal karsinoma), KSHV (Kaposhi sarkomasi), gepatit B (jigar saratoni)»"
+  },
+  {
+   "q": "Poliomaviruslar kimlarda kasallik chaqiradi?",
+   "c": "Immuniteti susaygan odamlarda",
+   "w": [
+    "Homilador ayollarda va bolalarda",
+    "Teri va shilliq qavat epiteliysida",
+    "Bo'linayotgan hujayralarda"
+   ],
+   "x": "«Poliomaviruslar (BK, JC, SV40, Merkel hujayrali poliomavirus) immuniteti susaygan odamlarda kasallik chaqiradi»"
+  },
+  {
+   "q": "Parvovirus B19 homilador ayollarda qanday asorat chaqiradi?",
+   "c": "Homila gidropsi",
+   "w": [
+    "Yuz toshmasi",
+    "Belbog'li temiratki",
+    "Sitomegalovirus infeksiyasi"
+   ],
+   "x": "«bolalarda yuz toshmasi, homilador ayollarda homila gidropsi va aplastik inqirozni chaqiradi»"
+  },
+  {
+   "q": "Gepatit B virusi replikatsiyada qaysi fermentdan foydalanadi?",
+   "c": "Teskari transkriptazadan",
+   "w": [
+    "Hujayra DNK polimerazasidan",
+    "Transkripsiya fermentlaridan",
+    "Sitoplazma polimerazasidan"
+   ],
+   "x": "«Gepatit B virusi (Hepadnaviridae) qisman ikki zanjirli aylana DNK saqlaydi va replikatsiyada teskari transkriptazadan foydalanadi.»"
+  },
+  {
+   "q": "Gepatit B uchun qaysi nukleozid analoglari qo'llanadi?",
+   "c": "Entekavir va tenofovir",
+   "w": [
+    "Asiklovir va valasiklovir",
+    "Gansiklovir va foskarnet",
+    "Sidofovir va tekovirimat"
+   ],
+   "x": "«nukleozid analoglari (gepatit B: entekavir, tenofovir), maymun chechagi uchun tekovirimat.»"
+  }
+ ]
+}

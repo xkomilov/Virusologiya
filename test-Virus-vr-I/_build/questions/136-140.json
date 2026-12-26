@@ -1,0 +1,532 @@
+{
+  "136": [
+    {
+      "q": "Quturish virusi asosan qaysi tizimni zararlaydi?",
+      "c": "markaziy asab tizimini",
+      "w": [
+        "so'lak bezlari tizimini",
+        "periferik nervlar tizimini",
+        "teri follikulalari tizimini"
+      ],
+      "x": "«Quturish virusi (Rhabdoviridae, Lyssavirus) markaziy asab tizimini zararlaydigan, simptomlar paydo bo'lgandan keyin deyarli doim o'limga olib keladigan virus»"
+    },
+    {
+      "q": "Quturishda qon PZR uchun yaroqsiz bo'lishining sababi nima?",
+      "c": "viremiya yo'q",
+      "w": [
+        "antitelolar erta rivojlanadi",
+        "virus so'lakda ko'p bo'ladi",
+        "namuna kech olinadi"
+      ],
+      "x": "«Virus qonda deyarli aniqlanmaydi (viremiya yo'q)»"
+    },
+    {
+      "q": "Quturishda so'lak namunasi necha marta olinadi?",
+      "c": "kamida 3 marta",
+      "w": [
+        "bir marta",
+        "kamida 5 marta",
+        "kamida 10 marta"
+      ],
+      "x": "«Virus ajralishi uzluksiz emas, shu sababli bir necha marta (kamida 3 marta, turli vaqtda) olinadi»"
+    },
+    {
+      "q": "Bo'yin terisi biopsiyasi namunasi qancha hajmda olinadi?",
+      "c": "taxminan 5–6 mm",
+      "w": [
+        "taxminan 2–8 mm",
+        "taxminan 3–4 mm",
+        "taxminan 10 mm"
+      ],
+      "x": "«Ensa va bo'yin chegarasidan taxminan 5–6 mm li teri namunasi (kamida 10 ta soch follikulasi bilan) olinadi»"
+    },
+    {
+      "q": "Antitelolar kasallikning qaysi haftasida paydo bo'ladi?",
+      "c": "ikkinchi haftasida",
+      "w": [
+        "birinchi haftasida",
+        "o'limdan keyin",
+        "emlashdan keyin"
+      ],
+      "x": "«Antitelolar kasallikning ikkinchi haftasida paydo bo'ladi»"
+    },
+    {
+      "q": "O'limdan keyin eng ishonchli namuna qaysi?",
+      "c": "bosh miya to'qimasi",
+      "w": [
+        "so'lak namunasi",
+        "bo'yin terisi biopsiyasi",
+        "orqa miya suyuqligi"
+      ],
+      "x": "«O'limdan keyin eng ishonchli namuna bosh miya to'qimasi: ammon shoxi (hippocampus), miyacha, miya poyasi»"
+    },
+    {
+      "q": "Gistologiya miya to'qimasida nimani ko'rsatadi?",
+      "c": "Negri tanachalarini",
+      "w": [
+        "miya poyasini",
+        "soch follikulalarini",
+        "virus antigenini"
+      ],
+      "x": "«Gistologiya Negri tanachalarini ko'rsatadi, lekin sezgirligi past»"
+    },
+    {
+      "q": "Tishlagan hayvon tirik bo'lsa, necha kun kuzatiladi?",
+      "c": "10 kun",
+      "w": [
+        "5 kun",
+        "3 kun",
+        "20 kun"
+      ],
+      "x": "«Tishlagan hayvon tirik bo'lsa, 10 kun kuzatiladi»"
+    },
+    {
+      "q": "Formalinda fiksatsiya qaysi tekshiruvni qiyinlashtiradi?",
+      "c": "immunofluoressensiyani",
+      "w": [
+        "Negri tanachalarini aniqlashni",
+        "virus ajratishni",
+        "virus neytralizatsiya testini"
+      ],
+      "x": "«Formalinda fiksatsiya immunofluoressensiyani qiyinlashtiradi»"
+    },
+    {
+      "q": "Namunalar uzoq tashishda qanday holda yuboriladi?",
+      "c": "quruq muz bilan muzlatilgan",
+      "w": [
+        "50 foizli glitserinda",
+        "formalinda saqlangan",
+        "tuzli eritmada namlangan"
+      ],
+      "x": "«uzoq tashishda muzlatilgan holda quruq muz bilan»"
+    },
+    {
+      "q": "Quturish chiqindilarini dezinfeksiya qilish uchun qaysi vosita mos?",
+      "c": "gipoxlorit",
+      "w": [
+        "formalin",
+        "glitserin",
+        "tuzli eritma"
+      ],
+      "x": "«Dezinfeksiya uchun gipoxlorit, spirt va boshqa mos vositalar»"
+    }
+  ],
+  "137": [
+    {
+      "q": "Qrim-Kongo gemorragik isitmasi virusi qaysi oilaga mansub?",
+      "c": "Nairoviridae",
+      "w": [
+        "Orthonairovirus",
+        "Bunyavirales",
+        "Hyalomma"
+      ],
+      "x": "«Virus Bunyavirales tartibi, Nairoviridae oilasiga mansub qobiqli, sharsimon»"
+    },
+    {
+      "q": "Virus genomining M segmenti nimani kodlaydi?",
+      "c": "glikoproteinlar Gn va Gc",
+      "w": [
+        "nukleoprotein",
+        "polimeraza",
+        "interferon javobini"
+      ],
+      "x": "«Genomi uch segmentli manfiy qutbli bir zanjirli RNK: kichik (S, nukleoprotein), o'rta (M, glikoproteinlar Gn va Gc) va katta (L, polimeraza)»"
+    },
+    {
+      "q": "Yangi virus zarrachalari qobiqni qayerda oladi?",
+      "c": "Golji apparatida",
+      "w": [
+        "endosomada",
+        "sitoplazmada",
+        "makrofaglarda"
+      ],
+      "x": "«Yangi zarrachalar Golji apparatida qobiq oladi va chiqadi»"
+    },
+    {
+      "q": "Virus immun nazoratdan qanday qochadi?",
+      "c": "OTU domen orqali",
+      "w": [
+        "reassortatsiya orqali",
+        "endotsitoz orqali",
+        "amplifikatsiya orqali"
+      ],
+      "x": "«Virus interferon javobini bostirishi (OTU domen) bilan immun nazoratdan qochadi»"
+    },
+    {
+      "q": "Virusning asosiy tashuvchisi va rezervuari kim?",
+      "c": "Hyalomma avlodi kanalari",
+      "w": [
+        "qoramol va qo'y",
+        "kemiruvchilar va quyonlar",
+        "yovvoyi qushlar"
+      ],
+      "x": "«Asosiy tashuvchi va rezervuar Hyalomma avlodi kanalari (H. marginatum, H. anatolicum)»"
+    },
+    {
+      "q": "Odamga virus asosan qanday yo'l bilan yuqadi?",
+      "c": "zararlangan kana chaqishi",
+      "w": [
+        "kasal hayvon qoni bilan kontakt",
+        "kasal odam qoni bilan kontakt",
+        "kana ezilishi"
+      ],
+      "x": "«zararlangan kana chaqishi (asosiy), kana ezilishi (teri jarohati orqali)»"
+    },
+    {
+      "q": "Kana chaqishidan keyin inkubatsiya davri qancha davom etadi?",
+      "c": "1–9 kun",
+      "w": [
+        "5–13 kun",
+        "3–6 kun",
+        "10–20 kun"
+      ],
+      "x": "«Inkubatsiya davri kana chaqishidan keyin 1–9 kun, kontaktdan keyin 5–13 kun»"
+    },
+    {
+      "q": "Qrim-Kongo gemorragik isitmasida qanday davolash qo'llanadi?",
+      "c": "qo'llab-quvvatlovchi davolash",
+      "w": [
+        "vaksina bilan davolash",
+        "ribavirin bilan davolash",
+        "favipiravir bilan davolash"
+      ],
+      "x": "«Maxsus davolash yo'q: qo'llab-quvvatlovchi (suyuqlik, elektrolitlar, qon va trombotsit quyish, DVS davolash, a'zolarni qo'llab-quvvatlash)»"
+    },
+    {
+      "q": "Tirik virusni ko'paytirish qanday sharoitda bajariladi?",
+      "c": "maksimal himoya sharoitida",
+      "w": [
+        "to'liq himoya sharoitida",
+        "3-daraja xavfsizlik sharoitida",
+        "kamroq himoya sharoitida"
+      ],
+      "x": "«Ko'paytirish va tirik virus bilan ishlash faqat maksimal himoya sharoitida (ABSL-4)»"
+    },
+    {
+      "q": "Epidemik chiqishda kontaktlar necha kun kuzatiladi?",
+      "c": "14 kun",
+      "w": [
+        "10 kun",
+        "20 kun",
+        "13 kun"
+      ],
+      "x": "«Epidemik chiqishda bemorlarni ajratish, kontaktlarni kuzatish (14 kun), sanitariya-epidemiologik nazorat»"
+    },
+    {
+      "q": "Qrim-Kongo gemorragik isitmasida o'lim ko'rsatkichi qancha?",
+      "c": "10–40 foiz",
+      "w": [
+        "3–6 foiz",
+        "10–20 foiz",
+        "40–50 foiz"
+      ],
+      "x": "«Kasallik Afrika, Yaqin Sharq, Markaziy Osiyo va Janubiy-Sharqiy Yevropada tarqalgan, o'lim ko'rsatkichi 10–40 foiz»"
+    }
+  ],
+  "138": [
+    {
+      "q": "Interferonning ikkinchi tipiga qaysi tur kiradi?",
+      "c": "gamma",
+      "w": [
+        "alfa",
+        "beta",
+        "lambda"
+      ],
+      "x": "«Hozir uch tur bor: birinchi tip (alfa, beta), ikkinchi tip (gamma) va uchinchi tip (lambda)»"
+    },
+    {
+      "q": "Beta interferon qaysi hujayralar tomonidan ishlab chiqariladi?",
+      "c": "fibroblastlar",
+      "w": [
+        "leykotsitlar",
+        "T-hujayralar",
+        "tabiiy killerlar"
+      ],
+      "x": "«Alfa interferon leykotsitlar, beta fibroblastlar, gamma T-hujayralar va tabiiy killerlar tomonidan ishlab chiqariladi»"
+    },
+    {
+      "q": "Qaysi hujayralar eng ko'p interferon-alfa ishlab chiqaradi?",
+      "c": "plazmasitoid dendritik hujayralar",
+      "w": [
+        "fibroblastlar va makrofaglar",
+        "leykotsitlar va T-hujayralar",
+        "tabiiy killerlar va makrofaglar"
+      ],
+      "x": "«Plazmasitoid dendritik hujayralar eng ko'p interferon-alfa ishlab chiqaradi»"
+    },
+    {
+      "q": "Birinchi tip interferon qaysi retseptorga bog'lanadi?",
+      "c": "IFNAR",
+      "w": [
+        "IFNGR",
+        "TLR",
+        "STAT"
+      ],
+      "x": "«Interferon hujayra yuzasidagi retseptorga bog'lanadi: birinchi tip IFNAR, ikkinchi tip IFNGR»"
+    },
+    {
+      "q": "Birinchi tip interferon signalida qaysi kompleks ishlaydi?",
+      "c": "ISGF3 kompleksi",
+      "w": [
+        "GAF dimeri",
+        "IRF3 kompleksi",
+        "NF-kB kompleksi"
+      ],
+      "x": "«Birinchi tip signalida ISGF3 kompleksi, ikkinchi tipda GAF dimeri ishlaydi»"
+    },
+    {
+      "q": "Protein kinaza R eIF2-alfa ni fosforlab nimani to'xtatadi?",
+      "c": "oqsil sintezini",
+      "w": [
+        "virus yig'ilishini",
+        "hujayra bo'linishini",
+        "gen ifodasini"
+      ],
+      "x": "«Protein kinaza R, ya'ni PKR, ikki zanjirli RNK bilan faollashib, eIF2-alfa ni fosforlaydi va oqsil sintezini to'xtatadi»"
+    },
+    {
+      "q": "Mx oqsillari virusning qaysi qismini tutib qoladi?",
+      "c": "virus nukleokapsidini",
+      "w": [
+        "virus RNKsini",
+        "virus polimerazasini",
+        "virus translyatsiyasini"
+      ],
+      "x": "«Mx oqsillari virus nukleokapsidini tutib qoladi, ayniqsa gripp va rabdoviruslarda»"
+    },
+    {
+      "q": "Gripp virusining NS1 oqsili nimani to'sadi?",
+      "c": "interferon hosil bo'lishini",
+      "w": [
+        "signal yo'lini",
+        "signal oqsillarini parchalashni",
+        "eruvchan retseptor hosil bo'lishini"
+      ],
+      "x": "«gripp NS1 oqsili interferon hosil bo'lishini, koronavirus nsp1 va ORF6 signal yo'lini to'sadi»"
+    },
+    {
+      "q": "Interferon-beta qaysi kasallik davosida ishlatiladi?",
+      "c": "ko'p skleroz davosida",
+      "w": [
+        "gepatit B davosida",
+        "gepatit C davosida",
+        "o'sma davosida"
+      ],
+      "x": "«interferon-beta ko'p skleroz davosida, interferon-gamma surunkali granulematoz kasallikda ishlatiladi»"
+    },
+    {
+      "q": "Interferon induktorlari nimani rag'batlantiradi?",
+      "c": "endogen interferon sintezini",
+      "w": [
+        "antitelo sinfi o'zgarishini",
+        "apoptozni",
+        "gistomoslik molekulalari ifodasini"
+      ],
+      "x": "«ikki zanjirli RNK analoglari, past molekulyar vositalar, endogen interferon sintezini rag'batlantiradi»"
+    }
+  ],
+  "139": [
+    {
+      "q": "Markaziy dogmadan retroviruslarda qanday istisno bor?",
+      "c": "RNK dan DNK ga teskari transkripsiya",
+      "w": [
+        "DNK dan RNK ga transkripsiya",
+        "RNK dan oqsilga translyatsiya",
+        "DNK dan DNK ga replikatsiya"
+      ],
+      "x": "«Istisnolar: retroviruslarda RNK dan DNK ga teskari transkripsiya va ba'zi viruslarda RNK replikatsiyasi»"
+    },
+    {
+      "q": "Eukariotlarda intronlar qanday jarayon bilan olib tashlanadi?",
+      "c": "splaysing",
+      "w": [
+        "translyatsiya",
+        "buklanish",
+        "glikozillanish"
+      ],
+      "x": "«Eukariotlarda hosil bo'lgan pre-mRNK kep, poli(A) dumi oladi va intronlari splaysing bilan olib tashlanadi»"
+    },
+    {
+      "q": "Genetik kodda nechta kodon to'xtash signali hisoblanadi?",
+      "c": "3 kodon",
+      "w": [
+        "1 kodon",
+        "2 kodon",
+        "61 kodon"
+      ],
+      "x": "«61 kodon aminokislotalar, 3 kodon to'xtash signali; AUG boshlanish»"
+    },
+    {
+      "q": "tRNK antikodoni qaysi molekulaga komplementar bo'ladi?",
+      "c": "mRNK kodoniga",
+      "w": [
+        "tRNK aminokislotasiga",
+        "aminokislotaga",
+        "DNK matritsasiga"
+      ],
+      "x": "«tRNK antikodoni mRNK kodoniga komplementar bo'lib, tegishli aminokislotani olib keladi»"
+    },
+    {
+      "q": "Ribosomada peptid bog'ni qaysi qism hosil qiladi?",
+      "c": "peptidiltransferaza markazi",
+      "w": [
+        "tRNK antikodoni",
+        "kichik bo'lak",
+        "aminoatsil-tRNK sintetaza"
+      ],
+      "x": "«Katta bo'lakning peptidiltransferaza markazi (rRNK) peptid bog' hosil qiladi»"
+    },
+    {
+      "q": "Bir mRNK da ishlaydigan bir necha ribosoma nima deyiladi?",
+      "c": "polisoma",
+      "w": [
+        "poliprotein",
+        "subgenomik mRNK",
+        "gen ifodasi"
+      ],
+      "x": "«Bir mRNK da bir necha ribosoma (polisoma) bir vaqtda ishlaydi»"
+    },
+    {
+      "q": "Musbat qutbli RNK viruslarining genomi qanday ishlaydi?",
+      "c": "bevosita mRNK sifatida",
+      "w": [
+        "avval mRNK sintezlaydi",
+        "xo'jayin yadrosida transkripsiya oladi",
+        "teskari transkripsiya bilan DNK hosil qiladi"
+      ],
+      "x": "«Musbat qutbli RNK viruslarining genomi bevosita mRNK sifatida translyatsiya qilinadi»"
+    },
+    {
+      "q": "Antibiotiklar oqsil sintezida nimani nishonga oladi?",
+      "c": "bakterial ribosomani",
+      "w": [
+        "virus polimerazasini",
+        "virus proteazasini",
+        "xo'jayin transkripsiyasini"
+      ],
+      "x": "«Antibiotiklar bakterial ribosomani nishonga oladi va viruslarga ta'sir qilmaydi»"
+    },
+    {
+      "q": "Proteaza ingibitorlari qaysi jarayonni to'sadi?",
+      "c": "virus oqsillarini qirqish",
+      "w": [
+        "virus RNK replikatsiyasini",
+        "mRNK splaysingini",
+        "oqsil buklanishini"
+      ],
+      "x": "«Virus oqsillarini qirqish (proteaza ingibitorlari) OIV, gepatit C va COVID-19 davolashda ishlatiladi»"
+    },
+    {
+      "q": "mRNK vaksinalar hujayrada nimani sintezlatadi?",
+      "c": "antigen oqsilini",
+      "w": [
+        "virus polimerazasini",
+        "virus genomini",
+        "interferon oqsilini"
+      ],
+      "x": "«mRNK vaksinalar hujayrada antigen oqsilini sintezlatish uchun mRNK ni yetkazadi»"
+    }
+  ],
+  "140": [
+    {
+      "q": "Laboratoriyaning iflos zonasida qanday ventilyatsiya qo'llanadi?",
+      "c": "mexanik kirish-chiqish",
+      "w": [
+        "tabiiy deraza shamollatishi",
+        "qayta aylantirilgan havo oqimi",
+        "faqat kirish ventilyatsiyasi"
+      ],
+      "x": "«Iflos zonada kirish-chiqish ventilyatsiyasi, ya'ni mexanik motivli, qo'llanadi»"
+    },
+    {
+      "q": "Iflos zonadagi xonada qanday bosim saqlanadi?",
+      "c": "manfiy bosim",
+      "w": [
+        "yuqori bosim",
+        "atmosfera bosimi",
+        "doimiy bosim"
+      ],
+      "x": "«Chiqarish havosi kirish havosidan ko'proq bo'lib, xonada siyraklanish, ya'ni manfiy bosim, saqlanadi»"
+    },
+    {
+      "q": "Ventilyatsiyada havo qaysi yo'nalishda harakatlanadi?",
+      "c": "toza zonadan iflos zonaga",
+      "w": [
+        "iflos zonadan toza zonaga",
+        "yuqori xavfdan past xavfga",
+        "xonadan tashqariga"
+      ],
+      "x": "«Havo toza zonadan iflos zonaga, past xavfdan yuqori xavfli joyga qarab harakatlanadi»"
+    },
+    {
+      "q": "Qaysi xona eng past bosimga ega bo'ladi?",
+      "c": "biologik xavfsizlik shkafi xonasi",
+      "w": [
+        "toza zonadagi hujjat xonasi",
+        "sanitar o'tkazgich xonasi",
+        "kiyim almashtirish xonasi"
+      ],
+      "x": "«Eng yuqori xavfli xona, ya'ni biologik xavfsizlik shkafi xonasi, eng past bosimga ega»"
+    },
+    {
+      "q": "HEPA filtri 0,3 mikrometrli zarrachalarning necha foizini ushlaydi?",
+      "c": "99,97 foizini",
+      "w": [
+        "90 foizini",
+        "50 foizini",
+        "99 foizini"
+      ],
+      "x": "«HEPA filtri 0,3 mikrometrli zarrachalarning 99,97 foizini ushlaydi»"
+    },
+    {
+      "q": "Biologik xavfsizlik shkafi sertifikatlanganda nimalar tekshiriladi?",
+      "c": "oqim tezligi va filtr butunligi",
+      "w": [
+        "xona bosimi va signalizatsiya",
+        "havo almashinuvi va namlik",
+        "shovqin va harorat"
+      ],
+      "x": "«Shkaf har yili sertifikatlanadi: oqim tezligi va filtr butunligi tekshiriladi»"
+    },
+    {
+      "q": "Manfiy bosim yo'qolganda qanday harakat qilinadi?",
+      "c": "ish to'xtatiladi, materiallar yopiladi",
+      "w": [
+        "ish cheklanmaydi, eshiklar ochiladi",
+        "ish cheklanmaydi, filtr almashtiriladi",
+        "signalizatsiya o'chirilib, xona ochiladi"
+      ],
+      "x": "«Bu holatda ish to'xtatiladi, materiallar yopiladi va javobgar shaxsga xabar beriladi»"
+    },
+    {
+      "q": "To'rtinchi xavfsizlik darajasida qaysi havo filtrlanadi?",
+      "c": "kirish va chiqarish havosi",
+      "w": [
+        "faqat chiqarish havosi",
+        "shkaf ishchi zonasi havosi",
+        "qayta aylantirilgan xona havosi"
+      ],
+      "x": "«To'rtinchi darajada ikkala kirish va chiqarish havosi filtrlanadi, xonalar bosim ketma-ketligi bilan ajratilgan»"
+    },
+    {
+      "q": "Idish sinib aerozol chiqsa, dezinfeksiyadan oldin nima kutiladi?",
+      "c": "aerozol cho'kishi",
+      "w": [
+        "bosim tiklanishi",
+        "filtr almashtirilishi",
+        "texnik xodim kelishi"
+      ],
+      "x": "«Aerozol chiqishi yoki idish sinishi sodir bo'lsa, xonada yetarlicha vaqt turib, aerozol cho'kishini kutish, so'ng dezinfeksiya qilish zarur»"
+    },
+    {
+      "q": "Chiqarish havosi qayerga chiqariladi?",
+      "c": "atmosferaga xavfsiz balandlikda",
+      "w": [
+        "toza zonaga",
+        "boshqa xonalarga",
+        "kirish havosi olinadigan joyga"
+      ],
+      "x": "«Chiqarish havosi atmosferaga xavfsiz balandlikda, kirish havosi olinadigan joydan uzoqda chiqariladi»"
+    }
+  ]
+}

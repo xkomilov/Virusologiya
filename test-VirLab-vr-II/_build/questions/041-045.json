@@ -1,0 +1,562 @@
+{
+ "041": [
+  {
+   "q": "Qrim-Kongo virusi genomi nechta segmentdan iborat?",
+   "c": "uch segment",
+   "w": [
+    "bir segment",
+    "besh segment",
+    "oltita segment"
+   ],
+   "x": "«Genomi uch segmentdan iborat: katta, o'rta va kichik, ular polimeraza, glikoprotein va nukleoproteinni kodlaydi.»"
+  },
+  {
+   "q": "Virus dezinfektantlarda nima tufayli oson faolsizlanadi?",
+   "c": "lipid qobig'i tufayli",
+   "w": [
+    "uch segmentli genomi tufayli",
+    "kana tanasida ko'payishi tufayli",
+    "zardobda saqlanishi tufayli"
+   ],
+   "x": "«Virus qizdirishga va dezinfektantlarga sezgir, lipid qobig'i tufayli oson faolsizlanadi.»"
+  },
+  {
+   "q": "Kanalar virusni avlodga qanday yo'l bilan o'tkazadi?",
+   "c": "transovarial yo'l orqali",
+   "w": [
+    "kana chaqishi orqali",
+    "kontakt orqali yuqish",
+    "jarohat orqali yuqish"
+   ],
+   "x": "«Virus manbasi va tashuvchisi Hyalomma avlodi kanalaridir, ular qo'zg'atuvchini avlodga, ya'ni transovarial yo'l bilan ham o'tkazadi.»"
+  },
+  {
+   "q": "Kana chaqqanda yashirin davr necha kun davom etadi?",
+   "c": "bir-uch kun",
+   "w": [
+    "besh-oltita kun",
+    "o'ttiz kun",
+    "yetti-to'qqiz kun"
+   ],
+   "x": "«Yashirin davr kana chaqqanda bir-uch kun, kontakt orqali yuqqanda besh-oltita kungacha.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasida o'lim ko'rsatkichi taxminan qancha?",
+   "c": "o'ndan o'ttiz foizgacha",
+   "w": [
+    "bir-uch foizgacha",
+    "uch-besh foizgacha",
+    "yetti-to'qqiz foizgacha"
+   ],
+   "x": "«O'lim ko'rsatkichi sezilarli, taxminan o'ndan o'ttiz foizgacha, ayrim hollarda undan yuqori.»"
+  },
+  {
+   "q": "Real vaqtli usul virus yuklamasi orqali nimani baholashi mumkin?",
+   "c": "kasallik og'irligini",
+   "w": [
+    "qo'zg'atuvchi shtammini",
+    "tuzalish davrini",
+    "kana faolligini"
+   ],
+   "x": "«Real vaqtli usul virus yuklamasini ham baholab, kasallik og'irligini ko'rsatishi mumkin.»"
+  },
+  {
+   "q": "IgM antitelolari kasallikning qaysi kunlaridan topiladi?",
+   "c": "yetti-to'qqizinchi kunlaridan",
+   "w": [
+    "kasallikning birinchi kunlaridan",
+    "besh-oltita kunlaridan",
+    "o'ttizinchi kunlaridan"
+   ],
+   "x": "«Immunoferment tahlili bilan IgM antitelolari kasallikning yetti-to'qqizinchi kunlaridan topiladi, IgG undan keyin paydo bo'ladi.»"
+  },
+  {
+   "q": "Qrim-Kongo viruslarida qaysi komponent bo'lmaydi?",
+   "c": "gemagglyutinin",
+   "w": [
+    "nukleoprotein",
+    "glikoprotein",
+    "polimeraza"
+   ],
+   "x": "«Qrim-Kongo viruslarida gemagglyutinin bo'lmaydi, shuning uchun bu reaksiya ishlamaydi.»"
+  },
+  {
+   "q": "Qrim-Kongo isitmasini davolash qanday olib boriladi?",
+   "c": "simptomatik va intensiv davo",
+   "w": [
+    "maxsus etiotrop davo",
+    "ribavirin va immunoglobulin",
+    "immun zardob va vaksina"
+   ],
+   "x": "«Maxsus etiotrop davo yo'q, davolash simptomatik va intensiv, suyuqlik, qon ivish buzilishini tuzatish, trombotsit va qon mahsulotlarini quyish.»"
+  },
+  {
+   "q": "Profilaktikada eng muhim chora qaysi?",
+   "c": "kanalardan himoya",
+   "w": [
+    "hayvonlar tekshiruvi",
+    "bemorlarni ajratish",
+    "aholini ogohlantirish"
+   ],
+   "x": "«Eng muhim chora kanalardan himoya: yopiq kiyim, repellentlar, kanalarni muntazam tekshirish, hayvonlarni akaritsid bilan ishlash.»"
+  },
+  {
+   "q": "Virusni ajratish qanday xavfsizlik darajasidagi laboratoriyada ruxsat etiladi?",
+   "c": "eng yuqori darajadagi",
+   "w": [
+    "pastroq darajadagi",
+    "milliy darajadagi",
+    "xalqaro darajadagi"
+   ],
+   "x": "«Virusni ajratish va ko'paytirish faqat eng yuqori biologik xavfsizlik darajasidagi laboratoriyada ruxsat etiladi.»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Analitik bosqichda xatolar ulushi taxminan qancha?",
+   "c": "10–15 foiz",
+   "w": [
+    "30–40 foiz",
+    "taxminan 50–60 foiz",
+    "70–80 foiz"
+   ],
+   "x": "«Bu bosqichda xatolar preanalitikaga nisbatan kam (taxminan 10–15 foiz), lekin ular natijaning aniqligiga bevosita ta'sir qiladi.»"
+  },
+  {
+   "q": "Tasodifiy xato tahlilning qaysi ko'rsatkichini buzadi?",
+   "c": "takrorlanuvchanlikni",
+   "w": [
+    "aniqlikni",
+    "kross-reaktivlikni",
+    "o'ziga xoslikni"
+   ],
+   "x": "«Tizimli xato aniqlikni, tasodifiy xato takrorlanuvchanlikni buzadi.»"
+  },
+  {
+   "q": "Noto'g'ri musbat natijaning eng ko'p sababi nima?",
+   "c": "yuvgichning ishlamasligi",
+   "w": [
+    "muddati o'tgan reagent",
+    "pipetka kalibrovkasi buzilishi",
+    "lampa eskirishi"
+   ],
+   "x": "«Yuvgichning ishlamasligi eng ko'p noto'g'ri musbat sababi.»"
+  },
+  {
+   "q": "Kontaminatsiya xavfini qaysi choralar kamaytiradi?",
+   "c": "zonalash va filtrli uchlar",
+   "w": [
+    "yuvish tsikllarini ko'paytirish",
+    "taymer ishlatish",
+    "kalibratorni yangilash"
+   ],
+   "x": "«Zonalash va filtrli uchlar xavfni kamaytiradi.»"
+  },
+  {
+   "q": "Namunalar aralashishi xatosini nima kamaytiradi?",
+   "c": "shtrix-kod va ikki xodim",
+   "w": [
+    "Levi-Jennings grafiklari",
+    "taymer va qopqoq",
+    "kalibrator va nazorat"
+   ],
+   "x": "«Shtrix-kod va ikki xodim tomonidan tekshiruv bu xatoni kamaytiradi.»"
+  },
+  {
+   "q": "Nazorat qiymatlari qaysi qoidalar bilan baholanadi?",
+   "c": "Westgard qoidalari",
+   "w": [
+    "Levi-Jennings qoidalari",
+    "validatsiya qoidalari",
+    "SOP qoidalari"
+   ],
+   "x": "«Nazorat qiymatlari Levi-Jenningsga o'xshash grafiklarda kuzatilib, Westgard qoidalari bilan baholanadi.»"
+  },
+  {
+   "q": "Mutatsiya primer bog'lanishini buzsa, PZR qanday natija beradi?",
+   "c": "noto'g'ri manfiy",
+   "w": [
+    "noto'g'ri musbat",
+    "musbat nazorat",
+    "manfiy nazorat"
+   ],
+   "x": "«Mutatsiya primer bog'lanishini buzsa, PZR noto'g'ri manfiy beradi.»"
+  },
+  {
+   "q": "Murakkab bosqichlarda inson xatosini kamaytirish uchun nima qilinadi?",
+   "c": "ikkinchi shaxs tekshiradi",
+   "w": [
+    "yuvish tsikli ko'paytiriladi",
+    "kalibrator tayyorlanadi",
+    "reagent seriyasi almashtiriladi"
+   ],
+   "x": "«Xodim muntazam o'qitiladi, ish hajmi me'yorida taqsimlanadi, murakkab bosqichlarda ikkinchi shaxs tekshiradi.»"
+  },
+  {
+   "q": "Tashqi sifat baholashda qanday namunalar ishlatiladi?",
+   "c": "nomsiz namunalar",
+   "w": [
+    "kalibrator namunalar",
+    "shtrixli namunalar",
+    "bir xil raqamli namunalar"
+   ],
+   "x": "«Laboratoriya tashqi sifat baholash dasturlarida (nomsiz namunalar bilan) muntazam qatnashadi.»"
+  },
+  {
+   "q": "Kutilmagan yoki shubhali natija bilan qanday ish tutiladi?",
+   "c": "takrorlanadi yoki tasdiqlanadi",
+   "w": [
+    "bemorga yetkaziladi",
+    "kalibrator bilan almashtiriladi",
+    "e'tiborsiz qoldiriladi"
+   ],
+   "x": "«Kutilmagan yoki shubhali natija takrorlanadi yoki boshqa usul bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Noto'g'ri musbat natija nimaga sabab bo'ladi?",
+   "c": "keraksiz izolyatsiyaga",
+   "w": [
+    "kech davolashga",
+    "qayta kalibrovkaga",
+    "reagent almashtirishga"
+   ],
+   "x": "«Noto'g'ri manfiy natija bemorni kech davolashga, noto'g'ri musbat esa keraksiz izolyatsiyaga sabab bo'ladi.»"
+  }
+ ],
+ "043": [
+  {
+   "q": "G'arbiy Nil virusi genomi qanday tuzilgan?",
+   "c": "musbat bir zanjirli RNK",
+   "w": [
+    "manfiy bir zanjirli RNK",
+    "musbat ikki zanjirli RNK",
+    "manfiy ikki zanjirli RNK"
+   ],
+   "x": "«Genomi bitta musbat bir zanjirli RNK bo'lib, bir uzun poliproteinni kodlaydi»"
+  },
+  {
+   "q": "Qushlar nima tufayli amplifikatsiya xo'jayini bo'ladi?",
+   "c": "kuchli virusemiyasi tufayli",
+   "w": [
+    "past virusemiyasi tufayli",
+    "uzoq masofalar tufayli",
+    "qon-miya to'sig'i tufayli"
+   ],
+   "x": "«Qushlar virus kuchli virusemiyasi tufayli amplifikatsiya xo'jayini bo'ladi.»"
+  },
+  {
+   "q": "Odam virus uchun qanday xo'jayin hisoblanadi?",
+   "c": "tasodifiy xo'jayin",
+   "w": [
+    "amplifikatsiya xo'jayini",
+    "asosiy tashuvchi",
+    "tabiiy rezervuar"
+   ],
+   "x": "«Odam va ot tasodifiy xo'jayin hisoblanadi, ularning virusemiyasi past bo'lgani uchun chivinni zararlay olmaydi.»"
+  },
+  {
+   "q": "Zararlanganlarning qancha qismida belgi bo'lmaydi?",
+   "c": "to'rtdan uch qismida",
+   "w": [
+    "beshdan bir qismida",
+    "yuzdan bir qismida",
+    "to'rtdan bir qismida"
+   ],
+   "x": "«Zararlanganlarning taxminan to'rtdan uch qismida belgi bo'lmaydi.»"
+  },
+  {
+   "q": "Orqa miya old shoxlari zararlansa, nima rivojlanadi?",
+   "c": "sust falaj",
+   "w": [
+    "tutqanoq",
+    "miya shishi",
+    "meningit"
+   ],
+   "x": "«Orqa miya old shoxlari zararlansa, poliomielitga o'xshash sust falaj paydo bo'ladi.»"
+  },
+  {
+   "q": "Flavivirus o'zaro reaksiyasida natijani tasdiqlovchi eng o'ziga xos usul qaysi?",
+   "c": "neytrallash reaksiyasi",
+   "w": [
+    "immunoferment tahlili",
+    "sekvenirlash",
+    "hujayra kulturasida ajratish"
+   ],
+   "x": "«Natijani tasdiqlash uchun neytrallash reaksiyasi qo'llanadi: u eng o'ziga xos usul.»"
+  },
+  {
+   "q": "IgM antitelolari qancha vaqt saqlanishi mumkin?",
+   "c": "bir necha oy",
+   "w": [
+    "ikki-uch hafta",
+    "o'n to'rt kungacha",
+    "birinchi hafta"
+   ],
+   "x": "«IgM bir necha oy saqlanishi mumkin, shuning uchun klinik ma'lumot bilan birga baholanadi.»"
+  },
+  {
+   "q": "Nima sababdan PZR sezgirligi cheklangan?",
+   "c": "qisqa virusemiya",
+   "w": [
+    "o'zaro reaksiya",
+    "IgM saqlanishi",
+    "kontaminatsiya xavfi"
+   ],
+   "x": "«Virus RNKsini polimeraza zanjir reaksiyasi bilan aniqlash eng erta, lekin virusemiya qisqa bo'lgani uchun sezgirligi cheklangan.»"
+  },
+  {
+   "q": "G'arbiy Nil isitmasi profilaktikasi nimaga asoslanadi?",
+   "c": "chivinlar sonini kamaytirish",
+   "w": [
+    "odam uchun vaksina",
+    "antiviral preparatlar",
+    "donor qonini tekshirish"
+   ],
+   "x": "«Profilaktika chivinlar sonini kamaytirish, repellentlar, to'r va yopiq kiyim bilan amalga oshiriladi.»"
+  },
+  {
+   "q": "Orqa miya suyuqligidagi limfotsitar pleotsitoz nimani bildiradi?",
+   "c": "virusli neyroinfeksiyani",
+   "w": [
+    "bakterial meningitni",
+    "poliomielitni",
+    "Guillain-Barre sindromini"
+   ],
+   "x": "«Orqa miya suyuqligidagi limfotsitar pleotsitoz va oqsil ko'payishi virusli neyroinfeksiyani bildiradi.»"
+  },
+  {
+   "q": "Qaysi jarayon neyroinvaziv shakl rivojlanishini belgilaydi?",
+   "c": "qon-miya to'sig'ini kesib o'tishi",
+   "w": [
+    "terida ko'payishi",
+    "limfa tugunlarida ko'payishi",
+    "qushlarda amplifikatsiya"
+   ],
+   "x": "«Qon-miya to'sig'ini kesib o'tishi neyroinvaziv shakl rivojlanishini belgilaydi.»"
+  }
+ ],
+ "044": [
+  {
+   "q": "Gripp virusida yangi virionlarni qaysi oqsil ozod qiladi?",
+   "c": "neyraminidaza",
+   "w": [
+    "gemagglyutinin",
+    "interferon",
+    "sitokinlar"
+   ],
+   "x": "«Yuza glikoproteinlari gemagglyutinin (HA) hujayraga birikadi va neyraminidaza (NA) yangi virionlarni ozod qiladi.»"
+  },
+  {
+   "q": "Gripp A va B virusi genomi nechta segmentdan iborat?",
+   "c": "8 segment",
+   "w": [
+    "4 segment",
+    "6 segment",
+    "12 segment"
+   ],
+   "x": "«Genomi segmentlarga bo'lingan manfiy qutbli bir zanjirli RNK (A va B tipda 8 segment).»"
+  },
+  {
+   "q": "Gripp viruslarining qaysi tipi pandemiya chaqiradi?",
+   "c": "A tipi",
+   "w": [
+    "B tipi",
+    "C tipi",
+    "D tipi"
+   ],
+   "x": "«B tipi odamlarda, ikki liniya (Viktoriya, Yamagata). C tipi yengil, D tipi chorvada. A tipi pandemiyalar chaqiradi.»"
+  },
+  {
+   "q": "Pandemiyaga qaysi o'zgaruvchanlik turi olib keladi?",
+   "c": "antigen shift",
+   "w": [
+    "antigen drift",
+    "koinfeksiya",
+    "kimyoprofilaktika"
+   ],
+   "x": "«Antigen shift yangi HA/NA kombinatsiyasi paydo bo'lishi (reassortatsiya, hayvonlardan o'tish) bilan, pandemiyaga olib keladi.»"
+  },
+  {
+   "q": "Antigen drift nima tufayli yuz beradi?",
+   "c": "HA va NA genlaridagi kichik mutatsiyalar",
+   "w": [
+    "genlarning qayta guruhlanishi",
+    "hayvonlardan odamga o'tish",
+    "vaksina tarkibining yangilanishi"
+   ],
+   "x": "«Antigen drift HA va NA genlaridagi kichik mutatsiyalar tufayli»"
+  },
+  {
+   "q": "Gripp yuqishining asosiy yo'li qaysi?",
+   "c": "havo-tomchi yo'li",
+   "w": [
+    "kontakt yo'li",
+    "aerozol yo'li",
+    "ifloslangan yuza yo'li"
+   ],
+   "x": "«Havo-tomchi yo'li asosiy: yo'tal, aksirish bilan tomchilar; aerozol ham ahamiyatli; kontakt yo'li (ifloslangan yuza, qo'l) ham mavjud.»"
+  },
+  {
+   "q": "Gripp tashxisi uchun eng yaxshi namuna qaysi?",
+   "c": "burun-halqum surtmasi",
+   "w": [
+    "bronx lavaji",
+    "traxeya aspirati",
+    "juft zardob namunasi"
+   ],
+   "x": "«Eng yaxshi namuna: burun-halqum surtmasi yoki burun va tomoq surtmasi, kasallikning birinchi 3–4 kunida, sintetik uchli tayoqcha bilan, virus transport muhitida.»"
+  },
+  {
+   "q": "Tezkor antigen testlari qancha vaqtda natija beradi?",
+   "c": "15–30 daqiqada",
+   "w": [
+    "bir necha soatda",
+    "48 soat ichida",
+    "bir necha kun"
+   ],
+   "x": "«Tezkor testlar 15–30 daqiqada gripp A/B antigenini aniqlaydi.»"
+  },
+  {
+   "q": "Antiviral dorilar kasallik boshlanishidan qancha vaqt ichida eng samarali?",
+   "c": "48 soat ichida",
+   "w": [
+    "72 soat ichida",
+    "7 kun ichida",
+    "24 soat ichida"
+   ],
+   "x": "«Gripp uchun oseltamivir, zanamivir, peramivir, baloksavir kabi antiviral dorilar kasallik boshlanishidan 48 soat ichida eng samarali»"
+  },
+  {
+   "q": "Grippga qarshi eng samarali vosita qaysi?",
+   "c": "yillik emlash",
+   "w": [
+    "kimyoprofilaktika",
+    "niqob taqish",
+    "qo'l yuvish"
+   ],
+   "x": "«Eng samarali vosita yillik emlash (inaktivlangan yoki jonli vaksina), xavf guruhlari uchun ustuvor.»"
+  },
+  {
+   "q": "Pandemik potentsialli shtammlar kulturasi qaysi biologik xavfsizlik darajasini talab qiladi?",
+   "c": "BSL-3 darajasini",
+   "w": [
+    "BSL-2 darajasini",
+    "BSL-4 darajasini",
+    "BSL-1 darajasini"
+   ],
+   "x": "«Pandemik potentsialli shtammlar (H5N1, H7N9) bilan kulturani ko'paytirish BSL-3 darajasini talab qiladi.»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Variola virusi genomi qanday?",
+   "c": "chiziqli ikki zanjirli DNK",
+   "w": [
+    "chiziqli bir zanjirli RNK",
+    "musbat bir zanjirli RNK",
+    "sharsimon ikki zanjirli DNK"
+   ],
+   "x": "«Genomi chiziqli ikki zanjirli DNK, ko'payishi butunlay sitoplazmada kechadi.»"
+  },
+  {
+   "q": "1796-yilda Jenner birinchi vaksinani qaysi materialdan yaratgan?",
+   "c": "sigir chechagi materialidan",
+   "w": [
+    "maymun chechagi materialidan",
+    "suvchechak materialidan",
+    "vaksina virusi materialidan"
+   ],
+   "x": "«1796-yilda Jenner sigir chechagi materialini ishlatib, birinchi vaksinani yaratgan.»"
+  },
+  {
+   "q": "Chechak qaysi yilda jahon bo'yicha tugatilgan deb e'lon qilingan?",
+   "c": "1980-yilda",
+   "w": [
+    "1796-yilda",
+    "1977-yilda",
+    "uchinchi ming yillikda"
+   ],
+   "x": "«Kasallik 1980-yilda jahon bo'yicha tugatilgan deb e'lon qilingan va bu insoniyat tarixidagi birinchi yo'q qilingan infeksiya hisoblanadi.»"
+  },
+  {
+   "q": "Chechak manbasi kim bo'lgan?",
+   "c": "faqat kasal odam",
+   "w": [
+    "hayvon rezervuari",
+    "ifloslangan kiyim",
+    "kasal sigir"
+   ],
+   "x": "«Manba faqat kasal odam bo'lgan, hayvon rezervuari yo'q.»"
+  },
+  {
+   "q": "Chechakda yashirin davr necha kun bo'lgan?",
+   "c": "taxminan o'n ikki kun",
+   "w": [
+    "to'rt kun",
+    "taxminan o'ttiz kun",
+    "bir-ikki kun"
+   ],
+   "x": "«Yashirin davr taxminan o'n ikki kun bo'lgan, so'ng isitma, bosh og'rig'i va bel og'rig'i bilan prodromal davr, keyin toshma boshlangan.»"
+  },
+  {
+   "q": "Variola minor o'lim ko'rsatkichi qancha bo'lgan?",
+   "c": "bir foizdan kam",
+   "w": [
+    "o'ttiz foizdan yuqori",
+    "o'n ikki foizdan kam",
+    "bir foizdan yuqori"
+   ],
+   "x": "«Variola major o'lim ko'rsatkichi o'ttiz foizdan yuqori, variola minor (alastrim) bir foizdan kam bo'lgan.»"
+  },
+  {
+   "q": "Elektron mikroskopiya chechakni qaysi kasallikdan farqlay olmaydi?",
+   "c": "suvchechakdan",
+   "w": [
+    "kuydirgidan",
+    "sifilisdan",
+    "dori toshmasidan"
+   ],
+   "x": "«Elektron mikroskopiya pufakcha suyuqligida g'ishtsimon poksvirus zarrachalarini ko'rsatadi, lekin chechakni boshqa poksviruslardan va suvchechakdan farqlay olmaydi.»"
+  },
+  {
+   "q": "Xorionallantois pardasida virus nimalar hosil qiladi?",
+   "c": "oq pocklar",
+   "w": [
+    "Pashen tanachalari",
+    "Guarnieri tanachalari",
+    "yiringli pustulalar"
+   ],
+   "x": "«Virusni tovuq embrioni xorionallantois pardasida yoki hujayra kulturasida ajratish mumkin, pardada o'ziga xos oq pocklar hosil bo'ladi.»"
+  },
+  {
+   "q": "Chin chechakda toshma elementlari qanday bosqichda bo'ladi?",
+   "c": "bir xil bosqichda",
+   "w": [
+    "turli bosqichda",
+    "dog' bosqichida",
+    "pustula bosqichida"
+   ],
+   "x": "«Suvchechakda toshma bir vaqtda turli bosqichda va ko'proq tanada, chin chechakda esa bir xil bosqichda va yuz, qo'llarda ko'proq.»"
+  },
+  {
+   "q": "Chechak vaksinasi aloqadan keyin qancha vaqt ichida kasallanishning oldini olishi mumkin?",
+   "c": "to'rt kun ichida",
+   "w": [
+    "o'n ikki kun ichida",
+    "o'ttiz kun ichida",
+    "ikki kun ichida"
+   ],
+   "x": "«U aloqadan keyin ham, to'rt kun ichida, kasallanishning oldini olishi mumkin.»"
+  },
+  {
+   "q": "Guarnieri tanachalari qayerda topilgan?",
+   "c": "hujayra sitoplazmasida",
+   "w": [
+    "limfa tugunlarida",
+    "tovuq embrionida",
+    "pufakcha suyuqligida"
+   ],
+   "x": "«Hujayra ichi kiritmalari, ya'ni Guarnieri tanachalari hujayra sitoplazmasida topilgan.»"
+  }
+ ]
+}

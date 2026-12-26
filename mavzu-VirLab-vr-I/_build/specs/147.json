@@ -1,0 +1,147 @@
+{
+ "number": 147,
+ "title": "147. Virusologiya laboratoriyalarini joylashtirishga qo'yiladigan talablar.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virusologiya laboratoriyasini joylashtirish va loyihalash xavfsizlik, ishning samaradorligi va kontaminatsiyadan himoya uchun muhim. Talablar laboratoriyaning biologik xavfsizlik darajasiga (BSL-1 dan BSL-4 gacha), ish turiga va xavf guruhiga bog'liq. To'g'ri joylashuv xodimlar va atrof-muhitni himoya qiladi. [1, 2]",
+    "Ushbu mavzuda joy tanlash, zonalar va oqimlar, binoga talablar, qoplamalar, ventilyatsiya, bosim farqi, biologik xavfsizlik shkaflari, suv va elektr, avtoklav, shaxsiy gigiena xonalari, saqlash, chiqindi, xavfsizlik belgilari, yong'in xavfsizligi, biologik himoya va 3–4 daraja talablari ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Xavfsizlik darajalari",
+   "content": [
+    "Laboratoriyalar biologik xavfsizlik darajalariga bo'linadi: BSL-1 (xavfsiz mikroorganizmlar), BSL-2 (o'rtacha xavfli, ko'pchilik klinik virusologiya), BSL-3 (havo yo'li bilan yuqadigan jiddiy patogenlar, SARS-CoV-2 ko'paytirish), BSL-4 (hayot uchun xavfli, davolash yo'q viruslar: Ebola, Marburg). Talablar darajaga qarab kuchayadi. [1, 2]",
+    "Daraja xavf baholashi bilan belgilanadi. Ko'p tashxis laboratoriyalari BSL-2 da ishlaydi, namunalar inaktivatsiyadan keyin. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Joy tanlash",
+   "content": [
+    "Laboratoriya binosi aholi yashash joyi, bolalar va ovqatlanish muassasalaridan ajratilgan, mustaqil blokda yoki maxsus qavatda joylashadi. Joy transport, suv, elektr, kanalizatsiya, shamollatish va yong'in xavfsizligi talablariga mos. Yuqori darajali laboratoriyalar alohida binoda. [1, 4]",
+    "Atrof-muhitga ta'sir, shovqin, tebranish va tabiiy ofatlar (suv toshqini, zilzila) xavfi baholanadi. Yetkazib berish va chiqindi chiqarish yo'llari ajratilgan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Zonalar va oqimlar",
+   "content": [
+    "Laboratoriya zonalarga bo'linadi: toza (ma'muriy, dam olish, kiyim almashtirish), oraliq (kirish, SHHV), ifloslangan (ish xonalari), chiqindi va avtoklav. Xodimlar, namunalar va chiqindi oqimlari bir yo'nalishli: namuna toza tomondan kiradi, chiqindi iflos tomondan chiqadi, kesishmasdan. [1, 3]",
+    "PZR laboratoriyasi bir yo'nalishda uch alohida xonaga (namuna tayyorlash, reagent aralashtirish, amplifikatsiya va tahlil) bo'linadi, ishchi oqim bir tomonlama, amplikon qaytmaydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Bino va ichki bezak",
+   "content": [
+    "Devor, pol va shift silliq, kam g'ovak, yuvilishi va dezinfeksiya qilinishi oson, kimyoviy moddalarga chidamli materialdan. Pol sirpanmaydigan, tutashgan, burchaklari yumaloq. Eshiklar o'zi yopiladigan, derazalar ish xonasida ochilmaydi (BSL-3) yoki to'rli. [1, 3]",
+    "Ishchi stollar yuvilishi oson, issiqlik va kimyoviy moddalarga chidamli, silliq sirtli. Uskunalar atrofida tozalash uchun joy. Gilam, matoli mebel, o'simliklar ish xonasida ishlatilmaydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Ventilyatsiya va havo oqimi",
+   "content": [
+    "Ventilyatsiya BSL-2 da mexanik yoki tabiiy, aerozol xavfi bo'lganda boshqariladi. BSL-3 da yo'nalishli havo oqimi (toza zonadan iflos zonaga) va salbiy bosim talab qilinadi, havo qayta aylantirilmaydi, chiqayotgan havo HEPA filtr orqali tashqariga chiqariladi. Havo almashinuvi soatiga 6–12 marta. [1, 2]",
+    "BSL-4 da to'liq germetik, ikki bosqichli filtr, avtonom ventilyatsiya, kostyumli yoki shkaf-laboratoriya. Ventilyatsiya buzilsa, ishlash to'xtatiladi. Havo oqimi vizual (monometr) nazorat qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bosim farqi",
+   "content": [
+    "Yuqori darajali laboratoriyalar ichida boshqa xonalarga nisbatan manfiy bosim saqlanadi, shu sababli havo faqat ichkariga oqadi va aerozol tashqariga chiqmaydi. Bosim ko'rsatkichlari doimiy kuzatiladi, signal tizimi bor. Eshiklar bir vaqtda ochilmaydi (shlyuz). [1, 2]",
+    "Shlyuz (havo to'sig'i) toza va iflos zonalar orasida ikki eshikli, blokirovka qilingan. Bu xodimlar harakati vaqtida bosim va ifloslanishni ushlaydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik shkaflari",
+   "content": [
+    "Yuqumli material bilan ish biologik xavfsizlik shkafida (II sinf, aerozol xavfida; III sinf, yuqori xavfli viruslarda) o'tkaziladi. Shkaf eshiklardan, derazalardan, harakatlanuvchi yo'laklardan va ventilyatsiya oqimlaridan uzoq joylashadi, orqasida va yonlarida tozalash uchun joy qoldiriladi. [1, 2]",
+    "Shkaflar o'rnatilgandan keyin va yiliga bir marta sertifikatlanadi (havo oqimi, HEPA filtr). Chiqarish havosi laboratoriya ichiga qaytishi yoki tashqariga chiqishi (kanal) loyihaga bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Suv, elektr va gaz",
+   "content": [
+    "Qo'l yuvish uchun lavabo har ish xonasi chiqish joyida (qo'l bilan tegmaydigan jo'mrak), ko'z yuvish vositasi va shoshilinch dush mavjud. Suv ta'minoti orqaga qaytishdan himoyalangan (vakuum uzgich). Kanalizatsiya, kerak bo'lsa, dezinfeksiya (xlorlash) tizimi bilan. [1, 3]",
+    "Elektr ta'minoti ishonchli, zaxira generator yoki uzluksiz manba (muzlatgich, shkaf, ventilyatsiya uchun). Rozetkalar namlik himoyasi bilan. Gaz ballonlari tashqarida yoki mustahkam. Yong'in va elektr xavfsizligi talablariga mos. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Avtoklav va dezinfeksiya",
+   "content": [
+    "Avtoklav laboratoriya ichida yoki unga yaqin (BSL-3 da ikki eshikli, devor orqali, ifloslangan tomondan yuklash, toza tomondan olish) joylashtiriladi. Chiqindi, kultura va ifloslangan materiallar chiqarishdan oldin avtoklavlanadi. [1, 2]",
+    "Dezinfeksiya vositalari, sirtni ishlov berish uskunalari mavjud. Yuqori darajali laboratoriyada xonani fumigatsiya qilish imkoniyati. Avtoklav validatsiyasi va nazorati o'tkaziladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Shaxsiy gigiena va kiyinish xonalari",
+   "content": [
+    "Kirishda kiyim almashtirish xonalari (kiyim saqlash, himoya kiyimini kiyish, chiqishda yechish), qo'l yuvish joyi, dush (BSL-3/4 da chiqishda majburiy). Shaxsiy kiyim va laboratoriya kiyimi alohida saqlanadi. Ovqatlanish va dam olish xonalari ish xonalaridan tashqarida. [1, 3]",
+    "Laboratoriya kiyimi ish xonasidan tashqariga chiqarilmaydi. Ifloslangan kiyim avtoklavlanadi yoki dezinfeksiya qilinadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Saqlash joylari",
+   "content": [
+    "Reagentlar, namunalar va kulturalar uchun alohida saqlash: sovutgichlar, muzlatgichlar (minus 20, minus 80 °C), suyuq azot. Saqlash joylari qulflanadi, harorat nazorat qilinadi. Kimyoviy moddalar (yonuvchi, kislota) maxsus shkaflarda, mos kelmaydiganlar ajratiladi. [1, 5]",
+    "Namunalar arxivi, reagent omborlari va toza materiallar kirish yaqinida. Saqlash joyining hajmi ish ko'lamiga mos, to'lib ketmaslik uchun zaxira. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Chiqindi yo'li",
+   "content": [
+    "Chiqindi (yuqumli, o'tkir, kimyoviy) uchun belgilangan joy va chiqarish yo'li. Yuqumli chiqindi laboratoriyada avtoklavlanadi, keyin chiqariladi. Chiqindi harakati toza zonalarni kesib o'tmaydi. Konteynerlar uchun vaqtinchalik saqlash joyi yopiq. [1, 3]",
+    "Suyuq chiqindi dezinfeksiya qilinadi (kimyoviy yoki issiq), kerak bo'lsa, kanalizatsiyadan oldin. Chiqarish havosi HEPA filtrdan o'tadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Belgilar va xavfsizlik jihozlari",
+   "content": [
+    "Eshiklarda biologik xavf belgisi, laboratoriya darajasi, mas'ul shaxs kontakti, kirish cheklovi va shaxsiy himoya talablari ko'rsatilgan. Evakuatsiya yo'llari belgilangan, yong'in o'chirgichlar, signalizatsiya, birinchi yordam to'plami, avariya to'plami va ko'z yuvish vositasi bor. [1, 3]",
+    "Telefon yoki aloqa tizimi, favqulodda chiqish va xodimlar uchun ko'rsatmalar ko'rinadigan joyda. Xavfsizlik jihozlari muntazam tekshiriladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Yong'in va favqulodda xavfsizlik",
+   "content": [
+    "Yong'in xavfsizligi me'yorlari bajariladi: yonmaydigan materiallar, evakuatsiya rejasi, signalizatsiya, o'chirish tizimlari (suvli sprinklerlarning virus xavfi yuqori bo'lganda ta'siri hisobga olinadi), gaz va yonuvchi suyuqliklar nazorati. Favqulodda chiqishlar shlyuz bilan muvofiqlashtiriladi. [1, 2]",
+    "Biologik avariya (to'kilish, aerozol) uchun alohida rejalar. Xodimlar muntazam mashq qiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Biologik himoya va kirish nazorati",
+   "content": [
+    "Laboratoriyaga kirish nazorat qilinadi: kartalar, kodlar, qulf, video kuzatuv, kirish jurnali. Begonalar ruxsat bilan va kuzatuvchi bilan kiradi. Xavfli materiallar saqlanadigan joylar qo'shimcha himoyalangan. Binoning perimetri himoya qilinadi. [1, 3]",
+    "Xavfni baholash himoya choralarini belgilaydi. Axborot himoyasi (ma'lumotlar, ro'yxat) ham muhim. [1, 6]"
+   ]
+  },
+  {
+   "heading": "BSL-3 va BSL-4 qo'shimcha talablari",
+   "content": [
+    "BSL-3: ikki eshikli kirish (shlyuz), salbiy bosim, HEPA filtrlangan chiqish, ochilmaydigan derazalar, shkaf ichida barcha ishlar, dush, ikki eshikli avtoklav, maxsus kiyim (yopiq xalat, respirator). Yagona kirish va qat'iy nazorat. [1, 2]",
+    "BSL-4: alohida bino yoki izolyatsiyalangan zona, kimyoviy dush, kostyumli (musbat bosimli kostyum) yoki III sinf shkaflari, ikki bosqichli filtrlash, suyuq chiqindini termik yoki kimyoviy ishlov, avtonom hayot ta'minoti. Faqat maxsus tayyorlangan xodimlar. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Sertifikatlash va ekspluatatsiya",
+   "content": [
+    "Yangi yoki o'zgargan laboratoriya foydalanishdan oldin tekshiruv va sertifikatlashdan o'tadi: bosim, havo oqimi, filtr, shkaf, avtoklav. Muntazam texnik xizmat va qayta sertifikatlash (yiliga bir marta) o'tkaziladi. Natijalar hujjatlashtiriladi. [5, 6]",
+    "Yo'riqnomalar, xavfsizlik qo'llanmasi va xodimlar tayyorgarligi ekspluatatsiyaning ajralmas qismi. Ichki audit va muntazam xavfni qayta baholash o'tkaziladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virusologiya laboratoriyasini joylashtirishda biologik xavfsizlik darajasiga mos joy tanlanadi, toza va iflos zonalar bir yo'nalishli oqim bilan ajratiladi, silliq yuvilishi oson sirtlar, boshqariladigan ventilyatsiya va bosim, biologik xavfsizlik shkaflari, avtoklav, gigiena va saqlash xonalari, chiqindi yo'li, belgilar va kirish nazorati ta'minlanadi. BSL-3 va BSL-4 uchun talablar qat'iyroq, laboratoriya sertifikatlanadi va muntazam tekshiriladi. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "World Health Organization. Ebola disease. Fact sheet. https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease"
+ ]
+}

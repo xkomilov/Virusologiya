@@ -1,0 +1,512 @@
+{
+ "141": [
+  {
+   "q": "RNK ning katalitik vazifa, ya'ni ribozim, bajarishiga nima imkon beradi?",
+   "c": "Bir zanjirli egiluvchan tuzilma",
+   "w": [
+    "Ikki zanjirli barqaror tuzilma",
+    "Dezoksiriboza shakari mavjudligi",
+    "Riboza 2'-gidroksil guruhi"
+   ],
+   "x": "«Bir zanjirli tuzilma RNK ni egiluvchan qiladi: u uch o'lchamli shakl olib, katalitik vazifa, ya'ni ribozim, bajarishi mumkin.»"
+  },
+  {
+   "q": "Eukariot mRNK ning barqarorlik va translyatsiyani ta'minlovchi tuzilmalari qaysilar?",
+   "c": "5' qalpoqcha va 3' poli-A dumga",
+   "w": [
+    "3' qalpoqcha va 5' poli-A dumga",
+    "Antikodon va aminokislota uchi",
+    "Peptidiltransferaza markazi va intronlar"
+   ],
+   "x": "«Eukariotlarda mRNK 5' qalpoqcha va 3' poli-A dumga ega, bu barqarorlik va translyatsiyani ta'minlaydi.»"
+  },
+  {
+   "q": "Transport RNK taxminan necha nukleotiddan iborat?",
+   "c": "taxminan 76–90 nukleotid",
+   "w": [
+    "taxminan 22 nukleotid",
+    "taxminan 18 nukleotid",
+    "taxminan 28 nukleotid"
+   ],
+   "x": "«U kichik (taxminan 76–90 nukleotid)»"
+  },
+  {
+   "q": "Hujayra RNK sining 80 foizdan ortig'ini qaysi RNK tashkil qiladi?",
+   "c": "Ribosomal RNK",
+   "w": [
+    "Matritsa RNK",
+    "Transport RNK",
+    "Kichik yadro RNK"
+   ],
+   "x": "«Ribosomal RNK, ya'ni rRNK, ribosomaning asosiy tarkibiy va katalitik qismi. U hujayra RNK sining 80 foizdan ortig'ini tashkil qiladi.»"
+  },
+  {
+   "q": "tRNK antikodoni qaysi tuzilma bilan juftlashadi?",
+   "c": "mRNK kodoni",
+   "w": [
+    "Peptidiltransferaza markazi",
+    "aminoatsil-tRNK sintetaza",
+    "5' qalpoqcha"
+   ],
+   "x": "«Antikodon mRNK kodoni bilan juftlashadi, 3' uchi aminokislota bilan bog'lanadi.»"
+  },
+  {
+   "q": "miRNK va siRNK hosil bo'lishida qaysi ferment ishtirok etadi?",
+   "c": "Dicer fermenti",
+   "w": [
+    "Cas fermenti",
+    "Aminoatsil-tRNK sintetaza",
+    "RNKaza ingibitori"
+   ],
+   "x": "«Ular Dicer fermenti bilan hosil bo'ladi, RISC kompleksiga kiradi.»"
+  },
+  {
+   "q": "Uzun kodlamaydigan RNK kamida qancha nukleotid uzunlikda bo'ladi?",
+   "c": "200 dan ortiq nukleotid",
+   "w": [
+    "80 dan ortiq nukleotid",
+    "taxminan 3–5 nukleotid",
+    "taxminan 22 nukleotid"
+   ],
+   "x": "«Uzun kodlamaydigan RNK (lncRNK) 200 dan ortiq nukleotid uzunlikda, oqsilni kodlamaydi»"
+  },
+  {
+   "q": "XIST lncRNK qaysi jarayonda ishtirok etadi?",
+   "c": "X-xromosoma inaktivatsiyasida",
+   "w": [
+    "Telomerani uzaytirishda",
+    "Transpozonlarni bostirishda",
+    "Peptid bog'ini hosil qilishda"
+   ],
+   "x": "«Ular, ya'ni XIST, X-xromosoma inaktivatsiyasida ishtirok etadi.»"
+  },
+  {
+   "q": "CRISPR RNK bakteriyalarda nimani tanib yo'q qiladi?",
+   "c": "fag DNK sini",
+   "w": [
+    "virus mRNK sini",
+    "hujayra rRNK sini",
+    "transpozon RNK sini"
+   ],
+   "x": "«CRISPR RNK bakteriyalarda fag DNK sini tanib, Cas fermenti yordamida yo'q qiladi.»"
+  },
+  {
+   "q": "mRNK vaksinalarda psevdouridin ishlatilishi qanday natija beradi?",
+   "c": "immun javobni kamaytirib, oqsil sintezini oshiradi",
+   "w": [
+    "immun javobni oshirib, oqsil sintezini kamaytiradi",
+    "gen ifodasini bostirib, translyatsiyani to'xtatadi",
+    "barqarorlikni kamaytirib, gidrolizni oshiradi"
+   ],
+   "x": "«bu immun javobni kamaytirib, oqsil sintezini oshiradi.»"
+  }
+ ],
+ "142": [
+  {
+   "q": "Zika virusining genomi qanday tuzilgan?",
+   "c": "musbat qutbli bir zanjirli RNK",
+   "w": [
+    "manfiy qutbli bir zanjirli RNK",
+    "musbat qutbli ikki zanjirli RNK",
+    "halqasimon bir zanjirli RNK"
+   ],
+   "x": "«musbat qutbli bir zanjirli RNK (taxminan 10,8 ming nukleotid)»"
+  },
+  {
+   "q": "Zika virusining asosiy yuqish yo'li qaysi?",
+   "c": "Aedes chivini chaqishi",
+   "w": [
+    "ona suti orqali yuqish",
+    "qon quyish orqali yuqish",
+    "jinsiy aloqa orqali yuqish"
+   ],
+   "x": "«Asosiy yo'l: zararlangan Aedes chivini chaqishi.»"
+  },
+  {
+   "q": "Zika infeksiyasining inkubatsiya davri qancha?",
+   "c": "3–14 kun",
+   "w": [
+    "2–7 kun",
+    "4–5 kun",
+    "7 kun"
+   ],
+   "x": "«Kasallik 2–7 kun davom etadi. Inkubatsiya 3–14 kun.»"
+  },
+  {
+   "q": "Homiladorlikning qaysi davrida tug'ma Zika sindromi xavfi eng yuqori?",
+   "c": "birinchi trimestrida",
+   "w": [
+    "ikkinchi trimestrida",
+    "uchinchi trimestrida",
+    "ikkinchi-uchinchi trimestrida"
+   ],
+   "x": "«Xavf homiladorlikning birinchi trimestrida eng yuqori.»"
+  },
+  {
+   "q": "Zika tashxisida eng aniq usul qaysi?",
+   "c": "Real vaqtli RT-PZR",
+   "w": [
+    "IgM-capture immunoferment tahlili",
+    "Psevdovirus neytralizatsiya testi",
+    "Hujayra kulturasida virus ajratish"
+   ],
+   "x": "«Eng aniq usul real vaqtli RT-PZR. U Zika virusi RNK sini aniqlaydi, zardob va siydikda, kasallikning birinchi 7 kunida, siydikda 14 kungacha.»"
+  },
+  {
+   "q": "Zika tashxisida eng o'ziga xos serologik usul qaysi?",
+   "c": "Blyashka kamayishi neytralizatsiya testi",
+   "w": [
+    "IgM-capture immunoferment tahlili",
+    "Juft zardoblarda IgG ko'tarilishi",
+    "Multipleks testlar"
+   ],
+   "x": "«Blyashka kamayishi neytralizatsiya testi (PRNT) eng o'ziga xos serologik usul.»"
+  },
+  {
+   "q": "IgM antitelolar kasallikning qaysi kunlaridan paydo bo'ladi?",
+   "c": "4–5 kunlaridan",
+   "w": [
+    "2–7 kunlaridan",
+    "3–14 kunlaridan",
+    "1–2 kunlaridan"
+   ],
+   "x": "«IgM antitelolar kasallikning dastlabki kunlaridan (4–5) paydo bo'ladi va bir necha oy saqlanadi.»"
+  },
+  {
+   "q": "Musbat IgM natija qaysi test bilan tasdiqlanadi?",
+   "c": "Neytralizatsiya testi",
+   "w": [
+    "Real vaqtli RT-PZR",
+    "Virus ajratish va sekvenirlash",
+    "Multipleks testlar"
+   ],
+   "x": "«musbat IgM natija neytralizatsiya testi bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Zika infeksiyasini davolash qanday?",
+   "c": "Qo'llab-quvvatlovchi davo",
+   "w": [
+    "Maxsus antiviral davo",
+    "Aspirin va NSAID",
+    "Insektitsid va repellent"
+   ],
+   "x": "«Zika uchun maxsus antiviral davo yo'q. Davolash qo'llab-quvvatlovchi: dam olish, suyuqlik, isitma va og'riq uchun paratsetamol.»"
+  },
+  {
+   "q": "Zika virusi qaysi xavf guruhiga kiradi?",
+   "c": "Ikkinchi xavf guruhi",
+   "w": [
+    "Birinchi xavf guruhi",
+    "Uchinchi xavf guruhi",
+    "Uchinchi daraja xavfi"
+   ],
+   "x": "«Zika virusi ikkinchi xavf guruhi, laboratoriyada ishlash ikkinchi-uchinchi daraja.»"
+  }
+ ],
+ "143": [
+  {
+   "q": "Qizamiq uchun jamoaviy immunitet chegarasi qancha?",
+   "c": "95 foizga yaqin",
+   "w": [
+    "40–60 foiz",
+    "50 foizga yaqin",
+    "65 foizga yaqin"
+   ],
+   "x": "«Chegara kasallik yuqumlilik darajasiga (R0) bog'liq, masalan, qizamiq uchun 95 foizga yaqin.»"
+  },
+  {
+   "q": "Qizilcha homiladorlikda qaysi sindromga sabab bo'ladi?",
+   "c": "Tug'ma qizilcha sindromi",
+   "w": [
+    "Tug'ma parotit sindromi",
+    "Tug'ma qizamiq sindromi",
+    "Tug'ma gripp sindromi"
+   ],
+   "x": "«Qizilcha homiladorlikda tug'ma qizilcha sindromiga sabab bo'ladi.»"
+  },
+  {
+   "q": "Parotit (tepki) qaysi asoratlar bilan kechadi?",
+   "c": "Meningit, orxit va karlik",
+   "w": [
+    "Pnevmoniya, ensefalit va o'lim",
+    "O'tkir falaj va ensefalit",
+    "Ensefalit va tug'ma qizilcha"
+   ],
+   "x": "«Parotit (tepki) meningit, orxit va karlik asorati bilan.»"
+  },
+  {
+   "q": "Poliomielitga qarshi inyeksion inaktivlangan vaksina kimning nomi bilan ataladi?",
+   "c": "Salk vaksinasi",
+   "w": [
+    "Sabin vaksinasi",
+    "BCG vaksinasi",
+    "HPV vaksinasi"
+   ],
+   "x": "«Og'iz (tirik, Sabin) va inyeksion (inaktivlangan, Salk) vaksinalar ishlatiladi.»"
+  },
+  {
+   "q": "Gepatit B rekombinant vaksinasi necha doza beriladi?",
+   "c": "3 doza",
+   "w": [
+    "2 doza",
+    "4 doza",
+    "5 doza"
+   ],
+   "x": "«gepatit B rekombinant HBsAg vaksina bilan (3 doza, yangi tug'ilganlardan boshlanadi)»"
+  },
+  {
+   "q": "Gripp bilan emlash nima uchun har yili o'tkaziladi?",
+   "c": "shtamm yangilanishi tufayli",
+   "w": [
+    "qamrov pasayishi tufayli",
+    "sovuq zanjir buzilishi tufayli",
+    "dozalar orasidagi masofa tufayli"
+   ],
+   "x": "«Emlash har yili (shtamm yangilanishi tufayli) inaktivlangan, rekombinant yoki tirik burun vaksinalari bilan o'tkaziladi.»"
+  },
+  {
+   "q": "Rotavirus vaksinasining birinchi dozasi qachongacha beriladi?",
+   "c": "15 haftagacha",
+   "w": [
+    "9–14 haftagacha",
+    "50 haftagacha",
+    "65 haftagacha"
+   ],
+   "x": "«Birinchi doza erta (15 haftagacha) beriladi.»"
+  },
+  {
+   "q": "HPV vaksinasi qaysi yoshda eng samarali?",
+   "c": "9–14 yoshda",
+   "w": [
+    "65 yoshda",
+    "50 yoshda",
+    "2–4 yoshda"
+   ],
+   "x": "«HPV vaksinasi (2, 4, 9 valentli) saraton oldi o'zgarishlar va bachadon bo'yni saratonini oldini oladi, 9–14 yoshda eng samarali.»"
+  },
+  {
+   "q": "Belbog'li temiratki vaksinasi kimlarga beriladi?",
+   "c": "50 yoshdan katta odamlarga",
+   "w": [
+    "65 yoshdan katta odamlarga",
+    "homilador ayollarga",
+    "immuniteti susaygan odamlarga"
+   ],
+   "x": "«Belbog'li temiratki uchun alohida vaksina (rekombinant subbirlik) 50 yoshdan katta odamlarga beriladi.»"
+  },
+  {
+   "q": "Tirik vaksinalar qaysi holatlarda berilmaydi?",
+   "c": "Homiladorlik va og'ir immun tanqislikda",
+   "w": [
+    "Yengil kasallik va qoldirilgan dozada",
+    "Qoldirilgan dozalarni davom ettirishda",
+    "Kattalar va sayohatchilar orasida"
+   ],
+   "x": "«Tirik vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi.»"
+  }
+ ],
+ "144": [
+  {
+   "q": "EBV aholining qancha qismini zararlaydi?",
+   "c": "90 foizdan ortig'ini",
+   "w": [
+    "10–20 foizini",
+    "10 foizdan ortig'ini",
+    "20 foizdan ortig'ini"
+   ],
+   "x": "«Virus aholining 90 foizdan ortig'ini zararlaydi va umr bo'yi latent saqlanadi.»"
+  },
+  {
+   "q": "EBV B-limfotsitlarga qaysi retseptor orqali kiradi?",
+   "c": "CD21 (CR2) retseptori",
+   "w": [
+    "CD8 T-hujayra retseptori",
+    "gp42 qobiq retseptori",
+    "EBNA yadro retseptori"
+   ],
+   "x": "«Virus B-limfotsitlarga gp350 orqali CD21 (CR2) retseptoriga bog'lanib kiradi»"
+  },
+  {
+   "q": "Xotira B-hujayralar EBV uchun qanday vazifa bajaradi?",
+   "c": "Virusning umrbod rezervuari",
+   "w": [
+    "Virusning litik faollashuvi",
+    "Virusni tozalash vositasi",
+    "Virusning latent oqsili"
+   ],
+   "x": "«Xotira B-hujayralar virusning umrbod rezervuari.»"
+  },
+  {
+   "q": "EBV ning asosiy yuqish yo'li qaysi?",
+   "c": "So'lak orqali",
+   "w": [
+    "Havo-tomchi yo'li orqali",
+    "Jinsiy yo'l orqali",
+    "Qon quyish orqali"
+   ],
+   "x": "«Asosiy yo'l so'lak orqali»"
+  },
+  {
+   "q": "Infeksion mononukleozning inkubatsiya davri qancha?",
+   "c": "4–6 hafta",
+   "w": [
+    "2–4 hafta",
+    "1–2 hafta",
+    "6 oygacha"
+   ],
+   "x": "«Inkubatsiya 4–6 hafta. Belgilari: isitma, tomoq og'rig'i (tonzillit), bo'yin limfa tugunlarining kattalashishi, holsizlik»"
+  },
+  {
+   "q": "Mononukleozda qon tahlilida atipik mononuklear hujayralar qancha topiladi?",
+   "c": "10 foizdan ko'p",
+   "w": [
+    "20 foizdan ko'p",
+    "90 foizdan ko'p",
+    "4–6 foizdan ko'p"
+   ],
+   "x": "«Qon tahlilida limfotsitoz va atipik mononuklear hujayralar (10 foizdan ko'p) topiladi»"
+  },
+  {
+   "q": "Geterofil antitelolarni aniqlovchi reaksiya qaysi?",
+   "c": "Paul-Bunnell-Davidson reaksiyasi",
+   "w": [
+    "IgG avidligi testi",
+    "Polimeraza zanjir reaksiyasi",
+    "Immunogistokimyo usuli"
+   ],
+   "x": "«Paul-Bunnell-Davidson reaksiyasi yoki tezkor monospot test geterofil antitelolarni»"
+  },
+  {
+   "q": "Birlamchi EBV infeksiyasida serologik natija qanday?",
+   "c": "VCA-IgM musbat, EBNA manfiy",
+   "w": [
+    "VCA-IgG va EBNA musbat",
+    "VCA-IgM manfiy, EBNA musbat",
+    "VCA-IgM manfiy, EBNA manfiy"
+   ],
+   "x": "«Birlamchi infeksiya: VCA-IgM musbat, EBNA manfiy.»"
+  },
+  {
+   "q": "O'sma to'qimasida EBV mavjudligining oltin standarti qaysi usul?",
+   "c": "EBER ga in situ gibridizatsiya",
+   "w": [
+    "EBV DNK PZR",
+    "VCA-IgM serologiyasi",
+    "Geterofil antitelolar testi"
+   ],
+   "x": "«EBER ga in situ gibridizatsiya (EBER-ISH) o'sma to'qimasida EBV mavjudligining oltin standarti.»"
+  },
+  {
+   "q": "Infeksion mononukleoz davosining asosi nima?",
+   "c": "Dam olish va suyuqlik",
+   "w": [
+    "Asiklovir va ampitsillin",
+    "Rituksimab va kortikosteroid",
+    "Antibiotiklar va asiklovir"
+   ],
+   "x": "«Infeksion mononukleoz davosi qo'llab-quvvatlovchi: dam olish, suyuqlik, og'riq va isitma tushiruvchilar.»"
+  }
+ ],
+ "145": [
+  {
+   "q": "Bir kunlik emizikli sichqonlar qaysi viruslarni ajratishda sezgir?",
+   "c": "Kokssaki, quturish va arboviruslar",
+   "w": [
+    "Gripp, gepatit E va Nipax",
+    "Seul xantavirusi va Lassa",
+    "Poliovirus, Ebola va gerpes"
+   ],
+   "x": "«Bir kunlik emizikli sichqonlar kokssaki, quturish va arboviruslarni ajratishda sezgir.»"
+  },
+  {
+   "q": "Ilkislar qaysi tadqiqotlar uchun asosiy model hisoblanadi?",
+   "c": "Gripp tadqiqotlari",
+   "w": [
+    "OIV tadqiqotlari",
+    "Gepatit tadqiqotlari",
+    "Poliomielit tadqiqotlari"
+   ],
+   "x": "«gripp tadqiqotlari uchun asosiy model»"
+  },
+  {
+   "q": "Suriya xomyagi qaysi kasallik tadqiqotlarida o'pka shikastlanishini ko'rsatdi?",
+   "c": "COVID-19 tadqiqotlarida",
+   "w": [
+    "Gerpes tadqiqotlarida",
+    "Quturish tadqiqotlarida",
+    "Kuydirgi tadqiqotlarida"
+   ],
+   "x": "«Xomyaklar COVID-19 tadqiqotlarida o'pka shikastlanishini ko'rsatdi.»"
+  },
+  {
+   "q": "Virus tovuq embrionining qaysi bo'shlig'iga yuboriladi?",
+   "c": "Allantois yoki amnion",
+   "w": [
+    "Miya ichi yoki mushak ichi",
+    "Teri osti yoki tomir ichi",
+    "Burun ichi yoki aerozol"
+   ],
+   "x": "«Virus allantois yoki amnion bo'shlig'iga yuboriladi.»"
+  },
+  {
+   "q": "Gripp viruslarini ko'paytirish uchun qanday yoshdagi tovuq embrioni ishlatiladi?",
+   "c": "9–12 kunlik embrion",
+   "w": [
+    "20–24 kunlik embrion",
+    "1 kunlik embrion",
+    "12/12 kunlik embrion"
+   ],
+   "x": "«Urug'langan tovuq tuxumi (9–12 kunlik embrion) gripp, paramiksoviruslar va ayrim vaksina viruslarini ko'paytirish va ajratishda ishlatiladi.»"
+  },
+  {
+   "q": "3R tamoyilidagi almashtirish nimani anglatadi?",
+   "c": "Muqobil usullar",
+   "w": [
+    "Kerakli minimal soni",
+    "Og'riqsizlantirish",
+    "Gumanitar yakun"
+   ],
+   "x": "«3R tamoyili: almashtirish (muqobil usullar: hujayra kulturasi, kompyuter modeli), kamaytirish (kerakli minimal soni)»"
+  },
+  {
+   "q": "Vivariyda yorug'lik sikli necha soat bo'ladi?",
+   "c": "12/12 soat",
+   "w": [
+    "20–24 soat",
+    "9–12 soat",
+    "12–20 soat"
+   ],
+   "x": "«Hayvonlar vivariy (hayvonxona)da nazorat qilinadigan harorat (20–24 °C), namlik, yorug'lik sikli (12/12 soat)»"
+  },
+  {
+   "q": "SPF hayvonlar qanday bo'lishi kerak?",
+   "c": "Spesifik patogenlardan xoli",
+   "w": [
+    "Karantinsiz joylashtirilgan",
+    "Yashirin infeksiyali",
+    "Inbred toifali"
+   ],
+   "x": "«Hayvonlar spesifik patogenlardan xoli (SPF) bo'lishi kerak, aks holda yashirin infeksiyalar natijani buzadi.»"
+  },
+  {
+   "q": "Qaysi virus maymunlardan yuqadigan zoonoz infeksiya hisoblanadi?",
+   "c": "Maymun B virusi",
+   "w": [
+    "Seul xantavirusi",
+    "Nipax virusi",
+    "Lassa virusi"
+   ],
+   "x": "«zoonoz infeksiyalar (kalamush bilan xantavirus, maymun B virusi)»"
+  },
+  {
+   "q": "Zararlangan hayvon jasadlari qanday yo'q qilinadi?",
+   "c": "Avtoklavlanadi yoki yoqiladi",
+   "w": [
+    "Dezinfeksiya qilinib yuviladi",
+    "Alohida yuqumsiz chiqindi",
+    "Evtanaziya qilinib saqlanadi"
+   ],
+   "x": "«Zararlangan hayvon jasadlari, to'shama va chiqindi yuqumli hisoblanadi, avtoklavlanadi yoki yoqiladi.»"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "number": 89,
+ "title": "89. Laboratoriyada necha kunga yetadigan dezinfeksiyalovchi vositalar zahirasi bo'lishi kerak?.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Dezinfeksiyalovchi vositalar zahirasi laboratoriya ishi uzluksizligi va xavfsizligini ta'minlaydi. Zahira yetarli bo'lmasa, dezinfeksiya va avariya choralarini bajarib bo'lmaydi, bu xodimlar va atrof-muhitga xavf soladi. Zahira miqdori laboratoriya hajmi, xavf darajasi va yetkazib berish imkoniyatiga bog'liq. [1, 2]",
+    "Ushbu mavzuda zahira tushunchasi, ehtiyojni hisoblash, minimal va maksimal darajalar, epidemik zahira, saqlash sharoitlari, muddat, nazorat, avariya zahirasi va xavfsizlik ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Zahira tushunchasi",
+   "content": [
+    "Zahira kundalik ishlatishdan tashqari, ta'minot uzilishi, ehtiyoj ortishi yoki avariya uchun saqlanadigan miqdor. U ikkita qismdan iborat: ish zahirasi (kundalik ishlatiladigan) va xavfsizlik (strategik) zahirasi. Ularning umumiy miqdori ombor qoldig'ini belgilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zahira muddati",
+   "content": [
+    "Aniq kun soni mamlakat va muassasa me'yoriy talablariga bog'liq. Odatda laboratoriya kamida 30 kunlik (bir oylik) ish zahirasini, yuqori xavfli yoki chekka muassasalar esa 60–90 kunlik zahirani saqlashi tavsiya etiladi. Aniq muddat milliy sanitariya qoidalari bo'yicha tekshirilishi kerak. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Ehtiyojni hisoblash",
+   "content": [
+    "Ehtiyoj kunlik sarfdan hisoblanadi: ishchi yuzalarni artish (m² va marta), chiqindi dezinfeksiyasi (litr), qo'l dezinfeksiyasi, avariya uchun zaxira. Dezinfektant konsentrat bo'lsa, tayyor eritma hajmiga qayta hisoblanadi. Kun soniga ko'paytirilib, zahira miqdori topiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ehtiyojga ta'sir etuvchi omillar",
+   "content": [
+    "Namuna soni, xodim soni, ish turi (virus kulturasi, PZR), xonalar maydoni, xavf guruhi, mavsum (epidemiya), yetkazib berish muddati va ombor hajmi. Yuqori xavfli laboratoriyada sarf ancha ko'p. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Minimal va maksimal daraja",
+   "content": [
+    "Minimal daraja (buyurtma nuqtasi) yetkazib berish davrida ishni to'xtatmaslik uchun kerak: yetkazib berish muddati va kunlik sarfning ko'paytmasi. Maksimal daraja saqlash joyi va muddatidan chiqadi. Minimal darajaga yetganda buyurtma beriladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Epidemik zahira",
+   "content": [
+    "Epidemik davrda (gripp, COVID-19, chiqishlar) dezinfektant sarfi bir necha barobar oshadi. Shu sababli oldindan qo'shimcha zahira (masalan, 2–3 barobar) rejalashtiriladi va ta'minot kanallari tayyorlanadi. Bu sog'liqni saqlash tizimi tayyorgarligining bir qismi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Dezinfektant turlari zahirasi",
+   "content": [
+    "Turli vazifalar uchun har xil vositalar kerak: qo'l uchun spirt/antiseptik, yuzalar uchun gipoxlorit yoki kvatner birikma, uskunalar uchun spirt, chiqindi uchun gipoxlorit yoki avtoklavlash, fumigatsiya uchun vodorod peroksid. Har bir tur alohida hisoblanadi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Saqlash sharoitlari",
+   "content": [
+    "Dezinfektantlar yopiq idishda, quruq, salqin, yorug'lik tushmaydigan, shamollanadigan joyda saqlanadi. Gipoxlorit issiqlik va nurda tez buziladi. Spirt yonuvchan, yong'in xavfsizligi qoidalariga amal qilinadi. Turli kimyoviy moddalar (kislota va gipoxlorit) alohida saqlanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Yaroqlilik muddati",
+   "content": [
+    "Tayyor dezinfektantlarning muddati cheklangan: ish eritmasi kunlik (gipoxlorit 24 soat), konsentrat ishlab chiqaruvchi muddati ichida. Eskirgan vositalar samarasiz. Ombor «birinchi kirgan — birinchi chiqadi» (FIFO) tamoyilida yuritiladi. Muddati o'tgan vositalar yo'q qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Ombor nazorati",
+   "content": [
+    "Ombor qoldig'i muntazam (haftalik yoki oylik) sanaladi, jurnal yuritiladi, kirim va chiqim yoziladi. Minimal darajaga yetganda xabar beriladi. Inventarizatsiya yiliga bir marta. Mas'ul xodim belgilanadi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Avariya zahirasi",
+   "content": [
+    "Biologik to'kilish uchun tayyor dezinfektant va yutuvchi material avariya to'plamida har ish joyida bo'ladi. Bu zahira asosiy omborga qo'shimcha va ishlatilsa, darhol to'ldiriladi. To'plam to'liqligi muntazam tekshiriladi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Yetkazib beruvchilar",
+   "content": [
+    "Ishonchli bir nechta yetkazib beruvchi bilan shartnoma ta'minot uzilishi xavfini kamaytiradi. Vositalar sertifikatlangan, virusga qarshi samaradorligi tasdiqlangan bo'lishi kerak. Yetkazib berish muddati va narx hisobga olinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Samaradorlikni tasdiqlash",
+   "content": [
+    "Zahiradagi dezinfektantning samaradorligi virus turi uchun tasdiqlangan bo'lishi kerak (qobiqli va qobiqsiz viruslar). Yangi partiya qabul qilinganda konsentratsiya tekshiriladi (test-chiziqlar). Samarasiz vosita ishlatilmaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Hujjatlashtirish",
+   "content": [
+    "Dezinfektantlar ro'yxati, sertifikatlar, xavfsizlik varaqalari (SDS), ombor jurnali, sarf va buyurtmalar yozib boriladi. Hujjatlar audit uchun tayyor turadi. Zahira rejasi yiliga bir marta ko'rib chiqiladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Xavfsizlik",
+   "content": [
+    "Dezinfektantlar teri va nafas yo'llarini bezovta qiladi. Ular bilan qo'lqop, ko'zoynak, xalat ishlatiladi. Idishlar belgilanadi. To'kilgan dezinfektant tozalanadi. Katta zahira saqlanadigan joyda yong'in va gaz xavfsizligi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Zahirani hisoblash misoli",
+   "content": [
+    "Laboratoriya kuniga 5 litr ishchi gipoxlorit eritmasi ishlatsa, bir oylik zahira 150 litr eritmaga, ya'ni tegishli konsentrat miqdoriga to'g'ri keladi. Spirt, qo'l antiseptigi va avariya zahirasi ham hisoblanadi. Hisobga 20–30 foiz qo'shimcha xavfsizlik zahirasi qo'shiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zahirani to'ldirish rejasi",
+   "content": [
+    "Buyurtma bir vaqtda katta hajmda emas, muntazam beriladi, chunki ko'p saqlash muddati va joy muammosini yaratadi. Yetkazib berish muddati cho'zilsa, zahira darajasi oshiriladi. Rejani rahbariyat tasdiqlaydi va yilda bir marta qayta ko'rib chiqiladi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Zahira va tayyorgarlik",
+   "content": [
+    "Zahira laboratoriya tayyorgarlik rejasining qismi: epidemiya, tabiiy ofat, transport uzilishi holatlari uchun. Rejada kim javobgar, qayerda qo'shimcha manba, qanday almashtirish mumkinligi ko'rsatiladi. Mashqlar zahira yetarliligini sinaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Zahira va dezinfeksiya jadvali",
+   "content": [
+    "Zahira dezinfeksiya jadvali bilan muvofiqlashtiriladi: kunlik, haftalik va oylik tozalash ishlari uchun kerakli vositalar miqdori hisoblanadi. Jadvaldagi har bir ish uchun aniq vosita va hajm belgilanadi. Bu rejalashtirilgan sarf va haqiqiy sarfni solishtirish imkonini beradi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zahirani ishlatish samaradorligi",
+   "content": [
+    "Samarasiz sarfni kamaytirish uchun eritma kerakli konsentratsiyada tayyorlanadi, ortiqcha quyilmaydi, ish tugagach qoldiq to'g'ri tashlanadi. Xodimlarni o'qitish zahiradan oqilona foydalanishga yordam beradi. Sarf va zahira ko'rsatkichlari rahbariyatga muntazam taqdim etiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Zahira bo'yicha tekshiruv va audit",
+   "content": [
+    "Ichki audit zahira yetarliligi, saqlash sharoitlari, muddati va jurnal yuritilishini tekshiradi. Kamchiliklar yozib boriladi, tuzatuvchi harakatlar belgilanadi. Tashqi nazorat (sanitariya xizmati, akkreditatsiya) ham dezinfeksiya ta'minoti haqida so'raydi, shu sababli hujjatlar tayyor turadi. [3, 4]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Laboratoriyada dezinfeksiyalovchi vositalar zahirasi kunlik sarf, xavf darajasi va yetkazib berish muddatidan hisoblanadi: odatda kamida bir oylik, yuqori xavfda va epidemik davrda ko'proq. Aniq muddat milliy me'yoriy talablardan tekshiriladi, saqlash, muddat nazorati, avariya zahirasi va hujjatlashtirish zarur. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "ГОСТ ISO 15189-2015. Лаборатории медицинские. Частные требования к качеству и компетентности; xayrullokomilov.uz/kutubxona, material ID 981, 2015.",
+  "СП 1.3.1285-03. Безопасность работы с микроорганизмами I-II групп патогенности (опасности). Санитарно-эпидемиологические правила; xayrullokomilov.uz/kutubxona, material ID 604, 2003.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "number": 52,
+ "title": "52. Nuklein kislotalarning turlari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Nuklein kislotalar irsiy axborotni saqlash, uzatish va amalga oshirishni ta'minlaydi. Ular nukleotidlardan iborat polimerlardir, ikki asosiy turi DNK va RNK. Viruslar yagona organizmlar guruhi bo'lib, genomi DNK yoki RNK bo'lishi mumkin, bu ularning tasnifi va ko'payishini belgilaydi. [1, 2]",
+    "Ushbu mavzuda nukleotid tuzilishi, DNK va RNK farqlari, RNK turlari, virus genomi variantlari, yuqori tartibli tuzilma, replikatsiya va laborator ahamiyati ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Nukleotid tuzilishi",
+   "content": [
+    "Nukleotid uch qismdan iborat: azotli asos, besh uglerodli qand va fosfat qoldig'i. DNK da qand dezoksiriboza, RNK da riboza. Purin asoslari adenin va guanin, pirimidin asoslari sitozin, timin va uratsil. Timin faqat DNKda, uratsil faqat RNKda bo'ladi. [1, 2]",
+    "Nukleotidlar fosfodiefir bog'lari bilan bog'lanib, qutbli zanjir hosil qiladi: 5' va 3' uchlari bilan. Axborot asoslar ketma-ketligida joylashgan. Zanjirning yo'nalishi replikatsiya va transkripsiyani, shuningdek polimeraza reaksiyasi praymerlarini loyihalashni belgilaydi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "DNK tuzilishi",
+   "content": [
+    "DNK ko'pincha ikki zanjirli spiral, zanjirlar bir-biriga qarama-qarshi yo'nalishda joylashgan va asoslar bir-biri bilan juft bog'lanadi: adenin timin bilan, guanin sitozin bilan. Bu qoida komplementarlik deyiladi. Vatson va Krik modeli shuni tasvirlaydi. [1, 2]",
+    "Hujayralarda DNK yadroda, bakteriyalarda nukleoidda, mitoxondriyalarda joylashgan. U irsiy axborotning barqaror saqlovchisi. Viruslarda DNK bir yoki ikki zanjirli, chiziqli yoki halqasimon bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "RNK tuzilishi",
+   "content": [
+    "RNK odatda bir zanjirli, lekin molekula ichida komplementar qismlar juftlashib ikkilamchi tuzilmalar, ya'ni shpilkalar hosil qiladi. Riboza gidroksil guruhi RNK ni DNK ga nisbatan kimyoviy beqaror qiladi, shuning uchun RNK ko'proq parchalanadi. [1, 2]",
+    "RNK axborotni DNK dan oqsilga uzatishda vositachi va ba'zi hollarda katalitik rol o'ynaydi. RNK namunalari laboratoriyada ribonukleazalar tomonidan oson parchalanadi, shuning uchun saqlash va ajratishda alohida ehtiyot choralari kerak. [2, 4]"
+   ]
+  },
+  {
+   "heading": "RNK turlari",
+   "content": [
+    "Axborot RNKsi, mRNK, genni oqsil sintezi uchun ribosomaga olib boradi. Transport RNKsi aminokislotalarni ribosomaga yetkazadi va kodonni taniydi. Ribosomal RNK ribosoma tarkibiga kirib, oqsil sintezini katalizlaydi. [1, 2]",
+    "Boshqa RNKlar kichik yadro RNKlari ishlov berishda, mikroRNK va kichik interferensiyalovchi RNK gen ifodasini boshqarishda ishtirok etadi. Uzun kodlanmaydigan RNKlar xromatin va transkripsiyani boshqaradi. Viruslar ham o'z mikroRNKlarini ishlab chiqarishi mumkin. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Virus genomi",
+   "content": [
+    "Virus genomi faqat bir turdagi nuklein kislotadan iborat. Viruslar tuzilishiga ko'ra to'rtta asosiy guruhga bo'linadi: bir zanjirli DNK, ikki zanjirli DNK, bir zanjirli RNK va ikki zanjirli RNK. Bir zanjirli RNK musbat yoki manfiy qutbli bo'lishi mumkin. [1, 6]",
+    "Genom bitta bo'lak yoki segmentlardan iborat bo'lishi mumkin: gripp virusida sakkizta, rotavirusda o'n bir segment. Genom kattaligi bir necha ming nukleotiddan bir necha yuz mingga yetadi. Kichik genomlar bir-birini qoplovchi genlarga ega. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Musbat va manfiy qutbli RNK",
+   "content": [
+    "Musbat qutbli RNK, ya'ni plyus-zanjir mRNK vazifasini bajaradi va ribosomada to'g'ridan-to'g'ri oqsilga aylantiriladi. Pikorna-, flavi-, koronaviruslar shu turga kiradi. Ularning RNKsi hujayraga tushganda o'zi yuqumli bo'lishi mumkin. [1, 2]",
+    "Manfiy qutbli RNK oldin komplementar musbat zanjirga ko'chirilishi kerak, shuning uchun virion o'zi polimeraza olib yuradi. Gripp, quturish, qizamiq va Ebola viruslari shunday. Bu farq ko'payish strategiyasi va tashxis usullarida ahamiyatli. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Retroviruslar va teskari transkripsiya",
+   "content": [
+    "Retroviruslarning genomi ikki nusxa musbat bir zanjirli RNK bo'lib, hujayrada teskari transkriptaza yordamida DNKga aylanadi. DNK nusxa hujayra xromosomasiga integraza orqali qo'shiladi va provirus deb ataladi. Bu jarayon OIV ning ko'payishini belgilaydi. [1, 8]",
+    "Gepadnaviruslar ham DNK genomli bo'lsa-da, teskari transkripsiya orqali ko'payadi. Teskari transkriptaza xatolar tuzatilmaydigan ferment, shuning uchun bunday viruslarda mutatsiyalar tez to'planadi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Replikatsiya va transkripsiya",
+   "content": [
+    "DNK replikatsiyasi yarim konservativ: har bir zanjir yangisini sintezlash uchun qolip bo'ladi. DNK polimeraza ishtirokida yangi zanjir 5' dan 3' ga qarab o'sadi. DNKli viruslar ko'pincha hujayra polimerazasidan, ba'zilari o'z polimerazasidan foydalanadi. [1, 2]",
+    "RNKli viruslar o'z RNK-bog'liq RNK polimerazasiga ega, uning tuzatuvchi faolligi kam, shuning uchun mutatsiya tezligi yuqori. Bu gripp va OIV ning tez o'zgaruvchanligini tushuntiradi va vaksina hamda dori chidamliligiga ta'sir qiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotalarni ajratish va aniqlash",
+   "content": [
+    "Laboratoriyada nuklein kislota viruslarning mavjudligini aniqlash uchun ajratiladi. DNK nisbatan barqaror, RNK esa tez parchalanadi, shuning uchun namunani muzlatish yoki stabilizator bilan saqlash zarur. Ajratish usullari lizis, tozalash va elyutsiyadan iborat. [3, 4]",
+    "Aniqlash polimeraza zanjir reaksiyasi, gibridizatsiya, elektroforez va sekvenirlash yordamida bajariladi. RNK virus genomini aniqlash uchun avval teskari transkripsiya qilinadi. Natija genom nusxalari miqdori bilan ifodalanadi. [3, 9]"
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Nuklein kislota turini bilish virusni tasniflash, davolash vositasini tanlash va tashxis usulini belgilashga yordam beradi. Masalan, nukleozid analoglari virus polimerazasini to'xtatadi, gen injeneriyasi esa nuklein kislotalarni boshqarishga asoslanadi. [8, 10]",
+    "RNK vaksinalari mRNK ni lipid nanozarrachalar bilan hujayraga yetkazib, antigenni sintezlatadi. Shu bilan nuklein kislotalar bilimi yangi vaksina platformalarini yaratishda asos bo'ldi. [8, 11]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotalarning kodlash vazifasi",
+   "content": [
+    "Genetik kod nukleotid uchliklari, ya'ni kodonlar asosida aminokislotalarni belgilaydi. Kod universal, ko'p aminokislota bir necha kodon bilan kodlanadi. Bu virus genomidagi bir nuqtali mutatsiyaning har doim ham oqsilni o'zgartirmasligini tushuntiradi. [1, 2]",
+    "Virus oqsillari xo'jayin hujayra ribosomalarida sintezlanadi, shuning uchun virus genomi hujayra kodon afzalligiga moslashadi. Bu xususiyat attenuatsiyalangan vaksinalarni, kodonlarni o'zgartirish yo'li bilan olishda foydalaniladi. [2, 11]"
+   ]
+  },
+  {
+   "heading": "Nuklein kislotalar va qo'shimcha tuzilmalar",
+   "content": [
+    "Nuklein kislotalar oqsillar bilan komplekslar hosil qilib, nukleoprotein deb ataladigan tuzilmalarga aylanadi. Viruslarda nukleokapsid genomning o'rovchi oqsil bilan birikmasidir. Hujayrada DNK giston oqsillari bilan xromatinga o'raladi. [1, 2]",
+    "Ayrim RNK molekulalari fermentativ faollikka ega, ribozimlar deb ataladi. Viroidlar va gepatit D virusi genomi ham shunday xususiyatga ega bo'lib, o'zini kesishi mumkin. Bu hodisa RNK ning evolyutsiyadagi boshlang'ich rolini ko'rsatadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Nuklein kislotalar DNK va RNK turlariga bo'linadi: ular qand, asos va zanjir soni bilan farq qiladi. Viruslar uchun genom turi, qutbliligi va segmentlanishi ko'payish usuli, tasnif, tashxis va dori nishonini belgilaydi. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021."
+ ]
+}

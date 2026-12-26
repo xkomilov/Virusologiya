@@ -1,0 +1,138 @@
+{
+ "number": 91,
+ "title": "91. Viruslar oqsilining sintezi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Virus oqsillari sintezi virus ko'payishining markaziy bosqichi bo'lib, virus genomidan olingan mRNK hujayra ribosomalarida translyatsiya qilinadi. Virus o'z ribosomasiga ega emas, shu sababli hujayra apparatidan foydalanadi. Sintez usuli genom turiga bog'liq va Baltimor tasnifining asosi. [1, 2]",
+    "Ushbu mavzuda virus mRNK hosil qilishning guruhlar bo'yicha yo'llari, translyatsiya boshlanishi, hujayra sintezini bostirish, poliproteinlar va proteolitik ishlov, glikoproteinlar sintezi, ribosomal siljish, regulyator oqsillar, ishlov hamda dori nishonlari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayra apparatidan foydalanish",
+   "content": [
+    "Viruslar oqsil sintezi uchun hujayra ribosomalari, tRNK, aminokislotalar va translyatsiya omillaridan foydalanadi. Faqat virus mRNK si o'z genetik axborotini beradi. Hujayra ichida virus mRNK si hujayra mRNK si bilan raqobatlashadi. [1, 2]",
+    "Virus ko'pincha hujayra sintezini o'z foydasiga o'zgartiradi: hujayra mRNK si degradatsiyasi, translyatsiya omillarining modifikatsiyasi, virus mRNK siga ustunlik beruvchi elementlar. Bu hujayra oqsil sintezining o'chirilishi, ya'ni host shutoff, deyiladi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "mRNK hosil bo'lishi",
+   "content": [
+    "Musbat qutbli RNK viruslarida genom o'zi mRNK vazifasini bajaradi: poliovirus, koronavirus, gepatit C. Manfiy qutbli viruslarda virus polimerazasi genomdan mRNK sintezlaydi: gripp, qizamiq, quturish. Ikki zanjirli RNK viruslarda polimeraza virion ichida mRNK hosil qiladi. [1, 4]",
+    "DNK viruslarida mRNK hujayra yoki virus polimerazasi bilan transkripsiya qilinadi. Retroviruslarda genom DNK ga aylanib, xromosomaga qo'shiladi va hujayra polimerazasi bilan mRNK ga o'tadi. Bu Baltimor guruhlariga bo'linishni belgilaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Translyatsiyaning boshlanishi",
+   "content": [
+    "Eukariot mRNK 5' qalpoqcha orqali ribosomani jalb qiladi. Hujayra eIF4E qalpoqchani taniydi va ribosomani boshlang'ich kodonga olib boradi. Bu qalpoqqa bog'liq translyatsiya ko'p virus mRNK lari uchun ham xos. [2, 3]",
+    "Pikornaviruslar, gepatit C va boshqalar qalpoqchasiz, ichki ribosoma kirish joyi, ya'ni IRES, orqali boshlaydi. IRES murakkab RNK tuzilmasi bo'lib, ribosomani mRNK ichidan bevosita jalb qiladi. Bu hujayra qalpoqqa bog'liq sintezi to'xtaganda ham virus oqsili sintezini ta'minlaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayra sintezini bostirish",
+   "content": [
+    "Pikornaviruslar eIF4G ni virus proteazasi bilan parchalab, hujayra mRNK translyatsiyasini to'xtatadi, IRES esa ishlashda davom etadi. Gripp virusi hujayra mRNK siga bog'liq qalpoqni o'g'irlaydi va hujayra mRNK sini parchalaydi. [2, 3]",
+    "Koronavirus nsp1 oqsili ribosomaga bog'lanib, hujayra mRNK translyatsiyasini bostiradi. Gerpes viruslari ham hujayra mRNK sini parchalaydi. Bu mexanizm virus oqsil sintezi uchun resurs bo'shatadi va interferon ishlab chiqishni ham kamaytiradi. [2, 5]"
+   ]
+  },
+  {
+   "heading": "Poliproteinlar",
+   "content": [
+    "Ko'p viruslar bir mRNK dan uzun poliprotein sintezlaydi, u keyin proteazalar bilan funksional oqsillarga bo'linadi. Pikornaviruslar, flaviviruslar, koronaviruslar, retroviruslar va gepatit C shunday. Bu genom tejamkorligini ta'minlaydi. [1, 2]",
+    "Poliovirus poliproteini P1, P2 va P3 bo'limlarga, so'ng strukturaviy va strukturaviy bo'lmagan oqsillarga ajraladi. Flaviviruslarda virus va hujayra proteazalari birgalikda ishlaydi. Poliprotein sintezi tez va tartibli hosil bo'lishni ta'minlaydi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Proteolitik ishlov",
+   "content": [
+    "Virus proteazalari poliproteinni aniq joylarda qirqadi. Ular, ya'ni 3C pro, 3CLpro, PLpro, NS3, retrovirus proteazasi, dori nishonlari. Proteaza ingibitorlari OIV, gepatit C va COVID-19 davolashda qo'llanadi. [1, 6]",
+    "Ishlov hujayra proteazalari bilan ham bajariladi: gemagglyutinin furin bilan, glikoproteinlar signal peptidaza bilan. Noto'g'ri ishlov yuqumsiz zarrachalarga olib keladi. Proteolitik pishish ko'p virusning yuqumliligi uchun zarur. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Glikoproteinlar sintezi",
+   "content": [
+    "Qobiq glikoproteinlari endoplazmatik to'r ribosomalarida sintezlanadi, signal peptid orqali to'r ichiga kiradi, glikozillanadi, to'g'ri buklanadi, Golji apparatiga o'tadi va hujayra membranasiga yo'naltiriladi. Hujayra chaperonlari yordam beradi. [1, 2]",
+    "Qand zanjirlari virus oqsilining buklanishi, barqarorligi va antigenligini belgilaydi. Glikozillanish ingibitorlari, ya'ni tunikamitsin, virus yig'ilishini buzadi. Bu jarayon qobiqli viruslar uchun xos, qobiqsizlarda yo'q. [2, 8]"
+   ]
+  },
+  {
+   "heading": "Ribosomal siljish va o'qish ramkasi",
+   "content": [
+    "Ayrim viruslar bitta mRNK dan ikki xil oqsil olish uchun ribosomal ramkani siljitadi. Retroviruslarda gag-pol oqsili shunday hosil bo'ladi: ribosoma ba'zan stop-kodonni o'tkazib yuboradi yoki bir nukleotid siljiydi. Koronavirusda ORF1a va ORF1b shunday sintezlanadi. [2, 5]",
+    "Bu mexanizm ikki oqsilning ma'lum nisbatini saqlaydi. Boshqa viruslarda bir mRNK dan bir necha o'qish ramkasi, ichki boshlanish kodonlari, yoki mRNK splaysingi orqali ko'p oqsil hosil bo'ladi. Gripp virusi va OIV da bunday usullar mavjud. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Splaysing va editing",
+   "content": [
+    "DNK viruslari va retroviruslar hujayra splaysing apparatidan foydalanadi: bir birlamchi transkriptdan turli mRNK hosil bo'ladi. OIV da to'liq, bir marta qirqilgan va ko'p qirqilgan mRNKlar mavjud. Rev oqsili to'liq uzunlikdagi RNK chiqishini ta'minlaydi. [1, 2]",
+    "RNK editing, ya'ni polimeraza mRNK ga qo'shimcha nukleotid kiritishi, paramiksoviruslar va Ebola virusida qo'shimcha oqsil, masalan V oqsili, hosil qiladi. Bu usullar virus genomining ixchamligini oshiradi. [2, 4]"
+   ]
+  },
+  {
+   "heading": "Regulyator va strukturaviy oqsillar",
+   "content": [
+    "Virus sintezi odatda ketma-ket: erta oqsillar regulyator va ferment, ya'ni polimeraza, kech oqsillar strukturaviy, ya'ni kapsid va glikoprotein. Bu tartib mRNK transkripsiyasi va regulyator oqsillar tomonidan boshqariladi. [1, 2]",
+    "Gerpesviruslarda erta, oraliq va kech genlar kaskadi, OIV da tat va rev, adenovirusda E1A. Strukturaviy oqsillar ko'p miqdorda sintezlanadi, regulyator esa kam. Nisbat virus yig'ilishining samaradorligini belgilaydi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Oqsillarning transporti va yig'ilishi",
+   "content": [
+    "Yangi sintezlangan oqsillar kerakli joyga, ya'ni yadroga (nukleoprotein, polimeraza), membranaga (glikoprotein) yoki sitoplazmaga (kapsid), yo'naltiriladi. Signal ketma-ketliklar, ya'ni yadro lokalizatsiya signali, transportni belgilaydi. [1, 2]",
+    "Oqsillar yig'ilish joylariga yetib, nuklein kislota bilan birlashadi. Chaperonlar to'g'ri buklanishga yordam beradi. Noto'g'ri buklangan oqsil proteasoma yoki autofagiya bilan yo'q qilinadi. Virus ba'zan bu yo'llarni o'z foydasiga ishlatadi. [2, 3]"
+   ]
+  },
+  {
+   "heading": "Sintez tezligi va miqdori",
+   "content": [
+    "Virus oqsillari hujayrada juda tez sintezlanadi: poliovirus hujayrada bir necha soatda minglab virion hosil qiladi. Tezlik mRNK miqdori, translyatsiya samaradorligi va hujayra resurslariga bog'liq. [1, 2]",
+    "Sintez miqdori virus ko'payishining samaradorligi, ya'ni hosildorlik, bilan bog'liq. Kodon tarkibi virus va xo'jayin kodon afzalligiga mos kelishi kerak. Bu virus xo'jayin doirasiga ham ta'sir qiladi. [2, 7]"
+   ]
+  },
+  {
+   "heading": "Oqsil sintezi va dori nishonlari",
+   "content": [
+    "Viruslar translyatsiya bosqichlarini nishon qiluvchi dorilar bor: proteaza ingibitorlari (OIV, gepatit C, COVID-19), IRES ni nishon qilgan tadqiq dorilar, antisens oligonukleotidlar. Qalpoq o'g'irlashni to'suvchi baloksavir transkripsiyani to'xtatadi. [6, 9]",
+    "Interferon virus oqsil sintezini PKR va RNaza L orqali to'xtatadi. Virus bu javobga qarshi oqsillar ishlab chiqaradi. Shu sababli sintez bosqichi antiviral dori va hujayra himoyasi uchun nishon. [3, 6]"
+   ]
+  },
+  {
+   "heading": "Laborator o'rganish",
+   "content": [
+    "Virus oqsillari sintezi radioaktiv aminokislota qo'shilishi, immunoprecipitatsiya, elektroforez, immunoblot va mass-spektrometriya bilan o'rganiladi. Ribosoma profillash mRNK translyatsiyasini real vaqtda ko'rsatadi. [2, 8]",
+    "Hujayra kulturasida oqsil ifodasi immunofluoressensiya yoki oqim sitometriya bilan aniqlanadi. Bu ma'lumotlar virus ko'payish zanjirini, dori ta'sirini va antigen ifodasini baholashga imkon beradi. [2, 10]"
+   ]
+  },
+  {
+   "heading": "Amaliy ahamiyati",
+   "content": [
+    "Virus oqsillari sintezini bilish vaksina antigenini ifodalash, rekombinant oqsil ishlab chiqarish, dori yaratish va virus patogenezini tushunish uchun muhim. Rekombinant vaksinalar virus oqsilini achitqi, bakteriya yoki hasharot hujayralarida sintezlashga asoslangan. [11, 12]",
+    "mRNK vaksinalar hujayrani virus oqsilini sintezlashga yo'naltiradi. Bu texnologiya oqsil sintezini tushunishning amaliy natijasi. Virus oqsillarining sifati va miqdori vaksina samaradorligini belgilaydi. [5, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Virus oqsillari sintezi hujayra ribosomalarida virus mRNK si translyatsiyasi orqali amalga oshadi. U genom turiga bog'liq, qalpoqqa bog'liq yoki IRES bilan boshlanadi, poliproteinlar proteazalar bilan ishlanadi, hujayra sintezi esa bostiriladi. Bu bosqichlar dori va vaksina yaratishning asosiy nishonlari. [1, 2, 6]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "World Health Organization. Therapeutics and COVID-19: living guideline. Geneva: WHO, 2023.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Simon-Loriere E., Holmes E.C. Why do RNA viruses recombine? Nature Reviews Microbiology, 9: 617-626. DOI: 10.1038/nrmicro2614, 2011.",
+  "World Health Organization. Clinical practice guidelines for influenza. Geneva: WHO, https://www.who.int/publications/i/item/9789240097759, 2024.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021."
+ ]
+}

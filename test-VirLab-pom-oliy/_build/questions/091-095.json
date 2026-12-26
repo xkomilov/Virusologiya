@@ -1,0 +1,512 @@
+{
+ "091": [
+  {
+   "q": "Eritrotsit yuzasidagi qaysi retseptorga virus gemagglyutinini bog'lanadi?",
+   "c": "Sialik kislota",
+   "w": [
+    "Neyraminidaza fermenti",
+    "Bakterial oqsillar",
+    "Qon guruhi antitelolari"
+   ],
+   "x": "«Virus yuzasidagi gemagglyutinin (HA) eritrotsit yuzasidagi retseptorlarga (sialik kislota) bog'lanib, ularni bir-biriga ulaydi.»"
+  },
+  {
+   "q": "Musbat RGA natijasida chuqurchada eritrotsitlar qanday qatlam hosil qiladi?",
+   "c": "Tekis qatlam",
+   "w": [
+    "Dumaloq tugma",
+    "Markazdagi cho'kma",
+    "Gemolizli suyuqlik"
+   ],
+   "x": "«Musbat natija: chuqurchada eritrotsitlar tekis qatlam»"
+  },
+  {
+   "q": "Gemagglyutinatsion titr qanday aniqlanadi?",
+   "c": "Agglyutinatsiya beruvchi eng yuqori suyultirish",
+   "w": [
+    "Agglyutinatsiya beruvchi eng past suyultirish",
+    "Virussiz eritrotsit suyultirishi",
+    "Eritrotsit nazoratining suyultirishi"
+   ],
+   "x": "«Titr - agglyutinatsiya hosil qiluvchi virusning eng yuqori suyultirishi (masalan, 1:256), bu 1 gemagglyutinatsion birlik (GAB) deb olinadi.»"
+  },
+  {
+   "q": "RTGA da agglyutinatsiya bo'lmasa (tugma), bu nimani bildiradi?",
+   "c": "Zardobda antitelolar bor",
+   "w": [
+    "Zardobda antitelolar yo'q",
+    "Zardob nazorati manfiy",
+    "Virus tipi aniqlanmagan"
+   ],
+   "x": "«Agglyutinatsiya bo'lmasa (tugma), zardobda antitelolar bor.»"
+  },
+  {
+   "q": "RTGA uchun antigen miqdorini standartlashtirishda odatda nechta GAB tayyorlanadi?",
+   "c": "4 GAB",
+   "w": [
+    "1 GAB",
+    "1:256 GAB",
+    "3-5 GAB"
+   ],
+   "x": "«Gemagglyutinatsion birlik RTGA uchun antigen miqdorini standartlashtirishga ishlatiladi. Odatda 4 GAB tayyorlanadi.»"
+  },
+  {
+   "q": "Gripp virusining 37 °C da eritrotsitdan ajralishi nima deb ataladi?",
+   "c": "Elyuziya",
+   "w": [
+    "Gemadsorbsiya",
+    "Agglyutinatsiya",
+    "Sensibilizatsiya"
+   ],
+   "x": "«Gripp virusida harorat ta'siri neyraminidaza faolligi tufayli muhim: 37 °C da virus eritrotsitdan ajraladi (elyuziya).»"
+  },
+  {
+   "q": "Zararlangan hujayra kulturasiga eritrotsitlar nima sababdan yopishadi?",
+   "c": "Hujayra yuzasida virus gemagglyutinini bor",
+   "w": [
+    "Hujayra yuzasida neyraminidaza ko'p",
+    "Eritrotsit yuzasida antitelo bor",
+    "Hujayra yuzasida antitelo bor"
+   ],
+   "x": "«eritrotsitlar zararlangan hujayralar yuzasiga yopishadi (gemadsorbsiya), chunki hujayra yuzasida virus gemagglyutinini bor.»"
+  },
+  {
+   "q": "Qizamiq virusi qaysi hayvonning eritrotsitlari bilan reaksiya beradi?",
+   "c": "Maymun",
+   "w": [
+    "Tovuq",
+    "G'oz",
+    "Kalamush"
+   ],
+   "x": "«qizamiq - maymun; parotit - tovuq; arbovirus - g'oz.»"
+  },
+  {
+   "q": "Reaksiya uchun eritrotsit suspenziyasi necha kunlik yangi bo'lishi kerak?",
+   "c": "3-5 kun",
+   "w": [
+    "2-3 kun",
+    "30-60 daqiqa",
+    "1-2 soat"
+   ],
+   "x": "«Suspenziya yangi (3-5 kun) bo'lishi, gemolizsiz bo'lishi kerak.»"
+  },
+  {
+   "q": "Eritrotsitlar fiziologik eritmada necha marta yuviladi?",
+   "c": "3 marta",
+   "w": [
+    "1 marta",
+    "4 marta",
+    "2 marta"
+   ],
+   "x": "«Eritrotsitlar steril qondan (antikoagulyantli) olinib, fiziologik eritmada 3 marta yuviladi (markazdan qochma) va 0,5-1 foizli suspenziya tayyorlanadi.»"
+  }
+ ],
+ "092": [
+  {
+   "q": "Presipitatsiya reaksiyasida qaysi modda cho'kma hosil qiladi?",
+   "c": "Eruvchi antigen",
+   "w": [
+    "Korpuskulyar antigen",
+    "Bakteriya yoki eritrotsit",
+    "Normal zardob"
+   ],
+   "x": "«presipitatsiyada esa eruvchi antigen mayda molekula sifatida cho'kadi.»"
+  },
+  {
+   "q": "Xalqa presipitatsiyada tor probirkaga avval nima quyiladi?",
+   "c": "Immun zardob",
+   "w": [
+    "Antigen ekstrakti",
+    "Fiziologik eritma",
+    "Normal zardob"
+   ],
+   "x": "«Tor probirkaga (diametri 2-3 mm) avval immun zardob quyiladi, uning ustiga antigen ehtiyotkorlik bilan qatlam qilib qo'shiladi.»"
+  },
+  {
+   "q": "Xalqa presipitatsiyada oq loyqa xalqa qayerda hosil bo'ladi?",
+   "c": "Ikki suyuqlik chegarasida",
+   "w": [
+    "Probirka devori bo'ylab",
+    "Normal zardob chegarasida",
+    "Antigen va nazorat chegarasida"
+   ],
+   "x": "«Ikkala suyuqlik chegarasida diffuziya natijasida optimal konsentratsiya yuzaga kelib, oq loyqa xalqa hosil bo'ladi.»"
+  },
+  {
+   "q": "Askoli termoprecipitatsiya reaksiyasi qaysi infeksiya antigenini aniqlaydi?",
+   "c": "Kuydirgi antigenini",
+   "w": [
+    "Streptokokk antigenini",
+    "Pnevmokokk antigenini",
+    "Meningokokk antigenini"
+   ],
+   "x": "«Askoli termoprecipitatsiya reaksiyasi kuydirgi antigenini jun, teri, go'sht kabi materialdan aniqlash uchun ishlatiladi.»"
+  },
+  {
+   "q": "Lensfild reaksiyasi streptokokklarning nimasini tasniflaydi?",
+   "c": "Guruhlarini",
+   "w": [
+    "Kapsulalarini",
+    "Toksinlarini",
+    "Sporalarini"
+   ],
+   "x": "«Bu streptokokkni A, B, C, G va boshqa guruhlarga tasniflaydi (Lensfild bo'yicha).»"
+  },
+  {
+   "q": "Antigen uchun material fiziologik eritma bilan qancha vaqt ekstraksiya qilinadi?",
+   "c": "12-18 soat",
+   "w": [
+    "1-3 daqiqa",
+    "15-30 daqiqa",
+    "30 daqiqagacha"
+   ],
+   "x": "«Tekshirilayotgan material (teri, jun, go'sht, tuproq) maydalanib, fiziologik eritma bilan 12-18 soat ekstraksiya qilinadi, filtrlanadi va tiniq filtrat olinadi.»"
+  },
+  {
+   "q": "Antitelo ko'p bo'lganda qaysi zona hosil bo'ladi?",
+   "c": "Prozon",
+   "w": [
+    "Postzon",
+    "Ekvivalent zona",
+    "Optimal zona"
+   ],
+   "x": "«Antitelo ko'p bo'lsa (prozon) yoki antigen ko'p bo'lsa (postzon), cho'kma kam yoki yo'q bo'ladi»"
+  },
+  {
+   "q": "Sud tibbiyotida presipitatsiya nimani aniqlaydi?",
+   "c": "Qon izlari turini",
+   "w": [
+    "Streptokokk guruhini",
+    "Kuydirgi sporalarini",
+    "Antigen faolligini"
+   ],
+   "x": "«Presipitatsiya qon, to'qima izlari qaysi turga (odam, hayvon) tegishli ekanligini aniqlaydi.»"
+  },
+  {
+   "q": "Kuydirgi gumonida natija darhol qaysi xizmatga xabar qilinadi?",
+   "c": "Sanitariya xizmatiga",
+   "w": [
+    "Sud-tibbiy ekspertizaga",
+    "Oziq-ovqat ekspertizasiga",
+    "Nazorat laboratoriyasiga"
+   ],
+   "x": "«Kuydirgi gumonida natija darhol sanitariya-epidemiologiya xizmatiga xabar qilinadi.»"
+  },
+  {
+   "q": "Xalqa presipitatsiyada titr qanday belgilanadi?",
+   "c": "Xalqa beruvchi eng yuqori suyultirish",
+   "w": [
+    "Xalqa beruvchi eng past suyultirish",
+    "Xalqa beruvchi eng kam antigen",
+    "Zardob nazoratining suyultirishi"
+   ],
+   "x": "«Antigen yoki zardob ketma-ket ikki barobar suyultirilib, xalqa beradigan eng yuqori suyultirish titr deb belgilanadi.»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Gelda presipitat chizig'i qaysi zonada paydo bo'ladi?",
+   "c": "Ekvivalentlik zonasida",
+   "w": [
+    "Chuqurcha markazida",
+    "Diffuziya zonasida",
+    "Antigen zonasida"
+   ],
+   "x": "«Gelda antigen va antitelo bir-biriga diffuziyalanadi, ekvivalentlik zonasida immun majmua hosil bo'lib, presipitat chizig'i paydo bo'ladi.»"
+  },
+  {
+   "q": "Ouxterlon usulida markaziy chuqurchaga nima solinadi?",
+   "c": "Zardob",
+   "w": [
+    "Antigenlar",
+    "Agaroza gel",
+    "Bufer eritma"
+   ],
+   "x": "«Markaziy chuqurchaga zardob, atrofdagilarga antigenlar solinadi.»"
+  },
+  {
+   "q": "Ouxterlon usulida chiziqlarning kesishmasdan o'tishi nimani bildiradi?",
+   "c": "Antigenlarning farqini",
+   "w": [
+    "Antigenlarning bir xilligini",
+    "Qisman o'xshashlikni",
+    "Antigen miqdorini"
+   ],
+   "x": "«Chiziq birlashishi antigenlarning bir xilligini (identiklik), chiziqlar kesishmasdan o'tishi ularning farqini, shpor hosil bo'lishi qisman o'xshashlikni ko'rsatadi.»"
+  },
+  {
+   "q": "Radial immundiffuziyada presipitat halqa diametri nimaga mutanosib?",
+   "c": "Antigen miqdoriga",
+   "w": [
+    "Gel qalinligiga",
+    "Antitelo miqdoriga",
+    "Zardob miqdoriga"
+   ],
+   "x": "«Antigen atrofida presipitat halqa hosil bo'ladi, uning diametri antigen miqdoriga mutanosib.»"
+  },
+  {
+   "q": "Immunoelektroforezda antigenlar avval qanday usulda ajratiladi?",
+   "c": "Elektroforez",
+   "w": [
+    "Diffuziya",
+    "Dezinfeksiya",
+    "Fotosurat"
+   ],
+   "x": "«Antigenlar elektr maydonida gelda ajratiladi (elektroforez), so'ng ariqchaga zardob qo'yilib, diffuziya natijasida presipitat yoylari hosil bo'ladi.»"
+  },
+  {
+   "q": "Elek reaksiyasi difteriya tayoqchasining qaysi xususiyatini aniqlaydi?",
+   "c": "Toksin hosil qilishini",
+   "w": [
+    "Kapsula hosil qilishini",
+    "Antitelo hosil qilishini",
+    "Immun majmua hosil qilishini"
+   ],
+   "x": "«Elek reaksiyasi difteriya tayoqchasining toksin hosil qilish xususiyatini (toksigenligini) agarda in vitro aniqlaydi.»"
+  },
+  {
+   "q": "Elek reaksiyasida idish qancha vaqt inkubatsiya qilinadi?",
+   "c": "24-48 soat",
+   "w": [
+    "24-72 soat",
+    "30-60 daqiqa",
+    "1-3 kunda"
+   ],
+   "x": "«Idish 37 °C da 24-48 soat inkubatsiya qilinadi.»"
+  },
+  {
+   "q": "Elek reaksiyasida chiziqlar bo'lmasa, shtamm qanday hisoblanadi?",
+   "c": "Atoksigen shtamm",
+   "w": [
+    "Toksigen shtamm",
+    "Nazorat shtamm",
+    "Aralash shtamm"
+   ],
+   "x": "«Chiziqlar bo'lmasa, shtamm atoksigen.»"
+  },
+  {
+   "q": "Qaysi usul zardobdagi IgG, IgA, IgM miqdorini aniqlaydi?",
+   "c": "Radial immundiffuziya",
+   "w": [
+    "Ouxterlon usuli",
+    "Oudin bir tomonlama usul",
+    "Elek reaksiyasi"
+   ],
+   "x": "«Radial immundiffuziya zardobdagi IgG, IgA, IgM miqdorini aniqlaydi.»"
+  },
+  {
+   "q": "Qarama-qarshi immunoelektroforezni hozir qaysi usul siqib chiqargan?",
+   "c": "ELISA",
+   "w": [
+    "Manchini usuli",
+    "Immunoelektroforez",
+    "Presipitat bo'yash"
+   ],
+   "x": "«Bu usul HBsAg kabi antigenlarni tezkor aniqlashda ishlatilgan. Hozir ELISA siqib chiqargan.»"
+  }
+ ],
+ "094": [
+  {
+   "q": "KBR da qaysi holatda reaksiya musbat hisoblanadi?",
+   "c": "Gemoliz bo'lmasa",
+   "w": [
+    "Gemoliz to'liq bo'lsa",
+    "Suyuqlik qizil bo'lsa",
+    "Cho'kma yo'q bo'lsa"
+   ],
+   "x": "«Komplement bog'langanini indikator tizim (eritrotsit va gemolitik zardob) ko'rsatadi: gemoliz bo'lmasa, reaksiya musbat.»"
+  },
+  {
+   "q": "Komplement 56 °C da qancha vaqtda inaktivlanadi?",
+   "c": "30 daqiqada",
+   "w": [
+    "1 soat",
+    "18 soat",
+    "1-3 daqiqada"
+   ],
+   "x": "«Komplement termolabil: 56 °C da 30 daqiqada inaktivlanadi.»"
+  },
+  {
+   "q": "Komplement qaysi hayvon zardobidan olinadi?",
+   "c": "Dengiz cho'chqasi zardobidan",
+   "w": [
+    "Immunizatsiya qilingan quyondan",
+    "Bemor zardobidan",
+    "Gemolitik zardobdan"
+   ],
+   "x": "«Reaksiyada 1,5-2 doza qo'llanadi. Komplement yangi dengiz cho'chqasi zardobidan olinadi.»"
+  },
+  {
+   "q": "KBR ning indikator tizimi nimadan iborat?",
+   "c": "Qo'y eritrotsitlari va gemolizin",
+   "w": [
+    "Antigen va bemor zardobi",
+    "Bemor zardobi va komplement",
+    "Gemolizin va dengiz cho'chqasi"
+   ],
+   "x": "«Ikkinchi (indikator) tizim: qo'y eritrotsitlari va gemolizin (gemolitik zardob).»"
+  },
+  {
+   "q": "Bemor zardobini 56 °C da qizdirishdan maqsad nima?",
+   "c": "Zardob komplementi yo'qotiladi",
+   "w": [
+    "Antitelolar inaktivlanadi",
+    "Gemolizin inaktivlanadi",
+    "Eritrotsitlar sensibilizatsiyalanadi"
+   ],
+   "x": "«Bemor zardobi 56 °C da 30 daqiqa qizdiriladi, o'z komplementi yo'qotiladi, aks holda u reaksiyaga xalaqit beradi.»"
+  },
+  {
+   "q": "Komplement nechta oqsildan iborat tizim?",
+   "c": "30 dan ortiq oqsil",
+   "w": [
+    "3 dan ortiq oqsil",
+    "10 dan ortiq oqsil",
+    "56 dan ortiq oqsil"
+   ],
+   "x": "«Komplement - qon zardobida mavjud 30 dan ortiq oqsildan iborat tizim bo'lib, faollashganda ketma-ket kaskad hosil qiladi.»"
+  },
+  {
+   "q": "Vassermann reaksiyasi qaysi kasallik serodiagnostikasi uchun birinchi KBR edi?",
+   "c": "Zaxm serodiagnostikasi",
+   "w": [
+    "Bruselloz serodiagnostikasi",
+    "Tulyaremiya serodiagnostikasi",
+    "Leptospiroz serodiagnostikasi"
+   ],
+   "x": "«Vassermann reaksiyasi (1906) zaxm serodiagnostikasi uchun birinchi KBR edi»"
+  },
+  {
+   "q": "Antikomplementar ta'sirni qaysi nazorat probirkasi aniqlaydi?",
+   "c": "Zardob nazorati",
+   "w": [
+    "Antigen nazorati",
+    "Komplement nazorati",
+    "Eritrotsit nazorati"
+   ],
+   "x": "«Zardob nazorati (antigensiz) antikomplementar ta'sirni, antigen nazorati (zardobsiz) o'z-o'zidan bog'lanishni»"
+  },
+  {
+   "q": "Reaksiyada gemolizinning necha dozasi ishlatiladi?",
+   "c": "3 doza",
+   "w": [
+    "1 doza",
+    "1,5-2 doza",
+    "4 doza"
+   ],
+   "x": "«Gemoliz beradigan eng yuqori suyultirish gemolizin titri, uning 3 doza ishlatiladi.»"
+  },
+  {
+   "q": "Ko'p infeksiyalarda KBR o'rniga qaysi usullar ishlatiladi?",
+   "c": "ELISA va PZR",
+   "w": [
+    "RPR va VDRL",
+    "TPHA va FTA-abs",
+    "Gemolizin va komplement"
+   ],
+   "x": "«Hozirgi kunda ko'p infeksiyalarda ELISA, immunoxemilyuminessensiya va PZR KBR o'rniga ishlatiladi»"
+  }
+ ],
+ "095": [
+  {
+   "q": "Qaysi biopreparatlar faol immunitet hosil qiladi?",
+   "c": "Vaksinalar",
+   "w": [
+    "Immun zardoblar",
+    "Immunoglobulinlar",
+    "Bakteriofaglar"
+   ],
+   "x": "«Vaksinalar - faol immunitet hosil qiluvchi preparatlar. Ular tirik susaytirilgan, o'ldirilgan (inaktivlangan), anatoksin, subbirlik (kimyoviy), rekombinant, konyugat, DNK va mRNK, vektorli turlarga bo'linadi.»"
+  },
+  {
+   "q": "Anatoksinlar qanday preparatlar?",
+   "c": "Zararsizlantirilgan toksinlar",
+   "w": [
+    "O'ldirilgan bakteriyalar",
+    "Susaytirilgan viruslar",
+    "Tozalangan antitelolar"
+   ],
+   "x": "«Anatoksinlar - formalin bilan zararsizlantirilgan, antigenligi saqlangan toksinlar (difteriya, qoqshol, botulizm).»"
+  },
+  {
+   "q": "Qaysi kasallikka qarshi vaksina tirik susaytirilgan turga kiradi?",
+   "c": "Sariq isitma",
+   "w": [
+    "Gepatit A",
+    "Polio IPV",
+    "Pnevmokokk polisaxarid"
+   ],
+   "x": "«Tirik susaytirilgan vaksinalar (BCG, qizamiq, qizilcha, parotit, suvchechak, sariq isitma, og'iz polio)»"
+  },
+  {
+   "q": "Tirik vaksinalar qanday immunitet beradi?",
+   "c": "Kuchli va uzoq immunitet",
+   "w": [
+    "Qisqa muddatli immunitet",
+    "Antitoksik immunitet",
+    "Tezkor immunitet"
+   ],
+   "x": "«Kuchli va uzoq immunitet beradi, odatda bir-ikki doza yetarli.»"
+  },
+  {
+   "q": "Immun zardoblar qanday immunitet beradi?",
+   "c": "Passiv immunitet",
+   "w": [
+    "Faol immunitet",
+    "Uzoq muddatli immunitet",
+    "Immun xotira"
+   ],
+   "x": "«Antitoksik (difteriya, qoqshol, botulizm, gangrena), antibakterial va antiviral zardoblar. Ular passiv immunitet beradi va davolash uchun tezkor.»"
+  },
+  {
+   "q": "Bakteriofaglar qanday vositalar?",
+   "c": "Tanlab eritadigan viruslar",
+   "w": [
+    "Tirik foydali bakteriyalar",
+    "Tozalangan antitelo preparatlari",
+    "Bitta antigenga xos antitelolar"
+   ],
+   "x": "«Bakteriofaglar - bakteriyalarni tanlab eritadigan viruslar. Ular dizenteriya, salmonellyoz, stafilokokk, koli, psevdomonad infeksiyalarini davolash va profilaktikasida»"
+  },
+  {
+   "q": "Monoklonal antitelolar nechta antigenga xos?",
+   "c": "Bitta antigenga",
+   "w": [
+    "Faol antigenga",
+    "Ko'p antigenlarga",
+    "Tirik antigenga"
+   ],
+   "x": "«Monoklonal antitelolar bitta antigenga xos, ko'p qo'llanish sohasi bor»"
+  },
+  {
+   "q": "Qaysi preparatlar immun javobni susaytiradi?",
+   "c": "Immunosupressorlar",
+   "w": [
+    "Immunostimulyatorlar",
+    "Interferonlar",
+    "Diagnostikumlar"
+   ],
+   "x": "«Immunomodulyatorlar immun javobni kuchaytiradi (immunostimulyatorlar) yoki susaytiradi (immunosupressorlar).»"
+  },
+  {
+   "q": "Passiv immunoprofilaktika qanday himoya beradi?",
+   "c": "Tezkor, qisqa muddatli himoya",
+   "w": [
+    "Uzoq muddatli himoya",
+    "Kuchli va uzoq himoya",
+    "Sekin, uzoq muddatli himoya"
+   ],
+   "x": "«Faol immunoprofilaktika (vaksinatsiya) uzoq muddatli himoya beradi. Passiv immunoprofilaktika (immunoglobulin, zardob) tezkor, qisqa muddatli.»"
+  },
+  {
+   "q": "Faol-passiv immunoprofilaktika qaysi kasallikda qo'llanadi?",
+   "c": "Qoqshol",
+   "w": [
+    "Qizamiq",
+    "Qizilcha",
+    "Parotit"
+   ],
+   "x": "«Faol-passiv usul (qoqshol, quturish, gepatit B) kontaktdan keyin ikkalasini qo'shadi.»"
+  }
+ ]
+}

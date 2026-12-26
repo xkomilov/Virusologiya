@@ -1,0 +1,188 @@
+{
+ "number": 121,
+ "title": "121. Streptokokklarning morfologiyasi va biologik xossalari.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Streptokokklar (Streptococcus) - grammusbat, sharsimon yoki ovalsimon, zanjir yoki juft shaklida joylashadigan, katalaza-manfiy bakteriyalar. Ular odam va hayvonlar mikroflorasi a'zosi, ayrim turlari angina, rojista, skarlatina, sepsis, pnevmoniya, revmatizm kabi kasalliklar chaqiradi. [1, 2]",
+    "Ushbu mavzuda streptokokklarning tasnifi, morfologiyasi, madaniy, biokimyoviy, antigen xossalari, gemoliz turlari, chidamliligi va patogenlik omillari ketma-ket ko'rib chiqiladi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tasnif",
+   "content": [
+    "Streptokokklar gemoliz turi (alfa, beta, gamma), Lensfild bo'yicha guruhlar (A, B, C, D, G va boshqa, hujayra devori C-polisaxaridi asosida) va biokimyoviy xossalar bilan tasniflanadi. Odam uchun eng muhimi: S. pyogenes (A guruh), S. agalactiae (B), S. pneumoniae, viridans guruhi, enterokokklar. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Morfologiya",
+   "content": [
+    "Streptokokklar diametri 0,5-1 mkm, sharsimon yoki ovalsimon, bo'linish bir tekislikda bo'lgani uchun zanjir (suyuq muhitda uzun), juft yoki yakka bo'ladi. Harakatsiz, spora hosil qilmaydi, grammusbat. Kapsula (A guruhida gialuron) bo'lishi mumkin. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Hujayra devori",
+   "content": [
+    "Hujayra devori peptidoglikan, guruhga xos C-polisaxarid, M, T va R oqsillaridan iborat. M oqsili A guruh streptokokkining asosiy virulentlik omili: fagotsitozga qarshi turadi, 100 dan ortiq serotipga ega. Lipoteyxoy kislota adgeziyada ishtirok etadi. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Madaniy xossalari",
+   "content": [
+    "Streptokokklar fakultativ anaerob, 37 °C da o'sadi, oziq muhitga talabchan (qon, zardob, glyukoza qo'shiladi). Qonli agarda kichik (0,5-1 mm), tiniq, quruq koloniyalar hosil qiladi. Suyuq muhitda tubida cho'kma beradi (zanjirlar). CO2 o'sishni yaxshilaydi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Gemoliz turlari",
+   "content": [
+    "Qonli agarda: alfa-gemoliz (to'liqsiz, yashil zona - viridans, pnevmokokk), beta-gemoliz (to'liq, tiniq zona - S. pyogenes, S. agalactiae) va gamma (gemoliz yo'q - enterokokk, ayrim viridans). Gemoliz streptolizin O va S ishlab chiqarilishi bilan bog'liq. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Lensfild tasnifi",
+   "content": [
+    "Lensfild bo'yicha beta-gemolitik streptokokklar hujayra devori C-polisaxaridi antigeniga qarab A, B, C, D, F, G va boshqa guruhlarga bo'linadi. Guruh xos zardob bilan presipitatsiya yoki lateks-agglyutinatsiya orqali aniqlanadi. Odamda A guruh ustun. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Serotiplash",
+   "content": [
+    "A guruh streptokokklari M oqsili (100 dan ortiq tip), T-agglyutinatsiya va emm-gen sekvenslash bilan tiplanadi. Serotip epidemiologik tahlil (qaysi tip qaysi kasallik: revmatizm, glomerulonefrit) va chiqishlarni tekshirishda qo'llanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Biokimyoviy xossalari",
+   "content": [
+    "Streptokokklar saxarolitik: glyukoza, laktoza, saxarozani kislotagacha parchalaydi, katalaza va oksidaza manfiy. S. pyogenes pirrolidonil-arilamidaza (PYR) musbat, bacitracinga sezgir; S. agalactiae CAMP-testi musbat, gippurat gidrolizi musbat; enterokokk safro-eskulin musbat. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Optoxin va safro sinamasi",
+   "content": [
+    "Pnevmokokk optoxinga sezgir va safroda eriydi, viridans streptokokklar chidamli. Bu alfa-gemolitik streptokokklarni ajratadigan klassik test. Optoxin disklari qonli agarda koloniya atrofida o'sish zonasi hosil qiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Bacitracin sinamasi",
+   "content": [
+    "A guruh streptokokklar bacitracin (0,04 birlik) diskiga sezgir (zona), boshqa beta-gemolitik streptokokklar chidamli. Bu A guruhini taxminiy aniqlashning oddiy va arzon usuli. PYR testi bilan birga qo'llanadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "CAMP-test",
+   "content": [
+    "B guruh streptokokklari (S. agalactiae) stafilokokk beta-gemolizini kuchaytiradi (CAMP omili): ikki kultura perpendikulyar ekilganda o'q shaklidagi zona hosil bo'ladi. Bu chaqaloq sepsisi va meningiti sababchisini aniqlashda ishlatiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Toksinlar va fermentlar",
+   "content": [
+    "S. pyogenes virulentlik omillari: M oqsili, kapsula (gialuron), streptolizinlar (O va S), eritrogen (pirogen ekzotoksin A, B, C - skarlatina), streptokinaza (fibrinolizin), gialuronidaza, DNK-aza, S5a peptidaza, superantigenlar. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Streptolizinlar",
+   "content": [
+    "Streptolizin O (kislorodga sezgir, antigen, ASLO titri tashxisda) va streptolizin S (kislorodga chidamli, antigen emas) eritrotsit, leykotsit va trombotsitlarni eritadi. Qonli agarda beta-gemoliz beradi. ASLO titri streptokokk infeksiyasi va revmatizmni tasdiqlaydi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Eritrogen toksin",
+   "content": [
+    "Pirogen (eritrogen) ekzotoksin A, B, C superantigen xususiyatli, bakteriofag genlari bilan kodlanadi. Skarlatinada toshma va isitma chaqiradi. Toksik shok sindromi va nekrotik fasiitda ham ishtirok etadi. Dik reaksiyasi bilan sezuvchanlik aniqlangan. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Streptokinaza va gialuronidaza",
+   "content": [
+    "Streptokinaza plazminogenni plazminga aylantirib, fibrinni eritadi va infeksiyani tarqatadi. Gialuronidaza to'qima bog'lovchi moddasini parchalaydi. Streptokinaza miokard infarkti va tromboembolizmda tromboliz uchun dori sifatida ham ishlatiladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Chidamlilik",
+   "content": [
+    "Streptokokklar tashqi muhitda kam chidamli: 60 °C da 30 daqiqada, qaynatishda va dezinfektantlarda tez o'ladi. Quritilgan balg'am va yiringda hafta davomida saqlanishi mumkin. Sovuqqa chidamli. A guruh penitsillinga hali ham sezgir. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Antibiotikka sezgirlik",
+   "content": [
+    "A guruh streptokokklar benzilpenitsillin va aminopenitsillinlarga sezgir (chidamlilik kuzatilmagan). Makrolid va klindamitsinga chidamlilik ortmoqda. Pnevmokokk va enterokokkda chidamlilik ko'proq. Sezgirlik doimiy kuzatiladi. [7, 9]"
+   ]
+  },
+  {
+   "heading": "Genetika",
+   "content": [
+    "Streptokokklarda toksin va virulentlik genlari bakteriofag, transpozon va plazmidalarda joylashgan, gorizontal ko'chib o'tadi. Transformatsiya pnevmokokkda kashf etilgan (Grifit, Everi). Genomni sekvenslash klon va chiqishlarni tahlil qilishga yordam beradi. [4, 9]"
+   ]
+  },
+  {
+   "heading": "Tabiiy sharoitda yashash",
+   "content": [
+    "Streptokokklar halqum, burun, teri, ichak va qin mikroflorasi a'zosi. A guruh halqum va teri infeksiyasi sababchisi, tashuvchilik bolalarda 5-20 foiz. B guruh homilador ayolning qinida (20-30 foiz), tug'ruqda chaqaloqqa o'tadi. [1, 8]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya diagnostikasi: mikroskopiya",
+   "content": [
+    "Surtma Gram usulida bo'yalib, zanjir yoki juft grammusbat kokklar ko'rinadi. Yiring va balg'amda leykotsitlar bilan birga topiladi. Zanjirlar suyuq muhitdan olingan kulturada aniq ko'rinadi. Katalaza manfiy bo'lishi stafilokokkdan ajratadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya diagnostikasi: ekish",
+   "content": [
+    "Material qonli agarga (5 foiz qo'y qoni) ekiladi, CO2 ga boy muhitda 37 °C da 24-48 soat. Gemoliz zonasi, koloniya morfologiyasi, katalaza (manfiy), PYR, bacitracin, optoxin, safro-eskulin, lateks guruhlash orqali identifikatsiya qilinadi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tez diagnostik testlar",
+   "content": [
+    "Halqum surtmasidan A guruh streptokokk antigenini tez aniqlash testlari (lateks, immunoxromatografiya) 10-15 daqiqada javob beradi. Manfiy natija bolalarda ekish bilan tasdiqlanadi. PZR ham ishlatiladi. Bu angina tashxisida va antibiotik buyurishda muhim. [3, 5]"
+   ]
+  },
+  {
+   "heading": "Immunitet",
+   "content": [
+    "Streptokokk infeksiyasidan keyin immunitet tip-spesifik (M oqsiliga qarshi antitelolar), shu sababli boshqa tip bilan qayta kasallanish mumkin. Toksinga (eritrogen) antitoksik immunitet skarlatinadan keyin mustahkam. Maxsus emlash yo'q. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Streptokokk va autoimmunitet",
+   "content": [
+    "A guruh streptokokki antigenlari (M oqsili, polisaxarid) yurak, bo'g'im, buyrak to'qimalari bilan kross-reaksiya beradi. Natijada revmatizm, post-streptokokk glomerulonefriti va xoreya rivojlanadi. Sabab - molekulyar mimikriya. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik markerlar",
+   "content": [
+    "Chiqishlarni tekshirishda emm-tiplash, PFGE, MLST va butun genom sekvenslash qo'llanadi. Invaziv A guruh infeksiyalari (nekrotik fasiit, sepsis) kuzatuv ostida. Bu usullar manba va tarqalishni aniqlashga yordam beradi. [4, 8]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Streptokokk kulturasi bilan BSL-2 sharoitida ishlanadi: shkaf, himoya vositalari, qo'l gigienasi, chiqindini avtoklavlash. Halqum surtmasi olishda niqob va qo'lqop kiyiladi. Aerozol hosil bo'lishi kamaytiriladi. [10, 11]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Streptokokklar - zanjir hosil qiluvchi grammusbat, katalaza-manfiy kokklar. Ular gemoliz (alfa, beta, gamma) va Lensfild guruhlari (A, B, C, D va boshqa) bo'yicha tasniflanadi. S. pyogenes M oqsili, streptolizinlar, eritrogen toksin va fermentlar bilan virulent, penitsillinga sezgir. [1, 2, 3]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Houldcroft C.J., Beale M.A., Breuer J. Clinical and biological insights from viral genome sequencing. Nature Reviews Microbiology, 15: 183-192. DOI: 10.1038/nrmicro.2016.182, 2017.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Bulcha J.T., Wang Y., Ma H. et al. Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy, vol. 6. DOI: 10.1038/s41392-021-00487-6, 2021.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}

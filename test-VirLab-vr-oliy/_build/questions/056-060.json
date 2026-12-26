@@ -1,0 +1,512 @@
+{
+ "056": [
+  {
+   "q": "Enteroviruslar virionining diametri qancha?",
+   "c": "virion diametri 22–30 nm",
+   "w": [
+    "diametri 24–34 nm",
+    "virion diametri 30–33 nm",
+    "kubsimon diametri 33–34 nm"
+   ],
+   "x": "«Virion diametri 22–30 nm, kubsimon simmetriyali, lipid qobiqsiz.»"
+  },
+  {
+   "q": "Poliovirusning hujayradagi retseptori qaysi?",
+   "c": "CD155",
+   "w": [
+    "VPg oqsili",
+    "VP1 qismi",
+    "kapsid ingibitori"
+   ],
+   "x": "«Poliovirus uch serotipi bor, retseptori CD155. U ichakda ko'payib, kamdan-kam hollarda qonga va asab tizimiga o'tadi»"
+  },
+  {
+   "q": "Poliovirus sust falajni qaysi neyronlarni zararlab chaqiradi?",
+   "c": "orqa miya old shoxi neyronlarini",
+   "w": [
+    "ichak limfa to'qimasi neyronlarini",
+    "halqum shilliq qavati neyronlarini",
+    "bosh miya old shoxi neyronlarini"
+   ],
+   "x": "«orqa miya old shoxi neyronlarini zararlab sust falaj chaqiradi»"
+  },
+  {
+   "q": "Koksaki A guruhi nechta serotipdan iborat?",
+   "c": "24 serotip",
+   "w": [
+    "oltita serotip",
+    "34 serotip",
+    "uch serotip"
+   ],
+   "x": "«Koksaki A guruhi 24 serotipdan iborat, yangi tug'ilgan sichqonlarda yoyilgan miozit va falaj chaqiradi.»"
+  },
+  {
+   "q": "ECHO viruslari nechta serotipdan iborat?",
+   "c": "34 serotip",
+   "w": [
+    "24 serotip",
+    "oltita serotip",
+    "to'rtta serotip"
+   ],
+   "x": "«ECHO viruslari, ya'ni enteric cytopathogenic human orphan, 34 serotipdan iborat»"
+  },
+  {
+   "q": "Rinoviruslar qanday kasalliklarni chaqiradi?",
+   "c": "shamollash va yuqori nafas yo'llari infeksiyasi",
+   "w": [
+    "gerpangina va qo'l-oyoq-og'iz kasalligi",
+    "aseptik meningit va miokardit",
+    "sust miyelit va falaj"
+   ],
+   "x": "«Ular shamollash va yuqori nafas yo'llari infeksiyasini chaqiradi.»"
+  },
+  {
+   "q": "Sekvenirlash an'anaviy serotiplashni nima sababdan almashtirmoqda?",
+   "c": "neytrallash reaksiyasi qiyin va sekin",
+   "w": [
+    "hujayra kulturasi juda sezgir",
+    "serologiya juft zardobda oson",
+    "genotip aniqlanmaydi"
+   ],
+   "x": "«Sekvenirlash an'anaviy serotiplashni almashtirmoqda, chunki neytrallash reaksiyasi qiyin va sekin.»"
+  },
+  {
+   "q": "Enterovirus D68 qanday xususiyati bilan rinovirusga o'xshaydi?",
+   "c": "kislotaga sezgir",
+   "w": [
+    "kislotaga chidamli",
+    "efirga chidamli",
+    "safro tuzlariga chidamli"
+   ],
+   "x": "«Bu virus kislotaga sezgir, rinovirusga o'xshash.»"
+  },
+  {
+   "q": "Enterovirus 71 boshqa enteroviruslardan qaysi ta'siri bilan farq qiladi?",
+   "c": "neyrotrop ta'siri",
+   "w": [
+    "kislotaga sezgirligi",
+    "yoz-kuz epidemiyasi",
+    "gerpangina keltirishi"
+   ],
+   "x": "«Neyrotrop ta'siri bilan boshqa enteroviruslardan farq qiladi.»"
+  },
+  {
+   "q": "Koksaki B keltirib chiqaradigan plevrodiniya yana qanday ataladi?",
+   "c": "Bornxolm kasalligi",
+   "w": [
+    "qo'l-oyoq-og'iz kasalligi",
+    "gerpangina",
+    "aseptik meningit"
+   ],
+   "x": "«Odamda aseptik meningit, miokardit, perikardit, plevrodiniya (Bornxolm kasalligi) va yangi tug'ilganlarda og'ir tarqalgan infeksiya keltiradi.»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Gepatit B virusi genomida nechta o'qish ramkasi bor?",
+   "c": "to'rtta ramka",
+   "w": [
+    "uchta ramka",
+    "ikki ramka",
+    "bir ramka"
+   ],
+   "x": "«Genom to'rtta qisman bir-birini qoplovchi o'qish ramkasiga ega: S, C, P va X.»"
+  },
+  {
+   "q": "Teskari transkriptazani kodlovchi o'qish ramkasi qaysi?",
+   "c": "P ramka",
+   "w": [
+    "S ramka",
+    "C ramka",
+    "X ramka"
+   ],
+   "x": "«S ramka yuza oqsillarini, C ramka yadro oqsili va e-antigenni, P ramka DNK polimeraza, ya'ni teskari transkriptazani, X ramka regulyator X oqsilni kodlaydi.»"
+  },
+  {
+   "q": "HBeAg qaysi oqsilning qirqilishidan hosil bo'ladi?",
+   "c": "pre-yadro oqsili",
+   "w": [
+    "katta yuza oqsili",
+    "terminal oqsil",
+    "regulyator X oqsili"
+   ],
+   "x": "«Pre-yadro oqsilining qirqilishi HBeAg ni hosil qiladi, u virus faolligining markeri.»"
+  },
+  {
+   "q": "Ikosaedral kapsidni nechta yadro oqsili dimeri yig'adi?",
+   "c": "120 ta dimer",
+   "w": [
+    "100 ta dimer",
+    "50 ta dimer",
+    "8 ta dimer"
+   ],
+   "x": "«Yadro oqsili kapsidni hosil qiladi, 120 ta dimer ikosaedral kapsid yig'adi.»"
+  },
+  {
+   "q": "Gepatit B virusi nega ko'p variantlar, ya'ni kvazituriylar, shaklida mavjud?",
+   "c": "teskari transkriptaza xatolarni tuzatmaydi",
+   "w": [
+    "genom halqasimon shaklda saqlanadi",
+    "yuza oqsili glikozillanadi",
+    "X oqsili ko'payishni boshqaradi"
+   ],
+   "x": "«Teskari transkriptaza xatolarni tuzatmagani uchun virus ko'p variantlar, ya'ni kvazituriylar, shaklida mavjud.»"
+  },
+  {
+   "q": "Virus yadroga kirgach, qisman ikki zanjirli DNK qanday molekulaga aylanadi?",
+   "c": "kovalent yopiq halqasimon DNK",
+   "w": [
+    "integratsiyalangan halqasimon DNK",
+    "manfiy DNK zanjiri",
+    "pregenom RNK"
+   ],
+   "x": "«Virus yadroga kirgach, qisman ikki zanjirli DNK hujayra fermentlari yordamida to'liq ikki zanjirli kovalent yopiq halqasimon DNKga aylanadi.»"
+  },
+  {
+   "q": "Qanday farq bo'lganda gepatit B virusi genomi genotiplarga bo'linadi?",
+   "c": "8 foizdan ortiq",
+   "w": [
+    "3 foizdan ortiq",
+    "50 foizdan ortiq",
+    "100 foizdan ortiq"
+   ],
+   "x": "«Gepatit B virusi genomi ketma-ketligi 8 foizdan ortiq farq qilganda genotiplarga bo'linadi: hozir A dan J gacha.»"
+  },
+  {
+   "q": "Gepatit B virusi DNKsining xromosomaga integratsiyasi nimaga olib keladi?",
+   "c": "saraton xavfini oshiradi",
+   "w": [
+    "replikatsiyani to'xtatadi",
+    "dori chidamliligi bilan bog'liq",
+    "antiviral nishonga aylanadi"
+   ],
+   "x": "«Integratsiya hujayra genomining beqarorligi va onkogen o'zgarishlarga olib kelib, saraton xavfini oshiradi.»"
+  },
+  {
+   "q": "Gepadnaviruslarda teskari transkripsiya qachon bo'ladi?",
+   "c": "virion yig'ilishi vaqtida",
+   "w": [
+    "infeksiyaning boshida",
+    "yadroga kirgach",
+    "genotiplash vaqtida"
+   ],
+   "x": "«Bu jarayon retroviruslarga o'xshaydi, lekin gepadnaviruslarda teskari transkripsiya virion yig'ilishi vaqtida, retroviruslarda esa infeksiyaning boshida bo'ladi.»"
+  },
+  {
+   "q": "Katta yuza oqsili qaysi jarayonda ishtirok etadi?",
+   "c": "hepatotsit retseptoriga bog'lanish",
+   "w": [
+    "kapsid yig'ilishi va transkripsiya",
+    "teskari transkripsiya va kapsid yig'ilishi",
+    "transkripsiyani boshqarish"
+   ],
+   "x": "«Kichik oqsil asosiy HBsAg, katta oqsil hepatotsit retseptoriga bog'lanishda ishtirok etadi.»"
+  }
+ ],
+ "058": [
+  {
+   "q": "Hozirgi gepatit B vaksinasi qanday turga kiradi?",
+   "c": "rekombinant vaksina",
+   "w": [
+    "plazma vaksinasi",
+    "pre-S vaksinasi",
+    "kombinatsiyalangan vaksina"
+   ],
+   "x": "«Hozirgi gepatit B vaksinasi rekombinant, ya'ni gen injeneriyasi bilan olingan yuza antigenidan iborat.»"
+  },
+  {
+   "q": "HBsAg ni sintezlovchi gen vaksina tayyorlashda qaysi hujayraga kiritiladi?",
+   "c": "achitqi hujayrasi",
+   "w": [
+    "plazma hujayrasi",
+    "qon hujayrasi",
+    "donor hujayrasi"
+   ],
+   "x": "«Gen achitqi hujayrasiga kiritiladi, u HBsAg ni sintezlaydi, tozalanib alyuminiy adyuvanti bilan birga vaksina tayyorlanadi.»"
+  },
+  {
+   "q": "Vaksinadan keyin himoya titri qanday bo'ladi?",
+   "c": "10 xalqaro birlik/litrdan yuqori",
+   "w": [
+    "10 xalqaro birlik/litrdan past",
+    "90 xalqaro birlik/litrdan yuqori",
+    "24 xalqaro birlik/litrdan past"
+   ],
+   "x": "«Himoya titri ko'pincha 10 xalqaro birlik/litrdan yuqori.»"
+  },
+  {
+   "q": "Bolalarda emlash qaysi mushakka yuboriladi?",
+   "c": "son mushagi",
+   "w": [
+    "dumba mushagi",
+    "yelka mushagi",
+    "deltasimon mushak"
+   ],
+   "x": "«Bolalarda son mushagi, kattalarda yelka mushagi (deltasimon) tanlanadi.»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqqa birinchi doza qachon beriladi?",
+   "c": "dastlabki 24 soat ichida",
+   "w": [
+    "dastlabki 6 oy ichida",
+    "dastlabki 1 oy ichida",
+    "dastlabki yarim soat ichida"
+   ],
+   "x": "«Tug'ruqdan keyin dastlabki 24 soat ichida birinchi dozaning berilishi onadan bolaga yuqishning oldini olishda hal qiluvchi.»"
+  },
+  {
+   "q": "Emlanganlarning necha foizi yetarli antitelo hosil qilmaydi?",
+   "c": "5–10 foizi",
+   "w": [
+    "90 foizdan ortiq",
+    "10 foizdan past",
+    "1–2 foizi"
+   ],
+   "x": "«Emlanganlarning 5–10 foizi yetarli antitelo hosil qilmaydi.»"
+  },
+  {
+   "q": "Vaksina nega muzlatilmaydi?",
+   "c": "alyuminiy adyuvanti buziladi",
+   "w": [
+    "sovuq zanjir buziladi",
+    "antitelo titri pasayadi",
+    "achitqi hujayrasi buziladi"
+   ],
+   "x": "«Vaksina 2–8 °C da saqlanadi, muzlatilmaydi, chunki alyuminiy adyuvanti buziladi va faolligi pasayadi.»"
+  },
+  {
+   "q": "Emlanmagan odam igna jarohatidan keyin nimalarni oladi?",
+   "c": "immunoglobulin va vaksina dozasi",
+   "w": [
+    "to'liq sxema takrorlanadi",
+    "yuqori doza beriladi",
+    "tekshiruv natijasi kutiladi"
+   ],
+   "x": "«gepatit B immunoglobulini va birinchi vaksina dozasini iloji boricha tezroq, 24 soat ichida oladi.»"
+  },
+  {
+   "q": "Vaksinaning yengil nojo'ya ta'siri qaysi?",
+   "c": "yuborilgan joyda og'riq",
+   "w": [
+    "tarqoq skleroz kasalligi",
+    "surunkali jigar kasalligi",
+    "og'ir allergik reaksiya"
+   ],
+   "x": "«Vaksina xavfsiz, nojo'ya ta'sirlar yengil: yuborilgan joyda og'riq, qizarish, vaqtinchalik isitma.»"
+  },
+  {
+   "q": "Emlashdan keyin bemor qancha vaqt kuzatiladi?",
+   "c": "yarim soat",
+   "w": [
+    "24 soat",
+    "bir oy",
+    "bir-ikki oy"
+   ],
+   "x": "«Emlashdan keyin bemor yarim soat kuzatiladi, chunki og'ir allergik reaksiya darhol rivojlanishi mumkin.»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Tropizm nima?",
+   "c": "ma'lum hujayralarni tanlab zararlash xususiyati",
+   "w": [
+    "to'qimalarda uzoq saqlanish xususiyati",
+    "qon orqali tarqalish xususiyati",
+    "immunitetdan qochish xususiyati"
+   ],
+   "x": "«Tropizm virusning ma'lum hujayra va to'qimalarni tanlab zararlash xususiyatidir.»"
+  },
+  {
+   "q": "Quturish virusining qaysi oqsili vaksina uchun asosiy antigen hisoblanadi?",
+   "c": "glikoprotein",
+   "w": [
+    "dinein motor oqsili",
+    "atsetilxolin retseptori",
+    "Babesh-Negri tanachalari"
+   ],
+   "x": "«Glikoprotein vaksina uchun asosiy antigen, shuning uchun uni o'rganish emlash samaradorligini baholashda muhim.»"
+  },
+  {
+   "q": "Qaysi retseptor nerv-mushak sinapsida joylashgan?",
+   "c": "atsetilxolin retseptori",
+   "w": [
+    "p75 neyrotrofin retseptori",
+    "nerv hujayra adgeziya molekulasi",
+    "dinein motor oqsili"
+   ],
+   "x": "«Atsetilxolin retseptori nerv-mushak sinapsida joylashgan, bu virusning mushakdan nervga o'tishini tushuntiradi.»"
+  },
+  {
+   "q": "Virus neyron tanasiga qaysi transport bilan harakatlanadi?",
+   "c": "retrograd aksonal transport",
+   "w": [
+    "transsinaptik aksonal transport",
+    "eferent aksonal transport",
+    "endosoma transporti"
+   ],
+   "x": "«Retseptor vositali endotsitoz orqali endosomaga tushadi va retrograd aksonal transport bilan neyron tanasiga qarab harakatlanadi.»"
+  },
+  {
+   "q": "Virus mikronaychalar bo'ylab qanday tezlikda harakatlanadi?",
+   "c": "soatiga bir necha millimetr",
+   "w": [
+    "kuniga bir necha millimetr",
+    "oyiga bir necha millimetr",
+    "haftasiga bir necha millimetr"
+   ],
+   "x": "«Harakat dinein motor oqsili yordamida mikronaychalar bo'ylab soatiga bir necha millimetr tezlikda.»"
+  },
+  {
+   "q": "Neyronlardagi asosiy zarar nima bilan bog'liq?",
+   "c": "neyrotransmitterlar va ion kanallari o'zgarishi",
+   "w": [
+    "neyronlarning to'g'ridan-to'g'ri parchalanishi",
+    "immun hujayralar miyaga kirishi",
+    "morfologik shikastlanish"
+   ],
+   "x": "«Asosiy zarar neyrotransmitterlar va ion kanallari o'zgarishi bilan bog'liq.»"
+  },
+  {
+   "q": "So'lak bezlarida virus qaysi hujayralarda ko'p ko'payadi?",
+   "c": "asinus hujayralarida",
+   "w": [
+    "mushak hujayralarida",
+    "T-xelper hujayralarida",
+    "soch ildizi hujayralarida"
+   ],
+   "x": "«So'lak bezlari asinus hujayralarida virus ko'p ko'payib, so'lakka ajraladi.»"
+  },
+  {
+   "q": "Tashxis uchun qaysi material eng ko'p virus saqlaydi?",
+   "c": "miya to'qimasi",
+   "w": [
+    "bo'yin terisi",
+    "shox parda",
+    "soch ildizi"
+   ],
+   "x": "«miya to'qimasi eng ko'p virus saqlaydi, so'lak, shox parda va bo'yin terisi soch ildizi tiriklik davrida olinadi.»"
+  },
+  {
+   "q": "Immunoglobulin jarohat atrofida nima qiladi?",
+   "c": "virusni neytrallaydi",
+   "w": [
+    "faol immunitetni shakllantiradi",
+    "apoptozni bostiradi",
+    "jarohatni yuvish"
+   ],
+   "x": "«immunoglobulin jarohat atrofida virusni neytrallaydi, vaksina esa faol immunitetni shakllantiradi.»"
+  },
+  {
+   "q": "Veziqulyar stomatit virusi kabi rabdoviruslarda tropizm qanday?",
+   "c": "keng tropizm",
+   "w": [
+    "tor neyrotropizm",
+    "ichak tropizmi",
+    "T-xelper tropizmi"
+   ],
+   "x": "«Veziqulyar stomatit virusi kabi boshqa rabdoviruslar keng tropizmga ega, neyronlarga ham, boshqa hujayralarga ham kiradi.»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Odam T-limfotrop virusi genomida qaysi regulyator genlar bor?",
+   "c": "tax va rex",
+   "w": [
+    "gag va pol",
+    "pol va env",
+    "env va tax"
+   ],
+   "x": "«Genom gag, pol, env genlaridan tashqari regulyator genlarni, tax va rex ni kodlaydi.»"
+  },
+  {
+   "q": "Tax oqsili nimani faollashtiradi?",
+   "c": "virus transkripsiyasi va hujayra o'sishi",
+   "w": [
+    "teskari transkriptaza va proteaza",
+    "gag va pol genlari",
+    "gag va env oqsili"
+   ],
+   "x": "«Tax oqsili virus transkripsiyasini va hujayra o'sishini faollashtiradi, bu onkogen ta'sir bilan bog'liq.»"
+  },
+  {
+   "q": "HTLV genomi necha nusxa bir zanjirli RNKdan iborat?",
+   "c": "ikki nusxa",
+   "w": [
+    "bir nusxa",
+    "to'rt nusxa",
+    "9 ming nusxa"
+   ],
+   "x": "«Genom ikki nusxa bir zanjirli musbat RNK, taxminan 9 ming nukleotid.»"
+  },
+  {
+   "q": "HTLV-3 va 4 qayerda topilgan?",
+   "c": "Markaziy Afrikada",
+   "w": [
+    "Karib havzasida",
+    "Janubiy Amerikada",
+    "Yaponiyaning janubi-g'arbida"
+   ],
+   "x": "«HTLV-3 va 4 kam o'rganilgan, Markaziy Afrikada topilgan.»"
+  },
+  {
+   "q": "Onadan bolaga yuqish qaysi yo'l orqali bo'ladi?",
+   "c": "uzoq emizish",
+   "w": [
+    "jinsiy aloqa",
+    "tibbiy muolajalar",
+    "erkin virusemiya"
+   ],
+   "x": "«Yuqish yo'llari: onadan bolaga uzoq emizish orqali, jinsiy aloqa, qon va tibbiy muolajalar, shuningdek giyohvandlik.»"
+  },
+  {
+   "q": "HTLV-2 asosan qaysi guruhlarda uchraydi?",
+   "c": "giyohvandlar va tub aholi",
+   "w": [
+    "tibbiyot xodimlari va donorlar",
+    "bolalar va tashuvchilar",
+    "endemik hududlar aholisi"
+   ],
+   "x": "«U asosan giyohvandlar va tub aholida uchraydi.»"
+  },
+  {
+   "q": "Tropik spastik paraparez qanday davolanadi?",
+   "c": "simptomatik va immunomodulyator vositalar",
+   "w": [
+    "kimyoterapiya va antiviral kombinatsiya",
+    "ildiz hujayra transplantatsiyasi",
+    "zidovudin va interferon kombinatsiyasi"
+   ],
+   "x": "«Kasallik bosqichma-bosqich og'irlashadi, davolash simptomatik va immunomodulyator vositalar bilan.»"
+  },
+  {
+   "q": "Skrining musbat natijasi qaysi usul bilan tasdiqlanadi?",
+   "c": "immunoblot",
+   "w": [
+    "xemilyuminessent test",
+    "immunoferment tahlili",
+    "provirus yuklamasi"
+   ],
+   "x": "«Musbat natija immunoblot yoki polimeraza zanjir reaksiyasi bilan tasdiqlanadi.»"
+  },
+  {
+   "q": "Provirus yuklamasi nimaga yordam beradi?",
+   "c": "kasallik xavfini baholash",
+   "w": [
+    "tur ajratish",
+    "subtipni belgilash",
+    "antitelolarni aniqlash"
+   ],
+   "x": "«Provirus DNKsi qon limfotsitlarida polimeraza zanjir reaksiyasi bilan aniqlanadi va provirus yuklamasi kasallik xavfini baholashga yordam beradi.»"
+  },
+  {
+   "q": "Asimptomatik tashuvchilarga nima tavsiya etiladi?",
+   "c": "kuzatuv va maslahat",
+   "w": [
+    "kimyoterapiya",
+    "kortikosteroidlar",
+    "antiretrovirus davo"
+   ],
+   "x": "«Asimptomatik tashuvchilarga davolash tavsiya etilmaydi, faqat kuzatuv va maslahat.»"
+  }
+ ]
+}

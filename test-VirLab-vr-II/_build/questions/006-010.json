@@ -1,0 +1,532 @@
+{
+ "006": [
+  {
+   "q": "Epidemik jarayon qaysi uchta bo'g'indan iborat?",
+   "c": "Manba, yuqish mexanizmi va sezgir aholi",
+   "w": [
+    "Ajralish, tashqi muhit va yangi xo'jayin",
+    "Kirish darvozasi, vosita va tashuvchi",
+    "Virus, xo'jayin va dezinfeksiya"
+   ],
+   "x": "«Epidemik jarayon manba, yuqish mexanizmi va sezgir aholidan iborat.»"
+  },
+  {
+   "q": "Virus nafas yo'lida joylashgan bo'lsa, qaysi mexanizm bilan yuqadi?",
+   "c": "Aerogen mexanizm",
+   "w": [
+    "Fekal-oral mexanizm",
+    "Gemokontakt mexanizm",
+    "Transmissiv mexanizm"
+   ],
+   "x": "«Mexanizm virusning xo'jayindagi joylashuviga mos: nafas yo'lida bo'lsa aerogen, ichakda fekal-oral, qonda gemokontakt.»"
+  },
+  {
+   "q": "Qaysi viruslar mayda aerozol orqali uzoq masofaga yuqishi mumkin?",
+   "c": "Qizamiq va suvchechak",
+   "w": [
+    "Gripp va parotit",
+    "Qizilcha va adenovirus",
+    "Koronaviruslar va RSV"
+   ],
+   "x": "«Qizamiq, suvchechak va yopiq joyda SARS-CoV-2 mayda aerozol orqali uzoq masofaga yuqishi mumkin.»"
+  },
+  {
+   "q": "Qaysi viruslar fekal-oral yo'l bilan yuqadi?",
+   "c": "Poliovirus va gepatit A",
+   "w": [
+    "Gerpes va papilloma",
+    "OIV va gepatit B",
+    "Denge va Zika"
+   ],
+   "x": "«Rotavirus, norovirus, enteroviruslar, poliovirus, gepatit A va E najas orqali ajraladi va ifloslangan suv, oziq-ovqat, qo'l va buyumlar bilan yuqadi.»"
+  },
+  {
+   "q": "Qobiqsiz viruslar uchun qanday dezinfeksiya vositalari kerak?",
+   "c": "Gipoxlorit kabi vositalar",
+   "w": [
+    "Spirt va sovun",
+    "Niqob va shamollatish",
+    "Qo'l yuvish va izolyatsiya"
+   ],
+   "x": "«Qobiqli viruslar spirt va sovunga sezgir, qobiqsiz viruslar uchun gipoxlorit kabi kuchli vositalar kerak.»"
+  },
+  {
+   "q": "Qaysi viruslar parenteral yo'l bilan yuqadi?",
+   "c": "OIV, gepatit B, C, D, HTLV",
+   "w": [
+    "Rotavirus, norovirus, poliovirus",
+    "Gripp, RSV, adenovirus",
+    "Denge, Zika, Qrim-Kongo"
+   ],
+   "x": "«OIV, gepatit B, C, D, HTLV qon quyish, ifloslangan igna va asboblar, ukol, tatuirovka va tibbiy muolajalar orqali yuqadi.»"
+  },
+  {
+   "q": "Epidemik nazoratda nima muhim hisoblanadi?",
+   "c": "Erta aniqlash va kontaktlarni kuzatish",
+   "w": [
+    "Bemorni ajratish va davolash",
+    "Sezgir aholini emlash",
+    "Gigiena va dezinfeksiya qilish"
+   ],
+   "x": "«Epidemik nazoratda erta aniqlash va kontaktlarni kuzatish muhim.»"
+  },
+  {
+   "q": "Yuqumlilik davri qizamiqda toshmadan necha kun oldin boshlanadi?",
+   "c": "To'rt kun",
+   "w": [
+    "Belgilardan bir kun oldin",
+    "Umr bo'yi",
+    "Toshmadan bir kun oldin"
+   ],
+   "x": "«Yuqumlilik davri turlicha: grippda belgilardan bir kun oldin, qizamiqda toshmadan to'rt kun oldin, OIV da umr bo'yi.»"
+  },
+  {
+   "q": "Qaysi viruslar onadan bolaga emizish orqali o'tadi?",
+   "c": "OIV va sitomegalovirus",
+   "w": [
+    "Qizilcha va Zika",
+    "Gerpes va gepatit B",
+    "B19 va qizilcha"
+   ],
+   "x": "«Onadan bolaga platsenta (qizilcha, sitomegalovirus, Zika, B19, OIV), tug'ruq (gerpes, gepatit B, OIV) va emizish (OIV, sitomegalovirus) orqali o'tadi.»"
+  },
+  {
+   "q": "Arboviruslar qanday yo'l bilan yuqadi?",
+   "c": "Chivin va kana chaqishi orqali",
+   "w": [
+    "Jinsiy aloqa orqali",
+    "Qon quyish orqali",
+    "Yo'tal tomchilari orqali"
+   ],
+   "x": "«Arboviruslar chivin va kana chaqishi bilan (denge, Zika, sariq isitma, G'arbiy Nil, kana ensefaliti, Qrim-Kongo) yuqadi.»"
+  },
+  {
+   "q": "Qon bilan yuqadigan viruslar tashxisi uchun qaysi namuna olinadi?",
+   "c": "Zardob",
+   "w": [
+    "Najas",
+    "Surtma",
+    "So'lak"
+   ],
+   "x": "«nafas uchun surtma, ichak uchun najas, qon bilan yuqadiganlar uchun zardob.»"
+  }
+ ],
+ "007": [
+  {
+   "q": "Tirik susaytirilgan vaksina qanday virusdan tayyorlanadi?",
+   "c": "Ko'payish qobiliyatini saqlagan virusdan",
+   "w": [
+    "Formalin bilan o'ldirilgan virusdan",
+    "Virusning yuza oqsilidan",
+    "Virus genomining bir qismidan"
+   ],
+   "x": "«Tirik susaytirilgan vaksina virulentligi kamaytirilgan, lekin ko'payish qobiliyatini saqlagan virusdan tayyorlanadi.»"
+  },
+  {
+   "q": "Inaktivlangan vaksina virusni qaysi moddalar bilan o'ldirib tayyorlanadi?",
+   "c": "Formalin yoki beta-propiolakton",
+   "w": [
+    "Alyuminiy tuzlari yoki MF59",
+    "Jelatin yoki shakar",
+    "Elektroporatsiya yoki adjuvant"
+   ],
+   "x": "«Inaktivlangan vaksina virusni formalin yoki beta-propiolakton bilan o'ldirib tayyorlanadi: butun virionli, parchalangan yoki tozalangan.»"
+  },
+  {
+   "q": "Qaysi vaksinada virulentlik tiklanishi xavfi mavjud?",
+   "c": "Og'iz poliomielit vaksinasi",
+   "w": [
+    "Salk poliomielit vaksinasi",
+    "Gepatit B vaksinasi",
+    "Quturish vaksinasi"
+   ],
+   "x": "«Kamchiliklari: immuniteti susaygan va homilador ayollarga mumkin emas, virulentlik tiklanishi xavfi (og'iz poliomielit vaksinasi), sovuq zanjirga sezgirlik.»"
+  },
+  {
+   "q": "Subbirlik vaksinalar virusning qaysi qismini saqlaydi?",
+   "c": "Himoya beruvchi yuza oqsilini",
+   "w": [
+    "Butun virionni",
+    "Antigen genini saqlovchi plazmidni",
+    "Virulentligi kamaygan genomni"
+   ],
+   "x": "«Subbirlik vaksinalar virusning faqat himoya beruvchi qismini (yuza oqsili) saqlaydi: gripp (HA va NA), HPV virus o'xshash zarrachalari, gepatit B (HBsAg), pnevmokokk polisaxarid va konyugat vaksinalar.»"
+  },
+  {
+   "q": "Rekombinant vaksinada antigen geni qayerda ifodalanadi?",
+   "c": "Xamirturush yoki hujayrada",
+   "w": [
+    "Lipid zarrachalarda va tuxumda",
+    "Plazmid va adenovirusda",
+    "Adenovirus yoki VSV"
+   ],
+   "x": "«Rekombinant vaksina gen muhandisligi bilan olingan oqsildan tayyorlanadi: antigen geni xamirturush yoki hujayrada ifodalanadi.»"
+  },
+  {
+   "q": "DNK vaksina to'qimaga nimani kiritadi?",
+   "c": "Antigen genini saqlovchi plazmidni",
+   "w": [
+    "Lipid zarrachalarda antigen mRNK si",
+    "O'ldirilgan butun virionni",
+    "Virusning yuza oqsilini"
+   ],
+   "x": "«DNK vaksina antigen genini saqlovchi plazmidni to'qimaga kiritadi, hujayra antigenni sintezlaydi va immun javob hosil bo'ladi.»"
+  },
+  {
+   "q": "mRNK vaksina antigen mRNK sini hujayraga nima orqali yetkazadi?",
+   "c": "Lipid zarrachalar",
+   "w": [
+    "Alyuminiy tuzlari",
+    "Adenovirus vektori",
+    "Plazmid"
+   ],
+   "x": "«mRNK vaksina lipid zarrachalarda antigen mRNK sini yetkazadi, hujayra oqsilni sintezlaydi.»"
+  },
+  {
+   "q": "Qaysi modda adjuvant hisoblanadi?",
+   "c": "Alyuminiy tuzlari",
+   "w": [
+    "Jelatin va shakar",
+    "Formalin",
+    "Konservantlar"
+   ],
+   "x": "«Adjuvantlar immun javobni kuchaytiruvchi moddalar: alyuminiy tuzlari, MF59 emulsiya, AS01, CpG.»"
+  },
+  {
+   "q": "Tirik vaksinalar bir kunda berilmasa, ular orasida qancha oraliq bo'lishi kerak?",
+   "c": "Kamida to'rt hafta",
+   "w": [
+    "Bir hafta oraliqda",
+    "15–30 daqiqa",
+    "2–8 hafta oraliqda"
+   ],
+   "x": "«Tirik vaksinalarni bir kunda yoki kamida to'rt hafta oraliqda berish kerak.»"
+  },
+  {
+   "q": "Vaksinaning umumiy qarshi ko'rsatmasi nima?",
+   "c": "Og'ir allergik reaksiya",
+   "w": [
+    "Yengil kasallik",
+    "Yuborish joyida og'riq",
+    "Qizarish va isitma"
+   ],
+   "x": "«Umumiy qarshi ko'rsatma: oldingi dozaga og'ir allergik reaksiya. Tirik vaksinalar homiladorlik va og'ir immun tanqislikda berilmaydi.»"
+  },
+  {
+   "q": "Adjuvantli vaksinalar qaysi yo'l bilan yuboriladi?",
+   "c": "Mushak ichiga",
+   "w": [
+    "Teri ostiga",
+    "Og'iz orqali",
+    "Burun orqali"
+   ],
+   "x": "«adjuvantli vaksinalar mushak ichiga, tirik virusli vaksinalar odatda teri ostiga.»"
+  }
+ ],
+ "008": [
+  {
+   "q": "T-limfotsitlar qayerda yetiladi?",
+   "c": "Timusda",
+   "w": [
+    "Suyak ko'migida",
+    "Taloqda",
+    "Limfa tugunlarida"
+   ],
+   "x": "«B-hujayralar suyak ko'migida, T-hujayralar timusda yetiladi. Yetilish jarayonida o'ziga qarshi reaksiya beruvchi hujayralar yo'qotiladi (tolerantlik).»"
+  },
+  {
+   "q": "Virus antigeni MHC-I orqali qaysi hujayralarga ko'rsatiladi?",
+   "c": "CD8 hujayralarga",
+   "w": [
+    "CD4 hujayralarga",
+    "NK-hujayralarga",
+    "B-hujayralarga"
+   ],
+   "x": "«MHC-I hujayra ichi antigen (virus) CD8 hujayralarga, MHC-II tashqi antigen CD4 hujayralarga.»"
+  },
+  {
+   "q": "CD8 sitotoksik hujayralar zararlangan hujayralarni nima bilan o'ldiradi?",
+   "c": "Perforin va granzim",
+   "w": [
+    "CD40L va IL-21",
+    "IgM va IgG",
+    "Sitokinlar va komplement"
+   ],
+   "x": "«CD4 yordamchi (Th1, Th2, Th17, Tfh) sitokinlar bilan javobni yo'naltiradi, CD8 sitotoksik hujayralar zararlangan hujayralarni perforin va granzim bilan o'ldiradi.»"
+  },
+  {
+   "q": "B-hujayra javobida dastlab qaysi antitelo hosil bo'ladi?",
+   "c": "IgM",
+   "w": [
+    "IgG",
+    "IgA",
+    "IgE"
+   ],
+   "x": "«Dastlab IgM, keyin sinf almashinuvi bilan IgG, IgA, IgE hosil bo'ladi.»"
+  },
+  {
+   "q": "Konyugat vaksinalar T-bog'liq javobni qanday ta'minlaydi?",
+   "c": "Polisaxaridni oqsil bilan bog'lab",
+   "w": [
+    "Oqsilni polisaxariddan ajratib",
+    "Polisaxaridni antitelo bilan bog'lab",
+    "Oqsilni xotira hujayra bilan bog'lab"
+   ],
+   "x": "«Konyugat vaksinalar polisaxaridni oqsil bilan bog'lab T-bog'liq javob beradi.»"
+  },
+  {
+   "q": "Tfh hujayralar B-hujayrani nima bilan rag'batlantiradi?",
+   "c": "CD40L va sitokinlar",
+   "w": [
+    "Perforin va granzim",
+    "MHC-I va interferon-gamma",
+    "Komplement va opsonizatsiya"
+   ],
+   "x": "«Oqsil antigenga B-hujayra javobi uchun CD4 Tfh hujayralar kerak: ular CD40L va sitokinlar (IL-21, IL-4) bilan B-hujayrani rag'batlantiradi.»"
+  },
+  {
+   "q": "Germinal markazda antitelo affinitetini qaysi jarayon oshiradi?",
+   "c": "Somatik giper mutatsiya va tanlov",
+   "w": [
+    "Retseptor genlari qayta guruhlanishi",
+    "Kostimulyatsiya signallari",
+    "Komplementni faollashtirish"
+   ],
+   "x": "«somatik giper mutatsiya va tanlov bilan antitelo affinitetini oshiradi, sinf almashinuvi bo'ladi. Natijada uzoq yashovchi plazma hujayralari va xotira B-hujayralar chiqadi.»"
+  },
+  {
+   "q": "NK-hujayralar qaysi hujayralarni yo'q qiladi?",
+   "c": "MHC-I kamaygan hujayralarni",
+   "w": [
+    "Regulyator T-hujayralarni",
+    "Naiv limfotsitlarni",
+    "Xotira hujayralarni"
+   ],
+   "x": "«CD4 Th1 hujayralar makrofaglarni faollashtiradi. NK-hujayralar MHC-I kamaygan hujayralarni yo'q qiladi. Bu javob infeksiyani tozalash uchun hal qiluvchi.»"
+  },
+  {
+   "q": "Qaysi virusda xotira davomiyligi uzoq bo'ladi?",
+   "c": "Qizamiq",
+   "w": [
+    "Gripp",
+    "Gerpes",
+    "Suvchechak"
+   ],
+   "x": "«Xotira davomiyligi virusga bog'liq: qizamiq uzoq, gripp qisqa.»"
+  },
+  {
+   "q": "Qaysi virus MHC-I ni kamaytirib immun javobdan qochadi?",
+   "c": "Sitomegalovirus",
+   "w": [
+    "Gripp virusi",
+    "Qizamiq virusi",
+    "Suvchechak virusi"
+   ],
+   "x": "«Viruslar T va B javobdan qochadi: antigen o'zgaruvchanlik (gripp, OIV), MHC-I kamaytirish (sitomegalovirus), latentlik (gerpes), immun hujayralarni zararlash (OIV, EBV), glikan qalqon.»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Kana ensefaliti virusi qanday genomga ega?",
+   "c": "Bir zanjirli musbat RNK",
+   "w": [
+    "Ikki zanjirli manfiy RNK",
+    "Bir zanjirli manfiy RNK",
+    "Ikki zanjirli RNK"
+   ],
+   "x": "«Virus Orthoflavivirus avlodiga kiradi, diametri taxminan 50 nm, lipid qobiqli va bir zanjirli musbat RNK genomiga ega.»"
+  },
+  {
+   "q": "Yuzasidagi E oqsili qaysi jarayonlarda asosiy rol o'ynaydi?",
+   "c": "Hujayraga birikish va neytrallash",
+   "w": [
+    "Virus RNKsini aniqlash",
+    "Detergent va dezinfektantlarga sezgirlik",
+    "Transfaza va transovarial yo'l"
+   ],
+   "x": "«Yuzasidagi E oqsili hujayraga birikishda hamda neytrallovchi antitelolar hosil bo'lishida asosiy rol o'ynaydi.»"
+  },
+  {
+   "q": "Kana ensefalitida odam qanday xo'jayin hisoblanadi?",
+   "c": "Tasodifiy xo'jayin",
+   "w": [
+    "Asosiy xo'jayin",
+    "Asosiy tashuvchi",
+    "Mayda sutemizuvchi"
+   ],
+   "x": "«Kanada virus transfaza va transovarial yo'l bilan saqlanadi. Odam tasodifiy xo'jayin hisoblanadi va odatda boshqalarga yuqtirmaydi.»"
+  },
+  {
+   "q": "Yevropa variantida kasallik qanday kechadi?",
+   "c": "Ko'pincha ikki to'lqinli",
+   "w": [
+    "Surunkali kechish",
+    "Ko'pincha belgisiz",
+    "Og'ir shakllarda kechish"
+   ],
+   "x": "«Yevropa variantida kasallik ko'pincha ikki to'lqinli: avval isitma, holsizlik va mushak og'rig'i, keyin qisqa tinchlanish va asab tizimi belgilari paydo bo'ladi.»"
+  },
+  {
+   "q": "Dastlabki virusemiya davrida qanday material olinadi?",
+   "c": "Qon yoki zardob",
+   "w": [
+    "Zardob va orqa miya suyuqligi",
+    "Qaynatilmagan echki suti",
+    "Tashuvchi kanalar"
+   ],
+   "x": "«Kasallikning dastlabki virusemiya davrida qon yoki zardob, nevrologik davrda zardob va orqa miya suyuqligi olinadi.»"
+  },
+  {
+   "q": "Juft qon zardobi qachon olinadi?",
+   "c": "Kasallik boshida va ikki-uch haftadan keyin",
+   "w": [
+    "Kasallik boshida va bir haftadan keyin",
+    "Kuz oylarida va bahorda",
+    "Bahor-yoz va kuz oylarida"
+   ],
+   "x": "«Qon zardobi juft holda, kasallik boshida va ikki-uch haftadan keyin olinadi.»"
+  },
+  {
+   "q": "Zardobda IgM aniqlanishi nimani ko'rsatadi?",
+   "c": "Yaqinda o'tgan infeksiyani",
+   "w": [
+    "Emlanganlik tarixini",
+    "Surunkali kechishni",
+    "Kesishuvchi reaksiyani"
+   ],
+   "x": "«IgM yaqinda o'tgan infeksiyani ko'rsatadi, IgG ning o'sishi esa juft zardoblarda tashxisni tasdiqlaydi.»"
+  },
+  {
+   "q": "Teskari transkripsiya PZR virus RNKsini qaysi davrda qonda aniqlaydi?",
+   "c": "Birinchi, isitmali davrida",
+   "w": [
+    "Nevrologik davrida",
+    "Tuzalish davrida",
+    "Qisqa tinchlanish davrida"
+   ],
+   "x": "«Teskari transkripsiya polimeraza zanjir reaksiyasi virus RNKsini kasallikning birinchi, isitmali davrida qonda aniqlashi mumkin.»"
+  },
+  {
+   "q": "Kesishuvchi reaksiyalar tufayli shubhali natija qaysi usulda tasdiqlanadi?",
+   "c": "Virusni neytrallash reaksiyasi",
+   "w": [
+    "Lyumbal punksiya",
+    "Magnit-rezonans tomografiya",
+    "Kanalarni tekshirish"
+   ],
+   "x": "«G'arbiy Nil, denge, sariq isitma infeksiyalari yoki vaksinalari natijaga ta'sir qiladi. Shubhali holatda virusni neytrallash reaksiyasi qo'llanadi.»"
+  },
+  {
+   "q": "Kana ensefalitining eng samarali profilaktikasi qaysi?",
+   "c": "Inaktivatsiyalangan vaksina bilan emlash",
+   "w": [
+    "Terini ko'zdan kechirish va repellentlar",
+    "Yopiq kiyim va kanani olib tashlash",
+    "Sutni qaynatib ichish va repellentlar"
+   ],
+   "x": "«Eng samarali profilaktika inaktivatsiyalangan vaksina bilan emlashdir. Bundan tashqari, yopiq kiyim, repellentlar, o'rmondan qaytgach terini ko'zdan kechirish, kanani to'g'ri olib tashlash va sutni qaynatib ichish tavsiya qilinadi.»"
+  }
+ ],
+ "010": [
+  {
+   "q": "Nospesifik immunitet qanday himoya tizimi hisoblanadi?",
+   "c": "Birinchi va tezkor himoya",
+   "w": [
+    "Xotirali va aniq himoya",
+    "Sekin va o'ziga xos himoya",
+    "Antitelo orqali himoya"
+   ],
+   "x": "«Nospesifik, ya'ni tug'ma, immunitet organizmning har qanday patogenga qarshi birinchi va tezkor himoya tizimi bo'lib, oldindan uchrashuvni talab qilmaydi va xotira hosil qilmaydi.»"
+  },
+  {
+   "q": "TLR3 qaysi molekulani taniydi?",
+   "c": "Ikki zanjirli RNK",
+   "w": [
+    "Bir zanjirli RNK",
+    "DNK",
+    "Sitoplazmatik DNK"
+   ],
+   "x": "«Toll-o'xshash retseptorlar (TLR3 – ikki zanjirli RNK, TLR7/8 – bir zanjirli RNK, TLR9 – DNK), RIG-I o'xshash retseptorlar (sitoplazmatik RNK), cGAS-STING (sitoplazmatik DNK).»"
+  },
+  {
+   "q": "Retseptorlar faollashgach qaysi signal yo'llari ishga tushadi?",
+   "c": "NF-κB, IRF3, IRF7",
+   "w": [
+    "OAS-RNaseL, PKR, Mx",
+    "IL-1, IL-6, TNF-α",
+    "C3a, C5a"
+   ],
+   "x": "«Retseptorlar faollashgach, signal yo'llari (NF-κB, IRF3, IRF7) interferonlar va yallig'lanish sitokinlari ishlab chiqarilishini boshlaydi.»"
+  },
+  {
+   "q": "Virus infeksiyasiga javob sifatida qaysi I tur interferonlar ishlab chiqariladi?",
+   "c": "IFN-α va IFN-β",
+   "w": [
+    "IFN-λ va IFN-γ",
+    "IFN-β va IL-6",
+    "IL-1 va TNF-α"
+   ],
+   "x": "«I tur interferonlar (IFN-α, IFN-β) virus infeksiyasiga javob sifatida ishlab chiqariladi.»"
+  },
+  {
+   "q": "III tur interferonlar (IFN-λ) qayerda ishlaydi?",
+   "c": "Shilliq qavatda",
+   "w": [
+    "Jigarda",
+    "Gipotalamusda",
+    "Epiteliy to'siqlarida"
+   ],
+   "x": "«U NK va T-hujayralarni ham faollashtiradi. III tur interferonlar (IFN-λ) shilliq qavatda ishlaydi.»"
+  },
+  {
+   "q": "MHC-I ni kamaytirib T-hujayralardan qochgan viruslar qaysi hujayralarni faollashtiradi?",
+   "c": "NK-hujayralarni",
+   "w": [
+    "Neytrofillarni",
+    "Dendrit hujayralarni",
+    "Makrofaglarni"
+   ],
+   "x": "«Ko'p viruslar MHC-I ni kamaytirib, T-hujayralardan qochadi, lekin bu NK-hujayralarni faollashtiradi.»"
+  },
+  {
+   "q": "Komplement qobiqli viruslarni qaysi mexanizm bilan yemiradi?",
+   "c": "Membrana hujum kompleksi",
+   "w": [
+    "Opsonizatsiya va fagotsitoz",
+    "Anafilatoksinlar C3a, C5a",
+    "Alternativ va lektin yo'llar"
+   ],
+   "x": "«patogen yuzasi komplementni bog'laydi, opsonizatsiya, fagotsitozni kuchaytirish va membrana hujum kompleksi orqali hujayralarni yemirish.»"
+  },
+  {
+   "q": "Isitmani qaysi pirogen sitokinlar chaqiradi?",
+   "c": "IL-1, IL-6 va TNF",
+   "w": [
+    "IFN-α, IFN-β va IFN-λ",
+    "C3a, C5a va C3",
+    "S-reaktiv oqsil, ferritin va fibrinogen"
+   ],
+   "x": "«Isitma pirogen sitokinlar (IL-1, IL-6, TNF) gipotalamusga ta'siri bilan paydo bo'ladi, virus ko'payishini susaytirishi va immun javobni kuchaytirishi mumkin.»"
+  },
+  {
+   "q": "Prokalsitonin virusli va bakterial infeksiyada qanday bo'ladi?",
+   "c": "Virusda past, bakterial infeksiyada yuqori",
+   "w": [
+    "Virusda yuqori, bakterial infeksiyada past",
+    "Virusda va bakterial infeksiyada yuqori",
+    "Virusda va bakterial infeksiyada past"
+   ],
+   "x": "«Viruslarda prokalsitonin odatda past, bakterial infeksiyada yuqori bo'ladi, bu farqlashga yordam beradi.»"
+  },
+  {
+   "q": "Ebola interferon javobini qaysi oqsillar bilan to'sadi?",
+   "c": "VP35 va VP24",
+   "w": [
+    "NS1",
+    "nsp1 va ORF6",
+    "NS3/4A"
+   ],
+   "x": "«Viruslar interferon ishlab chiqarilishini yoki signalini to'sadi: gripp NS1, koronavirus nsp1 va ORF6, Ebola VP35 va VP24, gepatit C NS3/4A.»"
+  }
+ ]
+}

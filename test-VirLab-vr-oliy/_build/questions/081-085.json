@@ -1,0 +1,522 @@
+{
+ "081": [
+  {
+   "q": "Virus kirishidan birinchi belgilar paydo bo'lishigacha bo'lgan yashirin davr qanday nomlanadi?",
+   "c": "inkubatsiya davri",
+   "w": [
+    "prodromal davr",
+    "avj davri",
+    "tuzalish davri"
+   ],
+   "x": "«Birinchi bosqich inkubatsiya, ya'ni yashirin davr, virus kirishidan birinchi belgilar paydo bo'lishigacha.»"
+  },
+  {
+   "q": "Virusning faqat o'z retseptoriga ega hujayralarni va ma'lum to'qimalarni tanlash xususiyati nima deyiladi?",
+   "c": "tropizm",
+   "w": [
+    "viremiya",
+    "immunopatologiya",
+    "latentlik"
+   ],
+   "x": "«poliovirus orqa miya motoneyronlarini, gepatit viruslari jigarni, qizamiq va gripp nafas yo'llarini, OIV CD4 hujayralarni. Bu xususiyat tropizm deyiladi.»"
+  },
+  {
+   "q": "Gepatit B da inkubatsiya davri qancha davom etadi?",
+   "c": "bir necha oy",
+   "w": [
+    "1–3 kun",
+    "8–14 kun",
+    "haftalar va oylar"
+   ],
+   "x": "«gripp 1–3 kun, qizamiq 8–14 kun, gepatit B bir necha oy, quturish haftalar va oylar.»"
+  },
+  {
+   "q": "Virusli infeksiyada immun javobda birinchi bo'lib qaysi mexanizm ishga tushadi?",
+   "c": "tug'ma immunitet",
+   "w": [
+    "adaptiv javob",
+    "neytrallovchi antitelolar",
+    "sitotoksik T-limfotsitlar"
+   ],
+   "x": "«Tug'ma immunitet, ya'ni interferon, tabiiy killerlar va makrofaglar, birinchi bo'lib ishga tushadi.»"
+  },
+  {
+   "q": "Sitokin to'foni qaysi infeksiyalarda kuzatiladi?",
+   "c": "og'ir gripp va COVID-19",
+   "w": [
+    "gepatit A va poliomielit",
+    "qizamiq va suvchechak",
+    "gerpes va papilloma"
+   ],
+   "x": "«Sitokin to'foni og'ir gripp va COVID-19 da kuzatiladi.»"
+  },
+  {
+   "q": "Qaysi mexanizm virusni antitelodan yashiradi?",
+   "c": "sinsitiy yoki sinaps orqali",
+   "w": [
+    "plazmada erkin tashilish",
+    "leykotsitlar ichida tashilish",
+    "limfa tugunlariga o'tish"
+   ],
+   "x": "«Hujayradan hujayraga to'g'ridan-to'g'ri o'tish, ya'ni sinsitiy orqali yoki sinaps orqali, virusni antitelodan yashiradi.»"
+  },
+  {
+   "q": "Quturishda hujayra yadrosi yoki sitoplazmasida qaysi qo'shilma tanachalar paydo bo'ladi?",
+   "c": "Negri tanachalari",
+   "w": [
+    "Kauderi tanachalari",
+    "sinsitiy tanachalari",
+    "apoptoz tanachalari"
+   ],
+   "x": "«Qo'shilma tanachalar hujayra yadrosi yoki sitoplazmasida paydo bo'ladi: quturishda Negri tanachalari, gerpesda Kauderi tanachalari.»"
+  },
+  {
+   "q": "Xarakterli toshma, sariqlik, falaj va zotiljam kasallikning qaysi davrida rivojlanadi?",
+   "c": "avj davrida",
+   "w": [
+    "inkubatsiya davrida",
+    "prodromal davrda",
+    "tuzalish davrida"
+   ],
+   "x": "«Keyin kasallikning asosiy belgilari, ya'ni avj davri, rivojlanadi: xarakterli toshma, sariqlik, falaj, zotiljam.»"
+  },
+  {
+   "q": "Qaysi infeksiyalar homilaning rivojlanish nuqsonlariga olib keladi?",
+   "c": "qizilcha, sitomegalovirus, Zika",
+   "w": [
+    "gripp, qizamiq, suvchechak",
+    "gepatit A, rotavirus, poliomielit",
+    "quturish, gerpes, papilloma"
+   ],
+   "x": "«ensefalit va meningit, miokardit, o'tkir buyrak va jigar yetishmovchiligi, autoimmun jarayonlar (Gilen-Barre sindromi) hamda homilaning rivojlanish nuqsonlari (qizilcha, sitomegalovirus, Zika)»"
+  },
+  {
+   "q": "Neyroinfeksiyada laboratoriya tekshiruvi uchun qaysi namuna olinadi?",
+   "c": "orqa miya suyuqligi",
+   "w": [
+    "burun-halqum surtmasi",
+    "najas",
+    "zardob yoki plazma"
+   ],
+   "x": "«nafas yo'llari infeksiyasida burun-halqum surtmasi, ichak infeksiyasida najas, qon orqali yuqadigan infeksiyada zardob yoki plazma, neyroinfeksiyada orqa miya suyuqligi.»"
+  },
+  {
+   "q": "Surunkali shaklga o'tish qaysi infeksiyalarda ayniqsa ahamiyatli?",
+   "c": "gepatit B, C va OIV",
+   "w": [
+    "gripp va qizamiq",
+    "poliomielit va gepatit A",
+    "qizilcha va suvchechak"
+   ],
+   "x": "«Surunkali shaklga o'tish ayniqsa gepatit B, C va OIV da ahamiyatli.»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Immun tahrirlashning birinchi bosqichi qanday nomlanadi?",
+   "c": "eliminatsiya",
+   "w": [
+    "muvozanat",
+    "qochish",
+    "immunoterapiya"
+   ],
+   "x": "«Hozirgi tushuncha bu jarayonni uch bosqichga ajratadi: eliminatsiya, muvozanat va qochish, ya'ni immun tahrirlash.»"
+  },
+  {
+   "q": "Hujayrani perforin va granzim orqali qaysi hujayralar o'ldiradi?",
+   "c": "sitotoksik CD8 T-limfotsitlar",
+   "w": [
+    "CD4 T-xelper limfotsitlar",
+    "tartibga soluvchi T-hujayralar",
+    "mieloid supressor hujayralar"
+   ],
+   "x": "«Sitotoksik CD8 T-limfotsitlar o'sma peptidlarini birinchi sinf gistomoslik molekulalari bilan taniydi va hujayrani perforin va granzim orqali o'ldiradi.»"
+  },
+  {
+   "q": "Tabiiy killerlar o'sma hujayralarini qaysi holatda yo'q qiladi?",
+   "c": "gistomoslik molekulalari ifodasi kamaygan hollarda",
+   "w": [
+    "gistomoslik molekulalari ifodasi oshgan hollarda",
+    "antitelolar komplement bilan bog'langan hollarda",
+    "interferon ko'payishi cheklangan hollarda"
+   ],
+   "x": "«Tabiiy killerlar o'sma hujayralarini bosh gistomoslik kompleksi molekulalari ifodasi kamaygan hollarda yo'q qiladi.»"
+  },
+  {
+   "q": "T-hujayralardagi PD-1 bilan bog'lanib, ularni faolsizlantiradigan molekula qaysi?",
+   "c": "PD-L1 molekulasi",
+   "w": [
+    "NKG2D molekulasi",
+    "CTLA-4 molekulasi",
+    "TGF-beta molekulasi"
+   ],
+   "x": "«PD-L1 molekulasi T-hujayralardagi PD-1 bilan bog'lanib, ularni faolsizlantiradi.»"
+  },
+  {
+   "q": "Bachadon bo'yni saratonini kamaytiradigan profilaktik vaksina qaysi?",
+   "c": "papilloma virusi vaksinasi",
+   "w": [
+    "gepatit B vaksinasi",
+    "BCG vaksinasi",
+    "mRNK neoantigen vaksinasi"
+   ],
+   "x": "«papilloma virusi vaksinasi bachadon bo'yni saratonini, gepatit B vaksinasi jigar saratonini kamaytiradi.»"
+  },
+  {
+   "q": "Qovuq saratonida qaysi terapevtik vaksina qo'llanadi?",
+   "c": "BCG",
+   "w": [
+    "gepatit B vaksinasi",
+    "papilloma virusi vaksinasi",
+    "o'zgartirilgan gerpes viruslari"
+   ],
+   "x": "«Terapevtik vaksinalar, masalan BCG qovuq saratonida, dendritik hujayra vaksinalari, mRNK neoantigen vaksinalari, tadqiqot bosqichida yoki cheklangan qo'llanadi.»"
+  },
+  {
+   "q": "Melanoma davolashda tasdiqlangan talimogen laherparepvek qaysi viruslardan olingan?",
+   "c": "o'zgartirilgan gerpes viruslari",
+   "w": [
+    "adenovirus va vaksinia viruslari",
+    "EBV va papilloma viruslari",
+    "gepatit B va C viruslari"
+   ],
+   "x": "«Talimogen laherparepvek, ya'ni o'zgartirilgan gerpes viruslari, melanoma davolashda tasdiqlangan.»"
+  },
+  {
+   "q": "O'sma ishlab chiqaradigan immunosupressiv sitokinlar qaysilar?",
+   "c": "TGF-beta va interleykin-10",
+   "w": [
+    "interferon-gamma va interleykin-2",
+    "interferon-alfa va interleykin-2",
+    "perforin va granzim"
+   ],
+   "x": "«immunosupressiv sitokinlar (TGF-beta, interleykin-10) ishlab chiqarish, tartibga soluvchi T-hujayralar va mieloid supressor hujayralarni jalb qilish.»"
+  },
+  {
+   "q": "Faqat o'smada uchraydigan antigenlar qanday ataladi?",
+   "c": "neoantigenlar",
+   "w": [
+    "virus onkoproteinlari",
+    "o'sma bilan bog'liq antigenlar",
+    "NKG2D ligandlari"
+   ],
+   "x": "«faqat o'smada uchraydigan, ya'ni neoantigenlar, va normal hujayrada ham bor, lekin o'smada ko'p ifodalanadigan.»"
+  },
+  {
+   "q": "Papilloma virusi chaqirgan o'smalarda qaysi onkoproteinlar antigen vazifasini bajaradi?",
+   "c": "E6 va E7 onkoproteinlari",
+   "w": [
+    "LMP1 va EBNA onkoproteinlari",
+    "HBx onkoproteini",
+    "PD-1 va CTLA-4 oqsillari"
+   ],
+   "x": "«Virus chaqirgan o'smalarda virus onkoproteinlari antigen vazifasini bajaradi: papilloma virusi E6 va E7, EBV LMP1 va EBNA, gepatit B HBx.»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Toksinning zararsiz, lekin immunogen shakli qanday ataladi?",
+   "c": "anatoksin",
+   "w": [
+    "zardob",
+    "immunoglobulin",
+    "monoklonal antitelo"
+   ],
+   "x": "«Anatoksinlar, ya'ni toksoidlar, toksinning zararsiz, lekin immunogen shakli.»"
+  },
+  {
+   "q": "Qaysi vaksina tirik susaytirilgan vaksinalarga kiradi?",
+   "c": "qizamiq vaksinasi",
+   "w": [
+    "qutir vaksinasi",
+    "gepatit A vaksinasi",
+    "kana ensefaliti vaksinasi"
+   ],
+   "x": "«Tirik susaytirilgan vaksinalar susaytirilgan, ya'ni attenuatsiyalangan, mikroorganizmlardan iborat: qizamiq, parotit, qizilcha, suvchechak, sariq isitma, og'iz poliomielit vaksinasi va BCG.»"
+  },
+  {
+   "q": "Inaktivatsiya qaysi moddalar bilan amalga oshiriladi?",
+   "c": "formalin yoki beta-propiolakton",
+   "w": [
+    "adyuvant yoki lipid nanozarracha",
+    "gibridoma yoki rekombinant texnologiya",
+    "adenovirus yoki lentivirus"
+   ],
+   "x": "«Inaktivatsiya formalin yoki beta-propiolakton bilan amalga oshiriladi.»"
+  },
+  {
+   "q": "mRNK vaksinalar antigenni kodlovchi RNK ni qaysi tashuvchi ichida yetkazadi?",
+   "c": "lipid nanozarracha",
+   "w": [
+    "plazmid DNK tashuvchi",
+    "adenovirus tashuvchisi",
+    "adyuvantga adsorbsiya"
+   ],
+   "x": "«mRNK vaksinalar antigenni kodlovchi RNK ni lipid nanozarracha ichida yetkazadi va hujayrada antigen sintezlanadi.»"
+  },
+  {
+   "q": "Konyugat vaksinalarda polisaxarid qaysi komponent bilan bog'lanadi?",
+   "c": "oqsil tashuvchi",
+   "w": [
+    "zararsiz virus",
+    "adyuvant tashuvchi",
+    "toksin shakli"
+   ],
+   "x": "«Konyugat vaksinalar polisaxaridni oqsil tashuvchi bilan bog'laydi va bolalarda immunitetni oshiradi (pnevmokokk, gemofil, meningokokk).»"
+  },
+  {
+   "q": "Ta'sirdan keyin profilaktika uchun passiv immunitet hosil qiladigan preparatlar qaysilar?",
+   "c": "spesifik immunoglobulinlar",
+   "w": [
+    "tirik vaksinalar",
+    "anatoksinlar",
+    "inaktivlangan vaksinalar"
+   ],
+   "x": "«Spesifik immunoglobulinlar, ya'ni quturish, qoqshol, gepatit B, sitomegalovirus, passiv immunitet hosil qiladi va ta'sirdan keyin profilaktika uchun ishlatiladi.»"
+  },
+  {
+   "q": "Monoklonal antitelolar qaysi usullar bilan ishlab chiqariladi?",
+   "c": "gibridoma yoki rekombinant texnologiya",
+   "w": [
+    "virusli vektor yordamida",
+    "o'zak hujayralar yordamida",
+    "formalin bilan zararsizlantirish"
+   ],
+   "x": "«Ularni gibridoma yoki rekombinant texnologiya bilan ishlab chiqaradi.»"
+  },
+  {
+   "q": "Ko'p skleroz davosida qaysi interferon qo'llanadi?",
+   "c": "interferon-beta",
+   "w": [
+    "interferon-alfa",
+    "interferon-gamma",
+    "interferon induktorlari"
+   ],
+   "x": "«Interferon-alfa gepatit va ba'zi o'smalarda, interferon-beta ko'p skleroz davosida, interferon-gamma surunkali granulematoz kasallikda qo'llanadi.»"
+  },
+  {
+   "q": "Bakteriofag preparatlari tarkibida qaysi fag turi bo'lishi kerak?",
+   "c": "faqat litik faglar",
+   "w": [
+    "toksin tashuvchi faglar",
+    "tirik foydali faglar",
+    "replikatsiyaga qodir faglar"
+   ],
+   "x": "«Bakteriofag preparatlari bakteriyalarni tanlab yo'q qiladi va davolash yoki profilaktika uchun ishlatiladi. Tarkibida faqat litik faglar bo'lishi kerak.»"
+  },
+  {
+   "q": "Gen terapiyasida tuzatuvchi gen qaysi virusli vektorlar yordamida yetkaziladi?",
+   "c": "adenoassotsiatsiyalangan virus va lentivirus",
+   "w": [
+    "adenovirus va lipid nanozarracha",
+    "bakteriofag va probiotik preparatlar",
+    "CAR-T hujayra va o'zak hujayra"
+   ],
+   "x": "«Gen terapiyasi vositalari tuzatuvchi genni virusli vektor yordamida yetkazadi: adenoassotsiatsiyalangan virus va lentivirus.»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Qaysi viruslar qobiqsiz va tashqi omillarga chidamli?",
+   "c": "norovirus va gepatit A virusi",
+   "w": [
+    "gripp va koronavirus",
+    "OIV va gerpes viruslari",
+    "qizamiq va gripp viruslari"
+   ],
+   "x": "«Misol: pikorna-, adeno-, rota-, norovirus va gepatit A virusi qobiqsiz va chidamli.»"
+  },
+  {
+   "q": "Ko'p viruslar 56–60 °C da qancha vaqtda faolsizlanadi?",
+   "c": "30 daqiqada",
+   "w": [
+    "10 daqiqada",
+    "60 daqiqada",
+    "3 daqiqada"
+   ],
+   "x": "«Ko'p viruslar 56–60 °C da 30 daqiqada faolsizlanadi.»"
+  },
+  {
+   "q": "Minus 70 °C da viruslar qancha vaqt saqlanadi?",
+   "c": "yillar",
+   "w": [
+    "kunlar",
+    "oylar",
+    "haftalar"
+   ],
+   "x": "«Past haroratda viruslar saqlanadi: sovitgichda kunlar, minus 20 °C da oylar, minus 70 °C da yillar.»"
+  },
+  {
+   "q": "Gepatit B virusi 100 °C da qancha vaqt saqlanishi mumkin?",
+   "c": "bir necha daqiqa",
+   "w": [
+    "30 daqiqa",
+    "haftalar davomida",
+    "oylar davomida"
+   ],
+   "x": "«gepatit B virusi 100 °C da bir necha daqiqa saqlanishi mumkin.»"
+  },
+  {
+   "q": "Qaysi viruslar kislotali muhitga, ya'ni oshqozon pH ga chidamli?",
+   "c": "enteroviruslar va rotaviruslar",
+   "w": [
+    "rinoviruslar va koronaviruslar",
+    "gripp viruslari va OIV",
+    "qizamiq va gerpes viruslari"
+   ],
+   "x": "«Istisno: enteroviruslar va rotaviruslar kislotali muhitga, ya'ni oshqozon pH ga, chidamli»"
+  },
+  {
+   "q": "70 foizli etanol qaysi viruslarga samarali?",
+   "c": "qobiqli viruslarga",
+   "w": [
+    "qobiqsiz viruslarga",
+    "enteroviruslarga",
+    "gepatit A virusiga"
+   ],
+   "x": "«Spirtlar (70 foizli etanol) qobiqli viruslarga samarali, qobiqsizlarga kam.»"
+  },
+  {
+   "q": "Avtoklavda sterillash qaysi harorat oralig'ida bajariladi?",
+   "c": "121–134 °C bosim ostida",
+   "w": [
+    "56–60 °C da 30 daqiqa",
+    "minus 20 °C da oylar",
+    "100 °C da bir necha daqiqa"
+   ],
+   "x": "«Avtoklav (121–134 °C, bosim ostida bug'), quruq issiq havo, gamma nurlanish, gaz sterilizatsiya (etilen oksidi) qo'llanadi.»"
+  },
+  {
+   "q": "Ultrabinafsha nurlari viruslarni qanday faolsizlantiradi?",
+   "c": "nuklein kislotasini shikastlab",
+   "w": [
+    "lipid qobiqni shikastlab",
+    "bakteriya ribosomalarini shikastlab",
+    "kislotali muhitda shikastlab"
+   ],
+   "x": "«Ultrabinafsha nurlari viruslar nuklein kislotasini shikastlab, ularni faolsizlantiradi.»"
+  },
+  {
+   "q": "Gepatit B virusi quritilgan qonda qancha vaqt yuqumli bo'ladi?",
+   "c": "hafta davomida",
+   "w": [
+    "yillar davomida",
+    "soatlar davomida",
+    "kunlar davomida"
+   ],
+   "x": "«Qon va biologik suyuqliklar ichidagi viruslar uzoqroq saqlanadi. Gepatit B virusi quritilgan qonda hafta davomida yuqumli.»"
+  },
+  {
+   "q": "Suv xavfsizligi qaysi virus ko'rsatkichlari bilan baholanadi?",
+   "c": "enterovirus va kolifag",
+   "w": [
+    "norovirus va rotavirus",
+    "gepatit A va norovirus",
+    "adenovirus va rotavirus"
+   ],
+   "x": "«suv xavfsizligi virus ko'rsatkichlari, ya'ni enterovirus va kolifag, bilan baholanadi»"
+  }
+ ],
+ "085": [
+  {
+   "q": "Qaysi serotiplar uchun Afrika buyvoli rezervuar bo'lishi mumkin?",
+   "c": "SAT serotiplari",
+   "w": [
+    "O serotipi",
+    "Asia 1 serotipi",
+    "C serotipi"
+   ],
+   "x": "«Afrika buyvoli SAT serotiplari uchun rezervuar bo'lishi mumkin.»"
+  },
+  {
+   "q": "Oqsim virusi kapsidi nechta protomerdan iborat?",
+   "c": "60 ta protomerdan",
+   "w": [
+    "28 ta protomerdan",
+    "30 ta protomerdan",
+    "4 ta protomerdan"
+   ],
+   "x": "«kapsid 60 ta protomerdan iborat bo'lib, har biri VP1, VP2, VP3 va VP4 oqsillarini saqlaydi.»"
+  },
+  {
+   "q": "Oqsim virusida asosiy antigen va retseptorga bog'lanish joyi qaysi oqsil?",
+   "c": "VP1",
+   "w": [
+    "VP2",
+    "VP3",
+    "VP4"
+   ],
+   "x": "«VP1 oqsili asosiy antigen va retseptorga bog'lanish joyi bo'lib, undagi RGD ketma-ketligi integrinlar bilan bog'lanadi.»"
+  },
+  {
+   "q": "Go'sht yetilishi paytida pH pasayishi go'shtdagi oqsim virusiga qanday ta'sir qiladi?",
+   "c": "virusni faolsizlantiradi",
+   "w": [
+    "virusni barqaror qiladi",
+    "virusni ko'paytiradi",
+    "virusni tuproqda saqlaydi"
+   ],
+   "x": "«Kislotali muhit, ya'ni go'sht yetilishi paytida pH pasayishi, go'shtda virusni faolsizlantiradi.»"
+  },
+  {
+   "q": "Qaysi hayvonlar katta miqdorda virus aerozoli chiqaradi?",
+   "c": "cho'chqalar",
+   "w": [
+    "qoramollar",
+    "qo'ylar",
+    "echkilar"
+   ],
+   "x": "«Cho'chqalar katta miqdorda virus aerozoli chiqaradi, qoramollar esa sezgir.»"
+  },
+  {
+   "q": "Havo orqali oqsim virusi qancha masofaga tarqalishi mumkin?",
+   "c": "bir necha o'n kilometrga",
+   "w": [
+    "bir necha kilometrga",
+    "o'n kilometrga",
+    "bir necha yuz kilometrga"
+   ],
+   "x": "«Havo orqali virus bir necha o'n kilometrga tarqalishi mumkin.»"
+  },
+  {
+   "q": "Yosh hayvonlarda oqsim virusi qaysi a'zoni zararlab o'limga olib kelishi mumkin?",
+   "c": "yurak mushagini",
+   "w": [
+    "elin terisini",
+    "halqum epiteliyni",
+    "til shilliq qavatini"
+   ],
+   "x": "«Yosh hayvonlarda virus yurak mushagini zararlab, miokardit va o'limga olib kelishi mumkin.»"
+  },
+  {
+   "q": "Odamda keng tarqalgan qaysi infeksiya oqsim bilan chalkashtirilmasligi kerak?",
+   "c": "qo'l, oyoq va og'iz kasalligi",
+   "w": [
+    "vezikulyar stomatit kasalligi",
+    "cho'chqalarda vezikulyar kasallik",
+    "mol o'lati va ko'k til kasalligi"
+   ],
+   "x": "«Oqsim odamda keng tarqalgan qo'l, oyoq va og'iz kasalligi, ya'ni Koksaki virusi bilan chaqirilgan enterovirus infeksiyasi, bilan chalkashtirilmasligi kerak.»"
+  },
+  {
+   "q": "Emlangan va infeksiyalangan hayvonlarni farqlashga qaysi oqsillarga antitelolar imkon beradi?",
+   "c": "strukturaviy bo'lmagan oqsillar",
+   "w": [
+    "strukturaviy va kapsid oqsillari",
+    "VP1 va VP2 oqsillari",
+    "VP1 va VP4 kapsid oqsillari"
+   ],
+   "x": "«Antitelolar strukturaviy va strukturaviy bo'lmagan oqsillarga aniqlanadi: ikkinchisi emlangan va infeksiyalangan hayvonlarni farqlashga imkon beradi.»"
+  },
+  {
+   "q": "Oqsimga qarshi vaksinalar qanday vaksinalar hisoblanadi?",
+   "c": "inaktivlangan adyuvantli vaksinalar",
+   "w": [
+    "yangi rekombinant vaksinalar",
+    "mahalliy shtammli vaksinalar",
+    "qisqa muddatli vaksinalar"
+   ],
+   "x": "«Oqsimga qarshi vaksinalar inaktivlangan, adyuvantli bo'lib, serotip va shtamm bo'yicha tanlanadi.»"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "number": 18,
+ "title": "18. Poliomielit virusining chidamliligi, patogenligi.",
+ "sections": [
+  {
+   "heading": "Kirish",
+   "content": [
+    "Poliomielit virusi (Poliovirus) - Picornaviridae oilasining Enterovirus avlodiga mansub, o'ramsiz, kichik RNK virusi bo'lib, orqa miyaning oldingi shoxlaridagi motoneyronlarni zararlab, yumshoq falaj (bolalar falaji) chaqiradi. Virus chidamliligi va neyrotropligi uni fekal-oral yo'l bilan keng tarqalishga olib kelgan. [1, 2]",
+    "Ushbu mavzuda poliomielit virusining tuzilishi, serotiplari, tashqi muhitdagi chidamliligi, dezinfeksiya, patogenligi va patogenez bosqichlari ketma-ket ko'rib chiqiladi. [1, 3]"
+   ]
+  },
+  {
+   "heading": "Tasnif",
+   "content": [
+    "Poliovirus Enterovirus C turiga mansub, 3 serotipi (PV1, PV2, PV3) bor. Ular o'rtasida kross-himoya kam, shu sababli vaksina uch serotipni qamrab oladi. PV1 falaj bilan eng ko'p bog'liq, PV2 yovvoyi holda 2015 yilda, PV3 2019 yilda yo'qotilgan deb e'lon qilingan. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Tuzilishi",
+   "content": [
+    "Virion ikosaedral, o'ramsiz, diametri 27-30 nm. Kapsid 60 ta protomerdan, har biri VP1, VP2, VP3 va VP4 dan iborat. Genom - musbat qutbli bir zanjirli RNK (7,5 ming nukleotid), 5' uchida VPg. Kapsid oqsili VP1 neytrallovchi antitelolar nishoni. [1, 2]"
+   ]
+  },
+  {
+   "heading": "Harorat chidamliligi",
+   "content": [
+    "Poliovirus issiqlikka sezgir: 50 °C da 30 daqiqada, 56 °C da tez inaktivatsiya bo'ladi (magniy xlorid bilan stabilizatsiyalansa, 50 °C ga chidaydi - vaksina uchun). Xona haroratida bir necha kun-hafta, 4 °C da oylab, muzlatilgan holda yillar saqlanadi. [1, 4]"
+   ]
+  },
+  {
+   "heading": "Kimyoviy chidamlilik",
+   "content": [
+    "Virus o'ramsiz, shu sababli efir, xloroform, spirt (70 foiz), yuvish vositalari, kvarter ammoniy ta'siriga chidamli. Kislotali pH (3-5) ga barqaror, shuning uchun oshqozondan o'tadi va ichakda ko'payadi. Formaldegid, glutaraldegid, xlor, gipoxlorit, ultrabinafsha va quritish inaktivatsiya qiladi. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Suv va tashqi muhit",
+   "content": [
+    "Poliovirus suv, oqava suv, tuproq, sirtlar va oziq-ovqatda haftalab-oylab saqlanadi. Kanalizatsiya suvida bir necha hafta, sovuq haroratda yanada uzoq. Xlorlash (0,3-0,5 mg/l erkin xlor, 30 daqiqa) yo'q qiladi. Oqava suv monitoringi sirkulyatsiyani kuzatish usuli. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Dezinfeksiya",
+   "content": [
+    "Poliovirus uchun xlorli dezinfektant (0,5-1 foiz), formalin (0,3-3 foiz), glutaraldegid, vodorod peroksid, yod ishlatiladi. Spirt, fenol va kvarter ammoniy samarasiz. Bemor najasi, siydigi, idish-tovog'i, kiyimi va hojatxona dezinfeksiya qilinadi. Qo'l sovun bilan yuviladi. [4, 5]"
+   ]
+  },
+  {
+   "heading": "Retseptor",
+   "content": [
+    "Poliovirus hujayraga CD155 (poliovirus retseptori, PVR) orqali bog'lanadi. CD155 asosan primatlar va odamda, motoneyronlarda, ichak, bez va limfoid to'qimada. Sichqonlar tabiiy sezgir emas (transgen CD155 sichqonlar modeli bor). Bu virusning xo'jayin doirasini belgilaydi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Patogenlik umumiy",
+   "content": [
+    "Poliovirus og'iz orqali kirib, halqum va ichak limfoid to'qimasida ko'payadi, viremiya orqali markaziy asab tizimiga o'tadi. Zararlanish tanlab motoneyronlarga. Kasallik og'irligi yosh, immunitet, shtamm va omillar (in'ektsiya, tonzillektomiya, charchoq, homiladorlik) bilan bog'liq. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Ichakdagi ko'payish",
+   "content": [
+    "Virus birlamchi M-hujayralar va Peyer pilakchalari orqali ichak limfoid to'qimasiga o'tib ko'payadi (1 hafta). Virus halqumdan 1-2 hafta, najasdan 4-8 hafta (ba'zan oylab) ajraladi. Infeksiyaning 90-95 foizi belgisiz yoki yengil. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Viremiya",
+   "content": [
+    "Birlamchi viremiya (3-5 kun) virusni retikuloendotelial tizim, jigar, taloq, limfa tugunlariga tarqatadi. Ikkilamchi viremiya (kasallikning 4-8 kuni) virusni markaziy asab tizimiga (qon-miya to'sig'i yoki nerv orqali) olib boradi. Antitelolar paydo bo'lsa, viremiya to'xtaydi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Markaziy asab tizimiga o'tish",
+   "content": [
+    "Virus qon-miya to'sig'ini kapillyar endoteliyni zararlab yoki retrograd aksonal transport (mushak nervi orqali) bilan o'tadi. Mushak ichiga in'ektsiya, tonzillektomiya zararlangan joyga mos falajga olib kelishi mumkin (provokatsion poliomielit). [1, 6]"
+   ]
+  },
+  {
+   "heading": "Motoneyronlar zararlanishi",
+   "content": [
+    "Virus orqa miya oldingi shoxlari (bel va bo'yin qalinlashmasi), uzunchoq miya motor yadrolari va miya po'stlog'ida motoneyronlarni tanlab zararlaydi. Hujayra ichida ko'payib, ularning lizisi va neyronofagiyasiga olib keladi. 60 foizdan ko'p neyron nobud bo'lsa, falaj rivojlanadi. [1, 6]"
+   ]
+  },
+  {
+   "heading": "Falaj shakllari",
+   "content": [
+    "Falaj (yumshoq, asimmetrik): spinal (oyoq, qo'l, 79 foiz), bulbar (uzunchoq miya, yutish va nafas buzilishi, 2 foiz), bulbospinal (19 foiz). Falaj mushaklar tonusi pasayishi, reflekslar yo'qolishi bilan, sezuvchanlik saqlanadi. Mushaklar kuchsizlanadi va atrofiyalanadi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Nafas falaji",
+   "content": [
+    "Nafas mushaklari (diafragma, qovurg'alararo) falaji yoki bulbar shakldagi nafas markazi zararlanishi o'limga olib keladi. Tarixda «temir o'pka» (apparatli ventilyatsiya) ishlatilgan. Hozir mexanik ventilyatsiya. O'lim falaj shaklida 2-10 foiz, bulbarda 20-40 foiz. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Falajsiz shakllar",
+   "content": [
+    "Kasallik falajsiz holda ham kechishi mumkin: abortiv shakl (yengil isitma, halqum og'rig'i, ko'ngil aynishi) va aseptik meningit (preparalitik, bo'yin qotishi). Ular 4-8 foizni tashkil etadi. Falaj faqat 1:200 (PV1) infeksiyada bo'ladi. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Postpolio sindromi",
+   "content": [
+    "Poliomielitdan tuzalganlarda 15-40 yildan keyin yangi mushak ojizligi, charchoq, og'riq (postpolio sindromi) paydo bo'lishi mumkin. Sabab - ishlab turgan motor birliklarning tanazzuli. Hozir poliomielit tarixiy kasallik emas, uzoq asorat sifatida. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Vaksinaga bog'liq virus",
+   "content": [
+    "Og'iz polio vaksinasi (OPV) susaytirilgan virusni saqlaydi, kamdan-kam (1:2,7 million) vaksinaga bog'liq paralitik poliomielit (VAPP) chaqiradi. Immuniteti past, emlanmagan populyatsiyada virus mutatsiyaga uchrab, neyrovirulentlikni qaytarib oladi - tsirkulyatsiyalovchi vaksina hosil qilgan poliovirus (cVDPV). [8, 9]"
+   ]
+  },
+  {
+   "heading": "Yo'qotish holati",
+   "content": [
+    "Global yo'qotish dasturi 1988 yilda boshlangan, yovvoyi poliovirus holatlari 99,9 foizdan ko'proq kamaygan. Yovvoyi PV1 hali Afg'oniston va Pokistonda saqlanib qolgan. cVDPV holatlari Afrika va boshqa hududlarda. O'zbekiston poliomielitdan xoli hudud (2002). [5, 9]"
+   ]
+  },
+  {
+   "heading": "Immunitet",
+   "content": [
+    "Infeksiyadan keyin serotipga xos neytrallovchi antitelolar paydo bo'ladi, umrbod himoya beradi. Ichak IgA ichakda virus ko'payishini cheklaydi. OPV ham shilliq qavat immunitetini beradi, inaktivlangan vaksina (IPV) qon antitelolarini hosil qiladi. [6, 8]"
+   ]
+  },
+  {
+   "heading": "Epidemiologik xususiyatlar",
+   "content": [
+    "Manba - bemor va belgisiz virus tashuvchi. Yuqish fekal-oral, kam havo-tomchi (dastlabki kunlarda). Mavsum yoz-kuz. Ko'proq 5 yoshgacha bolalar. Zich aholi, gigiyena past va emlash qamrovi past hududlar xavfli. Emlanmagan kattalar ham sezuvchan. [1, 5]"
+   ]
+  },
+  {
+   "heading": "Laboratoriya belgilari",
+   "content": [
+    "Virus najas (24 soat oralig'ida 2 namuna), halqum surtmasi, likvordan RD va L20B hujayra kulturalarida ajratiladi. Serotip va vaksina yoki yovvoyi shtamm ekanligi RT-PZR va sekvenslash (VP1) bilan aniqlanadi. Bu falajli kasallik kuzatuvining asosi. [9, 10]"
+   ]
+  },
+  {
+   "heading": "Davo",
+   "content": [
+    "Poliomielit uchun maxsus antivirus yo'q. Davo: yotoq rejimi, isitma va og'riq davosi, falaj davrida pozitsiya va fizioterapiya, nafas yordami (mexanik ventilyatsiya), keyinchalik reabilitatsiya, ortopedik yordam. Mushaklarni faol harakatga tayyorlash muhim. [1, 7]"
+   ]
+  },
+  {
+   "heading": "Profilaktika",
+   "content": [
+    "Asosiy chora - emlash: IPV (inaktivlangan, mushak ichiga) va OPV (og'iz). O'zbekistonda IPV va bivalent OPV (PV1 va PV3) jadvalga ko'ra beriladi. Emlash qamrovi 95 foizdan yuqori bo'lishi shart. Bemor va kontaktlarga epidemik choralar. [8, 11]"
+   ]
+  },
+  {
+   "heading": "Epidemik nazorat",
+   "content": [
+    "O'tkir yumshoq falaj (O'YF) kuzatuvi: 15 yoshgacha har bir holat darhol xabar qilinadi, najas namunasi 14 kun ichida olinadi, tekshiriladi. Polio aniqlansa, hududda qo'shimcha emlash kampaniyasi o'tkaziladi. Oqava suv va enterovirus kuzatuvi olib boriladi. [5, 9]"
+   ]
+  },
+  {
+   "heading": "Biologik xavfsizlik",
+   "content": [
+    "Poliovirus yo'q qilingandan keyin laboratoriyada saqlanishi qat'iy nazoratda (GAPIII - virus xavfsizlik rejasi): faqat tasdiqlangan joylar, emlangan xodim. Najas namunalari BSL-2 da, yovvoyi virus materiallari yuqori himoyada. Chiqindi avtoklavlanadi. [4, 12]"
+   ]
+  },
+  {
+   "heading": "Xulosa",
+   "content": [
+    "Poliomielit virusi - o'ramsiz, ikosaedral, musbat RNK virusi, 3 serotipli, spirt va kislotaga chidamli, suvda va sirtlarda uzoq saqlanadi, issiqlik, xlor, formalin bilan inaktivatsiya bo'ladi. CD155 orqali motoneyronlarni zararlab, yumshoq falaj chaqiradi. Emlash va kuzatuv yo'qotish dasturining asosi. [1, 2, 8]"
+   ]
+  }
+ ],
+ "references": [
+  "Muxamedov I.M., Inoyatova F.I., Dushanbiyeva S.D. va boshq. Tibbiyot virusologiyasi: o'quv qo'llanma. Toshkent: Fan va texnologiya; xayrullokomilov.uz/kutubxona, material ID 2774, 2012.",
+  "International Committee on Taxonomy of Viruses (ICTV). Virus taxonomy. https://ictv.global/taxonomy, 2024.",
+  "Медицинская микробиология, вирусология и иммунология: учебник / под ред. В.В. Зверева, А.С. Быкова. Москва: МИА; xayrullokomilov.uz/kutubxona, material ID 2773, 2016.",
+  "World Health Organization. Laboratory biosafety manual, 4th ed. Geneva: WHO, ISBN 978-92-4-001131-1, 2020.",
+  "Sanjuán R., Domingo-Calap P. Mechanisms of viral mutation. Cellular and Molecular Life Sciences, 73(23): 4433-4448. DOI: 10.1007/s00018-016-2299-6, 2016.",
+  "Schneider W.M., Chevillotte M.D., Rice C.M. Interferon-stimulated genes: a complex web of host defenses. Annual Review of Immunology, 32: 513-545. DOI: 10.1146/annurev-immunol-032713-120231, 2014.",
+  "De Clercq E., Li G. Approved antiviral drugs over the past 50 years. Clinical Microbiology Reviews, 29(3): 695-747. DOI: 10.1128/CMR.00102-15, 2016.",
+  "Pollard A.J., Bijker E.M. A guide to vaccinology: from basic principles to new developments. Nature Reviews Immunology, 21: 83-100. DOI: 10.1038/s41577-020-00479-7, 2021.",
+  "World Health Organization. Genomic sequencing of SARS-CoV-2: a guide to implementation for maximum impact on public health. Geneva: WHO, 2021.",
+  "Всемирная организация здравоохранения. Система управления качеством в лабораториях: пособие. Женева: ВОЗ; xayrullokomilov.uz/kutubxona, material ID 2047, 2013.",
+  "O'zbekiston Respublikasi Sog'liqni saqlash vazirligi. Emlashdan keyingi nojo'ya oqibatlar ustidan epidemiologik nazorat bo'yicha qo'llanma, № 012-3/328. Toshkent; xayrullokomilov.uz/kutubxona, material ID 1487, 2018.",
+  "СП 1.3.2322-08. Безопасность работы с микроорганизмами III-IV групп патогенности (опасности) и возбудителями паразитарных болезней; xayrullokomilov.uz/kutubxona, material ID 605, 2008."
+ ]
+}
